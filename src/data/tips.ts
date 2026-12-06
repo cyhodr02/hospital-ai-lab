@@ -1204,4 +1204,99 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 22,
+    title: '답의 분위기가 낯설 때는 "어조"를 형용사로 정해 주세요',
+    hook: '"친근하게", "차분하게"처럼 어조를 나타내는 말 하나가 공지문의 첫인상을 바꿉니다',
+    fullTitle: 'AI가 쓴 안내문의 어조가 우리 병동과 안 맞을 때, 형용사 하나로 방향을 잡는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '내용은 맞는데 어조가 딱딱할 때',
+        paragraphs: [
+          '병동 휴게실 이용 시간이 바뀌어 직원 공지문 초안을 AI에게 부탁했습니다. 내용은 맞는데 마치 규정집처럼 딱딱해서, 동료들이 읽자마자 부담스러워할 것 같습니다. 반대로 지나치게 들뜬 어조의 글이 나와서 다시 써 달라고 한 적도 있으실 겁니다.',
+        ],
+      },
+      {
+        heading: '해법: 어조를 나타내는 형용사를 적어 주세요',
+        paragraphs: [
+          'OpenAI의 공식 도움말은 어조를 바꾸고 싶을 때 어조를 나타내는 형용사를 쓰라고 안내합니다. 도움말에 나온 예는 "친근하고 매력적인 어조로 설명해 달라"는 부탁이고, 격식 있는, 친근한, 유머러스한 같은 어조를 고를 수 있다고 설명합니다.',
+          '아래는 이를 병동 공지문에 맞게 바꾼 응용 예시입니다. 괄호 안만 바꿔 쓰세요.',
+        ],
+        copy: '휴게실 이용 시간이 (평일 오후 3시~5시로) 바뀐다는 직원 공지문 초안을 써 주세요. 어조는 (정중하고 차분하게) 써 주세요.',
+      },
+      {
+        heading: '한 가지만 더: 마음에 안 들면 형용사만 바꿔 다시 부탁하세요',
+        paragraphs: [
+          '같은 도움말은 처음 부탁한 뒤 답을 살펴보고, 그 결과에 맞춰 부탁 문장을 고쳐 가라고 안내합니다. 어조가 마음에 들지 않으면 처음부터 다시 쓰지 말고, 형용사만 바꿔 이어서 부탁해 보세요. 아래는 같은 대화에서 이어 쓰는 응용 예시입니다.',
+        ],
+        copy: '방금 쓴 공지문을 (따뜻하고 간결한) 어조로 다시 써 주세요. 날짜와 시간은 바꾸지 마세요.',
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '"정중한", "차분한" 같은 말은 사람마다 느낌이 달라서, AI가 이해한 어조가 우리 부서의 어조와 다를 수 있습니다. 읽는 사람이 받아들일 말투인지는 마지막에 사람이 직접 읽어 보고 판단하세요. 어조를 바꾸는 과정에서 날짜·시간 같은 사실이 달라지지 않았는지도 원래 내용과 대조해야 합니다. 위 설명은 OpenAI 도움말의 내용이라 다른 서비스에서는 결과가 다를 수 있습니다.',
+          '환자나 직원의 이름 등 개인정보가 담긴 자료는 AI 서비스에 넣지 말고, 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'OpenAI 도움말, \'Prompt engineering best practices for ChatGPT\'(공식 도움말)', url: 'https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt' },
+    ],
+    checked: '2026-12-07',
+    webtoon: [
+      {
+        caption: '휴게실 이용 시간이 바뀐 날, 직원 공지문이 필요했습니다',
+        lines: [{ who: 'staff', text: '휴게실 공지문 초안 부탁해.' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'typing' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '네! 규정에 따라 아래와 같이 안내합니다!' },
+          { who: 'staff', text: '내용은 맞는데… 너무 딱딱한걸.' },
+        ],
+        scene: { staff: 'think', bot: 'proud', prop: 'longdoc' },
+      },
+      {
+        caption: '어조를 따로 알려 주지 않으면, 읽는 사람에게 맞는 말투인지 AI가 알기 어렵습니다.',
+        lines: [{ who: 'staff', text: '분위기는 어떻게 정해 주지?' }],
+        scene: { staff: 'think', bot: 'unsure', prop: 'prose' },
+      },
+      {
+        caption: 'OpenAI의 공식 도움말은 어조를 바꾸고 싶을 때 어조를 나타내는 형용사를 쓰라고 안내합니다.',
+        lines: [{ who: 'staff', text: '형용사 하나면 되는구나!' }],
+        scene: { staff: 'happy', bot: 'ready', prop: 'idea' },
+      },
+      {
+        caption: '도움말의 어조 예시를 병동 공지문에 맞게 응용한 문장입니다. 괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '“정중하고 차분하게”로 부탁하자.' }],
+        scene: { staff: 'firm', bot: 'honest', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [
+          { who: 'bot', text: '휴게실 이용 시간이 바뀌어 알려 드립니다. 협조 부탁드립니다.' },
+          { who: 'staff', text: '이 정도면 읽기 편하네!' },
+        ],
+        scene: { staff: 'happy', bot: 'honest', prop: 'dateok' },
+      },
+      {
+        caption: '한 가지만 더. 마음에 안 들면 처음부터 다시 쓰지 말고 형용사만 바꿔 이어서 부탁해 보세요(응용 예시).',
+        lines: [{ who: 'staff', text: '“따뜻하고 간결하게”로 바꿔 줘.' }],
+        scene: { staff: 'ask', bot: 'honest', prop: 'chats' },
+        copyFrom: 2,
+      },
+      {
+        caption: '꼭 알아 둘 점: 형용사의 느낌은 사람마다 다릅니다. 날짜·시간이 바뀌지 않았는지도 확인하세요.',
+        lines: [{ who: 'staff', text: '소리 내어 읽어 보고, 숫자는 대조!' }],
+        scene: { staff: 'firm', prop: 'magnify' },
+      },
+      {
+        caption: '환자나 직원의 이름 등 개인정보가 담긴 자료는 AI 서비스에 넣지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];
