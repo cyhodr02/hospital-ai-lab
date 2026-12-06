@@ -1,11 +1,27 @@
 {
-  "updatedAt": "2026-12-06T08:03:24.263Z",
+  "updatedAt": "2026-12-06T17:26:14.780Z",
   "items": [
+    {
+      "title": "AI시대 변화하는 약국…약사의 새로운 역할 모색",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550788",
+      "source": "약사공론",
+      "pubDate": "2026-12-06T18:45:00.000Z",
+      "popular": true,
+      "rank": 5
+    },
     {
       "title": "영국 MI6 국장 \"AI 전례 없는 위험 초래…중국과 위기 핫라인 구축해야\"",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218148",
       "source": "AI타임스",
       "pubDate": "2026-12-06T16:07:35.000Z"
+    },
+    {
+      "title": "출범 '10주년' 앞둔 KMA POLICY, 정책 실행력 확보-위상 강화 '고민'",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200429",
+      "source": "의협신문",
+      "pubDate": "2026-12-06T15:02:00.000Z",
+      "popular": true,
+      "rank": 2
     },
     {
       "title": "[ZD브리핑] 델-구글-MS 참석 ACC2026 열린다",
@@ -19,7 +35,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-05T21:48:00.000Z",
       "popular": true,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "[한양대병원] AI 전문가 부트캠프 성과 발표회 개최",
@@ -1904,19 +1920,7 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016397",
       "source": "의학신문",
       "pubDate": "2026-11-13T05:00:32.000Z"
-    },
-    {
-      "title": "분당차병원 \"AI·데이터 기반 환자 중심 스마트병원 만든다\"",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=548904",
-      "source": "약사공론",
-      "pubDate": "2026-11-13T04:58:00.000Z"
-    },
-    {
-      "title": "파마브로스, 글로벌 약사 크리에이터 아카데미 1기 발대식",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=80754",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-13T03:02:32.000Z"
     }
   ],
-  "source": "히트뉴스 · 의학신문 · 라포르시안 · 메디칼업저버 · e-의료정보 · 약사공론 · 병원신문 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 연합뉴스 · 보건복지부"
+  "source": "의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · ZDNet Korea · AI타임스 · 연합뉴스 · 보건복지부"
 }
