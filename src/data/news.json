@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-06T21:57:43.682Z",
+  "updatedAt": "2026-12-06T22:56:34.594Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "[AI핫이슈] 오픈웨이트 판세 급변...엔비디아 겨냥 빅테크 AI 칩 성과",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720907",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-07T07:30:00.000Z"
+    },
     {
       "title": "원조국 넘어 '혁신 공급국'으로…게이츠재단이 주목한 한국의 힘",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045258",
@@ -124,7 +130,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-05T21:27:00.000Z",
       "popular": true,
-      "rank": 6
+      "rank": 3
     },
     {
       "title": "\"눈 사진으로 건강 본다\"…의료AI 기업들 '혈투'",
@@ -6435,12 +6441,6 @@
       "link": "https://www.khanews.com/news/articleView.html?idxno=252855",
       "source": "병원신문",
       "pubDate": "2026-11-17T02:38:00.000Z"
-    },
-    {
-      "title": "“1500만원만 있으면 의대·SKY 합격”…대치맘 AI 부정행위 브로커 고용설 확산",
-      "link": "https://www.mk.co.kr/news/society/12211048",
-      "source": "매일경제",
-      "pubDate": "2026-11-17T02:31:18.000Z"
     }
   ]
 }
