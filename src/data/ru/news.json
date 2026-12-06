@@ -1,12 +1,18 @@
 {
-  "updatedAt": "2026-12-06T09:24:27.252Z",
-  "source": "Медвестник · Vademecum · Ведомости · Doctor Piter · iXBT",
+  "updatedAt": "2026-12-06T18:18:35.394Z",
+  "source": "Медвестник · Vademecum · Ведомости · Doctor Piter · iXBT · Zdrav.ru",
   "items": [
     {
       "title": "ИИ Claude диагностировал неисправность автомобиля по двухминутной аудиозаписи",
       "link": "https://www.ixbt.com/news/2026/12/06/ii-claude-diagnostiroval-neispravnost-avtomobilia-po-dvuxminutnoi-audiozapisi.html",
       "source": "iXBT",
       "pubDate": "2026-12-06T01:53:00.000Z"
+    },
+    {
+      "title": "Аудит отчетности медорганизации: как разгрузить врача и сократить документооборот",
+      "link": "https://www.zdrav.ru/articles/4293672065-audit-otchetnosti-medorganizacii-kak-razgruzit-vracha-i-sokratit-dokumentooborot",
+      "source": "Zdrav.ru",
+      "pubDate": "2026-12-05T23:00:00.000Z"
     },
     {
       "title": "Голикова призвала оценить влияние ИИ на здоровье детей",
