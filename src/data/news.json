@@ -1,7 +1,63 @@
 {
-  "updatedAt": "2026-12-06T20:58:50.613Z",
+  "updatedAt": "2026-12-06T21:57:43.682Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "원조국 넘어 '혁신 공급국'으로…게이츠재단이 주목한 한국의 힘",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045258",
+      "source": "청년의사",
+      "pubDate": "2026-12-07T06:29:37.000Z",
+      "popular": true,
+      "rank": 4
+    },
+    {
+      "title": "길병원, 백령도 찾아 AI 만성질환 협진 플랫폼 구축",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416143",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-07T06:02:28.000Z"
+    },
+    {
+      "title": "의약품 개발에 쓰이는 AI 모아보니…검증 기준은 과제",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423462",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T06:02:00.000Z"
+    },
+    {
+      "title": "AI가 찾은 병변, 의사가 내리는 진단…초음파의 미래",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423461",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T06:01:00.000Z"
+    },
+    {
+      "title": "\"AI가 내놓은 답, 선택은 사람이…신약개발 융합인재 필요\"",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423463",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T06:00:00.000Z"
+    },
+    {
+      "title": "대한임상초음파학회 “AIㆍ정량 초음파로 진료 패러다임 전환”",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259756",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-07T05:56:00.000Z"
+    },
+    {
+      "title": "임민식 위원장, KMA POLICY 'KPIㆍAIㆍ온라인 개편' 제언",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259754",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-07T05:55:00.000Z"
+    },
+    {
+      "title": "AI·허가심사에 더 쓰고 품질고도화 줄였다…식약처 예산 2년 새 재편",
+      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541251",
+      "source": "메디팜스투데이",
+      "pubDate": "2026-12-07T05:50:00.000Z"
+    },
+    {
+      "title": "美 차기 의회 제약 정책 쟁점은…최혜국 약가·IRA 확대·中 견제·AI 규제",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550734",
+      "source": "약사공론",
+      "pubDate": "2026-12-07T05:49:00.000Z"
+    },
     {
       "title": "AI시대 변화하는 약국…약사의 새로운 역할 모색",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550788",
@@ -38,7 +94,7 @@
       "source": "의협신문",
       "pubDate": "2026-12-06T15:02:00.000Z",
       "popular": true,
-      "rank": 2
+      "rank": 1
     },
     {
       "title": "[칼럼] AI 들고 진료실에 온 환자, 병원은 얼마나 준비됐나",
@@ -6385,60 +6441,6 @@
       "link": "https://www.mk.co.kr/news/society/12211048",
       "source": "매일경제",
       "pubDate": "2026-11-17T02:31:18.000Z"
-    },
-    {
-      "title": "\"이집트서 희귀질환 진단\"…쓰리빌리언, 컨퍼런스",
-      "link": "https://www.newsis.com/view/NISX20261117_0003871252",
-      "source": "뉴시스",
-      "pubDate": "2026-11-17T02:30:28.000Z"
-    },
-    {
-      "title": "쓰리빌리언, 이집트서 희귀질환 유전진단 컨퍼런스 개최",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171895",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-17T02:11:55.000Z"
-    },
-    {
-      "title": "강남언니, 글로벌 유저 1000만 명 돌파…예약 1300만 건",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171894",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-17T01:59:07.000Z"
-    },
-    {
-      "title": "\"돈 쏟아부은 AI, 이제 성과 내놔라\"…내년에 시장 판도 확 바뀐다",
-      "link": "https://zdnet.co.kr/view/?no=20261117105056",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-17T01:50:56.000Z"
-    },
-    {
-      "title": "프로메디우스, CB인사이트 '디지털 헬스 50' 선정",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171893",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-17T01:34:19.000Z"
-    },
-    {
-      "title": "여의도성모병원·숭실대, 의료현장과 AI 잇는 공동연구 확대",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=252842",
-      "source": "병원신문",
-      "pubDate": "2026-11-17T01:31:00.000Z"
-    },
-    {
-      "title": "딥노이드, 폴스타헬스케어와 AI 원격판독 고도화 맞손",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171892",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-17T01:19:35.000Z"
-    },
-    {
-      "title": "\"혁신과 규제조화\"…AI 바이오의약품 워크숍 개최",
-      "link": "https://www.newsis.com/view/NISX20261117_0003871050",
-      "source": "뉴시스",
-      "pubDate": "2026-11-17T01:05:57.000Z"
-    },
-    {
-      "title": "\"AI 투자 늘어도 성과는 글쎄…보안 리스크부터 잡아야 진짜 돈 번다\"",
-      "link": "https://www.newsis.com/view/NISX20261117_0003870938",
-      "source": "뉴시스",
-      "pubDate": "2026-11-17T00:49:39.000Z"
     }
   ]
 }
