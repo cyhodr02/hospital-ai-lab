@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-06T15:40:08.853Z",
-  "source": "Challenges·Numerama·Silicon.fr·franceinfo·Le Monde·Sud Ouest·France 24·La Tribune·ZDNet France·Les Numériques·Sciences et Avenir·20 Minutes·Le Parisien·Libération·Les Échos·Europe 1·DSIH·La Croix·Ouest-France·Le Figaro·CNIL·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-06T22:57:58.479Z",
+  "source": "Les Échos·Challenges·Numerama·Silicon.fr·franceinfo·Le Monde·Sud Ouest·France 24·La Tribune·ZDNet France·Les Numériques·Sciences et Avenir·20 Minutes·Le Parisien·Libération·Europe 1·DSIH·La Croix·Ouest-France·Le Figaro·CNIL·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Cybersécurité : Anthropic et OpenAI accélèrent sur le chiffrement post-quantique",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQcUZjMXkxWVpjaFdQQkRRVFhZTlUwa2JjZGZ4bkhMa3E2TTdKVXZDei1DX0VKSFQtQkwzVVhYaFBIR2hZM296VnFQVUFWSk5TMkl0S2w0N2FjRFZhQTdrRlp3RzdIYUp3cTJtcnBTQnVvZnhwTDE0V3RMUjVyUktfR21CZWk4NDRYY3RZaDl1Nl9DSURKa2prSk13RU9kaXFoVTBfZUR4TkkzclVKdEZ3M1FJaVFHZ2p4YW9HNm1DeHVEYUlHREFZMWVINjg5U1U?oc=5",
+      "source": "Les Échos",
+      "pubDate": "2026-12-06T17:38:51.000Z"
+    },
     {
       "title": "« Nous allons assister à un nombre de cyberattaques jamais vu dans l’histoire » : Bill Gates s’inquiète de l’absence de réglementation de l’IA",
       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOTmNiQVpLT1VLbHJhVnNxU3pnTkJFdGd5VWY2cVlTUDl3NF9vbDV6THNjYUhTVmdaNU5sSFhUYWswWkRQOVVQMHZmaS0zR3R0U25ucVctOXg1eDJ6dWRlMVpvc1hzeWxiS01LdTNTRWVsZkpUWWIwTnVUZ0FyMUNhRUdNMkVHSi1JMXNhMG1OM1VTVU1LREFvc09VaHNsME5fNjJYLUtGYnZHNmR4WWduWjlOZDR1SW5seVZlYlF6WTZXOU1wU1dWQmp2LThpcGRMYXVURFg0NVRIVUVoV2hXZGl0cUtZZmVhTmtBRDRDdW5WR3M0dFRRYzNYWFBfRVFwN01QTVE1T3pSelpXQ1p6SF8tMkFqOFE0N1RF?oc=5",
@@ -345,15 +351,15 @@
       "pubDate": "2026-11-25T08:00:11.000Z"
     },
     {
-      "title": "Qu’est-ce qu’Artex, ce logiciel d’intrusion dopé à l’IA qui fait trembler le monde de la cybersécurité",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOFFGeWJXR0otZEJTZTBKRDlEZHhUQnhpWTlqNXlvMkhJdGNNYUlKR2dxaGl1d3FEX1hUZzNoekRFZjdsVU9XTkRnR1N1dWs4ZkV6amM4RFZ3QWg4TzRhUFRDNkxwVFZQVkNmUTh2UzZSdE9vWnJETS1TQV9wRzEwZ3RsaW9GRlg1TDd0akVBMEFveDRrTVJUTXM1cGJuNFpJUk9rVzVZbHVjUlc5WkowV1ozMHFNV3hyUEhjbk5TNk5JWkZHQnBJX1pFcHRLRGpZSlplZWNYV2hmT1gwUUxieDZXWTVPVjM3OUYxRXJwU2U3Q2hQd3V4V21DZXRjT3c?oc=5",
-      "source": "Libération",
-      "pubDate": "2026-11-25T08:00:00.000Z"
-    },
-    {
       "title": "« Nous serons remplacés par l’IA sur l’ensemble des métiers » : l’alerte d’Arthur Bataille, spécialiste de la cybersécurité",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNmpHd3lfeWc5cDNTeEhNQmlZQkQyVnJwUzFudTk5LU1jMGxYMkFjcUxiSmJCQVVoQjFoMTFtZUk2X3poM0tldzhwNFMxRmtwUjJFdU5BQUFwYVRvX2U4UktsR19GYnBvTlhqSDFKNlZhck9KRWZ4akxtWWEtaUItOC1UWVFVbGhwRnFtN3lGR3hkaTVDOTI3bEhmSnBhTEd5ZElIRkVpV0lRdWJFWkJCOXN1Y0VhVjhOVFhIRXEzTzM4bEdTbXRXQUhiZ2lnd0wxQWxkWTFwQVZGS2Z5UTBUVWtfVTBVWG1wb1FtLVlwRXNmVjhKSWxkWnhCdmlqYUZGV1liMTJkTUxlTGFL?oc=5",
       "source": "Le Figaro",
+      "pubDate": "2026-11-25T08:00:00.000Z"
+    },
+    {
+      "title": "Qu’est-ce qu’Artex, ce logiciel d’intrusion dopé à l’IA qui fait trembler le monde de la cybersécurité",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOFFGeWJXR0otZEJTZTBKRDlEZHhUQnhpWTlqNXlvMkhJdGNNYUlKR2dxaGl1d3FEX1hUZzNoekRFZjdsVU9XTkRnR1N1dWs4ZkV6amM4RFZ3QWg4TzRhUFRDNkxwVFZQVkNmUTh2UzZSdE9vWnJETS1TQV9wRzEwZ3RsaW9GRlg1TDd0akVBMEFveDRrTVJUTXM1cGJuNFpJUk9rVzVZbHVjUlc5WkowV1ozMHFNV3hyUEhjbk5TNk5JWkZHQnBJX1pFcHRLRGpZSlplZWNYV2hmT1gwUUxieDZXWTVPVjM3OUYxRXJwU2U3Q2hQd3V4V21DZXRjT3c?oc=5",
+      "source": "Libération",
       "pubDate": "2026-11-25T08:00:00.000Z"
     },
     {

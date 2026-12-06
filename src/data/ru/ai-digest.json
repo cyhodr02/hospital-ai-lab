@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-06T15:37:40.321Z",
+  "updatedAt": "2026-12-06T22:55:36.419Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Apple готовит отдельный App Store для ИИ-агентов — Siri сможет поручать им работу",
+      "link": "https://3dnews.ru/1152267/apple-gotovit-otdelniy-app-store-dlya-iiagentov-siri-smoget-poruchat-im-rabotu",
+      "source": "3DNews",
+      "pubDate": "2026-12-06T20:24:00.000Z"
+    },
     {
       "title": "Как заставить ИИ-агента помнить архитектуру на 32 000 узлов: локальный Air-Gapped GraphRAG без облачных токенов",
       "link": "https://habr.com/ru/articles/1116548/?utm_campaign=1116548&utm_source=habrahabr&utm_medium=rss",
@@ -1795,12 +1801,6 @@
       "link": "https://3dnews.ru/1151657/openai-gpt62-astra-i-gpt62-sol-okazalis-odnimi-iz-luchshih-iimodeley-dlya-razrabotki-igr",
       "source": "3DNews",
       "pubDate": "2026-11-22T16:02:00.000Z"
-    },
-    {
-      "title": "Как выбирать площадки для упоминаний бренда в ответах ИИ — я прошерстил исследование от Ahrefs",
-      "link": "https://habr.com/ru/articles/1110916/?utm_campaign=1110916&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-22T15:48:40.000Z"
     }
   ]
 }
