@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-06T22:56:34.594Z",
+  "updatedAt": "2026-12-06T23:55:00.927Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "욕창에 바르기만 하면 낫는 한의사의 비법 약",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018182",
+      "source": "의학신문",
+      "pubDate": "2026-12-07T08:25:53.000Z",
+      "popular": true,
+      "rank": 8
+    },
+    {
+      "title": "딥노이드, 의료 AI 모델 '메드제로' 개발…구글과 성능 경쟁",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423483",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T08:25:06.000Z"
+    },
     {
       "title": "[AI핫이슈] 오픈웨이트 판세 급변...엔비디아 겨냥 빅테크 AI 칩 성과",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720907",
@@ -14,7 +28,7 @@
       "source": "청년의사",
       "pubDate": "2026-12-07T06:29:37.000Z",
       "popular": true,
-      "rank": 4
+      "rank": 2
     },
     {
       "title": "길병원, 백령도 찾아 AI 만성질환 협진 플랫폼 구축",
@@ -63,6 +77,18 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550734",
       "source": "약사공론",
       "pubDate": "2026-12-07T05:49:00.000Z"
+    },
+    {
+      "title": "딥노이드, 의료AI 성능은?…\"구글보다 정답률 높다\"",
+      "link": "https://www.newsis.com/view/NISX20261207_0003897939",
+      "source": "뉴시스",
+      "pubDate": "2026-12-06T23:50:46.000Z"
+    },
+    {
+      "title": "K-바이오 엄지척…'아시아 시상식'서 잇단 수상",
+      "link": "https://www.newsis.com/view/NISX20261207_0003897954",
+      "source": "뉴시스",
+      "pubDate": "2026-12-06T23:47:30.000Z"
     },
     {
       "title": "AI시대 변화하는 약국…약사의 새로운 역할 모색",
@@ -6413,34 +6439,6 @@
       "pubDate": "2026-11-17T06:00:00.000Z",
       "popular": true,
       "rank": 4
-    },
-    {
-      "title": "잘나가던 1세대 의료 AI 기업들…자금난에 다시 발목",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415480",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-17T05:59:21.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "[기자수첩] 건보공단 특사경 ‘쇼미더쩐’이 놓친 것은 신뢰다",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=252823",
-      "source": "병원신문",
-      "pubDate": "2026-11-17T05:55:00.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "AI Healthcare and Medical Devices Gain Ground in Biotech Investment",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=80813",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-17T04:07:42.000Z"
-    },
-    {
-      "title": "'AI 준수기관 확인마크'로 직원 AI 윤리 무장한 보훈공단",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=252855",
-      "source": "병원신문",
-      "pubDate": "2026-11-17T02:38:00.000Z"
     }
   ]
 }
