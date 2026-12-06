@@ -1,7 +1,15 @@
 {
-  "updatedAt": "2026-12-06T07:29:49.922Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 메디파나뉴스 · 보건복지부",
+  "updatedAt": "2026-12-06T17:07:12.331Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "AI시대 변화하는 약국…약사의 새로운 역할 모색",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550788",
+      "source": "약사공론",
+      "pubDate": "2026-12-06T18:45:00.000Z",
+      "popular": true,
+      "rank": 5
+    },
     {
       "title": "영국 MI6 국장 \"AI 전례 없는 위험 초래…중국과 위기 핫라인 구축해야\"",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218148",
@@ -25,6 +33,14 @@
       "rank": 8
     },
     {
+      "title": "출범 '10주년' 앞둔 KMA POLICY, 정책 실행력 확보-위상 강화 '고민'",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200429",
+      "source": "의협신문",
+      "pubDate": "2026-12-06T15:02:00.000Z",
+      "popular": true,
+      "rank": 2
+    },
+    {
       "title": "[칼럼] AI 들고 진료실에 온 환자, 병원은 얼마나 준비됐나",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045243",
       "source": "청년의사",
@@ -38,7 +54,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-06T06:48:12.000Z",
       "popular": true,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "\"허가나면 뭐하나\"…'낮은수가' 울고싶은 의료AI",
@@ -6423,18 +6439,6 @@
       "link": "https://www.newsis.com/view/NISX20261117_0003870938",
       "source": "뉴시스",
       "pubDate": "2026-11-17T00:49:39.000Z"
-    },
-    {
-      "title": "\"원격판독 협력\"…딥노이드·폴스타헬스케어 '맞손'",
-      "link": "https://www.newsis.com/view/NISX20261117_0003870924",
-      "source": "뉴시스",
-      "pubDate": "2026-11-17T00:36:40.000Z"
-    },
-    {
-      "title": "\"수술 흐름까지 읽는다\"…삼성서울, 'AI 눈' 개발",
-      "link": "https://www.newsis.com/view/NISX20261117_0003870857",
-      "source": "뉴시스",
-      "pubDate": "2026-11-17T00:11:50.000Z"
     }
   ]
 }
