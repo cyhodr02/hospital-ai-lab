@@ -301,6 +301,30 @@ for (const info of pages.values()) {
   if (info.textLen < 900) add('warn', locale, url, 'post-thin', `본문 글자 수 ${info.textLen} (얇은 글)`);
 }
 
+// ── 숨은 주소(RSS·구조화 데이터) ───────────────────
+// 화면 링크 검사에는 안 걸리는 주소를 확인한다. 2026-12-07: 5개 판 RSS가 글 주소를 /in/ 으로 내고 있었고,
+// 러시아어 facts 페이지의 구조화 데이터가 없는 주소를 가리켜 서치 콘솔에 404로 잡혔다.
+for (const loc of LOCALES) {
+  const dir = loc === 'ko' ? '' : loc;
+  const file = path.join(DIST, dir, 'rss.xml');
+  if (!existsSync(file)) continue;
+  const xml = await readFile(file, 'utf8');
+  for (const m of xml.matchAll(/<link>([^<]+)<\/link>/g)) {
+    const p = decodeURI(new URL(m[1]).pathname);
+    if (!existsSync(path.join(DIST, p, 'index.html'))) add('error', loc, `/${dir ? dir + '/' : ''}rss.xml`, 'rss-broken-link', p);
+    else if (localeOf(p) !== loc) add('error', loc, `/${dir ? dir + '/' : ''}rss.xml`, 'rss-other-locale', p);
+  }
+}
+for (const info of pages.values()) {
+  for (const block of info.html.matchAll(/<script[^>]*application\/ld\+json[^>]*>([\s\S]*?)<\/script>/gi)) {
+    for (const m of block[1].matchAll(/https:\/\/hospital-ai-lab\.com(\/[^"#?{}\s\\]*\/)(?=["#?])/g)) {
+      let p = m[1];
+      try { p = decodeURI(p); } catch {}
+      if (!existsSync(path.join(DIST, p, 'index.html'))) add('error', info.locale, info.url, 'ld-broken-url', p);
+    }
+  }
+}
+
 // ── 언어판 간 획일성 ────────────────────────────────
 const logical = (u, loc) => (loc === 'ko' ? u : u.replace(new RegExp(`^/${loc}`), '')) || '/';
 const inventory = {};

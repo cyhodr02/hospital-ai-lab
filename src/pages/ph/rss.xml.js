@@ -37,7 +37,7 @@ export async function GET(context) {
         description: post.data.description,
         pubDate: post.data.pubDate,
         categories: [post.data.category],
-        link: `${BASE}/in/blog/${post.id}/`,
+        link: `${BASE}/ph/blog/${post.id}/`,
         content,
       };
     })
@@ -46,16 +46,16 @@ export async function GET(context) {
   return rss({
     title: SITE_EN,
     description: DESC_RU,
-    stylesheet: `${BASE}/in/rss-styles.xsl`,
-    site: new URL(`${BASE}/in/`, context.site).href,
+    stylesheet: `${BASE}/ph/rss-styles.xsl`,
+    site: new URL(`${BASE}/ph/`, context.site).href,
     items,
     // lastBuildDate는 최신 글 발행일을 쓴다 — 빌드 시각을 쓰면 내용이
     // 안 바뀌어도 매 배포마다 갱신된 것처럼 보인다(뉴스 자동 수집으로
     // 하루에도 여러 번 배포되는 사이트라 실제로 문제가 된다).
     xmlns: { atom: 'http://www.w3.org/2005/Atom' },
     customData: [
-      '<language>en</language>',
-      `<atom:link href="${new URL(`${BASE}/in/rss.xml`, context.site).href}" rel="self" type="application/rss+xml"/>`,
+      '<language>fil</language>',
+      `<atom:link href="${new URL(`${BASE}/ph/rss.xml`, context.site).href}" rel="self" type="application/rss+xml"/>`,
       posts.length ? `<lastBuildDate>${posts[0].data.pubDate.toUTCString()}</lastBuildDate>` : '',
     ].join(''),
   });
