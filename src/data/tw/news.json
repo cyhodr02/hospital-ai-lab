@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-07T02:05:43.154Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 遠見雜誌 · 經濟日報 · iThome · 自由時報 · Heho健康 · 醫療新聞網 · 新頭殼",
+  "updatedAt": "2026-12-07T04:57:27.988Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 科技橘報 · 醫療新聞網 · 新頭殼",
   "items": [
+    {
+      "title": "染髮呼應中國AI短劇？蔣萬安：不需要事事都泛政治化",
+      "link": "https://newtalk.tw/news/view/2026-12-07/1075735",
+      "source": "新頭殼",
+      "pubDate": "2026-12-07T04:26:56.000Z"
+    },
+    {
+      "title": "【AI 代理人接手補班與招募】Fountain 推出 Orchestra，會一直打電話直到有人接下班次",
+      "link": "https://techorange.com/2026/12/07/fountain-launches-orchestra/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "source": "科技橘報",
+      "pubDate": "2026-12-07T02:44:37.000Z"
+    },
+    {
+      "title": "高屏澎工農漁會健保數位服務助攻 會員輕鬆辦",
+      "link": "https://www.mohw.gov.tw/cp-16-88698-1.html",
+      "source": "衛生福利部",
+      "pubDate": "2026-12-07T02:03:00.000Z"
+    },
+    {
+      "title": "諾貝爾醫學獎得主談 AI：能為科學開啟新起點、解鎖重大發現",
+      "link": "https://technews.tw/2026/12/07/nobel-laureate-ai-scientific-discoveries/",
+      "source": "科技新報",
+      "pubDate": "2026-12-07T01:50:42.000Z"
+    },
     {
       "title": "明道中學3學生研發AI感測技術 賽事奪首獎",
       "link": "https://www.mdnkids.com/content.asp?Link_String_=24C700000PVWEOP&utm_source=RSS&utm_campaign=RSS",
@@ -13,12 +37,6 @@
       "link": "https://technews.tw/2026/12/07/biology-is-outsmarting-investors-betting-billions-on-ai-drugs/",
       "source": "科技新報",
       "pubDate": "2026-12-06T23:20:47.000Z"
-    },
-    {
-      "title": "諾貝爾醫學獎得主談AI：能為科學開啟新起點、解鎖重大發現",
-      "link": "https://news.ltn.com.tw/news/life/breakingnews/5665030",
-      "source": "自由時報",
-      "pubDate": "2026-12-06T20:00:03.000Z"
     },
     {
       "title": "台灣醫材出海！華碩、佳世達以品牌攻東南亞 仁寶拿下美日代工單",
@@ -1039,12 +1057,6 @@
       "link": "https://www.cna.com.tw/news/ahel/202611090125.aspx",
       "source": "中央社",
       "pubDate": "2026-11-09T04:00:00.000Z"
-    },
-    {
-      "title": "AI 聽力照護進軍中東市場！瑞音生技 SaMD 軟體破解三大驗配痛點",
-      "link": "https://finance.technews.tw/2026/11/07/samd/",
-      "source": "科技新報",
-      "pubDate": "2026-11-07T03:09:56.000Z"
     }
   ]
 }
