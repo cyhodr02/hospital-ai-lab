@@ -1,18 +1,48 @@
 {
-  "updatedAt": "2026-11-30T13:59:17.863Z",
+  "updatedAt": "2026-12-07T13:50:20.717Z",
   "country": "Russia",
   "window": {
-    "from": "2025-11-30",
-    "to": "2026-11-30"
+    "from": "2025-12-07",
+    "to": "2026-12-07"
   },
   "totals": {
-    "surgery": 398,
-    "drug": 95,
-    "disease": 856,
-    "trials": 9
+    "surgery": 382,
+    "drug": 87,
+    "disease": 829,
+    "trials": 8
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43143136",
+        "title": "Neuroimmune modulation as a unifying platform for analgesic discovery and functional recovery after spinal cord injury: Insights from neural stem cell transplantation",
+        "source": "Exp Neurol",
+        "date": "2026-12-05",
+        "authors": "Gholami AA, Berezhanskiy PV, Mansurova N et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43143136/",
+        "doi": "10.1016/j.expneurol.2026.116151"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43137789",
+        "title": "Ideal outcome following minimally invasive pancreatoduodenectomy across 17 European countries",
+        "source": "Surg Endosc",
+        "date": "2026-12-04",
+        "authors": "Rubio-García JJ, van Houweninge CEB, Ausania F et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43137789/",
+        "doi": "10.1007/s00464-026-13542-6"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42969321",
+        "title": "Robot-Assisted Radical Prostatectomy Using the Hugo RAS System: The First 15 Cases by a First-Year Novice Surgeon Without Prior Console Experiences",
+        "source": "Int J Med Robot",
+        "date": "2026-12-01",
+        "authors": "Yang CH, Barbulescu DV, Marian L et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42969321/",
+        "doi": "10.1002/rcs.70249"
+      },
       {
         "kind": "paper",
         "id": "PMID 43106407",
@@ -46,7 +76,7 @@
       {
         "kind": "paper",
         "id": "PMID 43057549",
-        "title": "Photobiomodulation for Oral Mucositis Prevention in Hematopoietic Stem Cell Transplantation: Evidence and Unresolved Supportive-Care Outcomes",
+        "title": "Photobiomodulation for oral mucositis prevention in hematopoietic stem cell transplantation: Limited clinical evidence and unresolved supportive-care outcomes",
         "source": "Photodiagnosis Photodyn Ther",
         "date": "2026-11-19",
         "authors": "Eftekharian S, Rastkar S",
@@ -66,7 +96,7 @@
       {
         "kind": "paper",
         "id": "PMID 43039234",
-        "title": "A multicenter study of allogeneic HSCT in Nijmegen breakage syndrome with conditioning regimen based on reduced doses of treosulfan",
+        "title": "A Multicenter Study of Allogeneic Hematopoietic Stem Cell Transplantation in Nijmegen Breakage Syndrome with Conditioning Regimen Based on Reduced Doses of Treosulfan",
         "source": "Transplant Cell Ther",
         "date": "2026-11-16",
         "authors": "Laberko A, Skorobogatova E, Slesarchuk O et al.",
@@ -102,36 +132,6 @@
         "authors": "Zhu Y, Unkovskiy A, Chen J et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42994553/",
         "doi": "10.1016/j.jdent.2026.107155"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42988998",
-        "title": "Robotic arthroplasty and the gap between technical precision and clinical benefit",
-        "source": "J Robot Surg",
-        "date": "2026-11-06",
-        "authors": "Xu Z, Fan W, Kong K et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42988998/",
-        "doi": "10.1007/s11701-026-04149-z"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43091391",
-        "title": "Small Intestine Transplantation: A Comprehensive Analysis of the Morphological and Physiological Alterations in Graft Motility Following Transplantation",
-        "source": "Med Sci (Basel)",
-        "date": "2026-11-05",
-        "authors": "Zharikov Y, Osadchiy A, Tsuleiskiri B et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43091391/",
-        "doi": "10.3390/medsci14070752"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42899632",
-        "title": "Biocompatible fluorescein-based temperature sensor for applications in endoscopic surgery",
-        "source": "Methods Appl Fluoresc",
-        "date": "2026-11-03",
-        "authors": "Hasan A, Budylin GS, Davydov DA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42899632/",
-        "doi": "10.1088/2050-6120/aeb69e"
       }
     ],
     "drug": [
@@ -184,6 +184,16 @@
         "authors": "Wyrwicz L, Dechaphunkul A, Lee JS et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42440370/",
         "doi": "10.1158/1078-0432.CCR-26-0851"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42782448",
+        "title": "Efficacy and Safety of EG12014 (Biosimilar Trastuzumab) Compared to Reference Trastuzumab in HER2-Positive Early Breast Cancer: A Phase III Randomized Study",
+        "source": "Adv Ther",
+        "date": "2026-09-24",
+        "authors": "Huang CS, Dzagnidze G, Grohmann-Izay B et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42782448/",
+        "doi": "10.1007/s12325-026-03781-3"
       },
       {
         "kind": "paper",
@@ -244,19 +254,39 @@
         "authors": "Chelidze I D, Bryanskikh E P, Kindarov I Z et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42742547/",
         "doi": ""
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42742546",
-        "title": "[Complex therapy of chronic bacterial prostatitis using the immunomodulatory drug sodium aminodihydrophthalazinedione]",
-        "source": "Urologiia",
-        "date": "2026-09-01",
-        "authors": "Shibaev A N, Smernitsky A M, Vitkina D A",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42742546/",
-        "doi": ""
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43132220",
+        "title": "Development and Internal Validation of a Machine-Learning Model for Technical Success in Chronic Total Occlusion Percutaneous Coronary Intervention",
+        "source": "Hellenic J Cardiol",
+        "date": "2026-12-03",
+        "authors": "Tsourous M, Vichos T, Carvalho PEP et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43132220/",
+        "doi": "10.1016/j.hjc.2026.11.005"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43131184",
+        "title": "Real-world evaluation of radiologic AI: 5-year outcomes",
+        "source": "PLOS Digit Health",
+        "date": "2026-12-01",
+        "authors": "Vasilev YA, Vladzymyrskyy AV, Tyrov IA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43131184/",
+        "doi": "10.1371/journal.pdig.0001810"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43118987",
+        "title": "Global, regional, and national dengue burden, 1990-2023: a systematic analysis from the Global Burden of Disease Study 2023",
+        "source": "Lancet Infect Dis",
+        "date": "2026-12-01",
+        "authors": "GBD 2023 Dengue Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118987/",
+        "doi": "10.1016/S1473-3099(26)00528-1"
+      },
       {
         "kind": "paper",
         "id": "PMID 43102519",
@@ -266,6 +296,16 @@
         "authors": "Giulioni C, Gauhar V, Yuen SKK et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43102519/",
         "doi": "10.1007/s00345-026-06933-w"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43135551",
+        "title": "The role of the clinical pharmacist in contrast media safety assessment",
+        "source": "Explor Res Clin Soc Pharm",
+        "date": "2026-11-26",
+        "authors": "Kovačević T, Stijaković J, Barišić V et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43135551/",
+        "doi": "10.1016/j.rcsop.2026.100880"
       },
       {
         "kind": "paper",
@@ -299,56 +339,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43052464",
-        "title": "Antimicrobial non-susceptibility of presumptive commensal Escherichia coli in animals from farms and equestrian centres in Saint Petersburg and the Leningrad Region, Russia: prevalence and farm-level variation",
-        "source": "Vet Res Commun",
-        "date": "2026-11-19",
-        "authors": "Bankov A, Ignatenko O, Azzam G et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43052464/",
-        "doi": "10.1007/s11259-026-11642-1"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43088935",
-        "title": "Association Between \"Macular Ischemic Retinal Lesions and Severity of Diabetic Retinopathy\"",
-        "source": "Diagnostics (Basel)",
-        "date": "2026-11-18",
-        "authors": "Maltsev DS, Kulikov AN, Burnasheva MA",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43088935/",
-        "doi": "10.3390/diagnostics16223854"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43037911",
-        "title": "Adhesion Correction Following Non-Toxic Treatment of Spontaneous Tumors in Mice",
-        "source": "Bull Exp Biol Med",
-        "date": "2026-11-16",
-        "authors": "Bocharov EV, Karpova RV, Kucheryanu VG et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43037911/",
-        "doi": "10.1007/s10517-026-06777-9"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42518217",
-        "title": "Epidemiology and Clinical Impact of Clonal Hematopoiesis in People With HIV",
-        "source": "J Infect Dis",
-        "date": "2026-11-16",
-        "authors": "Timonina V, Popadin K, Ait Oumelloul M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42518217/",
-        "doi": "10.1093/infdis/jiag393"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43034263",
-        "title": "Navigating complexity: applying machine learning to improve SWL outcome prediction",
-        "source": "World J Urol",
-        "date": "2026-11-15",
-        "authors": "Perpepaj L, Gauhar V, Ragoori D et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43034263/",
-        "doi": "10.1007/s00345-026-06928-7"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42950173",
         "title": "KEYNOTE-867: A Phase III, Randomized, Double-Blind Study of Stereotactic Body Radiotherapy With Pembrolizumab for Unresected Stage I or II Non-Small Cell Lung Cancer",
         "source": "J Clin Oncol",
@@ -376,6 +366,16 @@
         "authors": "Akyel A, Carvalho PEP, Vichos T et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42901429/",
         "doi": "10.1016/j.ijcard.2026.134997"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42894801",
+        "title": "Automated segmentation and clinical characterization of layered plaque in intracoronary optical coherence tomography",
+        "source": "Int J Cardiol Heart Vasc",
+        "date": "2026-10-09",
+        "authors": "van der Waerden RGA, van der Zande JL, Saitta S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42894801/",
+        "doi": "10.1016/j.ijcha.2026.102025"
       }
     ],
     "trials": [
@@ -403,6 +403,17 @@
       },
       {
         "kind": "trial",
+        "id": "NCT07625384",
+        "title": "Study of the Efficacy and Safety of Goflikicept and Olokizumab as the Second-line Therapy in Patients With Still's Disease",
+        "source": "R-Pharm International, LLC",
+        "date": "2026-05-27",
+        "phase": "Phase 3",
+        "conditions": "Still Disease",
+        "intervention": "Placebo, Goflikicept",
+        "url": "https://clinicaltrials.gov/study/NCT07625384"
+      },
+      {
+        "kind": "trial",
         "id": "NCT07641231",
         "title": "Reperfusion Approach in Predicted In-hospital Delay for Primary PCI in STEMI",
         "source": "National Medical Research Center for Cardiology, Ministry of Health of Russian Federation",
@@ -411,17 +422,6 @@
         "conditions": "STEMI - ST Elevation Myocardial Infarction",
         "intervention": "Single, weight-adjusted i.v. bolus of tenecteplase, catheterisation",
         "url": "https://clinicaltrials.gov/study/NCT07641231"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07625384",
-        "title": "Study of the Efficacy and Safety of Goflikicept and Olokizumab as the Second-line Therapy in Patients With Still's Disease",
-        "source": "R-Pharm International, LLC",
-        "date": "2026-05-18",
-        "phase": "Phase 3",
-        "conditions": "Still Disease",
-        "intervention": "Placebo, Goflikicept",
-        "url": "https://clinicaltrials.gov/study/NCT07625384"
       },
       {
         "kind": "trial",
@@ -466,17 +466,6 @@
         "conditions": "Chronic Cholecystitis, Biliary Dyskinesia",
         "intervention": "4-MUST, Placebo",
         "url": "https://clinicaltrials.gov/study/NCT07595003"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07281001",
-        "title": "A Study to Assess the Efficiency of Trastuzumab Deruxtecan in Russian Breast Cancer Patients",
-        "source": "Blokhin's Russian Cancer Research Center",
-        "date": "2025-12-01",
-        "phase": "N/A",
-        "conditions": "HER2-positive Breast Cancer, Trastuzumab Deruxtecan",
-        "intervention": "T-DXd 5.4 mg/kg, IVD, 1 cycle every 21 days.",
-        "url": "https://clinicaltrials.gov/study/NCT07281001"
       }
     ]
   }

@@ -1,18 +1,28 @@
 {
-  "updatedAt": "2026-11-30T13:59:17.863Z",
+  "updatedAt": "2026-12-07T13:50:20.717Z",
   "country": "Philippines",
   "window": {
-    "from": "2025-11-30",
-    "to": "2026-11-30"
+    "from": "2025-12-07",
+    "to": "2026-12-07"
   },
   "totals": {
-    "surgery": 76,
+    "surgery": 73,
     "drug": 17,
-    "disease": 383,
-    "trials": 17
+    "disease": 372,
+    "trials": 14
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43145004",
+        "title": "A Systematic Review of Hepatitis E Virus Infections in Solid Organ Transplant Recipients",
+        "source": "Clin Transplant",
+        "date": "2026-12-01",
+        "authors": "Abad CLR, Razonable RR",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43145004/",
+        "doi": "10.1111/ctr.70786"
+      },
       {
         "kind": "paper",
         "id": "PMID 43064872",
@@ -122,16 +132,6 @@
         "authors": "Kuji S, Muhammad S, Kumari S et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42750301/",
         "doi": "10.3802/jgo.2027.38.e24"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43086774",
-        "title": "Presacral sinus after minimally invasive rectal resection: delayed complications following stoma closure in a case series",
-        "source": "BMC Surg",
-        "date": "2026-09-04",
-        "authors": "Ng GH, Park JH, Kalaw NR et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43086774/",
-        "doi": "10.1186/s12893-026-04169-4"
       }
     ],
     "drug": [
@@ -259,6 +259,56 @@
     "disease": [
       {
         "kind": "paper",
+        "id": "PMID 43137837",
+        "title": "Japanese quail farming in the tropics: a 2019 baseline survey of production systems, management practices, and economic performance in CALABARZON, Philippines",
+        "source": "Trop Anim Health Prod",
+        "date": "2026-12-04",
+        "authors": "Valdez MFS",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43137837/",
+        "doi": "10.1007/s11250-026-05499-4"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43137564",
+        "title": "Medical interventions for fungal keratitis",
+        "source": "Cochrane Database Syst Rev",
+        "date": "2026-12-04",
+        "authors": "Burn H, Hoffman J, Kanwar T et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43137564/",
+        "doi": "10.1002/14651858.CD016304.pub2"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43133710",
+        "title": "Burden of Respiratory Syncytial Virus Among Filipino Children Aged < 24 Months in Comparison With Influenza and SARS-CoV-2: May 2022-April 2024",
+        "source": "Influenza Other Respir Viruses",
+        "date": "2026-12-01",
+        "authors": "Calaor-Morin J, Arguelles VL, Bocaling CA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43133710/",
+        "doi": "10.1111/irv.70373"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43118987",
+        "title": "Global, regional, and national dengue burden, 1990-2023: a systematic analysis from the Global Burden of Disease Study 2023",
+        "source": "Lancet Infect Dis",
+        "date": "2026-12-01",
+        "authors": "GBD 2023 Dengue Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118987/",
+        "doi": "10.1016/S1473-3099(26)00528-1"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43115258",
+        "title": "The relationship between interleukin-10 and spontaneous preterm birth with intact membranes: A systematic review",
+        "source": "Pregnancy (Hoboken)",
+        "date": "2026-11-29",
+        "authors": "Harrington B, Selim J, Perias GAS et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43115258/",
+        "doi": "10.1002/pmf2.70501"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42410685",
         "title": "Harnessing Wild Peanut Genetic Resources for Field Resistance to Tomato Spotted Wilt and Late Leaf Spot Diseases",
         "source": "Plant Dis",
@@ -269,56 +319,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43023415",
-        "title": "Estimated Usual Nutrient Intakes and Nutrient Inadequacy Among Schoolchildren in Rural Communities in the Philippines",
-        "source": "Food Nutr Bull",
-        "date": "2026-11-13",
-        "authors": "Chung YH, Calayo-Garvilles G, Reario MFD et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43023415/",
-        "doi": "10.1177/03795721261496727"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43012372",
-        "title": "Regimens of vitamin D supplementation for women during pregnancy",
-        "source": "Cochrane Database Syst Rev",
-        "date": "2026-11-11",
-        "authors": "Trak-Fellermeier MA, Palma Molina XE, Huey SL et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43012372/",
-        "doi": "10.1002/14651858.CD013446.pub2"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43009689",
-        "title": "Real-World Treatment Patterns and Unmet Needs of Patients with Locally Advanced Cervical Cancer in Mainland China",
-        "source": "Oncol Ther",
-        "date": "2026-11-10",
-        "authors": "Peng P, Goh JC, Domingo EJ et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43009689/",
-        "doi": "10.1007/s40487-026-00472-5"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43034053",
-        "title": "Serum MMP-10 levels predict incident inflammatory bowel disease: an observational analysis from the PURE study",
-        "source": "J Crohns Colitis",
-        "date": "2026-11-07",
-        "authors": "Wong ECL, Reinisch W, Moayyedi P et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43034053/",
-        "doi": "10.1093/ecco-jcc/jjag188"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42334936",
-        "title": "Germinate-to-Exterminate: Precrop Stimulation of Verticillium dahliae Microsclerotia Germination by Root Exudates as a Novel Strategy for Sustainable Control of Verticillium Wilt",
-        "source": "Plant Dis",
-        "date": "2026-11-07",
-        "authors": "Anand U, Ur Rehman F, Amponsah J et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42334936/",
-        "doi": "10.1094/PDIS-01-26-0218-FE"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42985640",
         "title": "Symptomatic Vertebral Artery Loop Formations: A Scoping Review of Epidemiology, Pathogenesis, and Treatment",
         "source": "Neurosurg Pract",
@@ -326,36 +326,6 @@
         "authors": "Tiangco DAL, Sih IMY",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42985640/",
         "doi": "10.1227/neuprac.0000000000000322"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42841728",
-        "title": "Chronic inflammation and multiple dimensions of aging among women in the Philippines",
-        "source": "J Gerontol A Biol Sci Med Sci",
-        "date": "2026-11-05",
-        "authors": "McDade TW, Carrera S, Ryan CP et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42841728/",
-        "doi": "10.1093/gerona/glag246"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42980088",
-        "title": "Childhood and Adolescent Cancer Burden in 2024 and Projections to 2050",
-        "source": "Pediatr Blood Cancer",
-        "date": "2026-11-04",
-        "authors": "Tawfiles D, Jain U, Lam CG et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42980088/",
-        "doi": "10.1002/1545-5017.70744"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43038298",
-        "title": "Full-length β-tubulin sequencing of Trichuris trichiura in South Korea reveals novel variants with a conserved benzimidazole-binding pocket",
-        "source": "PLoS Negl Trop Dis",
-        "date": "2026-11-01",
-        "authors": "Delaluna JO, Lee T, Nam C et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43038298/",
-        "doi": "10.1371/journal.pntd.0014839"
       },
       {
         "kind": "paper",
@@ -376,6 +346,36 @@
         "authors": "Malaluan RPP, Dy RLV",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42836822/",
         "doi": "10.1128/jb.00339-26"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42754841",
+        "title": "Artificial Intelligence in Extended Reality and Digital Rehabilitation Technologies for Fall Prevention in Older Adults: A Rapid Review of the Evidence",
+        "source": "NeuroRehabilitation",
+        "date": "2026-09-17",
+        "authors": "Haris M, Martins BA, Cai B et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42754841/",
+        "doi": "10.1177/10538135261488430"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42703794",
+        "title": "Transition of children with chronic gastrointestinal and liver disease to adult care: A multicentre Asian survey of paediatric gastroenterologists",
+        "source": "J Pediatr Gastroenterol Nutr",
+        "date": "2026-09-07",
+        "authors": "Ee SC, Vimalesvaran S, Lee WS et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42703794/",
+        "doi": "10.1002/jpn3.70561"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42538856",
+        "title": "A mechanistic model integrating multi-source data for operational prediction of rice sheath blight at regional scale",
+        "source": "Pest Manag Sci",
+        "date": "2026-08-01",
+        "authors": "Tian Y, Jin Z, Darvishzadeh R et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42538856/",
+        "doi": "10.1002/ps.71147"
       }
     ],
     "trials": [
@@ -389,17 +389,6 @@
         "conditions": "Trichuris Trichiura; Infection, Hookworm Infection, Ascaris Lumbricoides Infection",
         "intervention": "emodepside (BAY 44-4400), Mebendazole 100 MG",
         "url": "https://clinicaltrials.gov/study/NCT06800248"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07595042",
-        "title": "A Trial of Stratified Patient-Centered Treatment Regimens for Active TB (SPECTRA-TB)",
-        "source": "National Institute of Allergy and Infectious Diseases (NIAID)",
-        "date": "2026-10-30",
-        "phase": "Phase 2",
-        "conditions": "Tuberculosis",
-        "intervention": "Isoniazid, Rifampin",
-        "url": "https://clinicaltrials.gov/study/NCT07595042"
       },
       {
         "kind": "trial",
@@ -447,17 +436,6 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07775404",
-        "title": "A Study to Investigate the Efficacy and Safety of Elecoglipron in Asian Participants With Obesity or Overweight With or Without Type 2 Diabetes Mellitus",
-        "source": "AstraZeneca",
-        "date": "2026-08-21",
-        "phase": "Phase 3",
-        "conditions": "Obesity, Overweight",
-        "intervention": "Elecoglipron, Placebo",
-        "url": "https://clinicaltrials.gov/study/NCT07775404"
-      },
-      {
-        "kind": "trial",
         "id": "NCT07753993",
         "title": "A Study to Investigate Outcomes With Elecoglipron Compared With Placebo in Adult Participants With Chronic Kidney Disease.",
         "source": "AstraZeneca",
@@ -466,6 +444,17 @@
         "conditions": "Chronic Kidney Disease",
         "intervention": "Elecoglipron, Placebo",
         "url": "https://clinicaltrials.gov/study/NCT07753993"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07775404",
+        "title": "A Study to Investigate the Efficacy and Safety of Elecoglipron in Asian Participants With Obesity or Overweight With or Without Type 2 Diabetes Mellitus",
+        "source": "AstraZeneca",
+        "date": "2026-08-21",
+        "phase": "Phase 3",
+        "conditions": "Obesity, Overweight",
+        "intervention": "Elecoglipron, Placebo",
+        "url": "https://clinicaltrials.gov/study/NCT07775404"
       },
       {
         "kind": "trial",
@@ -510,6 +499,17 @@
         "conditions": "Systemic Lupus Erythematosus",
         "intervention": "E6742, Placebo",
         "url": "https://clinicaltrials.gov/study/NCT07515014"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07220083",
+        "title": "A Study to Find Out if BI 764198 Helps Adults and Adolescents With a Kidney Condition Called Focal Segmental Glomerulosclerosis (FSGS)",
+        "source": "Boehringer Ingelheim",
+        "date": "2026-02-16",
+        "phase": "Phase 3",
+        "conditions": "Focal Segmental Glomerulosclerosis",
+        "intervention": "BI 764198, Placebo",
+        "url": "https://clinicaltrials.gov/study/NCT07220083"
       }
     ]
   }

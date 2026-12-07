@@ -1,18 +1,48 @@
 {
-  "updatedAt": "2026-11-30T13:59:17.863Z",
+  "updatedAt": "2026-12-07T13:50:20.717Z",
   "country": "United Arab Emirates",
   "window": {
-    "from": "2025-11-30",
-    "to": "2026-11-30"
+    "from": "2025-12-07",
+    "to": "2026-12-07"
   },
   "totals": {
-    "surgery": 189,
-    "drug": 17,
-    "disease": 686,
+    "surgery": 176,
+    "drug": 18,
+    "disease": 669,
     "trials": 17
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43142812",
+        "title": "Instruments used in intracranial neurosurgery - Narrative review",
+        "source": "J Clin Neurosci",
+        "date": "2026-12-05",
+        "authors": "Bradley A, Sheen Kweh BT, Silva R et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43142812/",
+        "doi": "10.1016/j.jocn.2026.112409"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43130967",
+        "title": "Robotic vs. Conventional Laparoscopic Revisional Bariatric Surgery: An MBSAQIP Analysis",
+        "source": "Obes Surg",
+        "date": "2026-12-03",
+        "authors": "La Riva A, Wills MV, Aulestia J et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43130967/",
+        "doi": "10.1007/s11695-026-09075-5"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43123287",
+        "title": "From Learning Curve to Curriculum: A Narrative Review of Approach-Stratified Evidence and Staged Training in Endoscopic Spine Surgery",
+        "source": "Global Spine J",
+        "date": "2026-12-02",
+        "authors": "Kim JS, Rugeles O JG, Kim HS et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43123287/",
+        "doi": "10.1177/21925682261513736"
+      },
       {
         "kind": "paper",
         "id": "PMID 43079134",
@@ -102,39 +132,29 @@
         "authors": "Goh ZY, Ahmad R, Chadalavada B et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42972640/",
         "doi": "10.1097/CRD.0000000000001507"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42903887",
-        "title": "Ultrasound-guided percutaneous rotator interval approach for simulated adhesiolysis: A proof-of-concept feasibility and anatomical safety study",
-        "source": "J Anesth Transl Med",
-        "date": "2026-10-12",
-        "authors": "Rodríguez-Maruri G, Álvarez-Hornia E, Ciftci HB et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42903887/",
-        "doi": "10.1016/j.jatmed.2026.09.002"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42838072",
-        "title": "Future-proofing thalassaemia care: harnessing scalable therapies, artificial intelligence, and global collaboration",
-        "source": "Lancet Haematol",
-        "date": "2026-10-06",
-        "authors": "Al-Samkari H, Aboobacker F, Andemariam B et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42838072/",
-        "doi": "10.1016/S2352-3026(26)00197-3"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42838069",
-        "title": "The expanding therapeutic landscape of β-thalassaemia",
-        "source": "Lancet Haematol",
-        "date": "2026-10-06",
-        "authors": "Musallam KM, Sheth S, Locatelli F et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42838069/",
-        "doi": "10.1016/S2352-3026(26)00173-0"
       }
     ],
     "drug": [
+      {
+        "kind": "paper",
+        "id": "PMID 42945979",
+        "title": "Pazopanib alternating with bevacizumab in patients with metastatic clear-cell renal cell carcinoma naive to treatment: a multicentre, single-arm, phase 1/2 trial",
+        "source": "Lancet Oncol",
+        "date": "2026-10-27",
+        "authors": "George S, Vaishampayan U, Hutson A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42945979/",
+        "doi": "10.1016/S1470-2045(26)00394-3"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42820970",
+        "title": "Efficacy of the digital therapeutic glucura combined with CGM in the treatment of type 2 diabetes: a randomised controlled trial over 6 months",
+        "source": "Diabetologia",
+        "date": "2026-10-01",
+        "authors": "Freckmann G, König IR, Grube H et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42820970/",
+        "doi": "10.1007/s00125-026-06880-6"
+      },
       {
         "kind": "paper",
         "id": "PMID 42815410",
@@ -234,88 +254,48 @@
         "authors": "ElSholkamy M, Makawi DM, ElKhateeb SM et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41987188/",
         "doi": "10.1186/s12903-026-08201-0"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 41945624",
-        "title": "Effectiveness of the mobile learning HiSense Taxi App for improving taxi drivers' services for individuals with disabilities: a randomized controlled trial",
-        "source": "Disabil Rehabil Assist Technol",
-        "date": "2026-04-07",
-        "authors": "Buist-Brink PNP, Vacaru VSS, Sterkenburg PSP",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41945624/",
-        "doi": "10.1080/17483107.2026.2653074"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 41587946",
-        "title": "Mechanistic insights into fecal microbiota transplantation for the treatment of ulcerative colitis: analysis of the STOP-Colitis trial",
-        "source": "J Crohns Colitis",
-        "date": "2026-03-10",
-        "authors": "Quraishi MN, Moakes CA, Yalchin M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41587946/",
-        "doi": "10.1093/ecco-jcc/jjag006"
       }
     ],
     "disease": [
       {
         "kind": "paper",
-        "id": "PMID 42440116",
-        "title": "Newer and novel antidiabetic drug classes across the cardiovascular-kidney-metabolic continuum",
-        "source": "Endocr Rev",
-        "date": "2026-11-25",
-        "authors": "Stefanakis K, Karakasis P, Vasdeki D et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42440116/",
-        "doi": "10.1210/endrev/bnag022"
+        "id": "PMID 43126432",
+        "title": "Prevalence of enlarged perivascular spaces in cerebral small vessel disease: a systematic review and meta-analysis across geographic regions",
+        "source": "Exp Neurol",
+        "date": "2026-12-02",
+        "authors": "Hein ZM, Shantakumari N, Mohamad Ghazali M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126432/",
+        "doi": "10.1016/j.expneurol.2026.116119"
       },
       {
         "kind": "paper",
-        "id": "PMID 43057642",
-        "title": "International Expert Consensus Statement on Contemporary Prevention and Management of Postoperative Delirium in Cardiac Surgery",
-        "source": "Ann Thorac Surg",
-        "date": "2026-11-19",
-        "authors": "Abdulaziz S, Zaaqoq AM, Cho SM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43057642/",
-        "doi": "10.1016/j.athoracsur.2026.10.056"
+        "id": "PMID 43123318",
+        "title": "Postbiotics and microbiota-derived metabolites as future anti-inflammatory drugs: from plant molecules to microbial effectors",
+        "source": "Arch Microbiol",
+        "date": "2026-12-02",
+        "authors": "Chaitanya MVNL, Dhiman K, Patel M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43123318/",
+        "doi": "10.1007/s00203-026-05358-8"
       },
       {
         "kind": "paper",
-        "id": "PMID 43056058",
-        "title": "Maternal KIR-Fetal HLA-C Interactions in IVF and Pregnancy: Evidence, Clinical Implications, and Ethics; A Narrative Review",
-        "source": "Reprod Sci",
-        "date": "2026-11-19",
-        "authors": "Margiana R, El-Sehrawy AAMA, Basunduwah TS et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43056058/",
-        "doi": "10.1007/s43032-026-02254-w"
+        "id": "PMID 43118987",
+        "title": "Global, regional, and national dengue burden, 1990-2023: a systematic analysis from the Global Burden of Disease Study 2023",
+        "source": "Lancet Infect Dis",
+        "date": "2026-12-01",
+        "authors": "GBD 2023 Dengue Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118987/",
+        "doi": "10.1016/S1473-3099(26)00528-1"
       },
       {
         "kind": "paper",
-        "id": "PMID 43048576",
-        "title": "Development of novel benzo[d][1,2,3]triazole-acetohydrazone derivatives as potential therapeutic agents: synthesis, SAR study, inhibition of carbohydrate metabolism enzymes, and aldose reductase supported by molecular modelling simulation",
-        "source": "RSC Adv",
-        "date": "2026-11-17",
-        "authors": "El-Naggar M, Belasy ME, Basseem M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43048576/",
-        "doi": "10.1039/d6ra06631c"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43109005",
-        "title": "Assessing the influence of biological sex and pregnancy on disability of multiple sclerosis patients",
-        "source": "Mult Scler J Exp Transl Clin",
-        "date": "2026-11-17",
-        "authors": "Jahan F, Ullah I, Jokubaitis V et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43109005/",
-        "doi": "10.1177/20552173261505622"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43044899",
-        "title": "The World Federation of ADHD International Consensus Statement: 2026 update",
-        "source": "Neurosci Biobehav Rev",
-        "date": "2026-11-17",
-        "authors": "Faraone SV, Pritchard AE, Bellgrove MA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43044899/",
-        "doi": "10.1016/j.neubiorev.2026.107083"
+        "id": "PMID 42971260",
+        "title": "Dupilumab in Pediatric Eosinophilic Esophagitis",
+        "source": "Pediatrics",
+        "date": "2026-12-01",
+        "authors": "Russo G, Alsarhan A, Slae M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42971260/",
+        "doi": "10.1542/peds.2026-076556"
       },
       {
         "kind": "paper",
@@ -329,13 +309,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43005928",
-        "title": "The synthetic biology frontier: engineered oncolytic viruses and viral vectors for next-generation cancer therapy and gene delivery",
-        "source": "RSC Adv",
-        "date": "2026-11-09",
-        "authors": "Alsharedeh RH, Aljabali AAA, Obeid MA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43005928/",
-        "doi": "10.1039/d6ra09938f"
+        "id": "PMID 42993445",
+        "title": "Guillain-Barré Syndrome Following Bariatric Surgery: A Systematic Literature Review",
+        "source": "Obes Surg",
+        "date": "2026-11-06",
+        "authors": "Aljaberi A, Nair SC, Kamrul-Hasan ABM et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42993445/",
+        "doi": "10.1007/s11695-026-08996-5"
       },
       {
         "kind": "paper",
@@ -346,6 +326,16 @@
         "authors": "Rocha JV, Tassorelli C, Chowdhury D et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42961629/",
         "doi": "10.1007/s40120-026-01076-x"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42962323",
+        "title": "Spatiotemporal evolution of SARS-CoV-2 Omicron variant and its lineages in India: Insights from geographic zone-based phylogenomics",
+        "source": "Virology",
+        "date": "2026-10-16",
+        "authors": "Nair SSD, Wasimuddin, Bhaskar Y et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42962323/",
+        "doi": "10.1016/j.virol.2026.111103"
       },
       {
         "kind": "paper",
@@ -376,6 +366,16 @@
         "authors": "Al Awaidy ST, Mustafa AAM, Al Aamri S et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42861068/",
         "doi": "10.1016/j.jve.2026.100636"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42706469",
+        "title": "Breast-Conserving Surgery Versus Mastectomy After Neoadjuvant Therapy: A Survival Analysis",
+        "source": "Ann Surg Oncol",
+        "date": "2026-09-07",
+        "authors": "Catanuto G, Rocco N, Benson JR et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42706469/",
+        "doi": "10.1245/s10434-026-20465-y"
       }
     ],
     "trials": [

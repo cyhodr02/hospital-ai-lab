@@ -1,77 +1,117 @@
 {
-  "updatedAt": "2026-11-30T13:59:17.863Z",
+  "updatedAt": "2026-12-07T13:50:20.717Z",
   "country": "Ireland",
   "window": {
-    "from": "2025-11-30",
-    "to": "2026-11-30"
+    "from": "2025-12-07",
+    "to": "2026-12-07"
   },
   "totals": {
-    "surgery": 455,
-    "drug": 122,
-    "disease": 1558,
+    "surgery": 442,
+    "drug": 119,
+    "disease": 1499,
     "trials": 41
   },
   "sections": {
     "surgery": [
       {
         "kind": "paper",
-        "id": "PMID 43106539",
-        "title": "Risk Perception in Knee Arthroplasty: Do Patients Truly Understand the Risks of Surgery- A Qualitative Study",
-        "source": "J Knee Surg",
-        "date": "2026-11-28",
-        "authors": "Aji A, Samy DA, Puthanveed V et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43106539/",
-        "doi": "10.1055/a-3016-7155"
+        "id": "PMID 43142812",
+        "title": "Instruments used in intracranial neurosurgery - Narrative review",
+        "source": "J Clin Neurosci",
+        "date": "2026-12-05",
+        "authors": "Bradley A, Sheen Kweh BT, Silva R et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43142812/",
+        "doi": "10.1016/j.jocn.2026.112409"
       },
       {
         "kind": "paper",
-        "id": "PMID 43103982",
-        "title": "Surgical Technique and Early Clinical Outcomes of a Novel Nucleus Replacement System: A Single-Center Interim Analysis of the PerQdisc Device",
-        "source": "Int J Spine Surg",
-        "date": "2026-11-27",
-        "authors": "Candanedo C, Deer TR, Lange M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43103982/",
-        "doi": "10.14444/8997"
+        "id": "PMID 43138614",
+        "title": "Establishing Consensus on the Optimal Applications of Exoskeleton-Assisted Walking in Clinical Practice: Delphi Study",
+        "source": "JMIR Rehabil Assist Technol",
+        "date": "2026-12-04",
+        "authors": "Langan R, Whyte E, O'Keeffe S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43138614/",
+        "doi": "10.2196/96082"
       },
       {
         "kind": "paper",
-        "id": "PMID 43098225",
-        "title": "The gut microbiota-immune-brain axis in psychiatric disorders: towards psychobiotics",
-        "source": "Brain Behav Immun",
-        "date": "2026-11-26",
-        "authors": "Lawless JA, Clarke G, Dinan TG et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43098225/",
-        "doi": "10.1016/j.bbi.2026.107287"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43097154",
-        "title": "Impact of slit versus non-slit mesh on recurrence after inguinal hernia repair: a systematic review and meta-analysis",
+        "id": "PMID 43137819",
+        "title": "Minimally invasive versus open surgical repair of spigelian, lumbar, and lateral abdominal wall hernias: A systematic review and meta-analysis",
         "source": "Hernia",
-        "date": "2026-11-26",
-        "authors": "Mulhall CB, Danh N, O'Kelly R et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43097154/",
-        "doi": "10.1007/s10029-026-03914-1"
+        "date": "2026-12-04",
+        "authors": "Lee H, Mulhall CB, Clausen NA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43137819/",
+        "doi": "10.1007/s10029-026-03925-y"
       },
       {
         "kind": "paper",
-        "id": "PMID 43066413",
-        "title": "Contrasting presentations of gallstone ileus: delayed diagnosis and successful laparoscopic-assisted enterolithotomy in two elderly women",
-        "source": "J Surg Case Rep",
-        "date": "2026-11-01",
-        "authors": "Amjad H, Elshiere AI",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43066413/",
-        "doi": "10.1093/jscr/rjag1064"
+        "id": "PMID 42986224",
+        "title": "BK polyomavirus viraemia after kidney transplantation: incidence, graft survival and its association with urinary tract malignancies",
+        "source": "J Nephrol",
+        "date": "2026-12-04",
+        "authors": "Clince M, O'Donoghue D, Sandys V et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42986224/",
+        "doi": "10.1093/joneph/aajag154"
       },
       {
         "kind": "paper",
-        "id": "PMID 42951695",
-        "title": "Minimally invasive versus open liver resection for hepatocellular carcinoma in older adults: A systematic review and meta-analysis",
-        "source": "Ann Hepatobiliary Pancreat Surg",
-        "date": "2026-10-29",
-        "authors": "Al Darwashi LM, Michael N, Kifle AM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42951695/",
-        "doi": "10.14701/ahbps.26-167"
+        "id": "PMID 43137535",
+        "title": "Paradoxical Coronary Carbon Dioxide Embolism During Laparoscopic Hepatic Cyst Marsupialization",
+        "source": "JACC Case Rep",
+        "date": "2026-12-03",
+        "authors": "Coyle M, Blake GJ",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43137535/",
+        "doi": "10.1016/j.jaccas.2026.111783"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43130968",
+        "title": "Evaluating the Role of Tranexamic Acid in Laparoscopic Sleeve Gastrectomy: A Systematic Review and Meta-Analysis of Randomised Controlled Trials",
+        "source": "Obes Surg",
+        "date": "2026-12-03",
+        "authors": "Craughan A, Dunne N, Davey MG et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43130968/",
+        "doi": "10.1007/s11695-026-09068-4"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43132069",
+        "title": "Recommendations on the use of tyrosine-kinase inhibitors and donor lymphocyte infusions following allogeneic haematopoietic cell transplantation for chronic myeloid leukaemia: an international consensus of best practice on behalf of the Chronic Malignancies Working Party of the EBMT",
+        "source": "Lancet Haematol",
+        "date": "2026-12-01",
+        "authors": "de Lavallade H, Armstrong C, Polverelli N et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43132069/",
+        "doi": "10.1016/S2352-3026(26)00132-8"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43127965",
+        "title": "How Patients Make Sense of the Total Knee Arthroplasty Journey: A Protocol for a Meta-Ethnography of Qualitative Studies",
+        "source": "Musculoskeletal Care",
+        "date": "2026-12-01",
+        "authors": "Suhail A, Hughes C, McVeigh J et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43127965/",
+        "doi": "10.1002/msc.70317"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43119034",
+        "title": "Diagnosis, Management and Long-term Outcomes of Hirschsprung Disease: A Systematic Review and Guideline from the European Pediatric Surgeons' Association Evidence and Guidelines Committee",
+        "source": "Eur J Pediatr Surg",
+        "date": "2026-12-01",
+        "authors": "Söderström L, Lauriti G, Morini F et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43119034/",
+        "doi": "10.1055/a-3013-1374"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43112053",
+        "title": "Short-Term Outcomes for Double and Single Lung Transplantation in Older Recipients-A Nationwide Analysis of the New US Lung Allocation System",
+        "source": "Clin Transplant",
+        "date": "2026-12-01",
+        "authors": "Potel KN, Myers C, Shah TD et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43112053/",
+        "doi": "10.1111/ctr.70780"
       },
       {
         "kind": "paper",
@@ -92,49 +132,29 @@
         "authors": "Saini VM, Oner E, Cahill C et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43032239/",
         "doi": "10.1016/j.jlb.2026.100678"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42874429",
-        "title": "Kidney donor profile index (KDPI) score and long-term deceased donor kidney transplant outcomes: A systematic review and meta-analysis of cohort studies",
-        "source": "Transplant Rev (Orlando)",
-        "date": "2026-10-11",
-        "authors": "Raza A, AlDuaij A, Almutairi M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42874429/",
-        "doi": "10.1016/j.trre.2026.101059"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42830561",
-        "title": "Anesthetic management for tracheal resection and reconstruction: conventional principles and emerging innovations",
-        "source": "Curr Opin Anaesthesiol",
-        "date": "2026-10-05",
-        "authors": "Alhammad MF, Shallik AN, Shallik NA",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42830561/",
-        "doi": "10.1097/ACO.0000000000001710"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43101548",
-        "title": "Sex-based differences in proximal femoral landmark distances relative to femoral head centre: An artificial intelligence-assisted three-dimensional computed tomography study",
-        "source": "J Exp Orthop",
-        "date": "2026-10-01",
-        "authors": "Stergiadou SX, McCarthy C, Micicoi G et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43101548/",
-        "doi": "10.1002/jeo2.71001"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42803958",
-        "title": "The first decade of data from the Irish National Orthopaedic Register: trends in hip and knee arthroplasty, implant utilisation and patient outcomes",
-        "source": "Int Orthop",
-        "date": "2026-09-28",
-        "authors": "Farrell C, Davey MS, Hickey P et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42803958/",
-        "doi": "10.1007/s00264-026-07044-2"
       }
     ],
     "drug": [
+      {
+        "kind": "paper",
+        "id": "PMID 43138537",
+        "title": "Relationship of Colchicine Treatment, C-Reactive Protein, and Recurrence After Stroke: A Secondary Analysis of the CONVINCE Randomized Trial",
+        "source": "Neurology",
+        "date": "2026-12-04",
+        "authors": "Kelly PJ, Price C, Lemmens R et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43138537/",
+        "doi": "10.1212/WNL.0000000000218827"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43051186",
+        "title": "Safety and efficacy of daily oral edaravone (FNP122) in patients with amyotrophic lateral sclerosis (ADORE): a multicentre, double-blind, phase 3, randomised controlled trial",
+        "source": "Lancet Neurol",
+        "date": "2026-12-01",
+        "authors": "van Eijk RPA, Povedano M, Van Damme P et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43051186/",
+        "doi": "10.1016/S1474-4422(26)00336-4"
+      },
       {
         "kind": "paper",
         "id": "PMID 43040376",
@@ -197,6 +217,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 42838477",
+        "title": "Design and baseline characteristics of the CagriSema cardiovascular outcomes trial (REDEFINE 3)",
+        "source": "Am Heart J",
+        "date": "2026-10-06",
+        "authors": "Cavender MA, Jastreboff AM, Cheng AYY et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42838477/",
+        "doi": "10.1016/j.ahj.2026.107626"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42830132",
         "title": "Stepwise dual antiplatelet therapy de-escalation versus standard therapy for 12 months in patients with bifurcation lesions undergoing drug-coated balloon angioplasty: Insights from the REC-CAGEFREE II trial",
         "source": "Int J Cardiol",
@@ -224,39 +254,109 @@
         "authors": "Garvey WT, Ard J, Connery L et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42810355/",
         "doi": "10.1016/S2213-8587(26)00213-5"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42810372",
-        "title": "Retatrutide in adults with obesity and type 2 diabetes (TRIUMPH-2): a double-blind, parallel-group, randomised, placebo-controlled, phase 3 trial",
-        "source": "Lancet",
-        "date": "2026-09-29",
-        "authors": "Bellido V, le Roux CW, Ekinci EI et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42810372/",
-        "doi": "10.1016/S0140-6736(26)01861-1"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42777083",
-        "title": "Preclinical and clinical evaluation of systemic danegaptide for the treatment of nonproliferative diabetic retinopathy",
-        "source": "Sci Transl Med",
-        "date": "2026-09-23",
-        "authors": "Hudson N, Porkoláb G, O'Callaghan J et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42777083/",
-        "doi": "10.1126/scitranslmed.aed8692"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42748509",
-        "title": "Pembrolizumab plus chemotherapy as first-line therapy for advanced HER2-negative gastric or gastroesophageal junction adenocarcinoma: 4.5-year follow-up from the randomized phase III KEYNOTE-859 study",
-        "source": "ESMO Open",
-        "date": "2026-09-16",
-        "authors": "Rha SY, Wyrwicz LS, Yañez P et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42748509/",
-        "doi": "10.1016/j.esmoop.2026.108536"
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43144737",
+        "title": "Generational, sex and educational differences in ever e-cigarette use in Italy",
+        "source": "Prev Med",
+        "date": "2026-12-06",
+        "authors": "Migliaccio D",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43144737/",
+        "doi": "10.1016/j.ypmed.2026.108736"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43138874",
+        "title": "Daily heat exposure and caesarean section delivery in sub-Saharan Africa: A multi-country case time series analysis",
+        "source": "Environ Int",
+        "date": "2026-12-03",
+        "authors": "Lokubal P, Chen Y, Hajat S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43138874/",
+        "doi": "10.1016/j.envint.2026.110631"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43130447",
+        "title": "Caregiver coping strategies and patient healthcare use: Exploratory analysis from the DIAdIC trial",
+        "source": "Oncologist",
+        "date": "2026-12-03",
+        "authors": "Schiess LC, De Vleminck A, May P et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43130447/",
+        "doi": "10.1093/oncolo/oyag479"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43128176",
+        "title": "Public places for solitude and connection: a photo-elicitation study on loneliness among young adults",
+        "source": "Perspect Public Health",
+        "date": "2026-12-03",
+        "authors": "Schoenmakers EC, van den Berg P, Stack A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43128176/",
+        "doi": "10.1177/17579139261509478"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43127604",
+        "title": "Autism and ADHD prevalence estimates: balancing concerns about overdiagnosis with a history of under-detection",
+        "source": "BMC Med",
+        "date": "2026-12-03",
+        "authors": "Moseley-Braund RL, Barker MM, Bar Yehuda S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43127604/",
+        "doi": "10.1186/s12916-026-05431-5"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43127819",
+        "title": "A read-backed haplotyping approach for monitoring SDHI resistance in Zymoseptoria tritici",
+        "source": "Pest Manag Sci",
+        "date": "2026-12-02",
+        "authors": "Kildea S, Hutton F, Ruttink T et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43127819/",
+        "doi": "10.1002/ps.71535"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43126825",
+        "title": "Inter- and intra-individual variability of the acute glucose response to postprandial exercise in healthy adults: A replicate crossover trial",
+        "source": "Exp Physiol",
+        "date": "2026-12-02",
+        "authors": "Merlo V, Nolan CJ, Branigan CB et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43126825/",
+        "doi": "10.1113/EP093894"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43122923",
+        "title": "Dietary vitamin K intakes and risk of lung cancer: findings from two large prospective cohort studies",
+        "source": "Food Funct",
+        "date": "2026-12-02",
+        "authors": "Li C, Pokharel P, Sim M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43122923/",
+        "doi": "10.1039/d6fo03717h"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43064572",
+        "title": "Prognostic utility of preoperative NLR, PLR, SII in penile cancer: A National Cohort Study",
+        "source": "Urol Oncol",
+        "date": "2026-11-20",
+        "authors": "Sugrue DD, Eddershaw C, Ryan F et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43064572/",
+        "doi": "10.1016/j.urolonc.2026.10.015"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43035153",
+        "title": "Can AI-assisted analysis of antidepressant drug online reviewers (ADORE) inform real-world use of antidepressants?",
+        "source": "J Affect Disord",
+        "date": "2026-11-15",
+        "authors": "Abraham MM, Insel TR, Manji HK et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43035153/",
+        "doi": "10.1016/j.jad.2026.122743"
+      },
       {
         "kind": "paper",
         "id": "PMID 43032774",
@@ -276,106 +376,6 @@
         "authors": "Adebisi YA, Alhur AA, Ogunkola IO et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42970911/",
         "doi": "10.1016/j.ijmedinf.2026.106788"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42977610",
-        "title": "Hand fracture as a sentinel event for frailty in older adults",
-        "source": "Injury",
-        "date": "2026-10-28",
-        "authors": "Bollard SM, Kneafsey SL, Duggan J et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42977610/",
-        "doi": "10.1016/j.injury.2026.113819"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42990948",
-        "title": "Incidence of medically attended Lyme borreliosis across endemic regions of six European countries (BOLD): a prospective multicentre active surveillance study",
-        "source": "Lancet Reg Health Eur",
-        "date": "2026-10-26",
-        "authors": "Halsby K, Loew-Baselli A, Moniuszko-Malinowska A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42990948/",
-        "doi": "10.1016/j.lanepe.2026.101907"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42959617",
-        "title": "Mucopolysaccharidosis (MPS) type VI: A case series to assess the efficacy of enzyme replacement therapy and to guide precision-based medicine in the IRISH paediatric cohort",
-        "source": "Mol Genet Metab Rep",
-        "date": "2026-10-21",
-        "authors": "Mathew C, Carey N, Losty E et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42959617/",
-        "doi": "10.1016/j.ymgmr.2026.101377"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42960025",
-        "title": "Standardisation of stage information collected by European population-based cancer registries: an application to breast cancer survival",
-        "source": "ESMO Real World Data Digit Oncol",
-        "date": "2026-10-20",
-        "authors": "Rossi S, Cerza F, Bennett D et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42960025/",
-        "doi": "10.1016/j.esmorw.2026.100794"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42880518",
-        "title": "Residual risk in coronary artery disease: Identification of cardio-reno-metabolic and psychosocial phenotypes in a Latin American cohort of the INTERASPIRE registry",
-        "source": "Curr Probl Cardiol",
-        "date": "2026-10-15",
-        "authors": "Perea J, Villarreal R, Elfman M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42880518/",
-        "doi": "10.1016/j.cpcardiol.2026.103485"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42953707",
-        "title": "Morphological and molecular characterisation of pathogenic helminths in common dolphins (Delphinus delphis) stranded along the Irish coast",
-        "source": "Int J Parasitol Parasites Wildl",
-        "date": "2026-10-13",
-        "authors": "Guthruf S, Zintl A, Lawlor A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42953707/",
-        "doi": "10.1016/j.ijppaw.2026.101302"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42903606",
-        "title": "Cardiometabolic diseases and prescription patterns in a Kuwait tertiary-care hospital: A retrospective cross-sectional chart review",
-        "source": "J Taibah Univ Med Sci",
-        "date": "2026-10-12",
-        "authors": "Shehab M, AlSayegh A, AlOmar H et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42903606/",
-        "doi": "10.1016/j.jtumed.2026.09.009"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42811668",
-        "title": "A systematic and critical review of measurement scales for evaluating gastrointestinal symptoms during exercise",
-        "source": "J Int Soc Sports Nutr",
-        "date": "2026-09-29",
-        "authors": "Aitkenhead R, Waldron M, Conway GE et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42811668/",
-        "doi": "10.1080/15502783.2026.2735563"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42801398",
-        "title": "Helicobacter pylori eradication treatment dispensing in the Irish General Medical Services population from 2012 to 2022: a repeated cross-sectional analysis",
-        "source": "Int J Clin Pharm",
-        "date": "2026-09-27",
-        "authors": "Dobrić M, Medina C, Bennett K et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42801398/",
-        "doi": "10.1007/s11096-026-02229-6"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42790392",
-        "title": "The relationship between product-based creativity and ADHD traits in children and the associations with later well-being",
-        "source": "J Exp Child Psychol",
-        "date": "2026-09-25",
-        "authors": "Fang H, Toivainen T, Greven CU et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42790392/",
-        "doi": "10.1016/j.jecp.2026.106670"
       }
     ],
     "trials": [
@@ -502,14 +502,14 @@
       },
       {
         "kind": "trial",
-        "id": "NCT06494878",
-        "title": "The PARTUM Trial: Postpartum Aspirin to Reduce Thromboembolism Undue Morbidity",
-        "source": "University of Calgary",
+        "id": "NCT07024706",
+        "title": "MAVRiC Studies 2L Treatment With AV in Patients With CLL/SLL Who Have Relapsed After a Course of BTKi + BCL2i Combination, With or Without Obinutuzumab",
+        "source": "AstraZeneca",
         "date": "2026-06-04",
-        "phase": "Phase 3",
-        "conditions": "Venous Thromboembolism, Postpartum Period, Aspirin",
-        "intervention": "Aspirin, Low-molecular-weight heparin",
-        "url": "https://clinicaltrials.gov/study/NCT06494878"
+        "phase": "Phase 2",
+        "conditions": "Chronic Lymphocytic Leukemia (CLL), Small Lymphocytic Lymphoma (SLL)",
+        "intervention": "Acalabrutinib, Venetoclax",
+        "url": "https://clinicaltrials.gov/study/NCT07024706"
       }
     ]
   }

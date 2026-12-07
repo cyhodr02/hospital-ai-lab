@@ -1,18 +1,28 @@
 {
-  "updatedAt": "2026-11-30T13:59:17.863Z",
+  "updatedAt": "2026-12-07T13:50:20.717Z",
   "country": "Indonesia",
   "window": {
-    "from": "2025-11-30",
-    "to": "2026-11-30"
+    "from": "2025-12-07",
+    "to": "2026-12-07"
   },
   "totals": {
-    "surgery": 223,
-    "drug": 33,
-    "disease": 1004,
-    "trials": 40
+    "surgery": 213,
+    "drug": 31,
+    "disease": 961,
+    "trials": 39
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43144380",
+        "title": "Red Blood Cell Alloimmunization in Transfused Chronic Kidney Disease: A 2021-2026 Scoping Review",
+        "source": "J Clin Med Res",
+        "date": "2026-11-27",
+        "authors": "Indriani V, Siswandari W, Lestari T et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43144380/",
+        "doi": "10.14740/jocmr6718"
+      },
       {
         "kind": "paper",
         "id": "PMID 43050036",
@@ -95,26 +105,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42867933",
-        "title": "Expanding Resectability in Bilobar Colorectal Liver Metastases: Hepatic Venous Deprivation as Part of Contemporary Staged Hepatectomy",
-        "source": "Am Surg",
-        "date": "2026-10-13",
-        "authors": "Younos M, Christodoulou M, Sucandy I",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42867933/",
-        "doi": "10.1177/00031348261495989"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42825648",
-        "title": "Primary Amenorrhea due to Mayer-Rokitansky-Küster-Hauser Syndrome Managed with Laparoscopic Davydov Procedure: A Case Report",
-        "source": "JBRA Assist Reprod",
-        "date": "2026-10-02",
-        "authors": "Silvana R, Effendi Y, Fauzi A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42825648/",
-        "doi": "10.5935/1518-0557.20260085"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 43006038",
         "title": "Robot-assisted retrograde intrarenal surgery for residual superior calyceal stone after multiple endourological interventions: a case report",
         "source": "Int J Surg Case Rep",
@@ -132,6 +122,16 @@
         "authors": "Novriansyah R, Respati DRP, Sadjidah ZF et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42878557/",
         "doi": "10.5435/JAAOSGlobal-D-25-00304"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42969003",
+        "title": "Transcatheter closure of a quadriform atrial septal defect with a custom double-fenestrated occluder: A case report",
+        "source": "Fujita Med J",
+        "date": "2026-09-25",
+        "authors": "Utamayasa IKA, Putri AY, Kartikasari DP et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42969003/",
+        "doi": "10.20407/fmj.2026-005"
       }
     ],
     "drug": [
@@ -144,6 +144,16 @@
         "authors": "Sandi YDL, Wu LM, Andarini E et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42748641/",
         "doi": "10.1016/j.pec.2026.109861"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42695232",
+        "title": "Preliminary investigation into the effects of acupuncture on leg muscle strength: A randomized controlled trial in sports students",
+        "source": "Acupunct Med",
+        "date": "2026-09-04",
+        "authors": "Djaali W, Mighra BA, Setiakarnawijaya Y",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42695232/",
+        "doi": "10.1177/09645284261481533"
       },
       {
         "kind": "paper",
@@ -244,28 +254,78 @@
         "authors": "Nickerson A, Kurt G, Specker P et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42160742/",
         "doi": "10.2196/89928"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42116025",
-        "title": "Effect of vitamin D administration on sepsis score and C-reactive protein (CRP) levels in preterm infants with neonatal sepsis: a randomized controlled trial",
-        "source": "BMC Pediatr",
-        "date": "2026-05-11",
-        "authors": "Wijaya MA, Kadi FA, Ghrahani R",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42116025/",
-        "doi": "10.1186/s12887-026-06844-0"
       }
     ],
     "disease": [
       {
         "kind": "paper",
-        "id": "PMID 43108401",
-        "title": "Dyadic Self-Management Program for Glycemic Control and Quality of Life in Adults With Type 2 Diabetes: A Randomized Controlled Trial",
-        "source": "West J Nurs Res",
-        "date": "2026-11-29",
-        "authors": "Teli M, Thato R, Rias YA",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43108401/",
-        "doi": "10.1177/01939459261506036"
+        "id": "PMID 43145121",
+        "title": "Association between apolipoprotein B/A1 ratio and coronary artery spasm in patients undergoing acetylcholine provocation testing",
+        "source": "Heart Vessels",
+        "date": "2026-12-06",
+        "authors": "Baskoro AP, Rha SW, Pratama AR et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43145121/",
+        "doi": "10.1007/s00380-026-02786-w"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43139954",
+        "title": "Glaucoma and the risk of incident dementia: a systematic review and meta-analysis",
+        "source": "Graefes Arch Clin Exp Ophthalmol",
+        "date": "2026-12-05",
+        "authors": "Lin LY, Liu SY, Yu WT et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43139954/",
+        "doi": "10.1007/s00417-026-07640-3"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43134109",
+        "title": "Prioritizing New Vaccines in Indonesia Using the WHO CAPACITI Decision-Support Tool for the National Immunization Strategy 2025-2029",
+        "source": "Trop Med Int Health",
+        "date": "2026-12-04",
+        "authors": "Suwantika AA, Jansen M, Nadjib M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43134109/",
+        "doi": "10.1111/tmi.70268"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43132962",
+        "title": "Long-term dengue control in a hyperendemic setting following a city-wide Wolbachia deployment",
+        "source": "Nat Med",
+        "date": "2026-12-03",
+        "authors": "Indriani C, Supriyati E, Arguni E et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43132962/",
+        "doi": "10.1038/s41591-026-04764-1"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43118987",
+        "title": "Global, regional, and national dengue burden, 1990-2023: a systematic analysis from the Global Burden of Disease Study 2023",
+        "source": "Lancet Infect Dis",
+        "date": "2026-12-01",
+        "authors": "GBD 2023 Dengue Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118987/",
+        "doi": "10.1016/S1473-3099(26)00528-1"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43085268",
+        "title": "The role of population-based model selection using non-linear mixed-effects modeling in a preclinical study of [(177)Lu]Lu-EDTMP",
+        "source": "Appl Radiat Isot",
+        "date": "2026-11-24",
+        "authors": "Hidayati NR, Budiansah I, Widayati P et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43085268/",
+        "doi": "10.1016/j.apradiso.2026.113148"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43116099",
+        "title": "A lagrange multiplier diagnostic framework for structural spatial autoregressive models with latent variables",
+        "source": "MethodsX",
+        "date": "2026-11-13",
+        "authors": "Anekawati A, Otok BW, Purhadi et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43116099/",
+        "doi": "10.1016/j.mex.2026.104253"
       },
       {
         "kind": "paper",
@@ -276,6 +336,16 @@
         "authors": "Ezadi Z, Mohaqiq M, Fitriangga A et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43001082/",
         "doi": "10.1002/puh2.70453"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42962462",
+        "title": "Maternal history of child marriage, educational attainment, and children's vaccination: Evidence from the Indonesian Demographic and Health Survey, 2017",
+        "source": "Vaccine",
+        "date": "2026-10-30",
+        "authors": "Baskoro AT, Padmawati RS, Prabandari YS et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42962462/",
+        "doi": "10.1016/j.vaccine.2026.129271"
       },
       {
         "kind": "paper",
@@ -299,83 +369,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42936366",
-        "title": "Understanding lymphatic filariasis risk in endemic regions: Associations with preventive behaviours, environmental factors, and other mosquito-borne diseases",
-        "source": "One Health",
-        "date": "2026-10-15",
-        "authors": "Saputra YA, Siregar RUP",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42936366/",
-        "doi": "10.1016/j.onehlt.2026.101614"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42869415",
-        "title": "Oral fluid inflammatory biomarker profile in long COVID: evaluation of oral active and total MMP-8, MMP-9, and TIMP-1 in relation to BMI and disease status",
-        "source": "Int J Infect Dis",
-        "date": "2026-10-14",
-        "authors": "Aji NRAS, Thomas JT, Tervahartiala T et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42869415/",
-        "doi": "10.1016/j.ijid.2026.109183"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42778012",
-        "title": "Classroom dust microbiome-metabolome signatures and ocular health in students: Cross-sectional associations with putative pollutant-transformation and microbial functional profiles",
-        "source": "Environ Pollut",
-        "date": "2026-09-23",
-        "authors": "Fu X, He H, Li C et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42778012/",
-        "doi": "10.1016/j.envpol.2026.129217"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42765508",
-        "title": "Transportability of Prognostic Markers: Rethinking Common Practices through a Sufficient-Component-Cause Perspective",
-        "source": "Epidemiology",
-        "date": "2026-09-21",
-        "authors": "Sadatsafavi M, Pereira G, Chen W",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42765508/",
-        "doi": "10.1097/EDE.0000000000002044"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42831209",
-        "title": "Willingness to contribute monetarily for hereditary breast cancer risk testing and the influencing factors: The first Indonesian exploration in the province with the highest prevalence",
-        "source": "Explor Res Clin Soc Pharm",
-        "date": "2026-09-21",
-        "authors": "Putri ARA, Hermansyah A, Kristina SA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42831209/",
-        "doi": "10.1016/j.rcsop.2026.100854"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42831052",
-        "title": "The influence of virtual reality on anxiety and pain in breast cancer patients: A systematic review",
-        "source": "Tech Innov Patient Support Radiat Oncol",
-        "date": "2026-09-16",
-        "authors": "Kundarti FI, Triwiyanto T, Titisari I et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42831052/",
-        "doi": "10.1016/j.tipsro.2026.100436"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42735847",
-        "title": "Cardiac disease in pregnancy in Eastern Indonesia: a prospective regional registry from a tertiary referral center",
-        "source": "Int J Cardiol",
-        "date": "2026-09-14",
-        "authors": "Pintaningrum Y, Danianto A, Indrayana Y et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42735847/",
-        "doi": "10.1016/j.ijcard.2026.134782"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42840380",
-        "title": "Workplace physical environmental factors associated with pulmonary tuberculosis among workers: a scoping review",
-        "source": "IJID Reg",
-        "date": "2026-09-10",
-        "authors": "Sholehhudin M, Nuraidah LF, Fajar A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42840380/",
-        "doi": "10.1016/j.ijregi.2026.101010"
+        "id": "PMID 42887775",
+        "title": "Global prevalence of equine piroplasmosis: A systematic review and meta-analysis of evidence from 2020 to 2025",
+        "source": "Vet J",
+        "date": "2026-10-17",
+        "authors": "Firdausy LW, Fikri F, Wicaksono AP et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42887775/",
+        "doi": "10.1016/j.tvjl.2026.106941"
       }
     ],
     "trials": [
@@ -436,17 +436,6 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07762105",
-        "title": "Study of Atorvastatin and Its Effects in Clinical and Radiological Aspects in Patients With Moderate-to-Severe Thyroid Eye Disease",
-        "source": "Banu Aji Dibyasakti",
-        "date": "2026-08-30",
-        "phase": "Phase 1",
-        "conditions": "Thyroid Eye Disease, Graves Ophthalmopathy, Graves Orbitopathy",
-        "intervention": "Atorvastatin, methylprednisolone (IVMP)",
-        "url": "https://clinicaltrials.gov/study/NCT07762105"
-      },
-      {
-        "kind": "trial",
         "id": "NCT07337863",
         "title": "Phase II/III Randomized Trial of UC-MSC Secretome vs Sodium Hyaluronate in Knee Osteoarthritis",
         "source": "Universitas Sriwijaya",
@@ -455,6 +444,17 @@
         "conditions": "Knee Osteoarthritis (Knee OA)",
         "intervention": "UC-MSC-Derived Secretome, Sodium Hyaluronate (Hyalein)",
         "url": "https://clinicaltrials.gov/study/NCT07337863"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07762105",
+        "title": "Study of Atorvastatin and Its Effects in Clinical and Radiological Aspects in Patients With Moderate-to-Severe Thyroid Eye Disease",
+        "source": "Banu Aji Dibyasakti",
+        "date": "2026-08-30",
+        "phase": "Phase 1",
+        "conditions": "Thyroid Eye Disease, Graves Ophthalmopathy, Graves Orbitopathy",
+        "intervention": "Atorvastatin, methylprednisolone (IVMP)",
+        "url": "https://clinicaltrials.gov/study/NCT07762105"
       },
       {
         "kind": "trial",
