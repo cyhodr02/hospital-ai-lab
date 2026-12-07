@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-07T08:54:52.123Z",
+  "updatedAt": "2026-12-07T10:30:31.804Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "AI 기술만 팔지 않는다…글로벌 의료 AI 3사의 돈 버는 방식",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423580",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T19:24:14.000Z"
+    },
+    {
+      "title": "유가증권 제약지수 1.10% 상승, 영진약품 10.65% ↑",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259779",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-07T19:22:43.000Z"
+    },
+    {
+      "title": "AI 의료기기 허가 급증…매출 1000억 시대 여는 두 기업",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423579",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T19:14:05.000Z"
+    },
+    {
+      "title": "FDA 허가 1600건 넘는데…AI 의료기기 수익화의 벽",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423577",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T19:01:04.000Z"
+    },
+    {
+      "title": "빅파마가 손 내민 K-바이오 AI…글로벌 경쟁력 시험대",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423573",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T18:49:19.000Z"
+    },
+    {
+      "title": "AI 신약개발 뛰어든 국내 제약사들…실제 성과는 어디까지",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423570",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T18:05:24.000Z"
+    },
+    {
+      "title": "클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218195",
+      "source": "AI타임스",
+      "pubDate": "2026-12-07T17:50:00.000Z"
+    },
     {
       "title": "AI 신약개발의 현실…1상 성공률 88%, 2상은 40%",
       "link": "https://www.medipana.com/news/articleView.html?idxno=423567",
@@ -13,6 +55,12 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243370",
       "source": "라포르시안",
       "pubDate": "2026-12-07T17:25:33.000Z"
+    },
+    {
+      "title": "대구가톨릭대의료원, 척추수술 감염 예측 AI 연구 국제학술지 선정",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018288",
+      "source": "의학신문",
+      "pubDate": "2026-12-07T17:15:00.000Z"
     },
     {
       "title": "동아ST, 도우와 AI 의료솔루션 독점 판매 계약",
@@ -50,7 +98,7 @@
       "source": "메디팜스투데이",
       "pubDate": "2026-12-07T15:47:04.000Z",
       "popular": true,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "가천대 길병원, ‘한국형 ARPA-H·오픈 이노베이션’ 융합 연구 가속",
@@ -108,7 +156,7 @@
       "source": "히트뉴스",
       "pubDate": "2026-12-07T14:22:00.000Z",
       "popular": true,
-      "rank": 5
+      "rank": 3
     },
     {
       "title": "AI 활용에 '책임' 더한 건보공단…윤리 준수기관 인증",
@@ -134,7 +182,7 @@
       "source": "의협신문",
       "pubDate": "2026-12-07T13:42:00.000Z",
       "popular": true,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "건보공단 제작 '국보' 공익캠페인 수상",
@@ -6369,54 +6417,6 @@
       "link": "https://www.yna.co.kr/view/AKR20261118056600017",
       "source": "연합뉴스",
       "pubDate": "2026-11-18T00:59:45.000Z"
-    },
-    {
-      "title": "갤럭스, CB 인사이트 ‘2026 디지털헬스 50’ 선정",
-      "link": "https://www.newsis.com/view/NISX20261118_0003872694",
-      "source": "뉴시스",
-      "pubDate": "2026-11-18T00:50:36.000Z"
-    },
-    {
-      "title": "\"갤럭시·애플 워치로 심부전 찾는다\"…의료AI 입증",
-      "link": "https://www.newsis.com/view/NISX20261118_0003872604",
-      "source": "뉴시스",
-      "pubDate": "2026-11-18T00:27:15.000Z"
-    },
-    {
-      "title": "의료AI 기대높은 환자들…\"의사보다 정확해야\"",
-      "link": "https://www.newsis.com/view/NISX20261118_0003872555",
-      "source": "뉴시스",
-      "pubDate": "2026-11-18T00:20:53.000Z"
-    },
-    {
-      "title": "AI 로봇이 어린이 환자 말벗·길 안내…KT, 서울대병원과 의료현장 실증",
-      "link": "https://www.newsis.com/view/NISX20261118_0003872537",
-      "source": "뉴시스",
-      "pubDate": "2026-11-18T00:09:47.000Z"
-    },
-    {
-      "title": "대웅제약 \"대전 새손병원에 씽크·카트온 도입\"",
-      "link": "https://www.newsis.com/view/NISX20261118_0003872557",
-      "source": "뉴시스",
-      "pubDate": "2026-11-18T00:00:16.000Z"
-    },
-    {
-      "title": "대웅제약, 새손병원에 AI 병상 모니터링 구축…50병상에 '씽크' 도입",
-      "link": "https://www.hankyung.com/article/202611183531i",
-      "source": "한국경제",
-      "pubDate": "2026-11-17T23:38:27.000Z"
-    },
-    {
-      "title": "경희의료원, 제3회 의료 AI 콜로키움 개최 外",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259353",
-      "source": "의약뉴스",
-      "pubDate": "2026-11-17T21:48:09.000Z"
-    },
-    {
-      "title": "의료기기 사용 이력도 AI로 관리…이화의료원, 안전관리 특허",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422061",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-17T20:08:46.000Z"
     }
   ]
 }
