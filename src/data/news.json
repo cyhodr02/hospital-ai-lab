@@ -1,7 +1,45 @@
 {
-  "updatedAt": "2026-12-06T23:55:00.927Z",
+  "updatedAt": "2026-12-07T01:27:39.760Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "성차의과학회·분당서울대병원, 국제학술대회 성료",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243328",
+      "source": "라포르시안",
+      "pubDate": "2026-12-07T10:15:29.000Z"
+    },
+    {
+      "title": "유럽 데이터센터, 전력망 연결까지 평균 6.1년…AI 확산에 병목 심화",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720954",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-07T09:33:33.000Z"
+    },
+    {
+      "title": "한 번 채혈로 15종 암 위험 확인…지씨지놈, 다중암 검사 확대",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423496",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T09:06:29.000Z"
+    },
+    {
+      "title": "척추수술 후 감염 위험 AI로 예측…대구가톨릭대 연구 국제적 주목",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423495",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T09:03:04.000Z"
+    },
+    {
+      "title": "딥노이드, 의료 특화 파운데이션 모델 ‘메드제로’ 성과 공개",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243318",
+      "source": "라포르시안",
+      "pubDate": "2026-12-07T08:55:18.000Z",
+      "popular": true,
+      "rank": 6
+    },
+    {
+      "title": "식약처, 의약품 개발 가이드라인 32건 공유",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423492",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T08:52:24.000Z"
+    },
     {
       "title": "욕창에 바르기만 하면 낫는 한의사의 비법 약",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018182",
@@ -79,6 +117,24 @@
       "pubDate": "2026-12-07T05:49:00.000Z"
     },
     {
+      "title": "원주시보건소, 스마트기기로 어르신 319명 건강관리 지원",
+      "link": "https://www.yna.co.kr/view/AKR20261207051900062",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-07T01:00:02.000Z"
+    },
+    {
+      "title": "GC지놈 혈액 기반 암 검사 확대…림프종도 포함",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172378",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-07T00:19:58.000Z"
+    },
+    {
+      "title": "순천향대천안병원, 전공의 대상 AI 워크숍…진료현장 적용 소개",
+      "link": "https://www.yna.co.kr/view/AKR20261207030000063",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-07T00:14:45.000Z"
+    },
+    {
       "title": "딥노이드, 의료AI 성능은?…\"구글보다 정답률 높다\"",
       "link": "https://www.newsis.com/view/NISX20261207_0003897939",
       "source": "뉴시스",
@@ -142,7 +198,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-06T06:48:12.000Z",
       "popular": true,
-      "rank": 4
+      "rank": 3
     },
     {
       "title": "\"허가나면 뭐하나\"…'낮은수가' 울고싶은 의료AI",
@@ -6381,64 +6437,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=421976",
       "source": "메디파나뉴스",
       "pubDate": "2026-11-17T08:59:34.000Z"
-    },
-    {
-      "title": "루닛, RSNA 2026서 AI 진단 솔루션 연구 초록 17편 발표",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242513",
-      "source": "라포르시안",
-      "pubDate": "2026-11-17T08:53:11.000Z",
-      "popular": true,
-      "rank": 6
-    },
-    {
-      "title": "노을, KOICA 사업 선정…파나마서 31억원 규모 검진 추진",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=421961",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-17T08:16:19.000Z"
-    },
-    {
-      "title": "수술 상황 읽는 'AI 눈' 개발",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415494",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-17T08:08:18.000Z"
-    },
-    {
-      "title": "국토관리원, 피지컬 AI 로봇·라이다 동원 분당터널 안전진단",
-      "link": "https://www.yna.co.kr/view/AKR20261117145900052",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-17T07:46:03.000Z"
-    },
-    {
-      "title": "계명대 동산병원, 다낭콩팥병 ‘AI 관리 플랫폼’ 구축",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016555",
-      "source": "의학신문",
-      "pubDate": "2026-11-17T07:27:48.000Z"
-    },
-    {
-      "title": "\"AI로 의료기기 안전관리\"…이화의료원, 특허확보",
-      "link": "https://www.newsis.com/view/NISX20261117_0003871830",
-      "source": "뉴시스",
-      "pubDate": "2026-11-17T07:22:20.000Z"
-    },
-    {
-      "title": "온코소프트, CB인사이트 '2026 디지털 헬스 50' 선정",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=80828",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-17T06:30:00.000Z"
-    },
-    {
-      "title": "\"CT·MRI로 확대\"…숨빗AI, 시리즈A 120억원 유치",
-      "link": "https://www.newsis.com/view/NISX20261117_0003871692",
-      "source": "뉴시스",
-      "pubDate": "2026-11-17T06:17:43.000Z"
-    },
-    {
-      "title": "의료AI, '개별 수가보다 기관 성과 보상' 가능성",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016558",
-      "source": "의학신문",
-      "pubDate": "2026-11-17T06:00:00.000Z",
-      "popular": true,
-      "rank": 4
     }
   ]
 }
