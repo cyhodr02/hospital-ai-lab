@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T00:59:54.202Z",
+  "checkedAt": "2026-12-07T01:15:49.092Z",
   "total": 20,
   "ok": 8,
   "unknown": 12,
@@ -9,15 +9,15 @@
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx",
-      "status": 0
-    },
-    {
       "url": "https://www.doh.gov.ae/-/media/E9C1470A575146B18015DEBE57E47F8D.ashx",
       "status": 0
     },
     {
       "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/24032026--Digital-Products-Governance-Standard.ashx",
+      "status": 0
+    },
+    {
+      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx",
       "status": 0
     },
     {
@@ -37,19 +37,19 @@
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/en/resources/standards-rss-feed",
-      "status": 0
-    },
-    {
       "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2025/Data-Storage-and-Retention_Standard.ashx",
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/en/resources/policies",
+      "url": "https://www.doh.gov.ae/en/resources/standards-rss-feed",
       "status": 0
     },
     {
       "url": "https://www.doh.gov.ae/en/resources/standards",
+      "status": 0
+    },
+    {
+      "url": "https://www.doh.gov.ae/en/resources/policies",
       "status": 0
     }
   ],
