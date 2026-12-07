@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-06T22:55:36.419Z",
+  "updatedAt": "2026-12-07T07:46:45.667Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "[Перевод] Как ИИ-агенты копируют уязвимости из существующего кода",
+      "link": "https://habr.com/ru/articles/1116670/?utm_campaign=1116670&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-07T07:27:15.000Z"
+    },
+    {
+      "title": "Дефицит кадров и ИИ-вызовы: «Лаборатория Касперского» назвала пять ключевых трендов в сфере кибербезопасности бизнеса в 2027 году",
+      "link": "https://www.cnews.ru/news/line/2026-12-07_defitsit_kadrov_i_ii-vyzovy",
+      "source": "CNews",
+      "pubDate": "2026-12-07T07:17:00.000Z"
+    },
+    {
+      "title": "Язык, который можно увидеть: Сбербанк, «Футурусс» и «Ангел Надежды» создадут ИИ-платформу для изучения русского жестового языка",
+      "link": "https://www.cnews.ru/news/line/2026-12-07_yazykkotoryj_mozhno_uvidet",
+      "source": "CNews",
+      "pubDate": "2026-12-07T05:47:00.000Z"
+    },
     {
       "title": "Apple готовит отдельный App Store для ИИ-агентов — Siri сможет поручать им работу",
       "link": "https://3dnews.ru/1152267/apple-gotovit-otdelniy-app-store-dlya-iiagentov-siri-smoget-poruchat-im-rabotu",
@@ -1783,24 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-11-23_semantica_ai_privlekla_investitsii",
       "source": "CNews",
       "pubDate": "2026-11-23T07:45:00.000Z"
-    },
-    {
-      "title": "«Ростелеком» доверил промышленную безопасность уральских заводов мобильному ИИ",
-      "link": "https://www.cnews.ru/news/line/2026-11-23_rostelekom_doveril_promyshlennuyu",
-      "source": "CNews",
-      "pubDate": "2026-11-23T05:36:00.000Z"
-    },
-    {
-      "title": "«Ваш разговор стал слишком длинным»: как Google Antigravity неожиданно режет контекст и как Gemini это решил",
-      "link": "https://habr.com/ru/articles/1111006/?utm_campaign=1111006&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-22T23:08:19.000Z"
-    },
-    {
-      "title": "OpenAI GPT-6.2 Astra и GPT-6.2 Sol оказались одними из лучших ИИ-моделей для разработки игр",
-      "link": "https://3dnews.ru/1151657/openai-gpt62-astra-i-gpt62-sol-okazalis-odnimi-iz-luchshih-iimodeley-dlya-razrabotki-igr",
-      "source": "3DNews",
-      "pubDate": "2026-11-22T16:02:00.000Z"
     }
   ]
 }
