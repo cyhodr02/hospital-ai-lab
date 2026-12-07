@@ -1,12 +1,74 @@
 {
-  "updatedAt": "2026-12-07T01:27:39.760Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-07T03:11:04.771Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "길병원, 2026 가천의과학심포지엄 개최",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416204",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-07T12:01:07.000Z"
+    },
+    {
+      "title": "척추수술 후 감염 예측하는 머신러닝 모델 개발",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416194",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-07T11:40:26.000Z"
+    },
+    {
+      "title": "코어라인소프트, 국제표준 AI 신뢰성 인증 14개 항목 ‘모두 통과’",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018235",
+      "source": "의학신문",
+      "pubDate": "2026-12-07T11:34:50.000Z"
+    },
+    {
+      "title": "건보공단 공익캠페인, ‘대한민국 공공브랜드 대상’ 등 2관왕 수상",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243343",
+      "source": "라포르시안",
+      "pubDate": "2026-12-07T11:30:00.000Z"
+    },
+    {
+      "title": "코어라인소프트, 국제표준 기반 AI 신뢰성 인증 획득",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243332",
+      "source": "라포르시안",
+      "pubDate": "2026-12-07T11:05:00.000Z"
+    },
+    {
+      "title": "한국보건의료윤리학회, ‘2026년 하반기 심포지엄’ 개최",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018217",
+      "source": "의학신문",
+      "pubDate": "2026-12-07T10:45:44.000Z"
+    },
+    {
+      "title": "지씨지놈 ‘아이캔서치’ 15종 암 검사로 확대",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99380",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-07T10:39:52.000Z",
+      "popular": true,
+      "rank": 8
+    },
+    {
+      "title": "지씨지놈, 한 번의 채혈로 암 15종 위험 신호 확인…'아이캔서치' 확대",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550843",
+      "source": "약사공론",
+      "pubDate": "2026-12-07T10:21:32.000Z"
+    },
+    {
+      "title": "순천향대천안병원, 전공의 AI 실무역량 강화 워크숍 개최",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018211",
+      "source": "의학신문",
+      "pubDate": "2026-12-07T10:16:33.000Z"
+    },
     {
       "title": "성차의과학회·분당서울대병원, 국제학술대회 성료",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243328",
       "source": "라포르시안",
       "pubDate": "2026-12-07T10:15:29.000Z"
+    },
+    {
+      "title": "지씨지놈, ‘아이캔서치 15 Plus’ 내년 1월 출시",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018206",
+      "source": "의학신문",
+      "pubDate": "2026-12-07T10:08:19.000Z"
     },
     {
       "title": "유럽 데이터센터, 전력망 연결까지 평균 6.1년…AI 확산에 병목 심화",
@@ -46,7 +108,7 @@
       "source": "의학신문",
       "pubDate": "2026-12-07T08:25:53.000Z",
       "popular": true,
-      "rank": 8
+      "rank": 6
     },
     {
       "title": "딥노이드, 의료 AI 모델 '메드제로' 개발…구글과 성능 경쟁",
@@ -115,6 +177,24 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550734",
       "source": "약사공론",
       "pubDate": "2026-12-07T05:49:00.000Z"
+    },
+    {
+      "title": "음성군, 내년 'AI 통합 인허가 사전진단 서비스' 시행",
+      "link": "https://www.yna.co.kr/view/AKR20261207078100064",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-07T02:37:35.000Z"
+    },
+    {
+      "title": "그레이코트 리서치, 만성 신부전 고양이 보호자 상담 AI ‘올리버’ 공개",
+      "link": "https://www.mk.co.kr/news/it/12227602",
+      "source": "매일경제",
+      "pubDate": "2026-12-07T02:15:58.000Z"
+    },
+    {
+      "title": "“AI 잘다룬다 자소서 도배했는데”…기업 입장선 ‘꼴찌스펙’이었다",
+      "link": "https://www.mk.co.kr/news/society/12227578",
+      "source": "매일경제",
+      "pubDate": "2026-12-07T02:07:53.000Z"
     },
     {
       "title": "원주시보건소, 스마트기기로 어르신 319명 건강관리 지원",
@@ -6353,90 +6433,6 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549122",
       "source": "약사공론",
       "pubDate": "2026-11-17T10:12:53.000Z"
-    },
-    {
-      "title": "“소·돼지 등급 AI로 신속판정··· K축산 경쟁력 키울 것”",
-      "link": "https://www.mk.co.kr/news/economy/12211554",
-      "source": "매일경제",
-      "pubDate": "2026-11-17T10:10:59.000Z"
-    },
-    {
-      "title": "[행사] 가톨릭대 보건의료경영대학원, 제5차 학술세미나 개최",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415506",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-17T09:52:03.000Z"
-    },
-    {
-      "title": "보건산업진흥원, AI 신약개발 경진대회 우수팀 7개 선정",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016571",
-      "source": "의학신문",
-      "pubDate": "2026-11-17T09:45:17.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "부산 핑이비인후과 김나령 음성언어치료사, 한국언어치료학회 학술대회 우수논문상 수상",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242521",
-      "source": "라포르시안",
-      "pubDate": "2026-11-17T09:45:00.000Z"
-    },
-    {
-      "title": "가톨릭대 보건의료경영대학원, AI 활용 학술세미나 개최",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016576",
-      "source": "의학신문",
-      "pubDate": "2026-11-17T09:43:28.000Z"
-    },
-    {
-      "title": "숨빗AI, 시리즈A 120억 투자 유치…“생성형 AI 제품군 확대”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242516",
-      "source": "라포르시안",
-      "pubDate": "2026-11-17T09:38:00.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "한림대강남성심병원 김중일 교수팀, 대한정형외과컴퓨터수술학회 학술상 수상",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016584",
-      "source": "의학신문",
-      "pubDate": "2026-11-17T09:37:18.000Z"
-    },
-    {
-      "title": "보산진, '제4회 AI 신약개발 경진대회' 시상식…7개 팀 수상",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=421985",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-17T09:29:01.000Z"
-    },
-    {
-      "title": "의료 AI 논문만 '17편'…북미영상의학회 정조준한 루닛",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415501",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-17T09:18:51.000Z"
-    },
-    {
-      "title": "로킷헬스케어, 이노피아테크 인수 추진…스마트병원 시장 진출",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415499",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-17T09:18:42.000Z"
-    },
-    {
-      "title": "국가생명윤리정책원-한국연구재단, IRB 활성화 등 업무협약 체결",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242517",
-      "source": "라포르시안",
-      "pubDate": "2026-11-17T09:10:00.000Z"
-    },
-    {
-      "title": "수술 흐름 읽는 AI 개발, 지능형 수술로봇 기반 마련",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=98933",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-17T09:00:59.000Z",
-      "popular": true,
-      "rank": 5
-    },
-    {
-      "title": "대한약국학회, 12월 6일 정기학술대회…AI 시대 약사 역할 조명",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=421976",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-17T08:59:34.000Z"
     }
   ]
 }
