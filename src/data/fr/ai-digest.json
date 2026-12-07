@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-07T11:21:59.873Z",
-  "source": "ZDNet France·franceinfo·Le Monde·Les Échos·Challenges·Numerama·Silicon.fr·Sud Ouest·France 24·La Tribune·Les Numériques·Sciences et Avenir·20 Minutes·Le Parisien·Libération·Europe 1·DSIH·La Croix·Ouest-France·Le Figaro·CNIL·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-07T15:20:29.395Z",
+  "source": "Numerama·ZDNet France·franceinfo·Le Monde·Les Échos·Challenges·Silicon.fr·Sud Ouest·France 24·La Tribune·Les Numériques·Sciences et Avenir·20 Minutes·Le Parisien·Libération·Europe 1·DSIH·La Croix·Ouest-France·Le Figaro·CNIL·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "« Une sorte de régime réglementaire secret » : en coulisses, la NSA aurait déjà gelé les travaux d’Anthropic, OpenAI et Google sur le chiffrement",
+      "link": "https://www.numerama.com/cyberguerre/2394345-une-sorte-de-regime-reglementaire-secret-en-coulisses-la-nsa-aurait-deja-gele-les-travaux-danthropic-openai-et-google-sur-le-chiffrement.html",
+      "source": "Numerama",
+      "pubDate": "2026-12-07T11:23:03.000Z"
+    },
     {
       "title": "ZDNET Morning 07/12/2026 : L'affaire Nvidia prend un tournant judiciaire, YouTube durcit sa politique IA, BMW écarte Apple CarPlay Ultra,...",
       "link": "https://www.zdnet.fr/actualites/zdnet-morning-07-12-2026-laffaire-nvidia-prend-un-tournant-judiciaire-youtube-durcit-sa-politique-ia-bmw-ecarte-apple-carplay-ultra-509379.htm#xtor=RSS-1",
@@ -18,13 +24,19 @@
       "title": "L’IA accélère la recherche dans les laboratoires pharmaceutiques, sans encore réaliser de miracles",
       "link": "https://www.lemonde.fr/economie/article/2026/12/07/l-ia-accelere-la-recherche-dans-les-laboratoires-pharmaceutiques-sans-encore-realiser-de-miracles_6819089_3234.html",
       "source": "Le Monde",
-      "pubDate": "2026-12-07T09:00:10.000Z"
+      "pubDate": "2026-12-07T09:00:04.000Z"
     },
     {
       "title": "L'intelligence artificielle g&#xE8;re d&#xE9;sormais les cyberattaques quasiment en autonomie, \"avec un pirate qui la regarde travailler\"",
       "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/enquete-l-intelligence-artificielle-gere-desormais-les-cyberattaques-quasiment-en-autonomie-avec-un-pirate-qui-la-regarde-travailler_8313006.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
       "pubDate": "2026-12-07T05:17:39.000Z"
+    },
+    {
+      "title": "L’Etat facilite l’endettement des entreprises pour adopter l’IA",
+      "link": "https://www.zdnet.fr/actualites/letat-facilite-lendettement-des-entreprises-pour-adopter-lia-509395.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-07T01:12:46.000Z"
     },
     {
       "title": "Cybersécurité : Anthropic et OpenAI accélèrent sur le chiffrement post-quantique",
@@ -375,15 +387,15 @@
       "pubDate": "2026-11-25T08:00:11.000Z"
     },
     {
-      "title": "Qu’est-ce qu’Artex, ce logiciel d’intrusion dopé à l’IA qui fait trembler le monde de la cybersécurité",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOFFGeWJXR0otZEJTZTBKRDlEZHhUQnhpWTlqNXlvMkhJdGNNYUlKR2dxaGl1d3FEX1hUZzNoekRFZjdsVU9XTkRnR1N1dWs4ZkV6amM4RFZ3QWg4TzRhUFRDNkxwVFZQVkNmUTh2UzZSdE9vWnJETS1TQV9wRzEwZ3RsaW9GRlg1TDd0akVBMEFveDRrTVJUTXM1cGJuNFpJUk9rVzVZbHVjUlc5WkowV1ozMHFNV3hyUEhjbk5TNk5JWkZHQnBJX1pFcHRLRGpZSlplZWNYV2hmT1gwUUxieDZXWTVPVjM3OUYxRXJwU2U3Q2hQd3V4V21DZXRjT3c?oc=5",
-      "source": "Libération",
-      "pubDate": "2026-11-25T08:00:00.000Z"
-    },
-    {
       "title": "« Nous serons remplacés par l’IA sur l’ensemble des métiers » : l’alerte d’Arthur Bataille, spécialiste de la cybersécurité",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNmpHd3lfeWc5cDNTeEhNQmlZQkQyVnJwUzFudTk5LU1jMGxYMkFjcUxiSmJCQVVoQjFoMTFtZUk2X3poM0tldzhwNFMxRmtwUjJFdU5BQUFwYVRvX2U4UktsR19GYnBvTlhqSDFKNlZhck9KRWZ4akxtWWEtaUItOC1UWVFVbGhwRnFtN3lGR3hkaTVDOTI3bEhmSnBhTEd5ZElIRkVpV0lRdWJFWkJCOXN1Y0VhVjhOVFhIRXEzTzM4bEdTbXRXQUhiZ2lnd0wxQWxkWTFwQVZGS2Z5UTBUVWtfVTBVWG1wb1FtLVlwRXNmVjhKSWxkWnhCdmlqYUZGV1liMTJkTUxlTGFL?oc=5",
       "source": "Le Figaro",
+      "pubDate": "2026-11-25T08:00:00.000Z"
+    },
+    {
+      "title": "Qu’est-ce qu’Artex, ce logiciel d’intrusion dopé à l’IA qui fait trembler le monde de la cybersécurité",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOFFGeWJXR0otZEJTZTBKRDlEZHhUQnhpWTlqNXlvMkhJdGNNYUlKR2dxaGl1d3FEX1hUZzNoekRFZjdsVU9XTkRnR1N1dWs4ZkV6amM4RFZ3QWg4TzRhUFRDNkxwVFZQVkNmUTh2UzZSdE9vWnJETS1TQV9wRzEwZ3RsaW9GRlg1TDd0akVBMEFveDRrTVJUTXM1cGJuNFpJUk9rVzVZbHVjUlc5WkowV1ozMHFNV3hyUEhjbk5TNk5JWkZHQnBJX1pFcHRLRGpZSlplZWNYV2hmT1gwUUxieDZXWTVPVjM3OUYxRXJwU2U3Q2hQd3V4V21DZXRjT3c?oc=5",
+      "source": "Libération",
       "pubDate": "2026-11-25T08:00:00.000Z"
     },
     {

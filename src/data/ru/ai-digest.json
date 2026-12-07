@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-07T11:18:59.175Z",
+  "updatedAt": "2026-12-07T15:17:30.445Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "В ИИ-сервисе «Проверка договоров» от «КонсультантПлюс» появился новый функционал",
+      "link": "https://www.cnews.ru/news/line/2026-12-07_v_ii-servise_proverka_dogovorov",
+      "source": "CNews",
+      "pubDate": "2026-12-07T14:47:00.000Z"
+    },
+    {
+      "title": "Мы не строили агента: ИИ-ревью кода 1С как обычная CI-джоба",
+      "link": "https://habr.com/ru/companies/ru_mts/articles/1115944/?utm_campaign=1115944&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-07T13:08:30.000Z"
+    },
+    {
+      "title": "ИИ для решения задач бизнеса: что реально умеют системы управления проектами",
+      "link": "https://habr.com/ru/companies/shtab/articles/1116940/?utm_campaign=1116940&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-07T12:31:00.000Z"
+    },
+    {
+      "title": "Сам себе разработчик: как аналитику собрать полезный инструмент с помощью ИИ",
+      "link": "https://habr.com/ru/companies/avito/articles/1115956/?utm_campaign=1115956&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-07T11:56:55.000Z"
+    },
     {
       "title": "Онлайн-платформа WEYRO запускает собственный MCP-сервер для корпоративных ИИ-агентов",
       "link": "https://www.cnews.ru/news/top/2026-12-07_poyavilas_rossjiskaya_platforma",
@@ -1777,30 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-11-23_ii-pomoshchnik_po_matematike",
       "source": "CNews",
       "pubDate": "2026-11-23T14:38:00.000Z"
-    },
-    {
-      "title": "[Перевод] ИИ оказался внимательнее и заметил кровоизлияние, а врач — нет",
-      "link": "https://habr.com/ru/companies/speshu_ai/articles/1111386/?utm_campaign=1111386&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-23T14:35:57.000Z"
-    },
-    {
-      "title": "Первый в России офис с цифровым сотрудником: как устроен ИИ‑аватар",
-      "link": "https://habr.com/ru/companies/speshu_ai/articles/1111376/?utm_campaign=1111376&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-23T14:22:02.000Z"
-    },
-    {
-      "title": "Замахнёмся на святое: можно ли заменить топ-менеджера Газпрома ИИ-агентом?",
-      "link": "https://habr.com/ru/articles/1111348/?utm_campaign=1111348&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-23T13:45:27.000Z"
-    },
-    {
-      "title": "ИИ ускоряет разработку. Но разработчикам всё сложнее понимать код от ИИ: исследование 11 000+ специалистов",
-      "link": "https://habr.com/ru/companies/T1Holding/articles/1110664/?utm_campaign=1110664&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-23T12:27:31.000Z"
     }
   ]
 }
