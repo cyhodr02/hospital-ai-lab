@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-07T08:02:36.599Z",
-  "source": "franceinfo·Les Échos·Challenges·Numerama·Silicon.fr·Le Monde·Sud Ouest·France 24·La Tribune·ZDNet France·Les Numériques·Sciences et Avenir·20 Minutes·Le Parisien·Libération·Europe 1·DSIH·La Croix·Ouest-France·Le Figaro·CNIL·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-07T11:21:59.873Z",
+  "source": "ZDNet France·franceinfo·Le Monde·Les Échos·Challenges·Numerama·Silicon.fr·Sud Ouest·France 24·La Tribune·Les Numériques·Sciences et Avenir·20 Minutes·Le Parisien·Libération·Europe 1·DSIH·La Croix·Ouest-France·Le Figaro·CNIL·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "ZDNET Morning 07/12/2026 : L'affaire Nvidia prend un tournant judiciaire, YouTube durcit sa politique IA, BMW écarte Apple CarPlay Ultra,...",
+      "link": "https://www.zdnet.fr/actualites/zdnet-morning-07-12-2026-laffaire-nvidia-prend-un-tournant-judiciaire-youtube-durcit-sa-politique-ia-bmw-ecarte-apple-carplay-ultra-509379.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-07T10:12:12.000Z"
+    },
+    {
+      "title": "\"Je n'ai pas l'intention d'aller qu&#xE9;mander un poste\"&#xA0;: Natacha Polony exclut tout ralliement &#xE0; un gouvernement RN",
+      "link": "https://www.franceinfo.fr/elections/je-n-ai-pas-l-intention-d-aller-quemander-un-poste-natacha-polony-exclut-tout-ralliement-a-un-gouvernement-rn_8317899.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "pubDate": "2026-12-07T09:36:39.000Z"
+    },
+    {
+      "title": "L’IA accélère la recherche dans les laboratoires pharmaceutiques, sans encore réaliser de miracles",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/07/l-ia-accelere-la-recherche-dans-les-laboratoires-pharmaceutiques-sans-encore-realiser-de-miracles_6819089_3234.html",
+      "source": "Le Monde",
+      "pubDate": "2026-12-07T09:00:10.000Z"
+    },
     {
       "title": "L'intelligence artificielle g&#xE8;re d&#xE9;sormais les cyberattaques quasiment en autonomie, \"avec un pirate qui la regarde travailler\"",
       "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/enquete-l-intelligence-artificielle-gere-desormais-les-cyberattaques-quasiment-en-autonomie-avec-un-pirate-qui-la-regarde-travailler_8313006.html#xtor=RSS-3-[lestitres]",
@@ -537,6 +555,12 @@
       "pubDate": "2026-11-19T10:06:32.000Z"
     },
     {
+      "title": "Cette étude qui montre combien l'IA bouleverse déjà le marché de l'emploi pour les cols blancs",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMms0dE00eFdkX1JINmN6ell5N3d6MW4xVGc5SzdEQmVNUHBPbWlTQ0ZQS0N2S1VpeUFCdWRhQ2dUdFhzYjZjNU43bVV5Q1pGTnAwRE9tZFpvVDdNMDUzSlVZbFdmQlFMUzB4ZUNHdi12NmRuSHFuZTBXS01WOU92a2htRGtrWlI1cGJtUXpfRmg5MTRVSG92bWhaMUpKQ3llVk9OOU40TjlpTXd3X0lBUW96Z1hpMXlZMW9WSzNOQlVlTk9HZkxnSjJwSUlESHdVcmF0UEo4aHRlTm5HRGZQRXdZLWpaQVU?oc=5",
+      "source": "Les Échos",
+      "pubDate": "2026-11-19T08:00:00.000Z"
+    },
+    {
       "title": "Cybersécurité : le gouvernement va consacrer 200 millions d'euros pour mieux utiliser l'intelligence artificielle dans la lutte contre les cyberattaques",
       "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbHlUZVltZHZlUlNVMzVTQ29PaGdON1BwZmh2OEZpckVsWGI5MTZac2hPeGM4NlE2RzNaZkhzeWVHQmhaamJqMTJPeGVoMllaNDVQSTlLaGlNYjhqMk9GcFFYVVNSSDF3ZmtTRDc4dVdVb0FGVkFnWEZKYzktMmNTTnk4ZHg2eDMyVnhBX1pFNVdMMXZ1WXltMHh0SElyRVIwcVlZcm9Zbk8xYVZKOG5jb1Fkb0ZlYlZBZjY4S3E3MFY3SlE4TzJKLUo2U2FnZWxRUmRqR2lSUU01MENUQ1VwZ215dE1mZHVEUnZ6eGFGN295NGhyelo1cXJicmtYYTVjUkxRN3c2c2VVWnRmUEw4VmRJb2RvXzF5WmdSNl9XODMtZmZPTnBmd0NjQmxEZDQ?oc=5",
       "source": "franceinfo",
@@ -552,12 +576,6 @@
       "title": "Donald Trump se dit opposé «à toute forme de réglementation mondialiste» de l'IA «presque entièrement bénéfique»",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRzY4bUhVUkROdnp5a0pvQVJNSlZRUmNqSTlsLW4tNkYtR29pSXJZeXUyX0Z3NlFGeUpySTd1alRJczRvUlVwUm1BYjR3NW9qNkxFUGN4QlAxLTJuSjd2YUJwRy1ibEhSWkNUel9VbXduOXNIczFrc1hJd3Q3WDUyVk82Tm8xbURpcGNFTFlQUVd5eXBObmlTbXF0UlhRYzN2dFp0VmZzMG94VUZCaFRFb292bjNObElvTlJnb1ZEcV9IRGdoWlF1aC1uWkJpa0h5T3l5TDVGdk1mVVFCZ0dLbzMyblZ4dE1zb2Z4QlBZRFA?oc=5",
       "source": "Le Figaro",
-      "pubDate": "2026-11-19T08:00:00.000Z"
-    },
-    {
-      "title": "Cette étude qui montre combien l'IA bouleverse déjà le marché de l'emploi pour les cols blancs",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNMms0dE00eFdkX1JINmN6ell5N3d6MW4xVGc5SzdEQmVNUHBPbWlTQ0ZQS0N2S1VpeUFCdWRhQ2dUdFhzYjZjNU43bVV5Q1pGTnAwRE9tZFpvVDdNMDUzSlVZbFdmQlFMUzB4ZUNHdi12NmRuSHFuZTBXS01WOU92a2htRGtrWlI1cGJtUXpfRmg5MTRVSG92bWhaMUpKQ3llVk9OOU40TjlpTXd3X0lBUW96Z1hpMXlZMW9WSzNOQlVlTk9HZkxnSjJwSUlESHdVcmF0UEo4aHRlTm5HRGZQRXdZLWpaQVU?oc=5",
-      "source": "Les Échos",
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
@@ -657,15 +675,15 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
-      "source": "Les Échos",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
       "source": "La Croix",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
+      "source": "Les Échos",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -882,6 +900,12 @@
       "title": "Souveraineté et emplois : quelle est la feuille de route du gouvernement en matière d’intelligence artificielle ?",
       "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOZmF0NUo4MkVoWGg1SjA4TkRZOHZSZUtSVVh1Y0VSUk1wQTgxeDRrZlRDOE1Mel9ZS2gwR0M4NWgyZ0ppMU9UV042eEVKd1FUZGdzaU83azBSdmNLVnB6YV9ZSTcxckxfenhwYllTa3JJV0tsYUtFOG9KaW9SdHJMOENMMjh5a19fTXBHU3VKS3ZmdG1fOHZlNkhpMVFObG5sUUgyaTl2Zk16WkpHVGlIa0ZSd2RFRWszdHJjNUJLaENSbHRHbG9hbFdNUGVHRVV5eVBrMXZvQ1BfbUswWDFQR0JNNEdpdWZzb1JWOA?oc=5",
       "source": "Public Sénat",
+      "pubDate": "2026-11-06T08:00:00.000Z"
+    },
+    {
+      "title": "L'intelligence artificielle pousse des patients à contester leur diagnostic : 38% des soignants l'ont constaté, selon un baromètre",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUDFrcWpIZU16cW8tRUhzT0lCWkpxVEJRbVhBd19Dc0JGeUpta3RqaGYtTEtmQWlZcjE1cURlYmoyQklxNGxFZVBaS003U2JOMlBLclJrLU50RWZ1MHZUVGJKWjhtVy1QVVctSkY5ckEwNXR1dDQ1ZzNIUWNRNUN0ZjBYTXhlN3poQ2EtQ3BOd0xNZWpyMjZvcTNtVDd1LU85SmJhYmsyUDdTZWdOZnJ6WkZ2cjN2N0F3WjNWY0hxb3daWUlqRDYzSFpBTXhKaEhFRmlELVp0dlBHeXVYNVRkTGdSM2dBMEhlU1NtRDIzS3k1TGh6alg3NEdiZGhxMGl3?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-11-06T08:00:00.000Z"
     },
     {

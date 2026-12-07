@@ -1,7 +1,85 @@
 {
-  "updatedAt": "2026-12-07T07:46:45.667Z",
+  "updatedAt": "2026-12-07T11:18:59.175Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Онлайн-платформа WEYRO запускает собственный MCP-сервер для корпоративных ИИ-агентов",
+      "link": "https://www.cnews.ru/news/top/2026-12-07_poyavilas_rossjiskaya_platforma",
+      "source": "CNews",
+      "pubDate": "2026-12-07T10:41:00.000Z"
+    },
+    {
+      "title": "«ТендерПро»: спрос на разработку ИИ-ассистентов для бизнеса вырос на 180%",
+      "link": "https://www.cnews.ru/news/line/2026-12-07_tenderpro_spros_na_razrabotku",
+      "source": "CNews",
+      "pubDate": "2026-12-07T09:38:00.000Z"
+    },
+    {
+      "title": "iTProtect: каждая вторая российская компания уже использует или тестирует корпоративных ИИ-агентов",
+      "link": "https://www.cnews.ru/news/line/2026-12-07_itprotect_kazhdaya_vtoraya_rossijskaya",
+      "source": "CNews",
+      "pubDate": "2026-12-07T09:33:00.000Z"
+    },
+    {
+      "title": "Интерфейс 1990 года, нейросеть 2026-го: AI-агент и человек разбирают сбои в одном окне Turbo Vision",
+      "link": "https://habr.com/ru/articles/1116804/?utm_campaign=1116804&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-07T09:10:49.000Z"
+    },
+    {
+      "title": "Купил по API модель на 400B, а отвечает мелкая в кривом INT4: как криптографически поймать подмену LLM",
+      "link": "https://habr.com/ru/articles/1116660/?utm_campaign=1116660&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-07T09:08:53.000Z"
+    },
+    {
+      "title": "AI Gateway в эксплуатации: где теряются секунды между чатом и моделью",
+      "link": "https://habr.com/ru/companies/agima/articles/1116118/?utm_campaign=1116118&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-07T09:03:52.000Z"
+    },
+    {
+      "title": "Российская ИТ-компания выведет на рынок новые решения на базе ИИ при поддержке «Корпорации МСП»",
+      "link": "https://www.cnews.ru/news/line/2026-12-07_rossijskaya_it-kompaniya_vyvedet",
+      "source": "CNews",
+      "pubDate": "2026-12-07T08:53:00.000Z"
+    },
+    {
+      "title": "АНБ США может ограничить криптографические исследования с использованием ИИ",
+      "link": "https://habr.com/ru/articles/1116784/?utm_campaign=1116784&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-07T08:47:50.000Z"
+    },
+    {
+      "title": "Gemini 4 по API: цены различаются в 20 раз. Прайсы 8 сервисов и четыре места, где легко посчитать не то",
+      "link": "https://habr.com/ru/articles/1116782/?utm_campaign=1116782&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-07T08:43:08.000Z"
+    },
+    {
+      "title": "Modern Web Guidance: шпаргалка от Chrome для ИИ-агентов и 213 устаревших мест в нашем фронтенде",
+      "link": "https://habr.com/ru/articles/1116498/?utm_campaign=1116498&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-07T08:37:49.000Z"
+    },
+    {
+      "title": "Внедрение SDD в AI-first разработку без бюрократии",
+      "link": "https://habr.com/ru/articles/1116770/?utm_campaign=1116770&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-07T08:21:17.000Z"
+    },
+    {
+      "title": "GreenData подтвердила совместимость ИИ-платформы с СУБД FTData",
+      "link": "https://www.cnews.ru/news/line/2026-12-07_greendata_podtverdila_sovmestimost",
+      "source": "CNews",
+      "pubDate": "2026-12-07T08:03:00.000Z"
+    },
+    {
+      "title": "Минпросвещения представит специализированную модель ИИ для школ в сентябре 2027 года",
+      "link": "https://habr.com/ru/articles/1116754/?utm_campaign=1116754&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-07T07:59:14.000Z"
+    },
     {
       "title": "[Перевод] Как ИИ-агенты копируют уязвимости из существующего кода",
       "link": "https://habr.com/ru/articles/1116670/?utm_campaign=1116670&utm_source=habrahabr&utm_medium=rss",
@@ -1723,84 +1801,6 @@
       "link": "https://habr.com/ru/companies/T1Holding/articles/1110664/?utm_campaign=1110664&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-23T12:27:31.000Z"
-    },
-    {
-      "title": "ПСБ расширил возможности ИИ-ассистента «Катюша» для бизнеса",
-      "link": "https://www.cnews.ru/news/top/2026-11-23_psb_rasshiril_vozmozhnosti",
-      "source": "CNews",
-      "pubDate": "2026-11-23T11:57:00.000Z"
-    },
-    {
-      "title": "Ролик о моей MMO-платформе за час вместо 12: сцены готовит нейросеть для создания игр — создание сервера MMORPG, ч. 23",
-      "link": "https://habr.com/ru/articles/1111140/?utm_campaign=1111140&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-23T11:26:18.000Z"
-    },
-    {
-      "title": "ГК «Солар»: в ИИ-сервисах на 200% выросло количество уязвимостей",
-      "link": "https://www.cnews.ru/news/line/2026-11-23_gk_solar_v_ii-servisah",
-      "source": "CNews",
-      "pubDate": "2026-11-23T11:20:00.000Z"
-    },
-    {
-      "title": "Как заставить LLM не врать в цифрах: код считает, модель формулирует",
-      "link": "https://habr.com/ru/articles/1111224/?utm_campaign=1111224&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-23T11:16:23.000Z"
-    },
-    {
-      "title": "Какой моделью читать старинные документы: тест конфигураций LLM на рукописях XVIII-XIX веков",
-      "link": "https://habr.com/ru/articles/1111214/?utm_campaign=1111214&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-23T11:14:19.000Z"
-    },
-    {
-      "title": "В «СберУниверситете» оценили ИИ-зрелость финансовых подразделений",
-      "link": "https://www.cnews.ru/news/line/2026-11-23_v_sberuniversitete_otsenili",
-      "source": "CNews",
-      "pubDate": "2026-11-23T10:18:00.000Z"
-    },
-    {
-      "title": "«К2Тех» ускорила внесение данных в корпоративную CRM вдвое с помощью ИИ-агента",
-      "link": "https://www.cnews.ru/news/line/2026-11-23_k2teh_uskorila_vnesenie",
-      "source": "CNews",
-      "pubDate": "2026-11-23T10:15:00.000Z"
-    },
-    {
-      "title": "Лучшие нейросети для генерации изображений в конце 2026: Nano Banana 2.1, Seedream 5.5 и ещё 6 моделей на 8 задачах",
-      "link": "https://habr.com/ru/companies/syntx_ai/articles/1110828/?utm_campaign=1110828&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-23T09:30:12.000Z"
-    },
-    {
-      "title": "Signal ограничил создание скриншотов из‑за ИИ‑агентов",
-      "link": "https://habr.com/ru/articles/1111110/?utm_campaign=1111110&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-23T09:27:54.000Z"
-    },
-    {
-      "title": "Британский стартап Spotta использует ИИ в ловушках для клопов в гостиницах",
-      "link": "https://habr.com/ru/articles/1111100/?utm_campaign=1111100&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-23T09:05:54.000Z"
-    },
-    {
-      "title": "Долг понимания: мечтают ли ИИ-агенты о риск-менеджменте?",
-      "link": "https://habr.com/ru/companies/alfa/articles/1108834/?utm_campaign=1108834&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-23T08:47:17.000Z"
-    },
-    {
-      "title": "На россиян напал ИИ-сервис. Приложение для обработки фото ворует деньги со счетов",
-      "link": "https://www.cnews.ru/news/top/2026-11-23_opasnoe_prilozhenie_pod_vidom",
-      "source": "CNews",
-      "pubDate": "2026-11-23T08:10:00.000Z"
-    },
-    {
-      "title": "Semantica AI привлекла инвестиции ФРИИ",
-      "link": "https://www.cnews.ru/news/line/2026-11-23_semantica_ai_privlekla_investitsii",
-      "source": "CNews",
-      "pubDate": "2026-11-23T07:45:00.000Z"
     }
   ]
 }
