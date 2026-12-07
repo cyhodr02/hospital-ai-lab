@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-07T13:59:17.310Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · NEJM AI · MIT Technology Review · Radiology Business · BBC News",
+  "updatedAt": "2026-12-07T15:44:21.524Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · MIT Technology Review · NEJM AI · BBC News",
   "items": [
+    {
+      "title": "9 Big Tech health system partnerships",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/9-big-tech-health-system-partnerships-3/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-07T15:35:04.000Z"
+    },
+    {
+      "title": "What Medical Coding Teaches Every Health System About AI Adoption",
+      "link": "https://medcitynews.com/2026/12/what-medical-coding-teaches-every-health-system-about-ai-adoption/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-07T14:51:00.000Z"
+    },
     {
       "title": "States are writing their own playbook as federal health AI rules remain murky",
       "link": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
