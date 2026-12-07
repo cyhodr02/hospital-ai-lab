@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-06T00:40:33.790Z",
+  "checkedAt": "2026-12-07T00:45:46.163Z",
   "readOk": 1,
   "total": 10,
   "laws": [
@@ -24,7 +24,7 @@
       "current": "Mon, 09 Sep 2024 08:09:45 GMT | 276863 | W/\"4397f-191d5d4e528\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-06T00:38:54.945Z",
+      "lastRead": "2026-12-07T00:43:57.686Z",
       "error": null
     },
     {
@@ -61,7 +61,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-11-15T09:45:56.520Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "error": "unable to verify the first certificate"
     },
     {
       "id": "doh-retention",
@@ -73,7 +73,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-11-15T09:45:57.306Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "error": "unable to verify the first certificate"
     },
     {
       "id": "doh-analytics",
@@ -85,7 +85,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-11-15T09:45:59.005Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "error": "unable to verify the first certificate"
     },
     {
       "id": "doh-mdr",
@@ -97,7 +97,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-11-15T09:45:59.897Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "error": "unable to verify the first certificate"
     },
     {
       "id": "doh-cyber",
@@ -109,7 +109,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-11-15T09:46:00.711Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "error": "unable to verify the first certificate"
     },
     {
       "id": "doh-hie",
@@ -121,7 +121,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-11-15T09:46:01.531Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "error": "unable to verify the first certificate"
     }
   ]
 }
