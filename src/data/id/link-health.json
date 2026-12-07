@@ -1,8 +1,13 @@
 {
-  "checkedAt": "2026-12-07T00:42:18.190Z",
+  "checkedAt": "2026-12-07T20:15:57.196Z",
   "total": 79,
-  "ok": 79,
-  "unknown": 0,
-  "unknownList": [],
+  "ok": 78,
+  "unknown": 1,
+  "unknownList": [
+    {
+      "url": "https://www.kemkes.go.id/id/kemenkes-luncurkan-satusehat-rme-rekam-medis-pasien-terintegrasi-secara-nasional",
+      "status": 0
+    }
+  ],
   "dead": []
 }
