@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-07T08:24:50.234Z",
-  "source": "CBnews・厚生労働省・デジタル庁",
+  "updatedAt": "2026-12-07T10:56:06.169Z",
+  "source": "CBnews・厚生労働省・デジタル庁 · CBnews · 朝日新聞 · デジタル庁 · Yahoo!ニュース · 厚生労働省",
   "items": [
+    {
+      "title": "分野特化のバーティカルAI戦略、医療や製造業など19領域で工程表",
+      "link": "http://www.asahi.com/articles/ASVD734TYVD7UTFL01RM.html?ref=rss",
+      "source": "朝日新聞",
+      "pubDate": "2026-12-07T10:30:00.000Z"
+    },
+    {
+      "title": "政府がAI「加速化プラン」 介護や建設分野で人手不足解消めざす",
+      "link": "http://www.asahi.com/articles/ASVD734F9VD7ULFA00BM.html?ref=rss",
+      "source": "朝日新聞",
+      "pubDate": "2026-12-07T10:00:18.000Z"
+    },
+    {
+      "title": "AI・デジタル改革推進会議（第2回）の決定事項等（AI・デジタル改革中間整理の資料等）を掲載しました",
+      "link": "https://www.digital.go.jp/councils/ai_digital",
+      "source": "デジタル庁",
+      "pubDate": "2026-12-07T09:37:51.000Z"
+    },
+    {
+      "title": "病院のAI導入率、31年に50％へ 政府-AXの社会実装へ加速化プラン策定",
+      "link": "https://www.cbnews.jp/news/entry/20261207173153",
+      "source": "CBnews",
+      "pubDate": "2026-12-07T08:55:00.000Z"
+    },
     {
       "title": "意見招請：PMH（自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub））に関する工程管理等支援業務を掲載しました",
       "link": "https://www.digital.go.jp/procurement",
