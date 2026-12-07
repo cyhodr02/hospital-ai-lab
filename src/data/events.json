@@ -1,13 +1,73 @@
 {
-  "updatedAt": "2026-12-06T17:26:14.780Z",
+  "updatedAt": "2026-12-07T01:55:57.299Z",
   "items": [
+    {
+      "title": "스페이스X 사장 \"신입 엔지니어보다 용접공이 더 번다\"…AI가 바꾼 몸값",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720994",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-07T10:41:57.000Z"
+    },
+    {
+      "title": "성차의과학회·분당서울대병원, 국제학술대회 성료",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243328",
+      "source": "라포르시안",
+      "pubDate": "2026-12-07T10:15:29.000Z"
+    },
+    {
+      "title": "척추수술 후 감염 위험 AI로 예측…대구가톨릭대 연구 국제적 주목",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423495",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T09:03:04.000Z"
+    },
+    {
+      "title": "식약처, 의약품 개발 가이드라인 32건 공유",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423492",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T08:52:24.000Z"
+    },
+    {
+      "title": "의약품 개발에 쓰이는 AI 모아보니…검증 기준은 과제",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423462",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T06:02:00.000Z"
+    },
+    {
+      "title": "\"AI가 내놓은 답, 선택은 사람이…신약개발 융합인재 필요\"",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423463",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T06:00:00.000Z"
+    },
+    {
+      "title": "대한임상초음파학회 “AIㆍ정량 초음파로 진료 패러다임 전환”",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259756",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-07T05:56:00.000Z"
+    },
+    {
+      "title": "임민식 위원장, KMA POLICY 'KPIㆍAIㆍ온라인 개편' 제언",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259754",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-07T05:55:00.000Z"
+    },
+    {
+      "title": "순천향대천안병원, 전공의 대상 AI 워크숍…진료현장 적용 소개",
+      "link": "https://www.yna.co.kr/view/AKR20261207030000063",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-07T00:14:45.000Z"
+    },
+    {
+      "title": "K-바이오 엄지척…'아시아 시상식'서 잇단 수상",
+      "link": "https://www.newsis.com/view/NISX20261207_0003897954",
+      "source": "뉴시스",
+      "pubDate": "2026-12-06T23:47:30.000Z"
+    },
     {
       "title": "AI시대 변화하는 약국…약사의 새로운 역할 모색",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550788",
       "source": "약사공론",
       "pubDate": "2026-12-06T18:45:00.000Z",
       "popular": true,
-      "rank": 5
+      "rank": 3
     },
     {
       "title": "영국 MI6 국장 \"AI 전례 없는 위험 초래…중국과 위기 핫라인 구축해야\"",
@@ -21,7 +81,7 @@
       "source": "의협신문",
       "pubDate": "2026-12-06T15:02:00.000Z",
       "popular": true,
-      "rank": 2
+      "rank": 1
     },
     {
       "title": "[ZD브리핑] 델-구글-MS 참석 ACC2026 열린다",
@@ -1856,71 +1916,7 @@
       "link": "http://www.khanews.com/news/articleView.html?idxno=252763",
       "source": "병원신문",
       "pubDate": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "title": "인구 대전환 시대 '변화와 공존’ 해법 찾다",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492558&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-11-16T05:03:00.000Z"
-    },
-    {
-      "title": "홍승권 심평원장 “호스피스 현장 의견 경청… 합당한 보상 체계 마련”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242451",
-      "source": "라포르시안",
-      "pubDate": "2026-11-15T17:10:00.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "靑, 민·관·군 IT 자산 관리 체계 점검… AI 사이버 공격 대응",
-      "link": "https://www.newsis.com/view/NISX20261115_0003868621",
-      "source": "뉴시스",
-      "pubDate": "2026-11-15T06:06:07.000Z"
-    },
-    {
-      "title": "두산에너빌리티, 발전사들과 AI 기반 운영기술 공유",
-      "link": "https://zdnet.co.kr/view/?no=20261115105258",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-15T01:52:58.000Z"
-    },
-    {
-      "title": "“AI가 쓴 논문, 실제로 누가 만든 것인가”…JKMS 편집장의 질문",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044536",
-      "source": "청년의사",
-      "pubDate": "2026-11-13T21:35:35.000Z"
-    },
-    {
-      "title": "DHP 최윤섭 대표 “AI, 이미 의사 대체 중\"",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259300",
-      "source": "의약뉴스",
-      "pubDate": "2026-11-13T20:54:00.000Z"
-    },
-    {
-      "title": "성빈센트병원, 제3회 스마트의료 심포지엄 개최",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=252684",
-      "source": "병원신문",
-      "pubDate": "2026-11-13T06:22:00.000Z"
-    },
-    {
-      "title": "병원마다 다른 의료데이터, AI로 표준화…복지부, 자동화 기술 시제품 공개",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242441",
-      "source": "라포르시안",
-      "pubDate": "2026-11-13T05:57:46.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "AI 기반 의료데이터 표준화로 기관 간 정보 연계·활용 확대",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=421774",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-13T05:35:52.000Z"
-    },
-    {
-      "title": "성빈센트병원, 스마트의료 심포지엄 개최",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016397",
-      "source": "의학신문",
-      "pubDate": "2026-11-13T05:00:32.000Z"
     }
   ],
-  "source": "의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · ZDNet Korea · AI타임스 · 연합뉴스 · 보건복지부"
+  "source": "의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · ZDNet Korea · AI타임스 · 연합뉴스 · 보건복지부 · 뉴시스 · 디지털투데이"
 }
