@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-07T17:13:06.461Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
+  "updatedAt": "2026-12-07T21:09:03.721Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "유리 걷어내고 AI 입히고…영상 의료기기 부품 시장 새 바람",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416107",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-08T05:58:29.000Z"
+    },
     {
       "title": "AI 악용 보건의료인 국시 부정행위…외부 조력자까지 제재 추진",
       "link": "https://www.medipana.com/news/articleView.html?idxno=423589",
@@ -193,6 +199,14 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243360",
       "source": "라포르시안",
       "pubDate": "2026-12-07T14:29:26.000Z"
+    },
+    {
+      "title": "건보공단 ‘국보’ 공익캠페인, 대외 시상식 연달아 수상",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=253772",
+      "source": "병원신문",
+      "pubDate": "2026-12-07T14:26:55.000Z",
+      "popular": true,
+      "rank": 5
     },
     {
       "title": "마크로젠, 송도글로벌지놈센터 유전체 분석 역량 강화",
@@ -420,7 +434,9 @@
       "title": "\"현장 고민 AI로 풀어보자\"…한양대구리병원 해커톤 성료",
       "link": "https://www.khanews.com/news/articleView.html?idxno=253784",
       "source": "병원신문",
-      "pubDate": "2026-12-07T06:58:00.000Z"
+      "pubDate": "2026-12-07T06:58:00.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "원조국 넘어 '혁신 공급국'으로…게이츠재단이 주목한 한국의 힘",
@@ -440,7 +456,9 @@
       "title": "건보공단, ‘인공지능 윤리 준수기관’ 인증 마크 획득",
       "link": "https://www.khanews.com/news/articleView.html?idxno=253781",
       "source": "병원신문",
-      "pubDate": "2026-12-07T06:21:00.000Z"
+      "pubDate": "2026-12-07T06:21:00.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "동아ST, 도우와 AI솔루션 판매계약…\"디지털 헬스사업 확대\"",
@@ -991,14 +1009,14 @@
       "pubDate": "2026-12-04T04:23:55.000Z"
     },
     {
-      "title": "파킨슨 의심 환자 PET 줄일까…휴런이 제시한 MRI 선별법",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172333",
+      "title": "에어스메디컬 MRI로 본 감량…지방과 근육 따로 추적",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172342",
       "source": "메디칼타임즈",
       "pubDate": "2026-12-04T03:00:00.000Z"
     },
     {
-      "title": "에어스메디컬 MRI로 본 감량…지방과 근육 따로 추적",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172342",
+      "title": "파킨슨 의심 환자 PET 줄일까…휴런이 제시한 MRI 선별법",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172333",
       "source": "메디칼타임즈",
       "pubDate": "2026-12-04T03:00:00.000Z"
     },
@@ -6405,18 +6423,6 @@
       "link": "https://www.yna.co.kr/view/AKR20261118142900061",
       "source": "연합뉴스",
       "pubDate": "2026-11-18T07:15:18.000Z"
-    },
-    {
-      "title": "인하대병원 개방형실험실, 바이오기업 글로벌 사업화 교두보 확대",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016671",
-      "source": "의학신문",
-      "pubDate": "2026-11-18T07:01:22.000Z"
-    },
-    {
-      "title": "카카오, 공공혁신 보고서 발간…민원 챗봇 등 우수사례 30건",
-      "link": "https://www.yna.co.kr/view/AKR20261118137800017",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-18T06:49:43.000Z"
     }
   ]
 }
