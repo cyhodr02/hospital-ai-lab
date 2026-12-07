@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T14:06:54.309Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Le Parisien · Egora · Hospimedia · Sud Ouest · Les Échos · Ouest-France · franceinfo · Libération · 20 Minutes · France 24",
+  "updatedAt": "2026-12-07T15:49:43.951Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Le Parisien · Egora · Hospimedia · Sud Ouest · Les Échos · Ouest-France · franceinfo · Libération · 20 Minutes · France 24 · Europe 1",
   "items": [
     {
       "title": "Assistant IA de Doctolib : pour en profiter, il faudra consentir",
@@ -13,6 +13,12 @@
       "link": "https://www.franceinfo.fr/societe/education/blocage-des-lycees/ai-je-sacrifie-mes-enfants-en-les-mettant-dans-le-public-dans-les-lycees-bloques-le-grand-desarroi-des-parents-d-eleves_8312322.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
       "pubDate": "2026-12-07T04:55:13.000Z"
+    },
+    {
+      "title": "Si RSA tombe demain, c’est l’inventaire qui vous sauvera",
+      "link": "https://dsih.fr/articles/6496/si-rsa-tombe-demain-cest-linventaire-qui-vous-sauvera",
+      "source": "DSIH",
+      "pubDate": "2026-12-07T00:00:00.000Z"
     },
     {
       "title": "Escroqueries : comment ces médecins voient leur image et leur voix détournées grâce à l’IA pour vendre de faux remèdes",
