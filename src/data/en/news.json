@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-07T11:38:58.848Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · MedCity News · STAT · HIT Consultant · NEJM AI · Radiology Business · MIT Technology Review · The Guardian · BBC News",
+  "updatedAt": "2026-12-07T13:59:17.310Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · NEJM AI · MIT Technology Review · Radiology Business · BBC News",
   "items": [
+    {
+      "title": "States are writing their own playbook as federal health AI rules remain murky",
+      "link": "https://www.healthcaredive.com/news/state-AI-healthcare-rules-outpace-federal-government/876229/",
+      "source": "Healthcare Dive",
+      "pubDate": "2026-12-07T13:45:45.000Z"
+    },
+    {
+      "title": "Applying AI to Actuarial Services in Healthcare",
+      "link": "https://medcitynews.com/2026/12/applying-ai-to-actuarial-services-in-healthcare/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-07T12:45:00.000Z"
+    },
+    {
+      "title": "Healthcare Startup Develops Autonomous Care Delivery Tool for Physician Practices",
+      "link": "https://medcitynews.com/2026/12/healthcare-startup-develops-autonomous-care-delivery-tool-for-physician-practices/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-07T12:30:00.000Z"
+    },
     {
       "title": "AI Won’t Fix Pharma’s Infrastructure Problem: Why System-of-Record Context Comes Before AI Scale",
       "link": "https://hitconsultant.net/2026/12/07/ai-wont-fix-pharmas-infrastructure-problem-scott-fulton-bluecat/",
