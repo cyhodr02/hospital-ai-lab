@@ -1,9 +1,13 @@
 {
-  "checkedAt": "2026-12-07T00:42:56.471Z",
+  "checkedAt": "2026-12-07T20:17:22.713Z",
   "total": 125,
-  "ok": 123,
-  "unknown": 2,
+  "ok": 122,
+  "unknown": 3,
   "unknownList": [
+    {
+      "url": "https://www.ec-rs.ru/blog/informacionnaja-bezopasnost/novye-trebovaniya-fstek-117-chto-izmenitsya-s-1-marta-2026-goda-i-kak-podgotovitsya/",
+      "status": 503
+    },
     {
       "url": "https://habr.com/ru/articles/1099004/",
       "status": 403
