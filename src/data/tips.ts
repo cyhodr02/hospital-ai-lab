@@ -1299,4 +1299,100 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 23,
+    title: '할 일이 여러 개면 한 번에 시키지 말고 한 단계씩 주고받으세요',
+    hook: '정리부터 시키고, 확인한 다음, 그 결과로 글을 쓰게 하면 어디서 틀렸는지 찾기 쉽습니다',
+    fullTitle: '회의 메모 정리와 공지문 쓰기를 AI에게 한꺼번에 맡기지 않는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '한 번에 다 맡겼더니 어디가 틀렸는지 모를 때',
+        paragraphs: [
+          '부서 회의 메모를 붙여 넣고 "결정 사항을 정리해서 직원 공지문까지 써 주세요"라고 부탁했습니다. 공지문은 그럴듯하게 나왔는데, 아직 정하지 않은 안건이 결정된 것처럼 적혀 있습니다. 정리를 잘못한 건지, 글을 쓰다가 달라진 건지 처음부터 다시 대조해야 합니다.',
+        ],
+      },
+      {
+        heading: '해법: 첫 번째 부탁은 정리까지만 하세요',
+        paragraphs: [
+          'Google의 공식 프롬프트 설계 안내는 복잡한 일을 맡길 때 지시를 나눠 지시 하나에 부탁 문장 하나를 만들고, 단계가 이어지면 앞 단계의 결과를 다음 단계의 재료로 넘기라고 설명합니다.',
+          '아래는 이를 회의 메모에 맞게 바꾼 응용 예시입니다. 글은 아직 쓰지 말라고 분명히 적습니다.',
+        ],
+        copy: '아래 회의 메모에서 (결정된 것)과 (아직 정하지 않은 것)을 나눠 목록으로만 정리해 주세요. 공지문은 아직 쓰지 마세요.',
+      },
+      {
+        heading: '확인한 다음, 두 번째 부탁을 이어 하세요',
+        paragraphs: [
+          '목록이 나오면 원래 메모와 대조해 틀린 항목을 직접 고칩니다. 그다음 같은 대화에서 아래처럼 이어 부탁합니다. 이것도 응용 예시입니다.',
+        ],
+        copy: '위 목록 중 제가 확인한 (결정된 것)만 가지고 직원 공지문 초안을 써 주세요. 목록에 없는 내용은 넣지 마세요.',
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '모든 부탁을 나눌 필요는 없습니다. Anthropic의 개발자용 안내서는 최신 Claude가 여러 단계의 추론을 대부분 스스로 처리한다고 설명하면서도, 단계를 따로 나누면 중간 결과를 평가할 수 있어 여전히 쓸모가 있다고 안내합니다. 짧은 인사말이라면 한 번에, 틀리면 곤란한 내용이라면 나눠서 부탁해 보세요. 나눠 부탁해도 AI의 답은 틀릴 수 있으니 날짜·숫자·결정 여부는 원래 자료와 대조해야 합니다.',
+          '환자나 직원의 이름 등 개인정보가 담긴 자료는 AI 서비스에 넣지 말고, 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Google, \'Prompt design strategies\'(Gemini API 공식 문서)', url: 'https://aistudio.google.com/docs/prompting-strategies' },
+      { label: 'Anthropic, \'Claude prompting best practices\'(공식 문서)', url: 'https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices' },
+    ],
+    checked: '2026-12-08',
+    webtoon: [
+      {
+        caption: '부서 회의가 끝난 뒤, 메모로 공지문을 만들어야 했습니다',
+        lines: [{ who: 'staff', text: '정리해서 공지문까지 써 줘.' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'typing' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '네! 한 번에 다 끝냈어요.' },
+          { who: 'staff', text: '이 안건은 아직 안 정했는데!' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'mismatch' },
+      },
+      {
+        caption: '정리와 글쓰기를 한꺼번에 맡기면, 어느 단계에서 달라졌는지 찾기 어렵습니다.',
+        lines: [{ who: 'staff', text: '처음부터 다 대조해야 하네.' }],
+        scene: { staff: 'think', bot: 'unsure', prop: 'longdoc' },
+      },
+      {
+        caption: 'Google의 공식 프롬프트 설계 안내는 복잡한 일은 지시를 나누고, 앞 단계 결과를 다음 단계로 넘기라고 설명합니다.',
+        lines: [{ who: 'staff', text: '한 단계씩 하면 되는구나!' }],
+        scene: { staff: 'happy', bot: 'ready', prop: 'steps' },
+      },
+      {
+        caption: '회의 메모에 맞게 바꾼 응용 예시입니다. 괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '먼저 정리까지만 부탁하자.' }],
+        scene: { staff: 'firm', bot: 'honest', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [
+          { who: 'bot', text: '결정된 것 두 가지, 아직 정하지 않은 것 한 가지입니다.' },
+          { who: 'staff', text: '메모랑 맞춰 볼게!' },
+        ],
+        scene: { staff: 'happy', bot: 'honest', prop: 'checklist' },
+      },
+      {
+        caption: '목록을 확인하고 고친 다음, 같은 대화에서 이어 부탁합니다(응용 예시).',
+        lines: [{ who: 'staff', text: '확인한 것만으로 공지문 써 줘.' }],
+        scene: { staff: 'ask', bot: 'honest', prop: 'chats' },
+        copyFrom: 2,
+      },
+      {
+        caption: '꼭 알아 둘 점: 모든 일을 나눌 필요는 없고, 나눠 부탁해도 답은 틀릴 수 있습니다.',
+        lines: [{ who: 'staff', text: '날짜와 결정 여부는 직접 대조!' }],
+        scene: { staff: 'firm', prop: 'magnify' },
+      },
+      {
+        caption: '환자나 직원의 이름 등 개인정보가 담긴 자료는 AI 서비스에 넣지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];
