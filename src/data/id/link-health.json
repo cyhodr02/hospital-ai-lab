@@ -1,25 +1,8 @@
 {
-  "checkedAt": "2026-12-06T00:37:45.514Z",
+  "checkedAt": "2026-12-07T00:42:18.190Z",
   "total": 79,
-  "ok": 75,
-  "unknown": 4,
-  "unknownList": [
-    {
-      "url": "https://www.liputan6.com/tekno/read/8295767/waspada-rathat-malware-ai-baru-yang-bisa-ambil-alih-hp-android",
-      "status": 503
-    },
-    {
-      "url": "https://www.liputan6.com/tekno/read/8296658/inovasi-ai-klinis-alodokter-lolos-uji-stanford-teruji-aman-988-persen",
-      "status": 503
-    },
-    {
-      "url": "https://www.liputan6.com/tekno/read/8329889/openai-spacex-dan-anthropic-dipakai-untuk-curi-akun-microsoft-dan-google",
-      "status": 503
-    },
-    {
-      "url": "https://www.liputan6.com/tekno/read/8319654/ai-microsoft-diklaim-lebih-akurat-dari-dokter-benarkah",
-      "status": 0
-    }
-  ],
+  "ok": 79,
+  "unknown": 0,
+  "unknownList": [],
   "dead": []
 }
