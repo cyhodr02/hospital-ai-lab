@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-06T00:21:12.727Z",
+  "checkedAt": "2026-12-07T00:27:06.170Z",
   "total": 154,
-  "ok": 151,
-  "unknown": 3,
+  "ok": 152,
+  "unknown": 2,
   "unknownList": [
     {
       "url": "https://shirobon.net/doubt/r06/007-q023-00-00-i/",
@@ -11,10 +11,6 @@
     {
       "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307",
       "status": 403
-    },
-    {
-      "url": "https://www.jstage.jst.go.jp/article/gee/63/11/63_2297/_html/-char/ja",
-      "status": 502
     }
   ],
   "dead": []
