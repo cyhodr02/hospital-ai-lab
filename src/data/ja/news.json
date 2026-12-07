@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T10:56:06.169Z",
-  "source": "CBnews・厚生労働省・デジタル庁 · CBnews · 朝日新聞 · デジタル庁 · Yahoo!ニュース · 厚生労働省",
+  "updatedAt": "2026-12-07T14:05:57.447Z",
+  "source": "CBnews・厚生労働省・デジタル庁",
   "items": [
     {
       "title": "分野特化のバーティカルAI戦略、医療や製造業など19領域で工程表",
@@ -31,6 +31,12 @@
       "link": "https://www.digital.go.jp/procurement",
       "source": "デジタル庁",
       "pubDate": "2026-12-07T06:00:00.000Z"
+    },
+    {
+      "title": "認定臨床研究審査委員会申請・情報公開システムへの不正アクセスに係る個人情報の漏えいについて",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77887.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-12-07T00:00:00.000Z"
     },
     {
       "title": "建設や医療にAI重点導入 政府案",
