@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T15:49:43.951Z",
+  "updatedAt": "2026-12-07T16:44:11.244Z",
   "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Le Parisien · Egora · Hospimedia · Sud Ouest · Les Échos · Ouest-France · franceinfo · Libération · 20 Minutes · France 24 · Europe 1",
   "items": [
     {
@@ -17,6 +17,12 @@
     {
       "title": "Si RSA tombe demain, c’est l’inventaire qui vous sauvera",
       "link": "https://dsih.fr/articles/6496/si-rsa-tombe-demain-cest-linventaire-qui-vous-sauvera",
+      "source": "DSIH",
+      "pubDate": "2026-12-07T00:00:00.000Z"
+    },
+    {
+      "title": "Le numérique redessine-t-il la place du patient dans son parcours de soins ?",
+      "link": "https://dsih.fr/articles/6498/le-numerique-redessine-t-il-la-place-du-patient-dans-son-parcours-de-soins",
       "source": "DSIH",
       "pubDate": "2026-12-07T00:00:00.000Z"
     },
