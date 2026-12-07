@@ -1,11 +1,47 @@
 {
-  "updatedAt": "2026-12-07T01:55:57.299Z",
+  "updatedAt": "2026-12-07T05:47:49.558Z",
   "items": [
+    {
+      "title": "한양대구리병원, 교직원 참여 ‘AI 해커톤’ 성료...현장 맞춤형 AI 프로그램 개발",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243360",
+      "source": "라포르시안",
+      "pubDate": "2026-12-07T14:29:26.000Z"
+    },
+    {
+      "title": "순천향대천안병원, 전공의 AI 교육…진료·연구 활용부터 윤리까지",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045266",
+      "source": "청년의사",
+      "pubDate": "2026-12-07T13:56:40.000Z"
+    },
+    {
+      "title": "가천대 길병원, 'ARPA-H' 성과 공유…연구 협력 모색",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423532",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-07T12:52:54.000Z"
+    },
+    {
+      "title": "길병원, 2026 가천의과학심포지엄 개최",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416204",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-07T12:01:07.000Z"
+    },
+    {
+      "title": "한국보건의료윤리학회, ‘2026년 하반기 심포지엄’ 개최",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018217",
+      "source": "의학신문",
+      "pubDate": "2026-12-07T10:45:44.000Z"
+    },
     {
       "title": "스페이스X 사장 \"신입 엔지니어보다 용접공이 더 번다\"…AI가 바꾼 몸값",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720994",
       "source": "디지털투데이",
       "pubDate": "2026-12-07T10:41:57.000Z"
+    },
+    {
+      "title": "순천향대천안병원, 전공의 AI 실무역량 강화 워크숍 개최",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018211",
+      "source": "의학신문",
+      "pubDate": "2026-12-07T10:16:33.000Z"
     },
     {
       "title": "성차의과학회·분당서울대병원, 국제학술대회 성료",
@@ -48,6 +84,18 @@
       "link": "http://www.newsmp.com/news/articleView.html?idxno=259754",
       "source": "의약뉴스",
       "pubDate": "2026-12-07T05:55:00.000Z"
+    },
+    {
+      "title": "NIPA, 공공 AI 발주 지원 확대…올해 77건 기술지원",
+      "link": "https://zdnet.co.kr/view/?no=20261207134718",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-07T04:48:14.000Z"
+    },
+    {
+      "title": "외국인 민원 처리 15분에서 3분으로…공공서비스 파고드는 AI",
+      "link": "https://www.newsis.com/view/NISX20261207_0003898115",
+      "source": "뉴시스",
+      "pubDate": "2026-12-07T04:00:00.000Z"
     },
     {
       "title": "순천향대천안병원, 전공의 대상 AI 워크숍…진료현장 적용 소개",
@@ -1868,55 +1916,7 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016524",
       "source": "의학신문",
       "pubDate": "2026-11-16T14:07:20.000Z"
-    },
-    {
-      "title": "로소타, 수술기구 조작 데이터로 AI 수술 로봇 학습 가능성 제시",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242482",
-      "source": "라포르시안",
-      "pubDate": "2026-11-16T13:29:20.000Z"
-    },
-    {
-      "title": "부산부민병원, 의료현장 개선활동 성과 공유...QI 경진대회",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016506",
-      "source": "의학신문",
-      "pubDate": "2026-11-16T13:04:30.000Z"
-    },
-    {
-      "title": "건양대병원, ‘미개방 의료데이터 활용 경진대회’ 성료",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016501",
-      "source": "의학신문",
-      "pubDate": "2026-11-16T11:20:54.000Z"
-    },
-    {
-      "title": "충남약사회, 미이수 회원 연수교육 성료…560여 명 참석",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549035",
-      "source": "약사공론",
-      "pubDate": "2026-11-16T11:16:28.000Z"
-    },
-    {
-      "title": "AI 심전도로 추정한 좌심실 수축기능으로 장기간 예후 예측",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415384",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-16T10:41:47.000Z"
-    },
-    {
-      "title": "식약처, 혁신의료기기 정책 포럼 개최…시장 진입 지원 논의",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=421890",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-16T09:30:28.000Z"
-    },
-    {
-      "title": "AI 질문 속 민감정보 걸러낸다…안랩클라우드메이트, 인터넷대상 특별상",
-      "link": "https://www.newsis.com/view/NISX20261116_0003870092",
-      "source": "뉴시스",
-      "pubDate": "2026-11-16T07:12:49.000Z"
-    },
-    {
-      "title": "[AMD] 의료 IT 인프라 효율·보안 강화",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=252763",
-      "source": "병원신문",
-      "pubDate": "2026-11-16T06:00:00.000Z"
     }
   ],
-  "source": "의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · ZDNet Korea · AI타임스 · 연합뉴스 · 보건복지부 · 뉴시스 · 디지털투데이"
+  "source": "의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · ZDNet Korea · AI타임스 · 연합뉴스 · 보건복지부 · 뉴시스 · 디지털투데이 · 청년의사"
 }
