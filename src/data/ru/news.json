@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-07T08:16:32.304Z",
-  "source": "Медвестник · Vademecum · Ведомости · Doctor Piter · iXBT · Zdrav.ru · Коммерсантъ",
+  "updatedAt": "2026-12-07T13:57:00.773Z",
+  "source": "Медвестник · Vademecum · РИА Новости · Коммерсантъ · Ведомости · Doctor Piter · Zdrav.ru",
   "items": [
+    {
+      "title": "Мурашко сообщил о планах по расширению использования ИИ в медицине",
+      "link": "https://ria.ru/20261207/ii-2136735399.html",
+      "source": "РИА Новости",
+      "pubDate": "2026-12-07T12:34:48.000Z"
+    },
+    {
+      "title": "Больше четверти пользователей ИИ сталкивались с расхождением ответов нейросети и мнения врача",
+      "link": "https://medvestnik.ru/content/news/bolshe-chetverti-polzovatelei-ii-stalkivalis-s-rashojdeniem-otvetov-neiroseti-i-mneniya-vracha.html",
+      "source": "Медвестник",
+      "pubDate": "2026-12-07T09:00:00.000Z"
+    },
     {
       "title": "Россияне массово спрашивают у нейросетей про здоровье и анализы",
       "link": "https://www.kommersant.ru/doc/9164900",
