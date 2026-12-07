@@ -1,9 +1,21 @@
 {
-  "checkedAt": "2026-12-06T00:35:18.619Z",
+  "checkedAt": "2026-12-07T00:41:06.073Z",
   "total": 91,
-  "ok": 86,
-  "unknown": 1,
+  "ok": 83,
+  "unknown": 4,
   "unknownList": [
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020197&flno=19",
+      "status": 0
+    },
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0020021",
+      "status": 0
+    },
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020121&flno=3",
+      "status": 0
+    },
     {
       "url": "https://www.nhi.gov.tw/ch/cp-5136-dd11f-2947-1.html",
       "status": 403
@@ -18,13 +30,6 @@
       ]
     },
     {
-      "url": "https://www.mohw.gov.tw/cp-18-88433-1.html",
-      "status": 404,
-      "files": [
-        "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
-      ]
-    },
-    {
       "url": "https://www.mohw.gov.tw/cp-18-88416-1.html",
       "status": 404,
       "files": [
@@ -33,6 +38,13 @@
     },
     {
       "url": "https://www.mohw.gov.tw/cp-18-88417-1.html",
+      "status": 404,
+      "files": [
+        "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
+      ]
+    },
+    {
+      "url": "https://www.mohw.gov.tw/cp-18-88433-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
