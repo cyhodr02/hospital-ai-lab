@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-08T05:32:14.414Z",
+  "updatedAt": "2026-12-08T09:45:25.444Z",
   "items": [
+    {
+      "title": "김우슬·안정호 인하대병원 전공의, 바이브코딩 경연대회 최우수상 수상",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200485",
+      "source": "의협신문",
+      "pubDate": "2026-12-08T14:38:00.000Z"
+    },
+    {
+      "title": "수술실의 고민을 AI로 구현…전공의가 개발한 척추수술 플랫폼",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423662",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-08T14:37:40.000Z"
+    },
+    {
+      "title": "의료AI 기술에서 사업화까지…의료정보학회의 '가교' 역할",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423661",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-08T14:35:56.000Z"
+    },
     {
       "title": "AI 써본 약사 10명 중 9명…약국서 가장 도움 된 업무는?",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550944",
@@ -24,6 +42,18 @@
       "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200470",
       "source": "의협신문",
       "pubDate": "2026-12-08T09:41:00.000Z"
+    },
+    {
+      "title": "한국정보통신법학회, 첫 정보통신 학술상에 9명 선정",
+      "link": "https://zdnet.co.kr/view/?no=20261208170156",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-08T08:01:56.000Z"
+    },
+    {
+      "title": "국민 의료정보 안전하게 지킨다, 민관 모여 의료기관 정보보호 강화 방안 본격 논의",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492835&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-08T07:24:00.000Z"
     },
     {
       "title": "지자체도 'AI 활용 해킹' 우려 확대…사이버 위협 대응 논의",
@@ -1890,37 +1920,7 @@
       "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044606",
       "source": "청년의사",
       "pubDate": "2026-11-17T11:08:34.000Z"
-    },
-    {
-      "title": "여의도성모병원, 숭실대와 ‘제5회 임상의학 공동 심포지엄’ 개최",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016593",
-      "source": "의학신문",
-      "pubDate": "2026-11-17T10:18:05.000Z"
-    },
-    {
-      "title": "대한약국학회, 'AI 시대 약사 역할 조명' 정기학술대회 개최",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549122",
-      "source": "약사공론",
-      "pubDate": "2026-11-17T10:12:53.000Z"
-    },
-    {
-      "title": "[행사] 가톨릭대 보건의료경영대학원, 제5차 학술세미나 개최",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415506",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-17T09:52:03.000Z"
-    },
-    {
-      "title": "보건산업진흥원, AI 신약개발 경진대회 우수팀 7개 선정",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016571",
-      "source": "의학신문",
-      "pubDate": "2026-11-17T09:45:17.000Z"
-    },
-    {
-      "title": "부산 핑이비인후과 김나령 음성언어치료사, 한국언어치료학회 학술대회 우수논문상 수상",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242521",
-      "source": "라포르시안",
-      "pubDate": "2026-11-17T09:45:00.000Z"
     }
   ],
-  "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 약사공론 · 디지털투데이"
+  "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 약사공론 · 디지털투데이 · ZDNet Korea"
 }
