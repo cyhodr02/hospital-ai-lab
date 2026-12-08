@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-08T12:41:51.713Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · The New York Times · MIT Technology Review · BBC News · NEJM AI",
+  "updatedAt": "2026-12-08T14:45:16.862Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · MIT Technology Review · NEJM AI · The New York Times · BBC News · Radiology Business",
   "items": [
+    {
+      "title": "STAT+: Anthropic, Google, Microsoft, and OpenAI to fund behavioral science research",
+      "link": "https://www.statnews.com/2026/12/08/ai-labs-fund-chatbot-behavioral-science-research-health-tech/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-08T14:39:00.000Z"
+    },
     {
       "title": "Availity Offers AI Tools to Spur Problem Solving in Healthcare",
       "link": "https://medcitynews.com/2026/12/availity-offers-ai-tools-to-spur-problem-solving-in-healthcare/",
@@ -1303,12 +1309,6 @@
       "link": "https://radiologybusiness.com/topics/artificial-intelligence/patient-info-improperly-used-radiology-ai-research-academic-institution-says",
       "source": "Radiology Business",
       "pubDate": "2026-11-08T18:09:02.000Z"
-    },
-    {
-      "title": "Missing the Point: Isolation Alone Will Not Build AI Safety",
-      "link": "https://medcitynews.com/2026/11/imprivata-ceo-is-missing-the-point-isolation-alone-will-not-build-ai-safety/",
-      "source": "MedCity News",
-      "pubDate": "2026-11-08T14:17:00.000Z"
     }
   ]
 }
