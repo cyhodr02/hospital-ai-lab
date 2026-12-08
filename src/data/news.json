@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-07T23:18:07.110Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · e-의료정보 · 라포르시안 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
+  "updatedAt": "2026-12-08T01:28:36.109Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · 한국경제 · AI타임스 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "씨어스, 웨어러블 심전도 분석 ‘모비케어’ 호주 TGA 허가 획득",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243384",
+      "source": "라포르시안",
+      "pubDate": "2026-12-08T10:15:54.000Z"
+    },
+    {
+      "title": "AI A to Z…\"기초부터 연구 활용까지\"",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200470",
+      "source": "의협신문",
+      "pubDate": "2026-12-08T09:41:00.000Z"
+    },
+    {
+      "title": "스페클립스, '700만불 수출의 탑' 수상",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423602",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-08T08:37:19.000Z"
+    },
     {
       "title": "AI 시대 약사의 경쟁력은 무엇인가…美 약사회가 내다본 미래",
       "link": "https://www.medipana.com/news/articleView.html?idxno=423596",
@@ -13,6 +31,24 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416107",
       "source": "메디칼업저버",
       "pubDate": "2026-12-08T05:58:29.000Z"
+    },
+    {
+      "title": "씨어스 모비케어 호주 허가…현지 병원 공급 준비",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172411",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-08T00:37:52.000Z"
+    },
+    {
+      "title": "순천향대천안병원, 전공의 대상 AI 워크숍 개최",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=253820",
+      "source": "병원신문",
+      "pubDate": "2026-12-08T00:08:00.000Z"
+    },
+    {
+      "title": "가천대 길병원, 백령도 찾아 AI 만성질환 협진 플랫폼 구축",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=253816",
+      "source": "병원신문",
+      "pubDate": "2026-12-08T00:01:00.000Z"
     },
     {
       "title": "AI 악용 보건의료인 국시 부정행위…외부 조력자까지 제재 추진",
@@ -116,7 +152,9 @@
       "title": "\"초음파, AI 시대에 정밀의학과 맞춤형 치료 위한 필수 도구\"",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243370",
       "source": "라포르시안",
-      "pubDate": "2026-12-07T17:25:33.000Z"
+      "pubDate": "2026-12-07T17:25:33.000Z",
+      "popular": true,
+      "rank": 8
     },
     {
       "title": "대구가톨릭대의료원, 척추수술 감염 예측 AI 연구 국제학술지 선정",
@@ -134,7 +172,9 @@
       "title": "동아에스티, 의료 IT 기업 도우와 AI 솔루션 독점판매계약 체결",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243368",
       "source": "라포르시안",
-      "pubDate": "2026-12-07T16:55:50.000Z"
+      "pubDate": "2026-12-07T16:55:50.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "진세호 인벤티지랩 진세호 상무 원료의약품연구회장 선임",
@@ -218,7 +258,9 @@
       "title": "마크로젠, 송도글로벌지놈센터 유전체 분석 역량 강화",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243358",
       "source": "라포르시안",
-      "pubDate": "2026-12-07T14:25:53.000Z"
+      "pubDate": "2026-12-07T14:25:53.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "73년 제약사 일성아이에스, AI 기반 신 경영체제 장착",
@@ -6383,46 +6425,6 @@
       "link": "https://zdnet.co.kr/view/?no=20261118161222",
       "source": "ZDNet Korea",
       "pubDate": "2026-11-18T08:52:51.000Z"
-    },
-    {
-      "title": "화이자 \"2030년 최대 경쟁자는 중국 바이오기업\"",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=80873",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-18T08:51:07.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "대웅제약, 새손병원에 AI 스마트병동 구축…응급수술 중에도 환자 살펴",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422078",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-18T08:39:36.000Z"
-    },
-    {
-      "title": "노을 AI 진단 플랫폼 '마이랩', 차세대 세계일류상품 선정",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422077",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-18T08:34:34.000Z"
-    },
-    {
-      "title": "환자, AI 기반 진단기기에 '만점' 가까운 정확도 기대",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415547",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-18T08:16:23.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "이화의료원, 'AI 의료기기 안전관리 특허' 획득",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415545",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-18T08:15:58.000Z"
-    },
-    {
-      "title": "IHF-WHO ‘글로벌 AI 헬스케어 리더십 센터' 힘 모은다",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200082",
-      "source": "의협신문",
-      "pubDate": "2026-11-18T08:10:00.000Z"
     }
   ]
 }
