@@ -7,7 +7,7 @@ draft: false
 series: data-devices-incidents
 ---
 
-A manufacturer emails to say that a software update is needed on a device your wards use. If the message sits in one person's inbox over a weekend, nothing happens. This applies to software with AI features as much as to any other device.
+A manufacturer emails to say that a software update is needed on a device your wards use. If the message sits in one person's inbox over a weekend, nothing happens. The same route matters when the device is software with AI features.
 
 ## What the notice is
 

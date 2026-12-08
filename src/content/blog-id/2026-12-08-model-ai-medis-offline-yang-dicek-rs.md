@@ -17,7 +17,7 @@ Model ini adalah bahan dasar untuk pengembang, bukan aplikasi siap pakai. Google
 
 ## Offline hanya menjawab satu pertanyaan
 
-Berjalan tanpa internet dapat mengurangi kebutuhan mengirim data ke pihak lain. Tetapi itu tidak menjawab apakah jawabannya benar, siapa yang boleh memakai perangkatnya, atau apa yang terjadi bila ponsel berisi data pasien hilang. Aturan pelindungan data pribadi dan rekam medis tetap berlaku di perangkat sendiri.
+Berjalan tanpa internet dapat mengurangi kebutuhan mengirim data ke pihak lain. Tetapi itu tidak menjawab apakah jawabannya benar, siapa yang boleh memakai perangkatnya, atau apa yang terjadi bila ponsel berisi data pasien hilang. Jangan menganggap urusan pelindungan data pribadi selesai hanya karena datanya ada di perangkat sendiri; tanyakan kepada bagian hukum atau kepatuhan.
 
 ## Empat pertanyaan sebelum mencoba
 
