@@ -7,6 +7,44 @@
   },
   "sections": [
     {
+      "heading": "TIP 23 — Ada beberapa pekerjaan? Minta AI mengerjakannya satu tahap demi satu tahap",
+      "body": "Minta dirapikan dulu, periksa, baru minta ditulis. Dengan begitu, letak kesalahan lebih mudah ditemukan.",
+      "items": []
+    },
+    {
+      "heading": "Diminta sekaligus, lalu bingung di mana salahnya",
+      "body": "Anda menempelkan catatan rapat unit dan meminta: rangkum keputusannya sekalian buatkan pengumuman untuk staf. Pengumumannya terlihat rapi, tetapi agenda yang belum diputuskan ditulis seolah sudah diputuskan. Apakah salah saat merangkum atau berubah saat menulis? Semuanya harus dicocokkan lagi dari awal.",
+      "items": []
+    },
+    {
+      "heading": "Caranya: permintaan pertama hanya sampai merangkum",
+      "body": "Panduan resmi Google tentang penyusunan prompt menyarankan tugas yang rumit dipecah: satu prompt untuk satu instruksi, dan bila tahapnya berurutan, hasil satu tahap menjadi bahan tahap berikutnya. Kalimat berikut adalah contoh penerapan untuk catatan rapat.",
+      "items": [
+        "Pisahkan catatan rapat berikut menjadi daftar (yang sudah diputuskan) dan (yang belum diputuskan) saja. Jangan tulis pengumumannya dulu."
+      ]
+    },
+    {
+      "heading": "Periksa dulu, baru lanjutkan",
+      "body": "Setelah daftar muncul, cocokkan dengan catatan asli dan perbaiki sendiri butir yang keliru. Lalu, di percakapan yang sama, lanjutkan dengan kalimat ini (juga contoh penerapan).",
+      "items": [
+        "Buat draf pengumuman untuk staf hanya dari butir (yang sudah diputuskan) yang sudah saya periksa. Jangan menambahkan hal yang tidak ada dalam daftar."
+      ]
+    },
+    {
+      "heading": "Yang perlu Anda ketahui",
+      "body": "Tidak semua permintaan perlu dipecah. Panduan Anthropic untuk pengembang menjelaskan bahwa Claude versi terbaru menangani sebagian besar penalaran bertahap sendiri, tetapi pemecahan tahap masih berguna bila hasil antara perlu diperiksa. Jawaban AI tetap bisa salah, jadi cocokkan tanggal, angka, dan status keputusan dengan bahan asli. Jangan memasukkan bahan berisi nama pasien, nama staf, atau data pribadi lain ke layanan AI; periksa dulu kebijakan keamanan informasi rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Google, 'Prompt design strategies' (dokumentasi resmi Gemini API) https://aistudio.google.com/docs/prompting-strategies",
+        "Anthropic, 'Claude prompting best practices' (dokumentasi resmi) https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+        "Sumber diperiksa pada 8 Desember 2026"
+      ]
+    },
+    {
       "heading": "TIP 14 — Ganti pekerjaan, buka percakapan baru",
       "body": "Jika pengumuman dan laporan diminta di satu jendela yang sama, isi sebelumnya terus terbawa.",
       "items": []

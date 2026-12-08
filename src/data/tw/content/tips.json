@@ -7,6 +7,44 @@
   },
   "sections": [
     {
+      "heading": "TIP 23 — 要做的事有好幾件時，別一次交代，一步一步來",
+      "body": "先請 AI 整理，您確認後再請它撰寫，就比較容易找出哪裡出了錯。",
+      "items": []
+    },
+    {
+      "heading": "一次全部交代，結果不知道錯在哪裡",
+      "body": "您貼上部門會議筆記，請 AI「整理決議事項，並寫成給同仁的公告」。公告看起來很像樣，但尚未決定的議案卻寫得像已經定案。是整理時就錯了，還是寫成文章時變了樣？只好從頭再比對一次。",
+      "items": []
+    },
+    {
+      "heading": "做法：第一次只請它整理",
+      "body": "Google 官方的提示詞設計指南建議，複雜的工作要拆開：一項指示寫成一則提示；步驟有先後時，讓前一步的結果成為下一步的材料。以下是套用在會議筆記上的應用範例。",
+      "items": [
+        "請把下面的會議筆記分成「已決定」和「尚未決定」兩類，只列成清單。公告先不要寫。"
+      ]
+    },
+    {
+      "heading": "確認之後，再提第二個請求",
+      "body": "清單出來後，請對照原始筆記，錯的項目自行修改，再於同一個對話中接著這樣說（同樣是應用範例）。",
+      "items": [
+        "請只用我確認過的「已決定」項目，寫一份給同仁的公告草稿。清單上沒有的內容不要加入。"
+      ]
+    },
+    {
+      "heading": "要知道的事",
+      "body": "並非每個請求都需要拆開。Anthropic 的開發者指南說明，最新的 Claude 大多能自行處理多步驟推理，但需要檢視中間結果時，分步進行仍然有用。分開請求，回答仍可能出錯，日期、數字與是否定案請以原始資料核對。含有病人或同仁姓名等個人資料的內容請勿輸入 AI 服務，並先確認院內的資訊安全規定。",
+      "items": []
+    },
+    {
+      "heading": "出處",
+      "body": "",
+      "items": [
+        "Google「Prompt design strategies」（Gemini API 官方文件） https://aistudio.google.com/docs/prompting-strategies",
+        "Anthropic「Claude prompting best practices」（官方文件） https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+        "出處確認日期：2026年12月8日"
+      ]
+    },
+    {
       "heading": "TIP 14 — 工作換了，就開一個新對話",
       "body": "公告、報告都在同一個視窗接著問，前面的內容會一直跟著走。",
       "items": []
