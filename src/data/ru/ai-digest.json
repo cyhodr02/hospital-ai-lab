@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-07T23:16:38.605Z",
+  "updatedAt": "2026-12-08T07:30:45.632Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "101 задача, 9 моделей, 1 126 ответов — всё открыто: как LLM ошибаются молча",
+      "link": "https://habr.com/ru/articles/1117206/?utm_campaign=1117206&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T06:51:29.000Z"
+    },
+    {
+      "title": "Разработка с ИИ-агентами: за что мы платим после генерации",
+      "link": "https://habr.com/ru/articles/1115646/?utm_campaign=1115646&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T06:30:32.000Z"
+    },
+    {
+      "title": "Исследовательский центр Смольникова открыл веса русскоязычных агентных ИИ-моделей Ameli v0.6 и CPU-маршрутизатора «Кивок» 0.3B",
+      "link": "https://www.cnews.ru/news/line/2026-12-08_issledovatelskij_tsentr",
+      "source": "CNews",
+      "pubDate": "2026-12-08T04:59:00.000Z"
+    },
+    {
+      "title": "ТГУ разработает метод переноса ИИ-моделей с зарубежных ускорители нейросетей на отечественные",
+      "link": "https://www.cnews.ru/news/line/2026-12-08_tgu_razrabotaet_metod_perenosa",
+      "source": "CNews",
+      "pubDate": "2026-12-08T04:53:00.000Z"
+    },
+    {
+      "title": "Разработчик обучил нейросеть узнавать шахматистов по времени хода",
+      "link": "https://habr.com/ru/articles/1117176/?utm_campaign=1117176&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T03:33:32.000Z"
+    },
     {
       "title": "Китайский ИИ тоже стал угрожать криптографии — MiniMax ограничила доступ к модели M4",
       "link": "https://3dnews.ru/1152311/kitayskiy-ii-toge-stal-ugrogat-kriptografii-minimax-ogranichila-dostup-k-modeli-m4",
@@ -1771,36 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-11-24_ii-analiz_proektov_i_otchet",
       "source": "CNews",
       "pubDate": "2026-11-24T05:43:00.000Z"
-    },
-    {
-      "title": "Как отдавать письма клиентов во внешнюю LLM и не отдавать их персональные данные",
-      "link": "https://habr.com/ru/articles/1111548/?utm_campaign=1111548&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-24T04:27:24.000Z"
-    },
-    {
-      "title": "Когда ИИ агент начинает хулиганить…",
-      "link": "https://habr.com/ru/companies/otus/articles/1107714/?utm_campaign=1107714&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-23T20:11:04.000Z"
-    },
-    {
-      "title": "Китайская Z.ai представила первую в мире ИИ-модель, которая дважды подумает, прежде чем ответить",
-      "link": "https://3dnews.ru/1151700/kitayskaya-zai-predstavila-pervuyu-v-mire-iimodel-kotoraya-dvagdi-podumaet-pregde-chem-otvetit",
-      "source": "3DNews",
-      "pubDate": "2026-11-23T19:36:00.000Z"
-    },
-    {
-      "title": "ИИ стал материться от бессилия: современные модели всё чаще ругаются, когда не могут решить задачу",
-      "link": "https://3dnews.ru/1151696/ii-stal-materitsya-ot-bessiliya-sovremennie-modeli-vsyo-chashche-rugayutsya-kogda-ne-mogut-reshit-zadachu",
-      "source": "3DNews",
-      "pubDate": "2026-11-23T19:05:00.000Z"
-    },
-    {
-      "title": "Harness и ИИ-ревью: как современные ИИ-агенты ревьювят ваш код",
-      "link": "https://habr.com/ru/companies/bothub/articles/1111458/?utm_campaign=1111458&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-23T17:23:50.000Z"
     }
   ]
 }

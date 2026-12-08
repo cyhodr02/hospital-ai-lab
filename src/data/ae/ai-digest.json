@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-08T03:10:59.264Z",
-  "source": "Arab News·The National·Khaleej Times·Emirates 24|7·Tahawul Tech·Gulf News·Arabian Business·Fast Company Middle East·Zawya·Tbreak UAE·Gulf Business·WAM·Gulf Today",
+  "updatedAt": "2026-12-08T07:33:12.926Z",
+  "source": "Gulf News·Khaleej Times·Arab News·The National·Emirates 24|7·Tahawul Tech·Arabian Business·Fast Company Middle East·Zawya·Tbreak UAE·Gulf Business·WAM·Gulf Today",
   "items": [
+    {
+      "title": "AIREV’s OnDemand platform offers regulated industries flexible AI deployment options",
+      "link": "https://gulfnews.com/business/corporate-news/airevs-ondemand-platform-offers-regulated-industries-flexible-ai-deployment-options-1.500775091",
+      "source": "Gulf News",
+      "pubDate": "2026-12-08T06:14:03.000Z"
+    },
+    {
+      "title": "New AI platform to help DIFC Courts judges review cases, cut filing times by up to 50%",
+      "link": "https://www.khaleejtimes.com/uae/new-ai-platform-to-help-difc-courts-judges-review-cases-cut-filing-times-by-up-to-50",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-08T06:00:00.000Z"
+    },
     {
       "title": "UN Security Council adopts its first resolution about AI, drone and cyber attacks on hospitals",
       "link": "https://www.arabnews.com/world/un-security-council-adopts-its-first-resolution-about-ai-drone-and-cyber-attacks-on-hospitals-3015588",
@@ -951,15 +963,15 @@
       "pubDate": "2026-11-09T08:00:00.000Z"
     },
     {
-      "title": "Abu Dhabi and OpenAI launch Machine-Readable Government for permits",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40SDhFSGVGY0RUV3EyaGNKM2x2ZGNQaFFxRDh4bkdpazdMM3ZaNTdNUUh3bGVlb0ZEdWIwcTRLM1NsZl9ualNhTUlLVkJYSzdES2RFS0p6cTJ1akxZYVdIZW1jNl90Y0FyYzYwZFVPX0hrQQ?oc=5",
-      "source": "Tbreak UAE",
-      "pubDate": "2026-11-09T08:00:00.000Z"
-    },
-    {
       "title": "As AI agent use grows in the UAE, cybersecurity experts explain the risks",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMWs1U0tpc3J0WnNla3dRMnhJWmVwZ1lZakhabkg5ek40NUN6Y0tTczVOSENnUEw2dVlSaVo4S1ludXBUT2xVQTBBbVk0VFVuZG1VeTNNMmdpMGl3bXJ3ekh6a19FbG1HVkI5M3dtMXVjUmxaUFFpYmF5UFZVR0JGLUVGdnZ0YXJQbDdkejI5ZmRJNmFnYXgxMGt2a1c5U1c0U3o3RmYxLTR0dTRTWi0w0gG3AUFVX3lxTE1fVFp1SWtEcjZaRlVjYTBXOURQUlhHUjJtUXNhQm1vUXdoSHZJeHBURmRfSk81REszXzIyaXdnZnJ6bHhvWFh2VUJEMDdEMHZFRHYtN3hvb0tPTGtWcmV0YUJRZkNKaU0zS01xN1NOOGRqUUkzVGk5dlhoc1E3MGRFc19jRjVQaG9pQ0g5eXRIOVlYTnBTM21SZXhoSWF5ZFlGVEdYVW1YTEhCc2ZDZ0MteWdfTXV4Yw?oc=5",
       "source": "Khaleej Times",
+      "pubDate": "2026-11-09T08:00:00.000Z"
+    },
+    {
+      "title": "Abu Dhabi and OpenAI launch Machine-Readable Government for permits",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40SDhFSGVGY0RUV3EyaGNKM2x2ZGNQaFFxRDh4bkdpazdMM3ZaNTdNUUh3bGVlb0ZEdWIwcTRLM1NsZl9ualNhTUlLVkJYSzdES2RFS0p6cTJ1akxZYVdIZW1jNl90Y0FyYzYwZFVPX0hrQQ?oc=5",
+      "source": "Tbreak UAE",
       "pubDate": "2026-11-09T08:00:00.000Z"
     },
     {

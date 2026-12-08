@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-07T15:19:38.298Z",
-  "source": "Irish Tech News·Irish Independent·TheJournal.ie·RTÉ·Irish Examiner·Irish Legal News·Business Post·The Irish Times·Silicon Republic",
+  "updatedAt": "2026-12-08T07:33:42.519Z",
+  "source": "Irish Medical Times·Irish Tech News·Irish Independent·TheJournal.ie·RTÉ·Irish Examiner·Irish Legal News·Business Post·The Irish Times·Silicon Republic",
   "items": [
+    {
+      "title": "Irish-developed AI monitors patients during surgery",
+      "link": "https://www.imt.ie/news/irish-developed-ai-monitors-patients-during-surgery-08-12-2026/",
+      "source": "Irish Medical Times",
+      "pubDate": "2026-12-08T05:50:20.000Z"
+    },
     {
       "title": "New AWS research shows that AI systems are the fastest-growing target for threat actors",
       "link": "https://irishtechnews.ie/new-aws-research-shows-on-ai-systems/",
