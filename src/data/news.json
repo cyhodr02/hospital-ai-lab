@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-08T20:17:36.040Z",
+  "updatedAt": "2026-12-08T21:10:07.069Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "'사회적 실명' 갑상선안병증…첫 치료제 '테페자', 급여가 관건",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423641",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-09T06:00:00.000Z"
+    },
+    {
+      "title": "[단독] 제약사 내부 제조정보 노출…식약처, AI 학습용 행정처분 자료 뺀다",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551028",
+      "source": "약사공론",
+      "pubDate": "2026-12-09T05:55:00.000Z"
+    },
+    {
+      "title": "의대 시험장도 ‘첨단 커닝’에 공정성 우려",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259799",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-09T05:55:00.000Z"
+    },
+    {
+      "title": "\"AI가 대체할 수 없는 감성 지닌 약사가 되고 싶어요\"",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551001",
+      "source": "약사공론",
+      "pubDate": "2026-12-09T05:51:00.000Z"
+    },
     {
       "title": "의정부성모병원, 생성형 AI 기반 전사 업무혁신 나서",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018411",
@@ -24,7 +48,9 @@
       "title": "심평원·보건산업진흥원, 데이터·AI 협력 확대…기업 해외 진출 지원",
       "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541285",
       "source": "메디팜스투데이",
-      "pubDate": "2026-12-08T16:34:12.000Z"
+      "pubDate": "2026-12-08T16:34:12.000Z",
+      "popular": true,
+      "rank": 8
     },
     {
       "title": "보건의료 국가시험 부정행위자 응시 제한 최대 10회로 강화",
@@ -98,7 +124,9 @@
       "title": "보건의료 국가시험 부정행위 제재 강화 입법 잇따라",
       "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200481",
       "source": "의협신문",
-      "pubDate": "2026-12-08T12:21:00.000Z"
+      "pubDate": "2026-12-08T12:21:00.000Z",
+      "popular": true,
+      "rank": 5
     },
     {
       "title": "AI 써본 약사 10명 중 9명…약국서 가장 도움 된 업무는?",
@@ -6379,30 +6407,6 @@
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172002",
       "source": "메디칼타임즈",
       "pubDate": "2026-11-19T01:26:10.000Z"
-    },
-    {
-      "title": "클래시스, 품질혁신 산업포장 수상…제조 역량 인정",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171999",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-19T01:13:35.000Z"
-    },
-    {
-      "title": "의료데이터 연동 검증 끝낸 아크릴…AI 병원 전략 공개",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171996",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-19T01:02:52.000Z"
-    },
-    {
-      "title": "AI 활용하니…\"암 전이 판독 민감도 66%→93%\"",
-      "link": "https://www.newsis.com/view/NISX20261119_0003874365",
-      "source": "뉴시스",
-      "pubDate": "2026-11-19T00:35:45.000Z"
-    },
-    {
-      "title": "이노피아테크, 구글 TV 서밋서 병상 AI 솔루션 공개",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171994",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-19T00:32:09.000Z"
     }
   ]
 }
