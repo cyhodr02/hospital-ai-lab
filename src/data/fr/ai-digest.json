@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-08T11:10:47.420Z",
-  "source": "Ouest-France·CNIL·Les Échos·Le Parisien·Sud Ouest·Numerama·ZDNet France·franceinfo·Le Monde·Les Numériques·Challenges·Silicon.fr·France 24·La Tribune·Sciences et Avenir·20 Minutes·Libération·Europe 1·DSIH·La Croix·Le Figaro·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-08T15:19:16.283Z",
+  "source": "La Tribune·ZDNet France·Ouest-France·CNIL·Les Échos·Le Parisien·Sud Ouest·Numerama·franceinfo·Le Monde·Les Numériques·Challenges·Silicon.fr·France 24·Sciences et Avenir·20 Minutes·Libération·Europe 1·DSIH·La Croix·Le Figaro·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "IA : la Méditerranée à la conquête de sa souveraineté numérique",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdjlmWVRNcWdWc2J3M3dBSTNUOHE3U2xTRmlPZmtsSW9sT296V1dLOVJhTmh3S1hzcjBqdlQydkxOWUI1OG5id0xzc0pHaER6dFpEQ2w4RnFlMmJid0NTWlRmblYySndFb0xoRG9oQ1hObFdidWVQSGFDUTJ6dGdDQkJKTFFNMEREUHh2TlpfcVljTE5ocHZDNW50Yk4tOTFHOV9WcEhxb0Q5ejkyelQ4VUtBT09ZYU53V1FjazJidXRHVDJkUk0wNFVKV3pVQTk1OVp0TTdpbGJIZw?oc=5",
+      "source": "La Tribune",
+      "pubDate": "2026-12-08T13:20:00.000Z"
+    },
+    {
+      "title": "L'IA mal déployée menace les entreprises d'un « Gen Zexit »",
+      "link": "https://www.zdnet.fr/actualites/lia-mal-deployee-menace-les-entreprises-dun-gen-zexit-509478.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-08T12:12:34.000Z"
+    },
     {
       "title": "Free : les données des clients peuvent désormais entraîner des IA, voici comment refuser",
       "link": "https://www.ouest-france.fr/high-tech/telephonie/free-les-donnees-des-clients-peuvent-desormais-entrainer-des-ia-voici-comment-refuser-1d663f8c-f2f2-11f1-8c5a-7c76c7fc2509?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -19,6 +31,12 @@
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcU4yT2prOGlwUWlvVWNsMDZHUVEzUzM4QldFZ0ZkWFhscjZVYmpKOGdVNlU0SW53MU5YM09BUGFiaFQzRkE1MXF6Q0NNX19jS29GQVZWZ25DT1dPYTNsNTVyLUdxbE8wSk5iRVRDTnpDU1NlZEtqOFhYWHRwejc5ZDF5Nm9hLWNWWWJfZjZpWVpJNnBJVUVLemdMeFVZMExhRHNXY3duejZhMERmUUZaMFZtUVRMbjNzYnZTMTVBN1licE1ud1dldF95T2lXdUxXQVpYVUd5WmJ5WlRVTjBsN0pB?oc=5",
       "source": "Les Échos",
       "pubDate": "2026-12-08T05:30:08.000Z"
+    },
+    {
+      "title": "L'IA vient de faire un bond en avant en matière de télétravail, mais pas de panique (pour l'instant)",
+      "link": "https://www.zdnet.fr/actualites/lia-vient-de-faire-un-bond-en-avant-en-matiere-de-teletravail-mais-pas-de-panique-pour-linstant-509504.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-08T04:12:44.000Z"
     },
     {
       "title": "Caméras IA dans les gymnases parisiens : le groupe Insoumis saisit la Cnil et le préfet pour faire suspendre l’expérimentation",

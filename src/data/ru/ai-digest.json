@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-08T11:08:05.000Z",
+  "updatedAt": "2026-12-08T15:16:38.775Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "ИИ-агент и Vaultwarden: почему я отказался от bw serve и как отучил MCP-сервер Bitwarden зависать",
+      "link": "https://habr.com/ru/articles/1117554/?utm_campaign=1117554&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T15:05:19.000Z"
+    },
+    {
+      "title": "«Индастри софт солюшнс» и «Твэл» расширяют партнерскую экосистему платформы промышленного ИИ «АтомМайнд»",
+      "link": "https://www.cnews.ru/news/line/2026-12-08_indastri_soft_solyushns",
+      "source": "CNews",
+      "pubDate": "2026-12-08T15:00:00.000Z"
+    },
+    {
+      "title": "«УльтимаТек» и «Экспанта» присоединились к партнерской экосистеме платформы промышленного ИИ «АтомМайнд»",
+      "link": "https://www.cnews.ru/news/line/2026-12-08_ultimatek_i_ekspanta",
+      "source": "CNews",
+      "pubDate": "2026-12-08T14:53:00.000Z"
+    },
+    {
+      "title": "AIJ Deep Dive: от корпоративного ИИ до моделей, способных понимать физический мир",
+      "link": "https://habr.com/ru/specials/1117434/?utm_campaign=1117434&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T14:27:23.000Z"
+    },
+    {
+      "title": "Пароли, passkeys, дипфейки и ИИ-агенты: глобальное состояние аутентификации в 2026 году",
+      "link": "https://habr.com/ru/articles/1116532/?utm_campaign=1116532&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T14:17:15.000Z"
+    },
+    {
+      "title": "«Пикодата» стала технологическим партнером платформы промышленного ИИ «АтомМайнд»",
+      "link": "https://www.cnews.ru/news/line/2026-12-08_pikodata_stala_tehnologicheskim",
+      "source": "CNews",
+      "pubDate": "2026-12-08T13:14:00.000Z"
+    },
+    {
+      "title": "ФБР призвало организации автоматизировать системы защиты из‑за ИИ‑кибератак",
+      "link": "https://habr.com/ru/articles/1117414/?utm_campaign=1117414&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T11:57:03.000Z"
+    },
+    {
+      "title": "Как ИИ помог нам контролировать качество журналов и не утонуть в данных",
+      "link": "https://habr.com/ru/companies/sberbank/articles/1116926/?utm_campaign=1116926&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T11:29:33.000Z"
+    },
     {
       "title": "Один CTO и триста ИИ-агентов. Победа meat proxy?",
       "link": "https://habr.com/ru/articles/1117364/?utm_campaign=1117364&utm_source=habrahabr&utm_medium=rss",
@@ -1753,54 +1801,6 @@
       "link": "https://habr.com/ru/articles/1110526/?utm_campaign=1110526&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-24T18:15:30.000Z"
-    },
-    {
-      "title": "Сотрудники OpenAI и Anthropic испугались собственного ИИ — новейшие модели становятся слишком умны и опасны",
-      "link": "https://3dnews.ru/1151754/sotrudniki-openai-i-anthropic-ispugalis-sobstvennogo-ii-noveyshie-modeli-stanovyatsya-slishkom-umni-i-opasni",
-      "source": "3DNews",
-      "pubDate": "2026-11-24T17:18:00.000Z"
-    },
-    {
-      "title": "Курсовые и дипломы в эпоху ИИ-агентов",
-      "link": "https://habr.com/ru/articles/1111828/?utm_campaign=1111828&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-24T13:22:41.000Z"
-    },
-    {
-      "title": "Терминалы для ИИ-агентов: iTerm2, Rex, Warp, Ghostty и ещё семь — кто слышит сигналы Claude Code и Codex",
-      "link": "https://habr.com/ru/articles/1111822/?utm_campaign=1111822&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-24T13:17:56.000Z"
-    },
-    {
-      "title": "█████: исследователи посчитали, как, когда и сколько матерятся ИИ-модели",
-      "link": "https://habr.com/ru/articles/1111804/?utm_campaign=1111804&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-24T12:42:09.000Z"
-    },
-    {
-      "title": "ИИ-агента M**a Muse взломали с помощью всего одной вредоносной веб-страницы",
-      "link": "https://3dnews.ru/1151735/iiagenta-meta-muse-vzlomali-s-pomoshchyu-vsego-odnoy-vredonosnoy-vebstranitsi",
-      "source": "3DNews",
-      "pubDate": "2026-11-24T12:06:00.000Z"
-    },
-    {
-      "title": "Автоматизация ходит по спирали: почему ИИ-агенты повторяют путь BPMS",
-      "link": "https://habr.com/ru/companies/ostrovok/articles/1109884/?utm_campaign=1109884&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-24T12:03:55.000Z"
-    },
-    {
-      "title": "Red Security: каждое третье объявление об ИИ на теневых форумах предлагает готовый сервис для киберпреступников",
-      "link": "https://www.cnews.ru/news/line/2026-11-24_red_security_kazhdoe_trete_obyavlenie",
-      "source": "CNews",
-      "pubDate": "2026-11-24T12:00:00.000Z"
-    },
-    {
-      "title": "«Т-Технологии» открыла ИИ-агентам доступ к онлайн-доскам Unidraw",
-      "link": "https://www.cnews.ru/news/line/2026-11-24_t-tehnologii_otkryla_ii-agentam",
-      "source": "CNews",
-      "pubDate": "2026-11-24T11:39:00.000Z"
     }
   ]
 }
