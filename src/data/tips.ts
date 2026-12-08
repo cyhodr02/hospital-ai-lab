@@ -1395,4 +1395,99 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 24,
+    title: '뭘 부탁할지 정리가 안 되면, AI에게 먼저 질문해 달라고 하세요',
+    hook: '완성된 부탁 문장을 만들지 못해도, AI의 질문에 답하다 보면 필요한 조건이 채워집니다',
+    fullTitle: '막막한 문서 작업을 AI의 질문에 답하며 시작하는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '첫 문장부터 막힐 때',
+        paragraphs: [
+          '신규 직원 교육 안내문을 만들어야 합니다. 그런데 대상이 누구까지인지, 무엇을 꼭 넣어야 하는지 머릿속에서 아직 정리되지 않았습니다. 일단 "교육 안내문 써 주세요"라고 하면 어디에나 붙일 수 있는 글이 나오고, 고치는 데 시간이 더 듭니다.',
+        ],
+      },
+      {
+        heading: '해법: 쓰기 전에 질문부터 해 달라고 하세요',
+        paragraphs: [
+          'Anthropic의 개발 도구(Claude Code) 공식 안내는 원하는 것이 아직 분명하지 않을 때 부탁하기 전에 모두 정리할 필요는 없으며, 설명서를 쓸 수 있을 만큼 나를 인터뷰해 달라고 부탁하는 방법을 소개합니다.',
+          '아래는 이 방법을 병원 문서 작업에 맞게 바꾼 응용 예시입니다. 괄호 안만 바꿔 쓰세요.',
+        ],
+        copy: '(신규 직원 교육 안내문)을 만들려고 하는데 아직 조건을 정리하지 못했습니다. 바로 쓰지 말고, 안내문을 쓸 수 있을 만큼 저에게 한 번에 하나씩 질문해 주세요.',
+      },
+      {
+        heading: '답이 모이면 한 장으로 정리하게 하세요',
+        paragraphs: [
+          '질문에 답한 뒤에는 정해진 조건을 목록으로 받아 확인합니다. 위 안내는 설명서가 만들어지면 새 대화를 열어 그것을 바탕으로 작업하라고 합니다. 병원 문서라면 확인한 목록을 새 대화에 붙여 넣고 초안을 부탁하면 됩니다. 이것도 응용 예시입니다.',
+        ],
+        copy: '지금까지 제 답을 바탕으로 정해진 조건과 아직 정하지 못한 항목을 나눠 목록으로 정리해 주세요.',
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '위 안내는 프로그램을 만드는 도구를 설명한 글이라, 문서 작업에 적용한 것은 응용입니다. 도구에 따라 질문 방식이 다를 수 있고, AI가 꼭 필요한 질문을 빠뜨릴 수도 있습니다. 날짜·장소·대상처럼 틀리면 곤란한 항목은 직접 확인하세요.',
+          '환자나 직원의 이름 등 개인정보는 답에 적지 말고, 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Anthropic, \'Best practices for Claude Code\'(공식 문서)', url: 'https://code.claude.com/docs/en/best-practices' },
+    ],
+    checked: '2026-12-09',
+    webtoon: [
+      {
+        caption: '신규 직원 교육 안내문을 만들어야 하는 날',
+        lines: [{ who: 'staff', text: '뭐부터 말해야 하지?' }],
+        scene: { staff: 'think', bot: 'ready', prop: 'typing' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '네! 어디에나 맞는 안내문이에요.' },
+          { who: 'staff', text: '우리 상황은 하나도 없네!' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'prose' },
+      },
+      {
+        caption: '대상과 꼭 넣을 내용이 정리되지 않은 채 부탁하면, 고치는 데 시간이 더 듭니다.',
+        lines: [{ who: 'staff', text: '나도 아직 정리를 못 했어.' }],
+        scene: { staff: 'think', bot: 'unsure', prop: 'longdoc' },
+      },
+      {
+        caption: 'Anthropic의 Claude Code 공식 안내는 원하는 것이 불분명하면 AI에게 나를 인터뷰해 달라고 하는 방법을 소개합니다.',
+        lines: [{ who: 'staff', text: '질문을 받으면 되는구나!' }],
+        scene: { staff: 'happy', bot: 'ready', prop: 'idea' },
+      },
+      {
+        caption: '문서 작업에 맞게 바꾼 응용 예시입니다. 괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '먼저 질문해 달라고 하자.' }],
+        scene: { staff: 'firm', bot: 'honest', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [
+          { who: 'bot', text: '첫 번째 질문입니다. 교육 대상은 누구인가요?' },
+          { who: 'staff', text: '하나씩 답하면 되네!' },
+        ],
+        scene: { staff: 'happy', bot: 'honest', prop: 'chats' },
+      },
+      {
+        caption: '답이 모이면 정해진 조건을 목록으로 받아 확인하고, 새 대화에 붙여 초안을 부탁합니다.',
+        lines: [{ who: 'staff', text: '목록부터 정리해 줘.' }],
+        scene: { staff: 'ask', bot: 'honest', prop: 'checklist' },
+        copyFrom: 2,
+      },
+      {
+        caption: '꼭 알아 둘 점: AI가 필요한 질문을 빠뜨릴 수 있습니다.',
+        lines: [{ who: 'staff', text: '날짜·장소·대상은 직접 확인!' }],
+        scene: { staff: 'firm', prop: 'magnify' },
+      },
+      {
+        caption: '환자나 직원의 이름 등 개인정보는 답에 적지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];

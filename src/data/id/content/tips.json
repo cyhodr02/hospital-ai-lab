@@ -7,7 +7,44 @@
   },
   "sections": [
     {
-      "heading": "TIP 23 — Ada beberapa pekerjaan? Minta AI mengerjakannya satu tahap demi satu tahap",
+      "heading": "TIP 24 — Belum tahu mau minta apa? Minta AI bertanya dulu",
+      "body": "Sekalipun Anda belum bisa menyusun permintaan yang lengkap, syarat yang diperlukan akan terkumpul saat Anda menjawab pertanyaan AI.",
+      "items": []
+    },
+    {
+      "heading": "Macet sejak kalimat pertama",
+      "body": "Anda harus membuat pengumuman pelatihan untuk staf baru. Namun siapa saja pesertanya dan apa yang wajib dicantumkan belum jelas di kepala. Kalau langsung meminta buatkan pengumuman pelatihan, hasilnya teks umum yang cocok untuk apa saja, dan memperbaikinya malah lebih lama.",
+      "items": []
+    },
+    {
+      "heading": "Solusi: minta AI mewawancarai Anda sebelum menulis",
+      "body": "Panduan resmi Anthropic untuk alat pengembangan Claude Code menjelaskan bahwa jika Anda belum tahu persis apa yang diinginkan, Anda tidak perlu merumuskan semuanya sebelum meminta: mintalah AI mewawancarai Anda sampai ia mampu menulis spesifikasinya. Kalimat berikut adalah contoh penerapan kami untuk dokumen rumah sakit. Ganti bagian di dalam kurung.",
+      "items": [
+        "Saya ingin membuat (pengumuman pelatihan untuk staf baru), tetapi syaratnya belum saya rapikan. Jangan langsung menulis; tanyai saya satu per satu sampai Anda bisa menyusun pengumumannya."
+      ]
+    },
+    {
+      "heading": "Setelah jawaban terkumpul, minta dijadikan daftar",
+      "body": "Sesudah menjawab, minta daftar syarat yang sudah ditetapkan lalu periksa. Panduan yang sama menyarankan membuka percakapan baru setelah spesifikasi jadi dan bekerja berdasarkan dokumen itu. Untuk dokumen rumah sakit, tempelkan daftar yang sudah Anda periksa ke percakapan baru dan minta drafnya. Ini juga contoh penerapan.",
+      "items": [
+        "Berdasarkan jawaban saya sejauh ini, buat daftar terpisah: syarat yang sudah ditetapkan dan hal yang belum diputuskan."
+      ]
+    },
+    {
+      "heading": "Yang perlu Anda ketahui",
+      "body": "Panduan itu menjelaskan alat pemrograman, jadi penggunaannya untuk dokumen adalah adaptasi. Cara bertanya bisa berbeda antar layanan, dan AI bisa melewatkan pertanyaan penting. Periksa sendiri tanggal, tempat, dan peserta. Jangan menulis nama pasien, staf, atau data pribadi lain dalam jawaban Anda, dan cek dulu kebijakan keamanan informasi rumah sakit.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Anthropic, Best practices for Claude Code (dokumentasi resmi) https://code.claude.com/docs/en/best-practices",
+        "Sumber diperiksa pada 9 Desember 2026"
+      ]
+    },
+    {
+      "heading": "TIP 23 —Ada beberapa pekerjaan? Minta AI mengerjakannya satu tahap demi satu tahap",
       "body": "Minta dirapikan dulu, periksa, baru minta ditulis. Dengan begitu, letak kesalahan lebih mudah ditemukan.",
       "items": []
     },
