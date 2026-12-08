@@ -117,7 +117,7 @@
 
 ## 프랑스어판 (프랑스어, https://hospital-ai-lab.com/fr/)
 
-- 번역본이 아니라 프랑스·EU 제도를 1차 문서로 새로 조사해 프랑스어로 쓴 판입니다(CNIL 'IA et santé' 안내문(2026-03-05), HAS–CNIL 공동 지침 초안(작업 문서 2026-02-16, 최종본 미확인), EU AI 법·GDPR·의료기기 규정(MDR)의 프랑스어 공식 원문). Légifrance·HAS·ANSM 페이지는 읽지 못해 직접 인용하지 않았고, 건강공중보건법은 지침 초안이 인용한 대로만 적었습니다.
+- 번역본이 아니라 프랑스·EU 제도를 1차 문서로 새로 조사해 프랑스어로 쓴 판입니다(CNIL 'IA et santé' 안내문(2026-03-05), HAS–CNIL 공동 지침 초안(작업 문서 2026-02-16)과 2026-11-27 발행본(안내 페이지·요약본; 2026-12-08 이전에 만든 페이지는 초안 기준), EU AI 법·GDPR·의료기기 규정(MDR)의 프랑스어 공식 원문). Légifrance·HAS·ANSM 페이지는 읽지 못해 직접 인용하지 않았고, 건강공중보건법은 지침 초안이 인용한 대로만 적었습니다.
 - 프랑스어 전용 안내문: [llms.txt (Français)](https://hospital-ai-lab.com/fr/llms.txt) · [llms-full.txt](https://hospital-ai-lab.com/fr/llms-full.txt) · 인용용 사실 허브 [/fr/facts/](https://hospital-ai-lab.com/fr/facts/)
 - 실무 가이드(`/fr/dx-roadmap/`·`/fr/data-checklist/`·`/fr/documents-checklist/`·`/fr/templates/`)·환자 코너(`/fr/patients/`)·CNIL 소식(`/fr/calendar/`)·갱신 정보(`/fr/updates/`).
 - [홈](https://hospital-ai-lab.com/fr/) · [Glossaire](https://hospital-ai-lab.com/fr/glossary/) · [FAQ](https://hospital-ai-lab.com/fr/faq/) · [Checklist](https://hospital-ai-lab.com/fr/checklist/)

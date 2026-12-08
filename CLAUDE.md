@@ -104,9 +104,12 @@
     인용하지 않으며, 초안(2026-01) 내용은 초안이라고 표시한다. EU 원문은 EU 출판청 CELLAR
     (`publications.europa.eu/resource/celex/<CELEX>`, Accept 헤더)로 받는다 — EUR-Lex 본 사이트의 봇 확인은 우회하지 않는다.
     법률·규제 해설은 일반 정보이며 법률 자문이 아니다. 문체는 src/i18n/ie.json의 _comment 참고.
-  - ⚠️ 프랑스어판은 CNIL 'IA et santé' 안내문·HAS–CNIL 공동 지침 초안(작업 문서 2026-02-16; 최종본은 아직 못 찾음)과
+  - ⚠️ 프랑스어판은 CNIL 'IA et santé' 안내문·HAS–CNIL 공동 지침(**2026-11-27 발행본** — CNIL 안내 페이지
+    `cnil.fr/fr/ia-en-soins-guide-has-cnil`와 요약본 PDF, 11 fiches)과
     EU 법(AI 법·RGPD·의료기기 규정)의 프랑스어 공식 원문을 1차 출처로 직접 열어 읽은 것만 쓴다. Légifrance(건강공중보건법·정보와 자유 법)·
-    HAS·ANSM 페이지는 읽지 못했으므로 읽기 전에는 인용하지 않으며(건강공중보건법은 지침 초안이 인용한 대로만), 초안 내용은 초안이라고 표시한다.
+    HAS·ANSM 페이지는 읽지 못했으므로 읽기 전에는 인용하지 않으며(건강공중보건법은 HAS–CNIL 지침이 인용한 대로만).
+    새 글은 발행본을 기준으로 쓰되 직접 열어 읽은 부분만 쓴다(지침 전문 PDF는 읽고 나서 인용). 2026-02-16 작업 문서(초안, 12 fiches)에만
+    근거한 내용은 초안이라고 표시하며, 초안 내용이 발행본에도 있다고 확인 없이 옮기지 않는다.
     EU 원문은 EU 출판청 CELLAR(`publications.europa.eu/resource/celex/<CELEX>`, Accept 헤더, `Accept-Language: fra`)로 받는다 —
     EUR-Lex 본 사이트의 봇 확인은 우회하지 않는다. 문체는 프랑스어 담백한 존댓말체(vous), 콜론·세미콜론·물음표·느낌표 앞 줄바꿈 없는 공백(NBSP),
     « » 따옴표. 법률·규제 해설은 일반 정보이며 법률 자문이 아니다. 문체는 src/i18n/fr.json의 _comment 참고.
