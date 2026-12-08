@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-08T22:05:47.622Z",
+  "updatedAt": "2026-12-08T23:10:47.487Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "마이허브, 대한민국 ICT 대상 특별상 수상",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423704",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-09T08:09:37.000Z"
+    },
+    {
+      "title": "설립 3년도 안 된 AI 기업…빅파마들은 왜 줄을 서나",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423698",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-09T07:54:55.000Z"
+    },
+    {
+      "title": "식약처 오픈 API 관리 구멍…리베이트 의사·병원 실명까지 노출",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045314",
+      "source": "청년의사",
+      "pubDate": "2026-12-09T07:07:33.000Z"
+    },
     {
       "title": "AI 심전도 이어 AI 의무기록…동아에스티, 디지털헬스 보폭 넓힌다",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045315",
@@ -6389,24 +6407,6 @@
       "link": "https://www.yna.co.kr/view/AKR20261118125000030",
       "source": "연합뉴스",
       "pubDate": "2026-11-19T03:00:12.000Z"
-    },
-    {
-      "title": "\"TV가 질병위험 예측\" 로킷헬스케어 AI 의료 플랫폼 시동",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172010",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-19T03:00:00.000Z"
-    },
-    {
-      "title": "'AI는 전문가가 아닙니다'…소비자원, AI만 믿었다가 부작용 속출",
-      "link": "https://www.newsis.com/view/NISX20261119_0003874789",
-      "source": "뉴시스",
-      "pubDate": "2026-11-19T03:00:00.000Z"
-    },
-    {
-      "title": "티오리 \"AI가 세계적 웹 서버 nginx에서 치명적 취약 4종 발견\"",
-      "link": "https://zdnet.co.kr/view/?no=20261119113922",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-19T02:39:22.000Z"
     }
   ]
 }
