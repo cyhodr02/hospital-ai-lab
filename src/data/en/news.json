@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-08T08:49:09.753Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · MIT Technology Review · NEJM AI · BBC News",
+  "updatedAt": "2026-12-08T10:37:41.130Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · The New York Times · MIT Technology Review · BBC News · NEJM AI",
   "items": [
+    {
+      "title": "Cough Into This iPad and A.I. Will Tell You if You Have TB",
+      "link": "https://www.nytimes.com/2026/12/08/health/tb-ai-diagnostics-nigeria.html",
+      "source": "The New York Times",
+      "pubDate": "2026-12-08T10:00:31.000Z"
+    },
     {
       "title": "Why Healthcare AI Must Shift from Copilot to Operator Across RCM and Prior Auth",
       "link": "https://hitconsultant.net/2026/12/08/ai-proved-it-can-write-the-note-now-it-needs-to-do-the-work-hersh-solanki-athelas/",
@@ -1297,12 +1303,6 @@
       "link": "https://medcitynews.com/2026/11/imprivata-ceo-is-missing-the-point-isolation-alone-will-not-build-ai-safety/",
       "source": "MedCity News",
       "pubDate": "2026-11-08T14:17:00.000Z"
-    },
-    {
-      "title": "STAT+: Why the latest heart drug failures should make us all more skeptical of AI hype",
-      "link": "https://www.statnews.com/2026/11/08/heart-drug-failures-lessons-for-artificial-intelligence-from-aha-conference/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-08T09:30:00.000Z"
     }
   ]
 }
