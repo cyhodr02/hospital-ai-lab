@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-08T01:28:36.109Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · 한국경제 · AI타임스 · 연합뉴스 · 뉴시스 · 보건복지부",
+  "updatedAt": "2026-12-08T03:09:42.684Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "의료정보학회, 의료 AI·디지털 헬스 스타트업 사업화 지원",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243402",
+      "source": "라포르시안",
+      "pubDate": "2026-12-08T11:59:52.000Z"
+    },
+    {
+      "title": "과기정통부, 'K-문샷 AI 신약' 협의회 출범…혁신신약 개발 가속",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721335",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-08T11:57:24.000Z"
+    },
+    {
+      "title": "메가존클라우드, 아티큘레이트와 국내 사업 제휴...의사 결정 모델로 산업 특화 AI 공략",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721387",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-08T11:43:45.000Z"
+    },
+    {
+      "title": "루닛, 북미 검진 판로 확대…'스코프' 동반진단 개발",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423632",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-08T11:43:27.000Z"
+    },
+    {
+      "title": "메가존클라우드, 아티큘레이트 총판 계약…의사결정 AI 공급",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218202",
+      "source": "AI타임스",
+      "pubDate": "2026-12-08T11:37:04.000Z"
+    },
+    {
+      "title": "보건의료 국가시험 부정행위, 응시 제한 최대 10회 추진",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423633",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-08T11:24:14.000Z"
+    },
+    {
+      "title": "씨어스 '모비케어', 호주 품목허가…글로벌 시장 확대",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423629",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-08T10:58:37.000Z"
+    },
+    {
+      "title": "동아ST, 도우 AI 의료솔루션 3종 국내 독점 판매",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550947",
+      "source": "약사공론",
+      "pubDate": "2026-12-08T10:58:27.000Z"
+    },
+    {
+      "title": "[초점] 두 명이 판독하던 유방암 검진…AI가 한 명의 몫 해낼까",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423625",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-08T10:37:24.000Z"
+    },
+    {
+      "title": "K-헬스미래추진단, 캐나다와 AI 기반 보건의료 난제 해결 나서",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018340",
+      "source": "의학신문",
+      "pubDate": "2026-12-08T10:27:10.000Z"
+    },
     {
       "title": "씨어스, 웨어러블 심전도 분석 ‘모비케어’ 호주 TGA 허가 획득",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243384",
@@ -31,6 +91,18 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416107",
       "source": "메디칼업저버",
       "pubDate": "2026-12-08T05:58:29.000Z"
+    },
+    {
+      "title": "동아ST, 도우와 디지털헬스 AI 솔루션 독점판매계약 체결",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=253840",
+      "source": "병원신문",
+      "pubDate": "2026-12-08T03:01:00.000Z"
+    },
+    {
+      "title": "“병원 망하든지 매출 10% 내놓든지”…환자 볼모잡는 악성해킹 기승",
+      "link": "https://www.mk.co.kr/news/society/12228637",
+      "source": "매일경제",
+      "pubDate": "2026-12-08T03:00:00.000Z"
     },
     {
       "title": "씨어스 모비케어 호주 허가…현지 병원 공급 준비",
@@ -140,7 +212,9 @@
       "title": "클로드, 주행 소음 분석만으로 차량 고장 원인 맞혀…“정비소도 같은 진단”",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218195",
       "source": "AI타임스",
-      "pubDate": "2026-12-07T17:50:00.000Z"
+      "pubDate": "2026-12-07T17:50:00.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "AI 신약개발의 현실…1상 성공률 88%, 2상은 40%",
@@ -6347,84 +6421,6 @@
       "pubDate": "2026-11-18T11:09:15.000Z",
       "popular": true,
       "rank": 2
-    },
-    {
-      "title": "인하대병원, 국내 상급종합병원 최초 ‘구글 워크스페이스·제미나이’ 전사 도입**",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242602",
-      "source": "라포르시안",
-      "pubDate": "2026-11-18T11:05:00.000Z"
-    },
-    {
-      "title": "대웅제약, 새손병원에 AI 스마트병동 구축",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=98978",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-18T10:15:04.000Z"
-    },
-    {
-      "title": "알고케어, 코웨이라이프솔루션과 시니어 헬스케어 맞손",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016694",
-      "source": "의학신문",
-      "pubDate": "2026-11-18T10:07:14.000Z"
-    },
-    {
-      "title": "화이자 \"2030년 최대 경쟁자는 中\"…AI로 개발 속도 높인다",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422091",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-18T10:04:15.000Z"
-    },
-    {
-      "title": "지·필·공 AX 가속화 위한 업무협약 체결",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=252936",
-      "source": "병원신문",
-      "pubDate": "2026-11-18T10:00:00.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "알고케어, 코웨이라이프솔루션과 시니어 맞춤 영양케어 협력",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242575",
-      "source": "라포르시안",
-      "pubDate": "2026-11-18T09:53:15.000Z"
-    },
-    {
-      "title": "대웅제약, 새손병원에 AI 병상 모니터링 ‘씽크’·반지형 혈압계 ‘카트온’ 구축",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242576",
-      "source": "라포르시안",
-      "pubDate": "2026-11-18T09:47:03.000Z"
-    },
-    {
-      "title": "보건산업진흥원, 바이오헬스 미래인재 성과교류회 개최",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016564",
-      "source": "의학신문",
-      "pubDate": "2026-11-18T09:33:28.000Z"
-    },
-    {
-      "title": "\"기술은 기본·돈 벌어야 산다\"…달라진 의료 AI 투자 공식",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171960",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-18T09:07:41.000Z"
-    },
-    {
-      "title": "AI 진단 정확도 환자 기대치 90% 이상",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=98969",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-18T09:07:38.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "NECA, ‘범용 AI 시대 의료기술: 가치평가부터 임상 적용까지’ 원탁회의 개최",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242570",
-      "source": "라포르시안",
-      "pubDate": "2026-11-18T09:07:27.000Z",
-      "popular": true,
-      "rank": 10
-    },
-    {
-      "title": "\"GPU 확보 경쟁은 1막\"…AI 에이전트 시대, 산업·제도 혁신 시급",
-      "link": "https://zdnet.co.kr/view/?no=20261118161222",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-18T08:52:51.000Z"
     }
   ]
 }
