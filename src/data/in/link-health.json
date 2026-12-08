@@ -1,9 +1,13 @@
 {
-  "checkedAt": "2026-12-07T20:19:52.485Z",
+  "checkedAt": "2026-12-08T19:53:27.256Z",
   "total": 13,
-  "ok": 7,
-  "unknown": 6,
+  "ok": 5,
+  "unknown": 8,
   "unknownList": [
+    {
+      "url": "https://www.icmr.gov.in/icmrobject/uploads/Guidelines/1724842648_ethical_guidelines_application_artificial_intelligence_biomed_rsrch_2023.pdf",
+      "status": 500
+    },
     {
       "url": "https://cdsco.gov.in/opencms/resources/UploadCDSCOWeb/2022/m_device/Medical%20Devices%20Rules,%202017.pdf",
       "status": 0
@@ -15,6 +19,10 @@
     {
       "url": "https://cdsco.gov.in/opencms/opencms/en/Notifications/Public-Notices/",
       "status": 0
+    },
+    {
+      "url": "https://www.icmr.gov.in/guidelines",
+      "status": 500
     },
     {
       "url": "https://egazette.gov.in/",
