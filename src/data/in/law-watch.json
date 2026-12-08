@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-07T20:00:57.829Z",
-  "readOk": 2,
+  "checkedAt": "2026-12-08T19:38:34.764Z",
+  "readOk": 1,
   "total": 4,
   "laws": [
     {
@@ -36,7 +36,7 @@
       "current": "Thu, 17 Aug 2023 10:55:08 GMT | 182082 | \"64ddfc8c-2c742\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-07T20:00:55.710Z",
+      "lastRead": "2026-12-08T19:38:22.362Z",
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-12-07T20:00:57.829Z",
-      "error": null
+      "error": "HTTP 500"
     }
   ]
 }
