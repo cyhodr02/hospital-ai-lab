@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-08T11:09:46.238Z",
+  "updatedAt": "2026-12-08T12:15:55.983Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "의정부성모병원, 생성형 AI 기반 전사 업무혁신 나서",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018411",
+      "source": "의학신문",
+      "pubDate": "2026-12-08T19:10:41.000Z"
+    },
+    {
+      "title": "보건산업진흥원, 심평원과 보건의료 데이터·AI 분야 협력 강화",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018410",
+      "source": "의학신문",
+      "pubDate": "2026-12-08T19:09:25.000Z"
+    },
     {
       "title": "심평원ㆍ보건산업진흥원, 보건의료 데이터ㆍAI 분야 업무협약 체결 外",
       "link": "http://www.newsmp.com/news/articleView.html?idxno=259794",
@@ -6387,18 +6399,6 @@
       "link": "https://www.khanews.com/news/articleView.html?idxno=253017",
       "source": "병원신문",
       "pubDate": "2026-11-19T00:31:00.000Z"
-    },
-    {
-      "title": "AI로 진단서 41장 위조해 50일간 복무 이탈 사회복무요원 집유",
-      "link": "https://www.yna.co.kr/view/AKR20261118071000051",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-19T00:00:18.000Z"
-    },
-    {
-      "title": "가천대 길병원, 인천 7개 의료기관과 AI 협력",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422182",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-18T22:02:28.000Z"
     }
   ]
 }
