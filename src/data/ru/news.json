@@ -1,12 +1,24 @@
 {
-  "updatedAt": "2026-12-08T13:51:21.584Z",
-  "source": "Медвестник · Vademecum · Коммерсантъ · Ведомости · Doctor Piter · Росздравнадзор · Фармвестник",
+  "updatedAt": "2026-12-08T15:36:29.932Z",
+  "source": "Медвестник · Vademecum · Коммерсантъ · Ведомости · Doctor Piter · Росздравнадзор · Фармвестник · Zdrav.ru",
   "items": [
+    {
+      "title": "Новые технологии в здравоохранении обсудили на собрании РАН",
+      "link": "https://pharmvestnik.ru/content/news/novye-tehnologii-v-zdravoohranenii-obsudili-na-sobranii-ran.html",
+      "source": "Фармвестник",
+      "pubDate": "2026-12-08T14:20:40.000Z"
+    },
     {
       "title": "Профессиональные нейросети и переговоры с поставщиками услуг помогут выжить аптекам",
       "link": "https://pharmvestnik.ru/content/news/professionalnye-neiroseti-i-peregovory-s-postavshikami-uslug-pomogut-vyjit-aptekam.html",
       "source": "Фармвестник",
       "pubDate": "2026-12-08T13:11:18.000Z"
+    },
+    {
+      "title": "Сеченовский университет разработал метод диагностики легких по выдоху",
+      "link": "https://www.zdrav.ru/news/1108150-sechenovskiy-universitet-razrabotal-metod-diagnostiki-legkih-po-vydohu",
+      "source": "Zdrav.ru",
+      "pubDate": "2026-12-08T13:00:00.000Z"
     },
     {
       "title": "В Сеченовском университете разработали метод выявления заболеваний легких по выдоху",
