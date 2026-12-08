@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-07T20:15:57.196Z",
-  "total": 79,
-  "ok": 78,
+  "checkedAt": "2026-12-08T19:51:54.812Z",
+  "total": 81,
+  "ok": 80,
   "unknown": 1,
   "unknownList": [
     {
-      "url": "https://www.kemkes.go.id/id/kemenkes-luncurkan-satusehat-rme-rekam-medis-pasien-terintegrasi-secara-nasional",
-      "status": 0
+      "url": "https://keslan.kemkes.go.id/read/3798/kemenkes-dorong-pengembangan-ekosistem-ai-kesehatan-yang-aman-adil-dan-bertanggung-jawab",
+      "status": 503
     }
   ],
   "dead": []
