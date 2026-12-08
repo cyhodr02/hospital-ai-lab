@@ -1,12 +1,24 @@
 {
-  "updatedAt": "2026-12-08T07:57:44.888Z",
-  "source": "Медвестник · Vademecum · Коммерсантъ · Ведомости · Doctor Piter",
+  "updatedAt": "2026-12-08T12:35:03.998Z",
+  "source": "Медвестник · Vademecum · Коммерсантъ · Ведомости · Doctor Piter · Росздравнадзор",
   "items": [
+    {
+      "title": "В Сеченовском университете разработали метод выявления заболеваний легких по выдоху",
+      "link": "https://vademec.ru/news/2026/12/08/v-sechenovskom-universitete-razrabotali-metod-vyyavleniya-zabolevaniy-legkikh-po-vydokhu/",
+      "source": "Vademecum",
+      "pubDate": "2026-12-08T09:57:00.000Z"
+    },
     {
       "title": "В КубГМУ разработают ИИ-систему для точного выявления пороков развития плода",
       "link": "https://vademec.ru/news/2026/12/08/v-kubgmu-razrabotayut-ii-sistemu-dlya-tochnogo-vyyavleniya-porokov-razvitiya-ploda/",
       "source": "Vademecum",
       "pubDate": "2026-12-08T06:10:00.000Z"
+    },
+    {
+      "title": "В Росздравнадзоре состоялась встреча с руководителем Управления по медицинским изделиям Малайзии",
+      "link": "http://www.roszdravnadzor.gov.ru/news/50379",
+      "source": "Росздравнадзор",
+      "pubDate": "2026-12-07T21:00:00.000Z"
     },
     {
       "title": "Мурашко сообщил о планах по расширению использования ИИ в медицине",
