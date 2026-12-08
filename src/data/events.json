@@ -1,11 +1,33 @@
 {
-  "updatedAt": "2026-12-07T09:53:29.726Z",
+  "updatedAt": "2026-12-08T01:55:20.308Z",
   "items": [
+    {
+      "title": "AI A to Z…\"기초부터 연구 활용까지\"",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200470",
+      "source": "의협신문",
+      "pubDate": "2026-12-08T09:41:00.000Z"
+    },
+    {
+      "title": "순천향대천안병원, 전공의 대상 AI 워크숍 개최",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=253820",
+      "source": "병원신문",
+      "pubDate": "2026-12-08T00:08:00.000Z"
+    },
+    {
+      "title": "[12월 7일 병원·의료소식] 한양대구리병원, 가천대 길병원, 고려대 안암병원, 인하대병원, 국제성모병원, 명지병원, 국립암센터",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99405",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-07T20:21:44.000Z",
+      "popular": true,
+      "rank": 1
+    },
     {
       "title": "\"초음파, AI 시대에 정밀의학과 맞춤형 치료 위한 필수 도구\"",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243370",
       "source": "라포르시안",
-      "pubDate": "2026-12-07T17:25:33.000Z"
+      "pubDate": "2026-12-07T17:25:33.000Z",
+      "popular": true,
+      "rank": 8
     },
     {
       "title": "대구가톨릭대의료원, 척추수술 감염 예측 AI 연구 국제학술지 선정",
@@ -18,6 +40,14 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018286",
       "source": "의학신문",
       "pubDate": "2026-12-07T16:22:59.000Z"
+    },
+    {
+      "title": "\"현장 고민 AI로 풀어보자\"…한양대구리병원 해커톤 성료",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=253784",
+      "source": "병원신문",
+      "pubDate": "2026-12-07T15:58:58.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "가천대 길병원, ‘한국형 ARPA-H·오픈 이노베이션’ 융합 연구 가속",
@@ -1890,31 +1920,7 @@
       "link": "https://zdnet.co.kr/view/?no=20261117141617",
       "source": "ZDNet Korea",
       "pubDate": "2026-11-17T05:16:41.000Z"
-    },
-    {
-      "title": "\"이집트서 희귀질환 진단\"…쓰리빌리언, 컨퍼런스",
-      "link": "https://www.newsis.com/view/NISX20261117_0003871252",
-      "source": "뉴시스",
-      "pubDate": "2026-11-17T02:30:28.000Z"
-    },
-    {
-      "title": "\"혁신과 규제조화\"…AI 바이오의약품 워크숍 개최",
-      "link": "https://www.newsis.com/view/NISX20261117_0003871050",
-      "source": "뉴시스",
-      "pubDate": "2026-11-17T01:05:57.000Z"
-    },
-    {
-      "title": "\"AI 투자 늘어도 성과는 글쎄…보안 리스크부터 잡아야 진짜 돈 번다\"",
-      "link": "https://www.newsis.com/view/NISX20261117_0003870938",
-      "source": "뉴시스",
-      "pubDate": "2026-11-17T00:49:39.000Z"
-    },
-    {
-      "title": "\"RSNA 2026 참가\"…루닛, 의료AI 연구 17편 발표",
-      "link": "https://www.newsis.com/view/NISX20261117_0003870808",
-      "source": "뉴시스",
-      "pubDate": "2026-11-16T23:52:30.000Z"
     }
   ],
-  "source": "의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · ZDNet Korea · AI타임스 · 연합뉴스 · 보건복지부 · 뉴시스 · 디지털투데이 · 청년의사"
+  "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부"
 }
