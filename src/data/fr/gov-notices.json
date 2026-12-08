@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-04T15:15:29.279Z",
+  "updatedAt": "2026-12-08T07:54:37.814Z",
   "items": [
+    {
+      "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+      "link": "https://www.cnil.fr/fr/paname",
+      "pubDate": "2026-12-08",
+      "kind": "IA, santé et données",
+      "status": "CNIL"
+    },
     {
       "title": "Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques",
       "link": "https://www.cnil.fr/fr/retour-journee-rgpd-poitiers",
