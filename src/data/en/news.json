@@ -1,12 +1,36 @@
 {
-  "updatedAt": "2026-12-08T19:42:27.068Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · Radiology Business · The New York Times · MIT Technology Review · BBC News",
+  "updatedAt": "2026-12-08T21:28:52.313Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · Radiology Business · MIT Technology Review · The New York Times · BBC News · NEJM AI",
   "items": [
+    {
+      "title": "Opmed Secures $30M to Bring AI-Powered Execution to Healthcare Operations",
+      "link": "https://hitconsultant.net/2026/12/08/opmed-secures-30m-series-b-ai-powered-execution-healthcare-operations/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-08T21:16:47.000Z"
+    },
+    {
+      "title": "2 in 3 system leaders eye acquisitions in next 3 years: Report",
+      "link": "https://www.beckershospitalreview.com/finance/2-in-3-system-leaders-eye-acquisitions-in-next-3-years-report/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-08T21:12:00.000Z"
+    },
+    {
+      "title": "How UTMB, Hawaiʻi Pacific Health and ECU Health Are Putting AI Agents to Work: 5 Takeaways",
+      "link": "https://www.beckershospitalreview.com/academic-medical-center/technology-and-ai/how-utmb-hawai%ca%bbi-pacific-health-and-ecu-health-are-putting-ai-agents-to-work-5-takeaways/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-08T20:55:01.000Z"
+    },
     {
       "title": "Big Tech’s healthcare AI model push",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/innovation/big-techs-healthcare-ai-model-push/",
       "source": "Becker's Hospital Review",
       "pubDate": "2026-12-08T16:53:40.000Z"
+    },
+    {
+      "title": "Maven Clinic Expands Maeve AI Fertility Guidance and Connected Hypertension Care Across Preconception to Postpartum",
+      "link": "https://hitconsultant.net/2026/12/08/maven-clinic-raises-bar-fertility-maternity-care-ai-clinical-innovations/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-08T16:11:00.000Z"
     },
     {
       "title": "130 health system leaders share their No. 1 priority for 2027",
