@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-08T15:16:38.775Z",
+  "updatedAt": "2026-12-08T23:09:43.155Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Microsoft выпустила локальные ИИ-модели, которые могут управлять Android-смартфоном",
+      "link": "https://habr.com/ru/articles/1117706/?utm_campaign=1117706&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T22:38:01.000Z"
+    },
+    {
+      "title": "AgentWard: однофайловый сканер безопасности AI-агентов, SKILL.md и MCP на Rust (~3 МБ, GUI + CLI + MCP)",
+      "link": "https://habr.com/ru/articles/1117680/?utm_campaign=1117680&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T20:14:24.000Z"
+    },
+    {
+      "title": "M**a представила Muse Ember 1.1 для создания армий ИИ-субагентов — так низко цена на токены ещё не падала",
+      "link": "https://3dnews.ru/1152360/meta-predstavila-muse-ember-11-dlya-sozdaniya-armiy-iisubagentov-tak-nizko-tsena-na-tokeni-eshchyo-ne-padala",
+      "source": "3DNews",
+      "pubDate": "2026-12-08T19:34:00.000Z"
+    },
+    {
+      "title": "[Перевод] Три сотрудника с ИИ работают за целый отдел. Почему компания от этого не становится эффективнее?",
+      "link": "https://habr.com/ru/companies/otus/articles/1115164/?utm_campaign=1115164&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T19:16:35.000Z"
+    },
+    {
+      "title": "Microsoft призвала запретить ИИ, угрожающий защите интернета, — и взять передовые модели под государственный контроль",
+      "link": "https://3dnews.ru/1152348/microsoft-prizvala-zapretit-ii-ugrogayushchiy-zashchite-interneta-i-vzyat-peredovie-modeli-pod-gosudarstvenniy-kontrol",
+      "source": "3DNews",
+      "pubDate": "2026-12-08T16:53:00.000Z"
+    },
+    {
+      "title": "Создана экспериментальная платформа для испытаний доверенной электроники и модулей ИИ.",
+      "link": "https://www.cnews.ru/news/line/2026-12-08_sozdana_eksperimentalnaya",
+      "source": "CNews",
+      "pubDate": "2026-12-08T15:36:00.000Z"
+    },
     {
       "title": "ИИ-агент и Vaultwarden: почему я отказался от bw serve и как отучил MCP-сервер Bitwarden зависать",
       "link": "https://habr.com/ru/articles/1117554/?utm_campaign=1117554&utm_source=habrahabr&utm_medium=rss",
@@ -31,6 +67,12 @@
       "link": "https://habr.com/ru/articles/1116532/?utm_campaign=1116532&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-08T14:17:15.000Z"
+    },
+    {
+      "title": "Вебинар MWS AI: как организовать разметку конфиденциальных данных в своем контуре",
+      "link": "https://habr.com/ru/companies/ru_mts/articles/1117512/?utm_campaign=1117512&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T13:45:36.000Z"
     },
     {
       "title": "«Пикодата» стала технологическим партнером платформы промышленного ИИ «АтомМайнд»",
@@ -1759,48 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-11-25_vk_ai_space_nauchil_ii-agentov",
       "source": "CNews",
       "pubDate": "2026-11-25T09:00:00.000Z"
-    },
-    {
-      "title": "[Перевод] Что, если эти модели вообще нельзя безопасно использовать? О чём спорят в OpenAI и Anthropic",
-      "link": "https://habr.com/ru/companies/speshu_ai/articles/1112112/?utm_campaign=1112112&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-25T08:59:05.000Z"
-    },
-    {
-      "title": "Bi.Zone EDR расширяет возможности: защита macOS, выявление ИИ-агентов и обновление Deception",
-      "link": "https://www.cnews.ru/news/line/2026-11-25_bizone_edr_rasshiryaet_vozmozhnosti",
-      "source": "CNews",
-      "pubDate": "2026-11-25T08:18:00.000Z"
-    },
-    {
-      "title": "Конференция CNews «Большие данные и BI: новая архитектура решений в эпоху ИИ» состоится 30 марта 2027 года",
-      "link": "https://www.cnews.ru/news/top/2026-11-25_konferentsiya_cnews_bolshie",
-      "source": "CNews",
-      "pubDate": "2026-11-25T07:30:00.000Z"
-    },
-    {
-      "title": "НИУ ВШЭ сделает ИИ частью новой образовательной модели",
-      "link": "https://www.cnews.ru/news/line/2026-11-25_niu_vshe_sdelaet_ii_chastyu",
-      "source": "CNews",
-      "pubDate": "2026-11-25T07:27:00.000Z"
-    },
-    {
-      "title": "Тайфун, Чеджу и 12 статей про ИИ‑агентов: отчёт с конференции KDD 2026",
-      "link": "https://habr.com/ru/companies/yandex/articles/1107752/?utm_campaign=1107752&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-25T07:01:16.000Z"
-    },
-    {
-      "title": "Три синусоиды и одна тревога: новичок собирает решение на платформе low‑code сам и с ИИ помощником",
-      "link": "https://habr.com/ru/articles/1111960/?utm_campaign=1111960&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-24T20:21:40.000Z"
-    },
-    {
-      "title": "NCF Agent Interconnect — MCP-сервер для прямой связи ИИ-агентов между чатами, программами и устройствами",
-      "link": "https://habr.com/ru/articles/1110526/?utm_campaign=1110526&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-24T18:15:30.000Z"
     }
   ]
 }

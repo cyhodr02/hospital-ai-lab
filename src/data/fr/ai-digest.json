@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-08T15:19:16.283Z",
-  "source": "La Tribune·ZDNet France·Ouest-France·CNIL·Les Échos·Le Parisien·Sud Ouest·Numerama·franceinfo·Le Monde·Les Numériques·Challenges·Silicon.fr·France 24·Sciences et Avenir·20 Minutes·Libération·Europe 1·DSIH·La Croix·Le Figaro·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-08T23:12:40.109Z",
+  "source": "Silicon.fr·La Tribune·ZDNet France·Ouest-France·CNIL·Les Échos·Le Parisien·Sud Ouest·Numerama·franceinfo·Le Monde·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Libération·Europe 1·DSIH·La Croix·Le Figaro·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "IA et RGPD : la CNIL et l’ANSSI publient une V1 de PANAME",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzNoRVAtYmdVd3B2NTdQMzVEcFlPbWZBdVNJU3AyYjRyOUtGZHFRUXkzemo4dUU3VzVqWHpXcTRTRGJ3cjBKR1prZ1piR1pNNC1hQ0hZQ18zNXJGTExiZTJoLWFJRFhfUEl6OUFPanM0cUgydnp4bFM5OEtRMGJ2bWxBV3gzX05sRDNadm1nNkVSUDkxVmcxekRiekJlNU5QYl9udNIBqgFBVV95cUxPZ1NQXzdGOEZkd0gyb003NTdVRjNWcVVGcm1vTG0xQVNRYW90c0t1OXhTOVBkRkNJZUNQQ0QyTGpvcXdULTg3TEp6T3FuWkFQSWxQaTh6WkZ6REV1bTlTRGY1YU9jUTZMUVJGZFd3dFJSNjk3d2lhbFVoaHMxOTh5WUh5VmFoamZ1OHlNVi1vTWFURkpxSlpSLTRNTy14S2hiY2RpR0oxVG1VQQ?oc=5",
+      "source": "Silicon.fr",
+      "pubDate": "2026-12-08T15:28:22.000Z"
+    },
     {
       "title": "IA : la Méditerranée à la conquête de sa souveraineté numérique",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdjlmWVRNcWdWc2J3M3dBSTNUOHE3U2xTRmlPZmtsSW9sT296V1dLOVJhTmh3S1hzcjBqdlQydkxOWUI1OG5id0xzc0pHaER6dFpEQ2w4RnFlMmJid0NTWlRmblYySndFb0xoRG9oQ1hObFdidWVQSGFDUTJ6dGdDQkJKTFFNMEREUHh2TlpfcVljTE5ocHZDNW50Yk4tOTFHOV9WcEhxb0Q5ejkyelQ4VUtBT09ZYU53V1FjazJidXRHVDJkUk0wNFVKV3pVQTk1OVp0TTdpbGJIZw?oc=5",
@@ -393,6 +399,12 @@
       "pubDate": "2026-11-27T15:43:40.000Z"
     },
     {
+      "title": "La moitié des jeunes redoutent que leur futur emploi ne disparaisse » : l'angoisse des diplômés face à la tornade de l'IA",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcjM1cEQ5ZHhyUGRCV2dTUEEzcGpFN0Z6ZjZhcUdRU0U3OUZUZjljVXFmM083X3Y4N3pqVkFjRmhPZy15Z01ic0hMa1VpSW1sN0liZG04ZXhmYjVyZ0VoSks4cS0zY1pZUmhEbHBsOUNsVl9EOExqQ3FQeE9rYkkzYUJOVGtsSUF5MXM2enoyQ1Y5SXFOdFQ3VGJlemFsSHBQZ01XN1VjcjN5S3MtV29Cc1hYTXJfTVVONV8xTUFmcWdWdXBoaDZNNGVYVnMzYjY1aUZwZlBzbFlCYkdOZDI2ZmlYMW4wMGlKQ3FYRGZITkw2RFhWUkpoUHBOR1BYV3ZPWGtzZk13?oc=5",
+      "source": "Les Échos",
+      "pubDate": "2026-11-27T08:00:00.000Z"
+    },
+    {
       "title": "Atos et Scaleway s’allient pour industrialiser le cloud souverain par l’IA",
       "link": "https://www.zdnet.fr/actualites/atos-et-scaleway-sallient-pour-industrialiser-le-cloud-souverain-par-lia-508817.htm#xtor=RSS-1",
       "source": "ZDNet France",
@@ -504,7 +516,7 @@
       "title": "Paris, Cannes, Nantes… ChatGPT menace-t-il les emplois dans votre ville ? Cette carte inédite de HEC révèle les villes les plus exposées à l'IA... et celles qui en sont protégées",
       "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPcEdIZ3dLUkJ3U2I3S3MtVlNZdE1sM0szUndEaklVLTJKZEFucUJucEtRaEtVbC1tbFJ6alNIUWZPbWVTNzdqUmc5d2FRZjBNNy1NZXExMklybzd3bHpHTm1IOTdGTlpoTmFMc213WHhNZmlMTkg0eEtQbzkwTVFnYlVlV2lFU2thaFJUSDZkLWFWOVdueHNMd3ZKbGJYLU93TV96N01QZ1FabDdrcml1Z1N2ajFsQXpjQzY4N0QwZmM4NHRzQnBvQVVmdzYyZW9nd2FQRzRVLUVwQXY0NWNFMXBzWUsyNS1UbWRGYnhVcHRySXg4aGk5dWVfOTc1c1d5NVpHQWE4OWd5MXBpUGZVeFBkUmhESXdIcEdJRHRJMEZXUVFmQlpwemNhcDBVbmZiVzF3c29R?oc=5",
       "source": "Challenges",
-      "pubDate": "2026-11-24T06:00:00.000Z"
+      "pubDate": "2026-11-24T08:00:00.000Z"
     },
     {
       "title": "ZDNET Morning 23/11/2026 : 200 millions d'euros alloués face aux offensives IA, TikTok renforce sa politique de transparence, Contrôle fiscal et Data,...",
@@ -735,27 +747,27 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
       "source": "Ouest-France",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
-      "source": "La Croix",
+      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
       "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
       "source": "Les Échos",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
+      "source": "La Croix",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {

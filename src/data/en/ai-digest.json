@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-08T11:08:44.284Z",
+  "updatedAt": "2026-12-08T23:10:52.213Z",
   "source": "TechCrunch·Ars Technica·MIT Technology Review·The Verge·Wired",
   "items": [
+    {
+      "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-08T23:06:51.000Z"
+    },
+    {
+      "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+      "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-08T19:45:07.000Z"
+    },
     {
       "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
       "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
