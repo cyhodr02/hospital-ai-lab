@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-07T13:57:00.773Z",
-  "source": "Медвестник · Vademecum · РИА Новости · Коммерсантъ · Ведомости · Doctor Piter · Zdrav.ru",
+  "updatedAt": "2026-12-08T04:38:30.527Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "Мурашко сообщил о планах по расширению использования ИИ в медицине",
@@ -650,13 +650,6 @@
       "link": "https://medvestnik.ru/content/news/mirovoi-rynok-sistem-komputernoi-hirurgii-mojet-vyrasti-pochti-vtroe-k-2034-godu.html",
       "source": "Медвестник",
       "pubDate": "2026-11-09T09:00:00.000Z"
-    },
-    {
-      "title": "Кибератаки на медорганизации: алгоритм действий медработника и защита данных пациентов",
-      "link": "https://www.zdrav.ru/articles/4293671463-kiberataki-na-medorganizacii-algoritm-deystviy-medrabotnika",
-      "source": "Zdrav.ru",
-      "pubDate": "2026-11-08T04:00:00.000Z",
-      "tier": "B"
     }
   ]
 }
