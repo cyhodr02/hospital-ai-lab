@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-07T14:02:48.451Z",
-  "source": "PERSI · ANTARA · detikInet · The Conversation Indonesia · PORMIKI · JPNN",
+  "updatedAt": "2026-12-08T04:43:43.174Z",
+  "source": "PERSI · ANTARA · Liputan6 · detikInet · The Conversation Indonesia · PORMIKI",
   "items": [
+    {
+      "title": "Mengenal SHURUI, Robot Bedah Medis yang Bekerja Lewat Satu Sayatan",
+      "link": "https://www.liputan6.com/tekno/read/8350381/mengenal-shurui-robot-bedah-medis-yang-bekerja-lewat-satu-sayatan",
+      "source": "Liputan6",
+      "pubDate": "2026-12-08T04:10:52.000Z"
+    },
     {
       "title": "Teknologi regeneratif kembangkan pendekatan baru perawatan kulit",
       "link": "https://www.antaranews.com/berita/5904931/teknologi-regeneratif-kembangkan-pendekatan-baru-perawatan-kulit",
@@ -379,12 +385,6 @@
       "link": "https://www.antaranews.com/berita/5845243/kemenkes-luncurkan-pedoman-inklusivitas-teknologi-kesehatan-digital",
       "source": "ANTARA",
       "pubDate": "2026-11-10T05:00:00.000Z"
-    },
-    {
-      "title": "Cara aman menggunakan AI untuk dukungan kesehatan mental",
-      "link": "https://www.antaranews.com/berita/5838007/cara-aman-menggunakan-ai-untuk-dukungan-kesehatan-mental",
-      "source": "ANTARA",
-      "pubDate": "2026-11-08T03:45:00.000Z"
     }
   ]
 }
