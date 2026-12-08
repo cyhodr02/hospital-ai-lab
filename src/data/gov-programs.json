@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-08T01:16:55.473Z",
+  "updatedAt": "2026-12-08T07:21:13.372Z",
   "items": [
+    {
+      "title": "필수의료 분야 8개 과목 전공의 지원율 72.4%, 전년보다 7.7%p 상승",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492831&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-08T05:13:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "도움 필요한 주민 세심히 살핀 기초생활보장·긴급복지 우수 지방정부 포상",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492830&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-08T05:05:00.000Z",
+      "summary": ""
+    },
+    {
+      "title": "[보험 2026-399] 정보통신망을 이용한 심사관련 자료제출에 대한 세부사항 개정·공고 관련 의견 요청",
+      "link": "https://www.kha.or.kr/kha_home/notice_list.do?mode=view&articleNo=47862",
+      "source": "대한병원협회",
+      "summary": "",
+      "pubDate": "2026-12-07T15:00:00.000Z"
+    },
     {
       "title": "광역형 국산의료기기 교육·훈련 지원센터 구축 및 운영 컨소시엄 모집 재공고(~12/28)",
       "link": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=10&no1=9999999998&linkId=48954248&menuId=MENU01108&maxIndex=00489536359998&minIndex=00489510459998&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=&continent=&country=",
@@ -260,5 +281,6 @@
       "summary": "",
       "pubDate": "2026-11-09T15:00:00.000Z"
     }
-  ]
+  ],
+  "source": "보건복지부"
 }
