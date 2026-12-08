@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-08T03:09:42.684Z",
+  "updatedAt": "2026-12-08T04:18:48.551Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "보건의료 국가시험 부정행위 제재 강화 입법 잇따라",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200481",
+      "source": "의협신문",
+      "pubDate": "2026-12-08T12:21:00.000Z"
+    },
+    {
+      "title": "AI 써본 약사 10명 중 9명…약국서 가장 도움 된 업무는?",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550944",
+      "source": "약사공론",
+      "pubDate": "2026-12-08T12:03:00.000Z"
+    },
+    {
+      "title": "미 흉부 CT 평가·분석 AI 승인",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018128",
+      "source": "의학신문",
+      "pubDate": "2026-12-08T12:00:00.000Z"
+    },
     {
       "title": "의료정보학회, 의료 AI·디지털 헬스 스타트업 사업화 지원",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243402",
@@ -6399,28 +6417,6 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=415548",
       "source": "메디칼업저버",
       "pubDate": "2026-11-18T11:20:50.000Z"
-    },
-    {
-      "title": "휴머노이드 수술보조로봇에 ‘AI 두뇌’ 더할까…삼성서울병원의 도전",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044652",
-      "source": "청년의사",
-      "pubDate": "2026-11-18T11:20:33.000Z",
-      "popular": true,
-      "rank": 10
-    },
-    {
-      "title": "레이언스, HBM·AI 첨단 패키징 검사 CMOS 디텍터 ‘세계일류상품’ 선정",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242597",
-      "source": "라포르시안",
-      "pubDate": "2026-11-18T11:18:51.000Z"
-    },
-    {
-      "title": "인하대병원, 구글 AI로 업무 방식 바꾼다…상급종합병원 최초 전사 도입",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044653",
-      "source": "청년의사",
-      "pubDate": "2026-11-18T11:09:15.000Z",
-      "popular": true,
-      "rank": 2
     }
   ]
 }
