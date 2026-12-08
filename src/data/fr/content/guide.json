@@ -8,12 +8,12 @@
   "sections": [
     {
       "heading": "1. Nommer la tâche avant la technologie",
-      "body": "Écrivez une phrase : quel travail l’outil fera-t-il, pour qui, et que se passe-t-il aujourd’hui sans lui ? Un outil qui rédige des comptes rendus, un outil qui signale des patients à revoir et un outil qui planifie les équipes soulèvent des questions différentes. Le projet de guide HAS-CNIL distingue des rôles supplétif, substitutif et palliatif : nommez la personne qui reste responsable de la décision.",
+      "body": "Écrivez une phrase : quel travail l’outil fera-t-il, pour qui, et que se passe-t-il aujourd’hui sans lui ? Un outil qui rédige des comptes rendus, un outil qui signale des patients à revoir et un outil qui planifie les équipes soulèvent des questions différentes. Le guide HAS-CNIL demande de formaliser les rôles et les responsabilités de chaque utilisateur : nommez la personne qui reste responsable de la décision.",
       "items": []
     },
     {
       "heading": "2. Trouver les règles applicables",
-      "body": "Trois ensembles comptent surtout : le règlement européen sur l’IA (votre hôpital est un déployeur quand il utilise le système d’un fournisseur), le RGPD (les données de patients sont des données de santé) et, si le logiciel est un dispositif médical, le règlement relatif aux dispositifs médicaux. Le projet de guide HAS-CNIL en résume les obligations pour les établissements. Demandez à vos juristes lesquels votre projet touche.",
+      "body": "Trois ensembles comptent surtout : le règlement européen sur l’IA (votre hôpital est un déployeur quand il utilise le système d’un fournisseur), le RGPD (les données de patients sont des données de santé) et, si le logiciel est un dispositif médical, le règlement relatif aux dispositifs médicaux. Le guide HAS-CNIL en résume les obligations pour les établissements. Demandez à vos juristes lesquels votre projet touche.",
       "items": []
     },
     {

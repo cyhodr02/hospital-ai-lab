@@ -868,9 +868,9 @@ UAE판 `/ae/`을 복제한 **영어(아일랜드)** 판이다(hreflang·html lan
 
 **읽은 1차 문서(2026-11-15)**: CNIL 'IA et santé : développer et évaluer des systèmes d'IA en conformité avec la réglementation'(2026-03-05)·CNIL 공개협의 안내 페이지(2026-03-05, 협의는 2026-04-16 종료)·**HAS–CNIL 공동 지침 초안 PDF**(작업 문서 2026-02-16, 12 fiches, 권고 3단계)·CNIL 2025-07-22 페이지, EU AI 법·RGPD·의료기기 규정(RDM)의 **프랑스어 관보 원문**(EU 출판청 CELLAR에서 `Accept: application/pdf`/`application/xhtml+xml` + `Accept-Language: fra`; EUR-Lex 본 사이트는 봇 확인이라 우회하지 않음).
 
-**2026-12-08 갱신**: HAS–CNIL 지침 발행본(2026-11-27, 11 fiches)이 나왔다. 읽은 것은 CNIL 안내 페이지 `https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil`와 요약본 `https://www.cnil.fr/sites/default/files/2026-11/synthese_ia_en_contexte_de_soin.pdf`이며 전문 PDF는 아직 안 읽었다. 2026-11-15에 만든 프랑스어판 페이지·글은 초안(12 fiches) 기준 그대로다.
+**2026-12-08 갱신**: HAS–CNIL 지침 발행본(2026-11-27, 11 fiches)이 나왔다. 읽은 것은 CNIL 안내 페이지 `https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil`와 요약본 `https://www.cnil.fr/sites/default/files/2026-11/synthese_ia_en_contexte_de_soin.pdf`이며 전문 PDF `https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf`도 읽었다(pdftotext). 같은 날 프랑스어판 안내 페이지·용어·FAQ·점검표를 발행본 기준으로 바꾸고, 2026-11-15~16 글 8편은 본문을 두고 맨 위에 갱신 안내를 달았으며, 연표의 초안 항목은 이력으로 남겼다.
 
-**읽지 못해 쓰지 않은 것(우회 금지)**: **HAS–CNIL 발행본 전문**(2026-11-15에는 최종본이 없어 초안 내용을 '작업 문서(초안)'로 표시), **Légifrance**(건강공중보건법·정보와 자유 법; 건강공중보건법 L.1111-4·L.4001-3·L.5212-2는 지침 초안이 '그렇게 인용한 대로'만 적음), **HAS·ANSM 페이지**, 2024 이후 EU 개정. 법률·규제 해설은 일반 정보이며 법률 자문이 아니다.
+**읽지 못해 쓰지 않은 것(우회 금지)**: **Légifrance**(건강공중보건법·정보와 자유 법; 건강공중보건법 L.1111-4·L.4001-3·L.5212-2는 지침 초안이 '그렇게 인용한 대로'만 적음), **HAS·ANSM 페이지**, 2024 이후 EU 개정. 법률·규제 해설은 일반 정보이며 법률 자문이 아니다.
 
 | 항목 | 위치 | 비고 |
 |---|---|---|

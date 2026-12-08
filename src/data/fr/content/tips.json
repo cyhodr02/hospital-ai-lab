@@ -13,7 +13,7 @@
     },
     {
       "heading": "Tenez une liste des outils d’IA, avec un nom en face de chacun",
-      "body": "Le projet de guide HAS-CNIL recommande de cartographier les systèmes d’IA utilisés dans l’établissement, leurs cas d’usage et les données personnelles qu’ils traitent. Un tableur partagé est un bon début.",
+      "body": "Le guide HAS-CNIL range parmi ses priorités la cartographie des systèmes d’IA déployés ou en projet, actualisée au moins une fois par an. Un tableur partagé est un bon début.",
       "items": []
     },
     {
@@ -28,12 +28,12 @@
     },
     {
       "heading": "Mettez les délais sur une seule carte",
-      "body": "Une violation de données personnelles : 72 heures pour le responsable de traitement (RGPD, article 33). Un incident grave avec un dispositif : déclaration à l’agence dans les meilleurs délais, d’après le projet de guide qui cite le code de la santé publique. Un incident grave avec un système d’IA à haut risque : au fournisseur d’abord, puis aux autorités (RIA, article 26). Écrivez qui fait quoi sur une page.",
+      "body": "Une violation de données personnelles : 72 heures pour le responsable de traitement (RGPD, article 33). Un incident grave avec un dispositif : déclaration à l’agence dans les meilleurs délais, d’après le guide HAS-CNIL qui cite le code de la santé publique. Un incident grave avec un système d’IA à haut risque : au fournisseur d’abord, puis aux autorités (RIA, article 26). Écrivez qui fait quoi sur une page.",
       "items": []
     },
     {
       "heading": "Dites aux patients quand l’IA fait partie de leurs soins",
-      "body": "Le projet de guide distingue l’information générale sur l’usage de l’IA dans les soins, l’information sur les données personnelles et la transparence sur les droits. Décidez à l’avance qui explique et quelle est la réponse courte.",
+      "body": "Le guide HAS-CNIL propose trois niveaux : information générale, mention dans les documents remis aux patients concernés, information individuelle détaillée lorsque les risques sont importants. Décidez à l’avance qui explique et quelle est la réponse courte.",
       "items": []
     }
   ]

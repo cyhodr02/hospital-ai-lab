@@ -3,7 +3,7 @@
     "id": "cnil",
     "term": "CNIL (Commission nationale de l’informatique et des libertés)",
     "category": "Réglementation et certification",
-    "definition": "L’autorité française de protection des données. Elle publie des fiches pratiques sur l’IA, une fiche « IA et santé » (5 mars 2026) et a copiloté avec la HAS le projet de guide sur l’IA en contexte de soins.",
+    "definition": "L’autorité française de protection des données. Elle publie des fiches pratiques sur l’IA, une fiche « IA et santé » (5 mars 2026) et a publié avec la HAS le guide sur l’IA en contexte de soins (27 novembre 2026).",
     "whyMatters": "Ses documents sont la référence pratique pour toute question de données personnelles dans un projet d’IA, notamment de santé.",
     "sources": [
       "https://www.cnil.fr/fr/ia-et-sante-developper-et-evaluer-des-systemes-dia-en-conformite-avec-la-reglementation",
@@ -14,22 +14,22 @@
     "id": "has",
     "term": "HAS (Haute Autorité de santé)",
     "category": "Réglementation et certification",
-    "definition": "L’autorité qui a copiloté avec la CNIL le projet de guide « Accompagner le bon usage des systèmes d’intelligence artificielle en contexte de soins ». Selon la CNIL, des critères dédiés à l’IA ont été ajoutés au 6e cycle de certification des établissements de santé.",
-    "whyMatters": "Le site de la HAS a refusé les requêtes automatiques ; consultez-le directement pour le référentiel de certification et pour une éventuelle version finale du guide.",
+    "definition": "L’autorité qui a publié avec la CNIL le guide « IA en contexte de soins : accompagner le bon usage » (novembre 2026). Selon ce guide, la cartographie des systèmes d’IA et la formation des professionnels font partie des éléments d’évaluation de la certification des établissements de santé, dans la version 2027 du référentiel.",
+    "whyMatters": "Le site de la HAS a refusé les requêtes automatiques ; consultez-le directement pour le référentiel de certification et pour les mises à jour du guide.",
     "sources": [
-      "https://www.cnil.fr/fr/ia-et-sante-la-has-et-la-cnil-lancent-une-consultation-publique-sur-un-projet-de-guide",
-      "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf"
+      "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
     ]
   },
   {
     "id": "guide-has-cnil",
-    "term": "Projet de guide HAS-CNIL",
+    "term": "Guide HAS-CNIL",
     "category": "Normes et terminologie",
-    "definition": "Document de travail du 16 février 2026 : douze fiches, de l’acquisition à la désinstallation d’un système d’IA, plus la gouvernance et l’IA générative, avec des recommandations « standard », « avancées » et des « réflexes ». Il a été soumis à consultation jusqu’au 16 avril 2026.",
-    "whyMatters": "C’est un projet provisoire, pas une règle. Il sert à structurer vos questions ; nous n’avons pas trouvé de version finale.",
+    "definition": "Guide « IA en contexte de soins : accompagner le bon usage », publié le 27 novembre 2026 : onze fiches, de la gouvernance à la fin du cycle de vie d’un système d’IA, avec des obligations et des principes dont certains sont prioritaires.",
+    "whyMatters": "Il n’impose pas de nouvelles obligations, mais rassemble celles qui existent et sert à structurer vos questions.",
     "sources": [
-      "https://www.cnil.fr/fr/ia-et-sante-la-has-et-la-cnil-lancent-une-consultation-publique-sur-un-projet-de-guide",
-      "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf"
+      "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
     ]
   },
   {
@@ -46,10 +46,10 @@
     "id": "sia",
     "term": "SIA (système d’intelligence artificielle)",
     "category": "Normes et terminologie",
-    "definition": "Le sigle utilisé par le projet de guide HAS-CNIL pour désigner un système d’IA utilisé en soins, quel que soit son rôle : supplétif, substitutif ou palliatif.",
+    "definition": "Le sigle utilisé par le guide HAS-CNIL pour désigner un système d’intelligence artificielle. En contexte de soins, le guide vise ces systèmes qu’ils soient ou non des dispositifs médicaux.",
     "whyMatters": "Certains SIA sont clairement identifiables, d’autres sont intégrés plus discrètement à des dispositifs ou à des outils numériques : cartographiez-les.",
     "sources": [
-      "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf"
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
     ]
   },
   {
@@ -60,18 +60,18 @@
     "whyMatters": "Les déployeurs, pas seulement les fournisseurs, ont des obligations : contrôle humain, surveillance, journaux, information des travailleurs.",
     "sources": [
       "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/fra",
-      "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf"
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
     ]
   },
   {
     "id": "fournisseur",
     "term": "Fournisseur (RIA)",
     "category": "Réglementation et certification",
-    "definition": "La personne ou l’organisme qui développe un système d’IA, ou le fait développer, et le met sur le marché ou en service sous son propre nom. Le projet de guide rappelle qu’un hôpital qui développe son propre logiciel peut assumer des obligations de fournisseur et de fabricant.",
+    "definition": "La personne ou l’organisme qui développe un système d’IA, ou le fait développer, et le met sur le marché ou en service sous son propre nom. Selon le guide HAS-CNIL, un établissement qui développe son propre système « maison » a à la fois le statut de déployeur et de fournisseur.",
     "whyMatters": "Demandez si un outil construit par votre propre équipe ferait de vous un fournisseur.",
     "sources": [
       "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/fra",
-      "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf"
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
     ]
   },
   {
@@ -102,18 +102,18 @@
     "whyMatters": "Savoir si votre établissement doit en faire une dépend de son statut et de l’outil. Demandez conseil avant de supposer l’un ou l’autre.",
     "sources": [
       "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/fra",
-      "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf"
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
     ]
   },
   {
     "id": "controle-humain",
     "term": "Contrôle humain",
     "category": "Normes et terminologie",
-    "definition": "Supervision humaine active par une personne compétente, formée et dotée de l’autorité nécessaire. Le projet de guide le distingue de la décision automatisée et le rattache à l’article 14 du RIA pour les systèmes à haut risque.",
+    "definition": "Supervision humaine active par une personne compétente, formée et dotée de l’autorité nécessaire. Le guide HAS-CNIL emploie « supervision humaine » pour couvrir à la fois le contrôle humain du RIA (article 14, systèmes à haut risque) et l’intervention humaine du RGPD.",
     "whyMatters": "Désignez qui supervise chaque outil et assurez-vous qu’il peut vraiment l’arrêter.",
     "sources": [
       "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/fra",
-      "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf"
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
     ]
   },
   {
@@ -150,21 +150,21 @@
     "id": "incident-grave",
     "term": "Incident grave",
     "category": "Normes et terminologie",
-    "definition": "Un incident ayant entraîné, pu entraîner ou pouvant entraîner le décès, une grave détérioration de l’état de santé ou une menace grave pour la santé publique, dans la logique du RDM. Le projet de guide cite l’obligation de le déclarer à l’agence dans les meilleurs délais (article L. 5212-2 du code de la santé publique, tel que rappelé).",
+    "definition": "Un incident ayant entraîné, pu entraîner ou pouvant entraîner le décès, une grave détérioration de l’état de santé ou une menace grave pour la santé publique, dans la logique du RDM. Le guide HAS-CNIL cite l’obligation de le déclarer à l’agence dans les meilleurs délais (article L. 5212-2 du code de la santé publique, tel que rappelé).",
     "whyMatters": "Le code lui-même n’a pas été lu pour ce site : confirmez l’obligation avec votre correspondant de matériovigilance.",
     "sources": [
       "https://eur-lex.europa.eu/eli/reg/2017/745/oj/fra",
-      "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf"
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
     ]
   },
   {
     "id": "materiovigilance",
     "term": "Matériovigilance",
     "category": "Normes et terminologie",
-    "definition": "La surveillance des incidents liés aux dispositifs médicaux. Le projet de guide indique que les systèmes d’IA ayant le statut de dispositif médical sont concernés comme les autres dispositifs, et que le circuit pour les SIA sans ce statut « reste à clarifier ».",
+    "definition": "La surveillance des incidents liés aux dispositifs médicaux. Le guide HAS-CNIL indique que les systèmes d’IA ayant le statut de dispositif médical sont concernés comme les autres dispositifs, et que le circuit des autres systèmes, s’ils ne sont pas à haut risque, « n’est pas encore formalisé et reste à clarifier ».",
     "whyMatters": "Mettez la voie de déclaration sur une carte unique : qui déclare, à qui, et qui prévient le fournisseur.",
     "sources": [
-      "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf"
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
     ]
   },
   {
@@ -181,21 +181,21 @@
     "id": "aipd",
     "term": "AIPD (analyse d’impact relative à la protection des données)",
     "category": "Données et vie privée",
-    "definition": "Une analyse exigée par l’article 35 du RGPD avant un traitement susceptible d’engendrer un risque élevé, y compris le traitement à grande échelle de catégories particulières de données. Le projet de guide HAS-CNIL la range parmi les obligations du déployeur.",
+    "definition": "Une analyse exigée par l’article 35 du RGPD avant un traitement susceptible d’engendrer un risque élevé, y compris le traitement à grande échelle de catégories particulières de données. Le guide HAS-CNIL indique qu’elle est généralement requise pour l’utilisation d’un système d’IA en contexte de soins.",
     "whyMatters": "Faites-la avant la mise en service, avec votre délégué à la protection des données. La documentation du fournisseur aide mais ne la remplace pas.",
     "sources": [
       "https://eur-lex.europa.eu/eli/reg/2016/679/oj/fra",
-      "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf"
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
     ]
   },
   {
     "id": "rt-st",
     "term": "Responsable de traitement et sous-traitant",
     "category": "Données et vie privée",
-    "definition": "Le responsable de traitement décide des finalités et des moyens essentiels ; le sous-traitant traite des données pour son compte. Selon le projet de guide, le déployeur sera dans la majorité des cas le responsable de traitement pour les données liées à l’usage du système.",
+    "definition": "Le responsable de traitement décide des finalités et des moyens essentiels ; le sous-traitant traite des données pour son compte. Selon le guide HAS-CNIL, le déployeur est dans la grande majorité des cas le responsable de traitement pour les données liées à l’usage du système.",
     "whyMatters": "Réglez qui est qui dans le contrat : les obligations en cas de violation diffèrent.",
     "sources": [
-      "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf",
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf",
       "https://www.cnil.fr/fr/ia-et-sante-developper-et-evaluer-des-systemes-dia-en-conformite-avec-la-reglementation"
     ]
   },
@@ -217,7 +217,7 @@
     "whyMatters": "Gardez une personne dans la boucle et demandez à votre délégué à la protection des données comment l’article 22 s’applique à un outil précis.",
     "sources": [
       "https://eur-lex.europa.eu/eli/reg/2016/679/oj/fra",
-      "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf"
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
     ]
   },
   {
@@ -234,10 +234,10 @@
     "id": "transparence",
     "term": "Information des patients",
     "category": "Normes et terminologie",
-    "definition": "Dire aux personnes quand et pourquoi une IA intervient dans leurs soins. Le projet de guide distingue l’information générale, celle sur les données personnelles, sur les réutilisations secondaires et sur les droits, et rappelle l’obligation d’information prévue pour les systèmes d’IA qualifiés de dispositifs médicaux.",
+    "definition": "Dire aux personnes quand et pourquoi une IA intervient dans leurs soins. Le guide HAS-CNIL propose trois niveaux (information générale à l’échelle de l’établissement, mention dans les documents remis aux patients concernés, information individuelle détaillée avant l’usage lorsque les risques sont importants) et rappelle l’obligation d’information prévue pour les systèmes d’IA qualifiés de dispositifs médicaux.",
     "whyMatters": "Décidez à l’avance qui explique, comment et avec quels mots.",
     "sources": [
-      "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf",
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf",
       "https://eur-lex.europa.eu/eli/reg/2024/1689/oj/fra"
     ]
   }

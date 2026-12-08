@@ -10,7 +10,7 @@ import { SRC } from '../../../data/fr/guides/milestones';
 import { withBase } from '../../../utils/site';
 
 const title = 'Faits clés : règles de l’IA, données de patients et dispositifs';
-const description = `${FACTS.length} réponses courtes à citer sur le projet de guide HAS-CNIL, la fiche CNIL « IA et santé », le règlement européen sur l’IA, les dispositifs médicaux et le RGPD.`;
+const description = `${FACTS.length} réponses courtes à citer sur le guide HAS-CNIL, la fiche CNIL « IA et santé », le règlement européen sur l’IA, les dispositifs médicaux et le RGPD.`;
 
 const siteRoot = Astro.site ? Astro.site.href.replace(/\/$/, '') : 'https://hospital-ai-lab.com';
 const pageUrl = `${siteRoot}${withBase('/fr/facts/')}`;
@@ -57,7 +57,7 @@ const sources = [SRC.cnilSante, SRC.cnilConsult, SRC.guideHasCnil, SRC.cnilFiche
   <p class="tg-meta">Vérifié le {FACTS_CHECKED} · {FACTS.length} éléments · Pour : directions, soignants et patients</p>
 
   <p class="tg-answer">
-    En bref : la HAS et la CNIL ont soumis à consultation un projet de guide sur l’IA en contexte de soins (document de travail de février 2026, sans version finale trouvée) ; le règlement européen sur l’IA fait d’un hôpital qui utilise un système d’IA un déployeur, avec des obligations échelonnées (l’essentiel à partir du 2 août 2026, tel que publié) ; un logiciel d’IA peut être un dispositif médical au sens du RDM ; et les données des patients sont des données de santé au sens du RGPD, avec une horloge de 72 heures pour les violations.
+    En bref : la HAS et la CNIL ont publié le 27 novembre 2026 un guide sur l’IA en contexte de soins (points relus le 8 décembre 2026) ; le règlement européen sur l’IA fait d’un hôpital qui utilise un système d’IA un déployeur, avec des obligations échelonnées (l’essentiel à partir du 2 août 2026, tel que publié) ; un logiciel d’IA peut être un dispositif médical au sens du RDM ; et les données des patients sont des données de santé au sens du RGPD, avec une horloge de 72 heures pour les violations.
   </p>
 
   <div class="tg-box">

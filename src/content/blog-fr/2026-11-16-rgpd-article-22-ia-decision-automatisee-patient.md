@@ -7,6 +7,8 @@ draft: false
 series: "donnees-dispositifs-incidents"
 ---
 
+> **Mise à jour du 8 décembre 2026.** La HAS et la CNIL ont publié le 27 novembre 2026 la version finale de leur guide, [« IA en contexte de soins : accompagner le bon usage »](https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf). Cet article a été écrit à partir du projet de février 2026. Elle considère qu’en l’état du droit toute décision entièrement automatisée est interdite en matière de prise en charge sanitaire (fiche 8).
+
 Un fournisseur propose un module qui « classe automatiquement » les demandes de rendez-vous ou les dossiers selon leur priorité. Une cadre de santé demande : « Et si le logiciel se trompe, qui répond au patient ? » Le RGPD a un article pour cette situation : l’article 22, consacré à la décision individuelle automatisée. Nous avons lu le texte officiel en français du règlement (UE) 2016/679, tel que publié au Journal officiel de l’Union européenne. Nous n’avons pas lu la loi « Informatique et libertés » ni de guide de la CNIL sur ce point : pour l’application en France, interrogez votre délégué à la protection des données (DPD ou DPO). Information générale, pas un avis juridique.
 
 ## Ce que pose l’article 22

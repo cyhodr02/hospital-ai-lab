@@ -7,6 +7,8 @@ draft: false
 series: "gouvernance-et-regles"
 ---
 
+> **Mise à jour du 8 décembre 2026.** La HAS et la CNIL ont publié le 27 novembre 2026 la version finale de leur guide, [« IA en contexte de soins : accompagner le bon usage »](https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf). Cet article a été écrit à partir du projet de février 2026. Pour les obligations du déployeur, reportez-vous désormais à ce texte.
+
 Beaucoup d’hôpitaux pensent que le règlement sur l’IA est l’affaire du fournisseur. Pas entièrement. Le règlement (UE) 2024/1689 s’applique directement en France et attribue des obligations distinctes aux « déployeurs » : toute personne ou tout organisme qui utilise un système d’IA sous son autorité, sauf à titre personnel non professionnel. Un hôpital qui utilise le produit d’un fournisseur est un déployeur, comme le rappelle aussi le projet de guide HAS-CNIL.
 
 ## Quand s’applique-t-il ?

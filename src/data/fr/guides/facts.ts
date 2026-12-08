@@ -1,19 +1,19 @@
 // Faits clés à citer — données de /fr/facts/ et /fr/llms-full.txt (2026-11-15)
 //
 // Chaque élément = une question, une réponse courte, la section sur laquelle elle repose et une source primaire. Tout a été écrit après ouverture
-// effective des textes : fiche CNIL « IA et santé » (5 mars 2026), page de consultation HAS-CNIL, projet de guide HAS-CNIL (document de travail
+// effective des textes : fiche CNIL « IA et santé » (5 mars 2026), page de consultation HAS-CNIL, guide HAS-CNIL et son projet (document de travail
 // du 16 février 2026), recommandations de la CNIL sur l'IA, et textes officiels en français du règlement sur l'IA, du RGPD et du RDM (JO de l'UE).
 // N'ajoutez pas d'éléments tirés de la presse ou d'hypothèses ; n'écrivez ni chiffres ni échéances absents du texte.
 // Non couverts car le texte primaire n'a pas été lu : le code de la santé publique et la loi « Informatique et libertés » (Légifrance a répondu
 // HTTP 403), le site de la HAS (403), les pages de l'ANSM sur la déclaration, l'hébergement de données de santé (HDS), le référentiel du 6e cycle de
-// certification, une éventuelle version finale du guide HAS-CNIL, et toute modification européenne postérieure aux textes d'origine.
-// Quand un fait cite le code de la santé publique, c'est « tel que le projet de guide le rappelle » : le code lui-même n'a pas été lu.
+// certification, les évolutions du guide HAS-CNIL (publié le 27 novembre 2026, relu le 8 décembre 2026), et toute modification européenne postérieure aux textes d'origine.
+// Quand un fait cite le code de la santé publique, c'est « tel que le guide le rappelle » : le code lui-même n'a pas été lu.
 import { SRC } from './milestones';
 
 export const FACTS_CHECKED = '15 novembre 2026';
 
 export const FACT_TOPICS = [
-  'IA en soins : projet de guide HAS-CNIL',
+  'IA en soins : guide HAS-CNIL',
   'CNIL, IA et données de santé',
   'Règlement européen sur l’IA (RIA)',
   'Dispositifs médicaux et incidents (RDM)',
@@ -33,53 +33,53 @@ export type Fact = {
 };
 
 export const FACTS: Fact[] = [
-  // ── IA en soins : projet de guide HAS-CNIL ───────────────
+  // ── IA en soins : guide HAS-CNIL ───────────────
   {
     id: 'guide-statut',
-    topic: 'IA en soins : projet de guide HAS-CNIL',
+    topic: 'IA en soins : guide HAS-CNIL',
     q: 'Existe-t-il un guide national sur l’usage de l’IA dans les soins, et où en est-il ?',
-    a: 'La HAS et la CNIL ont élaboré un projet de guide intitulé « Accompagner le bon usage des systèmes d’intelligence artificielle en contexte de soins » (document de travail du 16 février 2026). La CNIL a ouvert une consultation publique le 5 mars 2026, jusqu’au 16 avril 2026, en précisant que le guide proposé est une version provisoire ne revêtant aucun caractère définitif. La page de consultation est aujourd’hui marquée « clôturée » et nous n’avons pas trouvé de version finale : vérifiez auprès de la HAS et de la CNIL.',
-    basis: 'CNIL, page de consultation (5 mars 2026) ; projet de guide, page de garde',
-    src: 'cnilConsult',
+    a: 'La HAS et la CNIL ont publié le 27 novembre 2026 le guide « IA en contexte de soins : accompagner le bon usage » (version du 18 novembre 2026). Il fait suite à un projet soumis à consultation publique du 5 mars au 16 avril 2026. Le guide précise qu’il ne se substitue pas à l’ensemble des obligations d’une organisation de santé et qu’il n’impose pas de nouvelles obligations.',
+    basis: 'Guide HAS-CNIL (novembre 2026), page de garde et présentation du guide',
+    src: 'guideHasCnil',
   },
   {
     id: 'guide-perimetre',
-    topic: 'IA en soins : projet de guide HAS-CNIL',
-    q: 'À qui s’adresse le projet de guide et que couvre-t-il ?',
-    a: 'Il s’adresse à l’ensemble des acteurs du secteur sanitaire (établissements de santé, professionnels libéraux) qui veulent utiliser un système d’IA. Il couvre les systèmes d’IA ayant un impact direct sur la prise en charge d’un patient, quelle que soit leur qualification au titre du règlement sur l’IA ou des règlements sur les dispositifs médicaux. Il exclut la phase de développement (traitée par des contenus de la CNIL) et les systèmes sans impact direct sur la prise en charge, comme la gestion des ressources humaines ou de la facturation. Il compte douze fiches : dix sur les étapes de l’acquisition à la désinstallation, deux sur la gouvernance et l’IA générative.',
-    basis: 'CNIL, page de consultation (5 mars 2026) ; projet de guide, sommaire',
-    src: 'cnilConsult',
+    topic: 'IA en soins : guide HAS-CNIL',
+    q: 'À qui s’adresse le guide et que couvre-t-il ?',
+    a: 'Il s’adresse en priorité aux déployeurs et aux utilisateurs, c’est-à-dire aux organisations de santé et aux professionnels qui veulent utiliser un système d’IA en contexte de soins. Il s’applique à ces systèmes quels que soient leur statut réglementaire, leur niveau de risque et leur finalité. Il ne concerne pas les systèmes sans lien direct avec la prise en charge du patient (organisation du travail, facturation, etc.), ni la phase de développement, ni les obligations des fournisseurs. Il est structuré en onze fiches qui couvrent le cycle de vie d’un système.',
+    basis: 'Guide HAS-CNIL (novembre 2026), présentation du guide',
+    src: 'guideHasCnil',
   },
   {
     id: 'guide-gouvernance',
-    topic: 'IA en soins : projet de guide HAS-CNIL',
-    q: 'Que demande le projet de guide à un établissement en matière de gouvernance ?',
-    a: 'Il dit que chaque déployeur doit assumer la responsabilité de la conformité et de la sécurité de l’utilisation des systèmes d’IA, en mobilisant direction, professionnels de santé, ingénieurs biomédicaux, informaticiens, juristes, délégué à la protection des données, responsable de la sécurité des systèmes d’information et représentants des usagers. Il résume les obligations du déployeur : une gouvernance adaptée, un registre des traitements (article 30 du RGPD), une analyse d’impact relative à la protection des données (article 35), une analyse d’impact sur les droits fondamentaux le cas échéant (article 27 du règlement sur l’IA), et l’information des autorités en cas d’incident. Il ajoute que le marquage CE ne dispense pas d’une surveillance locale en conditions réelles. C’est un document de travail.',
-    basis: 'Projet de guide HAS-CNIL (document de travail, 16 février 2026), fiche 1',
+    topic: 'IA en soins : guide HAS-CNIL',
+    q: 'Que demande le guide à un établissement en matière de gouvernance ?',
+    a: 'Chaque déployeur assume la responsabilité du déploiement et veille à la conformité et à la sécurité de l’utilisation. La fiche 1 résume les obligations principales : mettre en place une gouvernance adaptée, effectuer une analyse d’impact sur les droits fondamentaux le cas échéant, tenir un registre des traitements et réaliser une analyse d’impact relative à la protection des données le cas échéant. Trois principes sont prioritaires : mettre en place une gouvernance dédiée à l’IA, impliquer les représentants des usagers et cartographier les systèmes d’IA, avec une actualisation au moins annuelle. Les organisations aux ressources limitées nomment un référent local.',
+    basis: 'Guide HAS-CNIL (novembre 2026), fiche 1',
     src: 'guideHasCnil',
   },
   {
     id: 'guide-information',
-    topic: 'IA en soins : projet de guide HAS-CNIL',
+    topic: 'IA en soins : guide HAS-CNIL',
     q: 'Faut-il le consentement du patient pour utiliser une IA dans ses soins ?',
-    a: 'Le projet de guide distingue le consentement aux soins du code de la santé publique (article L. 1111-4, tel que rappelé) et le consentement au sens du RGPD. Il rapporte l’avis de la CNIL selon lequel le consentement ne constitue ni la base légale ni l’exception pour traiter des données de santé liées à l’usage de systèmes d’IA en contexte de soins ; ces traitements peuvent reposer sur l’intérêt légitime ou une mission d’intérêt public (article 6, paragraphe 1, points f et e) et sur l’exception « médecine » (article 9, paragraphe 2, point h), pour un établissement ou un professionnel tenu au secret. Il rappelle aussi l’obligation d’information sur l’usage d’un système d’IA qualifié de dispositif médical (article L. 4001-3 du code de la santé publique, tel que rappelé) et l’information prévue aux articles 13 et 14 du RGPD. C’est un projet ; le code lui-même n’a pas été lu.',
-    basis: 'Projet de guide HAS-CNIL (document de travail), fiche 7',
+    a: 'Selon le guide, un consentement spécifique à l’utilisation d’un système d’IA dans le soin courant n’apparaît généralement pas nécessaire : dans la majorité des cas, une information loyale, claire et accessible, avec la possibilité d’exercer ses droits, apparaît suffisante. Cela ne dispense pas du consentement exigé par les textes, pour l’acte de soin lui-même ou pour la captation d’images et de la voix permettant d’identifier une personne. Le traitement des données lié au fonctionnement du système repose sur d’autres fondements que le consentement : intérêt légitime ou mission d’intérêt public (article 6, paragraphe 1, points f et e, du RGPD) et exception liée aux soins (article 9, paragraphe 2, point h). Le code de la santé publique n’a pas été lu directement.',
+    basis: 'Guide HAS-CNIL (novembre 2026), fiche 5',
     src: 'guideHasCnil',
   },
   {
     id: 'guide-decision',
-    topic: 'IA en soins : projet de guide HAS-CNIL',
+    topic: 'IA en soins : guide HAS-CNIL',
     q: 'Quelle différence entre décision automatisée et contrôle humain ?',
-    a: 'Selon le projet de guide, la décision automatisée est une décision prise sans intervention humaine significative et produisant des effets juridiques ou des effets comparables sur une personne (par exemple la priorisation d’une prise en charge) ; elle est interdite par défaut. Le contrôle humain est une mesure de supervision active prévue par l’article 14 du règlement sur l’IA pour tout système à haut risque : un professionnel en mesure de comprendre, vérifier, corriger ou contredire le résultat. Le guide les distingue : la première protège les droits des personnes, le second la qualité et la sécurité de l’usage.',
-    basis: 'Projet de guide HAS-CNIL (document de travail), fiche 8',
+    a: 'Le guide rappelle que les décisions fondées entièrement sur un traitement automatisé, produisant des effets juridiques ou affectant significativement la personne, sont par principe interdites (article 22 du RGPD), et considère qu’en l’état du droit toute décision entièrement automatisée est interdite en matière de prise en charge sanitaire. Le contrôle humain de l’article 14 du règlement sur l’IA concerne les systèmes à haut risque et vise la qualité et la sécurité de l’usage. Le guide emploie « supervision humaine » pour couvrir les deux notions et demande de la mettre en œuvre pour tous les systèmes utilisés en soins, selon le niveau de risque.',
+    basis: 'Guide HAS-CNIL (novembre 2026), fiche 8',
     src: 'guideHasCnil',
   },
   {
     id: 'guide-vigilance',
-    topic: 'IA en soins : projet de guide HAS-CNIL',
+    topic: 'IA en soins : guide HAS-CNIL',
     q: 'Un incident avec un logiciel d’IA doit-il être déclaré ?',
-    a: 'Le projet de guide indique que les systèmes d’IA ayant le statut de dispositif médical font l’objet de déclarations de matériovigilance et de réactovigilance comme les autres dispositifs. Il cite l’article L. 5212-2 du code de la santé publique : tout professionnel de santé ou utilisateur professionnel ayant connaissance d’un incident grave le déclare à l’agence dans les meilleurs délais ; pour les autres incidents, pas d’obligation de signalement, mais les utilisateurs sont incités à les transmettre au fabricant. Il ajoute que le circuit de vigilance pour les systèmes d’IA utilisés en soins sans statut de dispositif médical ou non classés à haut risque « reste à clarifier ». Le code lui-même n’a pas été lu.',
-    basis: 'Projet de guide HAS-CNIL (document de travail), fiche 10',
+    a: 'Les systèmes d’IA ayant le statut de dispositif médical font l’objet de déclarations de matériovigilance ou de réactovigilance. Le guide cite l’article L. 5212-2 du code de la santé publique : tout professionnel de santé ou utilisateur professionnel ayant connaissance d’un incident grave le déclare à l’agence dans les meilleurs délais. Il indique que le circuit de vigilance des systèmes sans statut de dispositif médical ou non classés à haut risque n’est pas encore formalisé, et demande en priorité d’organiser un circuit de signalement des incidents pour tous les systèmes. Le code lui-même n’a pas été lu.',
+    basis: 'Guide HAS-CNIL (novembre 2026), fiche 10',
     src: 'guideHasCnil',
   },
   // ── CNIL, IA et données de santé ─────────────────────────
@@ -185,7 +185,7 @@ export const FACTS: Fact[] = [
     id: 'rdm-interne',
     topic: 'Dispositifs médicaux et incidents (RDM)',
     q: 'Un hôpital peut-il fabriquer et utiliser son propre dispositif, logiciel compris ?',
-    a: 'L’article 5, paragraphe 5, exempte de la plupart des exigences du RDM (pas des exigences générales en matière de sécurité et de performances de l’annexe I) les dispositifs fabriqués et utilisés uniquement au sein d’établissements de santé établis dans l’Union, sous conditions : justifier que les besoins du groupe de patients cible ne peuvent être satisfaits par un dispositif équivalent sur le marché, rendre publique une déclaration, tenir une documentation suffisante pour que l’autorité compétente vérifie le respect de l’annexe I, et tirer les enseignements de l’expérience clinique avec des mesures correctives. Le projet de guide HAS-CNIL rappelle qu’un établissement qui développe son propre logiciel peut assumer des obligations de fournisseur ou de fabricant.',
+    a: 'L’article 5, paragraphe 5, exempte de la plupart des exigences du RDM (pas des exigences générales en matière de sécurité et de performances de l’annexe I) les dispositifs fabriqués et utilisés uniquement au sein d’établissements de santé établis dans l’Union, sous conditions : justifier que les besoins du groupe de patients cible ne peuvent être satisfaits par un dispositif équivalent sur le marché, rendre publique une déclaration, tenir une documentation suffisante pour que l’autorité compétente vérifie le respect de l’annexe I, et tirer les enseignements de l’expérience clinique avec des mesures correctives. Le guide HAS-CNIL indique qu’un établissement qui développe ou adapte ainsi son propre système a à la fois le statut de déployeur et de fournisseur au sens du règlement sur l’IA.',
     basis: 'Règlement (UE) 2017/745, article 5, paragraphe 5',
     src: 'rdm',
   },
@@ -202,7 +202,7 @@ export const FACTS: Fact[] = [
     id: 'rgpd-aipd',
     topic: 'Données de santé (RGPD)',
     q: 'Faut-il une analyse d’impact (AIPD) pour un nouvel outil d’IA ?',
-    a: 'L’article 35, paragraphe 1, exige une analyse avant tout traitement susceptible d’engendrer un risque élevé pour les droits et libertés, en particulier en cas de recours à de nouvelles technologies. L’article 35, paragraphe 3, point b), cite le traitement à grande échelle de catégories particulières de données, dont les données de santé, et l’article 35, paragraphe 2, demande au responsable de traitement de solliciter l’avis du délégué à la protection des données. Le projet de guide HAS-CNIL rappelle l’AIPD parmi les obligations du déployeur.',
+    a: 'L’article 35, paragraphe 1, exige une analyse avant tout traitement susceptible d’engendrer un risque élevé pour les droits et libertés, en particulier en cas de recours à de nouvelles technologies. L’article 35, paragraphe 3, point b), cite le traitement à grande échelle de catégories particulières de données, dont les données de santé, et l’article 35, paragraphe 2, demande au responsable de traitement de solliciter l’avis du délégué à la protection des données. Le guide HAS-CNIL indique qu’une AIPD est généralement requise pour l’utilisation d’un système d’IA en contexte de soins.',
     basis: 'Règlement (UE) 2016/679, article 35, paragraphes 1 à 3',
     src: 'rgpd',
   },

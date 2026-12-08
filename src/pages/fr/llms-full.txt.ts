@@ -20,7 +20,7 @@ export const GET: APIRoute = async ({ site }) => {
   L.push('# Hospital AI Lab — Édition française (version complète pour les moteurs de réponse)');
   L.push('');
   L.push(
-    '> Informations pratiques sur les règles de l’IA, les données des patients et la sécurité des dispositifs médicaux pour les directions et les cadres de santé des hôpitaux français. Rédigé à partir de documents primaires (fiche CNIL « IA et santé », projet de guide HAS-CNIL, recommandations de la CNIL sur l’IA, textes officiels en français du règlement sur l’IA, du RGPD et du RDM). Information générale ; ni avis juridique ni avis médical.'
+    '> Informations pratiques sur les règles de l’IA, les données des patients et la sécurité des dispositifs médicaux pour les directions et les cadres de santé des hôpitaux français. Rédigé à partir de documents primaires (fiche CNIL « IA et santé », guide HAS-CNIL, recommandations de la CNIL sur l’IA, textes officiels en français du règlement sur l’IA, du RGPD et du RDM). Information générale ; ni avis juridique ni avis médical.'
   );
   L.push('');
   L.push(`Site: ${u('/fr/')} · Version courte : ${u('/fr/llms.txt')} · Vérifié le : ${FACTS_CHECKED}`);

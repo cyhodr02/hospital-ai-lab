@@ -1,5 +1,5 @@
 {
-  "_comment": "Chaînes d'interface de l'édition française (2026-11-15). Le contenu n'est PAS une traduction du site coréen ni une copie des autres éditions : il est rédigé à partir de documents primaires français et européens réellement ouverts (la fiche CNIL « IA et santé » du 5 mars 2026, la page de consultation HAS-CNIL du 5 mars 2026 et le projet de guide « Accompagner le bon usage des systèmes d'intelligence artificielle en contexte de soins » du 16 février 2026, les recommandations CNIL sur l'IA, et les textes officiels en français du règlement sur l'IA, du RGPD et du règlement relatif aux dispositifs médicaux publiés au Journal officiel de l'Union européenne). Style : français clair et courtois, vouvoiement, sans emphase ; typographie française (guillemets « », espace insécable avant : ; ? !) ; sigles développés à la première occurrence (SIA, AIPD, RIA, RDM). Légifrance, la HAS et l'ANSM ont refusé les requêtes automatiques ou n'ont pas pu être lus : aucun article du code de la santé publique n'est cité d'après le code lui-même, seulement tel que le projet de guide HAS-CNIL le rappelle, et toujours signalé comme tel. Ne rien affirmer qui ne repose que sur des résumés de cabinets d'avocats.",
+  "_comment": "Chaînes d'interface de l'édition française (2026-11-15). Le contenu n'est PAS une traduction du site coréen ni une copie des autres éditions : il est rédigé à partir de documents primaires français et européens réellement ouverts (la fiche CNIL « IA et santé » du 5 mars 2026, la page de consultation HAS-CNIL du 5 mars 2026 et le guide « IA en contexte de soins : accompagner le bon usage » publié le 27 novembre 2026 (auparavant son projet du 16 février 2026), les recommandations CNIL sur l'IA, et les textes officiels en français du règlement sur l'IA, du RGPD et du règlement relatif aux dispositifs médicaux publiés au Journal officiel de l'Union européenne). Style : français clair et courtois, vouvoiement, sans emphase ; typographie française (guillemets « », espace insécable avant : ; ? !) ; sigles développés à la première occurrence (SIA, AIPD, RIA, RDM). Légifrance, la HAS et l'ANSM ont refusé les requêtes automatiques ou n'ont pas pu être lus : aucun article du code de la santé publique n'est cité d'après le code lui-même, seulement tel que le guide HAS-CNIL le rappelle, et toujours signalé comme tel. Ne rien affirmer qui ne repose que sur des résumés de cabinets d'avocats.",
   "nav": {
     "home": "Accueil",
     "about": "À propos",
@@ -73,7 +73,7 @@
   },
   "home": {
     "metaTitle": "IA à l’hôpital en France : règlement IA, RGPD et guide HAS-CNIL",
-    "metaDescription": "IA à l’hôpital et IA médicale en France : marketing IA, règlement IA, RGPD, projet de guide HAS-CNIL et incidents, avec les sources.",
+    "metaDescription": "IA à l’hôpital et IA médicale en France : marketing IA, règlement IA, RGPD, guide HAS-CNIL et incidents, avec les sources.",
     "heroEyebrow": "L’IA MÉDICALE POUR LA DIRECTION ET LES SOINS",
     "heroTitle": "L’IA médicale, vue depuis le bureau de l’hôpital.",
     "heroTitle2": "Je lis l’IA médicale dans la langue de ceux qui font tourner les hôpitaux.",
@@ -99,7 +99,7 @@
       },
       {
         "q": "D’où viennent les informations ?",
-        "a": "Les énoncés sur les règles, dans les guides pratiques, le glossaire et les listes de contrôle, citent un document primaire ouvert et lu : la fiche « IA et santé » de la CNIL (5 mars 2026), la page de consultation HAS-CNIL et le projet de guide « Accompagner le bon usage des systèmes d’intelligence artificielle en contexte de soins » (document de travail du 16 février 2026, présenté comme provisoire), les recommandations de la CNIL sur l’IA, et les textes officiels en français du règlement sur l’IA, du RGPD et du règlement relatif aux dispositifs médicaux publiés au Journal officiel de l’Union européenne. Les titres de l’actualité IA sont collectés automatiquement auprès de Le Monde, Le Figaro, franceinfo, 20 Minutes, Ouest-France, Sud Ouest, Numerama, Les Numériques, ZDNet France, Le Quotidien du Médecin, Le Quotidien du Pharmacien, Infirmiers.com, DSIH et d’autres médias français, et les actualités de la CNIL sont listées à mesure qu’elles paraissent. Légifrance, la HAS et l’ANSM ont refusé les requêtes automatiques ou n’ont pas pu être lus : ce site ne cite donc pas le code de la santé publique d’après le code lui-même, seulement tel que le projet de guide le rappelle."
+        "a": "Les énoncés sur les règles, dans les guides pratiques, le glossaire et les listes de contrôle, citent un document primaire ouvert et lu : la fiche « IA et santé » de la CNIL (5 mars 2026), le guide HAS-CNIL « IA en contexte de soins : accompagner le bon usage » (publié le 27 novembre 2026), les recommandations de la CNIL sur l’IA, et les textes officiels en français du règlement sur l’IA, du RGPD et du règlement relatif aux dispositifs médicaux publiés au Journal officiel de l’Union européenne. Les titres de l’actualité IA sont collectés automatiquement auprès de Le Monde, Le Figaro, franceinfo, 20 Minutes, Ouest-France, Sud Ouest, Numerama, Les Numériques, ZDNet France, Le Quotidien du Médecin, Le Quotidien du Pharmacien, Infirmiers.com, DSIH et d’autres médias français, et les actualités de la CNIL sont listées à mesure qu’elles paraissent. Légifrance, la HAS et l’ANSM ont refusé les requêtes automatiques ou n’ont pas pu être lus : ce site ne cite donc pas le code de la santé publique d’après le code lui-même, seulement tel que le guide le rappelle."
       },
       {
         "q": "À quelle fréquence le site est-il mis à jour ?",
@@ -107,7 +107,7 @@
       },
       {
         "q": "Est-ce une traduction de l’édition coréenne ou de l’édition américaine ?",
-        "a": "Non. L’édition française est rédigée à partir de zéro, à partir de documents français et européens tels que la fiche CNIL « IA et santé », le projet de guide HAS-CNIL, le règlement sur l’IA et le RGPD. Le contenu diffère de l’édition coréenne et des éditions en anglais pour les États-Unis, l’Inde, Singapour, les Émirats arabes unis et l’Irlande."
+        "a": "Non. L’édition française est rédigée à partir de zéro, à partir de documents français et européens tels que la fiche CNIL « IA et santé », le guide HAS-CNIL, le règlement sur l’IA et le RGPD. Le contenu diffère de l’édition coréenne et des éditions en anglais pour les États-Unis, l’Inde, Singapour, les Émirats arabes unis et l’Irlande."
       }
     ],
     "aiDigestDesc": "L’actualité de l’IA dans les médias français : réglementation, données, sécurité."

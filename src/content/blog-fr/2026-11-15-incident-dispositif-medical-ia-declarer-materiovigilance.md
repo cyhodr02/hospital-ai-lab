@@ -7,6 +7,8 @@ draft: false
 series: "donnees-dispositifs-incidents"
 ---
 
+> **Mise à jour du 8 décembre 2026.** La HAS et la CNIL ont publié le 27 novembre 2026 la version finale de leur guide, [« IA en contexte de soins : accompagner le bon usage »](https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf). Cet article a été écrit à partir du projet de février 2026. La version publiée maintient la matériovigilance pour les dispositifs médicaux et demande en outre, en priorité, d’organiser un circuit de signalement des incidents pour tous les systèmes d’IA, dispositifs médicaux ou non (fiche 10).
+
 Une pompe ou une application de surveillance dysfonctionne après une mise à jour. Qui prévient l’infirmière de nuit, et que se passe-t-il ensuite ? Le projet de guide HAS-CNIL (document de travail du 16 février 2026) et le règlement relatif aux dispositifs médicaux apportent des éléments. Précision : nous n’avons pas pu lire le code de la santé publique ni les pages de l’ANSM sur la déclaration ; les articles du code ne sont cités que tels que le projet de guide les rappelle.
 
 ## Ce que rappelle le projet de guide

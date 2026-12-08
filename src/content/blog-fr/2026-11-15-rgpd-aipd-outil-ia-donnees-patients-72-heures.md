@@ -7,6 +7,8 @@ draft: false
 series: "donnees-dispositifs-incidents"
 ---
 
+> **Mise à jour du 8 décembre 2026.** La HAS et la CNIL ont publié le 27 novembre 2026 la version finale de leur guide, [« IA en contexte de soins : accompagner le bon usage »](https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf). Cet article a été écrit à partir du projet de février 2026. Elle indique qu’une AIPD est généralement requise pour l’utilisation d’un système d’IA en contexte de soins (fiche 2).
+
 « Faut-il une AIPD pour ça ? » est l’une des premières questions qu’une équipe projet pose au délégué à la protection des données. La réponse tient dans deux articles du RGPD, et dans un rappel du projet de guide HAS-CNIL.
 
 ## Pourquoi les données de patients sont particulières

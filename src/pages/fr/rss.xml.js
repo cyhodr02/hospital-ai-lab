@@ -13,7 +13,7 @@ import { BASE } from '../../utils/site';
 
 const SITE_EN = 'Hospital AI Lab';
 const DESC_RU =
-  'Chroniques sur les aspects pratiques de l’IA médicale en France : projet de guide HAS-CNIL, règlement européen sur l’IA, RGPD et données de santé, dispositifs médicaux, et ce que les équipes hospitalières doivent demander aux fournisseurs.';
+  'Chroniques sur les aspects pratiques de l’IA médicale en France : guide HAS-CNIL, règlement européen sur l’IA, RGPD et données de santé, dispositifs médicaux, et ce que les équipes hospitalières doivent demander aux fournisseurs.';
 
 export async function GET(context) {
   const posts = (await getCollection('blogFr', ({ data }) => !data.draft)).sort(

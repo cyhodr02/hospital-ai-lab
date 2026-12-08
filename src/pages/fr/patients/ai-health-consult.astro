@@ -1,6 +1,6 @@
 ---
 // Avant d'interroger une IA sur votre santé (2026-11-15). Précautions générales seulement ; aucun conseil de diagnostic ou de traitement.
-// Bases : fiche CNIL « IA et santé » et recommandations de la CNIL sur l'IA, RGPD article 9, projet de guide HAS-CNIL (document de travail, signalé comme projet).
+// Bases : fiche CNIL « IA et santé » et recommandations de la CNIL sur l'IA, RGPD article 9, guide HAS-CNIL publié le 27 novembre 2026.
 // Aucun numéro d'urgence n'est donné faute de source primaire lue.
 import '../../../styles/fr-guide.css';
 import FrLayout from '../../../layouts/FrLayout.astro';
@@ -18,7 +18,7 @@ const description =
 const rights = [
   {
     h: '1. Une réponse d’IA n’est pas un diagnostic',
-    p: 'Un agent conversationnel ne peut ni vous examiner ni connaître tout votre historique, et il peut paraître sûr de lui alors qu’il se trompe. Le projet de guide HAS-CNIL rappelle qu’un système d’IA peut être utilisé de façon subtile dans les soins et que la décision médicale reste sous la responsabilité du professionnel. Servez-vous d’un agent conversationnel, au mieux, pour préparer vos questions à votre médecin ou à votre infirmier.',
+    p: 'Un agent conversationnel ne peut ni vous examiner ni connaître tout votre historique, et il peut paraître sûr de lui alors qu’il se trompe. Le guide HAS-CNIL relève que certains systèmes d’IA sont intégrés de façon discrète à des outils de soin et que la décision médicale reste sous la responsabilité du professionnel. Servez-vous d’un agent conversationnel, au mieux, pour préparer vos questions à votre médecin ou à votre infirmier.',
   },
   {
     h: '2. N’attendez pas si cela peut être urgent',
@@ -34,7 +34,7 @@ const rights = [
   },
   {
     h: '5. Vous pouvez demander à un hôpital comment il utilise l’IA',
-    p: 'Le projet de guide HAS-CNIL distingue plusieurs informations dues aux personnes : l’usage de systèmes d’IA dans les soins en général, l’utilisation de vos données personnelles, les réutilisations secondaires de ces données et vos droits (accès, opposition). Si vous voulez savoir, demandez.',
+    p: 'Le guide HAS-CNIL distingue plusieurs informations dues aux personnes : l’usage de systèmes d’IA dans les soins en général, l’utilisation de vos données personnelles, les réutilisations secondaires de ces données et vos droits (accès, opposition). Si vous voulez savoir, demandez.',
   },
   {
     h: '6. Apportez vos propres documents à votre médecin',
@@ -49,7 +49,7 @@ const faq = [
   },
   {
     q: 'Un hôpital doit-il me dire quand l’IA intervient dans mes soins ?',
-    a: 'Le projet de guide HAS-CNIL rappelle des obligations d’information : sur l’état de santé et les soins proposés, sur l’utilisation d’un système d’IA qualifié de dispositif médical (article L. 4001-3 du code de la santé publique, tel que rappelé ; code non lu) et sur l’usage des données personnelles. Nous n’avons pas trouvé de version finale du guide. Si vous voulez savoir, demandez.',
+    a: 'Le guide HAS-CNIL rappelle des obligations d’information : sur l’état de santé et les soins proposés, sur l’utilisation d’un système d’IA qualifié de dispositif médical (article L. 4001-3 du code de la santé publique, tel que rappelé ; code non lu) et sur l’usage des données personnelles. Si vous voulez savoir, demandez.',
   },
   {
     q: 'Puis-je me fier à une application d’IA qui se dit « validée » ?',
@@ -96,7 +96,7 @@ const schema = guideSchema({
     }
   </section>
 
-  <p class="tg-meta">À quoi s’attendre quand un hôpital utilise l’IA dans vos soins : <a href={withBase('/fr/patients/ai-in-hospital/')}>ce que disent le projet de guide HAS-CNIL et le droit européen</a>.</p>
+  <p class="tg-meta">À quoi s’attendre quand un hôpital utilise l’IA dans vos soins : <a href={withBase('/fr/patients/ai-in-hospital/')}>ce que disent le guide HAS-CNIL et le droit européen</a>.</p>
 
   <FrFaq items={faq} />
 

@@ -337,7 +337,7 @@ export const seriesLocales: Record<Exclude<Loc, 'ko'>, SeriesDef[]> = {
       slug: 'gouvernance-et-regles',
       title: 'Gouvernance de l’IA et règles applicables',
       description:
-        'Ce que le projet de guide HAS-CNIL attend d’un hôpital, ce que le règlement européen sur l’IA demande à un déployeur, et pourquoi la maîtrise de l’IA est une obligation autant qu’une bonne pratique.',
+        'Ce que le guide HAS-CNIL attend d’un hôpital, ce que le règlement européen sur l’IA demande à un déployeur, et pourquoi la maîtrise de l’IA est une obligation autant qu’une bonne pratique.',
       checklist: { href: '/fr/documents-checklist/', label: 'Checklist : fournisseurs d’IA et documents' },
       postIds: [
         '2026-11-15-guide-has-cnil-ia-soins-gouvernance-hopital-projet',

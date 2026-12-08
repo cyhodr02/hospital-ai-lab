@@ -1,7 +1,7 @@
 ---
 // Liste de contrôle : données des patients et outils d'IA dans les hôpitaux français (2026-11-15)
 // ⚠️ Les points reposent sur des documents lus en texte intégral : le RGPD et le règlement sur l'IA (versions françaises du JO de l'UE), la fiche de la CNIL
-//    « IA et santé » (5 mars 2026) et le projet de guide HAS-CNIL (document de travail du 16 février 2026, toujours signalé comme projet).
+//    « IA et santé » (5 mars 2026) et le guide HAS-CNIL publié le 27 novembre 2026 (relu le 8 décembre 2026).
 //    Le code de la santé publique et la loi « Informatique et libertés » n'ont pas été lus (Légifrance : HTTP 403) : aucun de leurs articles n'est cité
 //    d'après le code lui-même.
 import '../../styles/fr-guide.css';
@@ -28,23 +28,23 @@ const groups: Group[] = [
     items: [
       {
         no: '1',
-        text: 'Vous avez listé, pour chaque outil d’IA, les données personnelles utilisées et les flux de données, ainsi que les organismes qui interviennent. Le projet de guide recommande de cartographier les systèmes d’IA de l’établissement, leurs cas d’usage et les données personnelles traitées.',
-        basis: 'Projet de guide HAS-CNIL (document de travail), fiche 7, actions préalables',
+        text: 'Vous avez listé, pour chaque outil d’IA, les données personnelles utilisées et les flux de données, ainsi que les organismes qui interviennent. Le guide HAS-CNIL demande en priorité de cartographier les systèmes d’IA ; la cartographie peut indiquer les catégories de données nécessaires à chacun.',
+        basis: 'Guide HAS-CNIL (novembre 2026), fiche 1',
       },
       {
         no: '2',
-        text: 'Vous avez fixé qui est responsable de traitement et qui est sous-traitant, et le contrat le dit. Selon le projet de guide, le responsable de traitement sera dans la majorité des cas le déployeur ; la CNIL demande de formaliser les rôles dans un contrat.',
-        basis: 'Projet de guide HAS-CNIL, fiche 1 ; CNIL, fiche « IA et santé »',
+        text: 'Vous avez fixé qui est responsable de traitement et qui est sous-traitant, et le contrat le dit. Selon le guide HAS-CNIL, le déployeur est dans la grande majorité des cas le responsable de traitement ; la CNIL demande de formaliser les rôles dans un contrat.',
+        basis: 'Guide HAS-CNIL, fiche 8 ; CNIL, fiche « IA et santé »',
       },
       {
         no: '3',
         text: 'Le fournisseur indique s’il réutilise vos données, par exemple pour entraîner ou améliorer un modèle. La CNIL rappelle que les réutilisations secondaires sont des traitements distincts, qui doivent eux aussi être conformes au RGPD.',
-        basis: 'Projet de guide HAS-CNIL, fiche 7 (rappel de la CNIL)',
+        basis: 'Guide HAS-CNIL, fiche 2 (réutilisations secondaires)',
       },
       {
         no: '4',
-        text: 'La base légale du traitement de données de santé est consignée. L’article 9 du RGPD interdit le traitement de données concernant la santé sauf si une condition du paragraphe 2 s’applique, par exemple le point h) pour la prise en charge sanitaire ou la gestion des systèmes de soins. Le projet de guide rapporte l’avis de la CNIL : le consentement n’est ni la base légale ni l’exception pour ces traitements.',
-        basis: 'RGPD, article 9, paragraphes 1 et 2 h) ; projet de guide HAS-CNIL, fiche 7',
+        text: 'La base légale du traitement de données de santé est consignée. L’article 9 du RGPD interdit le traitement de données concernant la santé sauf si une condition du paragraphe 2 s’applique, par exemple le point h) pour la prise en charge sanitaire ou la gestion des systèmes de soins. Selon le guide HAS-CNIL, le traitement lié au fonctionnement d’un système d’IA en soins repose sur d’autres fondements que le consentement.',
+        basis: 'RGPD, article 9, paragraphes 1 et 2 h) ; guide HAS-CNIL, fiche 5',
       },
       {
         no: '5',
@@ -75,13 +75,13 @@ const groups: Group[] = [
       },
       {
         no: '9',
-        text: 'Aucune décision concernant un patient n’est fondée exclusivement sur un traitement automatisé lorsqu’elle produit des effets juridiques ou l’affecte de manière significative, sauf exception avec garanties, dont au moins une intervention humaine, la possibilité d’exprimer son point de vue et de contester la décision. Le projet de guide la dit interdite par défaut.',
-        basis: 'RGPD, article 22, paragraphes 1 à 3 ; projet de guide HAS-CNIL, fiche 8',
+        text: 'Aucune décision concernant un patient n’est fondée exclusivement sur un traitement automatisé lorsqu’elle produit des effets juridiques ou l’affecte de manière significative, sauf exception avec garanties, dont au moins une intervention humaine, la possibilité d’exprimer son point de vue et de contester la décision. Le guide HAS-CNIL considère qu’en l’état du droit toute décision entièrement automatisée est interdite en matière de prise en charge sanitaire.',
+        basis: 'RGPD, article 22, paragraphes 1 à 3 ; guide HAS-CNIL, fiche 8',
       },
       {
         no: '10',
         text: 'Les patients reçoivent l’information prévue aux articles 13 ou 14 du RGPD (objectif, catégories de données, destinataires, durée de conservation, droits), y compris pour la réutilisation secondaire des données.',
-        basis: 'Projet de guide HAS-CNIL, fiche 7 (rappel du cadre)',
+        basis: 'Guide HAS-CNIL, fiche 4',
       },
     ],
   },
@@ -112,8 +112,8 @@ const groups: Group[] = [
       },
       {
         no: '15',
-        text: 'Le projet de guide consacre une fiche à la traçabilité des usages ; consignez qui utilise quel outil, quand et avec quel résultat. (Recommandation de l’auteur ; nous n’avons pas détaillé cette fiche.)',
-        basis: 'Projet de guide HAS-CNIL, sommaire (fiche 9) ; recommandation de l’auteur',
+        text: 'Le guide HAS-CNIL demande en priorité de conserver systématiquement les résultats du système et de se servir de la traçabilité pour prévenir les risques ; consignez qui utilise quel outil, quand et avec quel résultat.',
+        basis: 'Guide HAS-CNIL, fiche 9',
       },
     ],
   },
@@ -124,7 +124,7 @@ const total = groups.reduce((n, g) => n + g.items.length, 0);
 const faq = [
   {
     q: 'Faut-il toujours une analyse d’impact pour un outil d’IA ?',
-    a: 'Pas toujours, mais l’article 35 du RGPD l’exige avant un traitement susceptible d’engendrer un risque élevé et cite le traitement à grande échelle de données de santé. Le projet de guide HAS-CNIL range l’AIPD parmi les obligations du déployeur. Demandez l’avis de votre délégué à la protection des données.',
+    a: 'Pas toujours, mais l’article 35 du RGPD l’exige avant un traitement susceptible d’engendrer un risque élevé et cite le traitement à grande échelle de données de santé. Le guide HAS-CNIL indique qu’une AIPD est généralement requise pour l’utilisation d’un système d’IA en contexte de soins. Demandez l’avis de votre délégué à la protection des données.',
   },
   {
     q: 'Quel est le délai pour signaler une violation de données impliquant un fournisseur d’IA ?',
@@ -136,7 +136,7 @@ const faq = [
   },
   {
     q: 'Cette liste est-elle une liste complète de conformité « données » ?',
-    a: 'Non. Elle repose sur le texte du RGPD, sur celui du règlement sur l’IA, sur la fiche de la CNIL et sur un projet de guide. Nous n’avons pas lu le code de la santé publique ni la loi « Informatique et libertés » (Légifrance a refusé les requêtes automatiques), ni de version finale du guide HAS-CNIL. Interrogez votre délégué à la protection des données ou un juriste.',
+    a: 'Non. Elle repose sur le texte du RGPD, sur celui du règlement sur l’IA, sur la fiche de la CNIL et sur le guide HAS-CNIL. Nous n’avons pas lu le code de la santé publique ni la loi « Informatique et libertés » (Légifrance a refusé les requêtes automatiques). Interrogez votre délégué à la protection des données ou un juriste.',
   },
 ];
 
@@ -159,7 +159,7 @@ const guide = guideSchema({
 <FrLayout title={title} description={description} crumb="Protection des données des patients" standalone updated={new Date('2026-11-15T00:00:00+01:00')} schema={guide}>
   <h1>Liste de contrôle : protection des données des patients</h1>
   <p class="tg-lead">
-    Les outils d’IA amènent les données des patients à de nouveaux endroits : les serveurs d’un fournisseur, l’entraînement d’un modèle, la fenêtre d’un agent conversationnel. Cette page transforme le RGPD, les fiches de la CNIL et un projet de guide en une liste pour ceux qui valident ces outils, chaque point avec sa source.
+    Les outils d’IA amènent les données des patients à de nouveaux endroits : les serveurs d’un fournisseur, l’entraînement d’un modèle, la fenêtre d’un agent conversationnel. Cette page transforme le RGPD, les fiches de la CNIL et le guide HAS-CNIL en une liste pour ceux qui valident ces outils, chaque point avec sa source.
   </p>
   <p class="tg-meta">Vérifié le {CHECKED} · {total} points · Pour : direction et DSI des hôpitaux</p>
 
@@ -172,7 +172,7 @@ const guide = guideSchema({
     <ul class="tg-list">
       <li>Ceci n’est <strong>pas une liste officielle</strong>. C’est la liste de l’auteur, construite à partir de documents lus en texte intégral ; chaque point donne sa base, vérifiez donc le texte.</li>
       <li>Nous n’avons pas lu le code de la santé publique ni la loi « Informatique et libertés » : cette liste n’indique pas ce que le droit français ajoute au RGPD. Interrogez votre délégué à la protection des données ou un juriste.</li>
-      <li>Le guide HAS-CNIL cité est un <strong>projet</strong> (document de travail du 16 février 2026) ; nous n’avons pas trouvé de version finale.</li>
+      <li>Le guide HAS-CNIL cité est la version publiée le 27 novembre 2026 ; les points qui en viennent ont été revus le 8 décembre 2026.</li>
       <li>Les points marqués « recommandation de l’auteur » ne sont pas des obligations.</li>
     </ul>
   </div>

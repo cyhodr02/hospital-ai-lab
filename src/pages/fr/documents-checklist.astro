@@ -1,7 +1,7 @@
 ---
 // Liste de contrôle : rôle de déployeur, statut de dispositif médical et fournisseurs d'IA dans les hôpitaux français (2026-11-15)
-// ⚠️ Ces points ont été écrits par l'auteur à partir du règlement sur l'IA et du RDM (versions françaises du JO de l'UE) et du projet de guide HAS-CNIL
-//    (document de travail du 16 février 2026, toujours signalé comme projet). Ce n'est pas une liste officielle. La page n'affirme rien sur un
+// ⚠️ Ces points ont été écrits par l'auteur à partir du règlement sur l'IA et du RDM (versions françaises du JO de l'UE) et du guide HAS-CNIL
+//    (publié le 27 novembre 2026, relu le 8 décembre 2026). Ce n'est pas une liste officielle. La page n'affirme rien sur un
 //    produit précis. Le code de la santé publique, le site de la HAS et les pages de l'ANSM n'ont pas été lus.
 import '../../styles/fr-guide.css';
 import FrLayout from '../../layouts/FrLayout.astro';
@@ -28,7 +28,7 @@ const groups: Group[] = [
       {
         no: '1',
         text: 'Vous avez noté que l’établissement est déployeur : une personne ou un organisme qui utilise un système d’IA sous son autorité. Les déployeurs ont leurs propres obligations au titre du règlement sur l’IA, distinctes de celles du fournisseur.',
-        basis: 'Règlement sur l’IA, article 26 ; projet de guide HAS-CNIL, fiche 1',
+        basis: 'Règlement sur l’IA, article 26 ; guide HAS-CNIL, fiche 1',
       },
       {
         no: '2',
@@ -45,7 +45,7 @@ const groups: Group[] = [
   {
     id: 'g2',
     head: 'B. Est-ce un dispositif médical, et est-ce à haut risque ?',
-    lead: 'Le marquage CE ne dispense pas de vigilance locale : le projet de guide le rappelle. La preuve doit venir du fournisseur.',
+    lead: 'Le marquage CE ne suffit pas à lui seul : le guide HAS-CNIL demande de vérifier l’adéquation de l’outil au contexte local. La preuve doit venir du fournisseur.',
     items: [
       {
         no: '4',
@@ -86,8 +86,8 @@ const groups: Group[] = [
       },
       {
         no: '10',
-        text: 'Le fournisseur décrit par écrit la validation, les jeux de données et les limites de l’outil. (Recommandation de l’auteur ; le projet de guide consacre aussi une fiche à la vérification de l’adéquation au contexte local.)',
-        basis: 'Projet de guide HAS-CNIL, sommaire (fiches 2 et 3) ; recommandation de l’auteur',
+        text: 'Le fournisseur décrit par écrit la validation, les jeux de données et les limites de l’outil. (Recommandation de l’auteur ; le guide HAS-CNIL demande aussi de vérifier l’adéquation au contexte local.)',
+        basis: 'Guide HAS-CNIL, fiches 2 et 6 ; recommandation de l’auteur',
       },
     ],
   },
@@ -99,12 +99,12 @@ const groups: Group[] = [
       {
         no: '11',
         text: 'Il existe un processus documenté pour recevoir les avis de sécurité du fabricant et les transmettre aux équipes cliniques, techniques et aux achats, y compris pour les mises à jour logicielles. (Recommandation de l’auteur.)',
-        basis: 'Recommandation de l’auteur ; projet de guide HAS-CNIL, fiche 10 (vigilance, mises à jour)',
+        basis: 'Recommandation de l’auteur ; guide HAS-CNIL, fiche 10 (vigilance, mises à jour)',
       },
       {
         no: '12',
-        text: 'La carte d’incident dit qui déclare les incidents graves liés à un dispositif, et qui prévient le fournisseur. Le projet de guide cite l’obligation de déclarer à l’agence, dans les meilleurs délais, tout incident grave dont un professionnel a connaissance (article L. 5212-2 du code de la santé publique, tel que rappelé) ; passez par votre correspondant de matériovigilance.',
-        basis: 'Projet de guide HAS-CNIL, fiche 10 (rappel du cadre ; code non lu)',
+        text: 'La carte d’incident dit qui déclare les incidents graves liés à un dispositif, et qui prévient le fournisseur. Le guide HAS-CNIL cite l’obligation de déclarer à l’agence, dans les meilleurs délais, tout incident grave dont un professionnel a connaissance (article L. 5212-2 du code de la santé publique, tel que rappelé) ; passez par votre correspondant de matériovigilance.',
+        basis: 'Guide HAS-CNIL, fiche 10 (rappel du cadre ; code non lu)',
       },
       {
         no: '13',
@@ -120,8 +120,8 @@ const groups: Group[] = [
     items: [
       {
         no: '14',
-        text: 'Une gouvernance associe direction, professionnels de santé, ingénieurs biomédicaux, informaticiens, juristes, délégué à la protection des données, responsable de la sécurité des systèmes d’information et représentants des usagers ; les outils d’IA sont cartographiés. (Projet de guide ; le texte final peut différer.)',
-        basis: 'Projet de guide HAS-CNIL, fiche 1 et fiche 7 (actions préalables)',
+        text: 'Une gouvernance associe direction, professionnels de santé, ingénieurs biomédicaux, informaticiens, juristes, délégué à la protection des données, responsable de la sécurité des systèmes d’information et représentants des usagers ; les outils d’IA sont cartographiés. (Exemple de composition d’un comité donné par le guide pour les grands établissements ; les structures aux ressources limitées nomment un référent local.)',
+        basis: 'Guide HAS-CNIL, fiche 1',
       },
       {
         no: '15',
@@ -137,7 +137,7 @@ const total = groups.reduce((n, g) => n + g.items.length, 0);
 const faq = [
   {
     q: 'Le marquage CE d’un fournisseur signifie-t-il que l’outil convient à notre hôpital ?',
-    a: 'Non. Le projet de guide HAS-CNIL rappelle que le marquage CE ne dispense pas le déployeur d’un devoir de vigilance sur place, et le règlement sur l’IA fixe des obligations au déployeur : contrôle humain, surveillance, journaux, information des travailleurs. La validation du fournisseur est un point de départ pour vos propres tests.',
+    a: 'Non. Le guide HAS-CNIL demande de vérifier l’adéquation au contexte local, que l’outil soit ou non un dispositif médical, et le règlement sur l’IA fixe des obligations au déployeur : contrôle humain, surveillance, journaux, information des travailleurs. La validation du fournisseur est un point de départ pour vos propres tests.',
   },
   {
     q: 'Un fournisseur dit que son produit n’est pas un dispositif médical. Que faire ?',
@@ -173,7 +173,7 @@ const guide = guideSchema({
   <p class="tg-meta">Vérifié le {CHECKED} · {total} points · Pour : direction et cadres des hôpitaux</p>
 
   <p class="tg-answer">
-    En bref : un hôpital qui utilise un système d’IA est un déployeur au sens du règlement européen sur l’IA ; un logiciel peut être un dispositif médical au sens du RDM ; et le projet de guide HAS-CNIL (document de travail) demande une gouvernance, de la transparence envers les patients, un contrôle humain et une cartographie des outils d’IA.
+    En bref : un hôpital qui utilise un système d’IA est un déployeur au sens du règlement européen sur l’IA ; un logiciel peut être un dispositif médical au sens du RDM ; et le guide HAS-CNIL (novembre 2026) demande une gouvernance, de la transparence envers les patients, un contrôle humain et une cartographie des outils d’IA.
   </p>
 
   <div class="tg-box tg-warn">
@@ -181,7 +181,7 @@ const guide = guideSchema({
     <ul class="tg-list">
       <li>Ceci n’est <strong>pas une liste officielle</strong>. C’est la liste de l’auteur, construite à partir des documents cités ; chaque point donne sa base.</li>
       <li>Les documents cités ne décident pas si un produit précis est un dispositif médical ou un système d’IA à haut risque. Cela dépend de sa destination ; demandez au fournisseur par écrit.</li>
-      <li>Le guide HAS-CNIL est un <strong>projet</strong> (février 2026) ; nous n’avons pas trouvé de version finale. Les articles du code de la santé publique ne sont cités que tels que le projet les rappelle.</li>
+      <li>Le guide HAS-CNIL cité est la version publiée le 27 novembre 2026 ; les points qui en viennent ont été revus le 8 décembre 2026. Les articles du code de la santé publique ne sont cités que tels que le guide les rappelle.</li>
       <li>Les points marqués « recommandation de l’auteur » ne sont pas des obligations.</li>
     </ul>
   </div>

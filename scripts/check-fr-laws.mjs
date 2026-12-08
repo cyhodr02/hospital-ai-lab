@@ -13,10 +13,10 @@ import https from 'node:https';
 const OUT = new URL('../src/data/fr/law-watch.json', import.meta.url);
 const UA = 'hospital-ai-lab regulation watcher (+https://hospital-ai-lab.com)';
 
-// Seuls les fichiers dont les en-têtes serveur sont stables sont empreints (le PDF du projet de guide). Les pages web de la CNIL envoient un ETag ou une
+// Seuls les fichiers dont les en-têtes serveur sont stables sont empreints (le PDF du guide). Les pages web de la CNIL envoient un ETag ou une
 // longueur différents à chaque requête, ce qui afficherait une fausse mention « modifié » ; elles ne sont donc pas surveillées ici (le contrôle quotidien des liens les couvre).
 const LAWS = [
-  { id: 'guide-has-cnil', name: 'Projet de guide HAS-CNIL « Accompagner le bon usage des systèmes d’intelligence artificielle en contexte de soins » (document de travail, 16 février 2026, PDF)', url: 'https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf' },
+  { id: 'guide-has-cnil-2026-11', name: 'Guide HAS-CNIL « IA en contexte de soins : accompagner le bon usage » (version du 18 novembre 2026, PDF)', url: 'https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf' },
 ];
 
 let prev = {};

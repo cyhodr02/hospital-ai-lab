@@ -53,7 +53,7 @@ const stats = [
 const checkedDay = linkHealth.checkedAt ? fmtYMD.format(new Date(linkHealth.checkedAt)) : '';
 
 const tasks = [
-  { q: 'Quelles dates connaître ?', t: 'Feuille de route : RGPD, RDM, règlement IA et guide HAS-CNIL', d: 'Le RGPD et le RDM, les dates d’application du règlement sur l’IA, les recommandations de la CNIL et le projet de guide HAS-CNIL sur une seule frise.', href: '/fr/dx-roadmap/' },
+  { q: 'Quelles dates connaître ?', t: 'Feuille de route : RGPD, RDM, règlement IA et guide HAS-CNIL', d: 'Le RGPD et le RDM, les dates d’application du règlement sur l’IA, les recommandations de la CNIL et le guide HAS-CNIL sur une seule frise.', href: '/fr/dx-roadmap/' },
   { q: 'Qu’a publié la CNIL récemment ?', t: 'Actualités CNIL', d: 'Les nouvelles publications et annonces de la CNIL, étiquetées par thème, issues de son flux, automatiquement.', href: '/fr/calendar/' },
   { q: 'Un fournisseur propose un logiciel ou une IA ?', t: 'Liste « fournisseurs et documents »', d: 'Rôle de déployeur, dispositif médical, haut risque, ce que le fournisseur doit montrer et ce qui se passe aux mises à jour, avec les sources.', href: '/fr/documents-checklist/' },
   { q: 'Les données des patients sont-elles protégées ?', t: 'Liste « données des patients »', d: 'Rôles, analyse d’impact, décisions automatisées et horloge de 72 heures en cas de violation, article par article.', href: '/fr/data-checklist/' },
@@ -63,7 +63,7 @@ const tasks = [
 ];
 
 const promises = [
-  { t: 'Fondé sur des sources primaires', d: 'Nous n’écrivons que ce qui provient de documents officiels ouverts et lus (CNIL, projet de guide HAS-CNIL, textes européens en français), avec les liens.' },
+  { t: 'Fondé sur des sources primaires', d: 'Nous n’écrivons que ce qui provient de documents officiels ouverts et lus (CNIL, guide HAS-CNIL, textes européens en français), avec les liens.' },
   { t: 'La date de vérification est visible', d: 'En bas de chaque page pratique et patient : « Sources et date de vérification ». Les règles changent, la date est donc indispensable.' },
   { t: 'Les liens vers les sources sont vérifiés chaque jour', d: `L’édition française compte ${linkHealth.total} liens externes ; ils sont vérifiés automatiquement chaque jour, et ${linkHealth.dead.length} sont introuvables (404/410)${checkedDay ? ` (${checkedDay})` : ''}.` },
   { t: 'Aucune recommandation de produit ou d’hôpital en particulier', d: 'Nous regardons si une chose peut être utilisée dans votre hôpital et sur quel fondement, pas les marques ni l’incitation à adopter vite.' },
@@ -125,7 +125,7 @@ const allMenu = navConfig
           <p class="th-eyebrow">Règles de l’IA, données des patients et dispositifs — pour la direction et les soins</p>
           <h1>La décision d’adopter une IA à l’hôpital —<br />lue dans les sources primaires françaises et européennes.</h1>
           <p class="th-lead">
-            Sommes-nous déployeur au sens du règlement européen sur l’IA, le produit est-il un dispositif médical, sur quel fondement utiliser les données des patients, et qui faut-il prévenir en cas de violation. Réunies à partir de documents de la CNIL, du projet de guide HAS-CNIL et des textes européens ; chaque point donne sa source et la date de vérification.
+            Sommes-nous déployeur au sens du règlement européen sur l’IA, le produit est-il un dispositif médical, sur quel fondement utiliser les données des patients, et qui faut-il prévenir en cas de violation. Réunies à partir de documents de la CNIL, du guide HAS-CNIL et des textes européens ; chaque point donne sa source et la date de vérification.
           </p>
           <p class="th-cta">
             <a class="th-btn th-btn-main" href={withBase('/fr/dx-roadmap/')}>Feuille de route</a>

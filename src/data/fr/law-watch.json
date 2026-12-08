@@ -1,18 +1,18 @@
 {
-  "checkedAt": "2026-12-07T20:16:45.910Z",
+  "checkedAt": "2026-12-08T07:24:20.115Z",
   "readOk": 1,
   "total": 1,
   "laws": [
     {
-      "id": "guide-has-cnil",
-      "name": "Projet de guide HAS-CNIL « Accompagner le bon usage des systèmes d’intelligence artificielle en contexte de soins » (document de travail, 16 février 2026, PDF)",
-      "url": "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf",
-      "baseline": "Thu, 05 Mar 2026 08:13:53 GMT | 4763935 | \"48b11f-64c428467989e\"",
+      "id": "guide-has-cnil-2026-11",
+      "name": "Guide HAS-CNIL « IA en contexte de soins : accompagner le bon usage » (version du 18 novembre 2026, PDF)",
+      "url": "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf",
+      "baseline": "Fri, 27 Nov 2026 08:18:48 GMT | 1291089 | \"13b351-6613db5a7132b\"",
       "baselinePending": false,
-      "current": "Thu, 05 Mar 2026 08:13:53 GMT | 4763935 | \"48b11f-64c428467989e\"",
+      "current": "Fri, 27 Nov 2026 08:18:48 GMT | 1291089 | \"13b351-6613db5a7132b\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-07T20:16:45.909Z",
+      "lastRead": "2026-12-08T07:24:20.098Z",
       "error": null
     }
   ]

@@ -10,22 +10,22 @@
   "checkedAt": "2026-11-15",
   "items": [
     {
-      "name": "Projet de guide HAS-CNIL : « Accompagner le bon usage des SIA en contexte de soins »",
+      "name": "Guide HAS-CNIL : « IA en contexte de soins : accompagner le bon usage »",
       "org": "HAS et CNIL",
-      "url": "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf",
-      "body": "Douze fiches opérationnelles : gouvernance, acquisition, formation, information des personnes, contrôle humain, vigilance, IA générative. Document de travail.",
+      "url": "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf",
+      "body": "Onze fiches : gouvernance, acquisition, formation, information et droits des usagers, organisation des soins, utilisation, supervision humaine, traçabilité, vigilances, fin du cycle de vie.",
       "audience": "Directions et cadres de santé.",
-      "sourceUrl": "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf",
-      "sourceLabel": "Projet de guide (PDF)"
+      "sourceUrl": "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf",
+      "sourceLabel": "Guide (PDF)"
     },
     {
-      "name": "Page de consultation HAS-CNIL",
+      "name": "Présentation du guide HAS-CNIL",
       "org": "CNIL",
-      "url": "https://www.cnil.fr/fr/ia-et-sante-la-has-et-la-cnil-lancent-une-consultation-publique-sur-un-projet-de-guide",
-      "body": "Une présentation courte du périmètre et de la logique en trois niveaux de recommandations.",
+      "url": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
+      "body": "La page de la CNIL qui présente le guide publié le 27 novembre 2026, avec le texte et sa synthèse à télécharger.",
       "audience": "Gouvernance.",
-      "sourceUrl": "https://www.cnil.fr/fr/ia-et-sante-la-has-et-la-cnil-lancent-une-consultation-publique-sur-un-projet-de-guide",
-      "sourceLabel": "CNIL, consultation"
+      "sourceUrl": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
+      "sourceLabel": "CNIL, présentation du guide"
     },
     {
       "name": "Fiche CNIL « IA et santé »",

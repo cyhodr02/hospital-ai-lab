@@ -7,6 +7,8 @@ draft: false
 series: "donnees-dispositifs-incidents"
 ---
 
+> **Mise à jour du 8 décembre 2026.** La HAS et la CNIL ont publié le 27 novembre 2026 la version finale de leur guide, [« IA en contexte de soins : accompagner le bon usage »](https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf). Cet article a été écrit à partir du projet de février 2026. Elle indique qu’un établissement qui développe son propre système « maison » a à la fois le statut de déployeur et de fournisseur au sens du règlement sur l’IA.
+
 « Ce n’est qu’un logiciel, pas un dispositif médical. » Les hôpitaux l’entendent souvent. Que ce soit vrai dépend de ce que le fabricant destine le logiciel à faire, pas de sa présence dans une boîte. Le règlement (UE) 2017/745 relatif aux dispositifs médicaux (RDM) fixe le test. Nous avons lu le texte tel que publié au Journal officiel en 2017, en français ; les versions consolidées peuvent différer.
 
 ## La définition cite le logiciel

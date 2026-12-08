@@ -7,6 +7,8 @@ draft: false
 series: "gouvernance-et-regles"
 ---
 
+> **Mise à jour du 8 décembre 2026.** La HAS et la CNIL ont publié le 27 novembre 2026 la version finale de leur guide, [« IA en contexte de soins : accompagner le bon usage »](https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf). Cet article a été écrit à partir du projet de février 2026. La version publiée traite l’information (fiche 4) et le consentement (fiche 5) : un consentement spécifique à l’usage d’une IA dans le soin courant n’apparaît généralement pas nécessaire, mais l’accord est recueilli pour les enregistrements vocaux et vidéo et les photographies, et l’information est graduée en trois niveaux.
+
 C’est la question qu’un cadre de santé reçoit en premier : « Dois-je faire signer quelque chose au patient quand notre outil d’IA intervient ? » Le projet de guide de la HAS et de la CNIL, un **document de travail du 16 février 2026** sans version finale trouvée à ce jour, répond avec nuance. Précision préalable : il cite plusieurs articles du code de la santé publique « tels que rappelés » ; nous n’avons pas pu lire le code lui-même (Légifrance refuse les requêtes automatiques).
 
 ## Deux consentements à ne pas confondre

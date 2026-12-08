@@ -1,6 +1,6 @@
 ---
-// Ce que les patients peuvent attendre quand un hôpital utilise l'IA (2026-11-15). Seules les sections dont le texte a été ouvert : projet de guide HAS-CNIL
-// (document de travail du 16 février 2026, signalé comme projet), fiche CNIL « IA et santé », règlement sur l'IA articles 26 et 50, RGPD articles 9, 22, 33-34.
+// Ce que les patients peuvent attendre quand un hôpital utilise l'IA (2026-11-15). Seules les sections dont le texte a été ouvert : guide HAS-CNIL
+// (publié le 27 novembre 2026, relu le 8 décembre 2026), fiche CNIL « IA et santé », règlement sur l'IA articles 26 et 50, RGPD articles 9, 22, 33-34.
 import '../../../styles/fr-guide.css';
 import FrLayout from '../../../layouts/FrLayout.astro';
 import FrGuideFoot from '../../../components/FrGuideFoot.astro';
@@ -12,20 +12,20 @@ import { withBase } from '../../../utils/site';
 const CHECKED = '15 novembre 2026';
 const title = 'Quand votre hôpital utilise l’IA : ce que disent la HAS, la CNIL et l’UE';
 const description =
-  'À quoi s’attendre quand un hôpital utilise l’IA dans vos soins ? Ce que demandent à l’hôpital le projet de guide HAS-CNIL, la CNIL et le droit européen, en langage simple.';
+  'À quoi s’attendre quand un hôpital utilise l’IA dans vos soins ? Ce que demandent à l’hôpital le guide HAS-CNIL, la CNIL et le droit européen, en langage simple.';
 
 const rights = [
   {
-    h: 'Un projet de guide national existe, et il vous concerne aussi',
-    p: 'La HAS et la CNIL ont élaboré un projet de guide « Accompagner le bon usage des systèmes d’intelligence artificielle en contexte de soins » (document de travail du 16 février 2026), soumis à consultation jusqu’au 16 avril 2026. Il s’adresse aux établissements et professionnels de santé et a deux objectifs : clarifier le cadre légal et proposer des bonnes pratiques. C’est une version provisoire ; nous n’avons pas trouvé de version finale.',
+    h: 'Un guide national existe, et il vous concerne aussi',
+    p: 'La HAS et la CNIL ont publié le 27 novembre 2026 le guide « IA en contexte de soins : accompagner le bon usage ». Il s’adresse d’abord aux établissements et aux professionnels de santé, et la HAS et la CNIL indiquent que ses fiches sur l’information et le consentement peuvent aussi être utiles aux usagers.',
   },
   {
     h: 'Une personne reste responsable',
-    p: 'Selon le projet de guide, le contrôle humain est une supervision active par un professionnel capable de comprendre, vérifier, corriger ou contredire le résultat de l’IA, et il permet de s’assurer que toute décision médicale est prise sous la responsabilité du professionnel de santé. Le guide ajoute qu’aucun régime de responsabilité spécifique n’a été établi à ce jour pour les professionnels utilisateurs d’IA.',
+    p: 'Selon le guide, les résultats d’un système d’IA sont systématiquement revus par le professionnel qui vous prend en charge avant d’être versés dans votre dossier ; cette supervision humaine permet de s’assurer que toute décision médicale est prise sous la responsabilité du professionnel de santé. Le guide ajoute que le professionnel reste entièrement responsable de ses actes, même avec l’assistance d’une IA, et qu’il n’existe pas à ce jour de régime de responsabilité spécifique.',
   },
   {
     h: 'Vous devez être informé de l’usage de l’IA et de vos données',
-    p: 'Le projet de guide distingue l’information générale sur l’usage de systèmes d’IA dans les soins, celle sur l’utilisation de données personnelles, celle sur leurs réutilisations secondaires et la transparence sur vos droits (accès, opposition). Il rappelle l’obligation d’information sur l’usage d’un système d’IA qualifié de dispositif médical (article L. 4001-3 du code de la santé publique, tel que rappelé ; code non lu) et l’information prévue aux articles 13 et 14 du RGPD. Lorsqu’un système d’IA interagit directement avec vous, le règlement européen sur l’IA demande au fournisseur de le concevoir de manière que vous sachiez que vous avez affaire à une IA, sauf évidence (article 50, paragraphe 1).',
+    p: 'Le guide distingue l’information générale sur l’usage de systèmes d’IA dans les soins, celle sur l’utilisation de données personnelles, celle sur leurs réutilisations secondaires et la transparence sur vos droits (accès, opposition). Il rappelle l’obligation d’information sur l’usage d’un système d’IA qualifié de dispositif médical (article L. 4001-3 du code de la santé publique, tel que rappelé ; code non lu) et l’information prévue aux articles 13 et 14 du RGPD. Lorsqu’un système d’IA interagit directement avec vous, le règlement européen sur l’IA demande au fournisseur de le concevoir de manière que vous sachiez que vous avez affaire à une IA, sauf évidence (article 50, paragraphe 1).',
   },
   {
     h: 'Vos données de santé sont particulièrement protégées',
@@ -33,18 +33,18 @@ const rights = [
   },
   {
     h: 'Les décisions prises seulement par une machine',
-    p: 'L’article 22 du RGPD vous donne le droit de ne pas faire l’objet d’une décision fondée exclusivement sur un traitement automatisé qui produit des effets juridiques vous concernant ou vous affecte de manière significative, avec des exceptions et des garanties dont au moins le droit à une intervention humaine. Le projet de guide la dit interdite par défaut. Comment cela s’applique à un outil précis relève du délégué à la protection des données de l’hôpital.',
+    p: 'L’article 22 du RGPD vous donne le droit de ne pas faire l’objet d’une décision fondée exclusivement sur un traitement automatisé qui produit des effets juridiques vous concernant ou vous affecte de manière significative, avec des exceptions et des garanties dont au moins le droit à une intervention humaine. Le guide considère qu’en l’état du droit toute décision entièrement automatisée est interdite en matière de prise en charge sanitaire. Comment cela s’applique à un outil précis relève du délégué à la protection des données de l’hôpital.',
   },
   {
     h: 'Les problèmes avec des dispositifs et de l’IA peuvent être signalés',
-    p: 'Le projet de guide rappelle que les systèmes d’IA ayant le statut de dispositif médical sont soumis à la matériovigilance comme les autres dispositifs. Selon le règlement sur l’IA, un hôpital qui utilise un système à haut risque doit informer le fournisseur et les autorités des risques et des incidents graves (article 26).',
+    p: 'Le guide rappelle que les systèmes d’IA ayant le statut de dispositif médical sont soumis à la matériovigilance comme les autres dispositifs. Selon le règlement sur l’IA, un hôpital qui utilise un système à haut risque doit informer le fournisseur et les autorités des risques et des incidents graves (article 26).',
   },
 ];
 
 const faq = [
   {
     q: 'Mon hôpital doit-il me dire quand l’IA est utilisée ?',
-    a: 'Le projet de guide rappelle des obligations d’information, dont l’une vise les systèmes d’IA qualifiés de dispositifs médicaux (code de la santé publique, tel que rappelé), mais il ne dit pas que chaque outil doit être annoncé à chaque patient. Nous n’avons pas lu le code lui-même ni de version finale du guide. Si vous voulez savoir, demandez.',
+    a: 'Le guide indique que, dans le soin courant, un consentement spécifique à l’usage d’une IA n’apparaît généralement pas nécessaire, mais qu’une information claire est due, et que votre accord est recueilli pour les enregistrements de votre voix ou de votre image. Nous n’avons pas lu le code de la santé publique lui-même. Si vous voulez savoir, demandez.',
   },
   {
     q: 'À qui signaler un problème ?',
@@ -73,9 +73,9 @@ const schema = guideSchema({
 ---
 
 <FrLayout title={title} description={description} crumb="Droits des patients et IA" standalone updated={new Date('2026-11-15T00:00:00+01:00')} schema={schema}>
-  <h1>Quand votre hôpital utilise l’IA : ce que disent le projet de guide HAS-CNIL et le droit européen</h1>
+  <h1>Quand votre hôpital utilise l’IA : ce que disent le guide HAS-CNIL et le droit européen</h1>
   <p class="tg-lead">
-    Les hôpitaux utilisent de plus en plus d’outils qui reposent sur l’IA. À quoi pouvez-vous vous attendre ? Voici, en langage simple et avec la source de chaque point, ce que disent la CNIL, la HAS (par le projet de guide commun) et le droit européen. Ce sont des règles et des recommandations pour les hôpitaux ; cette page n’énonce pas vos droits légaux.
+    Les hôpitaux utilisent de plus en plus d’outils qui reposent sur l’IA. À quoi pouvez-vous vous attendre ? Voici, en langage simple et avec la source de chaque point, ce que disent la CNIL, la HAS (par leur guide commun) et le droit européen. Ce sont des règles et des recommandations pour les hôpitaux ; cette page n’énonce pas vos droits légaux.
   </p>
   <p class="tg-meta">Vérifié le {CHECKED} · Pour : patients et proches</p>
 

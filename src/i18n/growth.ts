@@ -218,7 +218,7 @@ export const growth: Record<Loc, GrowthStrings> = {
       title: 'Séries d’articles',
       lead: 'Vous pouvez lire les articles un par un, mais les lire par thème rend les critères plus clairs. Nous avons regroupé les questions que les directions et les cadres de santé des hôpitaux français rencontrent le plus souvent quand ils évaluent une IA. Dans chaque série, les articles suivent un ordre de lecture.',
       metaDescription:
-        'Articles sur l’IA dans les hôpitaux français pour les directions et les cadres de santé, regroupés par thème : gouvernance de l’IA et règles applicables (projet de guide HAS-CNIL, règlement européen sur l’IA), et données des patients, dispositifs et incidents.',
+        'Articles sur l’IA dans les hôpitaux français pour les directions et les cadres de santé, regroupés par thème : gouvernance de l’IA et règles applicables (guide HAS-CNIL, règlement européen sur l’IA), et données des patients, dispositifs et incidents.',
       count: (n) => `${n} ${n === 1 ? 'article' : 'articles'}`,
       latest: 'Dernier',
       firstPost: 'Commencer par le premier article',

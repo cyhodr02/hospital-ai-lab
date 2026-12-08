@@ -1,7 +1,7 @@
 ---
 // Modèles (2026-11-15) : charte d'usage de l'IA générative, 20 questions aux fournisseurs, texte pour les patients, fiche d'incident
 // ⚠️ Tout ce qui suit est un BROUILLON de l'auteur, pas un avis juridique. Cité seulement d'après des documents lus en texte intégral (règlement sur l'IA, RGPD, RDM,
-//    fiche CNIL « IA et santé », projet de guide HAS-CNIL — document de travail, toujours signalé comme projet).
+//    fiche CNIL « IA et santé », guide HAS-CNIL publié le 27 novembre 2026).
 import '../../styles/fr-guide.css';
 import FrLayout from '../../layouts/FrLayout.astro';
 import FrGuideFoot from '../../components/FrGuideFoot.astro';
@@ -93,7 +93,7 @@ const incident = [
   "Délais (vérifiez le texte en vigueur de chaque document ; gardez les lignes utiles) :",
   "  - Violation de données personnelles : le responsable de traitement notifie l'autorité de contrôle dans les meilleurs délais et, si possible, 72 heures au plus tard après en avoir pris connaissance, sauf risque improbable (RGPD, article 33). Notifié le : __",
   "  - Violation susceptible d'engendrer un risque élevé : informer les personnes concernées dans les meilleurs délais (RGPD, article 34). Fait le : __",
-  "  - Incident grave avec un dispositif médical : déclaration à l'agence dans les meilleurs délais, d'après le projet de guide HAS-CNIL qui cite l'article L. 5212-2 du code de la santé publique (code non lu : confirmer avec le correspondant de matériovigilance). Déclaré le : __",
+  "  - Incident grave avec un dispositif médical : déclaration à l'agence dans les meilleurs délais, d'après le guide HAS-CNIL qui cite l'article L. 5212-2 du code de la santé publique (code non lu : confirmer avec le correspondant de matériovigilance). Déclaré le : __",
   "  - Incident grave avec un système d'IA à haut risque : informer d'abord le fournisseur, puis l'importateur ou le distributeur et les autorités de surveillance du marché ; suspendre l'utilisation en cas de risque (règlement sur l'IA, article 26, paragraphe 5). Fait le : __",
   "Personnes concernées informées : qui envoie : __   Moyen : __   Envoyé le : __",
   "Fournisseur concerné : __   (contact : __, ligne 24 h/24 : __)",
@@ -108,7 +108,7 @@ const items = [
     lead: 'Une page à remettre aux équipes. Remplacez « __ » par les informations de votre hôpital.',
     basis: [
       'Les règles de saisie des données s’appuient sur l’article 9 du RGPD (les données de santé sont des données particulières) et sur la fiche de la CNIL « IA et santé » : savoir où vont les données, si elles sont conservées ou réutilisées, et pourquoi.',
-      'La relecture des productions s’appuie sur le projet de guide HAS-CNIL (document de travail) : le contrôle humain est une supervision active par un professionnel capable de comprendre, vérifier, corriger ou contredire le résultat, et la décision médicale reste sous la responsabilité du professionnel.',
+      'La relecture des productions s’appuie sur le guide HAS-CNIL (fiche 8) : les résultats sont revus par le professionnel qui prend en charge la personne avant d’être versés au dossier, et la décision médicale reste sous la responsabilité du professionnel.',
       'Le reste est une proposition de l’auteur.',
     ],
     text: policy,
@@ -119,7 +119,7 @@ const items = [
     lead: 'Imprimez-les et emportez-les à la présentation du fournisseur. Notez les réponses.',
     basis: [
       'Questions 1 à 6 : RDM, article 2, point 1, et annexe VIII, règle 11 ; règlement sur l’IA, articles 6 et 50, paragraphe 1.',
-      'Questions 7 à 10 : règlement sur l’IA, article 26, paragraphes 1, 2, 5 et 6 ; projet de guide HAS-CNIL (vigilance, mises à jour, traçabilité).',
+      'Questions 7 à 10 : règlement sur l’IA, article 26, paragraphes 1, 2, 5 et 6 ; guide HAS-CNIL, fiches 9 et 10 (traçabilité, vigilance, mises à jour).',
       'Questions 11 à 17 : fiche CNIL « IA et santé », RGPD, articles 33 et 35.',
       'Les autres questions sont des propositions de l’auteur, pas des obligations légales.',
     ],
@@ -130,7 +130,7 @@ const items = [
     head: '3. Texte pour les patients',
     lead: 'Un court exemple pour dire à un patient que l’hôpital utilise un outil d’IA. Adaptez-le à votre pratique réelle.',
     basis: [
-      'Le projet de guide HAS-CNIL distingue l’information générale sur l’usage de l’IA dans les soins, l’information sur les données personnelles, sur les réutilisations secondaires et sur les droits.',
+      'Le guide HAS-CNIL distingue l’information générale sur l’usage de l’IA dans les soins, l’information sur les données personnelles, sur les réutilisations secondaires et sur les droits.',
       'La formulation est un exemple de l’auteur, pas un texte imposé.',
     ],
     text: patient,
@@ -139,7 +139,7 @@ const items = [
     id: 'incident',
     head: '4. Fiche d’incident',
     lead: 'Transformez la procédure en une page à remplir et gardez-la là où l’on la trouvera la nuit et le week-end.',
-    basis: ['Les délais viennent du RGPD (articles 33 et 34), du règlement sur l’IA (article 26, paragraphe 5) et du projet de guide HAS-CNIL pour la déclaration des incidents de dispositifs. Vérifiez chaque document ; cette page ne cite pas le code de la santé publique d’après le code lui-même, qui n’a pas été lu.'],
+    basis: ['Les délais viennent du RGPD (articles 33 et 34), du règlement sur l’IA (article 26, paragraphe 5) et du guide HAS-CNIL pour la déclaration des incidents de dispositifs. Vérifiez chaque document ; cette page ne cite pas le code de la santé publique d’après le code lui-même, qui n’a pas été lu.'],
     text: incident,
   },
 ];

@@ -7,6 +7,8 @@ draft: false
 series: "gouvernance-et-regles"
 ---
 
+> **Mise à jour du 8 décembre 2026.** La HAS et la CNIL ont publié le 27 novembre 2026 la version finale de leur guide, [« IA en contexte de soins : accompagner le bon usage »](https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf). Cet article a été écrit à partir du projet de février 2026. La formation fait l’objet de la fiche 3 : sensibiliser l’ensemble du personnel et former les utilisateurs sont les deux priorités.
+
 Après la démonstration d’un fournisseur, une cadre de santé pose la question : « Doit-on former tout le monde sur cet outil ? » Le règlement européen sur l’IA répond en quelques lignes, à l’article 4, et cet article s’applique depuis plus longtemps que le reste du règlement.
 
 ## Ce que dit l’article 4

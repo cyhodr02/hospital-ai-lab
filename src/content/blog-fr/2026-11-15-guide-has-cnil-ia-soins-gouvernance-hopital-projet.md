@@ -7,6 +7,8 @@ draft: false
 series: "gouvernance-et-regles"
 ---
 
+> **Mise à jour du 8 décembre 2026.** La HAS et la CNIL ont publié le 27 novembre 2026 la version finale de leur guide, [« IA en contexte de soins : accompagner le bon usage »](https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf). Cet article a été écrit à partir du projet de février 2026. La version publiée compte onze fiches au lieu de douze et ne reprend pas le classement « standard », « avancées » et « réflexes » : elle distingue des obligations et des principes, dont certains prioritaires. Pour la gouvernance, les priorités sont une gouvernance dédiée à l’IA, l’implication des représentants des usagers et la cartographie des systèmes.
+
 Une enquête de la Fédération hospitalière de France de juillet 2025, rapportée par le projet de guide, indique que 65 % des établissements publics de santé répondants (110 au total) utilisaient déjà des technologies d’IA en production. C’est dans ce contexte que la HAS et la CNIL ont élaboré un projet de guide : « Accompagner le bon usage des systèmes d’intelligence artificielle en contexte de soins ». Précaution d’abord : le texte que nous avons lu est un **document de travail du 16 février 2026**, soumis à consultation jusqu’au 16 avril 2026. La CNIL le décrit comme une version provisoire, et nous n’avons pas trouvé de version finale. Rien de ce qui suit n’est donc une règle.
 
 ## À qui il s’adresse

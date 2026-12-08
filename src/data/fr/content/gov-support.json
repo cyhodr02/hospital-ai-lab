@@ -2,7 +2,7 @@
   "_comment": "Édition française — ressources officielles. Liste vérifiée à la main : chaque URL a été ouverte le 2026-11-15. Légifrance et le site de la HAS ont répondu HTTP 403 aux requêtes automatiques ; ils ne sont pas listés et aucun fait n’en dépend.",
   "meta": {
     "title": "Ressources officielles pour décider d’une IA à l’hôpital en France",
-    "description": "Les sources officielles de ce site : fiche CNIL « IA et santé », projet de guide HAS-CNIL, recommandations de la CNIL sur l’IA et textes européens (règlement sur l’IA, RGPD, RDM).",
+    "description": "Les sources officielles de ce site : fiche CNIL « IA et santé », guide HAS-CNIL, recommandations de la CNIL sur l’IA et textes européens (règlement sur l’IA, RGPD, RDM).",
     "pageTitle": "Ressources officielles",
     "lead": "Cette page rassemble les sources officielles qui fondent le reste du site, chacune ouverte et vérifiée."
   },
@@ -19,22 +19,22 @@
       "sourceLabel": "CNIL, fiche IA et santé"
     },
     {
-      "name": "CNIL — consultation HAS-CNIL sur le projet de guide",
+      "name": "CNIL — présentation du guide HAS-CNIL",
       "org": "CNIL",
-      "url": "https://www.cnil.fr/fr/ia-et-sante-la-has-et-la-cnil-lancent-une-consultation-publique-sur-un-projet-de-guide",
-      "body": "La page de présentation du projet de guide « IA en contexte de soins » : objectifs, périmètre, trois niveaux de recommandations (page marquée « clôturée »).",
+      "url": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
+      "body": "La page qui présente le guide « IA en contexte de soins » publié le 27 novembre 2026 : onze fiches, texte et synthèse à télécharger.",
       "audience": "Directions et cadres de santé.",
-      "sourceUrl": "https://www.cnil.fr/fr/ia-et-sante-la-has-et-la-cnil-lancent-une-consultation-publique-sur-un-projet-de-guide",
+      "sourceUrl": "https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil",
       "sourceLabel": "CNIL, consultation"
     },
     {
-      "name": "Projet de guide HAS-CNIL (PDF)",
+      "name": "Guide HAS-CNIL (PDF)",
       "org": "HAS et CNIL",
-      "url": "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf",
-      "body": "Le document de travail du 16 février 2026 : douze fiches, du pilotage de la gouvernance à la désinstallation, avec l’IA générative. C’est un projet ; la version finale n’a pas été trouvée.",
+      "url": "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf",
+      "body": "Le guide publié le 27 novembre 2026 : onze fiches, de la gouvernance à la fin du cycle de vie, avec obligations et principes prioritaires.",
       "audience": "Établissements de santé et professionnels.",
-      "sourceUrl": "https://cnil.fr/sites/default/files/2026-03/guide_has_cnil_recommandations_ia.pdf",
-      "sourceLabel": "Projet de guide (PDF)"
+      "sourceUrl": "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf",
+      "sourceLabel": "Guide HAS-CNIL (PDF)"
     },
     {
       "name": "CNIL — fiches pratiques IA",
