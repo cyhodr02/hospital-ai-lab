@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-08T21:10:07.069Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 연합뉴스 · 뉴시스 · 보건복지부",
+  "updatedAt": "2026-12-08T22:05:47.622Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "AI 심전도 이어 AI 의무기록…동아에스티, 디지털헬스 보폭 넓힌다",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045315",
+      "source": "청년의사",
+      "pubDate": "2026-12-09T06:25:20.000Z"
+    },
+    {
+      "title": "키순라는 시작일 뿐... 비만의 제왕 릴리 \"CNS에 승부 건다\"",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81499",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-09T06:08:00.000Z"
+    },
     {
       "title": "'사회적 실명' 갑상선안병증…첫 치료제 '테페자', 급여가 관건",
       "link": "https://www.medipana.com/news/articleView.html?idxno=423641",
@@ -25,6 +37,12 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551001",
       "source": "약사공론",
       "pubDate": "2026-12-09T05:51:00.000Z"
+    },
+    {
+      "title": "유럽 의료 AI 중복규제 손질…국산 제품 심사 쟁점은",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172436",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-08T21:20:00.000Z"
     },
     {
       "title": "의정부성모병원, 생성형 AI 기반 전사 업무혁신 나서",
@@ -6389,24 +6407,6 @@
       "link": "https://zdnet.co.kr/view/?no=20261119113922",
       "source": "ZDNet Korea",
       "pubDate": "2026-11-19T02:39:22.000Z"
-    },
-    {
-      "title": "보건복지인재원, 의료·복지 AI 이러닝 2종 운영 나서",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172009",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-19T01:56:04.000Z"
-    },
-    {
-      "title": "코어라인소프트, RSNA서 '원 CT·다질환' 승부수",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172007",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-19T01:49:55.000Z"
-    },
-    {
-      "title": "딥노이드, 복막 전이 판독 AI 논문 게재…정확도·속도 향상",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172002",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-19T01:26:10.000Z"
     }
   ]
 }
