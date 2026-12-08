@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-08T22:33:31.953Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · Radiology Business · MIT Technology Review · The New York Times · BBC News · NEJM AI",
+  "updatedAt": "2026-12-08T23:38:06.558Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · Radiology Business · MIT Technology Review · The New York Times · BBC News · NEJM AI · Healthcare Business Today",
   "items": [
+    {
+      "title": "Do no harm at scale: 5 ethical dilemmas from building AI health apps and how we solved them in practice",
+      "link": "https://www.healthcarebusinesstoday.com/do-no-harm-at-scale-5-ethical-dilemmas-from-building-ai-health-apps-and-how-we-solved-them-in-practice/",
+      "source": "Healthcare Business Today",
+      "pubDate": "2026-12-08T23:35:15.000Z"
+    },
+    {
+      "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
+      "link": "https://www.bbc.co.uk/news/articles/cq33gp6jex61o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "pubDate": "2026-12-08T23:21:10.000Z"
+    },
     {
       "title": "Opmed Secures $30M to Bring AI-Powered Execution to Healthcare Operations",
       "link": "https://hitconsultant.net/2026/12/08/opmed-secures-30m-series-b-ai-powered-execution-healthcare-operations/",
