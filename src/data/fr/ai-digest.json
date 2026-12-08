@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-08T07:34:22.134Z",
-  "source": "Les Échos·Le Parisien·Sud Ouest·Numerama·ZDNet France·franceinfo·Le Monde·Challenges·Silicon.fr·France 24·La Tribune·Les Numériques·Sciences et Avenir·20 Minutes·Libération·Europe 1·DSIH·La Croix·Ouest-France·Le Figaro·CNIL·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-08T11:10:47.420Z",
+  "source": "Ouest-France·CNIL·Les Échos·Le Parisien·Sud Ouest·Numerama·ZDNet France·franceinfo·Le Monde·Les Numériques·Challenges·Silicon.fr·France 24·La Tribune·Sciences et Avenir·20 Minutes·Libération·Europe 1·DSIH·La Croix·Le Figaro·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Free : les données des clients peuvent désormais entraîner des IA, voici comment refuser",
+      "link": "https://www.ouest-france.fr/high-tech/telephonie/free-les-donnees-des-clients-peuvent-desormais-entrainer-des-ia-voici-comment-refuser-1d663f8c-f2f2-11f1-8c5a-7c76c7fc2509?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "source": "Ouest-France",
+      "pubDate": "2026-12-08T10:40:58.000Z"
+    },
+    {
+      "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+      "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBpcy1tMVF6RXpRZ0s2ZXp6V0NwVnlhZTZ2eEE3RDVON2pVYzRvaUhjeUVZZkp3VUpiTlotRjl3?oc=5",
+      "source": "CNIL",
+      "pubDate": "2026-12-08T08:09:05.000Z"
+    },
     {
       "title": "Ces chiffres qui montrent comment l'IA bouleverse déjà l'emploi des jeunes banquiers",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcU4yT2prOGlwUWlvVWNsMDZHUVEzUzM4QldFZ0ZkWFhscjZVYmpKOGdVNlU0SW53MU5YM09BUGFiaFQzRkE1MXF6Q0NNX19jS29GQVZWZ25DT1dPYTNsNTVyLUdxbE8wSk5iRVRDTnpDU1NlZEtqOFhYWHRwejc5ZDF5Nm9hLWNWWWJfZjZpWVpJNnBJVUVLemdMeFVZMExhRHNXY3duejZhMERmUUZaMFZtUVRMbjNzYnZTMTVBN1licE1ud1dldF95T2lXdUxXQVpYVUd5WmJ5WlRVTjBsN0pB?oc=5",
@@ -43,6 +55,12 @@
       "link": "https://www.lemonde.fr/economie/article/2026/12/07/l-ia-accelere-la-recherche-dans-les-laboratoires-pharmaceutiques-sans-encore-realiser-de-miracles_6819089_3234.html",
       "source": "Le Monde",
       "pubDate": "2026-12-07T09:00:04.000Z"
+    },
+    {
+      "title": "\"Une estimation très prudente\" : l'IA menace plus de 40 % des emplois, selon l'ex-patron de Google en Chine",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNejZaay05a1FuVllvWFBaRDFsV1ZZeC1TMGR0N3BubWpwQlpNRS1iLXFkQzRKWlhLTjNZcUtXQ09RQldkd1hvalptQ0lTMFI2MEJlZE0yTDdmODYwRVhDNzc0T3RzUXJIUU95ejRjb3VtUDhydUJCLUtlY29lMjBBMnVjTks1NnV3amgtMkktV1ZIZEpTX2JreFVWclJWSG9YaGtSdUhxVjhDMXJRdS1maXFiT3RHMkxyZVpwel8xcU1ta0hmdUJnTXMwdHQwcDV6NXlEdktpZ01oNlpXdS1BQVcxcjFNU3BzOHZEYjBBQy1WRlIxVnJBb19rQThxUQ?oc=5",
+      "source": "Les Numériques",
+      "pubDate": "2026-12-07T06:30:00.000Z"
     },
     {
       "title": "L'intelligence artificielle g&#xE8;re d&#xE9;sormais les cyberattaques quasiment en autonomie, \"avec un pirate qui la regarde travailler\"",
@@ -729,15 +747,15 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Orange Ventures accentue son effort pour soutenir les start-up de l'IA et de la cyber",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUThhbGd3ZmU4c3RWeXdZSHVqaXE2bHNRMnJOX0pHRDhCZ0tfWjdPeks1UmNzMXpGRklacE9saU5vU01xQXNxOUJpb3dYbE0tcXFFdHJEVG02Wnl4N0NQbmZVOTdTUkdfN19qZGFsTmZiYi1XTjl2Z2VUTDRPNFM2M1ZoMF80RkhaS2Zrdl9kd2NWT1hFa0FIalk3clNlNW50ZUVtQXhEVk5RbWk0R0lYeHFBUWNQQllpdDlidlRZbWhCMEVmUDNBb2JxMDlDaExaQXc?oc=5",
-      "source": "Les Échos",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "Orange Normandie-Centre mise sur une IA souveraine et ses data centers pour ancrer sa stratégie territoriale",
       "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQbW5fdFJ6N0NQRGI2TTV1b0gzUWljdGw5TkZvRkJnQk5saHF3cHIwZDhFRHlKcjVXcDhCeXBqd1NHR0RyWjFRak1pd1VXZUVISFhUZmlmZ1hOX3gtdVRCcTY2bmtGZEE2Z1JKTk5jYWV0dDVkaWFSVzIyMWxVSWVpSVRXb3hfSVI1ajRtZENVVGNWN3REYU1QaG1ZbWNfZlhyenVodTMxaG1NVUM5YnEwMjVhOU9UOThXdXN1QlF2YmJTVkxqR2JqWkJmbWhKU2k3ZXhMTFRUMTBzSVl2OEVJbS1nNThZLU5FcVo5Qkk1a2tjNFBhYVh1ODRVRWxkWi1YbnRLb0dWcTdFQjBpYzdYN1RvUHl6VldDU09FR0ZfOTdtc01BYTRqMFJVZE54QzFUbFpOZWlfZXlaMk1oT0ZFVnN3?oc=5",
       "source": "Ouest-France",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Orange Ventures accentue son effort pour soutenir les start-up de l'IA et de la cyber",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUThhbGd3ZmU4c3RWeXdZSHVqaXE2bHNRMnJOX0pHRDhCZ0tfWjdPeks1UmNzMXpGRklacE9saU5vU01xQXNxOUJpb3dYbE0tcXFFdHJEVG02Wnl4N0NQbmZVOTdTUkdfN19qZGFsTmZiYi1XTjl2Z2VUTDRPNFM2M1ZoMF80RkhaS2Zrdl9kd2NWT1hFa0FIalk3clNlNW50ZUVtQXhEVk5RbWk0R0lYeHFBUWNQQllpdDlidlRZbWhCMEVmUDNBb2JxMDlDaExaQXc?oc=5",
+      "source": "Les Échos",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {

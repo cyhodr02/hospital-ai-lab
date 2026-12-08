@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-08T07:30:45.632Z",
+  "updatedAt": "2026-12-08T11:08:05.000Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Один CTO и триста ИИ-агентов. Победа meat proxy?",
+      "link": "https://habr.com/ru/articles/1117364/?utm_campaign=1117364&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T10:30:24.000Z"
+    },
+    {
+      "title": "79% опрошенных ИТ-директоров финансовых организаций назвали архитектуру под агентный ИИ приоритетом на 2027 год",
+      "link": "https://www.cnews.ru/news/line/2026-12-08_79_oproshennyh_it-direktorov",
+      "source": "CNews",
+      "pubDate": "2026-12-08T10:27:00.000Z"
+    },
+    {
+      "title": "MWS Octapi обеспечит контролируемый доступ ИИ-агентов к корпоративным данным и API",
+      "link": "https://www.cnews.ru/news/line/2026-12-08_mws_octapi_obespechit_kontroliruemyj",
+      "source": "CNews",
+      "pubDate": "2026-12-08T09:22:00.000Z"
+    },
+    {
+      "title": "ИИ-агент на веб-CTF: четыре типа задач и разбор его решений",
+      "link": "https://habr.com/ru/companies/cloud4y/articles/1117280/?utm_campaign=1117280&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T09:00:36.000Z"
+    },
+    {
+      "title": "«Ростелеком» и Группа Rubytech упростят внедрение ИИ для компаний с высокими требованиями к защите данных",
+      "link": "https://www.cnews.ru/news/line/2026-12-08_rostelekom_i_gruppa_rubytech",
+      "source": "CNews",
+      "pubDate": "2026-12-08T08:57:00.000Z"
+    },
+    {
+      "title": "Платформа управления снабжением key2SCM получила ИИ-справку: до 90% вопросов пользователи закрывают сами",
+      "link": "https://www.cnews.ru/news/line/2026-12-08_platforma_upravleniya_snabzheniem",
+      "source": "CNews",
+      "pubDate": "2026-12-08T08:53:00.000Z"
+    },
+    {
+      "title": "Почему компании продолжают платить за статический анализ в эпоху AI?",
+      "link": "https://habr.com/ru/companies/pvs-studio/articles/1117270/?utm_campaign=1117270&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T08:43:23.000Z"
+    },
+    {
+      "title": "«Гарда Data Masking» расширяет возможности маскирования данных и защиты запросов к LLM",
+      "link": "https://www.cnews.ru/news/line/2026-12-08_garda_data_masking_rasshiryaet",
+      "source": "CNews",
+      "pubDate": "2026-12-08T08:30:00.000Z"
+    },
+    {
+      "title": "Как я перестала ждать аналитиков, примерила роль Product Builder и закрыла 98% продуктовых исследований с помощью ИИ",
+      "link": "https://habr.com/ru/companies/runity/articles/1117252/?utm_campaign=1117252&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T08:21:50.000Z"
+    },
+    {
+      "title": "ASINT: анализируем код ИИ-агентов по OWASP ASI Top 10",
+      "link": "https://habr.com/ru/companies/pt/articles/1115032/?utm_campaign=1115032&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-08T08:20:42.000Z"
+    },
     {
       "title": "101 задача, 9 моделей, 1 126 ответов — всё открыто: как LLM ошибаются молча",
       "link": "https://habr.com/ru/articles/1117206/?utm_campaign=1117206&utm_source=habrahabr&utm_medium=rss",
@@ -1741,66 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-11-24_t-tehnologii_otkryla_ii-agentam",
       "source": "CNews",
       "pubDate": "2026-11-24T11:39:00.000Z"
-    },
-    {
-      "title": "ФСК создала платформу ИИ-агентов в облаке Cloud.ru и ускорила девелоперские проекты",
-      "link": "https://www.cnews.ru/news/line/2026-11-24_fsk_sozdala_platformu_ii-agentov",
-      "source": "CNews",
-      "pubDate": "2026-11-24T11:20:00.000Z"
-    },
-    {
-      "title": "Жучок за телевизором — это ещё не всё: бывший сотрудник OpenAI мог заполучить коммерческие секреты",
-      "link": "https://3dnews.ru/1151733/guchok-za-televizorom-eto-eshchyo-ne-vsyo-bivshiy-sotrudnik-openai-mog-zapoluchit-kommercheskie-sekreti",
-      "source": "3DNews",
-      "pubDate": "2026-11-24T11:18:00.000Z"
-    },
-    {
-      "title": "РТУ МИРЭА представил ИИ-разработку для оценки состояния плода",
-      "link": "https://www.cnews.ru/news/line/2026-11-24_rtu_mirea_predstavil_ii-razrabotku",
-      "source": "CNews",
-      "pubDate": "2026-11-24T10:23:00.000Z"
-    },
-    {
-      "title": "Cloud.ru открыл возможность управлять облачными ресурсами с помощью ИИ-агентов на своей платформе Evolution",
-      "link": "https://www.cnews.ru/news/line/2026-11-24_cloudru_otkryl_vozmozhnost",
-      "source": "CNews",
-      "pubDate": "2026-11-24T09:56:00.000Z"
-    },
-    {
-      "title": "Память AI‑агентов: как я её организовал в своём Harness",
-      "link": "https://habr.com/ru/articles/1111662/?utm_campaign=1111662&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-24T09:05:18.000Z"
-    },
-    {
-      "title": "AI-чат на Vue поверх чужого бэкенда: сессии, перегенерация и графики из SQL прямо в ответе модели",
-      "link": "https://habr.com/ru/articles/1111342/?utm_campaign=1111342&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-24T08:01:07.000Z"
-    },
-    {
-      "title": "«Яндекс» разработал «Пин» с «Алисой AI» — личного секретаря в виде носимого ИИ-устройства",
-      "link": "https://www.cnews.ru/news/line/2026-11-24_yandeks_razrabotal_pin",
-      "source": "CNews",
-      "pubDate": "2026-11-24T07:28:00.000Z"
-    },
-    {
-      "title": "ИИ-платформа нового поколения объединяет сотрудников и ИИ-агентов в одном бизнес-процессе",
-      "link": "https://www.cnews.ru/news/line/2026-11-24_ii-platforma_novogo_pokoleniya",
-      "source": "CNews",
-      "pubDate": "2026-11-24T06:52:00.000Z"
-    },
-    {
-      "title": "Новая версия Docsvision AI позволяет создавать корпоративных ИИ-агентов",
-      "link": "https://www.cnews.ru/news/line/2026-11-24_novaya_versiya_docsvision_ai_pozvolyaet",
-      "source": "CNews",
-      "pubDate": "2026-11-24T06:45:00.000Z"
-    },
-    {
-      "title": "ИИ-анализ проектов и отчет по портфелю в формате Excel: что нового в Directum Projects",
-      "link": "https://www.cnews.ru/news/line/2026-11-24_ii-analiz_proektov_i_otchet",
-      "source": "CNews",
-      "pubDate": "2026-11-24T05:43:00.000Z"
     }
   ]
 }
