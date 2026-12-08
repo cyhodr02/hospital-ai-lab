@@ -75,5 +75,12 @@
       "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
     ]
+  },
+  {
+    "question": "Should we wait for an HPRA safety notice before acting on a manufacturer’s field safety notice?",
+    "answer": "No. HPRA says not to wait for it to publish a safety notice, and to act promptly if you receive a field safety notice from a manufacturer. Its recommended steps include checking whether you hold affected devices, assessing patient risk, following the manufacturer’s instructions and documenting what was done. This is general information, not legal advice.",
+    "sources": [
+      "https://www.hpra.ie/regulation/medical-devices/health-institutions-and-healthcare-professionals/managing-field-safety-corrective-actions"
+    ]
   }
 ]

@@ -84,5 +84,13 @@
       "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020021",
       "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021"
     ]
+  },
+  {
+    "id": "ai-paiban-huanban-xiuxi",
+    "question": "AI 排出的班表，換班之間至少要有多少休息時間？",
+    "answer": "適用勞動基準法的輪班人員，依第34條，換班時至少應有連續十一小時的休息時間。條文另有例外：依公告得變更休息時間，但不得少於連續八小時，且須經工會同意，無工會者經勞資會議同意。院內哪些人員適用，請向人資確認；AI 建議的班表送出前，仍要逐一檢查間隔時數。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=34"
+    ]
   }
 ]

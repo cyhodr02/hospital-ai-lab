@@ -63,5 +63,12 @@
     "sources": [
       "https://isomer-user-content.by.gov.sg/7/1d84b66a-5625-49a2-8c0e-e06eea4ed9fd/FAQs%20on%20HCS%20(Advertisement)%20Regulations_1.1.pdf"
     ]
+  },
+  {
+    "question": "Is a video consultation system a medical device in Singapore?",
+    "answer": "HSA’s telehealth products guideline (April 2019, R2.1) lists video conference systems intended solely for remote consultations between clinics and patients as an example of a product that is not a medical device. The result depends on intended use, so a system that also monitors or analyses patient data for a medical purpose needs to be checked again. This is general information, not legal advice.",
+    "sources": [
+      "https://isomer-user-content.by.gov.sg/409/6cd97330-bf07-4251-bb4c-1bc1eaae0edb/regulatory-guidelines-for-telehealth-products-rev-2-1.pdf"
+    ]
   }
 ]

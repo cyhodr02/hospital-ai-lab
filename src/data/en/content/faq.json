@@ -87,5 +87,12 @@
       "https://www.ecfr.gov/current/title-45/section-164.508",
       "https://www.ecfr.gov/current/title-16/section-465.2"
     ]
+  },
+  {
+    "question": "Can software that estimates bone density from existing scans replace our screening program?",
+    "answer": "No. FDA’s order published December 2, 2026 creates 21 CFR 892.1171 for this software type, and its required labeling includes a statement that the device output should not be used to replace a screening program. The software is meant to help a health care professional decide whether to evaluate a patient. Before buying, decide who receives each flag and who arranges follow-up. This is general information, not legal or medical advice.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/FR-2026-12-02/html/2026-24391.htm"
+    ]
   }
 ]

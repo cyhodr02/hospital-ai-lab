@@ -84,5 +84,13 @@
       "https://jdih.kemkes.go.id/documents/peraturan-menteri-kesehatan-nomor-1787menkesperxii2010",
       "https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/undangundang+nomor+27+tahun+2022"
     ]
+  },
+  {
+    "id": "model-ai-offline-siap-pakai",
+    "question": "Kalau model AI medis bisa berjalan offline, apakah sudah boleh dipakai untuk pasien?",
+    "answer": "Offline saja tidak cukup. Untuk MedGemma 2, misalnya, Google menyatakan model itu tidak dimaksudkan dipakai tanpa validasi dan penyesuaian oleh pengembang, dan tidak untuk langsung menjadi dasar diagnosis atau keputusan penanganan. Keluarannya harus diverifikasi secara mandiri. Sebelum mencoba, sepakati tugas uji nonklinis, siapa yang memvalidasi, dan bagaimana perangkat serta datanya diamankan.",
+    "sources": [
+      "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
+    ]
   }
 ]

@@ -75,5 +75,12 @@
       "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
       "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
     ]
+  },
+  {
+    "question": "Faut-il recueillir un consentement spécifique du patient pour utiliser une IA dans les soins ?",
+    "answer": "La synthèse du guide HAS-CNIL publié le 27 novembre 2026 retient l’absence de consentement spécifique pour l’utilisation d’un système d’IA, avec la possibilité de recueillir un accord à visée éthique dans certaines situations. L’information des usagers reste due, et le guide demande en priorité de recueillir leur accord pour les enregistrements vocaux et vidéo et les photographies. Ceci est une information générale, et non un avis juridique.",
+    "sources": [
+      "https://www.cnil.fr/sites/default/files/2026-11/synthese_ia_en_contexte_de_soin.pdf"
+    ]
   }
 ]

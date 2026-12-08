@@ -78,5 +78,12 @@
     "sources": [
       "https://www.dha.gov.ae/uploads/042022/Standards%20for%20Medical%20Advertisement%20Content%20in%20Social%20Media2022433965.pdf"
     ]
+  },
+  {
+    "question": "What cybersecurity training does Abu Dhabi’s device guideline expect for ward nurses?",
+    "answer": "The DoH Medical Device Cybersecurity guideline, effective January 2027, asks for role-specific training. Clinical staff, including nurses, are to recognise cyber-related risks to patient safety, understand device alert protocols and report anomalies promptly. It also asks for clear escalation pathways with predefined roles. This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx"
+    ]
   }
 ]

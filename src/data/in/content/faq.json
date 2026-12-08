@@ -84,5 +84,12 @@
     "sources": [
       "https://nmc.org.in/whats-new/download/1874"
     ]
+  },
+  {
+    "question": "Can a teenage patient consent on their own to an AI tool using their data?",
+    "answer": "Under the DPDP Act, 2023, anyone under eighteen is a child (section 2(f)), and section 9(1) requires verifiable consent of the parent or lawful guardian before processing a child’s personal data. Rules may prescribe exceptions, and the Act takes effect on notified dates, so confirm the current position with your compliance team. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]

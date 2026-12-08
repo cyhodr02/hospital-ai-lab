@@ -83,5 +83,12 @@
     "sources": [
       "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
     ]
+  },
+  {
+    "question": "Maaari bang humingi ng electronic copy ng sariling datos ang pasyente?",
+    "answer": "Sa Section 18 ng Republic Act No. 10173, kapag electronic ang pagproseso ng personal information, may karapatan ang data subject na kumuha ng kopya sa electronic o structured na format na karaniwang ginagamit. May mga sitwasyong hindi ito sumasaklaw (Section 19). Itanong sa Data Protection Officer ang pamamaraan. Pangkalahatang impormasyon ito at hindi legal advice.",
+    "sources": [
+      "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
+    ]
   }
 ]
