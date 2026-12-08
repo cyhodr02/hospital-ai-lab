@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T15:45:08.371Z",
+  "updatedAt": "2026-12-08T16:50:21.759Z",
   "source": "Bloomberg Law News · Traders Union · Newsbytes.PH · AI Insider · BusinessWorld · Facebook · ET CIO SEA · pageone.ph · Philippine News Agency · eSecurity Planet · Inquirer.net · Manila Bulletin",
   "items": [
     {
@@ -291,15 +291,15 @@
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
-      "title": "Trump’s latest land grab is an AI hub in the Philippines",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMnlZU2tTcmhScnlDNU5tdkljazQ3eDlRTGRGSWM3N1p0YUFjaERmX0o1anJrNlhFWEJlc0xDaTd0QWpQVk1zUzZNS2xUU0dkN0Y5anhqZzdCbXNkN0xwdmRQT0NEVHhFWG83dzBuY1VuNkVZLTkybVB1UFBHMHF5WWprRDhIRWQ4d0ZuMWtIb3R5Ul9UZEE?oc=5",
-      "source": "The Verge",
-      "pubDate": "2026-11-18T08:00:00.000Z"
-    },
-    {
       "title": "AI use rises in PH amid Asean push, Pax Silica protests",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd1IxQ0RpTlhJVFo4anVnRy1rd2lZU2tpTVhaZWVKNEhoaUR1YVNZUDJ3WGJ2c1VUZGVTMGwyZ2NtWngtSlJyZTRQamdOcjNXWlJPZzFoZDJsWF9kRHdWUDhZT3hhSzlqMDVSdjZFV2ZoQWhpS05VbC1hUHhJRmo4dXBuR2Mwai1YbWpoZ19IUHgtX3NUN1p5edIBngFBVV95cUxPQndhRFpNWDBWZ3RQWTdfOHFHX29QNkFiUXRmeW9HZVZUMUhjVnFnTEtfTENCZXhkZ2s3Y3Bybmo1YzJ2TW50T1JROGczS3lpT25RdExaTjN5TE1IcDBDTjFENGV6a1M5aFd5ZVJ4bUpwVmxCcHlsVmxnQ2J5b2l1OVlUNWlKWk9MZnFmM19iVzA0NGVvRENhZFd6bjFVZw?oc=5",
       "source": "Inquirer Technology",
+      "pubDate": "2026-11-18T08:00:00.000Z"
+    },
+    {
+      "title": "Trump’s latest land grab is an AI hub in the Philippines",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMnlZU2tTcmhScnlDNU5tdkljazQ3eDlRTGRGSWM3N1p0YUFjaERmX0o1anJrNlhFWEJlc0xDaTd0QWpQVk1zUzZNS2xUU0dkN0Y5anhqZzdCbXNkN0xwdmRQT0NEVHhFWG83dzBuY1VuNkVZLTkybVB1UFBHMHF5WWprRDhIRWQ4d0ZuMWtIb3R5Ul9UZEE?oc=5",
+      "source": "The Verge",
       "pubDate": "2026-11-18T08:00:00.000Z"
     },
     {
@@ -423,6 +423,12 @@
       "pubDate": "2026-11-15T08:00:00.000Z"
     },
     {
+      "title": "Marcos signs EO forming National AI Council",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyRWpDdS1Xc083NUZfa0o5M0d5UXNMLVRtWlhqYkJjdmFibnMyMEZMdEhfRVBpTUplTF9zS2c2V1R5WGxqSVNFNzZsZnVzMlNzX3BzWGE1VkVuVVI3WUpRUERnTXM?oc=5",
+      "source": "Unbox PH",
+      "pubDate": "2026-11-15T08:00:00.000Z"
+    },
+    {
       "title": "Marcos EO sets up national council on AI development",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWjhmaWN4UkFuRUMwdU9uTjVxcmxfQW5uZVE2MGRKX3IwbTVnT2Y4UmVHV2xwel9qdHNJb0lGc0lURmZ1SWZ2YTJMRndFT0VlMm5GVk9lbThidEpuNWVLQkU3ZVI0OVo5eUR2S3R5TlA3VFhXWUJJbWk2aTNsUEtFWDRlZUxjOFE3Sl8zT2ljUU9uUW5D0gGaAUFVX3lxTE9MYmVETDUteUQ1aE44LXRmQjZXbUd5Q19WVHRPMDNvWDFvRlhhN3hOb1JwVC1DWFRuOXZ1Y1lic1NBSXRzNlFlX05lT2pfd0l0Q3RkZU1iNm0zQ2JDMUl6Y3NKYVdGODYwaklnblgtUjZXWnlna1JKajhTNml4YTZ5WHVTaUc0QzBGQ2lpM0l1WFFyOGw0QkZFX2c?oc=5",
       "source": "Inquirer.net",
@@ -432,12 +438,6 @@
       "title": "Coordination is not protection: The limits of the National AI Council",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWkRPc01iT2FYRFJkY0pKbThOVG4zZzZVclJaSVJzZmpmdHM2WXFHSEtVWEdRUUQ1cTk5a2xJUmJyRVlKSW40ZUdhV2tBcjlLZzl3cmVTRWxjdV9OR1h4azE4SmVyXzRycC1GMi1OeGRGTXU0MEdxdVZnOWlQaFJ6bnN5a2IzUHZxMU9TRUpvel9SX1lyLUE3UzBLMElLdw?oc=5",
       "source": "Manila Bulletin",
-      "pubDate": "2026-11-15T08:00:00.000Z"
-    },
-    {
-      "title": "Marcos signs EO forming National AI Council",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyRWpDdS1Xc083NUZfa0o5M0d5UXNMLVRtWlhqYkJjdmFibnMyMEZMdEhfRVBpTUplTF9zS2c2V1R5WGxqSVNFNzZsZnVzMlNzX3BzWGE1VkVuVVI3WUpRUERnTXM?oc=5",
-      "source": "Unbox PH",
       "pubDate": "2026-11-15T08:00:00.000Z"
     },
     {
@@ -1293,12 +1293,6 @@
       "pubDate": "2026-08-01T07:00:00.000Z"
     },
     {
-      "title": "US AI bill on horizon with Senate leader as cosponsor, Senator Klobuchar says",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRk9va3RpajNjNDhjVmVyc3pEQWdYRm5pdnpSLVZ6eGpYQ01LNDBxYVNoUTRRWkpHdXlJZzc5cUo0MFVWWGRRRWMwcmtaeVg2Wm9wTkhWSV9FQzBUWDBxSHZNbzI5TTJSSThxZ3QzZUtqVE9sMTRwdXF6d0hsb0NvbnpGVWpfdEVGcWVLbWJVWXhEdG1PTjJHZ1luMWxHN1hJR3Y0emVVQjlvRDJyMHk3eXhDUWcxZGUtUmQw0gFaQVVfeXFMTjB0SjhUb2J6VTZxdDc5NUJNMEhmQkw5aVFqYk9aVmZiN1Vla1ZyZUdtY2NxbFNZNjVzUl9xLTNZSlZyVWlOYlBwalZOOXBuYUh1ZE5FdDdmV1hn?oc=5",
-      "source": "MLex",
-      "pubDate": "2026-07-30T07:00:00.000Z"
-    },
-    {
       "title": "Data security tops AI adoption concerns among PH firms — report",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMTY5WjNJR1FheGxCR3dsTFp6eGdub3hxU2hLREhqNE85SmtCVXI5eDdSU1dQNnJHMkNaNVR6SGpSU19uU2tPZjhBVHZtUk9LUVpCZnJLTThLaGFCUng0Ql9KMHk1dDR2anUybndfcHkxb3ctZnZRdlp6WWdOYTc5LVpSTHVuVFI2cGxhVTFvekN2cF9pUU1Ib0lB?oc=5",
       "source": "Newsbytes.PH",
@@ -1308,6 +1302,12 @@
       "title": "9 in 10 Philippine firms bet on AI-led growth—Alibaba Cloud survey",
       "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOblY3WTFFNkM1ZkhJSUtCbl9MRUF2T3AyclBYc2l1c0pSTWM4LTdXOVB0MElyajljZFljMWVNMTFqQ3BvRENmWGJXSGtfSWJROWdTUHA2SjFleVJvU2lONlphTGRGOFEyeEZheXN4TDZHN2pSVFZERTZFVmZMaHFtUW9DaVpKeDM0eWNDRHNfLUFjT1RkNHdSNHVn?oc=5",
       "source": "Manila Bulletin",
+      "pubDate": "2026-07-30T07:00:00.000Z"
+    },
+    {
+      "title": "US AI bill on horizon with Senate leader as cosponsor, Senator Klobuchar says",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRk9va3RpajNjNDhjVmVyc3pEQWdYRm5pdnpSLVZ6eGpYQ01LNDBxYVNoUTRRWkpHdXlJZzc5cUo0MFVWWGRRRWMwcmtaeVg2Wm9wTkhWSV9FQzBUWDBxSHZNbzI5TTJSSThxZ3QzZUtqVE9sMTRwdXF6d0hsb0NvbnpGVWpfdEVGcWVLbWJVWXhEdG1PTjJHZ1luMWxHN1hJR3Y0emVVQjlvRDJyMHk3eXhDUWcxZGUtUmQw0gFaQVVfeXFMTjB0SjhUb2J6VTZxdDc5NUJNMEhmQkw5aVFqYk9aVmZiN1Vla1ZyZUdtY2NxbFNZNjVzUl9xLTNZSlZyVWlOYlBwalZOOXBuYUh1ZE5FdDdmV1hn?oc=5",
+      "source": "MLex",
       "pubDate": "2026-07-30T07:00:00.000Z"
     },
     {
