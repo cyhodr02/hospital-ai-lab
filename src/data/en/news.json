@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-07T22:42:27.724Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · Radiology Business · MIT Technology Review · NEJM AI · BBC News",
+  "updatedAt": "2026-12-08T00:30:09.027Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · MIT Technology Review · NEJM AI · BBC News",
   "items": [
+    {
+      "title": "Hospital-run AI rivals cloud models in flagging urgent portal messages",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/hospital-run-ai-rivals-cloud-models-in-flagging-urgent-portal-messages/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-07T22:49:22.000Z"
+    },
     {
       "title": "How AI will change pharmacy jobs: 7 notes from ASHP",
       "link": "https://www.beckershospitalreview.com/pharmacy/how-ai-will-change-pharmacy-jobs-7-notes-from-ashp/",
