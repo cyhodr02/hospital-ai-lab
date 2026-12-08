@@ -1,12 +1,18 @@
 {
-  "updatedAt": "2026-12-08T08:50:57.901Z",
-  "source": "Irish Independent · TheJournal.ie · Medical Independent · Irish Medical Times · The Irish Times · RTÉ · BreakingNews.ie · Business Post · Irish Examiner · Silicon Republic · Irish Tech News",
+  "updatedAt": "2026-12-08T10:40:58.683Z",
+  "source": "Irish Independent · TheJournal.ie · Medical Independent · Irish Medical Times · RTÉ · Irish Examiner · BreakingNews.ie · The Irish Times · Business Post · Silicon Republic · Irish Tech News",
   "items": [
     {
+      "title": "University of Limerick research explores AI technology to improve brain monitoring during anaesthesia",
+      "link": "https://irishtechnews.ie/university-of-limerick-research-explores-ai/",
+      "source": "Irish Tech News",
+      "pubDate": "2026-12-08T09:00:27.000Z"
+    },
+    {
       "title": "Irish-developed AI monitors patients during surgery",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNT3M3dWFOUF9lZ3NPUTdhcVgtWkgzYVlKMUE3S1VMYkQ2QUh2ZUFETk03REVQUlJxazVjZUhmRFQ2eVF0M1V0bk9QMGNuYVB2Y3JSSzE0ejl6M2hDUWZGZy1EUkZyeml3bko1RkxCWUtJSlB3Q3UxQnNJRDhvYlhvZnkza0VJQmpJN0laTGQ1U0Y?oc=5",
+      "link": "https://www.imt.ie/news/irish-developed-ai-monitors-patients-during-surgery-08-12-2026/",
       "source": "Irish Medical Times",
-      "pubDate": "2026-12-08T06:00:03.000Z"
+      "pubDate": "2026-12-08T05:50:20.000Z"
     },
     {
       "title": "Neuroscience, AI: What is the Millennium Prize Problem in Psychiatry?",
