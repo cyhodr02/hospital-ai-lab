@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-08T08:13:41.835Z",
+  "updatedAt": "2026-12-08T10:43:57.582Z",
   "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 科技橘報 · 醫療新聞網 · 新頭殼 · 經濟日報 · 遠見雜誌 · 中央廣播電臺",
   "items": [
+    {
+      "title": "有心事隨時找AI！諮商為何需要「節奏感」？心理師：聊愈久不等於愈有效",
+      "link": "https://www.gvm.com.tw/article/135189",
+      "source": "遠見雜誌",
+      "pubDate": "2026-12-08T11:01:00.000Z"
+    },
+    {
+      "title": "輝達風暴讓AI投資回歸理性 辜仲立：對產業發展是健康的",
+      "link": "https://money.udn.com/money/story/5612/9927863",
+      "source": "經濟日報",
+      "pubDate": "2026-12-08T10:13:45.000Z"
+    },
+    {
+      "title": "攜手 Anthropic 搶搭 AI 製藥商機，瑞士設備商 Tecan 股價今年近翻倍",
+      "link": "https://finance.technews.tw/2026/12/08/anthropic-pact-makes-lab-firm-tecan-a-top-stock-on-ai-drug-bets/",
+      "source": "科技新報",
+      "pubDate": "2026-12-08T09:40:23.000Z"
+    },
+    {
+      "title": "2027投資展望 中信銀建議聚焦AI、健康照護產業",
+      "link": "https://www.cna.com.tw/news/afe/202612080199.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-08T08:23:13.000Z"
+    },
     {
       "title": "兼具防禦與成長屬性 醫療保健股成資金新寵",
       "link": "https://finance.technews.tw/2026/12/08/healthcare-stocks-emerge-as-new-investor-favorites/",
@@ -43,6 +67,12 @@
       "link": "https://www.rti.org.tw/news?uid=3&pid=1056054",
       "source": "中央廣播電臺",
       "pubDate": "2026-12-07T10:28:53.000Z"
+    },
+    {
+      "title": "國內逾7成藥品完成國際標準編碼提升用藥安全 「RxNorm Taiwan 2026國際研討會」交流實務經驗助應用",
+      "link": "https://www.mohw.gov.tw/cp-16-88723-1.html",
+      "source": "衛生福利部",
+      "pubDate": "2026-12-07T08:00:00.000Z"
     },
     {
       "title": "基米攜萊斯特與杰凱生物引進 Deepcell AI 分選平台 攻精準醫療新商機",
