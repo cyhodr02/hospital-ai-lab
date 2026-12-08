@@ -1,12 +1,30 @@
 {
-  "updatedAt": "2026-12-08T06:11:44.933Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제 · ZDNet Korea",
+  "updatedAt": "2026-12-08T07:32:20.984Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 매일경제 · 보건복지부",
   "items": [
+    {
+      "title": "보건의료 국가시험 부정행위자 응시 제한 최대 10회로 강화",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=253870",
+      "source": "병원신문",
+      "pubDate": "2026-12-08T16:07:49.000Z"
+    },
+    {
+      "title": "보건산업진흥원, 심평원과 보건의료 데이터·AI 분야 협력 확대",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243414",
+      "source": "라포르시안",
+      "pubDate": "2026-12-08T15:14:01.000Z"
+    },
     {
       "title": "데이터·AI 시대 맞춰 협력 재편…심평원·진흥원 '맞손'",
       "link": "https://www.medipana.com/news/articleView.html?idxno=423666",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-08T14:50:47.000Z"
+    },
+    {
+      "title": "김우슬·안정호 인하대병원 전공의, 바이브코딩 경연대회 최우수상 수상",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200485",
+      "source": "의협신문",
+      "pubDate": "2026-12-08T14:38:00.000Z"
     },
     {
       "title": "수술실의 고민을 AI로 구현…전공의가 개발한 척추수술 플랫폼",
@@ -139,6 +157,24 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423596",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-08T08:12:14.000Z"
+    },
+    {
+      "title": "국민 의료정보 안전하게 지킨다, 민관 모여 의료기관 정보보호 강화 방안 본격 논의",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492835&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-08T07:24:00.000Z"
+    },
+    {
+      "title": "진흥원·심평원, 데이터·AI 분야 업무협약 체결",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=253866",
+      "source": "병원신문",
+      "pubDate": "2026-12-08T06:54:00.000Z"
+    },
+    {
+      "title": "SK바이오팜, AI 헬스케어 확대…내년 뇌파 측정 웨어러블 공개",
+      "link": "https://www.mk.co.kr/news/it/12228874",
+      "source": "매일경제",
+      "pubDate": "2026-12-08T06:17:35.000Z"
     },
     {
       "title": "유리 걷어내고 AI 입히고…영상 의료기기 부품 시장 새 바람",
@@ -6367,44 +6403,6 @@
       "pubDate": "2026-11-18T15:06:57.000Z",
       "popular": true,
       "rank": 8
-    },
-    {
-      "title": "SK바이오팜, 세노바메이트 넘어 글로벌 성장동력 다변화",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549295",
-      "source": "약사공론",
-      "pubDate": "2026-11-18T14:56:27.000Z"
-    },
-    {
-      "title": "여수 AI 재난안전 진단 2만7000명 참여…지난해 기초진단 이어 영상교육 운영",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217516",
-      "source": "AI타임스",
-      "pubDate": "2026-11-18T14:56:23.000Z"
-    },
-    {
-      "title": "‘구글 워크스페이스·제미나이’ 전사 도입",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=252987",
-      "source": "병원신문",
-      "pubDate": "2026-11-18T14:53:22.000Z",
-      "popular": true,
-      "rank": 10
-    },
-    {
-      "title": "우리아이들의료재단, 스마트병원 넘어 '소아 특화 AI' 확대",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422136",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-18T14:26:43.000Z"
-    },
-    {
-      "title": "\"환자가 자신 상태 설명 어려운 응급상황서 필요한 의료정보 전달\"",
-      "link": "https://zdnet.co.kr/view/?no=20261118232223",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-18T14:22:23.000Z"
-    },
-    {
-      "title": "'범용 AI 시대 의료기술' 주제 원탁회의 오는 30일 개최",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549289",
-      "source": "약사공론",
-      "pubDate": "2026-11-18T14:19:00.000Z"
     }
   ]
 }
