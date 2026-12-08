@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-08T03:39:03.576Z",
+  "updatedAt": "2026-12-08T05:35:52.187Z",
   "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · MIT Technology Review · NEJM AI · BBC News",
   "items": [
+    {
+      "title": "Why Healthcare AI Must Shift from Copilot to Operator Across RCM and Prior Auth",
+      "link": "https://hitconsultant.net/2026/12/08/ai-proved-it-can-write-the-note-now-it-needs-to-do-the-work-hersh-solanki-athelas/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-08T05:00:00.000Z"
+    },
     {
       "title": "Hospital-run AI rivals cloud models in flagging urgent portal messages",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/hospital-run-ai-rivals-cloud-models-in-flagging-urgent-portal-messages/",
