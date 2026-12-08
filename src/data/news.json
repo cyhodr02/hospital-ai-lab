@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T12:15:55.983Z",
+  "updatedAt": "2026-12-08T13:36:51.145Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
     {
@@ -139,6 +139,12 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218202",
       "source": "AI타임스",
       "pubDate": "2026-12-08T11:37:04.000Z"
+    },
+    {
+      "title": "오픈AI, 총격 소송 기각 요청…\"챗GPT, 1,800번 넘게 거부\"",
+      "link": "https://zdnet.co.kr/view/?no=20261208203103",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-08T11:31:03.000Z"
     },
     {
       "title": "보건의료 국가시험 부정행위, 응시 제한 최대 10회 추진",
@@ -6393,12 +6399,6 @@
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171994",
       "source": "메디칼타임즈",
       "pubDate": "2026-11-19T00:32:09.000Z"
-    },
-    {
-      "title": "대구보훈병원, AI 스마트병원 구축 심포지엄 개최",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253017",
-      "source": "병원신문",
-      "pubDate": "2026-11-19T00:31:00.000Z"
     }
   ]
 }
