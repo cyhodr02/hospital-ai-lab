@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-09T20:35:23.150Z",
-  "source": "메디칼타임즈·병원신문",
+  "updatedAt": "2026-12-09T22:23:26.844Z",
+  "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 매일경제 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "국가폐암검진 AI 판독보조 확대되나...개정 권고안에 ‘강한 권고’",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018531",
+      "source": "의학신문",
+      "pubDate": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "title": "루닛, AI 유방암 예측 설루션 FDA 허가 재신청",
+      "link": "https://www.yna.co.kr/view/AKR20261209156200017",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-09T22:00:03.000Z"
+    },
     {
       "title": "흉부 CT 분석 시간 절반으로…딥노이드 AI 실증 성과",
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172474",
@@ -182,7 +194,9 @@
       "title": "의정부성모병원, ‘Gemini Enterprise AX 업무혁신’ 공식 출범",
       "link": "http://www.khanews.com/news/articleView.html?idxno=253902",
       "source": "병원신문",
-      "pubDate": "2026-12-09T09:06:36.000Z"
+      "pubDate": "2026-12-09T09:06:36.000Z",
+      "popular": true,
+      "rank": 1
     },
     {
       "title": "웨이센, 태국 KMITL과 전략적 협약…국립병원 23곳에 AI 내시경 보급",
@@ -200,7 +214,9 @@
       "title": "아이진, 한국비엠아이서 50억 조달…인비보 CAR-T 개발 추진",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81510",
       "source": "히트뉴스",
-      "pubDate": "2026-12-09T08:54:20.000Z"
+      "pubDate": "2026-12-09T08:54:20.000Z",
+      "popular": true,
+      "rank": 4
     },
     {
       "title": "서울대 연구진, 국제 단백질구조예측대회 2개 분야 1위",
@@ -6381,18 +6397,6 @@
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172035",
       "source": "메디칼타임즈",
       "pubDate": "2026-11-20T02:54:22.000Z"
-    },
-    {
-      "title": "탈로스 美 디지털헬스 어워즈 수상…한국 기업 유일",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172031",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-20T02:15:15.000Z"
-    },
-    {
-      "title": "정주연 생명연 센터장, OECD 바이오나노작업반 부의장에",
-      "link": "https://zdnet.co.kr/view/?no=20261120103417",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-20T01:34:17.000Z"
     }
   ]
 }
