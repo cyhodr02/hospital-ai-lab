@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-08T06:38:36.750Z",
-  "source": "The Straits Times · CNA · Business Times · NUS News · e27",
+  "updatedAt": "2026-12-09T02:02:14.753Z",
+  "source": "The Straits Times · CNA · Business Times · e27 · NUS News",
   "items": [
+    {
+      "title": "Will the AI companies Amazonise the software and services industries?",
+      "link": "https://e27.co/will-the-ai-companies-amazonise-the-software-and-services-industries-20261202/",
+      "source": "e27",
+      "pubDate": "2026-12-09T02:00:52.000Z"
+    },
     {
       "title": "ASEAN’s AI boom meets its first speed bump as Maybank sees growth easing in 2027",
       "link": "https://e27.co/aseans-ai-boom-meets-its-first-speed-bump-as-maybank-sees-growth-easing-in-2027-20261208/",
@@ -242,12 +248,6 @@
       "link": "https://healthcareasiamagazine.com/healthcare/news/south-korea-china-deal-boost-traditional-medicine-cooperation",
       "source": "Healthcare Asia",
       "pubDate": "2026-11-09T02:17:41.000Z"
-    },
-    {
-      "title": "Apollo Hospitals launches AI-powered Stroke Command Centre",
-      "link": "https://healthcareasiamagazine.com/healthcare/news/apollo-hospitals-launches-ai-powered-stroke-command-centre",
-      "source": "Healthcare Asia",
-      "pubDate": "2026-11-09T01:41:44.000Z"
     }
   ]
 }
