@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-08T10:42:14.999Z",
-  "source": "CBnews・厚生労働省・デジタル庁 · CBnews · デジタル庁 · 厚生労働省 · 現代ビジネス",
+  "updatedAt": "2026-12-09T08:50:13.002Z",
+  "source": "CBnews・厚生労働省・デジタル庁",
   "items": [
+    {
+      "title": "ガバメントAI 源内に関する「源内利用状況ダッシュボード」の解説動画を掲載しました",
+      "link": "https://www.digital.go.jp/policies/genai/9e605683-217d-464a-876a-342214d0a743",
+      "source": "デジタル庁",
+      "pubDate": "2026-12-09T06:00:00.000Z"
+    },
     {
       "title": "8年前のAI関連通知を見直しへ 厚労省-最新知見を反映",
       "link": "https://www.cbnews.jp/news/entry/20261208174310",
@@ -428,18 +434,6 @@
       "link": "https://www.itmedia.co.jp/news/article/2611/11/2000002913/",
       "source": "ITmedia",
       "pubDate": "2026-11-10T20:00:00.000Z"
-    },
-    {
-      "title": "情報漏えい対策でAI活用を促す-アプリの設計・開発、委託先管理の徹底も 厚労省",
-      "link": "https://www.cbnews.jp/news/entry/20261109171720",
-      "source": "CBnews",
-      "pubDate": "2026-11-09T08:29:00.000Z"
-    },
-    {
-      "title": "「自治体からの照会事務の自動化などの国・地方AI共通サービスに関する実証事業」に関する自治体版バイバインシステム導通確認手順書を掲載しました",
-      "link": "https://www.digital.go.jp/policies/genai/0ef07948-2f5d-4b45-8ebe-ea974c20a3ac",
-      "source": "デジタル庁",
-      "pubDate": "2026-11-09T06:00:00.000Z"
     }
   ]
 }
