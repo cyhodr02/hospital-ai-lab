@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-08T19:49:51.415Z",
-  "total": 95,
-  "ok": 90,
+  "checkedAt": "2026-12-09T19:52:59.774Z",
+  "total": 96,
+  "ok": 91,
   "unknown": 1,
   "unknownList": [
     {
@@ -18,14 +18,14 @@
       ]
     },
     {
-      "url": "https://www.mohw.gov.tw/cp-18-88417-1.html",
+      "url": "https://www.mohw.gov.tw/cp-18-88416-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
       ]
     },
     {
-      "url": "https://www.mohw.gov.tw/cp-18-88416-1.html",
+      "url": "https://www.mohw.gov.tw/cp-18-88417-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
