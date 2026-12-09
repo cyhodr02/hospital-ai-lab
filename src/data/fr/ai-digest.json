@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-09T08:00:56.345Z",
-  "source": "ZDNet France·Sud Ouest·Ouest-France·Silicon.fr·La Tribune·CNIL·Les Échos·Le Parisien·Numerama·franceinfo·Le Monde·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Libération·Europe 1·DSIH·La Croix·Le Figaro·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-09T11:51:59.189Z",
+  "source": "ZDNet France·Numerama·Sud Ouest·Ouest-France·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·Le Parisien·franceinfo·Le Monde·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Libération·Europe 1·La Croix·Le Figaro·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "ZDNET Morning 09/12/2026 : Anthropic proscrit l'usage de Claude contre le chiffrement, IA et immobilier : le grand malaise, Chiffres marché publicitaire vidéo,...",
+      "link": "https://www.zdnet.fr/actualites/zdnet-morning-09-12-2026-anthropic-proscrit-lusage-de-claude-contre-le-chiffrement-ia-et-immobilier-le-grand-malaise-chiffres-marche-publicitaire-video-509560.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-09T10:12:40.000Z"
+    },
+    {
+      "title": "« C est énorme pour la théorie des nombres » : les maths tanguent encore, Levent Alpöge et l IA Claude récidivent sur de nouveaux problèmes",
+      "link": "https://www.numerama.com/tech/2396135-cest-enorme-pour-la-theorie-des-nombres-les-maths-tanguent-encore-levent-alpoge-et-lia-claude-recidivent-sur-de-nouveaux-problemes.html",
+      "source": "Numerama",
+      "pubDate": "2026-12-09T09:53:53.000Z"
+    },
     {
       "title": "ZD Tech : Immobilier : comment les visuels modifiés par les IA piègent vos recherches",
       "link": "https://www.zdnet.fr/actualites/zd-tech-immobilier-comment-les-visuels-modifies-par-les-ia-piegent-vos-recherches-509262.htm#xtor=RSS-1",
@@ -19,6 +31,30 @@
       "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOX0ZyN1BxQlk2NllDSEZ4RDBvZ09Ed3FJR0UxSk43UFlOVG1leHNHZlo5cDRYbVN4ejU1czBISVRWbHJnbzVxQjF5U2lfcmxBUXRRQkp1QnVwdUN5LWI0SUFwRmRON243NWZ3Nm13MHhEeWdtb250MjJMdlhyeUNaVGQxU21iNXpXejRoSlpUUDYxLUtneXdsTG9GVVoxakZpMElfY0ZSQkM1RXJBS1lJVG5wdlBVbEp3a053NWxVal90YUtMVDREMXdZdy1jbmFKYV9ob0J5d3N5eHZaY0hNYWJETzRVR1dyWTdQUzJUUHFRUQ?oc=5",
       "source": "Ouest-France",
       "pubDate": "2026-12-09T06:23:02.000Z"
+    },
+    {
+      "title": "Agents IA compromis, près de 50 % des entreprises mettent jusqu’à 24 h à réagir",
+      "link": "https://www.zdnet.fr/actualites/agents-ia-compromis-pres-de-50-des-entreprises-mettent-jusqua-24-h-a-reagir-509588.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-09T01:12:51.000Z"
+    },
+    {
+      "title": "Dispositifs médicaux : le Conseil de l’UE revoit les règles applicables aux logiciels et à l’IA",
+      "link": "https://dsih.fr/articles/6502/dispositifs-medicaux-le-conseil-de-lue-revoit-les-regles-applicables-aux-logiciels-et-a-lia",
+      "source": "DSIH",
+      "pubDate": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "title": "PANAME : un outil open source pour auditer la confidentialité des modèles d’IA",
+      "link": "https://dsih.fr/articles/6500/paname-un-outil-open-source-pour-auditer-la-confidentialite-des-modeles-dia",
+      "source": "DSIH",
+      "pubDate": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "title": "Docaposte Santé intègre l’expert médical IA de PulseLife à son dossier patient informatisé Maincare IC",
+      "link": "https://dsih.fr/articles/6499/docaposte-sante-integre-lexpert-medical-ia-de-pulselife-a-son-dossier-patient-informatise-maincare-ic",
+      "source": "DSIH",
+      "pubDate": "2026-12-09T00:00:00.000Z"
     },
     {
       "title": "IA et RGPD : la CNIL et l’ANSSI publient une V1 de PANAME",
@@ -39,16 +75,16 @@
       "pubDate": "2026-12-08T12:12:34.000Z"
     },
     {
+      "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAyWEFWYlR2SzdVSUItSVBtR0ttOGJyX1M4MTk3LTBWMjBFTlQ0RzNZNVQ3dW90LVNRaHdseHV4MUt2NEk?oc=5",
+      "source": "CNIL",
+      "pubDate": "2026-12-08T11:05:17.000Z"
+    },
+    {
       "title": "Free : les données des clients peuvent désormais entraîner des IA, voici comment refuser",
       "link": "https://www.ouest-france.fr/high-tech/telephonie/free-les-donnees-des-clients-peuvent-desormais-entrainer-des-ia-voici-comment-refuser-1d663f8c-f2f2-11f1-8c5a-7c76c7fc2509?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "source": "Ouest-France",
       "pubDate": "2026-12-08T10:40:58.000Z"
-    },
-    {
-      "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
-      "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTFBpcy1tMVF6RXpRZ0s2ZXp6V0NwVnlhZTZ2eEE3RDVON2pVYzRvaUhjeUVZZkp3VUpiTlotRjl3?oc=5",
-      "source": "CNIL",
-      "pubDate": "2026-12-08T08:09:05.000Z"
     },
     {
       "title": "Ces chiffres qui montrent comment l'IA bouleverse déjà l'emploi des jeunes banquiers",
