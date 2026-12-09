@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T08:50:30.370Z",
+  "updatedAt": "2026-12-09T10:30:01.711Z",
   "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Le Parisien · Egora · Hospimedia · Sud Ouest · Les Échos · Ouest-France · franceinfo · Libération · 20 Minutes · France 24 · Europe 1 · Les Numériques",
   "items": [
     {
@@ -7,6 +7,18 @@
       "link": "https://www.franceinfo.fr/sante/reportage-je-n-ai-jamais-connu-cette-pression-et-cette-fatigue-les-assistants-de-regulation-medicale-face-a-la-saturation-du-15_8321049.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
       "pubDate": "2026-12-09T06:57:44.000Z"
+    },
+    {
+      "title": "PANAME : un outil open source pour auditer la confidentialité des modèles d’IA",
+      "link": "https://dsih.fr/articles/6500/paname-un-outil-open-source-pour-auditer-la-confidentialite-des-modeles-dia",
+      "source": "DSIH",
+      "pubDate": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "title": "Docaposte Santé intègre l’expert médical IA de PulseLife à son dossier patient informatisé Maincare IC",
+      "link": "https://dsih.fr/articles/6499/docaposte-sante-integre-lexpert-medical-ia-de-pulselife-a-son-dossier-patient-informatise-maincare-ic",
+      "source": "DSIH",
+      "pubDate": "2026-12-09T00:00:00.000Z"
     },
     {
       "title": "Nothing Ear (note) officiels : l'IA s'invite dans vos écouteurs sur abonnement, mais la France patiente",
@@ -19,6 +31,12 @@
       "link": "https://www.ouest-france.fr/high-tech/intelligence-artificielle/comment-open-ai-et-meta-veulent-vous-fournir-des-agents-ia-54301d60-be79-11f1-b7db-555e86a524f6?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "source": "Ouest-France",
       "pubDate": "2026-12-08T09:28:04.000Z"
+    },
+    {
+      "title": "Chez Itinova, l’optimisation du transport médical à l’épreuve du SI",
+      "link": "https://dsih.fr/articles/6501/chez-itinova-loptimisation-du-transport-medical-a-lepreuve-du-si",
+      "source": "DSIH",
+      "pubDate": "2026-12-08T00:00:00.000Z"
     },
     {
       "title": "Assistant IA de Doctolib : pour en profiter, il faudra consentir",
