@@ -1,7 +1,79 @@
 {
-  "updatedAt": "2026-12-08T23:09:43.155Z",
+  "updatedAt": "2026-12-09T07:58:18.864Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Тело для ИИ: как вынести статус агента с монитора на стол",
+      "link": "https://habr.com/ru/companies/ru_mts/articles/1115152/?utm_campaign=1115152&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-09T07:53:58.000Z"
+    },
+    {
+      "title": "Microsoft: ИИ-агенты начали общаться на своём непонятном языке и скрываться от людей",
+      "link": "https://3dnews.ru/1152377/microsoft-iiagenti-nachali-obshchatsya-na-svoyom-neponyatnom-yazike-i-skrivatsya-ot-lyudey",
+      "source": "3DNews",
+      "pubDate": "2026-12-09T07:47:00.000Z"
+    },
+    {
+      "title": "«Айтеко ВЦ» разработала российскую платформу для управления данными на базе ИИ",
+      "link": "https://www.cnews.ru/news/line/2026-12-09_ajteko_vts_razrabotala",
+      "source": "CNews",
+      "pubDate": "2026-12-09T07:35:00.000Z"
+    },
+    {
+      "title": "Apple может создать App Store для ИИ‑агентов",
+      "link": "https://habr.com/ru/articles/1117784/?utm_campaign=1117784&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-09T07:27:25.000Z"
+    },
+    {
+      "title": "Bell Integrator FabricaONE.AI реализовала проект по созданию eCommerce-платформы для производителя косметики и парфюмерии",
+      "link": "https://www.cnews.ru/news/line/2026-12-09_bell_integrator_fabricaoneai_realizovala",
+      "source": "CNews",
+      "pubDate": "2026-12-09T07:24:00.000Z"
+    },
+    {
+      "title": "Корпоративный ИИ и база знаний: как подготовиться к внедрению ассистента",
+      "link": "https://habr.com/ru/companies/teamly/articles/1117336/?utm_campaign=1117336&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-09T07:21:25.000Z"
+    },
+    {
+      "title": "В России разработали ИИ-тренажер для развития командных навыков управленцев",
+      "link": "https://www.cnews.ru/news/line/2026-12-09_v_rossii_razrabotali_ii-trenazher",
+      "source": "CNews",
+      "pubDate": "2026-12-09T07:13:00.000Z"
+    },
+    {
+      "title": "CoT, Self-Consistency и ToT: разбираем 3 основных подхода к reasoning в LLM-моделях",
+      "link": "https://habr.com/ru/articles/1117778/?utm_campaign=1117778&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-09T07:12:22.000Z"
+    },
+    {
+      "title": "Я хочу быть с тобой 24 на 7: как ИИ‑агенты захватывают наш разум",
+      "link": "https://habr.com/ru/articles/1117776/?utm_campaign=1117776&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-09T07:11:56.000Z"
+    },
+    {
+      "title": "Четыре режима работы с ИИ-агентами: от одиночки на 1,5 млн строк до фабрики Uber",
+      "link": "https://habr.com/ru/articles/1116958/?utm_campaign=1116958&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-09T07:00:22.000Z"
+    },
+    {
+      "title": "Петербургский бизнес стал в пять раз чаще использовать ИИ на встречах",
+      "link": "https://www.cnews.ru/news/line/2026-12-09_peterburgskij_biznes_stal",
+      "source": "CNews",
+      "pubDate": "2026-12-09T06:37:00.000Z"
+    },
+    {
+      "title": "12 ИИ-агентов 11 дней продвигают наш стартап: что работает, а что сломалось",
+      "link": "https://habr.com/ru/articles/1117736/?utm_campaign=1117736&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-09T06:13:11.000Z"
+    },
     {
       "title": "Microsoft выпустила локальные ИИ-модели, которые могут управлять Android-смартфоном",
       "link": "https://habr.com/ru/articles/1117706/?utm_campaign=1117706&utm_source=habrahabr&utm_medium=rss",
@@ -1729,78 +1801,6 @@
       "link": "https://habr.com/ru/articles/1112398/?utm_campaign=1112398&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-25T18:10:40.000Z"
-    },
-    {
-      "title": "Один сотрудник вместо четырех. Как ИИ помог готовить КП за 5 минут",
-      "link": "https://habr.com/ru/articles/1112394/?utm_campaign=1112394&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-25T18:03:27.000Z"
-    },
-    {
-      "title": "ИИ уничтожит слабый бизнес — кто попадёт под раздачу? И что будет дальше?",
-      "link": "https://habr.com/ru/articles/1112360/?utm_campaign=1112360&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-25T16:08:40.000Z"
-    },
-    {
-      "title": "[Перевод] Где исполняется ваш ИИ‑агент?",
-      "link": "https://habr.com/ru/companies/spring_aio/articles/1112322/?utm_campaign=1112322&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-25T14:35:19.000Z"
-    },
-    {
-      "title": "Разработка в эпоху ИИ: часть 1",
-      "link": "https://habr.com/ru/companies/naumen/articles/1112318/?utm_campaign=1112318&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-25T14:30:40.000Z"
-    },
-    {
-      "title": "Как стоит перестроить IT-образование в эпоху ИИ-агентов",
-      "link": "https://habr.com/ru/articles/1112288/?utm_campaign=1112288&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-25T13:16:35.000Z"
-    },
-    {
-      "title": "Разворачиваем Minecraft силами ИИ-агента: практический вебинар от MWS Cloud Platform",
-      "link": "https://habr.com/ru/companies/mws/articles/1112258/?utm_campaign=1112258&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-25T12:55:26.000Z"
-    },
-    {
-      "title": "ИИ-модуль LDM.AiDo ускоряет разработку бизнес-приложений и оптимизирует обработку документов",
-      "link": "https://www.cnews.ru/news/line/2026-11-25_ii-modul_ldmaido_uskoryaet_razrabotku",
-      "source": "CNews",
-      "pubDate": "2026-11-25T12:25:00.000Z"
-    },
-    {
-      "title": "Красивые схемы агентного ИИ и данные Gartner. Почему «рост производительности» не следует из автоматизации",
-      "link": "https://habr.com/ru/articles/1112212/?utm_campaign=1112212&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-25T11:21:26.000Z"
-    },
-    {
-      "title": "Автономный агент Dot от OpenAI собрал мне Midnight Commander, но не давал мне в нём покомандовать, добровольно…",
-      "link": "https://habr.com/ru/articles/1112148/?utm_campaign=1112148&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-25T09:57:17.000Z"
-    },
-    {
-      "title": "Ученые НИУ ВШЭ — Санкт-Петербург обнаружили систематические ошибки ИИ при проверке медицинской информации",
-      "link": "https://www.cnews.ru/news/line/2026-11-25_uchenye_niu_vshe_sankt-peterburg",
-      "source": "CNews",
-      "pubDate": "2026-11-25T09:40:00.000Z"
-    },
-    {
-      "title": "Агент убил сам себя, кавычка сломала дашборд, а мы потеряли первую версию: как мы делали мигратор BI-отчетов Morphism AI",
-      "link": "https://habr.com/ru/companies/glowbyte/articles/1112128/?utm_campaign=1112128&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-25T09:14:00.000Z"
-    },
-    {
-      "title": "VK AI Space научил ИИ-агентов создавать инструменты для нестандартных задач",
-      "link": "https://www.cnews.ru/news/line/2026-11-25_vk_ai_space_nauchil_ii-agentov",
-      "source": "CNews",
-      "pubDate": "2026-11-25T09:00:00.000Z"
     }
   ]
 }

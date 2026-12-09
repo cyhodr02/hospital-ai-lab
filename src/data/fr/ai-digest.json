@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-09T03:30:11.928Z",
-  "source": "Silicon.fr·La Tribune·ZDNet France·Ouest-France·CNIL·Les Échos·Le Parisien·Sud Ouest·Numerama·franceinfo·Le Monde·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Libération·Europe 1·DSIH·La Croix·Le Figaro·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-09T08:00:56.345Z",
+  "source": "ZDNet France·Sud Ouest·Ouest-France·Silicon.fr·La Tribune·CNIL·Les Échos·Le Parisien·Numerama·franceinfo·Le Monde·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Libération·Europe 1·DSIH·La Croix·Le Figaro·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "ZD Tech : Immobilier : comment les visuels modifiés par les IA piègent vos recherches",
+      "link": "https://www.zdnet.fr/actualites/zd-tech-immobilier-comment-les-visuels-modifies-par-les-ia-piegent-vos-recherches-509262.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-09T08:12:30.000Z"
+    },
+    {
+      "title": "Cybersécurité : Anthropic bride son IA face aux craintes pour le chiffrement sur internet",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdWdRbkd4RkFVbjA5bThXamJPQjhvaTVadzMxVTNPU20xUDFFZGlrXzNSVkQ4emFNTHBhbTBNZGpvT0VPV1ZtWlhPUUNmRHhWTmNUbUg3cDFndkpwSUlDSnFidHJXb3plcGo4aTR1WUd3N2MzY1VVRDNqaUJRRUVlNzNBQWItdFNSNFpJZkdndS1lX1U2SVdQdnN1YU1pR1pWTVd3Zld2Mlh1MVlfUndXUnRlZm5kXzNEcFMwb2FKMXdnWlRqZmh2OHZUY1FRdVdVWElodGpSV2d2TVVnc1JGaFRR?oc=5",
+      "source": "Sud Ouest",
+      "pubDate": "2026-12-09T07:23:35.000Z"
+    },
+    {
+      "title": "IA au travail : 5 règles pour l’utiliser sans exposer les données de vos clients",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOX0ZyN1BxQlk2NllDSEZ4RDBvZ09Ed3FJR0UxSk43UFlOVG1leHNHZlo5cDRYbVN4ejU1czBISVRWbHJnbzVxQjF5U2lfcmxBUXRRQkp1QnVwdUN5LWI0SUFwRmRON243NWZ3Nm13MHhEeWdtb250MjJMdlhyeUNaVGQxU21iNXpXejRoSlpUUDYxLUtneXdsTG9GVVoxakZpMElfY0ZSQkM1RXJBS1lJVG5wdlBVbEp3a053NWxVal90YUtMVDREMXdZdy1jbmFKYV9ob0J5d3N5eHZaY0hNYWJETzRVR1dyWTdQUzJUUHFRUQ?oc=5",
+      "source": "Ouest-France",
+      "pubDate": "2026-12-09T06:23:02.000Z"
+    },
     {
       "title": "IA et RGPD : la CNIL et l’ANSSI publient une V1 de PANAME",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNXzNoRVAtYmdVd3B2NTdQMzVEcFlPbWZBdVNJU3AyYjRyOUtGZHFRUXkzemo4dUU3VzVqWHpXcTRTRGJ3cjBKR1prZ1piR1pNNC1hQ0hZQ18zNXJGTExiZTJoLWFJRFhfUEl6OUFPanM0cUgydnp4bFM5OEtRMGJ2bWxBV3gzX05sRDNadm1nNkVSUDkxVmcxekRiekJlNU5QYl9udNIBqgFBVV95cUxPZ1NQXzdGOEZkd0gyb003NTdVRjNWcVVGcm1vTG0xQVNRYW90c0t1OXhTOVBkRkNJZUNQQ0QyTGpvcXdULTg3TEp6T3FuWkFQSWxQaTh6WkZ6REV1bTlTRGY1YU9jUTZMUVJGZFd3dFJSNjk3d2lhbFVoaHMxOTh5WUh5VmFoamZ1OHlNVi1vTWFURkpxSlpSLTRNTy14S2hiY2RpR0oxVG1VQQ?oc=5",
@@ -741,12 +759,6 @@
       "pubDate": "2026-11-17T08:11:26.000Z"
     },
     {
-      "title": "25 000 offres d'emploi supprimées sur France Travail à cause de l'IA : quels secteurs sont concernés",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSFVGVGpBa3k1LWEtTG1ZdExwbmkweWRaemh2UEozQ2ZiazJKMEQ4bUM1YjNmcGFYZWJKcVJoMzU3RUx0LUQwcUZZWHFoa1BuTk5mZXhUQUxyQ3VRQzJ6THhRa08wLVV4NnVsOS12VEROM3R3VlkybXpvbm5JVEpuaHlycXgzNlNid3N6ZkRNMFFfN0NQTUFSZnFDVzNWbEp6dnBrTXdwYm1Pd3d1UjBrUEZVbVZKZjQ3SUlUaUhQdnQtdnZ2WHU1RG9kMndyWmxqOS16RTE4RGM3ckJGWEkyYXMyWVhRZ1ZPbVpsbzFFWlBDSnROODJRc3VZTlRUTWpDZVE?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "IA : déjà des dizaines de milliers d’offres d’emploi en moins selon une étude, quels sont les métiers les plus exposés ?",
       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPRndSWjZSNVNlWlpQZE5CNjhpQkd3NzVmUlladmV1VmtBc1I2V2ROS1pLT1NQemExdG9xS3o0eUVPZTA3Y01abmNvelRzRlItUzhXVHRvYVoxT1laOWVhN1VMNnZVRzlmSFVNcjE4MlExOTVVekxKTlJ3ZHN0clI5WjNsR2Jtbm5oZzJTUVdjeWZBcEEwaFpqaUVoSTlPYTJSNWNxN1ZlN3ZlN285TlZrdkNPc1E0ZkVzU1p6MjMzZzFXWE9qSGVNemloRUVGSjRyc0ZZc3NiV2Jvd1dWdlVTV1QxQnBvVlVSY2pWb0VsSWsyUmtOMFVJNXNSbWFIX1paZkhJSm9VZDMxNlI2TmtKWWVDcVFGQWt1cGxCU09IUUpPZmdFX08xQllR?oc=5",
       "source": "Sud Ouest",
@@ -756,12 +768,6 @@
       "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
       "source": "Ouest-France",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
-      "source": "franceinfo",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -786,6 +792,18 @@
       "title": "Orange Ventures accentue son effort pour soutenir les start-up de l'IA et de la cyber",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUThhbGd3ZmU4c3RWeXdZSHVqaXE2bHNRMnJOX0pHRDhCZ0tfWjdPeks1UmNzMXpGRklacE9saU5vU01xQXNxOUJpb3dYbE0tcXFFdHJEVG02Wnl4N0NQbmZVOTdTUkdfN19qZGFsTmZiYi1XTjl2Z2VUTDRPNFM2M1ZoMF80RkhaS2Zrdl9kd2NWT1hFa0FIalk3clNlNW50ZUVtQXhEVk5RbWk0R0lYeHFBUWNQQllpdDlidlRZbWhCMEVmUDNBb2JxMDlDaExaQXc?oc=5",
       "source": "Les Échos",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "25 000 offres d'emploi supprimées sur France Travail à cause de l'IA : quels secteurs sont concernés",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSFVGVGpBa3k1LWEtTG1ZdExwbmkweWRaemh2UEozQ2ZiazJKMEQ4bUM1YjNmcGFYZWJKcVJoMzU3RUx0LUQwcUZZWHFoa1BuTk5mZXhUQUxyQ3VRQzJ6THhRa08wLVV4NnVsOS12VEROM3R3VlkybXpvbm5JVEpuaHlycXgzNlNid3N6ZkRNMFFfN0NQTUFSZnFDVzNWbEp6dnBrTXdwYm1Pd3d1UjBrUEZVbVZKZjQ3SUlUaUhQdnQtdnZ2WHU1RG9kMndyWmxqOS16RTE4RGM3ckJGWEkyYXMyWVhRZ1ZPbVpsbzFFWlBDSnROODJRc3VZTlRUTWpDZVE?oc=5",
+      "source": "franceinfo",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
