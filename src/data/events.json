@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-09T01:55:33.672Z",
+  "updatedAt": "2026-12-09T06:11:01.835Z",
   "items": [
+    {
+      "title": "신기술 의약품 허가 불확실성 줄인다… 평가원, 분야별 기준 마련",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423759",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-09T11:59:29.000Z"
+    },
+    {
+      "title": "고려의대 창업팀, 공공데이터·AI 경진대회 왕중왕전 대상",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423743",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-09T11:15:10.000Z"
+    },
     {
       "title": "이화의료원, 2026년 Medi-Healthcare Cluster R&BD FAIR 개최",
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416280",
@@ -24,6 +36,18 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243432",
       "source": "라포르시안",
       "pubDate": "2026-12-09T08:55:00.000Z"
+    },
+    {
+      "title": "살던 곳에서 건강한 일상, 보건소가 만든 통합돌봄 우수사례 공유",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492849&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-09T04:35:00.000Z"
+    },
+    {
+      "title": "AI가 판단하고 인간이 책임진다…솔트룩스가 그리는 국방 AI",
+      "link": "https://zdnet.co.kr/view/?no=20261209112817",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-09T03:06:11.000Z"
     },
     {
       "title": "복지도 이제는 AI 시대, ‘복지분야 디지털 전환’ 성과 공유하고 확산 방안 논의",
@@ -1896,32 +1920,6 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549201",
       "source": "약사공론",
       "pubDate": "2026-11-17T15:52:00.000Z"
-    },
-    {
-      "title": "이왕준 차기 IHF 회장, WHO 사무총장과 면담 가져",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415524",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-17T15:15:16.000Z"
-    },
-    {
-      "title": "일동바이오, 프로바이오틱스 제조공정 공동연구 발표",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016642",
-      "source": "의학신문",
-      "pubDate": "2026-11-17T14:44:11.000Z"
-    },
-    {
-      "title": "식약처, AI 기반 바이오의약품 품질관리 혁신 논의",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549189",
-      "source": "약사공론",
-      "pubDate": "2026-11-17T14:36:25.000Z"
-    },
-    {
-      "title": "일동바이오사이언스·가톨릭대 연구팀, 제조 과정 변수와 생균 수 변화 연관성 규명",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=98958",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-17T12:27:22.000Z",
-      "popular": true,
-      "rank": 10
     }
   ],
   "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 약사공론 · 디지털투데이 · ZDNet Korea"
