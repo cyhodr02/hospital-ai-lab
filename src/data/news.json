@@ -1,12 +1,48 @@
 {
-  "updatedAt": "2026-12-09T03:27:24.289Z",
+  "updatedAt": "2026-12-09T05:46:32.759Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · AI타임스 · ZDNet Korea · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "의학·한의학 경계 논쟁…서울시의사회 \"면허제도 훼손\"",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423775",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-09T14:38:23.000Z"
+    },
+    {
+      "title": "순환경제 10년 장기계획 세웠다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018463",
+      "source": "의학신문",
+      "pubDate": "2026-12-09T14:20:00.000Z"
+    },
+    {
+      "title": "“유튜브ㆍAI가 흔든 진료실, 의료계가 ‘전문가 책임’으로 환경 만들어야”",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259810",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-09T13:40:02.000Z"
+    },
+    {
+      "title": "길리어드 AI 신약발굴 제휴",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018480",
+      "source": "의학신문",
+      "pubDate": "2026-12-09T12:13:31.000Z"
+    },
     {
       "title": "[단독] 취하·삭제한 보고서까지…식약처 AI 학습용 데이터 논란",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551023",
       "source": "약사공론",
       "pubDate": "2026-12-09T12:03:00.000Z"
+    },
+    {
+      "title": "올 제약·생명공 AI 지출 23배 급등",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018243",
+      "source": "의학신문",
+      "pubDate": "2026-12-09T12:00:00.000Z"
+    },
+    {
+      "title": "노보 심대사 질환 이해 위해 AI 협력",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018221",
+      "source": "의학신문",
+      "pubDate": "2026-12-09T12:00:00.000Z"
     },
     {
       "title": "신기술 의약품 허가 불확실성 줄인다… 평가원, 분야별 기준 마련",
@@ -156,7 +192,9 @@
       "title": "식약처 오픈 API 관리 구멍…리베이트 의사·병원 실명까지 노출",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045314",
       "source": "청년의사",
-      "pubDate": "2026-12-09T07:07:33.000Z"
+      "pubDate": "2026-12-09T07:07:33.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "AI 심전도 이어 AI 의무기록…동아에스티, 디지털헬스 보폭 넓힌다",
@@ -182,7 +220,7 @@
       "source": "약사공론",
       "pubDate": "2026-12-09T05:55:00.000Z",
       "popular": true,
-      "rank": 2
+      "rank": 1
     },
     {
       "title": "의대 시험장도 ‘첨단 커닝’에 공정성 우려",
@@ -195,6 +233,18 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551001",
       "source": "약사공론",
       "pubDate": "2026-12-09T05:51:00.000Z"
+    },
+    {
+      "title": "살던 곳에서 건강한 일상, 보건소가 만든 통합돌봄 우수사례 공유",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492849&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-09T04:35:00.000Z"
+    },
+    {
+      "title": "AI가 판단하고 인간이 책임진다…솔트룩스가 그리는 국방 AI",
+      "link": "https://zdnet.co.kr/view/?no=20261209112817",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-09T03:06:11.000Z"
     },
     {
       "title": "이순진 전 합참의장 \"장병이 피부로 느낄 수 있는 국방 AI 필요\"",
@@ -6347,56 +6397,6 @@
       "pubDate": "2026-11-19T16:00:00.000Z",
       "popular": true,
       "rank": 5
-    },
-    {
-      "title": "아크릴, 의료데이터 표준화·연계 기술력 입증…“병원 AI 도입 지원”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242656",
-      "source": "라포르시안",
-      "pubDate": "2026-11-19T14:59:34.000Z"
-    },
-    {
-      "title": "AI·마이크로로봇 망막치료 기술, 임상 검증·사업화 연계가 관건",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253051",
-      "source": "병원신문",
-      "pubDate": "2026-11-19T14:36:00.000Z"
-    },
-    {
-      "title": "포낙, AI 청취 기술 효과 확인…“신체 각성·표정 반응 감소”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242655",
-      "source": "라포르시안",
-      "pubDate": "2026-11-19T14:32:05.000Z"
-    },
-    {
-      "title": "코어라인소프트, RSNA 참가…‘원 CT, 멀티 디지즈’ 전략 공개",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242660",
-      "source": "라포르시안",
-      "pubDate": "2026-11-19T13:25:00.000Z"
-    },
-    {
-      "title": "보건산업진흥원, 지방소멸대응 유공 중기부 장관 표창 수상",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016846",
-      "source": "의학신문",
-      "pubDate": "2026-11-19T12:41:52.000Z"
-    },
-    {
-      "title": "AI 부정행위 파장…보건의료인 국시 제재 강화 법안 나왔다",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044698",
-      "source": "청년의사",
-      "pubDate": "2026-11-19T12:23:30.000Z"
-    },
-    {
-      "title": "[동정] 춘천성심 전진평 교수, '심뇌혈관질환 사례수기 공모전' 최우수상",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415613",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-19T12:03:06.000Z",
-      "popular": true,
-      "rank": 6
-    },
-    {
-      "title": "HLB그룹, 조직개편·임원 인사…40대 리더 전면 배치",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422228",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-19T11:59:27.000Z"
     }
   ]
 }
