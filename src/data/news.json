@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-09T00:12:02.196Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-09T01:31:34.822Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "[초점] 질병관리 R&D에 1900억원…정부는 어떤 기술에 투자하나",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423732",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-09T10:27:50.000Z"
+    },
+    {
+      "title": "고대의대생 창업팀, 범정부 공공데이터·AI 창업경진대회 왕중왕전 대상",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243439",
+      "source": "라포르시안",
+      "pubDate": "2026-12-09T10:26:04.000Z"
+    },
+    {
+      "title": "웨이센, 태국 국립병원 대상 웨이메드 엔도 보급 추진",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416264",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-09T09:36:27.000Z"
+    },
+    {
+      "title": "식약처·보건환경연구원, 식의약 검사 협력 논의",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423721",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-09T09:21:52.000Z"
+    },
+    {
+      "title": "의정부성모병원, 생성형 AI 기반 전사 업무혁신 본격화",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99451",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-09T09:21:42.000Z"
+    },
+    {
+      "title": "제약사는 환자에게 직접 팔고, AI는 처방 검토…美 약국의 미래는",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423717",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-09T09:17:43.000Z"
+    },
     {
       "title": "의정부성모병원, ‘Gemini Enterprise AX 업무혁신’ 공식 출범",
       "link": "http://www.khanews.com/news/articleView.html?idxno=253902",
@@ -13,6 +49,12 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018439",
       "source": "의학신문",
       "pubDate": "2026-12-09T08:58:16.000Z"
+    },
+    {
+      "title": "의정부성모병원, 구글 제미나이 기반 생성형 AI 전사 업무에 도입",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243432",
+      "source": "라포르시안",
+      "pubDate": "2026-12-09T08:55:00.000Z"
     },
     {
       "title": "아이진, 한국비엠아이서 50억 조달…인비보 CAR-T 개발 추진",
@@ -78,7 +120,9 @@
       "title": "[단독] 제약사 내부 제조정보 노출…식약처, AI 학습용 행정처분 자료 뺀다",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551028",
       "source": "약사공론",
-      "pubDate": "2026-12-09T05:55:00.000Z"
+      "pubDate": "2026-12-09T05:55:00.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "의대 시험장도 ‘첨단 커닝’에 공정성 우려",
@@ -91,6 +135,42 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551001",
       "source": "약사공론",
       "pubDate": "2026-12-09T05:51:00.000Z"
+    },
+    {
+      "title": "복지급여 자동화부터 스마트돌봄까지…'사회보장 AI 심포지엄'",
+      "link": "https://www.newsis.com/view/NISX20261209_0003901298",
+      "source": "뉴시스",
+      "pubDate": "2026-12-09T01:30:00.000Z"
+    },
+    {
+      "title": "강원 AI 헬스케어 특구, 전국 7곳 중 유일 '우수' 선정",
+      "link": "https://www.yna.co.kr/view/AKR20261209064700062",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-09T01:25:15.000Z"
+    },
+    {
+      "title": "유니온바이오메트릭스, 의왕 초교에 방문자 관리 솔루션 시범 공급",
+      "link": "https://www.mk.co.kr/news/stock/12229666",
+      "source": "매일경제",
+      "pubDate": "2026-12-09T01:24:02.000Z"
+    },
+    {
+      "title": "'혁신조달 탑티어' 수퍼빈 선정…AI 기반 자원 회수 로봇 개발",
+      "link": "https://www.yna.co.kr/view/AKR20261209051100063",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-09T01:02:16.000Z"
+    },
+    {
+      "title": "\"軍 AI데이터센터 완공 전까지 민간 인프라 활용\"…네이버, '하이브리드' 해법 제안",
+      "link": "https://www.newsis.com/view/NISX20261209_0003901414",
+      "source": "뉴시스",
+      "pubDate": "2026-12-09T01:00:00.000Z"
+    },
+    {
+      "title": "서울대 연구팀, 'AI신약개발' 국제대회 1위 달성",
+      "link": "https://www.newsis.com/view/NISX20261209_0003901314",
+      "source": "뉴시스",
+      "pubDate": "2026-12-09T00:32:51.000Z"
     },
     {
       "title": "아이진 \"체내 생성형 CAR-T 치료제 개발 본격화\"",
@@ -216,7 +296,7 @@
       "source": "의협신문",
       "pubDate": "2026-12-08T12:21:00.000Z",
       "popular": true,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "AI 써본 약사 10명 중 9명…약국서 가장 도움 된 업무는?",
@@ -6323,90 +6403,6 @@
       "pubDate": "2026-11-19T10:18:08.000Z",
       "popular": true,
       "rank": 10
-    },
-    {
-      "title": "약사·의료인 국시 부정행위 제재 강화 추진...최대 5회 응시 제한",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549352",
-      "source": "약사공론",
-      "pubDate": "2026-11-19T10:14:49.000Z",
-      "popular": true,
-      "rank": 6
-    },
-    {
-      "title": "케이사인, 가천대 총장상 수상… AI 시스템 암호화·보안 구축 기여 인정",
-      "link": "https://zdnet.co.kr/view/?no=20261119185922",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-19T09:59:22.000Z"
-    },
-    {
-      "title": "우리아이들의료재단, AX 본격 시행으로 미래형 스마트 병원 구축",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415600",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-19T09:27:31.000Z"
-    },
-    {
-      "title": "우리아이들의료재단, 소아의료 AI 전환 가속",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016803",
-      "source": "의학신문",
-      "pubDate": "2026-11-19T09:16:02.000Z"
-    },
-    {
-      "title": "의료 AI, 도입보다 성과에 보상…건강보험 수가체계 개편 추진",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242637",
-      "source": "라포르시안",
-      "pubDate": "2026-11-19T08:50:00.000Z",
-      "popular": true,
-      "rank": 1
-    },
-    {
-      "title": "부산 택시 50대에 AI 실시간 다국어 통역서비스 시범 도입",
-      "link": "https://www.yna.co.kr/view/AKR20261119150600051",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-19T08:09:54.000Z"
-    },
-    {
-      "title": "디지털헬스학회, 광주서 ‘AX, 의료 경계 재설정’ 학술대회",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016790",
-      "source": "의학신문",
-      "pubDate": "2026-11-19T08:05:38.000Z"
-    },
-    {
-      "title": "춘천기업혁신파크, AI데이터센터로 의료·바이오 생태계 모색",
-      "link": "https://www.yna.co.kr/view/AKR20261119147700062",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-19T08:04:29.000Z"
-    },
-    {
-      "title": "씨어스, 코스닥150 신규 편입…주요 3개 지수 입성",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172013",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-19T07:31:57.000Z"
-    },
-    {
-      "title": "심평원, AI로 진료비심사 혁신…심사 일관성 높이고 기간 단축",
-      "link": "https://www.yna.co.kr/view/AKR20261119123700530",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-19T07:00:01.000Z"
-    },
-    {
-      "title": "\"AI 공격 빨라지는데\"…병원 보안은 어떻게 바뀌나",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253028",
-      "source": "병원신문",
-      "pubDate": "2026-11-19T07:00:00.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "\"AI가 의사만큼 진단\"…전문의 교육은 어떻게?",
-      "link": "https://www.newsis.com/view/NISX20261119_0003875252",
-      "source": "뉴시스",
-      "pubDate": "2026-11-19T06:35:01.000Z"
-    },
-    {
-      "title": "국립중앙의료원, 공공의료 인력 전문교육 잇달아 개최",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016780",
-      "source": "의학신문",
-      "pubDate": "2026-11-19T06:29:40.000Z"
     }
   ]
 }
