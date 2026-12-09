@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-08T23:30:36.503Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-09T10:23:35.678Z",
+  "source": "Медвестник · Vademecum · Коммерсантъ · CNews · Rusbase · Ведомости · Фармвестник · Zdrav.ru · Независимая газета · Росздравнадзор",
   "items": [
+    {
+      "title": "Создан датасет для обучения ИИ в онкологии",
+      "link": "https://www.cnews.ru/news/line/2026-12-09_sozdan_dataset_dlya_obucheniya",
+      "source": "CNews",
+      "pubDate": "2026-12-09T10:11:00.000Z"
+    },
     {
       "title": "Медицина на опережение — как Москва управляет здоровьем",
       "link": "https://www.rbc.ru/radio/08/12/2026/6b17ec11c33a18a7ebcd44bd",
@@ -698,12 +704,6 @@
       "link": "https://www.vademec.ru/news/2026/11/10/pyat-llm-sdali-test-programmy-podgotovki-doktorov-farmatsevticheskikh-nauk-s-tochnostyu-89-91/",
       "source": "Vademecum",
       "pubDate": "2026-11-10T09:00:00.000Z"
-    },
-    {
-      "title": "Мировой рынок систем компьютерной хирургии может вырасти почти втрое к 2034 году",
-      "link": "https://medvestnik.ru/content/news/mirovoi-rynok-sistem-komputernoi-hirurgii-mojet-vyrasti-pochti-vtroe-k-2034-godu.html",
-      "source": "Медвестник",
-      "pubDate": "2026-11-09T09:00:00.000Z"
     }
   ]
 }
