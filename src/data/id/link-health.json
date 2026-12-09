@@ -1,13 +1,8 @@
 {
-  "checkedAt": "2026-12-08T19:51:54.812Z",
-  "total": 81,
-  "ok": 80,
-  "unknown": 1,
-  "unknownList": [
-    {
-      "url": "https://keslan.kemkes.go.id/read/3798/kemenkes-dorong-pengembangan-ekosistem-ai-kesehatan-yang-aman-adil-dan-bertanggung-jawab",
-      "status": 503
-    }
-  ],
+  "checkedAt": "2026-12-09T19:55:09.756Z",
+  "total": 82,
+  "ok": 82,
+  "unknown": 0,
+  "unknownList": [],
   "dead": []
 }
