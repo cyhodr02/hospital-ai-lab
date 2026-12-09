@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:30:01.711Z",
+  "updatedAt": "2026-12-09T12:17:19.775Z",
   "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Le Parisien · Egora · Hospimedia · Sud Ouest · Les Échos · Ouest-France · franceinfo · Libération · 20 Minutes · France 24 · Europe 1 · Les Numériques",
   "items": [
     {
@@ -17,6 +17,12 @@
     {
       "title": "Docaposte Santé intègre l’expert médical IA de PulseLife à son dossier patient informatisé Maincare IC",
       "link": "https://dsih.fr/articles/6499/docaposte-sante-integre-lexpert-medical-ia-de-pulselife-a-son-dossier-patient-informatise-maincare-ic",
+      "source": "DSIH",
+      "pubDate": "2026-12-09T00:00:00.000Z"
+    },
+    {
+      "title": "Dispositifs médicaux : le Conseil de l’UE revoit les règles applicables aux logiciels et à l’IA",
+      "link": "https://dsih.fr/articles/6502/dispositifs-medicaux-le-conseil-de-lue-revoit-les-regles-applicables-aux-logiciels-et-a-lia",
       "source": "DSIH",
       "pubDate": "2026-12-09T00:00:00.000Z"
     },
