@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-09T15:20:26.709Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · NEJM AI · The New York Times · Radiology Business · BBC News · Healthcare Business Today",
+  "updatedAt": "2026-12-09T17:11:42.002Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · The New York Times · NEJM AI · BBC News · Healthcare Business Today",
   "items": [
+    {
+      "title": "Doximity unveils prior authorization feature for AI scribing tool",
+      "link": "https://www.healthcaredive.com/news/doximity-unveils-prior-authorization-feature-for-ai-scribing-tool/876822/",
+      "source": "Healthcare Dive",
+      "pubDate": "2026-12-09T15:57:19.000Z"
+    },
+    {
+      "title": "Seattle Children’s chief digital and AI officer departs",
+      "link": "https://www.beckershospitalreview.com/hospital-executive-moves/seattle-childrens-chief-digital-and-ai-officer-departs/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-09T15:56:06.000Z"
+    },
     {
       "title": "STAT+: The case for slowing down health AI, and other takeaways the Machine Learning for Health symposium",
       "link": "https://www.statnews.com/2026/12/09/machine-learning-conferences-neurips-ml4h-ai-prognosis/?utm_campaign=rss",
@@ -1381,12 +1393,6 @@
       "link": "https://www.healthcaredive.com/news/hospitals-write-off-132b-ai-fails-to-move-needle-with-finances/874161/",
       "source": "Healthcare Dive",
       "pubDate": "2026-11-09T19:30:52.000Z"
-    },
-    {
-      "title": "AWS Launches $100M Health Impact Initiative to Scale Agentic and Cloud Tech in Underserved Global Care",
-      "link": "https://hitconsultant.net/2026/11/09/aws-commits-100-million-health-impact-initiative-cloud-ai-underserved-communities/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-09T17:00:00.000Z"
     }
   ]
 }
