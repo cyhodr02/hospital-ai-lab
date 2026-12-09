@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-09T15:53:12.688Z",
-  "source": "Le Parisien·ZDNet France·Numerama·Sud Ouest·Ouest-France·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·franceinfo·Le Monde·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Libération·Europe 1·La Croix·Le Figaro·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-09T23:20:29.113Z",
+  "source": "Le Monde·Le Parisien·ZDNet France·Numerama·Sud Ouest·Ouest-France·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·franceinfo·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Libération·Europe 1·La Croix·Le Figaro·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "« Tout ce qu’on pouvait craindre s’est matérialisé » : avis de tempête sur la cybersécurité, confrontée aux progrès de l’IA",
+      "link": "https://www.lemonde.fr/pixels/article/2026/12/09/tout-ce-qu-on-pouvait-craindre-s-est-materialise-avis-de-tempete-sur-la-cybersecurite-confrontee-aux-progres-de-l-ia_6819834_4408996.html",
+      "source": "Le Monde",
+      "pubDate": "2026-12-09T18:30:00.000Z"
+    },
     {
       "title": "CentraleSupélec, ESCP, Audencia : comment ces écoles réinventent leurs cursus bac +5 autour de l’IA et de la cybersécurité",
       "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNVk5tUDNxUXlpdkFuTEpHQnVPNjNDN1BCal9DbUs5YkVOeUx5NzdkT3BQQjAtbW1uYkFwNWVVWHJLR2xVNENWWWRqUmtteHpmTXB6bVVHSzQ3TEtEY3l0dFI1alpRR2xUS1UwbDRjVHlUVVhfQUJsNFJXck5tTmg5RGZaSjNBaFdKRl9ubXZ2cGN6UXNUUmVjWEFtYVhveTA4REQ1WGJ3dlZlMFlCeUt1TDlOdnFQWms2Q2xvdktnUlZaRXdvNFI4VG1tbHB3V2YzQ09QaDNoYVdnZEhQdHplUUxOSDRpSEsydE00TGZTM0RXcngyWGZrME5abmhCSXcta0Fjcmo2d2RHU0QwRDJiWkIxT3RKYlB3ZDNtWkw0Q0t1Zw?oc=5",
@@ -825,15 +831,15 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
-      "source": "La Croix",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
       "source": "Les Échos",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
+      "source": "La Croix",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {

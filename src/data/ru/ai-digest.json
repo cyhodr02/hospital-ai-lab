@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-09T15:50:40.390Z",
+  "updatedAt": "2026-12-09T23:17:58.091Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Рекомендации, как работать с ИИ агентом",
+      "link": "https://habr.com/ru/articles/1118160/?utm_campaign=1118160&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-09T21:31:56.000Z"
+    },
+    {
+      "title": "[СКРЫТО] в документах съедает рабочее время: как безопасно использовать ИИ для работы с документами",
+      "link": "https://habr.com/ru/companies/izimask/articles/1118104/?utm_campaign=1118104&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-09T17:19:36.000Z"
+    },
+    {
+      "title": "Как правильно делегировать задачи ИИ‑агентам. Мои три правила",
+      "link": "https://habr.com/ru/articles/1118088/?utm_campaign=1118088&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-09T16:24:29.000Z"
+    },
     {
       "title": "В 2026 году кибератаки с ИИ-агентами завершались кражей данных за несколько дней",
       "link": "https://www.cnews.ru/news/line/2026-12-09_v_2026_godu_kiberataki_s_ii-agentami",
@@ -63,7 +81,7 @@
       "pubDate": "2026-12-09T12:43:09.000Z"
     },
     {
-      "title": "Будущее разработки 1С: жизнь без IDE, команды ИИ-агентов и новые правила рынка",
+      "title": "Будущее разработки 1С: жизнь без IDE, команды ИИ‑агентов и новые правила рынка",
       "link": "https://habr.com/ru/companies/infostart/articles/1117980/?utm_campaign=1117980&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-09T12:34:24.000Z"
@@ -1783,24 +1801,6 @@
       "link": "https://habr.com/ru/articles/1112874/?utm_campaign=1112874&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-26T21:19:06.000Z"
-    },
-    {
-      "title": "Владимир Путин: Россия должна развивать подконтрольный и обученный на отечественных данных ИИ, который не смогут отключить из-за рубежа",
-      "link": "https://3dnews.ru/1151865/vladimir-putin-prizval-sozdat-podkontrolniy-rossii-ii-kotoriy-ne-smogut-otklyuchit-izza-rubega",
-      "source": "3DNews",
-      "pubDate": "2026-11-26T19:14:00.000Z"
-    },
-    {
-      "title": "Почему сотрудники обходят корпоративный ИИ, как изменить ситуацию и стоит ли",
-      "link": "https://habr.com/ru/companies/cloud_ru/articles/1112680/?utm_campaign=1112680&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-26T16:54:52.000Z"
-    },
-    {
-      "title": "Citibank разрешил клиентам использовать ИИ‑агентов на свой страх и риск",
-      "link": "https://habr.com/ru/articles/1112804/?utm_campaign=1112804&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-26T16:20:48.000Z"
     }
   ]
 }
