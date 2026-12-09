@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-09T15:51:58.361Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · AI타임스 · ZDNet Korea · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
+  "updatedAt": "2026-12-09T20:35:23.150Z",
+  "source": "메디칼타임즈·병원신문",
   "items": [
+    {
+      "title": "흉부 CT 분석 시간 절반으로…딥노이드 AI 실증 성과",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172474",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-09T20:20:00.000Z"
+    },
+    {
+      "title": "기존 EMR에 AI 얹는다…아크릴 병원 사업 확대 본격화",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172468",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-09T20:20:00.000Z"
+    },
+    {
+      "title": "IBM 출신 AI 전문가가 꿈꾸는 의료기관 네트워크",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172349",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-09T20:20:00.000Z"
+    },
     {
       "title": "AI 시대에도 '인간 중심'…심평원 노사 인권보호 선언",
       "link": "https://www.medipana.com/news/articleView.html?idxno=423820",
@@ -6375,24 +6393,6 @@
       "link": "https://zdnet.co.kr/view/?no=20261120103417",
       "source": "ZDNet Korea",
       "pubDate": "2026-11-20T01:34:17.000Z"
-    },
-    {
-      "title": "AI는 맞고 전문가는 틀렸을 때, 우리는 누구에게 책임을 물어야 할까",
-      "link": "https://zdnet.co.kr/view/?no=20261120102056",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-20T01:31:40.000Z"
-    },
-    {
-      "title": "머크, 아이소모픽과 AI 항암 신약 공동 연구",
-      "link": "https://www.yna.co.kr/view/AKR20261120049600009",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-20T01:04:16.000Z"
-    },
-    {
-      "title": "AI 시대 바이오 실험실, 무엇이 달라지나…머크·KAIST 공동 행사 개최",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422279",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-19T19:45:43.000Z"
     }
   ]
 }
