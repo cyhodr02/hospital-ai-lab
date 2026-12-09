@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-09T05:46:32.759Z",
+  "updatedAt": "2026-12-09T07:59:32.291Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · AI타임스 · ZDNet Korea · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "진료·연구·AI 혁신…연세의료원 '초격차경영혁신' 대상",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423793",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-09T16:49:33.000Z"
+    },
     {
       "title": "의학·한의학 경계 논쟁…서울시의사회 \"면허제도 훼손\"",
       "link": "https://www.medipana.com/news/articleView.html?idxno=423775",
@@ -189,18 +195,30 @@
       "pubDate": "2026-12-09T07:54:55.000Z"
     },
     {
+      "title": "원주 의료기기·대만 신주 인공지능 기술 결합…산업협력 확대",
+      "link": "https://www.yna.co.kr/view/AKR20261209147200062",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-09T07:25:19.000Z"
+    },
+    {
       "title": "식약처 오픈 API 관리 구멍…리베이트 의사·병원 실명까지 노출",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045314",
       "source": "청년의사",
       "pubDate": "2026-12-09T07:07:33.000Z",
       "popular": true,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "AI 심전도 이어 AI 의무기록…동아에스티, 디지털헬스 보폭 넓힌다",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045315",
       "source": "청년의사",
       "pubDate": "2026-12-09T06:25:20.000Z"
+    },
+    {
+      "title": "[기고] AI 실험을 넘어, 이제는 운영 가능한 AI 플랫폼이 필요하다",
+      "link": "https://zdnet.co.kr/view/?no=20261209151601",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-09T06:17:02.000Z"
     },
     {
       "title": "키순라는 시작일 뿐... 비만의 제왕 릴리 \"CNS에 승부 건다\"",
@@ -560,7 +578,9 @@
       "title": "의료정보학회, 의료AI·디지털헬스 스타트업 투자 연계 지원",
       "link": "https://www.khanews.com/news/articleView.html?idxno=253883",
       "source": "병원신문",
-      "pubDate": "2026-12-08T07:44:00.000Z"
+      "pubDate": "2026-12-08T07:44:00.000Z",
+      "popular": true,
+      "rank": 8
     },
     {
       "title": "국민 의료정보 안전하게 지킨다, 민관 모여 의료기관 정보보호 강화 방안 본격 논의",
@@ -6375,28 +6395,6 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=217585",
       "source": "AI타임스",
       "pubDate": "2026-11-19T16:50:50.000Z"
-    },
-    {
-      "title": "“병원 혼자서는 어렵다”…정부와의 의료정보보호 공조 필수",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253027",
-      "source": "병원신문",
-      "pubDate": "2026-11-19T16:05:00.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "심평원, AI 활용 '고가약 사전 심사 기간 단축' 추진",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016859",
-      "source": "의학신문",
-      "pubDate": "2026-11-19T16:00:00.000Z"
-    },
-    {
-      "title": "의학한림원, 24일 ‘2026 보건의료R&D혁신 오픈포럼’ 개최",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242663",
-      "source": "라포르시안",
-      "pubDate": "2026-11-19T16:00:00.000Z",
-      "popular": true,
-      "rank": 5
     }
   ]
 }
