@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T10:02:44.007Z",
+  "updatedAt": "2026-12-09T13:52:03.158Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · AI타임스 · ZDNet Korea · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
     {
@@ -12,7 +12,9 @@
       "title": "[12월 9일 병원·의료소식] 순천향대서울병원, 보라매병원, 세브란스병원, 가천대 길병원, 이화의료원, 아주대병원, 연세의료원",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99465",
       "source": "e-의료정보",
-      "pubDate": "2026-12-09T17:31:35.000Z"
+      "pubDate": "2026-12-09T17:31:35.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "진료·연구·AI 혁신…연세의료원 '초격차경영혁신' 대상",
@@ -37,6 +39,12 @@
       "link": "http://www.newsmp.com/news/articleView.html?idxno=259810",
       "source": "의약뉴스",
       "pubDate": "2026-12-09T13:40:02.000Z"
+    },
+    {
+      "title": "중국 AI지휘자 “한국 HBM은 대체불가 경쟁력…AI株 건전한 조정중”",
+      "link": "https://www.mk.co.kr/news/world/12230394",
+      "source": "매일경제",
+      "pubDate": "2026-12-09T13:22:02.000Z"
     },
     {
       "title": "길리어드 AI 신약발굴 제휴",
@@ -183,6 +191,18 @@
       "pubDate": "2026-12-09T08:46:48.000Z"
     },
     {
+      "title": "AI 도입·경영 컨설팅 8주 만에…터틀날리지, '에이파이 26' 출시",
+      "link": "https://zdnet.co.kr/view/?no=20261209174227",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-09T08:42:54.000Z"
+    },
+    {
+      "title": "HDRN, AI 검색 노출 무료 진단…공식 홈페이지 인용률까지 분석",
+      "link": "https://zdnet.co.kr/view/?no=20261209174002",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-09T08:40:13.000Z"
+    },
+    {
       "title": "“폭락한 엔비디아, 지금 사도 되나요?”…젠슨 황 스캔들이 바꾼 AI 투자 지도 [지정학에서 찾는 투자기회]",
       "link": "https://www.mk.co.kr/news/world/12230222",
       "source": "매일경제",
@@ -199,6 +219,18 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423705",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-09T08:15:34.000Z"
+    },
+    {
+      "title": "실리콘밸리 간 의대 졸업 98년생...'AI 병원' 창업 도전기",
+      "link": "https://zdnet.co.kr/view/?no=20261209164006",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-09T08:13:15.000Z"
+    },
+    {
+      "title": "허벌라이프 설문조사 결과: 아태 지역 창업 시장, AI 확산 속에서도 낙관적 전망",
+      "link": "https://zdnet.co.kr/view/?no=20261209171003",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-09T08:10:03.000Z"
     },
     {
       "title": "마이허브, 대한민국 ICT 대상 특별상 수상",
@@ -268,7 +300,9 @@
       "title": "\"AI가 대체할 수 없는 감성 지닌 약사가 되고 싶어요\"",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551001",
       "source": "약사공론",
-      "pubDate": "2026-12-09T05:51:00.000Z"
+      "pubDate": "2026-12-09T05:51:00.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "살던 곳에서 건강한 일상, 보건소가 만든 통합돌봄 우수사례 공유",
@@ -6359,42 +6393,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=422279",
       "source": "메디파나뉴스",
       "pubDate": "2026-11-19T19:45:43.000Z"
-    },
-    {
-      "title": "아리바이오홀딩스, 불성실공시법인 지정 예고",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=716869",
-      "source": "디지털투데이",
-      "pubDate": "2026-11-19T19:20:01.000Z"
-    },
-    {
-      "title": "루멘스바이오스, 주권매매거래정지",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=716851",
-      "source": "디지털투데이",
-      "pubDate": "2026-11-19T17:53:05.000Z"
-    },
-    {
-      "title": "딥노이드, AI 병리 판독 보조 효과 확인…“전문의 민감도 향상”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242673",
-      "source": "라포르시안",
-      "pubDate": "2026-11-19T17:20:00.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "딥노이드, 위·대장암 복막 전이 판별 AI 연구 ‘JKMS’ 게재",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016882",
-      "source": "의학신문",
-      "pubDate": "2026-11-19T17:07:28.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "보건산업진흥원, 의료 AI 현장 안착·확산 방안 모색",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016873",
-      "source": "의학신문",
-      "pubDate": "2026-11-19T17:06:59.000Z",
-      "popular": true,
-      "rank": 8
     }
   ]
 }
