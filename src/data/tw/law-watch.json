@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-08T19:27:17.431Z",
+  "checkedAt": "2026-12-09T19:29:51.960Z",
   "readOk": 11,
   "total": 11,
   "laws": [
@@ -9,7 +9,7 @@
       "baseline": "2025-11-11",
       "current": "2025-11-11",
       "changed": false,
-      "lastRead": "2026-12-08T19:26:57.785Z",
+      "lastRead": "2026-12-09T19:29:33.053Z",
       "error": null
     },
     {
@@ -18,7 +18,7 @@
       "baseline": "2022-07-18",
       "current": "2022-07-18",
       "changed": false,
-      "lastRead": "2026-12-08T19:26:59.257Z",
+      "lastRead": "2026-12-09T19:29:34.570Z",
       "error": null
     },
     {
@@ -27,7 +27,7 @@
       "baseline": "2020-01-15",
       "current": "2020-01-15",
       "changed": false,
-      "lastRead": "2026-12-08T19:27:01.633Z",
+      "lastRead": "2026-12-09T19:29:36.881Z",
       "error": null
     },
     {
@@ -36,7 +36,7 @@
       "baseline": "2023-08-22",
       "current": "2023-08-22",
       "changed": false,
-      "lastRead": "2026-12-08T19:27:02.971Z",
+      "lastRead": "2026-12-09T19:29:38.298Z",
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "baseline": "2026-09-23",
       "current": "2026-09-23",
       "changed": false,
-      "lastRead": "2026-12-08T19:27:06.068Z",
+      "lastRead": "2026-12-09T19:29:40.940Z",
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "baseline": "2024-01-22",
       "current": "2024-01-22",
       "changed": false,
-      "lastRead": "2026-12-08T19:27:07.771Z",
+      "lastRead": "2026-12-09T19:29:42.542Z",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "baseline": "2022-06-22",
       "current": "2022-06-22",
       "changed": false,
-      "lastRead": "2026-12-08T19:27:09.735Z",
+      "lastRead": "2026-12-09T19:29:44.368Z",
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "baseline": "2025-09-24",
       "current": "2025-09-24",
       "changed": false,
-      "lastRead": "2026-12-08T19:27:11.574Z",
+      "lastRead": "2026-12-09T19:29:46.164Z",
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "baseline": "2026-01-05",
       "current": "2026-01-05",
       "changed": false,
-      "lastRead": "2026-12-08T19:27:13.232Z",
+      "lastRead": "2026-12-09T19:29:47.736Z",
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "baseline": "2026-01-07",
       "current": "2026-01-07",
       "changed": false,
-      "lastRead": "2026-12-08T19:27:14.910Z",
+      "lastRead": "2026-12-09T19:29:49.356Z",
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "baseline": "2026-01-14",
       "current": "2026-01-14",
       "changed": false,
-      "lastRead": "2026-12-08T19:27:16.632Z",
+      "lastRead": "2026-12-09T19:29:51.159Z",
       "error": null
     }
   ]
