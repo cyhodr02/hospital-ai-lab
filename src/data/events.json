@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-08T09:45:25.444Z",
+  "updatedAt": "2026-12-09T01:55:33.672Z",
   "items": [
+    {
+      "title": "이화의료원, 2026년 Medi-Healthcare Cluster R&BD FAIR 개최",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416280",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-09T10:46:58.000Z"
+    },
+    {
+      "title": "제약사는 환자에게 직접 팔고, AI는 처방 검토…美 약국의 미래는",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423717",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-09T09:17:43.000Z"
+    },
+    {
+      "title": "의정부성모병원, ‘Gemini Enterprise AX 업무혁신’ 공식 출범",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=253902",
+      "source": "병원신문",
+      "pubDate": "2026-12-09T09:06:36.000Z"
+    },
+    {
+      "title": "의정부성모병원, 구글 제미나이 기반 생성형 AI 전사 업무에 도입",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243432",
+      "source": "라포르시안",
+      "pubDate": "2026-12-09T08:55:00.000Z"
+    },
+    {
+      "title": "복지도 이제는 AI 시대, ‘복지분야 디지털 전환’ 성과 공유하고 확산 방안 논의",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492846&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-09T01:35:00.000Z"
+    },
+    {
+      "title": "복지급여 자동화부터 스마트돌봄까지…'사회보장 AI 심포지엄'",
+      "link": "https://www.newsis.com/view/NISX20261209_0003901298",
+      "source": "뉴시스",
+      "pubDate": "2026-12-09T01:30:00.000Z"
+    },
+    {
+      "title": "\"軍 AI데이터센터 완공 전까지 민간 인프라 활용\"…네이버, '하이브리드' 해법 제안",
+      "link": "https://www.newsis.com/view/NISX20261209_0003901414",
+      "source": "뉴시스",
+      "pubDate": "2026-12-09T01:00:00.000Z"
+    },
     {
       "title": "김우슬·안정호 인하대병원 전공의, 바이브코딩 경연대회 최우수상 수상",
       "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200485",
@@ -23,13 +65,17 @@
       "title": "AI 써본 약사 10명 중 9명…약국서 가장 도움 된 업무는?",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550944",
       "source": "약사공론",
-      "pubDate": "2026-12-08T12:03:00.000Z"
+      "pubDate": "2026-12-08T12:03:00.000Z",
+      "popular": true,
+      "rank": 1
     },
     {
       "title": "의료정보학회, 의료 AI·디지털 헬스 스타트업 사업화 지원",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243402",
       "source": "라포르시안",
-      "pubDate": "2026-12-08T11:59:52.000Z"
+      "pubDate": "2026-12-08T11:59:52.000Z",
+      "popular": true,
+      "rank": 4
     },
     {
       "title": "과기정통부, 'K-문샷 AI 신약' 협의회 출범…혁신신약 개발 가속",
@@ -1876,50 +1922,6 @@
       "pubDate": "2026-11-17T12:27:22.000Z",
       "popular": true,
       "rank": 10
-    },
-    {
-      "title": "일동바이오사이언스, AI 활용 유산균 생산·품질 예측",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422016",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-17T12:24:19.000Z"
-    },
-    {
-      "title": "메디아나, 독일 'MEDICA 2026' 모니터링 솔루션…글로벌 공략",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422013",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-17T12:03:54.000Z"
-    },
-    {
-      "title": "[동정] 강남성심 김중일 교수팀, 정형외과컴퓨터수술학회서 2년 연속 수상",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415518",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-17T12:02:19.000Z",
-      "popular": true,
-      "rank": 10
-    },
-    {
-      "title": "암 치료도 AI 시대…유럽종양학회서 임상 성과 잇따라 공개",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422005",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-17T11:53:00.000Z"
-    },
-    {
-      "title": "여의도성모병원·숭실대, 의료 현장과 AI 잇는 공동연구 확대",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415512",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-17T11:19:01.000Z"
-    },
-    {
-      "title": "여의도성모병원·숭실대, 임상의학 공동 심포지엄 개최",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242532",
-      "source": "라포르시안",
-      "pubDate": "2026-11-17T11:17:14.000Z"
-    },
-    {
-      "title": "식약처, AI 활용한 백신 제조·품질관리 혁신 방안 논의",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044606",
-      "source": "청년의사",
-      "pubDate": "2026-11-17T11:08:34.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 약사공론 · 디지털투데이 · ZDNet Korea"
