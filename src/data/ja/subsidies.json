@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T15:52:49.563Z",
+  "updatedAt": "2026-12-09T01:21:07.220Z",
   "items": [
     {
       "id": "a0WfQ000003qLZhUAM",
@@ -24,6 +24,18 @@
       "area": "東京都",
       "startDate": "2026-11-23T15:00:00.000Z",
       "endDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "id": "a0WfQ000004IHhdUAG",
+      "title": "令和８年度在宅訪問実施薬局における防犯機器等導入支援事業",
+      "link": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004IHhdUAG",
+      "usePurpose": "雇用・職場環境を改善したい / 設備整備・IT導入をしたい",
+      "catchPhrase": "",
+      "maxLimit": 50000,
+      "rate": "1/2",
+      "area": "東京都",
+      "startDate": "2026-12-08T15:00:00.000Z",
+      "endDate": "2026-12-31T15:00:00.000Z"
     },
     {
       "id": "a0WfQ000003Bf7lUAC",
