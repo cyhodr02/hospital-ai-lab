@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-09T06:11:01.835Z",
+  "updatedAt": "2026-12-09T10:21:47.840Z",
   "items": [
+    {
+      "title": "AI 시대에도 '인간 중심'…심평원 노사 인권보호 선언",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423820",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-09T18:21:52.000Z"
+    },
+    {
+      "title": "과기정통부, '정보보호 산업인의 밤' 개최…AI 보안 주권 확립 강조",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721747",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-09T18:00:00.000Z"
+    },
+    {
+      "title": "미 AI 태스크포스, 금융·전력 기업 CEO 소집...보안 대책 논의",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218249",
+      "source": "AI타임스",
+      "pubDate": "2026-12-09T15:34:57.000Z"
+    },
     {
       "title": "신기술 의약품 허가 불확실성 줄인다… 평가원, 분야별 기준 마련",
       "link": "https://www.medipana.com/news/articleView.html?idxno=423759",
@@ -66,6 +84,14 @@
       "link": "https://www.newsis.com/view/NISX20261209_0003901414",
       "source": "뉴시스",
       "pubDate": "2026-12-09T01:00:00.000Z"
+    },
+    {
+      "title": "의료정보학회, 의료AI·디지털헬스 스타트업 투자 연계 지원",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=253883",
+      "source": "병원신문",
+      "pubDate": "2026-12-08T16:44:53.000Z",
+      "popular": true,
+      "rank": 8
     },
     {
       "title": "김우슬·안정호 인하대병원 전공의, 바이브코딩 경연대회 최우수상 수상",
@@ -1894,32 +1920,6 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=242555",
       "source": "라포르시안",
       "pubDate": "2026-11-17T16:40:00.000Z"
-    },
-    {
-      "title": "식의약규제과학원, 이름만 바꾼 게 아니다…'규제혁신' 시동",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549202",
-      "source": "약사공론",
-      "pubDate": "2026-11-17T16:05:41.000Z"
-    },
-    {
-      "title": "WHO·국제병원연맹, 글로벌 AI 헬스케어 협력 본격화",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=98965",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-17T15:59:05.000Z"
-    },
-    {
-      "title": "인하대병원 개방형실험실, 'AI 바이오 신약 글로벌 서밋' 참여",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415531",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-17T15:55:50.000Z",
-      "popular": true,
-      "rank": 5
-    },
-    {
-      "title": "경희의료원 올해 세번째 '2026 의료 AI 콜로키움' 개최",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549201",
-      "source": "약사공론",
-      "pubDate": "2026-11-17T15:52:00.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 약사공론 · 디지털투데이 · ZDNet Korea"
