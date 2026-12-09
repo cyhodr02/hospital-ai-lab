@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-09T20:47:26.433Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · The New York Times · Radiology Business · BBC News · Healthcare Business Today",
+  "updatedAt": "2026-12-09T22:44:20.440Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · The New York Times · Radiology Business · BBC News · Healthcare Business Today · TechCrunch",
   "items": [
+    {
+      "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
+      "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-09T22:19:32.000Z"
+    },
+    {
+      "title": "Labcorp Integrates With ChatGPT to Help Consumers Access Lab Results and Laboratory Testing Services",
+      "link": "https://hitconsultant.net/2026/12/09/labcorp-integrates-with-chatgpt-consumer-lab-results-testing-services/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-09T21:48:28.000Z"
+    },
+    {
+      "title": "Valkai Raises $250M to Accelerate Development in Life Sciences With Agent Systems",
+      "link": "https://hitconsultant.net/2026/12/09/valkai-raises-250m-accelerate-development-life-sciences-agent-systems/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-09T21:03:03.000Z"
+    },
     {
       "title": "What Trading Taught Me About Healthcare’s AI Problem: 3 Predictions for 2027",
       "link": "https://hitconsultant.net/2026/12/09/what-trading-taught-me-about-healthcares-ai-problem-3-predictions-for-2027/",
@@ -15,6 +33,18 @@
       "pubDate": "2026-12-09T19:41:20.000Z"
     },
     {
+      "title": "M&A: Medallion Acquires A5 Healthcare, Launches a National Delegated Network",
+      "link": "https://hitconsultant.net/2026/12/09/medallion-acquires-a5-healthcare-launches-national-delegated-network-fast-track/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-09T16:11:00.000Z"
+    },
+    {
+      "title": "Why Cellular IoT and 5G Standalone Are Essential for AI-Ready Remote Patient Monitoring in 2027",
+      "link": "https://hitconsultant.net/2026/12/09/supporting-next-chapter-modern-healthcare-cellular-iot-5g-dennis-nikles-vodafone/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-09T16:00:39.000Z"
+    },
+    {
       "title": "Doximity unveils prior authorization feature for AI scribing tool",
       "link": "https://www.healthcaredive.com/news/doximity-unveils-prior-authorization-feature-for-ai-scribing-tool/876822/",
       "source": "Healthcare Dive",
@@ -25,6 +55,12 @@
       "link": "https://www.beckershospitalreview.com/hospital-executive-moves/seattle-childrens-chief-digital-and-ai-officer-departs/",
       "source": "Becker's Hospital Review",
       "pubDate": "2026-12-09T15:56:06.000Z"
+    },
+    {
+      "title": "Relatient Names Ian McDaniel Chief Operating Officer and Mark Privitera Chief Product Officer",
+      "link": "https://hitconsultant.net/2026/12/09/relatient-names-ian-mcdaniel-coo-mark-privitera-cpo-patient-access-ai/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-09T15:45:00.000Z"
     },
     {
       "title": "STAT+: The case for slowing down health AI, and other takeaways the Machine Learning for Health symposium",
