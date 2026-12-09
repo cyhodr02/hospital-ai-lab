@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T01:21:07.220Z",
+  "updatedAt": "2026-12-09T09:56:03.467Z",
   "items": [
     {
       "id": "a0WfQ000003qLZhUAM",
@@ -24,6 +24,18 @@
       "area": "東京都",
       "startDate": "2026-11-23T15:00:00.000Z",
       "endDate": "2026-12-19T00:00:00.000Z"
+    },
+    {
+      "id": "a0WJ200000CDKBZMA5",
+      "title": "令和６年度 病院勤務者勤務環境改善事業・救急医療体制強化事業（実績報告）",
+      "link": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDKBZMA5",
+      "usePurpose": "人材育成を行いたい / 雇用・職場環境を改善したい / 設備整備・IT導入をしたい",
+      "catchPhrase": "",
+      "maxLimit": 0,
+      "rate": "【病院勤務者勤務環境改善事業】1/2（施設・設備整備事業は2/3） 【救急医療体制強化事業】1/4",
+      "area": "東京都",
+      "startDate": "2024-10-29T15:00:00.000Z",
+      "endDate": "2026-12-28T14:45:00.000Z"
     },
     {
       "id": "a0WfQ000004IHhdUAG",
