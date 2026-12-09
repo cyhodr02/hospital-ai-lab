@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-09T14:22:57.365Z",
-  "source": "Медвестник · Vademecum · Коммерсантъ · CNews · Rusbase · Ведомости · Фармвестник · Zdrav.ru · Независимая газета · Росздравнадзор",
+  "updatedAt": "2026-12-09T19:41:38.974Z",
+  "source": "Медвестник · Vademecum · Коммерсантъ · CNews · Rusbase · Ведомости · Фармвестник · Zdrav.ru · Независимая газета · Росздравнадзор · iXBT",
   "items": [
+    {
+      "title": "Для медицинского ИИ создали «чёрный ящик», который фиксирует каждое решение алгоритма",
+      "link": "https://www.ixbt.com/news/2026/12/09/dlia-medicinskogo-ii-sozdali-cernyi-iashhik-kotoryi-fiksiruet-kazdoe-resenie-algoritma.html",
+      "source": "iXBT",
+      "pubDate": "2026-12-09T19:27:00.000Z"
+    },
+    {
+      "title": "ИИ повысил точность диагностики редких заболеваний у врачей на 21,4 процентного пункта",
+      "link": "https://www.ixbt.com/news/2026/12/09/ii-povysil-tocnost-diagnostiki-redkix-zabolevanii-u-vracei-na-214-procentnogo-punkta.html",
+      "source": "iXBT",
+      "pubDate": "2026-12-09T19:03:00.000Z"
+    },
     {
       "title": "Создан датасет для обучения ИИ в онкологии",
       "link": "https://www.cnews.ru/news/line/2026-12-09_sozdan_dataset_dlya_obucheniya",
