@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-08T23:10:46.505Z",
+  "updatedAt": "2026-12-09T03:28:11.746Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Canva Luncurkan Cora, Asisten AI untuk Bikin Presentasi dan Poster",
+      "link": "https://inet.detik.com/cyberlife/d-8789646/canva-luncurkan-cora-asisten-ai-untuk-bikin-presentasi-dan-poster",
+      "source": "detikINET",
+      "pubDate": "2026-12-09T03:15:30.000Z"
+    },
+    {
+      "title": "Tencent Cloud Enterprise dan Omdia Luncurkan Laporan Riset tentang Telco Cloud dan Transformasi AI",
+      "link": "https://www.antaranews.com/berita/5908731/tencent-cloud-enterprise-dan-omdia-luncurkan-laporan-riset-tentang-telco-cloud-dan-transformasi-ai",
+      "source": "ANTARA",
+      "pubDate": "2026-12-09T03:06:36.000Z"
+    },
+    {
+      "title": "Ingin Bisnis Lebih Mudah Dikenal? Buat Website Sendiri dengan Bantuan AI",
+      "link": "https://inet.detik.com/cyberlife/d-8789671/ingin-bisnis-lebih-mudah-dikenal-buat-website-sendiri-dengan-bantuan-ai",
+      "source": "detikINET",
+      "pubDate": "2026-12-09T03:00:41.000Z"
+    },
+    {
+      "title": "Lonjakan Agentic AI Bisa Membebani Infrastruktur, CPU Jadi Kunci Efisiensi Produksi",
+      "link": "https://www.liputan6.com/tekno/read/8350780/lonjakan-agentic-ai-bisa-membebani-infrastruktur-cpu-jadi-kunci-efisiensi-produksi",
+      "source": "Liputan6",
+      "pubDate": "2026-12-09T01:12:36.000Z"
+    },
+    {
+      "title": "Dari Uji Coba hingga Operasional, Ini Tantangan Adopsi AI di Perusahaan RI",
+      "link": "https://katadata.co.id/digital/teknologi/6b182db6f3eaf/dari-uji-coba-hingga-operasional-ini-tantangan-adopsi-ai-di-perusahaan-ri",
+      "source": "Katadata",
+      "pubDate": "2026-12-09T01:00:00.000Z"
+    },
+    {
+      "title": "AiMOGA Perkenalkan Robot Ai di GITEX GLOBAL 2026",
+      "link": "https://www.liputan6.com/tekno/read/8350707/aimoga-perkenalkan-robot-ai-di-gitex-global-2026",
+      "source": "Liputan6",
+      "pubDate": "2026-12-09T00:17:35.000Z"
+    },
     {
       "title": "PM Inggris dan CEO OpenAI bahas aturan keamanan kecerdasan buatan",
       "link": "https://www.antaranews.com/berita/5908403/pm-inggris-dan-ceo-openai-bahas-aturan-keamanan-kecerdasan-buatan",
@@ -1765,42 +1801,6 @@
       "link": "https://inet.detik.com/consumer/d-8758842/mac-mini-m6-vs-m5-pro-pilih-mana-untuk-kreator-dan-ai",
       "source": "detikINET",
       "pubDate": "2026-11-18T14:15:16.000Z"
-    },
-    {
-      "title": "Lenovo Bicara Regulasi AI RI: Perlu Seimbangkan Inovasi dan Keamanan",
-      "link": "https://www.cnnindonesia.com/teknologi/20261118171303-192-1428641/lenovo-bicara-regulasi-ai-ri-perlu-seimbangkan-inovasi-dan-keamanan",
-      "source": "CNN Indonesia",
-      "pubDate": "2026-11-18T11:30:04.000Z"
-    },
-    {
-      "title": "FBI dan AWS Peringatkan Penyalahgunaan Agen AI untuk Kejahatan Siber",
-      "link": "https://www.liputan6.com/tekno/read/8336887/fbi-dan-aws-peringatkan-penyalahgunaan-agen-ai-untuk-kejahatan-siber",
-      "source": "Liputan6",
-      "pubDate": "2026-11-18T11:11:16.000Z"
-    },
-    {
-      "title": "Adu Inovasi AI hingga AX, Ini Daftar Pemenang MAJU:ON 2026–27 Hackathon",
-      "link": "https://www.liputan6.com/tekno/read/8337655/adu-inovasi-ai-hingga-ax-ini-daftar-pemenang-majuon-202627-hackathon",
-      "source": "Liputan6",
-      "pubDate": "2026-11-18T09:13:36.000Z"
-    },
-    {
-      "title": "Rektor UI di Forum APEC 2026: AI Jangan Jadi Sumber Ketimpangan Baru",
-      "link": "https://inet.detik.com/cyberlife/d-8758350/rektor-ui-di-forum-apec-2026-ai-jangan-jadi-sumber-ketimpangan-baru",
-      "source": "detikINET",
-      "pubDate": "2026-11-18T06:45:11.000Z"
-    },
-    {
-      "title": "FBI Sebut Hacker Gunakan AI Percepat Serangan Siber, 3 Jam Bisa Tembus",
-      "link": "https://www.cnnindonesia.com/teknologi/20261118130508-192-1428498/fbi-sebut-hacker-gunakan-ai-percepat-serangan-siber-3-jam-bisa-tembus",
-      "source": "CNN Indonesia",
-      "pubDate": "2026-11-18T06:09:57.000Z"
-    },
-    {
-      "title": "OpenAI Rilis GPT-6.2 Astra dan Sol, Diklaim Ungguli Claude Fable 5.2",
-      "link": "https://www.liputan6.com/tekno/read/8337433/openai-rilis-gpt-62-astra-dan-sol-diklaim-ungguli-claude-fable-52",
-      "source": "Liputan6",
-      "pubDate": "2026-11-18T05:21:59.000Z"
     }
   ]
 }
