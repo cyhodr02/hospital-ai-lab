@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-09T02:08:56.338Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 遠見雜誌 · 科技橘報 · 醫療新聞網",
+  "updatedAt": "2026-12-09T05:12:22.779Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 遠見雜誌 · 經濟日報 · 科技橘報 · 醫療新聞網",
   "items": [
+    {
+      "title": "華碩搶攻智慧醫療 Healthcare AI Agent 打通醫療數據斷點",
+      "link": "https://money.udn.com/money/story/5612/9929188",
+      "source": "經濟日報",
+      "pubDate": "2026-12-09T03:46:07.000Z"
+    },
+    {
+      "title": "2026投資黑馬出線 那斯達克生技指數創高 富蘭克林華美揭三大關鍵字",
+      "link": "https://money.udn.com/money/story/5613/9929017",
+      "source": "經濟日報",
+      "pubDate": "2026-12-09T02:54:00.000Z"
+    },
+    {
+      "title": "兩家庭控 ChatGPT 涉兒子之死，英國醫界憂 AI 健康建議風險",
+      "link": "https://technews.tw/2026/12/09/ai-warning-from-doctors-as-families-blame-chatgpt-for-sons-deaths/",
+      "source": "科技新報",
+      "pubDate": "2026-12-09T02:40:46.000Z"
+    },
     {
       "title": "116年度「數位領航：因應氣候變遷之智慧能源與氣候計畫」補(捐)助科技發展計畫徵求說明書及契約書",
       "link": "https://www.mohw.gov.tw/cp-18-88692-1.html",
@@ -1153,12 +1171,6 @@
       "link": "https://www.mohw.gov.tw/cp-18-88415-1.html",
       "source": "衛生福利部",
       "pubDate": "2026-11-10T00:53:00.000Z"
-    },
-    {
-      "title": "為恭醫院擴大AI智慧醫療應用 爭取急重症黃金救援時間",
-      "link": "https://www.cna.com.tw/news/ahel/202611090125.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-09T04:00:00.000Z"
     }
   ]
 }
