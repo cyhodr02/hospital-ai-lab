@@ -1,12 +1,54 @@
 {
-  "updatedAt": "2026-12-09T08:41:42.340Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · Radiology Business · MIT Technology Review · The New York Times · BBC News · NEJM AI · Healthcare Business Today",
+  "updatedAt": "2026-12-09T11:20:38.484Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · Radiology Business · NEJM AI · MIT Technology Review · The New York Times · BBC News · Healthcare Business Today",
   "items": [
+    {
+      "title": "Radiology experts call for AI credentialing and privileging",
+      "link": "https://radiologybusiness.com/topics/artificial-intelligence/radiology-experts-call-ai-credentialing-and-privileging",
+      "source": "Radiology Business",
+      "pubDate": "2026-12-09T11:02:10.000Z"
+    },
+    {
+      "title": "Mum blames son's accidental overdose death on ChatGPT",
+      "link": "https://www.bbc.co.uk/news/videos/cq7725mrj0d5o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "pubDate": "2026-12-09T10:00:42.000Z"
+    },
+    {
+      "title": "STAT+: The FDA’s new technology chief sees AI, other tools as ‘supporting our experts’",
+      "link": "https://www.statnews.com/2026/12/09/fda-technology-chief-jared-seehafer-interview/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-09T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: I tried to use AI to organize my way out of postpartum anxiety",
+      "link": "https://www.statnews.com/2026/12/09/postpartum-anxiety-ai-organization-mental-health/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-09T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Oura joins ARPA-H’s heart failure AI moonshot",
+      "link": "https://www.statnews.com/2026/12/09/oura-arpa-h-heart-failure-smart-ring-ai-moonshot/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-09T09:30:00.000Z"
+    },
     {
       "title": "Do no harm at scale: 5 ethical dilemmas from building AI health apps and how we solved them in practice",
       "link": "https://www.healthcarebusinesstoday.com/do-no-harm-at-scale-5-ethical-dilemmas-from-building-ai-health-apps-and-how-we-solved-them-in-practice/",
       "source": "Healthcare Business Today",
       "pubDate": "2026-12-08T23:35:15.000Z"
+    },
+    {
+      "title": "AI-based 3D measurements significantly increase detection of aneurysm growth",
+      "link": "https://radiologybusiness.com/topics/artificial-intelligence/ai-based-3d-measurements-significantly-increase-detection-aneurysm-growth",
+      "source": "Radiology Business",
+      "pubDate": "2026-12-08T23:34:11.000Z"
+    },
+    {
+      "title": "'Godfather of AI' walks back viral claims that AI will replace radiologists",
+      "link": "https://radiologybusiness.com/topics/artificial-intelligence/godfather-ai-walks-back-viral-claims-ai-will-replace-radiologists",
+      "source": "Radiology Business",
+      "pubDate": "2026-12-08T23:29:14.000Z"
     },
     {
       "title": "AI warning from doctors as families blame ChatGPT for sons' deaths",
@@ -1333,30 +1375,6 @@
       "link": "https://www.healthcaredive.com/news/aws-pledges-100m-in-cloud-ai-credits-to-close-health-equity-gaps/874103/",
       "source": "Healthcare Dive",
       "pubDate": "2026-11-09T14:59:09.000Z"
-    },
-    {
-      "title": "How rural healthcare organizations are turning AI investments into measurable performance improvements",
-      "link": "https://www.healthcaredive.com/spons/how-rural-healthcare-organizations-are-turning-ai-investments-into-measurab/873543/",
-      "source": "Healthcare Dive",
-      "pubDate": "2026-11-09T10:00:00.000Z"
-    },
-    {
-      "title": "More AI won’t fix healthcare’s revenue cycle. Orchestration will.",
-      "link": "https://www.healthcaredive.com/spons/more-ai-wont-fix-healthcares-revenue-cycle-orchestration-will/873614/",
-      "source": "Healthcare Dive",
-      "pubDate": "2026-11-09T10:00:00.000Z"
-    },
-    {
-      "title": "What does AI governance really mean in healthcare?",
-      "link": "https://www.healthcaredive.com/spons/what-does-ai-governance-really-mean-in-healthcare/873027/",
-      "source": "Healthcare Dive",
-      "pubDate": "2026-11-09T10:00:00.000Z"
-    },
-    {
-      "title": "AI chatbots aren’t therapists. But can they finally get men to open up?",
-      "link": "https://www.statnews.com/2026/11/09/ai-chatbots-can-overcome-mental-health-barriers-in-men/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-09T09:30:00.000Z"
     }
   ]
 }
