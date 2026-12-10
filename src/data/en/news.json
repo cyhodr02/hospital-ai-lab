@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:06:45.853Z",
+  "updatedAt": "2026-12-10T21:56:03.397Z",
   "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · TechCrunch · The New York Times · BBC News · Radiology Business · Healthcare Business Today",
   "items": [
     {
@@ -7,6 +7,24 @@
       "link": "https://medcitynews.com/2026/12/new-medscape-ai-feature-would-help-doctors-navigate-uncertain-evidence/",
       "source": "MedCity News",
       "pubDate": "2026-12-10T19:38:13.000Z"
+    },
+    {
+      "title": "Ascertain Raises $24M to Expand Agentic AI Across Specialty Practices and Health Systems",
+      "link": "https://hitconsultant.net/2026/12/10/ascertain-announces-24-million-strategic-financing-agentic-ai-specialty-care/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-10T17:00:00.000Z"
+    },
+    {
+      "title": "REMATIQ Raises $23M to Expand AI-Native Product Compliance Across Life Sciences",
+      "link": "https://hitconsultant.net/2026/12/10/rematiq-raises-23m-series-a-ai-product-compliance-life-sciences/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-10T16:45:00.000Z"
+    },
+    {
+      "title": "The Hard Part of Clinical AI Isn’t the Model, It’s the Workflow",
+      "link": "https://hitconsultant.net/2026/12/10/hard-part-of-clinical-ai-isnt-the-model-its-the-workflow-gil-cohen-nvox/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-10T16:35:00.000Z"
     },
     {
       "title": "Turning Your ITSM Platform into a Strategic Asset: A Framework for Reducing IT Incidents and Preparing for AI",
@@ -33,6 +51,12 @@
       "pubDate": "2026-12-10T14:33:40.000Z"
     },
     {
+      "title": "Happy Hearts Launches Nationwide for Original Medicare Under CMS’s ACCESS Model",
+      "link": "https://hitconsultant.net/2026/12/10/happy-hearts-launches-nationwide-everyday-heart-health-support-medicare-access/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-10T14:30:00.000Z"
+    },
+    {
       "title": "Can AI Help More Physicians Stay Independent?",
       "link": "https://www.healthcarebusinesstoday.com/ai-independent-physician-practices/",
       "source": "Healthcare Business Today",
@@ -49,6 +73,12 @@
       "link": "https://hitconsultant.net/2026/12/10/zocdoc-powers-real-time-appointment-booking-patients-chatgpt/",
       "source": "HIT Consultant",
       "pubDate": "2026-12-10T10:07:00.000Z"
+    },
+    {
+      "title": "How to Evaluate an LLM Before You Let It Touch a Healthcare Claim",
+      "link": "https://hitconsultant.net/2026/12/10/how-to-evaluate-an-llm-before-you-let-it-touch-a-healthcare-claim-vidit-jain/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-10T09:41:00.000Z"
     },
     {
       "title": "AI Analysis of Routine Heart Scans Could Help Spot Patients at Risk for Heart Failure, Study Finds",
