@@ -1,12 +1,42 @@
 {
-  "updatedAt": "2026-12-09T22:23:26.844Z",
-  "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 매일경제 · 연합뉴스 · 뉴시스 · 보건복지부",
+  "updatedAt": "2026-12-10T00:20:29.409Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 매일경제 · 보건복지부",
   "items": [
+    {
+      "title": "심평원 노사, AI 시대 인간 중심 업무혁신 위한 공동 인권선언",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243479",
+      "source": "라포르시안",
+      "pubDate": "2026-12-10T09:05:00.000Z"
+    },
+    {
+      "title": "에이아이트릭스 “바이탈케어 ‘19종 실측’ 요건, 고시·신청서 어디에도 없어”",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018549",
+      "source": "의학신문",
+      "pubDate": "2026-12-10T08:50:51.000Z"
+    },
     {
       "title": "국가폐암검진 AI 판독보조 확대되나...개정 권고안에 ‘강한 권고’",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018531",
       "source": "의학신문",
       "pubDate": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "title": "뷰웍스 저선량 엑스레이 AI 개선…회로 잡음까지 학습",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172479",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-10T00:17:18.000Z"
+    },
+    {
+      "title": "씨어스 방광용적 측정까지 품는다…요양병원 공략",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172476",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-10T00:10:38.000Z"
+    },
+    {
+      "title": "\"엔비디아보다 빨랐다\"…딥노이드, 퓨리오사AI 실증",
+      "link": "https://www.newsis.com/view/NISX20261210_0003902919",
+      "source": "뉴시스",
+      "pubDate": "2026-12-10T00:01:00.000Z"
     },
     {
       "title": "루닛, AI 유방암 예측 설루션 FDA 허가 재신청",
@@ -152,7 +182,9 @@
       "title": "고대의대생 창업팀, 범정부 공공데이터·AI 창업경진대회 왕중왕전 대상",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243439",
       "source": "라포르시안",
-      "pubDate": "2026-12-09T10:26:04.000Z"
+      "pubDate": "2026-12-09T10:26:04.000Z",
+      "popular": true,
+      "rank": 8
     },
     {
       "title": "한림대동탄성심병원 최훈지 교수, 대한내분비학회 ‘신진연구자상’ 수상",
@@ -208,7 +240,9 @@
       "title": "의정부성모병원, 구글 제미나이 기반 생성형 AI 전사 업무에 도입",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243432",
       "source": "라포르시안",
-      "pubDate": "2026-12-09T08:55:00.000Z"
+      "pubDate": "2026-12-09T08:55:00.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "아이진, 한국비엠아이서 50억 조달…인비보 CAR-T 개발 추진",
@@ -6365,38 +6399,6 @@
       "link": "http://www.newsmp.com/news/articleView.html?idxno=259417",
       "source": "의약뉴스",
       "pubDate": "2026-11-20T07:56:56.000Z"
-    },
-    {
-      "title": "가천대 기반구축사업단, 'AI 스마트홈 헬스케어' 글로벌 협력 모색",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016887",
-      "source": "의학신문",
-      "pubDate": "2026-11-20T07:45:48.000Z"
-    },
-    {
-      "title": "병원에 갇힌 의료 데이터…“보상체계 정리해야 연결된다”",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044719",
-      "source": "청년의사",
-      "pubDate": "2026-11-20T06:15:36.000Z"
-    },
-    {
-      "title": "전공의 수련에 ‘AI 검증·설명·책임’ 담아야",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016906",
-      "source": "의학신문",
-      "pubDate": "2026-11-20T05:55:00.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "카르나AI아시아, AI 건강관리 기술로 산업보건 분야 공략",
-      "link": "https://www.yna.co.kr/view/AKR20261120083800017",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-20T04:35:39.000Z"
-    },
-    {
-      "title": "메디통, 아인병원에 AI 플랫폼 공급…스마트병원 박차",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172035",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-20T02:54:22.000Z"
     }
   ]
 }
