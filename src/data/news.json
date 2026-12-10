@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:55:16.136Z",
+  "updatedAt": "2026-12-10T15:56:48.626Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · ZDNet Korea · 한국경제 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
     {
@@ -72,7 +72,9 @@
       "title": "에이아이트릭스 “실측 안 해도 허가 범위”…바이탈케어 해석 정면 반박",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045381",
       "source": "청년의사",
-      "pubDate": "2026-12-10T14:56:41.000Z"
+      "pubDate": "2026-12-10T14:56:41.000Z",
+      "popular": true,
+      "rank": 4
     },
     {
       "title": "식약처, ‘긴급 도입 의료기기’ 안정 공급 체계 구축",
@@ -102,7 +104,9 @@
       "title": "메디컬아이피, RSNA 2026서 의료영상 AI 해외 협력 모색",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045375",
       "source": "청년의사",
-      "pubDate": "2026-12-10T12:18:26.000Z"
+      "pubDate": "2026-12-10T12:18:26.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "\"약사국가시험 공정성·신뢰도 제고한다\" 법안 연이어 등장",
@@ -186,19 +190,25 @@
       "title": "에이아이트릭스, “바이탈케어 19종 실측 의무 해석은 근거 없어”",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99483",
       "source": "e-의료정보",
-      "pubDate": "2026-12-10T10:44:36.000Z"
+      "pubDate": "2026-12-10T10:44:36.000Z",
+      "popular": true,
+      "rank": 2
     },
     {
       "title": "셀트리온, 현장 주도 업무혁신 성과 공유",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99476",
       "source": "e-의료정보",
-      "pubDate": "2026-12-10T10:32:27.000Z"
+      "pubDate": "2026-12-10T10:32:27.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "뇌파·맥파 분석하는 AI…정신건강 조기 선별 가능성 열어",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99472",
       "source": "e-의료정보",
-      "pubDate": "2026-12-10T10:27:32.000Z"
+      "pubDate": "2026-12-10T10:27:32.000Z",
+      "popular": true,
+      "rank": 4
     },
     {
       "title": "프로티나·지아이이노베이션, 다중표적 항체 신약 공동개발 계약",
@@ -210,7 +220,9 @@
       "title": "AI 에이전트 협업으로 암 치료전략 정밀도 높인다",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99470",
       "source": "e-의료정보",
-      "pubDate": "2026-12-10T10:23:00.000Z"
+      "pubDate": "2026-12-10T10:23:00.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "식약처, 긴급도입 의료기기 공급체계 정비",
