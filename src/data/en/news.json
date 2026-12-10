@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-10T12:14:28.956Z",
+  "updatedAt": "2026-12-10T14:35:27.357Z",
   "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · NEJM AI · The New York Times · BBC News · Healthcare Business Today",
   "items": [
+    {
+      "title": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
+      "link": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-10T14:33:40.000Z"
+    },
+    {
+      "title": "Can AI Help More Physicians Stay Independent?",
+      "link": "https://www.healthcarebusinesstoday.com/ai-independent-physician-practices/",
+      "source": "Healthcare Business Today",
+      "pubDate": "2026-12-10T14:15:23.000Z"
+    },
+    {
+      "title": "How AI could reshape IVF treatments",
+      "link": "https://www.statnews.com/2026/12/10/health-news-how-ai-could-reshape-ivf-treatments/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-10T12:46:39.000Z"
+    },
     {
       "title": "Zocdoc Integrates Real-Time Appointment Booking into ChatGPT for Patients",
       "link": "https://hitconsultant.net/2026/12/10/zocdoc-powers-real-time-appointment-booking-patients-chatgpt/",
