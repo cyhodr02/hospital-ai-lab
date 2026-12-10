@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-09T10:21:47.840Z",
+  "updatedAt": "2026-12-10T02:24:57.508Z",
   "items": [
+    {
+      "title": "셀트리온, 현장 주도 업무혁신 성과 공유",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99476",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-10T10:32:27.000Z"
+    },
+    {
+      "title": "심평원 노사, AI 시대 인간 중심 업무혁신 위한 공동 인권선언",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243479",
+      "source": "라포르시안",
+      "pubDate": "2026-12-10T09:05:00.000Z"
+    },
+    {
+      "title": "'1200억 규모' 특파모 연계 사업 추진…KISA, 15일 사업 설명회 개최",
+      "link": "https://www.newsis.com/view/NISX20261210_0003903115",
+      "source": "뉴시스",
+      "pubDate": "2026-12-10T00:33:47.000Z"
+    },
+    {
+      "title": "\"25만개 병상 겨냥\"…씨어스, AI 플랫폼 확장한다",
+      "link": "https://www.newsis.com/view/NISX20261210_0003903092",
+      "source": "뉴시스",
+      "pubDate": "2026-12-10T00:31:24.000Z"
+    },
     {
       "title": "AI 시대에도 '인간 중심'…심평원 노사 인권보호 선언",
       "link": "https://www.medipana.com/news/articleView.html?idxno=423820",
@@ -47,13 +71,17 @@
       "title": "의정부성모병원, ‘Gemini Enterprise AX 업무혁신’ 공식 출범",
       "link": "http://www.khanews.com/news/articleView.html?idxno=253902",
       "source": "병원신문",
-      "pubDate": "2026-12-09T09:06:36.000Z"
+      "pubDate": "2026-12-09T09:06:36.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "의정부성모병원, 구글 제미나이 기반 생성형 AI 전사 업무에 도입",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243432",
       "source": "라포르시안",
-      "pubDate": "2026-12-09T08:55:00.000Z"
+      "pubDate": "2026-12-09T08:55:00.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "살던 곳에서 건강한 일상, 보건소가 만든 통합돌봄 우수사례 공유",
@@ -1894,32 +1922,6 @@
       "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492577&act=view",
       "source": "보건복지부",
       "pubDate": "2026-11-18T01:05:00.000Z"
-    },
-    {
-      "title": "\"갤럭시·애플 워치로 심부전 찾는다\"…의료AI 입증",
-      "link": "https://www.newsis.com/view/NISX20261118_0003872604",
-      "source": "뉴시스",
-      "pubDate": "2026-11-18T00:27:15.000Z"
-    },
-    {
-      "title": "경희의료원, 제3회 의료 AI 콜로키움 개최 外",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259353",
-      "source": "의약뉴스",
-      "pubDate": "2026-11-17T21:48:09.000Z"
-    },
-    {
-      "title": "“의료 AI, 기술 도입만으론 부족”…개도국 맞춤형 적용체계 필요",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044634",
-      "source": "청년의사",
-      "pubDate": "2026-11-17T18:08:54.000Z",
-      "popular": true,
-      "rank": 10
-    },
-    {
-      "title": "경희의료원, ‘2026 의료 AI 콜로키움’ 개최…개도국 ODA 사업 연계 모색",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242555",
-      "source": "라포르시안",
-      "pubDate": "2026-11-17T16:40:00.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 약사공론 · 디지털투데이 · ZDNet Korea"
