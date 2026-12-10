@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-10T15:56:01.620Z",
+  "updatedAt": "2026-12-10T23:34:16.847Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Menteri PANRB: AI bantu evaluasi, keputusan tetap di tangan manusia",
+      "link": "https://www.antaranews.com/berita/5913639/menteri-panrb-ai-bantu-evaluasi-keputusan-tetap-di-tangan-manusia",
+      "source": "ANTARA",
+      "pubDate": "2026-12-10T16:27:08.000Z"
+    },
+    {
+      "title": "Bos Anthropic Dario Amodei Jadi Person of the Year 2026 Majalah TIME",
+      "link": "https://www.cnnindonesia.com/teknologi/20261210223425-192-1437419/bos-anthropic-dario-amodei-jadi-person-of-the-year-2026-majalah-time",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-10T16:14:48.000Z"
+    },
     {
       "title": "Synnex Metrodata Buka Jalan Pengembang AI Lokal Tembus Pasar Korporasi",
       "link": "https://inet.detik.com/business/d-8792450/synnex-metrodata-buka-jalan-pengembang-ai-lokal-tembus-pasar-korporasi",
@@ -19,6 +31,12 @@
       "link": "https://www.liputan6.com/tekno/read/8352056/ai-jadi-tantangan-bagi-ilustrator-ini-kemampuan-yang-perlu-dikembangkan",
       "source": "Liputan6",
       "pubDate": "2026-12-10T11:06:45.000Z"
+    },
+    {
+      "title": "Penggunaan ChatGPT Voice di Indonesia Naik 4,5 Kali Lipat, Terbanyak Dipakai Buat Apa?",
+      "link": "https://www.liputan6.com/tekno/read/8351173/penggunaan-chatgpt-voice-di-indonesia-naik-45-kali-lipat-terbanyak-dipakai-buat-apa",
+      "source": "Liputan6",
+      "pubDate": "2026-12-10T08:26:55.000Z"
     },
     {
       "title": "Neuralese, Bahasa Rahasia AI yang Bikin Bos Microsoft Ketakutan",
@@ -1783,24 +1801,6 @@
       "link": "https://finance.detik.com/energi/d-8761378/prabowo-tekankan-penguasaan-ai-di-apec-bahlil-dorong-energi-andal-bersih",
       "source": "detikFinance",
       "pubDate": "2026-11-20T03:40:25.000Z"
-    },
-    {
-      "title": "Pengembang Claude Anthropic Resmi IPO, Nilainya Kalahkan SpaceX",
-      "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8761329/pengembang-claude-anthropic-resmi-ipo-nilainya-kalahkan-spacex",
-      "source": "detikFinance",
-      "pubDate": "2026-11-20T03:16:17.000Z"
-    },
-    {
-      "title": "Anthropic Melantai di Bursa, Ribuan Karyawan Mendadak Jadi Miliarder",
-      "link": "https://www.cnnindonesia.com/teknologi/20261120085502-185-1429276/anthropic-melantai-di-bursa-ribuan-karyawan-mendadak-jadi-miliarder",
-      "source": "CNN Indonesia",
-      "pubDate": "2026-11-20T02:35:01.000Z"
-    },
-    {
-      "title": "Presiden Prabowo Tekankan Penguasaan AI di APEC, Bahlil Dorong Energi Andal dan Bersih",
-      "link": "https://www.antaranews.com/berita/5866627/presiden-prabowo-tekankan-penguasaan-ai-di-apec-bahlil-dorong-energi-andal-dan-bersih",
-      "source": "ANTARA",
-      "pubDate": "2026-11-20T02:27:34.000Z"
     }
   ]
 }

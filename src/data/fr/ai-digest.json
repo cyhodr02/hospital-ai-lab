@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-10T15:58:28.118Z",
-  "source": "ZDNet France·franceinfo·Le Monde·Le Parisien·Numerama·Sud Ouest·Ouest-France·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·Les Numériques·Challenges·France 24·Sciences et Avenir·Libération·20 Minutes·Europe 1·La Croix·Le Figaro·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-10T23:36:26.361Z",
+  "source": "Le Monde·Ouest-France·Libération·ZDNet France·franceinfo·Le Parisien·Numerama·Sud Ouest·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Europe 1·La Croix·Le Figaro·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL",
+      "link": "https://www.lemonde.fr/pixels/article/2026/12/10/jouets-dotes-d-ia-la-haut-commissaire-a-l-enfance-sarah-el-hairy-va-saisir-la-commission-europeenne-et-la-cnil_6820359_4408996.html",
+      "source": "Le Monde",
+      "pubDate": "2026-12-10T16:58:08.000Z"
+    },
+    {
+      "title": "Cybersécurité, intelligence artificielle : à Quimper, ces formations attirent de nouveaux profils",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNTkRuc3BhWmdubUY3RS10enp6aEZWR1hPUGU0QnFZUEQzMk1VckNkb0VWMThqbF9FUjlldW9CNkFvTUJfMFlwb3RmX3E3SE1DMHMwTS13cTRqblpzNjJMVlhEX3l3VjdFc1Noajd0ZTJhcmJCelRZZmFHdHVoS3dsQkpaYXI4cEM4VGgtX1V6dWNoRDZWOW80ZVJwbUtNZkFsZFMzdVc2VDA0Y3hZR3dBUlZZOUtaMFhUcndVTkZIbkZmYWlscjdfaU5iZk1JNGx1OG1MTjhURHRzVS1oLTNqdkF5c1RDTDlqbGdFaTlyWWRQbFNpeWFjR2ZwX2s?oc=5",
+      "source": "Ouest-France",
+      "pubDate": "2026-12-10T16:57:41.000Z"
+    },
+    {
+      "title": "Jouets équipés d’IA : la haute-commissaire à l’Enfance va saisir la Commission européenne et la Cnil",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQemlSTWpTeWR2S29TUTBac1J6d2pFOWRkRDhMa0xlYkt0MUhzVzIyM09NVTVTc05WNXF4UzVUNng3TVU0bE1fUlFtZWY3WVVLTnBpcnVCNG5jdC1kNG0wUGN0UDM2ZEd2TzNHMHNRbXZSVS1TY1BUSmZBOHlVVUFrLVdTSXpjV3dPQmZOZ05MbTlHUi1QZjd6QlFfc3FHeXhwbWc1YWlwLVl0VnpxRTV0WWFBRDhhMUtTOWdfN2ZtMW1sSWpOWnQ5azVGZ09pUHgzTWotU2QtOHM4ZDhtQ25ad0hHbUxqWUM2YWVPbDc3QjB0S21hZjBoal9KR3J2ajlCMHRCVFlCLXphVndaa1J1U0hsT1pRY0pWUGV3?oc=5",
+      "source": "Libération",
+      "pubDate": "2026-12-10T15:41:29.000Z"
+    },
     {
       "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
       "link": "https://www.zdnet.fr/actualites/securite-de-lia-microsoft-veut-appliquer-les-regles-bancaires-kyc-au-cloud-et-larchitecture-zero-trust-aux-agents-509806.htm#xtor=RSS-1",
@@ -615,15 +633,15 @@
       "pubDate": "2026-11-24T08:00:00.000Z"
     },
     {
-      "title": "Paris, Cannes, Nantes… ChatGPT menace-t-il les emplois dans votre ville ? Cette carte inédite de HEC révèle les villes les plus exposées à l'IA... et celles qui en sont protégées",
-      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPcEdIZ3dLUkJ3U2I3S3MtVlNZdE1sM0szUndEaklVLTJKZEFucUJucEtRaEtVbC1tbFJ6alNIUWZPbWVTNzdqUmc5d2FRZjBNNy1NZXExMklybzd3bHpHTm1IOTdGTlpoTmFMc213WHhNZmlMTkg0eEtQbzkwTVFnYlVlV2lFU2thaFJUSDZkLWFWOVdueHNMd3ZKbGJYLU93TV96N01QZ1FabDdrcml1Z1N2ajFsQXpjQzY4N0QwZmM4NHRzQnBvQVVmdzYyZW9nd2FQRzRVLUVwQXY0NWNFMXBzWUsyNS1UbWRGYnhVcHRySXg4aGk5dWVfOTc1c1d5NVpHQWE4OWd5MXBpUGZVeFBkUmhESXdIcEdJRHRJMEZXUVFmQlpwemNhcDBVbmZiVzF3c29R?oc=5",
-      "source": "Challenges",
-      "pubDate": "2026-11-24T08:00:00.000Z"
-    },
-    {
       "title": "Stages et alternances : ce que l’intelligence artificielle bouleverse pour l’entrée des jeunes dans le monde du travail",
       "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbWsySndGZC1Tem9EWlFqbEh1UTFrUHZTQnc3NThJMUJ2ZnBOTHhXMEktY28xMXQ5ZW5sbWJ1S2RaX2I2ak9NcHozQzRDUFNHRmJsSUdVMXFadFRobDZlaWZqX1liNzZsNFUzbDM1alRuZVFCOUJKMklpWVd6RGFFaXVnaGR5QjJLVklmQUhSTmhEd0tfeXZYQktXWXpaalpDRTBrM3gyVXBOdklFUXdoTmU3QU5YYmdDOElxRWp4TjlRcjhmaU5yWWcxMUVkSE5mYW1KbW9CbFpGdXpsMmNBSmEtcFZTc0x2bTlUYy1CVXZYelZ1emQ3bExnNVpNT0RDakFkMVhTVGIwRE1aUDM1MC1rdUphZw?oc=5",
       "source": "Libération",
+      "pubDate": "2026-11-24T08:00:00.000Z"
+    },
+    {
+      "title": "Paris, Cannes, Nantes… ChatGPT menace-t-il les emplois dans votre ville ? Cette carte inédite de HEC révèle les villes les plus exposées à l'IA... et celles qui en sont protégées",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPcEdIZ3dLUkJ3U2I3S3MtVlNZdE1sM0szUndEaklVLTJKZEFucUJucEtRaEtVbC1tbFJ6alNIUWZPbWVTNzdqUmc5d2FRZjBNNy1NZXExMklybzd3bHpHTm1IOTdGTlpoTmFMc213WHhNZmlMTkg0eEtQbzkwTVFnYlVlV2lFU2thaFJUSDZkLWFWOVdueHNMd3ZKbGJYLU93TV96N01QZ1FabDdrcml1Z1N2ajFsQXpjQzY4N0QwZmM4NHRzQnBvQVVmdzYyZW9nd2FQRzRVLUVwQXY0NWNFMXBzWUsyNS1UbWRGYnhVcHRySXg4aGk5dWVfOTc1c1d5NVpHQWE4OWd5MXBpUGZVeFBkUmhESXdIcEdJRHRJMEZXUVFmQlpwemNhcDBVbmZiVzF3c29R?oc=5",
+      "source": "Challenges",
       "pubDate": "2026-11-24T08:00:00.000Z"
     },
     {
@@ -759,15 +777,15 @@
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
-      "title": "Cybersécurité : le gouvernement va consacrer 200 millions d'euros pour mieux utiliser l'intelligence artificielle dans la lutte contre les cyberattaques",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbHlUZVltZHZlUlNVMzVTQ29PaGdON1BwZmh2OEZpckVsWGI5MTZac2hPeGM4NlE2RzNaZkhzeWVHQmhaamJqMTJPeGVoMllaNDVQSTlLaGlNYjhqMk9GcFFYVVNSSDF3ZmtTRDc4dVdVb0FGVkFnWEZKYzktMmNTTnk4ZHg2eDMyVnhBX1pFNVdMMXZ1WXltMHh0SElyRVIwcVlZcm9Zbk8xYVZKOG5jb1Fkb0ZlYlZBZjY4S3E3MFY3SlE4TzJKLUo2U2FnZWxRUmRqR2lSUU01MENUQ1VwZ215dE1mZHVEUnZ6eGFGN295NGhyelo1cXJicmtYYTVjUkxRN3c2c2VVWnRmUEw4VmRJb2RvXzF5WmdSNl9XODMtZmZPTnBmd0NjQmxEZDQ?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-11-19T08:00:00.000Z"
-    },
-    {
       "title": "Cybersécurité : Sébastien Lecornu met en garde contre une « menace grave » qui risque de « s’aggraver » avec l’IA",
       "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRUhOSmExTFp3LW11TFh5U3dMRGExRW8yS3FyRFllRXlXNWFvSEs1U0Vsdmx5UlRMTVBia1cwNU9hVlBoTUF0MVBnWmlLTjEzRUEzX0xWQ1dZbWlHVUpGTzJkbGNHUVo1cXB6cnBnRWw4TC1SY1dxSXFOcUxUdmVnSHF2NVlqSFU3b0JIMGNDSVVJQXFGQjk1dmpIZlphSHc4TkZvYzd4THljRXZMT2w0OWVOUDNCS3poalNmTEpndWFLMkFGYWJIY0hULTBsZ2FjRk9EbXZCTmVWYjNuWUozS2JHaUFyZ3FyRXUzVC1JeFdOemNYUVJlMjBzZkYwWFFfdE1OZ1VsOFdxd2pSQW5RUnJOdzBZQQ?oc=5",
       "source": "Ouest-France",
+      "pubDate": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "Cybersécurité : le gouvernement va consacrer 200 millions d'euros pour mieux utiliser l'intelligence artificielle dans la lutte contre les cyberattaques",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbHlUZVltZHZlUlNVMzVTQ29PaGdON1BwZmh2OEZpckVsWGI5MTZac2hPeGM4NlE2RzNaZkhzeWVHQmhaamJqMTJPeGVoMllaNDVQSTlLaGlNYjhqMk9GcFFYVVNSSDF3ZmtTRDc4dVdVb0FGVkFnWEZKYzktMmNTTnk4ZHg2eDMyVnhBX1pFNVdMMXZ1WXltMHh0SElyRVIwcVlZcm9Zbk8xYVZKOG5jb1Fkb0ZlYlZBZjY4S3E3MFY3SlE4TzJKLUo2U2FnZWxRUmRqR2lSUU01MENUQ1VwZ215dE1mZHVEUnZ6eGFGN295NGhyelo1cXJicmtYYTVjUkxRN3c2c2VVWnRmUEw4VmRJb2RvXzF5WmdSNl9XODMtZmZPTnBmd0NjQmxEZDQ?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {

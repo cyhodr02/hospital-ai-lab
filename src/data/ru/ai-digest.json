@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-10T15:55:28.794Z",
+  "updatedAt": "2026-12-10T23:33:40.536Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Suno хочет ввести новую систему маркировки для музыки, созданной с помощью ИИ",
+      "link": "https://habr.com/ru/articles/1118172/?utm_campaign=1118172&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-10T22:30:29.000Z"
+    },
+    {
+      "title": "Как превратить локальную LLM из студента в инженера: Qwen4, Freehand, tmux и субагенты",
+      "link": "https://habr.com/ru/articles/1118604/?utm_campaign=1118604&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-10T17:53:00.000Z"
+    },
+    {
+      "title": "В QEMU смягчили запрет на использование нейросетей в разработке",
+      "link": "https://habr.com/ru/articles/1118600/?utm_campaign=1118600&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-10T17:39:01.000Z"
+    },
     {
       "title": "Обзор MWS AI Cowork: ИИ-агент для решения офисных задач",
       "link": "https://habr.com/ru/companies/ru_mts/articles/1118466/?utm_campaign=1118466&utm_source=habrahabr&utm_medium=rss",
@@ -1783,24 +1801,6 @@
       "link": "https://3dnews.ru/1151885/sber-nauchil-gigaagenta-vipolnyat-porucheniya-ii-sam-razberyot-pochtu-splaniruet-dela-i-zakaget-produkti",
       "source": "3DNews",
       "pubDate": "2026-11-27T10:13:00.000Z"
-    },
-    {
-      "title": "Cloud.ru представил целевую архитектуру безопасности использования ИИ-моделей для крупных компаний",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_cloudru_predstavil_tselevuyu",
-      "source": "CNews",
-      "pubDate": "2026-11-27T10:10:00.000Z"
-    },
-    {
-      "title": "Решение «СберТеха» поможет интегрировать ИИ-агентов в рабочие команды",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_reshenie_sberteha_pomozhet",
-      "source": "CNews",
-      "pubDate": "2026-11-27T09:21:00.000Z"
-    },
-    {
-      "title": "Каждый четвертый отечественный бизнес экономит 1–5 млн руб. в год благодаря ИИ",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_kazhdyj_chetvertyj_otechestvennyj",
-      "source": "CNews",
-      "pubDate": "2026-11-27T09:16:00.000Z"
     }
   ]
 }
