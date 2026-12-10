@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T19:49:18.922Z",
+  "checkedAt": "2026-12-10T20:08:59.580Z",
   "readOk": 2,
   "total": 2,
   "laws": [
@@ -12,7 +12,7 @@
       "current": "Thu, 22 Jan 2026 12:14:18 GMT | 701772 | W/\"6972149a-ab54c\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-09T19:49:18.166Z",
+      "lastRead": "2026-12-10T20:08:58.970Z",
       "error": null
     },
     {
@@ -24,7 +24,7 @@
       "current": "Sun, 28 Jun 2026 10:34:31 GMT | 6436914 | c76543fc9a244516ae4eb0c6a1ea2c18",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-09T19:49:18.922Z",
+      "lastRead": "2026-12-10T20:08:59.580Z",
       "error": null
     }
   ]
