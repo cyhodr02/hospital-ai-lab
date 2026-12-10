@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-09T23:17:58.091Z",
+  "updatedAt": "2026-12-10T08:06:07.945Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Недорогие китайские ИИ-модели стали реальной угрозой для бизнеса OpenAI и Anthropic",
+      "link": "https://3dnews.ru/1152442/nedorogie-kitayskie-iimodeli-stali-realnoy-ugrozoy-dlya-biznesa-openai-i-anthropic",
+      "source": "3DNews",
+      "pubDate": "2026-12-10T07:25:00.000Z"
+    },
+    {
+      "title": "Angara Security: обход ограничений назван самым недооцененным риском использования ИИ в бизнесе",
+      "link": "https://www.cnews.ru/news/line/2026-12-10_angara_security_obhod_ogranichenij",
+      "source": "CNews",
+      "pubDate": "2026-12-10T07:22:00.000Z"
+    },
     {
       "title": "Рекомендации, как работать с ИИ агентом",
       "link": "https://habr.com/ru/articles/1118160/?utm_campaign=1118160&utm_source=habrahabr&utm_medium=rss",
@@ -1789,18 +1801,6 @@
       "link": "https://www.cnews.ru/news/top/2026-11-27_lyudi_nam_bolshe_ne_nuzhny",
       "source": "CNews",
       "pubDate": "2026-11-27T06:59:00.000Z"
-    },
-    {
-      "title": "Академия АйТи заложила основу для развития ИИ-направления в российской авиакомпании",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_akademiya_ajti_zalozhila_osnovu",
-      "source": "CNews",
-      "pubDate": "2026-11-27T06:46:00.000Z"
-    },
-    {
-      "title": "Разгон LLM модели qwen 3.8 до 40+ токенов",
-      "link": "https://habr.com/ru/articles/1112874/?utm_campaign=1112874&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-26T21:19:06.000Z"
     }
   ]
 }

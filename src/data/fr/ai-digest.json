@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-10T03:52:27.514Z",
-  "source": "Le Monde·Le Parisien·ZDNet France·Numerama·Sud Ouest·Ouest-France·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·franceinfo·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Libération·Europe 1·La Croix·Le Figaro·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-10T08:08:49.307Z",
+  "source": "franceinfo·Le Monde·Le Parisien·ZDNet France·Numerama·Sud Ouest·Ouest-France·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Libération·Europe 1·La Croix·Le Figaro·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaFBqdXB5aVFObTRHc25LTUQxd3ZycUVCQ3FudUo2UlRUclA4ZUhmQUhkSlFDajZmemR6bWxMM3E5d0pYRnhXd0c1c3pCQ2lpU05DaEJpY2hrWVJVdm5FOXZwMmZnaHNoeXBWcTFQbzRKTnRuYzBSVEY1ZU9KcndVM25nSVdyWEExZnV3cmdwWXR5aWJPWGw5VXJJb1JnY2tLNUtGbHJnMWJwTzVlbktnRVFwUmY5RHRlM0plVEp6VGJ4bU1wN253eTE2cDh5Z2F1YVRGRXJMdHFaSmlMLXp2aXc5TjZQZmlsNVNXRldwQ0U5b3lTRmFYblpZRm9tanhVV3NZZkVyYmI5Vkk?oc=5",
+      "source": "franceinfo",
+      "pubDate": "2026-12-10T06:56:04.000Z"
+    },
     {
       "title": "« Tout ce qu’on pouvait craindre s’est matérialisé » : avis de tempête sur la cybersécurité, confrontée aux progrès de l’IA",
       "link": "https://www.lemonde.fr/pixels/article/2026/12/09/tout-ce-qu-on-pouvait-craindre-s-est-materialise-avis-de-tempete-sur-la-cybersecurite-confrontee-aux-progres-de-l-ia_6819834_4408996.html",
@@ -543,15 +549,15 @@
       "pubDate": "2026-11-25T08:00:11.000Z"
     },
     {
-      "title": "Qu’est-ce qu’Artex, ce logiciel d’intrusion dopé à l’IA qui fait trembler le monde de la cybersécurité",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOFFGeWJXR0otZEJTZTBKRDlEZHhUQnhpWTlqNXlvMkhJdGNNYUlKR2dxaGl1d3FEX1hUZzNoekRFZjdsVU9XTkRnR1N1dWs4ZkV6amM4RFZ3QWg4TzRhUFRDNkxwVFZQVkNmUTh2UzZSdE9vWnJETS1TQV9wRzEwZ3RsaW9GRlg1TDd0akVBMEFveDRrTVJUTXM1cGJuNFpJUk9rVzVZbHVjUlc5WkowV1ozMHFNV3hyUEhjbk5TNk5JWkZHQnBJX1pFcHRLRGpZSlplZWNYV2hmT1gwUUxieDZXWTVPVjM3OUYxRXJwU2U3Q2hQd3V4V21DZXRjT3c?oc=5",
-      "source": "Libération",
-      "pubDate": "2026-11-25T08:00:00.000Z"
-    },
-    {
       "title": "« Nous serons remplacés par l’IA sur l’ensemble des métiers » : l’alerte d’Arthur Bataille, spécialiste de la cybersécurité",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNmpHd3lfeWc5cDNTeEhNQmlZQkQyVnJwUzFudTk5LU1jMGxYMkFjcUxiSmJCQVVoQjFoMTFtZUk2X3poM0tldzhwNFMxRmtwUjJFdU5BQUFwYVRvX2U4UktsR19GYnBvTlhqSDFKNlZhck9KRWZ4akxtWWEtaUItOC1UWVFVbGhwRnFtN3lGR3hkaTVDOTI3bEhmSnBhTEd5ZElIRkVpV0lRdWJFWkJCOXN1Y0VhVjhOVFhIRXEzTzM4bEdTbXRXQUhiZ2lnd0wxQWxkWTFwQVZGS2Z5UTBUVWtfVTBVWG1wb1FtLVlwRXNmVjhKSWxkWnhCdmlqYUZGV1liMTJkTUxlTGFL?oc=5",
       "source": "Le Figaro",
+      "pubDate": "2026-11-25T08:00:00.000Z"
+    },
+    {
+      "title": "Qu’est-ce qu’Artex, ce logiciel d’intrusion dopé à l’IA qui fait trembler le monde de la cybersécurité",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOFFGeWJXR0otZEJTZTBKRDlEZHhUQnhpWTlqNXlvMkhJdGNNYUlKR2dxaGl1d3FEX1hUZzNoekRFZjdsVU9XTkRnR1N1dWs4ZkV6amM4RFZ3QWg4TzRhUFRDNkxwVFZQVkNmUTh2UzZSdE9vWnJETS1TQV9wRzEwZ3RsaW9GRlg1TDd0akVBMEFveDRrTVJUTXM1cGJuNFpJUk9rVzVZbHVjUlc5WkowV1ozMHFNV3hyUEhjbk5TNk5JWkZHQnBJX1pFcHRLRGpZSlplZWNYV2hmT1gwUUxieDZXWTVPVjM3OUYxRXJwU2U3Q2hQd3V4V21DZXRjT3c?oc=5",
+      "source": "Libération",
       "pubDate": "2026-11-25T08:00:00.000Z"
     },
     {
@@ -585,15 +591,15 @@
       "pubDate": "2026-11-24T08:00:00.000Z"
     },
     {
-      "title": "Stages et alternances : ce que l’intelligence artificielle bouleverse pour l’entrée des jeunes dans le monde du travail",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbWsySndGZC1Tem9EWlFqbEh1UTFrUHZTQnc3NThJMUJ2ZnBOTHhXMEktY28xMXQ5ZW5sbWJ1S2RaX2I2ak9NcHozQzRDUFNHRmJsSUdVMXFadFRobDZlaWZqX1liNzZsNFUzbDM1alRuZVFCOUJKMklpWVd6RGFFaXVnaGR5QjJLVklmQUhSTmhEd0tfeXZYQktXWXpaalpDRTBrM3gyVXBOdklFUXdoTmU3QU5YYmdDOElxRWp4TjlRcjhmaU5yWWcxMUVkSE5mYW1KbW9CbFpGdXpsMmNBSmEtcFZTc0x2bTlUYy1CVXZYelZ1emQ3bExnNVpNT0RDakFkMVhTVGIwRE1aUDM1MC1rdUphZw?oc=5",
-      "source": "Libération",
-      "pubDate": "2026-11-24T08:00:00.000Z"
-    },
-    {
       "title": "Paris, Cannes, Nantes… ChatGPT menace-t-il les emplois dans votre ville ? Cette carte inédite de HEC révèle les villes les plus exposées à l'IA... et celles qui en sont protégées",
       "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPcEdIZ3dLUkJ3U2I3S3MtVlNZdE1sM0szUndEaklVLTJKZEFucUJucEtRaEtVbC1tbFJ6alNIUWZPbWVTNzdqUmc5d2FRZjBNNy1NZXExMklybzd3bHpHTm1IOTdGTlpoTmFMc213WHhNZmlMTkg0eEtQbzkwTVFnYlVlV2lFU2thaFJUSDZkLWFWOVdueHNMd3ZKbGJYLU93TV96N01QZ1FabDdrcml1Z1N2ajFsQXpjQzY4N0QwZmM4NHRzQnBvQVVmdzYyZW9nd2FQRzRVLUVwQXY0NWNFMXBzWUsyNS1UbWRGYnhVcHRySXg4aGk5dWVfOTc1c1d5NVpHQWE4OWd5MXBpUGZVeFBkUmhESXdIcEdJRHRJMEZXUVFmQlpwemNhcDBVbmZiVzF3c29R?oc=5",
       "source": "Challenges",
+      "pubDate": "2026-11-24T08:00:00.000Z"
+    },
+    {
+      "title": "Stages et alternances : ce que l’intelligence artificielle bouleverse pour l’entrée des jeunes dans le monde du travail",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbWsySndGZC1Tem9EWlFqbEh1UTFrUHZTQnc3NThJMUJ2ZnBOTHhXMEktY28xMXQ5ZW5sbWJ1S2RaX2I2ak9NcHozQzRDUFNHRmJsSUdVMXFadFRobDZlaWZqX1liNzZsNFUzbDM1alRuZVFCOUJKMklpWVd6RGFFaXVnaGR5QjJLVklmQUhSTmhEd0tfeXZYQktXWXpaalpDRTBrM3gyVXBOdklFUXdoTmU3QU5YYmdDOElxRWp4TjlRcjhmaU5yWWcxMUVkSE5mYW1KbW9CbFpGdXpsMmNBSmEtcFZTc0x2bTlUYy1CVXZYelZ1emQ3bExnNVpNT0RDakFkMVhTVGIwRE1aUDM1MC1rdUphZw?oc=5",
+      "source": "Libération",
       "pubDate": "2026-11-24T08:00:00.000Z"
     },
     {
@@ -729,15 +735,15 @@
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
-      "title": "Cybersécurité : Sébastien Lecornu met en garde contre une « menace grave » qui risque de « s’aggraver » avec l’IA",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRUhOSmExTFp3LW11TFh5U3dMRGExRW8yS3FyRFllRXlXNWFvSEs1U0Vsdmx5UlRMTVBia1cwNU9hVlBoTUF0MVBnWmlLTjEzRUEzX0xWQ1dZbWlHVUpGTzJkbGNHUVo1cXB6cnBnRWw4TC1SY1dxSXFOcUxUdmVnSHF2NVlqSFU3b0JIMGNDSVVJQXFGQjk1dmpIZlphSHc4TkZvYzd4THljRXZMT2w0OWVOUDNCS3poalNmTEpndWFLMkFGYWJIY0hULTBsZ2FjRk9EbXZCTmVWYjNuWUozS2JHaUFyZ3FyRXUzVC1JeFdOemNYUVJlMjBzZkYwWFFfdE1OZ1VsOFdxd2pSQW5RUnJOdzBZQQ?oc=5",
-      "source": "Ouest-France",
-      "pubDate": "2026-11-19T08:00:00.000Z"
-    },
-    {
       "title": "Cybersécurité : le gouvernement va consacrer 200 millions d'euros pour mieux utiliser l'intelligence artificielle dans la lutte contre les cyberattaques",
       "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbHlUZVltZHZlUlNVMzVTQ29PaGdON1BwZmh2OEZpckVsWGI5MTZac2hPeGM4NlE2RzNaZkhzeWVHQmhaamJqMTJPeGVoMllaNDVQSTlLaGlNYjhqMk9GcFFYVVNSSDF3ZmtTRDc4dVdVb0FGVkFnWEZKYzktMmNTTnk4ZHg2eDMyVnhBX1pFNVdMMXZ1WXltMHh0SElyRVIwcVlZcm9Zbk8xYVZKOG5jb1Fkb0ZlYlZBZjY4S3E3MFY3SlE4TzJKLUo2U2FnZWxRUmRqR2lSUU01MENUQ1VwZ215dE1mZHVEUnZ6eGFGN295NGhyelo1cXJicmtYYTVjUkxRN3c2c2VVWnRmUEw4VmRJb2RvXzF5WmdSNl9XODMtZmZPTnBmd0NjQmxEZDQ?oc=5",
       "source": "franceinfo",
+      "pubDate": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "Cybersécurité : Sébastien Lecornu met en garde contre une « menace grave » qui risque de « s’aggraver » avec l’IA",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRUhOSmExTFp3LW11TFh5U3dMRGExRW8yS3FyRFllRXlXNWFvSEs1U0Vsdmx5UlRMTVBia1cwNU9hVlBoTUF0MVBnWmlLTjEzRUEzX0xWQ1dZbWlHVUpGTzJkbGNHUVo1cXB6cnBnRWw4TC1SY1dxSXFOcUxUdmVnSHF2NVlqSFU3b0JIMGNDSVVJQXFGQjk1dmpIZlphSHc4TkZvYzd4THljRXZMT2w0OWVOUDNCS3poalNmTEpndWFLMkFGYWJIY0hULTBsZ2FjRk9EbXZCTmVWYjNuWUozS2JHaUFyZ3FyRXUzVC1JeFdOemNYUVJlMjBzZkYwWFFfdE1OZ1VsOFdxd2pSQW5RUnJOdzBZQQ?oc=5",
+      "source": "Ouest-France",
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {

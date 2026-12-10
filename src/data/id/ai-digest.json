@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-10T03:50:37.356Z",
+  "updatedAt": "2026-12-10T08:06:53.746Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Neuralese, Bahasa Rahasia AI yang Bikin Bos Microsoft Ketakutan",
+      "link": "https://inet.detik.com/security/d-8791745/neuralese-bahasa-rahasia-ai-yang-bikin-bos-microsoft-ketakutan",
+      "source": "detikINET",
+      "pubDate": "2026-12-10T07:20:28.000Z"
+    },
+    {
+      "title": "PT AI Indonesia dukung pemanfaatan kecerdasan buatan bagi UMKM",
+      "link": "https://www.antaranews.com/berita/5911959/pt-ai-indonesia-dukung-pemanfaatan-kecerdasan-buatan-bagi-umkm",
+      "source": "ANTARA",
+      "pubDate": "2026-12-10T07:14:14.000Z"
+    },
+    {
+      "title": "IBM: ASEAN Masih Jadi Kawasan Strategis Investasi AI saat Gejolak Geopolitik",
+      "link": "https://katadata.co.id/digital/teknologi/6b1a4e8d59d32/ibm-asean-masih-jadi-kawasan-strategis-investasi-ai-saat-gejolak-geopolitik",
+      "source": "Katadata",
+      "pubDate": "2026-12-10T07:02:00.000Z"
+    },
+    {
+      "title": "Orang Indonesia Makin Sering Tanya ChatGPT Sebelum Beli Gadget",
+      "link": "https://www.liputan6.com/tekno/read/8351360/orang-indonesia-makin-sering-tanya-chatgpt-sebelum-beli-gadget",
+      "source": "Liputan6",
+      "pubDate": "2026-12-10T06:06:39.000Z"
+    },
+    {
+      "title": "Anthropic Batasi Keahlian Claude AI, Waswas Bobol Enkripsi Bank dan Situs Negara",
+      "link": "https://katadata.co.id/digital/teknologi/6b1a317eac926/anthropic-batasi-keahlian-claude-ai-waswas-bobol-enkripsi-bank-dan-situs-negara",
+      "source": "Katadata",
+      "pubDate": "2026-12-10T04:58:00.000Z"
+    },
+    {
+      "title": "IBM Ungkap Keahlian Baru Pekerja yang Dibutuhkan Perusahaan di Era Agen AI",
+      "link": "https://katadata.co.id/digital/teknologi/6b1a255bb1d5f/ibm-ungkap-keahlian-baru-pekerja-yang-dibutuhkan-perusahaan-di-era-agen-ai",
+      "source": "Katadata",
+      "pubDate": "2026-12-10T04:06:00.000Z"
+    },
     {
       "title": "Asia Tenggara Diintai, Penyelundup Chip AI Nvidia Kini Pakai Jalur Eropa",
       "link": "https://inet.detik.com/business/d-8791366/asia-tenggara-diintai-penyelundup-chip-ai-nvidia-kini-pakai-jalur-eropa",
@@ -1765,42 +1801,6 @@
       "link": "https://inet.detik.com/telecommunication/d-8760680/telkomsel-dorong-evolusi-konektivitas-indonesia-lewat-5g-dan-ai",
       "source": "detikINET",
       "pubDate": "2026-11-19T12:32:55.000Z"
-    },
-    {
-      "title": "Harga IPO Anthropic Resmi US$ 83 per Saham, Nilai Pasarnya 84% PDB RI",
-      "link": "https://finance.detik.com/bursa-dan-valas/d-8760676/harga-ipo-anthropic-resmi-us-83-per-saham-nilai-pasarnya-84-pdb-ri",
-      "source": "detikFinance",
-      "pubDate": "2026-11-19T12:31:06.000Z"
-    },
-    {
-      "title": "Pengembang Claude Anthropic Resmi IPO, Nilainya Kalahkan Rekor SpaceX",
-      "link": "https://www.cnnindonesia.com/teknologi/20261119170245-192-1429104/pengembang-claude-anthropic-resmi-ipo-nilainya-kalahkan-rekor-spacex",
-      "source": "CNN Indonesia",
-      "pubDate": "2026-11-19T12:30:46.000Z"
-    },
-    {
-      "title": "Bidik Pasar Pusat Data AI, LG Boyong Solusi Pendingin Bersertifikasi Nvidia ke Indonesia",
-      "link": "https://www.liputan6.com/tekno/read/8338570/bidik-pasar-pusat-data-ai-lg-boyong-solusi-pendingin-bersertifikasi-nvidia-ke-indonesia",
-      "source": "Liputan6",
-      "pubDate": "2026-11-19T12:06:48.000Z"
-    },
-    {
-      "title": "IPO Raksasa AI Anthropic Raup Rekor Rp 1.478 Triliun",
-      "link": "https://inet.detik.com/business/d-8760593/ipo-raksasa-ai-anthropic-raup-rekor-rp-1-478-triliun",
-      "source": "detikINET",
-      "pubDate": "2026-11-19T12:00:32.000Z"
-    },
-    {
-      "title": "Moonshot AI Cina Disebut Batal Sewa Cip Nvidia Rp2,7 Triliun dari Data Center RI",
-      "link": "https://katadata.co.id/digital/teknologi/6afed924c0cc6/moonshot-ai-cina-disebut-batal-sewa-cip-nvidia-rp2-7-triliun-dari-data-center-ri",
-      "source": "Katadata",
-      "pubDate": "2026-11-19T11:10:00.000Z"
-    },
-    {
-      "title": "Moonshot AI Cina Disebut Batal Sewa Cip Nvidia Rp 2,7 Triliun dari Data Center R",
-      "link": "https://katadata.co.id/digital/teknologi/6afed924c0cc6/moonshot-ai-cina-disebut-batal-sewa-cip-nvidia-rp-2-7-triliun-dari-data-center-r",
-      "source": "Katadata",
-      "pubDate": "2026-11-19T11:10:00.000Z"
     }
   ]
 }
