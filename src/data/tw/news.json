@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-10T05:28:14.483Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 遠見雜誌 · BBC 中文 · 科技橘報 · 醫療新聞網",
+  "updatedAt": "2026-12-10T09:00:31.412Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · 遠見雜誌 · BBC 中文 · 科技橘報 · 醫療新聞網",
   "items": [
+    {
+      "title": "中研院表揚年輕學者 AI醫療與神經科學研究成焦點",
+      "link": "https://news.ltn.com.tw/news/life/breakingnews/5668939",
+      "source": "自由時報",
+      "pubDate": "2026-12-10T07:08:45.000Z"
+    },
     {
       "title": "均一平臺攜手學者 發布中小學AI素養框架中文版",
       "link": "https://www.mdnkids.com/content.asp?Link_String_=24CA00000ECWHCX&utm_source=RSS&utm_campaign=RSS",
@@ -1195,12 +1201,6 @@
       "link": "https://health.ettoday.net/news/3269789",
       "source": "ETtoday",
       "pubDate": "2026-11-10T10:34:00.000Z"
-    },
-    {
-      "title": "華碩跨足醫療碳管理，攜手臺大醫院導入 AI 技術",
-      "link": "https://technews.tw/2026/11/10/asus-ai-ntuh/",
-      "source": "科技新報",
-      "pubDate": "2026-11-10T06:08:57.000Z"
     }
   ]
 }
