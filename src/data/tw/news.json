@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-10T02:38:50.878Z",
-  "source": "中央社·科技新報·健康醫療網·衛生福利部·食品藥物管理署",
+  "updatedAt": "2026-12-10T05:28:14.483Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 遠見雜誌 · BBC 中文 · 科技橘報 · 醫療新聞網",
   "items": [
+    {
+      "title": "均一平臺攜手學者 發布中小學AI素養框架中文版",
+      "link": "https://www.mdnkids.com/content.asp?Link_String_=24CA00000ECWHCX&utm_source=RSS&utm_campaign=RSS",
+      "source": "醫療新聞網",
+      "pubDate": "2026-12-10T00:00:00.000Z"
+    },
     {
       "title": "健康台灣5年489億 賴總統：明年邁入第2階段",
       "link": "https://news.ltn.com.tw/news/politics/breakingnews/5668300",
@@ -463,6 +469,12 @@
       "link": "https://www.cna.com.tw/news/afe/202612030190.aspx",
       "source": "中央社",
       "pubDate": "2026-12-03T04:00:00.000Z"
+    },
+    {
+      "title": "AI科技走入聽力照護 醫療科技展打造多聲道聆聽實驗",
+      "link": "https://www.healthnews.com.tw/article/70579",
+      "source": "健康醫療網",
+      "pubDate": "2026-12-03T03:30:00.000Z"
     },
     {
       "title": "潘功勝：AI為貨幣政策帶來挑戰 金融風險可能外溢",
