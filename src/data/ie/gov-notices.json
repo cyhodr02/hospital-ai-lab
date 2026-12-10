@@ -1,10 +1,17 @@
 {
-  "updatedAt": "2026-12-09T12:11:48.077Z",
+  "updatedAt": "2026-12-10T12:13:15.387Z",
   "items": [
     {
       "title": "HIQA publishes an analysis of tobacco affordability in Ireland",
       "link": "https://www.hiqa.ie/hiqa-news-updates/hiqa-publishes-analysis-tobacco-affordability-ireland",
       "pubDate": "2026-12-09",
+      "kind": "HIQA publication",
+      "status": "HIQA"
+    },
+    {
+      "title": "Older people's services publication statement 10 December 2026",
+      "link": "https://www.hiqa.ie/hiqa-news-updates/older-peoples-services-publication-statement-10-december-2026",
+      "pubDate": "2026-12-08",
       "kind": "HIQA publication",
       "status": "HIQA"
     },
