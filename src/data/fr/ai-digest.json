@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:20:29.113Z",
+  "updatedAt": "2026-12-10T03:52:27.514Z",
   "source": "Le Monde·Le Parisien·ZDNet France·Numerama·Sud Ouest·Ouest-France·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·franceinfo·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Libération·Europe 1·La Croix·Le Figaro·Public Sénat·Maddyness",
   "items": [
     {
@@ -219,6 +219,12 @@
       "pubDate": "2026-12-04T09:50:09.000Z"
     },
     {
+      "title": "Free va nourrir son IA avec les données de ses abonnés box et mobile, voici comment refuser",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPYkRIWS13ckdpdmlGWG1aaUE3NWdjYkpoQWNVTnBqaVBWcE9TcGh0LUVzWnFSVHUxQTVxc09GQ3FEcVVBbVZnaC1td3JXZUQ2NkNLRGdGQ0lJekZSeXFEWVhEQXZhS0tXd293NElLbk1qUFlyc1NLcUo0UW9QektqV1B4bVk2Nlp2aFBkNldnYk10WU11WFhDSGtUVjVhMWpNVVJlWTI5VHo2MzhubkVram1nanJqdExqWmpNcDVvekZ0c2xHUktoeGxhdWI5dUU4Um04UTIxOWtHUTVyanh2Ti04ZnV5Zw?oc=5",
+      "source": "Les Numériques",
+      "pubDate": "2026-12-04T06:30:00.000Z"
+    },
+    {
       "title": "\"Je n'ai fait que mon travail\"&#xA0;: Christelle, polici&#xE8;re municipale, sera d&#xE9;cor&#xE9;e aujourd'hui, lors de l'hommage national aux victimes de l'attentat de Trappes et La Verri&#xE8;re",
       "link": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/temoignage-je-n-ai-fait-que-mon-travail-rencontre-avec-christelle-policiere-municipale-alors-qu-un-hommage-national-est-rendu-aux-victimes-de-l-attentat-de-trappes-et-la-verriere_8291009.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
@@ -345,12 +351,6 @@
       "pubDate": "2026-12-01T18:07:02.000Z"
     },
     {
-      "title": "Cyberattaque menée avec l'aide de l'IA au Canada : certaines données «compromises», selon Mark Carney",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORy1neWsxWWluT0l0bXgtUEVvZlJaMWhyTlpZcHJ5VU5INUZJcFBySE96blBrUERCaDNrTkUtNGl4SlJMbGhyaTJxa0UtTWhqamJiaXdSbmRjeDV4TE44RGZ1Z2FOOHlZVTVRY3ZZNUVpM2gtVmh2emQ2alBjSnpkbnhkTThaWTktQ0pDWDBqSy1JcHl1NDFHQ0ZZcE84WVZTQkdlcWZnbTF5eDJobVRBYzdmT1B3bEdSVklGUTcwWU94Y2NUWDNiVERYZjlEXy1ldzZSZVNB?oc=5",
-      "source": "Europe 1",
-      "pubDate": "2026-12-01T16:32:12.000Z"
-    },
-    {
       "title": "Pau : IA et monde du travail, l’homme augmenté ou l’homme remplacé ?",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZExXV1czMnZWcTBlbk5BZUZScWo2dnoxOUxTdm9CbTlyQUp3YzRPeGZCc0p3b3V4Wll1QjB3aFVfWGZVZkp4TkE0alNTbExXVXljU1B6alU2UWRpTnhDc0dhSWdKTVN5N1BYLTlOeUQ3YnR3M0x1S19hNDh0Rk1aOTY0Q2xjRGV0Q3pkNU85T0U2SXVIWnJhTWVJZGZiM3pfVEFGMklSdXJvZmRfdVhKNF90NDBaRVU5RVZSc0I4MWZCcWc?oc=5",
       "source": "Sud Ouest",
@@ -379,6 +379,12 @@
       "link": "https://www.zdnet.fr/actualites/anthropic-teste-les-normes-du-nist-avec-claude-aucun-risque-pour-vos-donnees-508970.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-01T08:12:02.000Z"
+    },
+    {
+      "title": "Cyberattaque menée avec l'aide de l'IA au Canada : certaines données «compromises», selon Mark Carney",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORy1neWsxWWluT0l0bXgtUEVvZlJaMWhyTlpZcHJ5VU5INUZJcFBySE96blBrUERCaDNrTkUtNGl4SlJMbGhyaTJxa0UtTWhqamJiaXdSbmRjeDV4TE44RGZ1Z2FOOHlZVTVRY3ZZNUVpM2gtVmh2emQ2alBjSnpkbnhkTThaWTktQ0pDWDBqSy1JcHl1NDFHQ0ZZcE84WVZTQkdlcWZnbTF5eDJobVRBYzdmT1B3bEdSVklGUTcwWU94Y2NUWDNiVERYZjlEXy1ldzZSZVNB?oc=5",
+      "source": "Europe 1",
+      "pubDate": "2026-12-01T08:00:00.000Z"
     },
     {
       "title": "Le gouvernement canadien a été ciblé par une cyberattaque menée avec l'aide de l'intelligence artificielle",
@@ -723,15 +729,15 @@
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
-      "title": "Cybersécurité : le gouvernement va consacrer 200 millions d'euros pour mieux utiliser l'intelligence artificielle dans la lutte contre les cyberattaques",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbHlUZVltZHZlUlNVMzVTQ29PaGdON1BwZmh2OEZpckVsWGI5MTZac2hPeGM4NlE2RzNaZkhzeWVHQmhaamJqMTJPeGVoMllaNDVQSTlLaGlNYjhqMk9GcFFYVVNSSDF3ZmtTRDc4dVdVb0FGVkFnWEZKYzktMmNTTnk4ZHg2eDMyVnhBX1pFNVdMMXZ1WXltMHh0SElyRVIwcVlZcm9Zbk8xYVZKOG5jb1Fkb0ZlYlZBZjY4S3E3MFY3SlE4TzJKLUo2U2FnZWxRUmRqR2lSUU01MENUQ1VwZ215dE1mZHVEUnZ6eGFGN295NGhyelo1cXJicmtYYTVjUkxRN3c2c2VVWnRmUEw4VmRJb2RvXzF5WmdSNl9XODMtZmZPTnBmd0NjQmxEZDQ?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-11-19T08:00:00.000Z"
-    },
-    {
       "title": "Cybersécurité : Sébastien Lecornu met en garde contre une « menace grave » qui risque de « s’aggraver » avec l’IA",
       "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRUhOSmExTFp3LW11TFh5U3dMRGExRW8yS3FyRFllRXlXNWFvSEs1U0Vsdmx5UlRMTVBia1cwNU9hVlBoTUF0MVBnWmlLTjEzRUEzX0xWQ1dZbWlHVUpGTzJkbGNHUVo1cXB6cnBnRWw4TC1SY1dxSXFOcUxUdmVnSHF2NVlqSFU3b0JIMGNDSVVJQXFGQjk1dmpIZlphSHc4TkZvYzd4THljRXZMT2w0OWVOUDNCS3poalNmTEpndWFLMkFGYWJIY0hULTBsZ2FjRk9EbXZCTmVWYjNuWUozS2JHaUFyZ3FyRXUzVC1JeFdOemNYUVJlMjBzZkYwWFFfdE1OZ1VsOFdxd2pSQW5RUnJOdzBZQQ?oc=5",
       "source": "Ouest-France",
+      "pubDate": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "Cybersécurité : le gouvernement va consacrer 200 millions d'euros pour mieux utiliser l'intelligence artificielle dans la lutte contre les cyberattaques",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbHlUZVltZHZlUlNVMzVTQ29PaGdON1BwZmh2OEZpckVsWGI5MTZac2hPeGM4NlE2RzNaZkhzeWVHQmhaamJqMTJPeGVoMllaNDVQSTlLaGlNYjhqMk9GcFFYVVNSSDF3ZmtTRDc4dVdVb0FGVkFnWEZKYzktMmNTTnk4ZHg2eDMyVnhBX1pFNVdMMXZ1WXltMHh0SElyRVIwcVlZcm9Zbk8xYVZKOG5jb1Fkb0ZlYlZBZjY4S3E3MFY3SlE4TzJKLUo2U2FnZWxRUmRqR2lSUU01MENUQ1VwZ215dE1mZHVEUnZ6eGFGN295NGhyelo1cXJicmtYYTVjUkxRN3c2c2VVWnRmUEw4VmRJb2RvXzF5WmdSNl9XODMtZmZPTnBmd0NjQmxEZDQ?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
@@ -825,12 +831,6 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
       "source": "Les Échos",
@@ -840,6 +840,12 @@
       "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
       "source": "La Croix",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
