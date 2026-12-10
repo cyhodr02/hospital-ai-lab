@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-10T11:55:41.315Z",
-  "source": "Zawya·Arabian Business·Khaleej Times·Gulf Business·WAM·Arab News·Gulf News·The National·Emirates 24|7·Tahawul Tech·Fast Company Middle East·Tbreak UAE·Gulf Today",
+  "updatedAt": "2026-12-10T15:56:48.673Z",
+  "source": "Arab News·Gulf Business·Tahawul Tech·Khaleej Times·Emirates 24|7·Zawya·Arabian Business·WAM·Gulf News·The National·Fast Company Middle East·Tbreak UAE·Gulf Today",
   "items": [
+    {
+      "title": "Greece tightens cybersecurity after major AI-assisted attack, concerns raised ahead of election year",
+      "link": "https://www.arabnews.com/world/greece-tightens-cybersecurity-after-major-ai-assisted-attack-concerns-raised-ahead-of-election-year-3015992",
+      "source": "Arab News",
+      "pubDate": "2026-12-10T15:33:07.000Z"
+    },
+    {
+      "title": "GITEX Global 2026: Huawei unveils new AI infrastructure to accelerate enterprise adoption of AI agents",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVXRKVGdnZHFqQ2ttSlNJWm5KVjQ1U3Z4YkRjQ0Jwd2tNeWwxOWl1RlVHUTNod2RXTE1WR2dTSk1qM21nbFBqNmhxcmhHVnRrRkl5SnJJTW9ibHVyUkJ0c3Rtc242TTJveEJkSmtCenJ4YmhOcURTaVdJOFFtSE1tQi15MUR3cmQ4MHpFMlB3TWVLbExYSlpjeWhKTG5PbTg2VndDYzVDampNQWh0X29lRzBHM0hMR0hFNGEyS0pBWWNURnctMVh1R1NkNmNwUEVxLW1TbUFOMA?oc=5",
+      "source": "Gulf Business",
+      "pubDate": "2026-12-10T13:29:30.000Z"
+    },
+    {
+      "title": "ExtraHop advances agentic cybersecurity with AI factory visibility and intelligence",
+      "link": "https://www.tahawultech.com/interviews/extrahop-advances-agentic-cybersecurity-with-ai-factory-visibility-and-intelligence/",
+      "source": "Tahawul Tech",
+      "pubDate": "2026-12-10T13:28:30.000Z"
+    },
+    {
+      "title": "Dubai Police display AI-powered K9 system, robotic patrols, self-driving security boat",
+      "link": "https://www.khaleejtimes.com/uae/dubai-police-display-ai-powered-k9-system-robotic-patrols-self-driving-security-boat",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-10T12:13:16.000Z"
+    },
+    {
+      "title": "Dubai Police showcase self-driving security boat, robotic patrols and AI-powered police dog system at GITEX 2026",
+      "link": "https://www.emirates247.com/uae/dubai-police-showcase-self-driving-security-boat-robotic-patrols-and-ai-powered-police-dog-system-at-gitex-2026/8676",
+      "source": "Emirates 24|7",
+      "pubDate": "2026-12-10T12:00:00.000Z"
+    },
+    {
+      "title": "UAE Cabinet approves Agentic AI strategy, sets March 2027 launch for government AI concierge Mira",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQck5MSkRiMW5SRFotdlVkcERFZk9mcFFMUmdhcGVDcjJiMDc1OEdsRjVrRjhMNW5jYzVXcjlDclNVOGg2eWtxVDliWFpNZGVQaGozbmNQVDl6ck5OcmpCdW9TRTRDYWhvTnhaYmtramVZTkdDSU1hcXFmUTB2WUpqeE4tTHhzYURVdHVKSXFWSWZCRHZlOFdxX3FJY1dZNWRLUVNhdkFsdzhJNmI1N3JGYXBRQ2ZRRkFBSGY5ZTBXZmlGNjVKdWljbHhKYw?oc=5",
+      "source": "Gulf Business",
+      "pubDate": "2026-12-10T11:18:37.000Z"
+    },
+    {
+      "title": "Qadi and Matouk Bassiouny & Hennawy set a new standard for sovereign legal AI across MENA",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPOFIzRHAwWDBNcDFPeXVBeHR6aWtFWjItME8xbWlwNmhOUXUzc3RhVzJPNnlabnc5UEZjM2ROUFBUUUU0eVg5Umh5UU9yRW8wU3U1WTM1ZHlCNXZkenVMOG8teUFwR3JMX2VTQks3cDlwZHo4NllSakZBSjlySG1MMnN2eURHSk8wcjVndmxGM19raVF2cHNRZTlqa1JzYWk0RC1fLXhLMktZRF9pMXpqVU1VcExoS0k3UzBMa3A3UF9pUFdlVW95WWVyN3phSUd5MFJfNVZVNjdFWlpsT3VZS2VoWQ?oc=5",
+      "source": "Zawya",
+      "pubDate": "2026-12-10T09:54:00.000Z"
+    },
     {
       "title": "Capital Market Authority showcases AI and digital initiatives to advance capital market regulation at GITEX 2026",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNemFFNy1RRldCOXV4eWE1NG4yRkFMcWpPQ0JfVG93VUdiZjdEUkVpWXpYTkdWOEtmazhrSEFmaHRvVzJnMEVsQUdjdENqd210MmtKdDl3T3pSREpnMlZFQ2I3cnpabDdwUW5CQWFYTlhKR1VSbzBHd29nRnpEdWlYNFhuUXlMNUNwMDN6NVFlY0FFVDJwcWdmVzlPdDdYaVJuSUV0S05rZ0FjVk5wcDRnLXJ6ek9aSGppTEhUWFNMaDNLamxQcXJhMmI4NExoZW1TQlgzbXpBTVpwNnNIN1JjZnBNN0ppYU10NXNzdi0teFJEcDlGS3NXZlJWaXViNE9pRlA5a1pn?oc=5",
@@ -9,7 +51,7 @@
       "pubDate": "2026-12-10T08:25:00.000Z"
     },
     {
-      "title": "UAE’s new AI law must ensure businesses still control the decisions",
+      "title": "UAE’s new AI law must ensure authorities still control the decisions",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWjZ6Zk9MVXUxUVdfajEyME9vOHE0enZOTTF3NW5ISnRpMjdZcUJNVkI4THdvVzczZldSZG1hRzZnenpxdUpEa21rZU91M21CY3RXb3I2NjNTX1J6dGZjUlh2V0p6VnMwRmVpNTAwVUVTR2w4ZFpmX3NraVFFMEhXNHYya21qcUJ2LS1yUHdCNEdFTGpuTjZOWXl6VG5QNGJHVlJ2UVpBa1hsNWdUX3IybnQtd0ZzZW5LSHc?oc=5",
       "source": "Arabian Business",
       "pubDate": "2026-12-10T08:23:10.000Z"
@@ -22,9 +64,9 @@
     },
     {
       "title": "UAE introduces new AI law: What federal entities can and cannot do under the rules",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZ1NHd1lSSWk5VXVNVzlKaDhzUDlkNU5YY3VIUHduYlFjdlpyOExmX2lWblNEbEVZSjdsZDFtd3lLLVQ0TU5qZDVIb1JxY1ZDMEJnWV9GMWN1NHJyRnBFemRmbTVQZ3VBZ2ROcENldVByNDJWSDVqaFZPQjRrRkNLbGdZMWdJQUptNHdrQllBVVhlSC1vanFBRnd0eWNHZVg0N1Blc2MwNEV5STc2cTlkZUlMVFVxc0pCU000?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTGI1MmpkdF9KWHpnUkc5N3FULVVlSlBqbHY3LWJaYmlWaXVGcmdnWF9ZRUJPR1ZNZkZwR2RMUF9tcUJOUFhEd05lQkd5WENXd0cxNnNvd0QxLWdrd3NRRGVCczBNMkhleGtEam91cDlPaHU2dDl2UUFqY2RmQ2xUUkRRR0R5aTJ0T2dTUW5uOGNaem5ESVN1SmV0MGozTm8wV3hJbDlnUUlYSTN6ZWdjdWZueTN5c2c?oc=5",
       "source": "Gulf Business",
-      "pubDate": "2026-12-10T05:33:39.000Z"
+      "pubDate": "2026-12-10T05:33:13.000Z"
     },
     {
       "title": "UAE residents to get free AI training for jobs, studies and running businesses",
@@ -159,6 +201,12 @@
       "pubDate": "2026-12-08T18:12:05.000Z"
     },
     {
+      "title": "UAE issues new rules for AI use in federal government",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLXZaeV9CY2xnaUw2VEZqdWM4LWJPSzdseEhFMm92U2Vxek1YQ3lqUUhpemZNNUhYY1JrSnYyb1phelV4YmxiaDllY1A1VEtuYWdMYzBybzNXTmJfLVNuS28xVVFlV1EtNjFhRUZhTXFLVjhXMDd5NlJDX3BzbkZ1bzlQNU1vaGhFa2UtRnkyekxSRE4xdzBrZHBKVWMyRXZrWkN6TW8xWmpFQQ?oc=5",
+      "source": "The National",
+      "pubDate": "2026-12-08T17:29:18.000Z"
+    },
+    {
       "title": "Dubai RTA unveils AI-powered smart licensing services: mobile vehicle inspection, medical booth and phone eye test",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT0RtcnpUbGhzYW1GYk1uaWptYmN3VDlMX0FjX240ZDJPYnljVEZ0TDBaMzBteS1UZGRtNWRTWnBJQ200dDZzR01HWUl4VkV6dTN2ZU1ENGdCQmtQTXUwTGhPeV9NVVVmaGlTcU9WU2NqdUpCNl9DYWVSQmtMYU94eXFpWE9FZFpxcTlBZjZrMk92ZlZXdVJsTE0wcUVkdmUzb2pUeVVhYXJ1cC1ObE43MGxpamhmX3lNVmFIbE8xcGl0eWVGaXZaWmZKZnBsdVNKUzdEZERJNmJpS1BONTk3b3VESdIB_gFBVV95cUxOMHFuYUdUbDZJWXc1T3drMmVNcjFJUGQwUG5WNmZfMzluOVNKS2pwTVhlMnJzSkl0MzVmTHpsTDJ1R3E0dmtYaGVfRGcwekdBS01Uejh2akZ1WVpmQm1FSjNOZ01PZTQtTXhSbmZpemduMXQ3UnQ5NHBKUDlNWkc4dVNMX1FVMWNGWTkxU2ZjcFV1cDE5ODdUakQ5U29VWmxJOGpmWU9mUUx2c1VEck1oOGlxbFRMMDBTWmZQQk4tVGxGaGFEaVZFZm5Xc0wzUzBsaDlRbjg2SVR3cW5NUHRVN2ZBdHVZU3B5b1dYbzdUdl9uby1pSW04NTdfMXl5QQ?oc=5",
       "source": "Emirates 24|7",
@@ -207,22 +255,16 @@
       "pubDate": "2026-12-08T13:51:52.000Z"
     },
     {
+      "title": "Gitex 2026: DIFC Courts unveils CourtX digital assistant and plans AI reviews for non-Muslim wills",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU2s5RHFHOXVWb3ZGNTJieGxkdzNXUU43RmZvR3RoZ1IzZHd0QmhYRjBtRnF0YWhGTWVIVGNwMDRhZzM4Ujd1ZnNEYmszcGJ6ZVdoa2k5b2VDWndCSjlEVkJtdTVRZjQ4Q292TG56Tk5YNmRzS001SWF2ZnNQS29LQmJ5ZFRWYTRhZkhuRGdKeDRrSHk0MU9OWFlDUW90ZGYzS0hmaWN0YXIyNkdab3NwdHlSdllZVWxCeGJjY090ako0aGVrb0kzM2JybzFzYVF6RXhBQWZFd1NiZlFfMExZLVp5MDNLTTRzUUtIV1JtY3I?oc=5",
+      "source": "The National",
+      "pubDate": "2026-12-08T12:16:57.000Z"
+    },
+    {
       "title": "Dubai Police showcase 11 AI and smart security innovations at GITEX Global 2026",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTmliSTNncjU3Um1SWkFxNG9aelJ5eGZibFRyTk5EMWpmMFQyVW1Dcm5OaDJZZHVIeXRsX3NYMWtUUzRnamJZYWhZTGhfSmtGRHpZc2VGMWhFakNnOGNoa3YyTFJoaE1oYVhua05ZdGNMY1BJV0VKUFR6V19TcjJkcHhpY3R5RzFObTRJYnF5N1JEV3huTkdXZFM3WGpMZnRuYlJpU1J4UEt1WUZpTXoyWDZhMlpyNVHSAdIBQVVfeXFMTk4xeW16TWc0VkNCSHhVM3RfVXJUQjM5ZER6bVZEaWhTVXZ0WUJ1UGNXWDRJeFBhU3RfWERfQUM5cGpZY1JISm5QblNVbGM4bDA0bmVzUWpqSF9iejBfS09TcUloaFZ0ZmJwMW11Zjh0RVF0YjVlTzNJM05SMzBqQWtyNTdOWUJGNEVmMXh1LXIydDBfYndLVVJhdWl2NHM2YUNBNHlZZnE0VzJBUVR0MG45cUJpYWlabDlKS3JxZ3dWUTdKaHRtZVhsNmV0aTAxYWtn?oc=5",
       "source": "Emirates 24|7",
       "pubDate": "2026-12-08T12:10:00.000Z"
-    },
-    {
-      "title": "Gitex 2026: DIFC Courts unveils CourtX digital assistant and plans AI reviews for non-Muslim wills",
-      "link": "https://www.thenationalnews.com/future/technology/2026/12/08/gitex-2026-difc-courts-unveils-courtx-digital-assistant-and-plans-ai-reviews-for-non-muslim-wills/",
-      "source": "The National",
-      "pubDate": "2026-12-08T12:04:01.000Z"
-    },
-    {
-      "title": "UAE issues new rules for AI use in federal government",
-      "link": "https://www.thenationalnews.com/news/uae/2026/12/08/uae-issues-new-rules-for-ai-use-in-federal-government/",
-      "source": "The National",
-      "pubDate": "2026-12-08T11:11:50.000Z"
     },
     {
       "title": "UAE Government issues Federal Decree-Law regulating use of artificial intelligence systems by federal entities",
@@ -366,7 +408,7 @@
       "title": "Gitex Dubai summit to focus on AI race, infrastructure and global security",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQclRlN05SbDdBVEozZk5Od3pJN2RocVVPQjhsZWdDM0pOSC02UVpETmNIOUpCaUkyclRJVTNWdHhiYUhDcHdaUkFRV2o1RFdpVUJKUXVXLTdTMW9DVlREM3puQ19IY25JTXB4SUFjYnRIRUlVcHhzeldCVVZOTEhYd29Icnlfd3hUeXVjTkRfWFZPU0pfNlgwVUhsZi0zMEtiTk9UUDZhR2pDTmdmNXF4N2QtR1JnZw?oc=5",
       "source": "Zawya",
-      "pubDate": "2026-12-07T04:08:48.000Z"
+      "pubDate": "2026-12-07T04:08:26.000Z"
     },
     {
       "title": "Dubai brings together 50-plus entities at GITEX 2026 to showcase AI-powered government vision",
@@ -504,7 +546,7 @@
       "title": "Google faces class action lawsuit from US parents over use of AI in schools",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcTY1c1JrM0t1Y3B4TWNxWTBEcGVJM21vQVpPR1lBVW44RDFFOWhfd2VQUExwdFhZM0JneDVNODBEWTg4UUc4Z3FwbmF5OE1GekJpUE1iQzBEbV9oOGJzdnBXdy1rbU1pOElMLXdVdV80YW5MbDJqYnkybGx1bzY2bGVtMzFGeFJ2NWFCcmZFT210dEhUR0lVZkpxVWg0UUpUck50NDdfaTFxSXpjOVlIVjBjX3ZTSDE5RWhN0gHLAUFVX3lxTE05U2JWb3djSmxBcG5iRDc5ZkNJOV82eFVaR25tVkgyR200OHlCS2Zwa3JEMmFiRjktQmEwS3UtbUpCYmlpbGs4OWEzUUlIWXVkcThzQmZDY0FudVBhWHY2cTdmemE0UmFERGFTOWlqR202S0JsMVBtVXNWaXVLR3ZJWDREbjFZVTVsRWhlQWtvNEJpTHdzM1lNQVhZS1pMT2J0ZHpIc2p1SUtQZHVYYTFsdGtjZkhiMko4akxKbDZuUWlLamdZeTV2ZlFn?oc=5",
       "source": "Gulf News",
-      "pubDate": "2026-12-02T06:44:02.000Z"
+      "pubDate": "2026-12-02T08:00:00.000Z"
     },
     {
       "title": "Why cyber security will overshadow AI at Dubai's Gitex Global",
@@ -585,12 +627,6 @@
       "pubDate": "2026-11-27T13:03:12.000Z"
     },
     {
-      "title": "Emirates Drug Establishment explores AI applications in drug discovery and regulatory assessment",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGJZSnF5TmF1ekktTEdHU3hPbG9CSHFfZmlSRnEzODNETXlxblVuYlBvNjZjNUE2Y0ZXLWRHUy1Ta3NxOFFHd1ZyU3duSGlmMFY2bzBLXzJNUUc1NmhCZHZua2RhT2lXOVhuTnhXZ0NRUkx3Y0JlQ1FHdWZUQXdHaDFoNjBGZUV3al9Xazg1aVh0dGtOVmx2czV2Yy1keDVqUUxQZWNia2hFR2pVVWdGSks2UkRLUUVtRjExcU9KVG1ZYUxnWFVadEtZdlBtMzZGOExaYkVOU2FjRHc?oc=5",
-      "source": "Zawya",
-      "pubDate": "2026-11-27T12:12:00.000Z"
-    },
-    {
       "title": "UAE launches strategic technology partnerships to equip over 80,000 government employees with Agentic AI skills",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNY0JjSXdwenRlNXM4QzMtLXRfYmhvcVFPZ0NtNUN0RzYyMGxFaWpBQU0wLUZDd1E5a1ZjeS1ZQ2s0Ynd2dTNuSTA1Ym9GWkhvSTZGaVh4dGNxQXBTQTJ1NTNpOFNlb3FFVC1Tdk02TjNvUzNyYnNaUVI4RTNZT21UcXR4bGdXVVlvVUo1NG9CZDRwZUQ1TEJEZ1dXR0hoQmg1XzR6dVNCbUJuZEZXWDJCcXJvblBHSnQ1c1c4OElUbXljY0dLY0dIV084QUExd0hUeHJtN0YyTmg4ZG1hYkt6UNIB8AFBVV95cUxPZExyMG56ZjlCTmVqVTVRV0pYZmtwRVJLSlRDb2p3NkRJSm14WmRaUEhaVEdWYkZONUlybXBpblhxVDZJLXZxbmJ1WHQybVJoMWRkQzBxM1NYSUYzMGJkMG1sOVU1SmJYSGdGb3FxR3ZZb0VWUGlMdWdJZmhWc3g1ME1zQk5iMlZrZTlTbHJNN1Z2cW9IcURrR2pudlg1X1ZsUVFJWHBtZVczcFNKVUdWQVVsZDhlV21jbF82MFJDVEtMWm1ZVThMeFFoWTNZaFNYTkM2Z0NrZGg4T2tIU3ZjbnROUk5XMEtLNDNQWUdIdFk?oc=5",
       "source": "Gulf News",
@@ -619,6 +655,12 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS1Z6R1ZJT1FQZ1dJdkd2RVBNNVFLQmxYMVJXMTREbWxuOER5bV9OQlk5dUJBTDJRam9HdW1jRHBUZHJIVjc3ejEzT2h3eU9vaDdXLUlzVzR0cDNvdVItMmxmM1RmNnQ4WWNpalU3MFhaOENGLWJBYzFxb3dKUWtJUDNEVDJkejI5NnpxZDVRSVJ0a01LY0lRd2lNNGFfU19NenF5VkYxR05fUWc5TTVlQ3BlMFBROFFpUExBbHpxVXo4Nko0cm1vcmFHN0w?oc=5",
       "source": "The National",
       "pubDate": "2026-11-27T09:16:28.000Z"
+    },
+    {
+      "title": "Emirates Drug Establishment explores AI applications in drug discovery and regulatory assessment",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGJZSnF5TmF1ekktTEdHU3hPbG9CSHFfZmlSRnEzODNETXlxblVuYlBvNjZjNUE2Y0ZXLWRHUy1Ta3NxOFFHd1ZyU3duSGlmMFY2bzBLXzJNUUc1NmhCZHZua2RhT2lXOVhuTnhXZ0NRUkx3Y0JlQ1FHdWZUQXdHaDFoNjBGZUV3al9Xazg1aVh0dGtOVmx2czV2Yy1keDVqUUxQZWNia2hFR2pVVWdGSks2UkRLUUVtRjExcU9KVG1ZYUxnWFVadEtZdlBtMzZGOExaYkVOU2FjRHc?oc=5",
+      "source": "Zawya",
+      "pubDate": "2026-11-27T08:00:00.000Z"
     },
     {
       "title": "UAE enlists 17 AI partners in push to transform 50% of government operations",
@@ -655,12 +697,6 @@
       "link": "https://www.khaleejtimes.com/business/nearly-half-of-uae-consumers-use-ai-agents-to-make-shopping-decisions-on-their-behalf-says-new-study",
       "source": "Khaleej Times",
       "pubDate": "2026-11-26T10:54:57.000Z"
-    },
-    {
-      "title": "UAE Cabinet approves Agentic AI strategy, sets March 2027 launch for government AI concierge Mira",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTTk2LXp0WElqWkZJLWVZRkRWMjhHeVNPLXZsUTVzamZxcUR5UjViOERJT3VoanJxRGZ3WXYwQzFRSEk1U2ZBdTZRWU9QRGtmUTJMRDRJRHotZ2Q5c3VwLWN4SEF4NS11ZlNsOHVvbHZqOGhSQ0h0cGNZNktBTHVHT0NVT1NidzBIemJEclhkc18tb0FzZDhsWFFadmZxZHhRM2RLaXFNNlJGaE9uenJQQ2NhdjYxSVVZamFmOV95UFZrLTAtNGJPbC1CUEhzZk0?oc=5",
-      "source": "Gulf Business",
-      "pubDate": "2026-11-26T09:33:18.000Z"
     },
     {
       "title": "86% of UAE employees take on more responsibilities as AI reshapes jobs",
@@ -717,16 +753,16 @@
       "pubDate": "2026-11-25T10:30:18.000Z"
     },
     {
-      "title": "Dubai-based PrettyJobs brings video introductions and AI matching to job seekers worldwide",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdkVfbmJ1cUdiX3lRX3lNaG8zODhmTTVZblM4RHVCanFsRVMyaUdxN3NfVlNBaEN1bEJlR1BCeFBRMm1WbVBPRU84ckdRUWdfMktha2hCV2hQb0QtU2o4bnNJOVgzMmhma1FRcDR5Vi1BWWlseUhUeTZDdm1CMk8xYTNtbmRKUnI5eHdQa2VxVjZuM0lmd0ZmNnRSYlE2UmFFRXM1WnR1MVdrQlEwX0RZUHlDR1pSUTFfczVpNWt0ZS0yQ2VPRXU4LW1n0gHSAUFVX3lxTE1Na3ZqYmZuQ2M4M3FsMDg4TzZ3M1RtZjhLNXp4bUxqX200bGhzYVd0REZRMURJc1FOMExvWERIMTRySk5xUnhKbGI1eWRjaEdyZWJFSkROS09jYUQzTHJTZFRiR01rZkdRZEc2ell5U0VtVTM1c3dFUHQyVkhrQk9USDlDTWV4SDI5clBLTDBVQXRidTVCOEZWdTlVQjFGdHF0WW12alVBckhsbGV4ZEM1UlV1bXEzZkJ6bXFCdl84RkhCN3E3dG9qVXZkSjBZdzR2dw?oc=5",
-      "source": "Khaleej Times",
-      "pubDate": "2026-11-25T09:52:50.000Z"
-    },
-    {
       "title": "Only 24% of UAE AI chiefs control investment decisions as governance delays adoption: IBM",
       "link": "https://www.khaleejtimes.com/business/only-24-of-uae-ai-chiefs-control-investment-decisions-as-governance-delays-adoption-ibm",
       "source": "Khaleej Times",
       "pubDate": "2026-11-25T09:08:55.000Z"
+    },
+    {
+      "title": "Dubai-based PrettyJobs brings video introductions and AI matching to job seekers worldwide",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdkVfbmJ1cUdiX3lRX3lNaG8zODhmTTVZblM4RHVCanFsRVMyaUdxN3NfVlNBaEN1bEJlR1BCeFBRMm1WbVBPRU84ckdRUWdfMktha2hCV2hQb0QtU2o4bnNJOVgzMmhma1FRcDR5Vi1BWWlseUhUeTZDdm1CMk8xYTNtbmRKUnI5eHdQa2VxVjZuM0lmd0ZmNnRSYlE2UmFFRXM1WnR1MVdrQlEwX0RZUHlDR1pSUTFfczVpNWt0ZS0yQ2VPRXU4LW1n0gHSAUFVX3lxTE1Na3ZqYmZuQ2M4M3FsMDg4TzZ3M1RtZjhLNXp4bUxqX200bGhzYVd0REZRMURJc1FOMExvWERIMTRySk5xUnhKbGI1eWRjaEdyZWJFSkROS09jYUQzTHJTZFRiR01rZkdRZEc2ell5U0VtVTM1c3dFUHQyVkhrQk9USDlDTWV4SDI5clBLTDBVQXRidTVCOEZWdTlVQjFGdHF0WW12alVBckhsbGV4ZEM1UlV1bXEzZkJ6bXFCdl84RkhCN3E3dG9qVXZkSjBZdzR2dw?oc=5",
+      "source": "Khaleej Times",
+      "pubDate": "2026-11-25T08:00:00.000Z"
     },
     {
       "title": "AI-enabled platform for government services launched in Dubai",
@@ -831,6 +867,12 @@
       "pubDate": "2026-11-23T08:26:47.000Z"
     },
     {
+      "title": "University of Dubai, AIJRF announce guide to agentic AI governance | Emirates News Agency",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSUg5X2tISmozbzVZQURsVGtMT3Ntc2JOd2JJbjA4TjV2YXNxZExRVHJadUlPdUF4WmhVazN3bnlFZVhPdU5MZlhFUFgwclBNNjhLUHRESlExSVZlOXR2SGN6VHFIY0pjLUp3OEU5VVdpbWlpbW9oVGc4ZEhxQ0FBR1NvdXZPOEZHUXVn?oc=5",
+      "source": "WAM",
+      "pubDate": "2026-11-23T08:00:00.000Z"
+    },
+    {
       "title": "UAE launches mira, AI assistant for government services; available from March 2027",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYnY2bm5YT1hISmJrWlZEUUo0SDZOWW9kWDl2djN2RDh2b0pUbjFLTHU3QXhWTEVCZWJ3dElydlZQTDV2eTh1VWRocDYtRkNvdC1KVE5ScE8wUkJKV2I3UjI5aFdKb3hhWGVpNFBra29RWkMzb2FVNk1hd3VxaTJfZ3llZ0hiVGs1aG5Tc3BUWVV3VlQxbjJhN2JheG5aZ9IBsAFBVV95cUxOZjdwX1hBTF9sRnFHWUpzOGFsTTJsbjY5U2NGaDlRQVI0OGItSGFUY0V5U19lVG1HLXBESTFGWHM5ZnhuZHZzLU5uODI1UXhNbzBXQzY1V09zMWJZS2hvbWtTWFJvV0d3S0xfSExfV2RQUHBXQVZxeGE3MmJSb0U3aVlPMzZxck1ILXRtazkwcHBpVGMwaXY0dWFZeXZ1WUZfRjdTLTlPN0pvcFJTOUxvMg?oc=5",
       "source": "Gulf News",
@@ -841,12 +883,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3BhZlpaaWYtYmxncTdXUC1ES0kyd2NNWWRQTTR4b180SVVXQXMwcmpGamx6WEp6Sl9wN2JRQktJclpyMTRHbU5Wa3FMQkY2WlA4TWtmYnhMQWRweGdnWTUwLVJ3cHg0SUx0QjRYUm5LdlhYZGZwa1hmRGdzZ1kwVlcxNFIzNTk2OU9EeXY5VUVhdlBZTDdEclJCVlNDUWRhVEFwN2tIZWFDOF9iWnRpaVlrNXFyRFVHaU81bzNmaWpDVXpCR0JMMmZhaFYwTnBrZHd2NNIB5AFBVV95cUxNUjRYbnNlYmlGNzdDNk9lUklVSlVsNGVQZ0hKT0hjSXBTNUl0ODVUNERqUUxpb2hHRGFGdHhwbGFPY0g0RGx5clJwRVdnWHhqSXZtX2N2T0w1RTFlTHVoY2lFTzVQRXVuZmY5dEI2TW1kMUN0UTg3dzhKV3JsaU9tX3hob1cxc1BwY3J6T3JXdlUxdW1qRkszRFRjelVhNEZnMUNvNUFBNEQ1YktmVEd0YVhCTV90Rkc0N0dVMGd0QWJHREJpYXdWb1BSdGdINDVIcDFOX0ZBU3lSOWNCcUJNQ2hBNy0?oc=5",
       "source": "Gulf News",
       "pubDate": "2026-11-23T08:00:00.000Z"
-    },
-    {
-      "title": "University of Dubai, AIJRF announce guide to agentic AI governance | Emirates News Agency",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSUg5X2tISmozbzVZQURsVGtMT3Ntc2JOd2JJbjA4TjV2YXNxZExRVHJadUlPdUF4WmhVazN3bnlFZVhPdU5MZlhFUFgwclBNNjhLUHRESlExSVZlOXR2SGN6VHFIY0pjLUp3OEU5VVdpbWlpbW9oVGc4ZEhxQ0FBR1NvdXZPOEZHUXVn?oc=5",
-      "source": "WAM",
-      "pubDate": "2026-11-23T07:36:43.000Z"
     },
     {
       "title": "University of Dubai and AIJRF launch first Arab guide on agentic AI governance with 5 Arab universities",
@@ -1107,12 +1143,6 @@
       "pubDate": "2026-11-15T08:00:00.000Z"
     },
     {
-      "title": "UAE jobs: What skills do employers want most? AI not among top 10 requirements",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYWhvZXJTeEVaRGdrMHBIMFNwS0FSc2lSRUZJMkdtSG5vSllUckxqMVIzVE1ROVNwYm5uclUzTHJqZ0lWTVFPcnVjMzI2Ry1jX0tHUThDNVhtN1FsTV9yTHFFc2dXS05lTkw1SG13Y2ZTUkVkUFQtRmJLYlJickUzNHl6TjRidTR0VXhJTzZn0gGWAUFVX3lxTE04UmpVYmR4bU5BZDFFc05YdVJUaE55MDhUMG9LMDFlYlg2WU9QbFZEMkxGXzdSRm13aHp3emVXdHVwaU03NmpRZGlqczk4MG13cXo2YU1VR1ZLV1dIQURpQUEyS0J6YXBtQjhZQWt5U09CZGtkTjFKWmhDeHZnVmVzd3JGNlc2NzFkcUZZV3B4a0FrMkJjdw?oc=5",
-      "source": "Khaleej Times",
-      "pubDate": "2026-11-14T08:00:00.000Z"
-    },
-    {
       "title": "MBRSG launches fourth cohort of ‘Artificial Intelligence Ethics in the Age of Agentic AI’ programme in collaboration with IEEE",
       "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPNVBEQnVfVzd3Y1hSMl96NmtGOTBtSUo0N1YwZmNLMXJaS3R2eWRMNUFGSjdfMXpoZFdzT2ZBZzdENnJPQnBVN2k1dklFaFJXYUhZZFNkd0lCRjVncFIwX3VJUUdmRHJSenh1SVV2aVU5UTVkVVdMVDlad3pKY01DX2lXenBlRlVha185R1NKQ0pJa2NZbmN2SmE4d3Z5M3VkQmxuWnhqNGJXUlZtbEVsWnBhTWtWS2FmN1cxa0xMSzFzeEV1bWRzQzlvNGFyNFR3OTg1eFdCeGVsM3Z1MGRUa2RkMlBuNXgzWXE2enBYYlRRc3ZTcXZOSmRkQnp5VkNFTHdrdFNrSGV1djZzalJqMTYyNTE?oc=5",
       "source": "Zawya",
@@ -1135,6 +1165,12 @@
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNejFMbVlTTUNqb2VYZ3pISmdyekdGNnJWdjdkbFZ0Y0RDUDFLNXJJMVhacTctRVk0d01ZY3pGenVQcHY3R3daUFhZc08zMEdYN2t5NmRtanNuZTNDZExBdTFvbkpXNlZBcGhGUXNlb2hzZmxKM2MtR1BpTVdZOTExLUtXcXE2V3NaUU54TXd3?oc=5",
       "source": "WAM",
       "pubDate": "2026-11-12T11:30:22.000Z"
+    },
+    {
+      "title": "UAE jobs: What skills do employers want most? AI not among top 10 requirements",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQYWhvZXJTeEVaRGdrMHBIMFNwS0FSc2lSRUZJMkdtSG5vSllUckxqMVIzVE1ROVNwYm5uclUzTHJqZ0lWTVFPcnVjMzI2Ry1jX0tHUThDNVhtN1FsTV9yTHFFc2dXS05lTkw1SG13Y2ZTUkVkUFQtRmJLYlJickUzNHl6TjRidTR0VXhJTzZn0gGWAUFVX3lxTE04UmpVYmR4bU5BZDFFc05YdVJUaE55MDhUMG9LMDFlYlg2WU9QbFZEMkxGXzdSRm13aHp3emVXdHVwaU03NmpRZGlqczk4MG13cXo2YU1VR1ZLV1dIQURpQUEyS0J6YXBtQjhZQWt5U09CZGtkTjFKWmhDeHZnVmVzd3JGNlc2NzFkcUZZV3B4a0FrMkJjdw?oc=5",
+      "source": "Khaleej Times",
+      "pubDate": "2026-11-12T08:00:00.000Z"
     },
     {
       "title": "UAE showcases AI tool that interviews patients before they meet doctors",

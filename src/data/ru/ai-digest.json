@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-10T11:54:14.781Z",
+  "updatedAt": "2026-12-10T15:55:28.794Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Обзор MWS AI Cowork: ИИ-агент для решения офисных задач",
+      "link": "https://habr.com/ru/companies/ru_mts/articles/1118466/?utm_campaign=1118466&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-10T14:26:01.000Z"
+    },
+    {
+      "title": "targetai выпустил ИИ-платформу управления знаниями atlas для приложений клиентского сервиса",
+      "link": "https://www.cnews.ru/news/line/2026-12-10_targetai_vypustil_ii-platformu",
+      "source": "CNews",
+      "pubDate": "2026-12-10T14:25:00.000Z"
+    },
+    {
+      "title": "Дневник 1С-разработчика об ИИ. Запись 2: как работать с GPT и DeepSeek на выгрузке конфигурации",
+      "link": "https://habr.com/ru/companies/infostart/articles/1118476/?utm_campaign=1118476&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-10T13:45:29.000Z"
+    },
+    {
+      "title": "Начали делать Text2SQL, закончили ИИ-агентом-аналитиком",
+      "link": "https://habr.com/ru/companies/alfa/articles/1117868/?utm_campaign=1117868&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-10T13:13:43.000Z"
+    },
+    {
+      "title": "Российский разработчик цифровых платформ Fairy Walls создает ИИ-экосистему для топ-менеджеров Ближнего Востока",
+      "link": "https://www.cnews.ru/news/line/2026-12-10_rossijskij_razrabotchik_tsifrovyh",
+      "source": "CNews",
+      "pubDate": "2026-12-10T12:52:00.000Z"
+    },
+    {
+      "title": "Новая модель в Token Factory и улучшенный ИИ-агент aish: обновления продуктов Selectel в ноябре",
+      "link": "https://habr.com/ru/companies/selectel/articles/1118394/?utm_campaign=1118394&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-10T12:01:13.000Z"
+    },
     {
       "title": "AI-native SDLC. Как снизить затраты на разработку ИТ-систем с помощью ИИ-агентов",
       "link": "https://habr.com/ru/companies/korus_consulting/articles/1118390/?utm_campaign=1118390&utm_source=habrahabr&utm_medium=rss",
@@ -1765,42 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-11-27_kazhdyj_chetvertyj_otechestvennyj",
       "source": "CNews",
       "pubDate": "2026-11-27T09:16:00.000Z"
-    },
-    {
-      "title": "RED Security: на теневых форумах за год в пять раз выросло число предложений ИИ-инструментов для кибератак",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_red_security_na_tenevyh_forumah",
-      "source": "CNews",
-      "pubDate": "2026-11-27T09:10:00.000Z"
-    },
-    {
-      "title": "Скрытая угроза: 97% российских компаний сталкивались с проблемами из-за неконтролируемого использования ИИ сотрудниками",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_skrytaya_ugroza_97_rossijskih",
-      "source": "CNews",
-      "pubDate": "2026-11-27T09:05:00.000Z"
-    },
-    {
-      "title": "AutoTavern, или как ИИ-агенты сами научились обыгрывать всех в Hearthstone",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1112500/?utm_campaign=1112500&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T09:01:28.000Z"
-    },
-    {
-      "title": "«Точка Банк» стал доступен в «Алисе AI» для бизнеса",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_tochka_bank_stal_dostupen",
-      "source": "CNews",
-      "pubDate": "2026-11-27T09:00:00.000Z"
-    },
-    {
-      "title": "Workflow разработки с ИИ – что изменилось",
-      "link": "https://habr.com/ru/companies/oleg-bunin/articles/1112570/?utm_campaign=1112570&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T08:38:51.000Z"
-    },
-    {
-      "title": "Мониторинг ИТ-инфраструктуры на AIoT платформе: отдали ТЗ ИИ-агенту и получили готовое приложение",
-      "link": "https://habr.com/ru/articles/1112990/?utm_campaign=1112990&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T07:47:44.000Z"
     }
   ]
 }
