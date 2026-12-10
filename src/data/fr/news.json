@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T15:26:38.243Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · franceinfo · Le Figaro · Egora · Le Parisien · Les Échos · Ouest-France · Sud Ouest · Libération · Europe 1 · 20 Minutes · Hospimedia · Les Numériques",
+  "updatedAt": "2026-12-10T17:14:28.716Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · franceinfo · Les Numériques · Le Parisien · Les Échos · Egora · Ouest-France · Sud Ouest · Libération · 20 Minutes · Europe 1",
   "items": [
     {
       "title": "Pourquoi les chiffres de consommation d’eau de ChatGPT sont trompeurs",
@@ -530,18 +530,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQU25MSE51Mk95Y3lnWm1RRHpDRURGWnpJUEV0RGpaWThZRl9ybkNWU1RMQjhZYmVGVFkyeXBpSWZ6SGg4di1nRDhhUWdWLXdZcG4wT19fSWlCdy1PQ0VFUDR3VElfelBUZWlEYWFqQUd4ZkxDVnpnUXRHM011WlIxMHNPQmtjSUl0eWZuMDgyaExYWmlrczE0TFg0Q0VSTl9sTlU5elZXT2x6VDRLTlVHOVNFNHB1MHQ2UTR3aEVSMkRfdFJ2UnBRMjNid2hrVmpiWU5pag?oc=5",
       "source": "Sud Ouest",
       "pubDate": "2026-11-11T17:30:00.000Z"
-    },
-    {
-      "title": "Diagnostic contesté, traitement refusé : quand l'IA bouscule la consultation médicale",
-      "link": "http://www.lequotidiendumedecin.fr/sante-societe/e-sante/diagnostic-conteste-traitement-refuse-quand-lia-bouscule-la-consultation-medicale",
-      "source": "Le Quotidien du Médecin",
-      "pubDate": "2026-11-10T16:30:58.000Z"
-    },
-    {
-      "title": "Repérage du mélanome en pharmacie : une expérimentation prometteuse sans IA",
-      "link": "http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/reperage-du-melanome-en-pharmacie-une-experimentation-prometteuse-sans-ia",
-      "source": "Le Quotidien du Pharmacien",
-      "pubDate": "2026-11-10T15:51:52.000Z"
     }
   ]
 }
