@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T11:10:55.199Z",
+  "updatedAt": "2026-12-10T13:07:29.906Z",
   "source": "Медвестник·Vademecum",
   "items": [
     {
@@ -477,15 +477,15 @@
       "pubDate": "2026-11-23T14:35:57.000Z"
     },
     {
-      "title": "Разработан фреймворк для оценки траекторного темпа старения",
-      "link": "https://www.vademec.ru/news/2026/11/23/razrabotan-freymvork-dlya-otsenki-traektornogo-tempa-stareniya/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-23T09:00:00.000Z"
-    },
-    {
       "title": "Половина медорганизаций считает управление ИИ одной из главных уязвимостей",
       "link": "https://medvestnik.ru/content/news/polovina-medorganizacii-schitaet-upravlenie-ii-odnoi-iz-glavnyh-uyazvimostei.html",
       "source": "Медвестник",
+      "pubDate": "2026-11-23T09:00:00.000Z"
+    },
+    {
+      "title": "Разработан фреймворк для оценки траекторного темпа старения",
+      "link": "https://www.vademec.ru/news/2026/11/23/razrabotan-freymvork-dlya-otsenki-traektornogo-tempa-stareniya/",
+      "source": "Vademecum",
       "pubDate": "2026-11-23T09:00:00.000Z"
     },
     {
