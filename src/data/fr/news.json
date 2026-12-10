@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T04:27:22.440Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · franceinfo · Egora · Le Parisien · Les Échos · Ouest-France · Sud Ouest · Hospimedia · Libération · 20 Minutes · Europe 1",
+  "updatedAt": "2026-12-10T06:32:18.560Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · franceinfo · Le Parisien · Les Échos · Ouest-France · Sud Ouest · Libération · 20 Minutes · Europe 1 · Egora",
   "items": [
     {
       "title": "Face aux dangers de l’IA, la France renforce sa capacité d’évaluation des nouveaux modèles",
@@ -536,12 +536,6 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTmE0Q3BIQ3NrOHptTGdMRWUwM0VxaTZWR2xXQW04Y3l3SWpLZWZfY0ZHNW5ETXRhd2VaQnB5V0N4TVZQQi1ZZzFDYVhsVXhMU0ZaZzBLVTMxN0xtR2x4ZVphbWRvalp3SWpBZ0VZZTRoVEdESHlaZDNwaTgyZHNucTk5STB5WEVjSS12dExoWHVha1RKd2I5OWFqS05zV2tqNnBITGN0T25EQUJEWU1vQUlB?oc=5",
       "source": "DSIH",
       "pubDate": "2026-11-10T07:15:00.000Z"
-    },
-    {
-      "title": "Quand l’IA a raison, à quoi sert encore le médecin ? La réponse d’un oncologue et chercheur en intelligence artificielle",
-      "link": "https://sante.lefigaro.fr/social/sante-publique/quand-l-ia-a-raison-a-quoi-sert-encore-le-medecin-la-reponse-d-un-oncologue-et-chercheur-en-intelligence-artificielle-20261110",
-      "source": "Le Figaro",
-      "pubDate": "2026-11-10T05:15:00.000Z"
     }
   ]
 }
