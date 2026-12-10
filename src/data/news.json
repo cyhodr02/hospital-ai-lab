@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-10T04:58:30.975Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 한국경제 · 메디파나뉴스 · 메디팜스투데이 · AI타임스 · 연합뉴스 · 뉴시스 · 보건복지부",
+  "updatedAt": "2026-12-10T06:57:24.486Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 한국경제 · 메디파나뉴스 · 메디팜스투데이 · AI타임스 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제 · 디지털투데이",
   "items": [
+    {
+      "title": "'AI 반도체 왕좌' 엔비디아 무슨 일…사업 리스크 경고 3건서 11건으로",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721948",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-10T15:44:37.000Z"
+    },
+    {
+      "title": "스포티파이, AI로 음악 산업 급변 속 조직 개편...400명 감원",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218292",
+      "source": "AI타임스",
+      "pubDate": "2026-12-10T15:07:15.000Z"
+    },
+    {
+      "title": "에이아이트릭스 “실측 안 해도 허가 범위”…바이탈케어 해석 정면 반박",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045381",
+      "source": "청년의사",
+      "pubDate": "2026-12-10T14:56:41.000Z"
+    },
+    {
+      "title": "식약처, ‘긴급 도입 의료기기’ 안정 공급 체계 구축",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243507",
+      "source": "라포르시안",
+      "pubDate": "2026-12-10T14:50:00.000Z"
+    },
+    {
+      "title": "씨어스, 엣지케어와 AI 환자 모니터링 사업 협력…“요양병원 시장 공략”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243501",
+      "source": "라포르시안",
+      "pubDate": "2026-12-10T14:37:46.000Z"
+    },
+    {
+      "title": "\"뇌파·맥파로 정신건강 위험도 평가한다\"",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200527",
+      "source": "의협신문",
+      "pubDate": "2026-12-10T14:37:00.000Z"
+    },
+    {
+      "title": "딥노이드, KMI에 검진 결과지 오류 탐지 ‘딥리뷰’ 공급",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243502",
+      "source": "라포르시안",
+      "pubDate": "2026-12-10T13:00:00.000Z"
+    },
     {
       "title": "메디컬아이피, RSNA 2026서 의료영상 AI 해외 협력 모색",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045375",
@@ -31,6 +73,12 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018608",
       "source": "의학신문",
       "pubDate": "2026-12-10T11:55:20.000Z"
+    },
+    {
+      "title": "뷰웍스, 회로 노이즈 학습 ‘노이즈엑스 AI’ X-ray 화질 개선",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243503",
+      "source": "라포르시안",
+      "pubDate": "2026-12-10T11:55:00.000Z"
     },
     {
       "title": "딥노이드, KMI에 검진 결과지 오류 탐지 AI ‘딥리뷰’ 첫 공급",
@@ -133,6 +181,12 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018549",
       "source": "의학신문",
       "pubDate": "2026-12-10T08:50:51.000Z"
+    },
+    {
+      "title": "루닛, 유방암 위험 예측 AI 美 FDA 허가 재도전",
+      "link": "https://www.mk.co.kr/news/it/12230997",
+      "source": "매일경제",
+      "pubDate": "2026-12-10T06:09:23.000Z"
     },
     {
       "title": "국가폐암검진 AI 판독보조 확대되나...개정 권고안에 ‘강한 권고’",
@@ -6333,60 +6387,6 @@
       "link": "https://zdnet.co.kr/view/?no=20261121081600",
       "source": "ZDNet Korea",
       "pubDate": "2026-11-21T02:00:02.000Z"
-    },
-    {
-      "title": "“이런 시험은 차라리 없애는 게 낫다”…‘수능 창시자’의 뼈아픈 진단",
-      "link": "https://www.mk.co.kr/news/society/12215182",
-      "source": "매일경제",
-      "pubDate": "2026-11-21T00:41:19.000Z"
-    },
-    {
-      "title": "로크웰 오토메이션, 애질록스 인수 추진…피지컬 AI 강화",
-      "link": "https://zdnet.co.kr/view/?no=20261121091049",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-21T00:11:05.000Z"
-    },
-    {
-      "title": "병원 보안도 24시간…메타넷엑스, 맞춤형 AI 보안관제 '주목'",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253092",
-      "source": "병원신문",
-      "pubDate": "2026-11-20T23:10:00.000Z"
-    },
-    {
-      "title": "응급실 도착전 경고해준 AI…협심증 환자 살렸다[빠정예진]",
-      "link": "https://www.newsis.com/view/NISX20261116_0003870358",
-      "source": "뉴시스",
-      "pubDate": "2026-11-20T21:01:00.000Z"
-    },
-    {
-      "title": "양 제약지수 동반 하락, 타임X AI 상한가",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259434",
-      "source": "의약뉴스",
-      "pubDate": "2026-11-20T17:58:06.000Z"
-    },
-    {
-      "title": "부민병원, 목소리로 심부전 위험 감지하는 AI 연구 착수",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99042",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-20T17:28:02.000Z"
-    },
-    {
-      "title": "제약바이오협, 하반기 윤리경영 워크숍...CSO 규제부터 AI 마케팅까지",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549491",
-      "source": "약사공론",
-      "pubDate": "2026-11-20T17:14:11.000Z"
-    },
-    {
-      "title": "오픈AI, 코덱스로 챗GPT 성능 문제 자동 진단·수정안 작성",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217626",
-      "source": "AI타임스",
-      "pubDate": "2026-11-20T16:47:37.000Z"
-    },
-    {
-      "title": "AI가 먼저 걸렀다…스팸 데이터 개방으로 대량 악성문자·스팸전화 수신 전 차단",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217628",
-      "source": "AI타임스",
-      "pubDate": "2026-11-20T16:02:08.000Z"
     }
   ]
 }
