@@ -1,16 +1,24 @@
 {
-  "checkedAt": "2026-12-09T19:32:05.735Z",
+  "checkedAt": "2026-12-10T19:56:27.950Z",
   "total": 157,
-  "ok": 155,
-  "unknown": 2,
+  "ok": 153,
+  "unknown": 4,
   "unknownList": [
     {
       "url": "https://shirobon.net/doubt/r06/007-q023-00-00-i/",
       "status": 403
     },
     {
+      "url": "https://www.iryou.teikyouseido.mhlw.go.jp/",
+      "status": 403
+    },
+    {
       "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307",
       "status": 403
+    },
+    {
+      "url": "https://www.who.int/publications/i/item/9789240084759",
+      "status": 400
     }
   ],
   "dead": []
