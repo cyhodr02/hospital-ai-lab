@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-10T09:00:31.412Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · 遠見雜誌 · BBC 中文 · 科技橘報 · 醫療新聞網",
+  "updatedAt": "2026-12-10T11:21:18.938Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 遠見雜誌 · 科技橘報 · 醫療新聞網",
   "items": [
+    {
+      "title": "「健康台灣」5年489億，賴清德：明年邁入第二階段，持續推動至2029",
+      "link": "https://www.gvm.com.tw/article/135252",
+      "source": "遠見雜誌",
+      "pubDate": "2026-12-10T10:22:00.000Z"
+    },
+    {
+      "title": "東吳大學辦詩詞AI歌曲競賽 考驗聲韻配合與個人觀點",
+      "link": "https://www.cna.com.tw/news/ahel/202612100246.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-10T09:32:14.000Z"
+    },
     {
       "title": "中研院表揚年輕學者 AI醫療與神經科學研究成焦點",
       "link": "https://news.ltn.com.tw/news/life/breakingnews/5668939",
@@ -1189,18 +1201,6 @@
       "link": "https://health.ettoday.net/news/3270153",
       "source": "ETtoday",
       "pubDate": "2026-11-11T03:45:00.000Z"
-    },
-    {
-      "title": "兼顧資安與實務 今年12月起實施長照資訊系統強化身分驗證機制",
-      "link": "https://www.mohw.gov.tw/cp-16-88432-1.html",
-      "source": "衛生福利部",
-      "pubDate": "2026-11-10T11:12:00.000Z"
-    },
-    {
-      "title": "台灣睽違20年再辦世界內科醫學會 將發表AI醫療台北聲明",
-      "link": "https://health.ettoday.net/news/3269789",
-      "source": "ETtoday",
-      "pubDate": "2026-11-10T10:34:00.000Z"
     }
   ]
 }
