@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-09T23:46:08.666Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Le Parisien · Egora · Hospimedia · Sud Ouest · Les Échos · Ouest-France · franceinfo · Libération · 20 Minutes · France 24 · Europe 1 · Les Numériques · Le Monde",
+  "updatedAt": "2026-12-10T00:51:21.662Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · franceinfo · Egora · Le Parisien · Les Échos · Ouest-France · Sud Ouest · Hospimedia · Libération · 20 Minutes · Europe 1",
   "items": [
     {
       "title": "Face aux dangers de l’IA, la France renforce sa capacité d’évaluation des nouveaux modèles",
@@ -542,25 +542,6 @@
       "link": "https://sante.lefigaro.fr/social/sante-publique/quand-l-ia-a-raison-a-quoi-sert-encore-le-medecin-la-reponse-d-un-oncologue-et-chercheur-en-intelligence-artificielle-20261110",
       "source": "Le Figaro",
       "pubDate": "2026-11-10T05:15:00.000Z"
-    },
-    {
-      "title": "DPI et logiciels métiers : où réside l’information de référence ?",
-      "link": "https://dsih.fr/articles/6461/dpi-et-logiciels-metiers-ou-reside-linformation-de-reference",
-      "source": "DSIH",
-      "pubDate": "2026-11-10T00:00:00.000Z"
-    },
-    {
-      "title": "IA médicale : des modèles performants, mais pour quelle prédiction ?",
-      "link": "https://dsih.fr/articles/6459/ia-medicale-des-modeles-performants-mais-pour-quelle-prediction",
-      "source": "DSIH",
-      "pubDate": "2026-11-10T00:00:00.000Z"
-    },
-    {
-      "title": "Nouvelle-Aquitaine : Égide Santé Réseau, un réseau régional pour sécuriser les échanges de données de santé",
-      "link": "https://dsih.fr/articles/6458/nouvelle-aquitaine-egide-sante-reseau-un-reseau-regional-pour-securiser-les-echanges-de-donnees-de-sante",
-      "source": "DSIH",
-      "pubDate": "2026-11-10T00:00:00.000Z",
-      "tier": "B"
     }
   ]
 }
