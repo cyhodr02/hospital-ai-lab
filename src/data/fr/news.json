@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-10T06:32:18.560Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · franceinfo · Le Parisien · Les Échos · Ouest-France · Sud Ouest · Libération · 20 Minutes · Europe 1 · Egora",
+  "updatedAt": "2026-12-10T08:58:41.382Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · franceinfo · Le Figaro · Egora · Le Parisien · Les Échos · Ouest-France · Sud Ouest · Libération · Europe 1 · 20 Minutes",
   "items": [
+    {
+      "title": "INFO RADIO FRANCE. L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
+      "link": "https://www.franceinfo.fr/sante/hopital/info-radio-france-l-ia-de-google-suspecte-de-surcharger-les-centres-de-regulation-du-samu-les-appels-en-forte-hausse-sur-un-an_8323029.html#xtor=RSS-3-%5Bsante%5D",
+      "source": "franceinfo",
+      "pubDate": "2026-12-10T06:56:04.000Z"
+    },
+    {
+      "title": "«Technostress» et syndrome de l’imposteur : l’IA, une nouvelle source de burn out?",
+      "link": "https://sante.lefigaro.fr/psychologie/technostress-et-syndrome-de-l-imposteur-l-ia-une-nouvelle-source-de-burn-out-20261210",
+      "source": "Le Figaro",
+      "pubDate": "2026-12-10T06:30:00.000Z"
+    },
     {
       "title": "Face aux dangers de l’IA, la France renforce sa capacité d’évaluation des nouveaux modèles",
       "link": "https://www.lemonde.fr/pixels/article/2026/12/09/face-aux-dangers-de-l-ia-la-france-renforce-sa-capacite-d-evaluation-des-nouveaux-modeles_6819824_4408996.html",
@@ -524,18 +536,6 @@
       "link": "http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/medicament/reperage-du-melanome-en-pharmacie-une-experimentation-prometteuse-sans-ia",
       "source": "Le Quotidien du Pharmacien",
       "pubDate": "2026-11-10T15:51:52.000Z"
-    },
-    {
-      "title": "Pour identifier un champignon, \"l'IA ne pourra jamais remplacer l'œil et les sens humains\", met en garde un pharmacien",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNRXZTNnR0cklhMWNKd3RkY25YZWpDYmJlYnhwQzY1UkU4bFk2UDRYV2oyQTIyVTExNWNwT0lERFM1LXdIdHJDMTMtYnpxZkRkaklxQm9ZM2RZSmMwbEpPcTBKRmFFX1NwU0Y1NmYyeFNNdVRuQmYxa0szM0oxQ3JVaTBPTWc0bFE1NF9kTTRfNVdNcGExa2thQlk5cTFvSWFUbWdsaV9LUEJ3bTdzeS1ZdVNuT3ZSVVlSbXhiQllaSGNvMENOWl9KOGV4TmhJb1ZEb1U4MWhpdW1iZl9lUGJCQ1A0bVRRSHU4ODEyVnUtZw?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-11-10T08:00:00.000Z"
-    },
-    {
-      "title": "L’avenir des soins de santé : conjuguer intelligence artificielle et interopérabilité",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTmE0Q3BIQ3NrOHptTGdMRWUwM0VxaTZWR2xXQW04Y3l3SWpLZWZfY0ZHNW5ETXRhd2VaQnB5V0N4TVZQQi1ZZzFDYVhsVXhMU0ZaZzBLVTMxN0xtR2x4ZVphbWRvalp3SWpBZ0VZZTRoVEdESHlaZDNwaTgyZHNucTk5STB5WEVjSS12dExoWHVha1RKd2I5OWFqS05zV2tqNnBITGN0T25EQUJEWU1vQUlB?oc=5",
-      "source": "DSIH",
-      "pubDate": "2026-11-10T07:15:00.000Z"
     }
   ]
 }
