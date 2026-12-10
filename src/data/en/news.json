@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-09T22:44:20.440Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · The New York Times · Radiology Business · BBC News · Healthcare Business Today · TechCrunch",
+  "updatedAt": "2026-12-10T00:43:44.638Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · TechCrunch · NEJM AI · The New York Times · Radiology Business · Healthcare Business Today · BBC News",
   "items": [
+    {
+      "title": "12 health systems that offer 24/7 virtual care with AI triage",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/12-health-systems-that-offer-24-7-virtual-care-with-ai-triage/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-09T23:12:03.000Z"
+    },
     {
       "title": "AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z",
       "link": "https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/",
@@ -1429,24 +1435,6 @@
       "link": "https://www.statnews.com/2026/11/10/ai-health-advice-accuracy-messaging-risk-behavioral-benchmarking/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-11-10T09:30:00.000Z"
-    },
-    {
-      "title": "Large language models show potential in MRI protocoling",
-      "link": "https://radiologybusiness.com/topics/artificial-intelligence/large-language-models-show-potential-mri-protocoling",
-      "source": "Radiology Business",
-      "pubDate": "2026-11-10T00:10:55.000Z"
-    },
-    {
-      "title": "Physician Training for the AI Era",
-      "link": "https://jamanetwork.com/journals/jama/fullarticle/2855358",
-      "source": "JAMA Network",
-      "pubDate": "2026-11-10T00:00:00.000Z"
-    },
-    {
-      "title": "Ardent Health’s chief consumer officer departs after 5 years",
-      "link": "https://www.beckershospitalreview.com/hospital-executive-moves/ardent-healths-chief-consumer-officer-departs-after-5-years/",
-      "source": "Becker's Hospital Review",
-      "pubDate": "2026-11-09T22:48:31.000Z"
     }
   ]
 }
