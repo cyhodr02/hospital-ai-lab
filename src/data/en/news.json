@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-10T07:20:07.325Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · TechCrunch · NEJM AI · The New York Times · Radiology Business · Healthcare Business Today · BBC News",
+  "updatedAt": "2026-12-10T09:43:23.260Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · NEJM AI · The New York Times · BBC News · Healthcare Business Today",
   "items": [
     {
       "title": "AI Analysis of Routine Heart Scans Could Help Spot Patients at Risk for Heart Failure, Study Finds",
@@ -1441,12 +1441,6 @@
       "link": "https://hitconsultant.net/2026/11/10/zus-health-raises-33-million-series-b-connected-healthcare-ai-platform/",
       "source": "HIT Consultant",
       "pubDate": "2026-11-10T16:11:00.000Z"
-    },
-    {
-      "title": "Opinion: AI’s health advice can be accurate and still make us sicker",
-      "link": "https://www.statnews.com/2026/11/10/ai-health-advice-accuracy-messaging-risk-behavioral-benchmarking/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-10T09:30:00.000Z"
     }
   ]
 }
