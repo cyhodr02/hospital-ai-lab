@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-08T07:54:37.814Z",
+  "updatedAt": "2026-12-10T08:44:53.733Z",
   "items": [
+    {
+      "title": "Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)",
+      "link": "https://www.cnil.fr/fr/mise-en-demeure-dgfip",
+      "pubDate": "2026-12-10",
+      "kind": "IA, santé et données",
+      "status": "CNIL"
+    },
     {
       "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
       "link": "https://www.cnil.fr/fr/paname",
