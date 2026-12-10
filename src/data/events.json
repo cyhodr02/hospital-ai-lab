@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-10T02:24:57.508Z",
+  "updatedAt": "2026-12-10T06:19:26.325Z",
   "items": [
+    {
+      "title": "씨어스, 엣지케어와 AI 환자 모니터링 사업 협력…“요양병원 시장 공략”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243501",
+      "source": "라포르시안",
+      "pubDate": "2026-12-10T14:37:46.000Z"
+    },
+    {
+      "title": "제조 현장 바꿀 AI 인재 키운다…경남 이노베이션아카데미 출범",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721869",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-10T14:00:00.000Z"
+    },
+    {
+      "title": "과기정통부, 지역 AI 대전환 가속…2.3조원 규모 R&D 본격 추진",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721867",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-10T14:00:00.000Z"
+    },
+    {
+      "title": "메디컬아이피, RSNA 2026서 의료영상 AI 해외 협력 모색",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045375",
+      "source": "청년의사",
+      "pubDate": "2026-12-10T12:18:26.000Z"
+    },
+    {
+      "title": "심평원, 인간 중심 AI 업무혁신·국민소통 강화",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018608",
+      "source": "의학신문",
+      "pubDate": "2026-12-10T11:55:20.000Z"
+    },
+    {
+      "title": "연세대의대·하버드의대 공동연구팀, 다학제 암 진료 모방 AI 모델 개발",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243488",
+      "source": "라포르시안",
+      "pubDate": "2026-12-10T11:35:00.000Z"
+    },
     {
       "title": "셀트리온, 현장 주도 업무혁신 성과 공유",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99476",
@@ -1882,46 +1918,6 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=415565",
       "source": "메디칼업저버",
       "pubDate": "2026-11-18T11:21:36.000Z"
-    },
-    {
-      "title": "政, 의료현장-헬스케어 AI 민간 투자 연결 지원",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415548",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-18T11:20:50.000Z"
-    },
-    {
-      "title": "휴머노이드 수술보조로봇에 ‘AI 두뇌’ 더할까…삼성서울병원의 도전",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044652",
-      "source": "청년의사",
-      "pubDate": "2026-11-18T11:20:33.000Z"
-    },
-    {
-      "title": "지·필·공 AX 가속화 위한 업무협약 체결",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=252936",
-      "source": "병원신문",
-      "pubDate": "2026-11-18T10:00:00.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "화이자 \"2030년 최대 경쟁자는 중국 바이오기업\"",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=80873",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-18T08:51:07.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "엔비디아 실적콜에 등장한 이 남자…젠슨 황 후계자 될까",
-      "link": "https://zdnet.co.kr/view/?no=20261118152050",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-18T07:12:49.000Z"
-    },
-    {
-      "title": "지역·필수·공공 의료 AX 가속화 위해 의료 현장-헬스케어 AI 민간 투자 연결 지원",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492577&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-11-18T01:05:00.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 약사공론 · 디지털투데이 · ZDNet Korea"
