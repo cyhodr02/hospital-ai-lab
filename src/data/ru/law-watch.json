@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-09T19:35:39.873Z",
+  "checkedAt": "2026-12-10T19:59:02.887Z",
   "readOk": 5,
   "total": 5,
   "laws": [
@@ -11,7 +11,7 @@
       "current": "2026-07-26",
       "pending": true,
       "changed": false,
-      "lastRead": "2026-12-09T19:35:32.284Z",
+      "lastRead": "2026-12-10T19:58:54.866Z",
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "current": "2026-08-04",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-09T19:35:33.795Z",
+      "lastRead": "2026-12-10T19:58:56.548Z",
       "error": null
     },
     {
@@ -30,10 +30,10 @@
       "name": "КоАП РФ (ст. 13.11)",
       "baseline": "2026-08-04",
       "baselinePending": false,
-      "current": "2026-08-04",
-      "pending": false,
-      "changed": false,
-      "lastRead": "2026-12-09T19:35:35.852Z",
+      "current": "2026-11-30",
+      "pending": true,
+      "changed": true,
+      "lastRead": "2026-12-10T19:58:58.860Z",
       "error": null
     },
     {
@@ -44,7 +44,7 @@
       "current": "2025-04-07",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-09T19:35:37.268Z",
+      "lastRead": "2026-12-10T19:59:00.259Z",
       "error": null
     },
     {
@@ -55,7 +55,7 @@
       "current": "2026-05-08",
       "pending": true,
       "changed": false,
-      "lastRead": "2026-12-09T19:35:38.673Z",
+      "lastRead": "2026-12-10T19:59:01.688Z",
       "error": null
     }
   ]
