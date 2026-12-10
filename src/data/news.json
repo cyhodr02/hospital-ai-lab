@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-10T03:02:04.683Z",
+  "updatedAt": "2026-12-10T04:58:30.975Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 한국경제 · 메디파나뉴스 · 메디팜스투데이 · AI타임스 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "메디컬아이피, RSNA 2026서 의료영상 AI 해외 협력 모색",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045375",
+      "source": "청년의사",
+      "pubDate": "2026-12-10T12:18:26.000Z"
+    },
+    {
+      "title": "\"약사국가시험 공정성·신뢰도 제고한다\" 법안 연이어 등장",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551055",
+      "source": "약사공론",
+      "pubDate": "2026-12-10T12:00:00.000Z"
+    },
+    {
+      "title": "질병청, 감염병 위험정보 AI로 조기 탐지…위기소통 역량 강화",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018607",
+      "source": "의학신문",
+      "pubDate": "2026-12-10T11:55:27.000Z"
+    },
+    {
+      "title": "여러 ‘AI 에이전트’ 협력 암 환자 치료 방향 결정한다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018610",
+      "source": "의학신문",
+      "pubDate": "2026-12-10T11:55:25.000Z"
+    },
+    {
+      "title": "심평원, 인간 중심 AI 업무혁신·국민소통 강화",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018608",
+      "source": "의학신문",
+      "pubDate": "2026-12-10T11:55:20.000Z"
+    },
     {
       "title": "딥노이드, KMI에 검진 결과지 오류 탐지 AI ‘딥리뷰’ 첫 공급",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218286",
@@ -6357,40 +6387,6 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=217628",
       "source": "AI타임스",
       "pubDate": "2026-11-20T16:02:08.000Z"
-    },
-    {
-      "title": "한림대성심병원, 휴머노이드 로봇 '병원 적응' 테스트",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415657",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-20T15:36:07.000Z"
-    },
-    {
-      "title": "의대생이 본 10년 뒤 AI 진료? \"동등 주체\" 답변 '27.5%' 달해",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200162",
-      "source": "의협신문",
-      "pubDate": "2026-11-20T15:21:00.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "AZ 오픈이노베이션, 몰큐브·빌드진 선정…글로벌 R&D 지원",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422322",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-20T15:14:08.000Z"
-    },
-    {
-      "title": "'병원 일' 배우는 로봇…한림대성심병원 현장 적응 시험 '눈길'",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253087",
-      "source": "병원신문",
-      "pubDate": "2026-11-20T14:45:24.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "엔티엘헬스케어, 메디카서 유럽 AI 자궁경부암 검진 효율화 논의",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242713",
-      "source": "라포르시안",
-      "pubDate": "2026-11-20T13:40:00.000Z"
     }
   ]
 }
