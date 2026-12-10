@@ -1,35 +1,91 @@
 {
-  "checkedAt": "2026-12-09T19:56:35.494Z",
+  "checkedAt": "2026-12-10T20:15:41.242Z",
   "total": 130,
-  "ok": 121,
-  "unknown": 9,
+  "ok": 106,
+  "unknown": 24,
   "unknownList": [
     {
-      "url": "https://www.garant.ru/products/ipo/prime/doc/71776120/",
+      "url": "https://www.mos.ru/news/item/110822073/",
       "status": 403
     },
     {
-      "url": "https://www.garant.ru/products/ipo/prime/doc/400599833/",
-      "status": 403
-    },
-    {
-      "url": "https://www.garant.ru/hotlaw/federal/1839032/",
-      "status": 403
-    },
-    {
-      "url": "https://minzdrav.gov.ru/poleznye-resursy/natsionalnye-proekty-rossii-prodolzhitelnaya-i-aktivnaya-zhizn-novye-tehnologii-sberezheniya-zdorovya",
+      "url": "https://www.vademec.ru/news/2026/08/18/moskovskaya-oblast-zakupit-superkompyutery-dlya-uskoreniya-raboty-meditsinskikh-ii/",
       "status": 0
     },
     {
-      "url": "https://www.garant.ru/products/ipo/prime/doc/414102657/",
+      "url": "https://www.vademec.ru/news/2026/08/24/spk-razrabotal-proekt-trudovoy-funktsii-medrabotnikov-po-ispolzovaniyu-ii/",
+      "status": 0
+    },
+    {
+      "url": "https://www.vademec.ru/news/2026/05/23/ii-v-zdravookhranenii-daydzhest-vademecum-za-17-23-maya-2026-goda/",
+      "status": 0
+    },
+    {
+      "url": "https://www.mos.ru/news/item/175489073/",
       "status": 403
+    },
+    {
+      "url": "https://www.vademec.ru/news/2026/08/24/niiozmm-razrabotaet-sistemu-otsenki-medtekhnologiy-na-osnove-dannykh-realnoy-praktiki/",
+      "status": 0
+    },
+    {
+      "url": "https://www.vademec.ru/news/2026/09/16/podmoskove-zakupit-12-ii-platform-dlya-tsifrovykh-proektov-za-704-2-mln-rubley/",
+      "status": 0
+    },
+    {
+      "url": "https://www.vademec.ru/news/2026/09/24/ii-agent-openai-vzlomal-portal-meditsinskoy-statistiki-avstralii/",
+      "status": 0
+    },
+    {
+      "url": "https://www.vademec.ru/news/2026/09/29/issledovanie-ispolzovanie-sppvr-v-poliklinikakh-mozhet-sokrashchat-zatraty-na-18-mln-rubley-v-god/",
+      "status": 0
+    },
+    {
+      "url": "https://www.mos.ru/mayor/themes/16042050/",
+      "status": 403
+    },
+    {
+      "url": "https://www.vademec.ru/news/2026/10/01/molodye-lyudi-zadayushchie-ii-voprosy-o-zdorove-chashche-pokazyvayut-priznaki-trevogi-i-depressii/",
+      "status": 0
     },
     {
       "url": "https://habr.com/ru/articles/1099004/",
       "status": 403
     },
     {
-      "url": "https://minzdrav.gov.ru/news/2026/10/20/33149-mihail-murashko-i-german-gref-predstavili-novoe-otechestvennoe-prilozhenie-hudeem-na-zdorovie",
+      "url": "https://www.vademec.ru/news/2026/10/15/uchenye-predlozhili-fiksirovat-raskhozhdeniya-mezhdu-vrachom-i-ii-dlya-povysheniya-prozrachnosti-i-o/",
+      "status": 0
+    },
+    {
+      "url": "https://www.vademec.ru/news/2026/10/28/issledovanie-75-meditsinskikh-ii-otvetov-soderzhat-farm-brend/",
+      "status": 0
+    },
+    {
+      "url": "https://www.vademec.ru/news/2026/10/26/meta-analiz-kontrol-vracha-za-klinicheskim-ii-ne-garantiruet-bezopasnost/",
+      "status": 0
+    },
+    {
+      "url": "https://www.pomph.ru/jour/article/view/244",
+      "status": 0
+    },
+    {
+      "url": "https://www.vademec.ru/news/2026/11/02/analitiki-12-4-studentov-medikov-i-ordinatorov-zagruzhali-dannye-realnykh-patsientov-v-ii-servisy/",
+      "status": 0
+    },
+    {
+      "url": "https://www.vademec.ru/news/2026/11/05/uchenye-tochnost-i-ekonomiya-vremeni-ne-garantiruyut-bezopasnogo-vnedreniya-generativnogo-ii-v-klini/",
+      "status": 0
+    },
+    {
+      "url": "https://vademec.ru/news/2026/11/11/tsniioiz-predstavil-metodicheskie-rekomendatsii-po-vnedreniyu-medizdeliy-s-ii/",
+      "status": 0
+    },
+    {
+      "url": "https://vademec.ru/news/2026/11/14/ii-v-zdravookhranenii-daydzhest-vademecum-za-9-14-noyabrya-2026-goda/",
+      "status": 0
+    },
+    {
+      "url": "https://www.vademec.ru/news/2026/11/12/chechenskaya-respublika-pervoy-v-rf-prinyala-politiku-ispolzovaniya-ii-v-zdravookhranenii/",
       "status": 0
     },
     {
@@ -37,7 +93,11 @@
       "status": 0
     },
     {
-      "url": "https://minzdrav.gov.ru/",
+      "url": "https://www.vademec.ru/news/2026/11/20/uchenye-predlozhili-novuyu-model-otsenki-tsifrovoy-zrelosti-medorganizatsiy/",
+      "status": 0
+    },
+    {
+      "url": "https://vademec.ru/news/2026/11/21/ii-v-zdravookhranenii-daydzhest-vademecum-za-16-21-noyabrya-2026-goda/",
       "status": 0
     }
   ],
