@@ -1,12 +1,18 @@
 {
-  "updatedAt": "2026-12-10T16:18:08.882Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · TechCrunch · NEJM AI · The New York Times · BBC News · Radiology Business · Healthcare Business Today",
+  "updatedAt": "2026-12-10T18:07:13.610Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · TechCrunch · The New York Times · BBC News · Radiology Business · Healthcare Business Today",
   "items": [
     {
       "title": "Turning Your ITSM Platform into a Strategic Asset: A Framework for Reducing IT Incidents and Preparing for AI",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/turning-your-itsm-platform-into-a-strategic-asset-a-framework-for-reducing-it-incidents-and-preparing-for-ai/",
       "source": "Becker's Hospital Review",
       "pubDate": "2026-12-10T16:04:52.000Z"
+    },
+    {
+      "title": "Health systems look to ambulatory care, AI to fuel growth",
+      "link": "https://www.healthcaredive.com/news/health-systems-look-to-ambulatory-care-ai-to-fuel-growth/876970/",
+      "source": "Healthcare Dive",
+      "pubDate": "2026-12-10T16:01:52.000Z"
     },
     {
       "title": "13 healthcare organizations helping shape Epic’s next wave of technology",
@@ -1429,48 +1435,6 @@
       "link": "https://medcitynews.com/2026/11/ouras-buys-counsel-for-625m-but-will-payers-and-consumers-get-on-board/",
       "source": "MedCity News",
       "pubDate": "2026-11-11T00:12:49.000Z"
-    },
-    {
-      "title": "Charta Health Raises $55M to Establish Pre-Claim Ground Truth Across Providers and Payers",
-      "link": "https://hitconsultant.net/2026/11/10/charta-health-raises-55-million-series-b-ai-medical-chart-review-insight-partners/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-10T17:28:00.000Z"
-    },
-    {
-      "title": "STAT+: Men’s use of chatbots for therapy, and earnings season highlights",
-      "link": "https://www.statnews.com/2026/11/10/chatbots-for-men-and-earnings-highlights-health-tech/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-10T17:18:42.000Z"
-    },
-    {
-      "title": "STAT+: Oura to acquire Counsel Health for $625 million, placing a big bet on AI care",
-      "link": "https://www.statnews.com/2026/11/10/oura-acquires-counsel-health-big-bet-ai-care/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-10T17:14:42.000Z"
-    },
-    {
-      "title": "Physicians underestimate patient comfort with AI by 20 points: Gallup",
-      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/physicians-underestimate-patient-comfort-with-ai-by-20-points-gallup/",
-      "source": "Becker's Hospital Review",
-      "pubDate": "2026-11-10T17:06:46.000Z"
-    },
-    {
-      "title": "Charta Health raises $55M Series B funding ahead of launch",
-      "link": "https://www.beckershospitalreview.com/finance/charta-health-raises-55m-series-b-funding-ahead-of-launch/",
-      "source": "Becker's Hospital Review",
-      "pubDate": "2026-11-10T17:05:17.000Z"
-    },
-    {
-      "title": "7 healthcare experts on adopting AI tools",
-      "link": "https://www.healthcaredive.com/news/8-healthcare-experts-on-adopting-ai-tools-virtual-event/874130/",
-      "source": "Healthcare Dive",
-      "pubDate": "2026-11-10T16:50:23.000Z"
-    },
-    {
-      "title": "New Campaign Wants AI Applications To Look Beyond Speed",
-      "link": "https://medcitynews.com/2026/11/new-campaign-wants-ai-applications-to-look-beyond-speed/",
-      "source": "MedCity News",
-      "pubDate": "2026-11-10T16:32:38.000Z"
     }
   ]
 }
