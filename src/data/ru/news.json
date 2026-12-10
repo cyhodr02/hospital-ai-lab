@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T06:19:00.889Z",
+  "updatedAt": "2026-12-10T11:10:55.199Z",
   "source": "Медвестник·Vademecum",
   "items": [
     {
@@ -477,15 +477,15 @@
       "pubDate": "2026-11-23T14:35:57.000Z"
     },
     {
-      "title": "Половина медорганизаций считает управление ИИ одной из главных уязвимостей",
-      "link": "https://medvestnik.ru/content/news/polovina-medorganizacii-schitaet-upravlenie-ii-odnoi-iz-glavnyh-uyazvimostei.html",
-      "source": "Медвестник",
-      "pubDate": "2026-11-23T09:00:00.000Z"
-    },
-    {
       "title": "Разработан фреймворк для оценки траекторного темпа старения",
       "link": "https://www.vademec.ru/news/2026/11/23/razrabotan-freymvork-dlya-otsenki-traektornogo-tempa-stareniya/",
       "source": "Vademecum",
+      "pubDate": "2026-11-23T09:00:00.000Z"
+    },
+    {
+      "title": "Половина медорганизаций считает управление ИИ одной из главных уязвимостей",
+      "link": "https://medvestnik.ru/content/news/polovina-medorganizacii-schitaet-upravlenie-ii-odnoi-iz-glavnyh-uyazvimostei.html",
+      "source": "Медвестник",
       "pubDate": "2026-11-23T09:00:00.000Z"
     },
     {
@@ -722,18 +722,6 @@
       "link": "https://www.vademec.ru/news/2026/11/11/fda-odobrilo-pervuyu-v-mire-sistemu-vnutrisosudistogo-uzi-na-osnove-ii-s-ispolzovaniem-tekhnologiy-n/",
       "source": "Vademecum",
       "pubDate": "2026-11-11T09:00:00.000Z"
-    },
-    {
-      "title": "Аналитики: самыми часто упоминаемыми в ответах ИИ-агентов фармкомпаниями стали «Фармстандарт», «Р-Фарм» и «Биокад»",
-      "link": "https://www.vademec.ru/news/2026/11/10/analitiki-samymi-chasto-upominaemymi-v-otvetakh-ii-agentov-farmkompaniyami-stali-farmstandart-r-farm/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-10T09:00:00.000Z"
-    },
-    {
-      "title": "Пять LLM сдали тест программы подготовки докторов фармацевтических наук с точностью 89–91%",
-      "link": "https://www.vademec.ru/news/2026/11/10/pyat-llm-sdali-test-programmy-podgotovki-doktorov-farmatsevticheskikh-nauk-s-tochnostyu-89-91/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-10T09:00:00.000Z"
     }
   ]
 }
