@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-10T02:14:47.084Z",
-  "source": "中央社 · 衛生福利部 · 食品藥物管理署 · iThome · 經濟日報 · Heho健康 · 新頭殼 · 中央廣播電臺",
+  "updatedAt": "2026-12-10T06:10:53.965Z",
+  "source": "中央社 · 衛生福利部 · 食品藥物管理署 · iThome · 科技橘報",
   "items": [
+    {
+      "title": "AI 同事有公司信箱，但員工資料預設零存取：Gemini 代理進駐 Workspace，授權要像帶新人",
+      "link": "https://techorange.com/2026/12/10/ai-coworkers-get-company-email-accounts/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "source": "科技橘報",
+      "pubDate": "2026-12-10T04:42:35.000Z"
+    },
     {
       "title": "AWS要為AI代理改造IT基礎架構（上）：升級算力與網路，用DuckDB重整分析核心",
       "link": "https://www.ithome.com.tw/news/181169",
@@ -211,6 +217,12 @@
       "link": "https://www.mohw.gov.tw/cp-16-88677-1.html",
       "source": "衛生福利部",
       "pubDate": "2026-12-03T04:00:00.000Z"
+    },
+    {
+      "title": "AI科技走入聽力照護 醫療科技展打造多聲道聆聽實驗",
+      "link": "https://www.healthnews.com.tw/article/70579",
+      "source": "健康醫療網",
+      "pubDate": "2026-12-03T03:30:00.000Z"
     },
     {
       "title": "美國現場／企業不敢放手讓AI Agent上場，AWS執行長點名三道關卡",
