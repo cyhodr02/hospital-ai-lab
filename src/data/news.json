@@ -1,12 +1,102 @@
 {
-  "updatedAt": "2026-12-10T00:20:29.409Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 매일경제 · 보건복지부",
+  "updatedAt": "2026-12-10T03:02:04.683Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 한국경제 · 메디파나뉴스 · 메디팜스투데이 · AI타임스 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "딥노이드, KMI에 검진 결과지 오류 탐지 AI ‘딥리뷰’ 첫 공급",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218286",
+      "source": "AI타임스",
+      "pubDate": "2026-12-10T11:50:26.000Z"
+    },
+    {
+      "title": "AI가 신약을 설계해도…빅파마가 기초과학에 주목하는 이유",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423744",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-10T11:50:00.000Z"
+    },
+    {
+      "title": "연세대의대·하버드의대 공동연구팀, 다학제 암 진료 모방 AI 모델 개발",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243488",
+      "source": "라포르시안",
+      "pubDate": "2026-12-10T11:35:00.000Z"
+    },
+    {
+      "title": "질병청, AI 기반 감염병 위기소통 강화…디지털·AI 소통 분야 4개 상 수상",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243491",
+      "source": "라포르시안",
+      "pubDate": "2026-12-10T11:19:46.000Z"
+    },
+    {
+      "title": "긴급도입 의료기기 안정 공급 체계 구축",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018564",
+      "source": "의학신문",
+      "pubDate": "2026-12-10T11:00:43.000Z"
+    },
+    {
+      "title": "HEM파마, CES서 AI 장 건강관리 플랫폼 공개",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423859",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-10T10:52:32.000Z"
+    },
+    {
+      "title": "에이아이트릭스, “바이탈케어 19종 실측 의무 해석은 근거 없어”",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99483",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-10T10:44:36.000Z"
+    },
+    {
+      "title": "셀트리온, 현장 주도 업무혁신 성과 공유",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99476",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-10T10:32:27.000Z"
+    },
+    {
+      "title": "뇌파·맥파 분석하는 AI…정신건강 조기 선별 가능성 열어",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99472",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-10T10:27:32.000Z"
+    },
+    {
+      "title": "프로티나·지아이이노베이션, 다중표적 항체 신약 공동개발 계약",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81561",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-10T10:26:08.000Z"
+    },
+    {
+      "title": "AI 에이전트 협업으로 암 치료전략 정밀도 높인다",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99470",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-10T10:23:00.000Z"
+    },
+    {
+      "title": "식약처, 긴급도입 의료기기 공급체계 정비",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99471",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-10T10:21:57.000Z"
+    },
+    {
+      "title": "AI끼리 협업해 암 치료전략 짠다…간암 예측 정확도 79.5%",
+      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541307",
+      "source": "메디팜스투데이",
+      "pubDate": "2026-12-10T10:13:54.000Z"
+    },
+    {
+      "title": "의료진처럼 협력하는 AI…암 다학제 진료의 새로운 가능성",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423853",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-10T10:04:37.000Z"
+    },
     {
       "title": "심평원 노사, AI 시대 인간 중심 업무혁신 위한 공동 인권선언",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243479",
       "source": "라포르시안",
       "pubDate": "2026-12-10T09:05:00.000Z"
+    },
+    {
+      "title": "BMS 실험실 로봇·AI 도입 제휴",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018465",
+      "source": "의학신문",
+      "pubDate": "2026-12-10T09:00:00.000Z"
     },
     {
       "title": "에이아이트릭스 “바이탈케어 ‘19종 실측’ 요건, 고시·신청서 어디에도 없어”",
@@ -19,6 +109,90 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018531",
       "source": "의학신문",
       "pubDate": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "title": "국감 후 바이탈케어 도입병원 조사…에이아이트릭스 반박",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172490",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-10T03:00:00.000Z"
+    },
+    {
+      "title": "\"AI가 전문의처럼 분석\"…다학제 진료 모델 개발",
+      "link": "https://www.newsis.com/view/NISX20261210_0003903502",
+      "source": "뉴시스",
+      "pubDate": "2026-12-10T02:59:36.000Z"
+    },
+    {
+      "title": "뇌 칩 시장 달아오른다…머스크·올트먼에 스타 의사 가세",
+      "link": "https://www.yna.co.kr/view/AKR20261210100100009",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-10T02:35:51.000Z"
+    },
+    {
+      "title": "[바이오스냅] 식약처, 'AI 의사·약사' 의료기기 광고 행정처분 기준 마련",
+      "link": "https://www.yna.co.kr/view/AKR20261210094100017",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-10T02:18:38.000Z"
+    },
+    {
+      "title": "메디컬아이피, ‘RSNA 2026’서 의료 AI 해외 임상·사업 협력 논의",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=253969",
+      "source": "병원신문",
+      "pubDate": "2026-12-10T01:41:00.000Z"
+    },
+    {
+      "title": "\"검진 오류 잡아내는 AI\"…딥노이드, KMI 첫 공급",
+      "link": "https://www.newsis.com/view/NISX20261210_0003903218",
+      "source": "뉴시스",
+      "pubDate": "2026-12-10T01:33:20.000Z"
+    },
+    {
+      "title": "암 환자 다학제 진료도 AI가 한다…치료전략 예측 정확도 79.5%",
+      "link": "https://www.yna.co.kr/view/AKR20261210068700530",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-10T01:24:56.000Z"
+    },
+    {
+      "title": "다학제 진료, ‘AI 에이전트’가 한다",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=253965",
+      "source": "병원신문",
+      "pubDate": "2026-12-10T01:05:00.000Z"
+    },
+    {
+      "title": "[게시판] 질병청, 디지털·AI기반 국민소통으로 디지털 광고대상",
+      "link": "https://www.yna.co.kr/view/AKR20261210063900530",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-10T01:00:25.000Z"
+    },
+    {
+      "title": "관세청에 'AI 조사관' 뜬다…기업별 탈세 위험 진단",
+      "link": "https://www.yna.co.kr/view/AKR20261210065300002",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-10T01:00:09.000Z"
+    },
+    {
+      "title": "HEM파마, CES 2027에서 AI 장 건강 관리 플랫폼 첫 공개",
+      "link": "https://www.hankyung.com/article/202612101147i",
+      "source": "한국경제",
+      "pubDate": "2026-12-10T01:00:08.000Z"
+    },
+    {
+      "title": "고려대 의대생 창업팀, 범정부 공공데이터·AI 창업경진대회 왕중왕전 대상",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=253962",
+      "source": "병원신문",
+      "pubDate": "2026-12-10T00:59:00.000Z"
+    },
+    {
+      "title": "에이아이트릭스 고시 위반 반박…임상 근거 공개",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172481",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-10T00:32:33.000Z"
+    },
+    {
+      "title": "\"25만개 병상 겨냥\"…씨어스, AI 플랫폼 확장한다",
+      "link": "https://www.newsis.com/view/NISX20261210_0003903092",
+      "source": "뉴시스",
+      "pubDate": "2026-12-10T00:31:24.000Z"
     },
     {
       "title": "뷰웍스 저선량 엑스레이 AI 개선…회로 잡음까지 학습",
@@ -45,6 +219,12 @@
       "pubDate": "2026-12-09T22:00:03.000Z"
     },
     {
+      "title": "IBM 출신 AI 전문가가 꿈꾸는 의료기관 네트워크",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172349",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-09T20:20:00.000Z"
+    },
+    {
       "title": "흉부 CT 분석 시간 절반으로…딥노이드 AI 실증 성과",
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172474",
       "source": "메디칼타임즈",
@@ -53,12 +233,6 @@
     {
       "title": "기존 EMR에 AI 얹는다…아크릴 병원 사업 확대 본격화",
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172468",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-09T20:20:00.000Z"
-    },
-    {
-      "title": "IBM 출신 AI 전문가가 꿈꾸는 의료기관 네트워크",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172349",
       "source": "메디칼타임즈",
       "pubDate": "2026-12-09T20:20:00.000Z"
     },
@@ -6217,188 +6391,6 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=242713",
       "source": "라포르시안",
       "pubDate": "2026-11-20T13:40:00.000Z"
-    },
-    {
-      "title": "“전공의 수련, '가치 판단ㆍ책임' 중심으로 재편해야”",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259419",
-      "source": "의약뉴스",
-      "pubDate": "2026-11-20T12:37:54.000Z"
-    },
-    {
-      "title": "GC메디아이, 의료서비스 수익구조 다변화ㆍAI 유료화 추진",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259420",
-      "source": "의약뉴스",
-      "pubDate": "2026-11-20T12:37:32.000Z"
-    },
-    {
-      "title": "케어랩스 바비톡, AI 에이전트 스튜디오 'BaaS' 도입",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415645",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-20T12:30:31.000Z"
-    },
-    {
-      "title": "[카드뉴스] AI와 전문가 말이 다른데 전문가가 틀리면 누구 책임일까",
-      "link": "https://zdnet.co.kr/view/?no=20261120102440",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-20T12:29:45.000Z"
-    },
-    {
-      "title": "韓, 정밀의료 기반 넓히는 태국 주목…AI 신약개발 협력 제시",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422309",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-20T12:03:16.000Z"
-    },
-    {
-      "title": "한림대성심병원, 병원 맞춤형 휴머노이드 로봇 개발 속도",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044748",
-      "source": "청년의사",
-      "pubDate": "2026-11-20T12:02:23.000Z"
-    },
-    {
-      "title": "정부, AI 데이터센터 신속 구축 지원",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016910",
-      "source": "의학신문",
-      "pubDate": "2026-11-20T12:00:00.000Z"
-    },
-    {
-      "title": "지씨지놈, 핵심 검사 성장 가속…美 진출 기대감 확대",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422308",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-20T11:59:40.000Z"
-    },
-    {
-      "title": "제약바이오협회, CSO 규제 강화에 업계 대응 방안 모색",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=80955",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-20T11:30:44.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "AI가 진단 돕는 시대…전공의 수련에 닥친 '역량의 역설'",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422305",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-20T11:30:00.000Z"
-    },
-    {
-      "title": "바비톡, 말→AI 에이전트 설계 ‘BaaS’ 도입",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016948",
-      "source": "의학신문",
-      "pubDate": "2026-11-20T11:09:17.000Z"
-    },
-    {
-      "title": "[신간] 감정 노동의 뇌과학",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044741",
-      "source": "청년의사",
-      "pubDate": "2026-11-20T11:06:43.000Z"
-    },
-    {
-      "title": "제약바이오협, ‘윤리경영 워크숍’ 개최… CSO 규제·AI 마케팅 CP 점검",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242702",
-      "source": "라포르시안",
-      "pubDate": "2026-11-20T11:05:00.000Z"
-    },
-    {
-      "title": "바비톡, 사내 AI 에이전트 제작 플랫폼 ‘BaaS’ 전사 도입",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242691",
-      "source": "라포르시안",
-      "pubDate": "2026-11-20T11:02:44.000Z"
-    },
-    {
-      "title": "부민병원, 음성 기반 심혈관계 건강 모니터링 연구 추진",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016941",
-      "source": "의학신문",
-      "pubDate": "2026-11-20T10:52:08.000Z"
-    },
-    {
-      "title": "제약바이오협회, 윤리경영 워크숍 개최",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99036",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-20T10:25:47.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "MSD, AI 항암 신약 발굴 제휴",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016934",
-      "source": "의학신문",
-      "pubDate": "2026-11-20T10:23:44.000Z"
-    },
-    {
-      "title": "아스트라제네카, 바이오 스타트업 글로벌 지원 확대",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99034",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-20T10:21:19.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "병원행정관리자협회 CMC지회, AI 활용 학술 세미나 개최",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016928",
-      "source": "의학신문",
-      "pubDate": "2026-11-20T10:20:16.000Z"
-    },
-    {
-      "title": "퍼즐에이아이, ‘의무기록 자동화’ 솔루션 IR52 장영실상 수상",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016926",
-      "source": "의학신문",
-      "pubDate": "2026-11-20T10:20:07.000Z"
-    },
-    {
-      "title": "백스다임, 국가 첨단바이오 인재 양성 R&D 주관기관 선정",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242687",
-      "source": "라포르시안",
-      "pubDate": "2026-11-20T10:10:00.000Z"
-    },
-    {
-      "title": "제약바이오협회, CSO·AI 마케팅 규제 대응 논의",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422300",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-20T10:07:57.000Z"
-    },
-    {
-      "title": "트라이얼인포매틱스, '중소기업 R&D 우수성과 50선' 선정",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422298",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-20T10:04:04.000Z"
-    },
-    {
-      "title": "CG인바이츠, ‘mRNA 항암백신’ 국가신약개발 과제 선정",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016923",
-      "source": "의학신문",
-      "pubDate": "2026-11-20T09:59:56.000Z"
-    },
-    {
-      "title": "퍼즐에이아이, 의무기록 자동화 솔루션 ‘퍼즐젠’ 장영실상 수상",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242679",
-      "source": "라포르시안",
-      "pubDate": "2026-11-20T09:25:00.000Z"
-    },
-    {
-      "title": "[칼럼] 의료 AI 고속도로, 무엇으로 성과를 증명할 것인가",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044729",
-      "source": "청년의사",
-      "pubDate": "2026-11-20T09:23:38.000Z",
-      "popular": true,
-      "rank": 6
-    },
-    {
-      "title": "[AI리더의 서가] 일하는 AI 에이전트 설계하는 사람",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217287",
-      "source": "AI타임스",
-      "pubDate": "2026-11-20T09:00:00.000Z"
-    },
-    {
-      "title": "AI 부정행위 막는다…약사국시 응시제한 최대 5회 추진",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422291",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-20T08:36:09.000Z"
-    },
-    {
-      "title": "추수동장秋收冬藏-거두고 저장하는 일",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259417",
-      "source": "의약뉴스",
-      "pubDate": "2026-11-20T07:56:56.000Z"
     }
   ]
 }
