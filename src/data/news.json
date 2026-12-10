@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-10T21:29:49.119Z",
+  "updatedAt": "2026-12-10T23:34:47.001Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 한국경제 · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "SCL, 진단유전학회 희귀질환진단 심포지엄 참여",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045393",
+      "source": "청년의사",
+      "pubDate": "2026-12-11T07:48:41.000Z"
+    },
     {
       "title": "'신약개발 공장화' 내건 프로티나, 잇단 계약에 수익화 탄력",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81581",
@@ -13,6 +19,18 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416253",
       "source": "메디칼업저버",
       "pubDate": "2026-12-11T05:55:30.000Z"
+    },
+    {
+      "title": "[기자수첩] AI 위해 멀쩡한 환자 팔에 바늘 또 꽂으라는 역설",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018621",
+      "source": "의학신문",
+      "pubDate": "2026-12-11T05:50:00.000Z"
+    },
+    {
+      "title": "서초구, 생명보험사회공헌재단과 'AI 마음건강 상담서비스' 맞손",
+      "link": "https://www.yna.co.kr/view/AKR20261211013400004",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-10T21:59:05.000Z"
     },
     {
       "title": "유지보수망 뚫고 '몸값 흥정'까지…병원 랜섬웨어의 진화",
@@ -30,7 +48,9 @@
       "title": "외국인 환자에 한국 병원 추천하는 AI ‘인용 근거’ 제각각",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243524",
       "source": "라포르시안",
-      "pubDate": "2026-12-10T17:43:08.000Z"
+      "pubDate": "2026-12-10T17:43:08.000Z",
+      "popular": true,
+      "rank": 1
     },
     {
       "title": "메디컬아이피, RSNA 2026서 ‘K-검진’ 기반 정량 AI 청사진 제시",
@@ -180,7 +200,9 @@
       "title": "연세대의대·하버드의대 공동연구팀, 다학제 암 진료 모방 AI 모델 개발",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243488",
       "source": "라포르시안",
-      "pubDate": "2026-12-10T11:35:00.000Z"
+      "pubDate": "2026-12-10T11:35:00.000Z",
+      "popular": true,
+      "rank": 5
     },
     {
       "title": "질병청, AI 기반 감염병 위기소통 강화…디지털·AI 소통 분야 4개 상 수상",
@@ -210,7 +232,9 @@
       "title": "'인공지능, 보건소의 도전' 컨퍼런스 개최",
       "link": "https://www.khanews.com/news/articleView.html?idxno=253995",
       "source": "병원신문",
-      "pubDate": "2026-12-10T10:51:00.000Z"
+      "pubDate": "2026-12-10T10:51:00.000Z",
+      "popular": true,
+      "rank": 2
     },
     {
       "title": "에이아이트릭스, “바이탈케어 19종 실측 의무 해석은 근거 없어”",
@@ -226,7 +250,7 @@
       "source": "e-의료정보",
       "pubDate": "2026-12-10T10:32:27.000Z",
       "popular": true,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "뇌파·맥파 분석하는 AI…정신건강 조기 선별 가능성 열어",
@@ -282,7 +306,9 @@
       "title": "심평원 노사, AI 시대 인간 중심 업무혁신 위한 공동 인권선언",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243479",
       "source": "라포르시안",
-      "pubDate": "2026-12-10T09:05:00.000Z"
+      "pubDate": "2026-12-10T09:05:00.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "BMS 실험실 로봇·AI 도입 제휴",
@@ -376,7 +402,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-10T01:05:00.000Z",
       "popular": true,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "[게시판] 질병청, 디지털·AI기반 국민소통으로 디지털 광고대상",
@@ -6387,24 +6413,6 @@
       "link": "https://www.newsis.com/view/NISX20261123_0003878635",
       "source": "뉴시스",
       "pubDate": "2026-11-23T00:32:51.000Z"
-    },
-    {
-      "title": "호서대 학생들, 바이오헬스 AI 챔피언십 대상",
-      "link": "https://www.yna.co.kr/view/AKR20261123030900063",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-23T00:01:53.000Z"
-    },
-    {
-      "title": "고양시, AI·스마트 기술로 시민 건강 세심히 살핀다",
-      "link": "https://www.yna.co.kr/view/AKR20261123011900060",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-22T22:36:55.000Z"
-    },
-    {
-      "title": "[기고] AI와 로봇이 바꾸는 재활의료, 먼저 바뀌어야 할 것들",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253054",
-      "source": "병원신문",
-      "pubDate": "2026-11-22T21:00:00.000Z"
     }
   ]
 }
