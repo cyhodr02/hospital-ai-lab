@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-10T14:35:27.357Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · NEJM AI · The New York Times · BBC News · Healthcare Business Today",
+  "updatedAt": "2026-12-10T16:18:08.882Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · TechCrunch · NEJM AI · The New York Times · BBC News · Radiology Business · Healthcare Business Today",
   "items": [
+    {
+      "title": "Turning Your ITSM Platform into a Strategic Asset: A Framework for Reducing IT Incidents and Preparing for AI",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/turning-your-itsm-platform-into-a-strategic-asset-a-framework-for-reducing-it-incidents-and-preparing-for-ai/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-10T16:04:52.000Z"
+    },
+    {
+      "title": "13 healthcare organizations helping shape Epic’s next wave of technology",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/13-health-systems-helping-shape-epics-next-wave-of-technology/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-10T15:59:36.000Z"
+    },
     {
       "title": "STAT+: Health AI regulatory confusion continues, and FDA warns telehealth GLP-1 marketers",
       "link": "https://www.statnews.com/2026/12/10/ai-regulation-jared-seehafer-interview-glp1-marketing-health-tech/?utm_campaign=rss",
@@ -1459,12 +1471,6 @@
       "link": "https://medcitynews.com/2026/11/new-campaign-wants-ai-applications-to-look-beyond-speed/",
       "source": "MedCity News",
       "pubDate": "2026-11-10T16:32:38.000Z"
-    },
-    {
-      "title": "Zus Health Secures $33M to Scale AI-Native Health Data Infrastructure Beyond Legacy EHR Silos",
-      "link": "https://hitconsultant.net/2026/11/10/zus-health-raises-33-million-series-b-connected-healthcare-ai-platform/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-10T16:11:00.000Z"
     }
   ]
 }
