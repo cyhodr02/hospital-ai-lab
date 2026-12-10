@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-09T19:41:38.974Z",
-  "source": "Медвестник · Vademecum · Коммерсантъ · CNews · Rusbase · Ведомости · Фармвестник · Zdrav.ru · Независимая газета · Росздравнадзор · iXBT",
+  "updatedAt": "2026-12-10T06:19:00.889Z",
+  "source": "Медвестник·Vademecum",
   "items": [
+    {
+      "title": "ВЦИОМ рассказал о динамике доверия к врачам за 20 лет",
+      "link": "https://medvestnik.ru/content/news/vciom-rasskazal-o-dinamike-doveriya-k-vracham-za-20-let.html",
+      "source": "Медвестник",
+      "pubDate": "2026-12-10T09:00:00.000Z"
+    },
     {
       "title": "Для медицинского ИИ создали «чёрный ящик», который фиксирует каждое решение алгоритма",
       "link": "https://www.ixbt.com/news/2026/12/09/dlia-medicinskogo-ii-sozdali-cernyi-iashhik-kotoryi-fiksiruet-kazdoe-resenie-algoritma.html",
