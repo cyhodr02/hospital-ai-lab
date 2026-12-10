@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-10T08:08:49.307Z",
-  "source": "franceinfo·Le Monde·Le Parisien·ZDNet France·Numerama·Sud Ouest·Ouest-France·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Libération·Europe 1·La Croix·Le Figaro·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-10T11:56:51.856Z",
+  "source": "ZDNet France·franceinfo·Le Monde·Le Parisien·Numerama·Sud Ouest·Ouest-France·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·Les Numériques·Challenges·France 24·Sciences et Avenir·Libération·20 Minutes·Europe 1·La Croix·Le Figaro·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
+      "link": "https://www.zdnet.fr/actualites/securite-de-lia-microsoft-veut-appliquer-les-regles-bancaires-kyc-au-cloud-et-larchitecture-zero-trust-aux-agents-509806.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-10T11:12:13.000Z"
+    },
+    {
+      "title": "Empreinte énergétique de l'IA : une étude d'OpenAI révèle le poids des requêtes complexes sur l'inférence",
+      "link": "https://www.zdnet.fr/actualites/empreinte-energetique-de-lia-une-etude-dopenai-revele-le-poids-des-requetes-complexes-sur-linference-509800.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-10T10:12:40.000Z"
+    },
+    {
+      "title": "ZDNET Morning 10/12/2026 : Secteur public : 10 % des dépenses IT dans la cyber ? Jensen Huang payé 1$, Les jeunes se tournent vers l'IA pour investir,...",
+      "link": "https://www.zdnet.fr/actualites/zdnet-morning-10-12-2026-secteur-public-10-des-depenses-it-dans-la-cyber-jensen-huang-paye-1-les-jeunes-se-tournent-vers-lia-pour-investir-509798.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-10T10:12:19.000Z"
+    },
     {
       "title": "L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaFBqdXB5aVFObTRHc25LTUQxd3ZycUVCQ3FudUo2UlRUclA4ZUhmQUhkSlFDajZmemR6bWxMM3E5d0pYRnhXd0c1c3pCQ2lpU05DaEJpY2hrWVJVdm5FOXZwMmZnaHNoeXBWcTFQbzRKTnRuYzBSVEY1ZU9KcndVM25nSVdyWEExZnV3cmdwWXR5aWJPWGw5VXJJb1JnY2tLNUtGbHJnMWJwTzVlbktnRVFwUmY5RHRlM0plVEp6VGJ4bU1wN253eTE2cDh5Z2F1YVRGRXJMdHFaSmlMLXp2aXc5TjZQZmlsNVNXRldwQ0U5b3lTRmFYblpZRm9tanhVV3NZZkVyYmI5Vkk?oc=5",
@@ -309,12 +327,6 @@
       "pubDate": "2026-12-02T15:42:30.000Z"
     },
     {
-      "title": "IA : Deux modèles d’Open AI pulvérisent un test de cybersécurité ultra-difficile",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYVRXOVZrbmhTaWRTQjU2WGZKSEdnRUtzMU9ibHpvWUhOOFBYQ3NFOGk4T2dlRl81ZTUzTjRmM3pUZFZmN2xyZ2ZhdTFmVldOTmViNDhuTC0xaTdnZjF6dUd1VGN3RjV1UGxkOW5aVjJBcWdBTlJRdDFSV0JTWHp2RlNVeW9hazVHZ1hUZDR5NktWdDdPTXhEQ0ZuaXF0UVBkSmU0clFqSS1RWjVpblA1M255M1BzYlhqaUtj?oc=5",
-      "source": "20 Minutes",
-      "pubDate": "2026-12-02T11:09:00.000Z"
-    },
-    {
       "title": "« Résolu dès sa première utilisation » : un test de cybersécurité ultra-difficile pulvérisé par deux IA d’OpenAI",
       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNcWhHNzA2aXNPbVduczUyWjU1bExCREpKNnNwb0l5SDdMVVpPRkg1MmpVc1Q2d0d3ejVQeDhDdzdHX0dsa0FJOWdSTTZsamFHeHR5YUVoaDRHNXEwa3A3cFRsWTE5YVRKZkV2aVB2cGNlVy1nbTJBQThmMlZpRlJHWTNMVWE2VVRzV203WUNGSGZWTzFiTGJCdTVCSTR3blAwOEVzc1ZXTXc1bmRrdDNtWF9RVFJEZHg2LTVySkRNaHBHeVdfT0lwT20xZjI4eUQ2MTFaRXpmWUxtVGxfMnFSamd4eWtVUEM2M3ZJcTEyTXFRS3FKMUYyM2VYUENjazBqelNHcDVta0hzaE9NSXBpNg?oc=5",
       "source": "Le Parisien",
@@ -343,6 +355,12 @@
       "link": "https://www.zdnet.fr/actualites/google-deepmind-devoile-cellgemma-une-ia-qui-predit-la-reaction-des-cellules-aux-medicaments-509089.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-02T08:12:16.000Z"
+    },
+    {
+      "title": "IA : Deux modèles d’Open AI pulvérisent un test de cybersécurité ultra-difficile",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYVRXOVZrbmhTaWRTQjU2WGZKSEdnRUtzMU9ibHpvWUhOOFBYQ3NFOGk4T2dlRl81ZTUzTjRmM3pUZFZmN2xyZ2ZhdTFmVldOTmViNDhuTC0xaTdnZjF6dUd1VGN3RjV1UGxkOW5aVjJBcWdBTlJRdDFSV0JTWHp2RlNVeW9hazVHZ1hUZDR5NktWdDdPTXhEQ0ZuaXF0UVBkSmU0clFqSS1RWjVpblA1M255M1BzYlhqaUtj?oc=5",
+      "source": "20 Minutes",
+      "pubDate": "2026-12-02T08:00:00.000Z"
     },
     {
       "title": "Mehdi Ouchallal, LegalPlace : Après les salariés, l’intelligence artificielle menace-t-elle aussi les employeurs ?",
@@ -837,6 +855,12 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
+      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
+      "source": "franceinfo",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
       "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
       "source": "Les Échos",
@@ -846,12 +870,6 @@
       "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
       "source": "La Croix",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
-      "source": "franceinfo",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {

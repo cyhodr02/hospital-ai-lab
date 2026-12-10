@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-10T08:06:07.945Z",
+  "updatedAt": "2026-12-10T11:54:14.781Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "AI-native SDLC. Как снизить затраты на разработку ИТ-систем с помощью ИИ-агентов",
+      "link": "https://habr.com/ru/companies/korus_consulting/articles/1118390/?utm_campaign=1118390&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-10T11:49:29.000Z"
+    },
+    {
+      "title": "АНБ заявило, что иностранные хакеры охотятся за технологиями OpenAI, Anthropic и других американских ИИ-компаний",
+      "link": "https://3dnews.ru/1152448/anb-zayavilo-chto-inostrannie-hakeri-ohotyatsya-za-tehnologiyami-openai-anthropic-i-drugih-amerikanskih-iikompaniy",
+      "source": "3DNews",
+      "pubDate": "2026-12-10T10:11:00.000Z"
+    },
+    {
+      "title": "УЦСБ провел комплексный аудит безопасности платформы Shtab с фокусом на ИИ-агента и on‑premise",
+      "link": "https://www.cnews.ru/news/line/2026-12-10_utssb_provel_kompleksnyj",
+      "source": "CNews",
+      "pubDate": "2026-12-10T08:58:00.000Z"
+    },
+    {
+      "title": "«Гарда» защищает корпоративные данные при работе с нейросетями",
+      "link": "https://www.cnews.ru/news/line/2026-12-10_garda_zashchishchaet_korporativnye",
+      "source": "CNews",
+      "pubDate": "2026-12-10T08:43:00.000Z"
+    },
+    {
+      "title": "Как мы делали ИИ-агента для аналитической платформы и почему «просто прикрутить LLM» не получилось",
+      "link": "https://habr.com/ru/articles/1118170/?utm_campaign=1118170&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-10T08:38:57.000Z"
+    },
     {
       "title": "Недорогие китайские ИИ-модели стали реальной угрозой для бизнеса OpenAI и Anthropic",
       "link": "https://3dnews.ru/1152442/nedorogie-kitayskie-iimodeli-stali-realnoy-ugrozoy-dlya-biznesa-openai-i-anthropic",
@@ -129,15 +159,15 @@
       "pubDate": "2026-12-09T11:08:57.000Z"
     },
     {
-      "title": "Voxys добавил генеративный ИИ к скриптовым ботам на платформе VOXaigent",
-      "link": "https://www.cnews.ru/news/line/2026-12-09_voxys_dobavil_generativnyj",
-      "source": "CNews",
-      "pubDate": "2026-12-09T10:44:00.000Z"
-    },
-    {
       "title": "Разработчики ИИ всё чаще запрещают другим сравнивать свои модели с конкурентами — и это угрожает развитию отрасли",
       "link": "https://3dnews.ru/1152390/razrabotchiki-ii-vsyo-chashche-zapreshchayut-drugim-sravnivat-svoi-modeli-s-konkurentami-i-eto-ugrogaet-razvitiyu-otrasli",
       "source": "3DNews",
+      "pubDate": "2026-12-09T10:44:00.000Z"
+    },
+    {
+      "title": "Voxys добавил генеративный ИИ к скриптовым ботам на платформе VOXaigent",
+      "link": "https://www.cnews.ru/news/line/2026-12-09_voxys_dobavil_generativnyj",
+      "source": "CNews",
       "pubDate": "2026-12-09T10:44:00.000Z"
     },
     {
@@ -1771,36 +1801,6 @@
       "link": "https://habr.com/ru/articles/1112990/?utm_campaign=1112990&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-27T07:47:44.000Z"
-    },
-    {
-      "title": "«СберУниверситет» представил «Цифровой университет» — ИИ-решение, которое ускоряет освоение навыков до 10 раз",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_sberuniversitet_predstavil",
-      "source": "CNews",
-      "pubDate": "2026-11-27T07:40:00.000Z"
-    },
-    {
-      "title": "Mail запустил MCP-сервер для ИИ-агентов",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_mail_zapustil_mcp-server_dlya",
-      "source": "CNews",
-      "pubDate": "2026-11-27T07:27:00.000Z"
-    },
-    {
-      "title": "Сбербанк и «Меркатор» разработают ИИ-помощника для управления городской инфраструктурой",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_sberbank_i_merkator_razrabotayut",
-      "source": "CNews",
-      "pubDate": "2026-11-27T07:22:00.000Z"
-    },
-    {
-      "title": "DeepSeek-V4.1-Flash для кодинга и ИИ-агентов в каталоге GPT Model Hub",
-      "link": "https://habr.com/ru/companies/mws/articles/1112710/?utm_campaign=1112710&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T07:01:18.000Z"
-    },
-    {
-      "title": "Нам люди больше не нужны. В SAP грядет колоссальная волна увольнений – десять тысяч сотрудников заменят нейросетями",
-      "link": "https://www.cnews.ru/news/top/2026-11-27_lyudi_nam_bolshe_ne_nuzhny",
-      "source": "CNews",
-      "pubDate": "2026-11-27T06:59:00.000Z"
     }
   ]
 }
