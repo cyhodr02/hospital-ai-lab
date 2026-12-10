@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-10T19:39:46.942Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · ZDNet Korea · 한국경제 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-10T21:29:49.119Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 한국경제 · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "'신약개발 공장화' 내건 프로티나, 잇단 계약에 수익화 탄력",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81581",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-11T06:05:00.000Z"
+    },
+    {
+      "title": "망막 사진부터 흉부 CT까지…기회 검진 확장하는 심혈관 AI",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416253",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-11T05:55:30.000Z"
+    },
+    {
+      "title": "유지보수망 뚫고 '몸값 흥정'까지…병원 랜섬웨어의 진화",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172499",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-10T20:30:00.000Z"
+    },
     {
       "title": "심평원 노사, AI 시대 인권보호 공동선언 外",
       "link": "http://www.newsmp.com/news/articleView.html?idxno=259850",
@@ -92,7 +110,15 @@
       "title": "\"뇌파·맥파로 정신건강 위험도 평가한다\"",
       "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200527",
       "source": "의협신문",
-      "pubDate": "2026-12-10T14:37:00.000Z"
+      "pubDate": "2026-12-10T14:37:00.000Z",
+      "popular": true,
+      "rank": 10
+    },
+    {
+      "title": "셀트리온, 업무 비효율 줄인 임직원 아이디어 발굴",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551160",
+      "source": "약사공론",
+      "pubDate": "2026-12-10T14:32:16.000Z"
     },
     {
       "title": "딥노이드, KMI에 검진 결과지 오류 탐지 ‘딥리뷰’ 공급",
@@ -214,7 +240,9 @@
       "title": "프로티나·지아이이노베이션, 다중표적 항체 신약 공동개발 계약",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81561",
       "source": "히트뉴스",
-      "pubDate": "2026-12-10T10:26:08.000Z"
+      "pubDate": "2026-12-10T10:26:08.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "AI 에이전트 협업으로 암 치료전략 정밀도 높인다",
@@ -234,7 +262,9 @@
       "title": "AI끼리 협업해 암 치료전략 짠다…간암 예측 정확도 79.5%",
       "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541307",
       "source": "메디팜스투데이",
-      "pubDate": "2026-12-10T10:13:54.000Z"
+      "pubDate": "2026-12-10T10:13:54.000Z",
+      "popular": true,
+      "rank": 2
     },
     {
       "title": "의료진처럼 협력하는 AI…암 다학제 진료의 새로운 가능성",
@@ -344,7 +374,9 @@
       "title": "다학제 진료, ‘AI 에이전트’가 한다",
       "link": "https://www.khanews.com/news/articleView.html?idxno=253965",
       "source": "병원신문",
-      "pubDate": "2026-12-10T01:05:00.000Z"
+      "pubDate": "2026-12-10T01:05:00.000Z",
+      "popular": true,
+      "rank": 8
     },
     {
       "title": "[게시판] 질병청, 디지털·AI기반 국민소통으로 디지털 광고대상",
@@ -407,12 +439,6 @@
       "pubDate": "2026-12-09T22:00:03.000Z"
     },
     {
-      "title": "IBM 출신 AI 전문가가 꿈꾸는 의료기관 네트워크",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172349",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-09T20:20:00.000Z"
-    },
-    {
       "title": "흉부 CT 분석 시간 절반으로…딥노이드 AI 실증 성과",
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172474",
       "source": "메디칼타임즈",
@@ -421,6 +447,12 @@
     {
       "title": "기존 EMR에 AI 얹는다…아크릴 병원 사업 확대 본격화",
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172468",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-09T20:20:00.000Z"
+    },
+    {
+      "title": "IBM 출신 AI 전문가가 꿈꾸는 의료기관 네트워크",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172349",
       "source": "메디칼타임즈",
       "pubDate": "2026-12-09T20:20:00.000Z"
     },
@@ -6373,32 +6405,6 @@
       "link": "https://www.khanews.com/news/articleView.html?idxno=253054",
       "source": "병원신문",
       "pubDate": "2026-11-22T21:00:00.000Z"
-    },
-    {
-      "title": "\"응급의학 전문의 시각으로 병원 안팎 잇는 AI 생태계 구축\"",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172022",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-22T20:30:00.000Z"
-    },
-    {
-      "title": "'확장형 의사' 시대…AI로 시간·비대면으로 공간 넓힌다",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1171908",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-22T20:20:00.000Z"
-    },
-    {
-      "title": "의학한림원, 23일 ‘의료 인공지능 윤리 연구 공청회’ 개최",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242729",
-      "source": "라포르시안",
-      "pubDate": "2026-11-22T18:55:00.000Z",
-      "popular": true,
-      "rank": 1
-    },
-    {
-      "title": "[ZD브리핑] 삼성, 이번주 임원인사·조직개편...국회서 AI글래스 악용 방지 논의",
-      "link": "https://zdnet.co.kr/view/?no=20261122143759",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-22T05:39:41.000Z"
     }
   ]
 }
