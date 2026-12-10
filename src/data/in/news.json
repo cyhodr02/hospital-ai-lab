@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-10T09:41:35.149Z",
-  "source": "ET HealthWorld · Express Healthcare · Medical Dialogues · The Hindu · Hindustan Times · Analytics India Magazine",
+  "updatedAt": "2026-12-10T12:11:11.349Z",
+  "source": "ET HealthWorld · Express Healthcare · Medical Dialogues · The Hindu · Hindustan Times",
   "items": [
+    {
+      "title": "AI, preventive care and indigenous medtech top healthcare agenda for 2027",
+      "link": "https://health.economictimes.indiatimes.com/news/industry/ai-preventive-care-and-indigenous-medtech-top-healthcare-agenda-for-2027/136619520",
+      "source": "ET HealthWorld",
+      "pubDate": "2026-12-10T10:37:49.000Z"
+    },
     {
       "title": "Decoding the kitchen with data: How an IIIT-Delhi scientist is teaching AI to decode Indian flavours and invent healthier recipes",
       "link": "https://www.thehindu.com/life-and-style/decoding-the-kitchen-with-data-how-an-iiit-delhi-scientist-is-teaching-ai-to-decode-indian-flavours-and-invent-healthier-recipes/article71794163.ece",
@@ -351,12 +357,6 @@
       "link": "https://analyticsindiamag.com/ai-news/nha-selects-ekacare-for-ai-voice-scribe-in-public-health-facilities",
       "source": "Analytics India Magazine",
       "pubDate": "2026-11-11T08:43:45.000Z"
-    },
-    {
-      "title": "Froncort.AI Gets $2.3M From Google.org to Expand AI-Based Disease Screening in India",
-      "link": "https://analyticsindiamag.com/ai-news/froncortai-gets-23m-from-googleorg-to-expand-ai-based-disease-screening-in-india",
-      "source": "Analytics India Magazine",
-      "pubDate": "2026-11-10T11:42:42.000Z"
     }
   ]
 }
