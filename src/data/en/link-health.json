@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T20:13:59.276Z",
+  "checkedAt": "2026-12-11T20:10:45.969Z",
   "total": 50,
   "ok": 48,
   "unknown": 2,
@@ -9,8 +9,8 @@
       "status": 403
     },
     {
-      "url": "https://www.ecfr.gov/current/title-45/section-164.530",
-      "status": 429
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-45.xml?part=164&section=164.514",
+      "status": 406
     }
   ],
   "dead": []
