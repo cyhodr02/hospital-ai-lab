@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-11T02:32:52.331Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 遠見雜誌 · 科技橘報 · 醫療新聞網 · 自由時報",
+  "updatedAt": "2026-12-11T05:21:47.078Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 經濟日報 · 科技橘報 · 自由時報 · 中央廣播電臺 · 醫療新聞網",
   "items": [
+    {
+      "title": "[生活] Anthropic研究：AI兩年內恐在多數認知領域超越人類",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1056898",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-11T04:53:22.000Z"
+    },
+    {
+      "title": "AI 基建傳卡關！台股重挫逾2,000點 32檔千金股僅「這11檔」躲過跌停",
+      "link": "https://money.udn.com/money/story/5607/9934156",
+      "source": "經濟日報",
+      "pubDate": "2026-12-11T04:33:38.000Z"
+    },
+    {
+      "title": "鄭英耀：AI讓知識取得更便利 也重視人的存在價值",
+      "link": "https://www.cna.com.tw/news/ahel/202612110094.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-11T04:25:17.000Z"
+    },
+    {
+      "title": "新北板橋醫療園區啟動拆除 打造智慧醫療",
+      "link": "https://www.cna.com.tw/news/aloc/202612110103.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-11T04:00:00.000Z"
+    },
+    {
+      "title": "生技資金更看重臨床成果 安永點出企業成長三大關鍵",
+      "link": "https://money.udn.com/money/story/5612/9933906",
+      "source": "經濟日報",
+      "pubDate": "2026-12-11T03:09:50.000Z"
+    },
+    {
+      "title": "國泰人壽「FitBack 健康吧」不只陪你走路，飲食拍拍、健康任務打造您的健康日常",
+      "link": "https://techorange.com/2026/12/11/cathaylife-fitback-ai/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "source": "科技橘報",
+      "pubDate": "2026-12-11T03:00:00.000Z"
+    },
     {
       "title": "醫療體系董事長化身Q版人偶 強化智慧醫療",
       "link": "https://health.ltn.com.tw/article/breakingnews/5669629",
@@ -13,6 +49,12 @@
       "link": "https://news.ltn.com.tw/news/world/breakingnews/5669641",
       "source": "自由時報",
       "pubDate": "2026-12-11T01:15:45.000Z"
+    },
+    {
+      "title": "高市河堤探索AI與人權 學查證守隱私",
+      "link": "https://www.mdnkids.com/content.asp?Link_String_=24CB00000CMACJO&utm_source=RSS&utm_campaign=RSS",
+      "source": "醫療新聞網",
+      "pubDate": "2026-12-11T00:00:00.000Z"
     },
     {
       "title": "全靠AI神助攻！她們創業「月進帳逾30萬」 這些工具幾乎人人用過",
@@ -1213,12 +1255,6 @@
       "link": "https://www.mohw.gov.tw/cp-16-88456-1.html",
       "source": "衛生福利部",
       "pubDate": "2026-11-11T06:30:00.000Z"
-    },
-    {
-      "title": "立法院首度用AI宣讀法條 《失智症基本法》3.5萬字1小時讀完",
-      "link": "https://health.ettoday.net/news/3270153",
-      "source": "ETtoday",
-      "pubDate": "2026-11-11T03:45:00.000Z"
     }
   ]
 }
