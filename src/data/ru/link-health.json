@@ -1,19 +1,11 @@
 {
-  "checkedAt": "2026-12-10T20:15:41.242Z",
+  "checkedAt": "2026-12-11T20:11:39.650Z",
   "total": 130,
-  "ok": 106,
-  "unknown": 24,
+  "ok": 109,
+  "unknown": 21,
   "unknownList": [
     {
-      "url": "https://www.mos.ru/news/item/110822073/",
-      "status": 403
-    },
-    {
       "url": "https://www.vademec.ru/news/2026/08/18/moskovskaya-oblast-zakupit-superkompyutery-dlya-uskoreniya-raboty-meditsinskikh-ii/",
-      "status": 0
-    },
-    {
-      "url": "https://www.vademec.ru/news/2026/08/24/spk-razrabotal-proekt-trudovoy-funktsii-medrabotnikov-po-ispolzovaniyu-ii/",
       "status": 0
     },
     {
@@ -21,8 +13,8 @@
       "status": 0
     },
     {
-      "url": "https://www.mos.ru/news/item/175489073/",
-      "status": 403
+      "url": "https://www.vademec.ru/news/2026/08/24/spk-razrabotal-proekt-trudovoy-funktsii-medrabotnikov-po-ispolzovaniyu-ii/",
+      "status": 0
     },
     {
       "url": "https://www.vademec.ru/news/2026/08/24/niiozmm-razrabotaet-sistemu-otsenki-medtekhnologiy-na-osnove-dannykh-realnoy-praktiki/",
@@ -41,10 +33,6 @@
       "status": 0
     },
     {
-      "url": "https://www.mos.ru/mayor/themes/16042050/",
-      "status": 403
-    },
-    {
       "url": "https://www.vademec.ru/news/2026/10/01/molodye-lyudi-zadayushchie-ii-voprosy-o-zdorove-chashche-pokazyvayut-priznaki-trevogi-i-depressii/",
       "status": 0
     },
@@ -57,15 +45,15 @@
       "status": 0
     },
     {
-      "url": "https://www.vademec.ru/news/2026/10/28/issledovanie-75-meditsinskikh-ii-otvetov-soderzhat-farm-brend/",
-      "status": 0
+      "url": "https://cr.minzdrav.gov.ru/",
+      "status": 503
     },
     {
       "url": "https://www.vademec.ru/news/2026/10/26/meta-analiz-kontrol-vracha-za-klinicheskim-ii-ne-garantiruet-bezopasnost/",
       "status": 0
     },
     {
-      "url": "https://www.pomph.ru/jour/article/view/244",
+      "url": "https://www.vademec.ru/news/2026/10/28/issledovanie-75-meditsinskikh-ii-otvetov-soderzhat-farm-brend/",
       "status": 0
     },
     {
