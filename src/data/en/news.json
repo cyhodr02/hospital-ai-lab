@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-10T23:49:48.260Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · TechCrunch · The New York Times · BBC News · Radiology Business · Healthcare Business Today",
+  "updatedAt": "2026-12-11T02:23:33.753Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · TechCrunch · Radiology Business · NEJM AI · The New York Times · BBC News · Healthcare Business Today · The Guardian",
   "items": [
+    {
+      "title": "Payer Automation Will Push Denials And Downcoding Higher In 2027",
+      "link": "https://www.healthcarebusinesstoday.com/payer-ai-claims-denials-downcoding-2027/",
+      "source": "Healthcare Business Today",
+      "pubDate": "2026-12-11T01:14:17.000Z"
+    },
+    {
+      "title": "Cost of Palantir’s NHS data contract triples to £570m",
+      "link": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
+      "source": "The Guardian",
+      "pubDate": "2026-12-11T00:01:41.000Z"
+    },
     {
       "title": "New Medscape AI Feature Would Help Doctors Navigate Uncertain Evidence",
       "link": "https://medcitynews.com/2026/12/new-medscape-ai-feature-would-help-doctors-navigate-uncertain-evidence/",
@@ -25,6 +37,12 @@
       "link": "https://hitconsultant.net/2026/12/10/hard-part-of-clinical-ai-isnt-the-model-its-the-workflow-gil-cohen-nvox/",
       "source": "HIT Consultant",
       "pubDate": "2026-12-10T16:35:00.000Z"
+    },
+    {
+      "title": "Canon uses AI to automate TAVR measurements amid growing cardiac CT demand",
+      "link": "https://radiologybusiness.com/topics/cardiac-imaging/computed-tomography-ct/canon-uses-ai-automate-tavr-measurements-amid-growing-cardiac-ct-demand",
+      "source": "Radiology Business",
+      "pubDate": "2026-12-10T16:30:22.000Z"
     },
     {
       "title": "Turning Your ITSM Platform into a Strategic Asset: A Framework for Reducing IT Incidents and Preparing for AI",
@@ -1465,12 +1483,6 @@
       "link": "https://hitconsultant.net/2026/11/11/tigerconnect-launches-smart-room-suite-bedside-alarms-virtual-care-lee-health/",
       "source": "HIT Consultant",
       "pubDate": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "title": "Oura Buys Counsel for $625M, But Will Payers and Consumers Get on Board?",
-      "link": "https://medcitynews.com/2026/11/ouras-buys-counsel-for-625m-but-will-payers-and-consumers-get-on-board/",
-      "source": "MedCity News",
-      "pubDate": "2026-11-11T00:12:49.000Z"
     }
   ]
 }
