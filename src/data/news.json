@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-10T23:34:47.001Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 한국경제 · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-11T01:51:53.003Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 매일경제 · 보건복지부",
   "items": [
+    {
+      "title": "美 사이버국장 지명자 \"AI 위협, 역사상 가장 심각…이런 일 처음 봐\"",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722080",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-11T10:28:24.000Z"
+    },
+    {
+      "title": "현장의 불편을 AI로…서울아산병원의 '상향식 혁신'",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423939",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-11T10:00:00.000Z"
+    },
+    {
+      "title": "AI 전환 시대, 기술만큼 중요한 '협업'…건국대병원의 변화",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423938",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-11T09:58:51.000Z"
+    },
+    {
+      "title": "카카오헬스케어, ‘파스타’와 인텔리전트 아이웨어 연동…“AI 건강 코칭 확대”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243531",
+      "source": "라포르시안",
+      "pubDate": "2026-12-11T09:25:00.000Z"
+    },
+    {
+      "title": "알지노믹스, 아론티어와 AI 기반 RNA 치료제 개발 MOU",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81602",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-11T08:47:34.000Z"
+    },
     {
       "title": "SCL, 진단유전학회 희귀질환진단 심포지엄 참여",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045393",
@@ -15,6 +45,12 @@
       "pubDate": "2026-12-11T06:05:00.000Z"
     },
     {
+      "title": "약물알레르기 모든 의료기관간 공유체계 확대 돼야",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018637",
+      "source": "의학신문",
+      "pubDate": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "title": "망막 사진부터 흉부 CT까지…기회 검진 확장하는 심혈관 AI",
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416253",
       "source": "메디칼업저버",
@@ -25,6 +61,72 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018621",
       "source": "의학신문",
       "pubDate": "2026-12-11T05:50:00.000Z"
+    },
+    {
+      "title": "온코크로스 \"에이프릴·오믹스AI와 ADC 공동개발\"",
+      "link": "https://www.newsis.com/view/NISX20261211_0003905075",
+      "source": "뉴시스",
+      "pubDate": "2026-12-11T01:42:14.000Z"
+    },
+    {
+      "title": "바야다홈헬스케어, 글로벌 임상 AI 플랫폼 하이디와 협약…간호사 업무 줄인다",
+      "link": "https://www.hankyung.com/article/202612113875i",
+      "source": "한국경제",
+      "pubDate": "2026-12-11T01:26:14.000Z"
+    },
+    {
+      "title": "“암 퇴치, 국제사회가 함께” 이형훈 제2차관, G7 보건장관회의 참석해 다자협력 논의",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492878&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-11T01:08:00.000Z"
+    },
+    {
+      "title": "AI 대전환·지방분권·초고령 시대, 미래 사회보장이 나아갈 방향 모색한다",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492876&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-11T01:05:00.000Z"
+    },
+    {
+      "title": "AI전환·초고령시대 사회보장정책 논의…미래사회보장포럼 개최",
+      "link": "https://www.yna.co.kr/view/AKR20261210186000530",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-11T01:00:02.000Z"
+    },
+    {
+      "title": "[MK 골든크로스 돌파종목 : 원풍(008370) & 삼성바이오로직스(207940)]",
+      "link": "https://www.mk.co.kr/news/stock/12231714",
+      "source": "매일경제",
+      "pubDate": "2026-12-11T00:55:59.000Z"
+    },
+    {
+      "title": "원주시, '한국형 의료AI 우븐시티' 첫발…국비 32억원 확보",
+      "link": "https://www.yna.co.kr/view/AKR20261211037500062",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-11T00:12:20.000Z"
+    },
+    {
+      "title": "KBIOHealth, 2026년 신약개발지원센터 성과보고회 개최",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254018",
+      "source": "병원신문",
+      "pubDate": "2026-12-11T00:11:00.000Z"
+    },
+    {
+      "title": "알지노믹스·아론티어, AI기반 RNA 치료제 개발 협력",
+      "link": "https://www.newsis.com/view/NISX20261211_0003904801",
+      "source": "뉴시스",
+      "pubDate": "2026-12-11T00:03:13.000Z"
+    },
+    {
+      "title": "제이엘케이, 알츠하이머 치료제 부작용 분석 AI 특허 획득",
+      "link": "https://www.hankyung.com/article/202612113477i",
+      "source": "한국경제",
+      "pubDate": "2026-12-10T23:32:00.000Z"
+    },
+    {
+      "title": "알지노믹스, 아론티어와 RNA 치료제 개발 협력…AI 설계 기술 적용",
+      "link": "https://www.hankyung.com/article/202612113457i",
+      "source": "한국경제",
+      "pubDate": "2026-12-10T23:28:38.000Z"
     },
     {
       "title": "서초구, 생명보험사회공헌재단과 'AI 마음건강 상담서비스' 맞손",
@@ -6311,108 +6413,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=422359",
       "source": "메디파나뉴스",
       "pubDate": "2026-11-23T06:03:00.000Z"
-    },
-    {
-      "title": "\"그럴듯한 답 아닌 근거 갖춘 설계로\"…AI 신약개발 수상팀 포부",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422333",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-23T06:02:00.000Z"
-    },
-    {
-      "title": "공공 의료데이터 빗장 푸는 정부…정작 제약사는 걸음마",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541111",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-11-23T05:55:00.000Z"
-    },
-    {
-      "title": "ADHD·불안장애 아동 뇌 분석했더니…진단명과 다른 3가지 유형 발견",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549506",
-      "source": "약사공론",
-      "pubDate": "2026-11-23T05:48:00.000Z"
-    },
-    {
-      "title": "\"中 당뇨발 진입\"…로킷헬스케어, 100명분 수주",
-      "link": "https://www.newsis.com/view/NISX20261123_0003879377",
-      "source": "뉴시스",
-      "pubDate": "2026-11-23T05:29:02.000Z"
-    },
-    {
-      "title": "전남광주 서남권 대학병원급 국가병원 신설…AI원격의료망 구축",
-      "link": "https://www.yna.co.kr/view/AKR20261123104300054",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-23T05:18:13.000Z"
-    },
-    {
-      "title": "노을 메디카서 해외 공급 논의…유통망 확대 추진",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172075",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-23T04:32:43.000Z"
-    },
-    {
-      "title": "웰트·이모코그가 짚은 DTx 과제…처방 이후가 관건",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172058",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-23T03:00:00.000Z"
-    },
-    {
-      "title": "AI 기반 3차원 피부질환 정량평가 기술 개발",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253130",
-      "source": "병원신문",
-      "pubDate": "2026-11-23T02:35:00.000Z"
-    },
-    {
-      "title": "뷰노, 안저영상 AI 브라질 출시…남미 시장 공략 속도",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172070",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-23T02:03:20.000Z"
-    },
-    {
-      "title": "루닛, UAE M42와 맞손…AI 폐암 조기발견 정조준",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172068",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-23T01:53:49.000Z"
-    },
-    {
-      "title": "\"이명치료, 왜 나만 잘 안낫지?\"…AI가 밝힌 '이것'",
-      "link": "https://www.newsis.com/view/NISX20261123_0003878699",
-      "source": "뉴시스",
-      "pubDate": "2026-11-23T01:28:16.000Z"
-    },
-    {
-      "title": "\"브라질로 확대\"…뷰노, 현지서 안저영상 AI 출시",
-      "link": "https://www.newsis.com/view/NISX20261123_0003878857",
-      "source": "뉴시스",
-      "pubDate": "2026-11-23T01:20:35.000Z"
-    },
-    {
-      "title": "삼진제약, 심장초음파 AI 'SoniX EchoPilot' 론칭",
-      "link": "https://www.newsis.com/view/NISX20261123_0003878843",
-      "source": "뉴시스",
-      "pubDate": "2026-11-23T01:12:24.000Z"
-    },
-    {
-      "title": "AI 학습에 민감정보 쓰려면 위험평가 필수…정부, 개인정보 특례 기준 확정",
-      "link": "https://www.newsis.com/view/NISX20261123_0003878658",
-      "source": "뉴시스",
-      "pubDate": "2026-11-23T01:00:00.000Z"
-    },
-    {
-      "title": "\"AI활용 폐암 조기발견 추진\"…루닛, M42와 '맞손'",
-      "link": "https://www.newsis.com/view/NISX20261123_0003878763",
-      "source": "뉴시스",
-      "pubDate": "2026-11-23T00:58:52.000Z"
-    },
-    {
-      "title": "씨엔알리서치, ‘TekMed 2026’서 AI 임상 전략 공개…타이메이와 한·중 협력 확대",
-      "link": "https://www.mk.co.kr/news/stock/12215852",
-      "source": "매일경제",
-      "pubDate": "2026-11-23T00:45:28.000Z"
-    },
-    {
-      "title": "심부전 환자에 '이 약' 통할까…\"AI로 효과 예측\"",
-      "link": "https://www.newsis.com/view/NISX20261123_0003878635",
-      "source": "뉴시스",
-      "pubDate": "2026-11-23T00:32:51.000Z"
     }
   ]
 }
