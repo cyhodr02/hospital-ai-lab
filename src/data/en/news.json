@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-11T10:21:12.548Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · NEJM AI · The New York Times · BBC News · The Guardian · Healthcare Business Today",
+  "updatedAt": "2026-12-11T12:01:57.873Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · NEJM AI · The New York Times · BBC News · MIT Technology Review · The Guardian · Radiology Business · Healthcare Business Today",
   "items": [
+    {
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "source": "MIT Technology Review",
+      "pubDate": "2026-12-11T10:00:00.000Z"
+    },
     {
       "title": "Penn Medicine and Layer Health Expand AI-Assisted Clinical Registry Collaboration",
       "link": "https://hitconsultant.net/2026/12/10/penn-medicine-layer-health-expand-ai-assisted-clinical-registry-collaboration/",
@@ -25,6 +31,12 @@
       "link": "https://medcitynews.com/2026/12/new-medscape-ai-feature-would-help-doctors-navigate-uncertain-evidence/",
       "source": "MedCity News",
       "pubDate": "2026-12-10T19:38:13.000Z"
+    },
+    {
+      "title": "AI risk stratification helps target women likely to benefit from breast MRI",
+      "link": "https://radiologybusiness.com/topics/artificial-intelligence/ai-risk-stratification-helps-target-women-likely-benefit-breast-mri",
+      "source": "Radiology Business",
+      "pubDate": "2026-12-10T18:25:40.000Z"
     },
     {
       "title": "Ascertain Raises $24M to Expand Agentic AI Across Specialty Practices and Health Systems",
@@ -1471,12 +1483,6 @@
       "link": "https://www.healthcaredive.com/news/google-cloud-debuts-gemini-for-healthcare/874371/",
       "source": "Healthcare Dive",
       "pubDate": "2026-11-11T14:55:28.000Z"
-    },
-    {
-      "title": "WittKieffer 2026 Healthcare CIO Survey: 82% Sit on Executive Teams, Yet Only 36% Have Formal Succession Plans",
-      "link": "https://hitconsultant.net/2026/11/11/wittkieffer-2026-healthcare-cio-insights-ai-mandates-succession-planning/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-11T11:39:00.000Z"
     }
   ]
 }
