@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-11T08:02:24.704Z",
-  "source": "ZDNet France·Le Monde·Ouest-France·Libération·franceinfo·Le Parisien·Numerama·Sud Ouest·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Europe 1·La Croix·Le Figaro·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-11T11:47:12.720Z",
+  "source": "Le Monde·ZDNet France·Ouest-France·Libération·franceinfo·Le Parisien·Numerama·Sud Ouest·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Europe 1·La Croix·Le Figaro·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "L’utilisation de l’intelligence artificielle au travail peine à décoller, selon l’OCDE",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/11/l-utilisation-de-l-intelligence-artificielle-au-travail-peine-a-decoller-selon-l-ocde_6820699_3234.html",
+      "source": "Le Monde",
+      "pubDate": "2026-12-11T11:30:07.000Z"
+    },
     {
       "title": "OpenAI veut accélérer la recherche en sciences de la vie avec une IA qui analyse des molécules",
       "link": "https://www.zdnet.fr/actualites/openai-veut-accelerer-la-recherche-en-sciences-de-la-vie-avec-une-ia-qui-analyse-des-molecules-509965.htm#xtor=RSS-1",
@@ -13,6 +19,12 @@
       "link": "https://www.lemonde.fr/pixels/article/2026/12/11/ia-au-texas-le-gestionnaire-du-reseau-electrique-met-un-coup-de-frein-a-dix-huit-projets-de-centres-de-donnees_6820656_4408996.html",
       "source": "Le Monde",
       "pubDate": "2026-12-11T05:12:17.000Z"
+    },
+    {
+      "title": "PC IA en entreprise : HP isole les agents dans des micro-VM pour rassurer les DSI",
+      "link": "https://www.zdnet.fr/actualites/pc-ia-en-entreprise-hp-isole-les-agents-dans-des-micro-vm-pour-rassurer-les-dsi-509994.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-11T01:12:05.000Z"
     },
     {
       "title": "Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL",
@@ -309,12 +321,6 @@
       "pubDate": "2026-12-03T17:26:46.000Z"
     },
     {
-      "title": "« Américaine, chinoise ou française, une IA risque toujours d’être imprévisible » : les alertes de Microsoft sur la cybersécurité",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMzlxZk03MTRpMUx2eTFFcUtteFhOTlJyemtaNXBxbjBDZmF5T2xFdVB4Si1MTWJHVjk5MW5rVEhheWtOcUhTMEZzU1RoWUFma0R6ZkxDYllzYU1CWXQ3eVR4UHF2WHIxbWU5LW55bUl6Wms1d2ZLN0VMbG5MOTZybWdxX2laNkwyUENPSmZHcV9mTERnWGpSckpBeEpicEpRTVVLSVo0Yks5MGtzWHRqWENGNS1zcVA5QVlHZnYtTE50RVBVM1dRWXBrd3FzekNWSGNGNlZrcE1GUTdTVGNEUGJKMVk1RXJ3UmVkTVpfRFRPWEhIYVk2SUhiUVpUMUFuQ2JaWjZB?oc=5",
-      "source": "La Tribune",
-      "pubDate": "2026-12-03T16:18:22.000Z"
-    },
-    {
       "title": "IA : une annonce des Etats-Unis sème à nouveau le trouble sur la sécurité des échanges en ligne",
       "link": "https://www.lemonde.fr/pixels/article/2026/12/03/ia-une-annonce-des-etats-unis-seme-a-nouveau-le-trouble-sur-la-securite-des-echanges-en-ligne_6817882_4408996.html",
       "source": "Le Monde",
@@ -355,6 +361,12 @@
       "link": "https://www.zdnet.fr/actualites/ia-en-entreprise-du-reflexe-individuel-au-grand-desordre-collectif-509149.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-03T08:12:38.000Z"
+    },
+    {
+      "title": "« Américaine, chinoise ou française, une IA risque toujours d’être imprévisible » : les alertes de Microsoft sur la cybersécurité",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMzlxZk03MTRpMUx2eTFFcUtteFhOTlJyemtaNXBxbjBDZmF5T2xFdVB4Si1MTWJHVjk5MW5rVEhheWtOcUhTMEZzU1RoWUFma0R6ZkxDYllzYU1CWXQ3eVR4UHF2WHIxbWU5LW55bUl6Wms1d2ZLN0VMbG5MOTZybWdxX2laNkwyUENPSmZHcV9mTERnWGpSckpBeEpicEpRTVVLSVo0Yks5MGtzWHRqWENGNS1zcVA5QVlHZnYtTE50RVBVM1dRWXBrd3FzekNWSGNGNlZrcE1GUTdTVGNEUGJKMVk1RXJ3UmVkTVpfRFRPWEhIYVk2SUhiUVpUMUFuQ2JaWjZB?oc=5",
+      "source": "La Tribune",
+      "pubDate": "2026-12-03T08:00:00.000Z"
     },
     {
       "title": "« Il faut partir du caillou qu'on a dans la chaussure » : pour cet expert de Microsoft, les entreprises françaises prennent le problème de l'IA à l'envers",
@@ -645,15 +657,15 @@
       "pubDate": "2026-11-24T08:11:36.000Z"
     },
     {
-      "title": "IA : les femmes occupent majoritairement les emplois les plus menacés",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkp5ek1Oc2Qycmp0dzFXTV9QTmdseE0xSXJxZkZUcnQtNDlISHZQRmc1YndfckNhOGdxUFFzdkZxZ0hRNS0tS2sya3Q4UEw1NU1iVDQ0anJpNjdubS1Dem13Zm1Tblh4VGJyR0RxdktSN1Rna19pSzFLT3M1ZzZNaGVoNC1iNnlCUWRfZzZpUW11bFRvNVZlV1BNbkwyUkh0MV9CRndUQkJabVdoeWV6NDVtU1p3ckN1c3FYd2lSZGRXb1Y5R09iUQ?oc=5",
-      "source": "France 24",
-      "pubDate": "2026-11-24T08:00:00.000Z"
-    },
-    {
       "title": "Stages et alternances : ce que l’intelligence artificielle bouleverse pour l’entrée des jeunes dans le monde du travail",
       "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbWsySndGZC1Tem9EWlFqbEh1UTFrUHZTQnc3NThJMUJ2ZnBOTHhXMEktY28xMXQ5ZW5sbWJ1S2RaX2I2ak9NcHozQzRDUFNHRmJsSUdVMXFadFRobDZlaWZqX1liNzZsNFUzbDM1alRuZVFCOUJKMklpWVd6RGFFaXVnaGR5QjJLVklmQUhSTmhEd0tfeXZYQktXWXpaalpDRTBrM3gyVXBOdklFUXdoTmU3QU5YYmdDOElxRWp4TjlRcjhmaU5yWWcxMUVkSE5mYW1KbW9CbFpGdXpsMmNBSmEtcFZTc0x2bTlUYy1CVXZYelZ1emQ3bExnNVpNT0RDakFkMVhTVGIwRE1aUDM1MC1rdUphZw?oc=5",
       "source": "Libération",
+      "pubDate": "2026-11-24T08:00:00.000Z"
+    },
+    {
+      "title": "IA : les femmes occupent majoritairement les emplois les plus menacés",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOTkp5ek1Oc2Qycmp0dzFXTV9QTmdseE0xSXJxZkZUcnQtNDlISHZQRmc1YndfckNhOGdxUFFzdkZxZ0hRNS0tS2sya3Q4UEw1NU1iVDQ0anJpNjdubS1Dem13Zm1Tblh4VGJyR0RxdktSN1Rna19pSzFLT3M1ZzZNaGVoNC1iNnlCUWRfZzZpUW11bFRvNVZlV1BNbkwyUkh0MV9CRndUQkJabVdoeWV6NDVtU1p3ckN1c3FYd2lSZGRXb1Y5R09iUQ?oc=5",
+      "source": "France 24",
       "pubDate": "2026-11-24T08:00:00.000Z"
     },
     {

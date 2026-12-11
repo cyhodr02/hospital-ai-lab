@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-11T07:58:36.650Z",
+  "updatedAt": "2026-12-11T11:44:26.501Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Anthropic обвинили в пиратстве: компания скачивала музыку и книги для обучения ИИ",
+      "link": "https://3dnews.ru/1152511/anthropic-obvinili-v-piratstve-kompaniya-skachivala-muziku-i-knigi-dlya-obucheniya-ii",
+      "source": "3DNews",
+      "pubDate": "2026-12-11T10:40:00.000Z"
+    },
+    {
+      "title": "Разработан MCP-сервер для подключения ИИ-агентов к платформе управления «Аврора Центр»",
+      "link": "https://www.cnews.ru/news/line/2026-12-11_razrabotan_mcp-server_dlya",
+      "source": "CNews",
+      "pubDate": "2026-12-11T10:24:00.000Z"
+    },
+    {
+      "title": "Минцифры предложило дать разработчикам ИИ доступ к госданным по заявке",
+      "link": "https://habr.com/ru/companies/infostart/articles/1118866/?utm_campaign=1118866&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-11T09:57:17.000Z"
+    },
+    {
+      "title": "Как ИИ-агент провалил задачу с 95,8% зелёных тестов",
+      "link": "https://habr.com/ru/articles/1118840/?utm_campaign=1118840&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-11T09:30:07.000Z"
+    },
+    {
+      "title": "«Яндекс» представил «Переводчик» с новыми языковыми моделями и изучением английского с «Алисой AI»",
+      "link": "https://www.cnews.ru/news/line/2026-12-11_yandeks_predstavil_perevodchik",
+      "source": "CNews",
+      "pubDate": "2026-12-11T09:20:00.000Z"
+    },
+    {
+      "title": "VK Tech добавил в VK Data Platform сервисы для корпоративных ИИ-приложений",
+      "link": "https://www.cnews.ru/news/line/2026-12-11_vk_tech_dobavil_v_vk_data_platform_servisy",
+      "source": "CNews",
+      "pubDate": "2026-12-11T09:00:00.000Z"
+    },
+    {
+      "title": "Claude Code и Telegram: как подключить официальный плагин Channels, MCP и ограничить права ИИ-агента",
+      "link": "https://habr.com/ru/articles/1118796/?utm_campaign=1118796&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-11T08:54:15.000Z"
+    },
+    {
+      "title": "Последняя инстанция: кто останется в разработке, когда код будет писать ИИ",
+      "link": "https://habr.com/ru/articles/1118774/?utm_campaign=1118774&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-11T08:32:02.000Z"
+    },
+    {
+      "title": "ИИ-агент для платформы SimpleOne научился тестировать решения и готовить макеты интерфейсов",
+      "link": "https://www.cnews.ru/news/line/2026-12-11_ii-agent_dlya_platformy_simpleone",
+      "source": "CNews",
+      "pubDate": "2026-12-11T08:17:00.000Z"
+    },
+    {
+      "title": "«Колди» внедрила ИИ-агентов для контроля строительства и прогнозирования сроков",
+      "link": "https://www.cnews.ru/news/line/2026-12-11_koldi_vnedrila_ii-agentov",
+      "source": "CNews",
+      "pubDate": "2026-12-11T08:06:00.000Z"
+    },
     {
       "title": "Ученые ИТМО предложили ИИ-подход для более точного редактирования генома",
       "link": "https://www.cnews.ru/news/line/2026-12-11_uchenye_itmo_predlozhili_ii-podhod",
@@ -1741,66 +1801,6 @@
       "link": "https://3dnews.ru/1151901/sber-predstavil-multimodalnuyu-iimodel-gigachat-omni-ona-ponimaet-rech-tekst-i-izobrageniya-odnovremenno",
       "source": "3DNews",
       "pubDate": "2026-11-27T15:53:00.000Z"
-    },
-    {
-      "title": "Разработка в эпоху ИИ: часть 2",
-      "link": "https://habr.com/ru/companies/naumen/articles/1113352/?utm_campaign=1113352&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T15:17:08.000Z"
-    },
-    {
-      "title": "10 минут в CAD против 3 часов с GPT-6: эксперимент с 3D‑моделированием проставки для вентилятора",
-      "link": "https://habr.com/ru/articles/1112948/?utm_campaign=1112948&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T14:50:30.000Z"
-    },
-    {
-      "title": "Совкомбанк делает ставку на ИИ-агентов для повышения эффективности бизнеса",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_sovkombank_delaet_stavku",
-      "source": "CNews",
-      "pubDate": "2026-11-27T14:40:00.000Z"
-    },
-    {
-      "title": "ДОМ.РФ: ИИ-агенты уже ускоряют разработку ПО и подготовку документов",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_domrf_ii-agenty_uzhe_uskoryayut",
-      "source": "CNews",
-      "pubDate": "2026-11-27T14:15:00.000Z"
-    },
-    {
-      "title": "Telegram готовит ИИ-агента Dictator с доступом к перепискам и поддержкой локальных LLM. Какие данные пожертвуем моделям?",
-      "link": "https://habr.com/ru/articles/1113318/?utm_campaign=1113318&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T14:13:14.000Z"
-    },
-    {
-      "title": "Минцифры предложило правила для развития ИИ в России",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_mintsifry_predlozhilo_pravila",
-      "source": "CNews",
-      "pubDate": "2026-11-27T13:31:00.000Z"
-    },
-    {
-      "title": "В Великобритании идут десятки судов с выдуманными нейросетями законами и показаниями свидетелей",
-      "link": "https://www.cnews.ru/news/top/2026-11-27_v_velikobritanii_vyyavleny",
-      "source": "CNews",
-      "pubDate": "2026-11-27T13:15:00.000Z"
-    },
-    {
-      "title": "ИИ в информационной безопасности: какие задачи стоит автоматизировать и где нужен человек",
-      "link": "https://habr.com/ru/companies/beeline_tech/articles/1113160/?utm_campaign=1113160&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T12:20:29.000Z"
-    },
-    {
-      "title": "Куда выгоднее вкладывать деньги — в кожаные мешки или ИИ‑агентов?",
-      "link": "https://habr.com/ru/companies/ru_mts/articles/1108908/?utm_campaign=1108908&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T12:15:45.000Z"
-    },
-    {
-      "title": "Axenix и «Салют для бизнеса» договорились о партнерстве в области внедрения корпоративных ИИ-агентов",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_axenix_i_salyut_dlya_biznesa",
-      "source": "CNews",
-      "pubDate": "2026-11-27T12:09:00.000Z"
     }
   ]
 }
