@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-11T01:51:53.003Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 매일경제 · 보건복지부",
+  "updatedAt": "2026-12-11T03:50:18.097Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "내년 1월 JP모건 , '특허절벽 돌파구-AI 신약개발' 최대 화두",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423950",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-11T12:10:00.000Z"
+    },
+    {
+      "title": "2027년 약국 경쟁력은 어디에?…주목해야 할 5가지 키워드",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551232",
+      "source": "약사공론",
+      "pubDate": "2026-12-11T12:01:00.000Z"
+    },
+    {
+      "title": "서울아산병원, 'AI 업무개선 아이디어 경진대회' 성료",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018701",
+      "source": "의학신문",
+      "pubDate": "2026-12-11T11:53:59.000Z"
+    },
+    {
+      "title": "국민대, '제약공학과' 신설…제약·바이오 실무 전문가 양성 초점",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423949",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-11T11:42:45.000Z"
+    },
+    {
+      "title": "방문간호 현장에도 AI 접목? 기록 부담 줄이고 환자 돌봄 집중",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018693",
+      "source": "의학신문",
+      "pubDate": "2026-12-11T11:05:07.000Z"
+    },
+    {
+      "title": "서울아산병원, AI 업무개선 아이디어 경진대회 개최",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243539",
+      "source": "라포르시안",
+      "pubDate": "2026-12-11T10:59:12.000Z"
+    },
+    {
+      "title": "바야다홈헬스케어, 하이디와 AI 기반 방문간호 기록 업무 개선 추진",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243544",
+      "source": "라포르시안",
+      "pubDate": "2026-12-11T10:55:00.000Z"
+    },
+    {
+      "title": "카카오헬스케어, 인텔리전트 아이웨어에 파스타 솔루션 연동",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416349",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-11T10:54:03.000Z"
+    },
+    {
+      "title": "뉴지엄랩, 몽골 테크포헬스 2026서 임상 영양 AI 소개",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243538",
+      "source": "라포르시안",
+      "pubDate": "2026-12-11T10:30:00.000Z"
+    },
     {
       "title": "美 사이버국장 지명자 \"AI 위협, 역사상 가장 심각…이런 일 처음 봐\"",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722080",
@@ -42,7 +96,9 @@
       "title": "'신약개발 공장화' 내건 프로티나, 잇단 계약에 수익화 탄력",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81581",
       "source": "히트뉴스",
-      "pubDate": "2026-12-11T06:05:00.000Z"
+      "pubDate": "2026-12-11T06:05:00.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "약물알레르기 모든 의료기관간 공유체계 확대 돼야",
@@ -63,10 +119,22 @@
       "pubDate": "2026-12-11T05:50:00.000Z"
     },
     {
+      "title": "심평원, AI 시대 인권보호 노사 공동선언",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254046",
+      "source": "병원신문",
+      "pubDate": "2026-12-11T03:17:00.000Z"
+    },
+    {
       "title": "온코크로스 \"에이프릴·오믹스AI와 ADC 공동개발\"",
       "link": "https://www.newsis.com/view/NISX20261211_0003905075",
       "source": "뉴시스",
       "pubDate": "2026-12-11T01:42:14.000Z"
+    },
+    {
+      "title": "오픈AI, 전문가도 수주 걸리는 분자 구조...수 시간 만에 분석",
+      "link": "https://zdnet.co.kr/view/?no=20261211095938",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-11T01:28:06.000Z"
     },
     {
       "title": "바야다홈헬스케어, 글로벌 임상 AI 플랫폼 하이디와 협약…간호사 업무 줄인다",
@@ -6339,80 +6407,6 @@
       "pubDate": "2026-11-23T09:46:58.000Z",
       "popular": true,
       "rank": 4
-    },
-    {
-      "title": "환자 맞춤형 심부전 치료제 AI로 예측 가능해져",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415676",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-23T09:39:41.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "알파고로 이해하는 ‘학습’과 ‘추론’…반도체 주문이 계속되는 이유 [한눈에 보는 AI 투자지도]",
-      "link": "https://www.mk.co.kr/news/it/12216443",
-      "source": "매일경제",
-      "pubDate": "2026-11-23T09:27:04.000Z"
-    },
-    {
-      "title": "임상정보로 심부전 치료제 반응 예측하는 AI 도구 개발",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242732",
-      "source": "라포르시안",
-      "pubDate": "2026-11-23T09:19:20.000Z",
-      "popular": true,
-      "rank": 6
-    },
-    {
-      "title": "이명도 맞춤치료시대…AI 기반 ‘3가지 유형’ 분류",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200172",
-      "source": "의협신문",
-      "pubDate": "2026-11-23T09:18:00.000Z"
-    },
-    {
-      "title": "삼진제약·온택트헬스, 심장초음파 AI 솔루션 선봬",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422369",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-23T09:03:35.000Z"
-    },
-    {
-      "title": "고도일 서울시병원회장, 보건의료 상생협의회 참석",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200171",
-      "source": "의협신문",
-      "pubDate": "2026-11-23T08:58:00.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "서울성모병원, AI로 이명 환자 3개 유형 분류…치료 반응 차이 확인",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242735",
-      "source": "라포르시안",
-      "pubDate": "2026-11-23T08:55:00.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "[헬스인·싸] 의료기기 ‘사이버보안’, 국제표준화 전략으로 접근해야",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242728",
-      "source": "라포르시안",
-      "pubDate": "2026-11-23T07:30:00.000Z"
-    },
-    {
-      "title": "돈 빌려간 친구가 또 부탁할 때...\"거절 기술도 AI로 배우세요\"",
-      "link": "https://zdnet.co.kr/view/?no=20261123152931",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-23T06:29:31.000Z"
-    },
-    {
-      "title": "동운아나텍 디지털의료기기 제조 GMP 적합인정",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172078",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-23T06:10:54.000Z"
-    },
-    {
-      "title": "[수첩] 기술의 발달, 뒤늦은 대비의 대가",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422359",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-23T06:03:00.000Z"
     }
   ]
 }
