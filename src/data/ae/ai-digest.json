@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-10T23:35:02.113Z",
-  "source": "Emirates 24|7·Gulf News·Arab News·Gulf Business·Tahawul Tech·Khaleej Times·Zawya·Arabian Business·WAM·The National·Fast Company Middle East·Tbreak UAE·Gulf Today",
+  "updatedAt": "2026-12-11T03:50:27.408Z",
+  "source": "Arab News·Emirates 24|7·Gulf News·Gulf Business·Tahawul Tech·Khaleej Times·Zawya·Arabian Business·Tbreak UAE·WAM·The National·Fast Company Middle East·Gulf Today",
   "items": [
+    {
+      "title": "Australia says cyber threats ‘accelerated’ by AI after major hacks",
+      "link": "https://www.arabnews.com/world/australia-says-cyber-threats-accelerated-by-ai-after-major-hacks-3016068",
+      "source": "Arab News",
+      "pubDate": "2026-12-11T03:43:02.000Z"
+    },
     {
       "title": "TRA showcases Federal AI Portal, 10G fibre and falcon tracking at GITEX Global 2026",
       "link": "https://www.emirates247.com/uae/tra-showcases-federal-ai-portal-10g-fibre-and-falcon-tracking-at-gitex-global-2026/8697",
@@ -91,6 +97,12 @@
       "link": "https://www.khaleejtimes.com/uae/uae-residents-ai-training-jobs-studies-tomouh-openai",
       "source": "Khaleej Times",
       "pubDate": "2026-12-10T02:00:00.000Z"
+    },
+    {
+      "title": "OpenAI Astra: cyber capabilities, safeguards and release plans",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xam1hNzIxY2VrZHJvclc2am5aSS1CMFctMDl1bnRuVWRHSlo2aGNNdTFCSV9GYmMwSWxBZVZfOGdxdkZZM1JJdzdFQ3dPR3N4T2I5MkVRS3M0N3lQcGhyNklyTkhLZUtxZjQxeFlHb1A?oc=5",
+      "source": "Tbreak UAE",
+      "pubDate": "2026-12-09T22:40:11.000Z"
     },
     {
       "title": "International Affairs Office, IWMI along with international partners launch MaiWater AI for global water security",
@@ -513,12 +525,6 @@
       "pubDate": "2026-12-04T08:58:38.000Z"
     },
     {
-      "title": "OpenAI Astra: cyber capabilities, safeguards and release plans",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xam1hNzIxY2VrZHJvclc2am5aSS1CMFctMDl1bnRuVWRHSlo2aGNNdTFCSV9GYmMwSWxBZVZfOGdxdkZZM1JJdzdFQ3dPR3N4T2I5MkVRS3M0N3lQcGhyNklyTkhLZUtxZjQxeFlHb1A?oc=5",
-      "source": "Tbreak UAE",
-      "pubDate": "2026-12-04T04:53:20.000Z"
-    },
-    {
       "title": "DIFC AI-native financial centre: 25,000 jobs and AED 12.9bn",
       "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5neG8zUnBmMWh4R1c1ZkMta3o4dFlGUzdtV29nUDBBcnJoT2VhRzh1QnJvelZmYl85WHUyaGhQbmVXdDVBME9zYktLV0o1bXVGWVdwdmF6aWViTlFocE9PaQ?oc=5",
       "source": "Tbreak UAE",
@@ -645,12 +651,6 @@
       "pubDate": "2026-11-27T13:03:12.000Z"
     },
     {
-      "title": "Emirates Drug Establishment explores AI applications in drug discovery and regulatory assessment",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGJZSnF5TmF1ekktTEdHU3hPbG9CSHFfZmlSRnEzODNETXlxblVuYlBvNjZjNUE2Y0ZXLWRHUy1Ta3NxOFFHd1ZyU3duSGlmMFY2bzBLXzJNUUc1NmhCZHZua2RhT2lXOVhuTnhXZ0NRUkx3Y0JlQ1FHdWZUQXdHaDFoNjBGZUV3al9Xazg1aVh0dGtOVmx2czV2Yy1keDVqUUxQZWNia2hFR2pVVWdGSks2UkRLUUVtRjExcU9KVG1ZYUxnWFVadEtZdlBtMzZGOExaYkVOU2FjRHc?oc=5",
-      "source": "Zawya",
-      "pubDate": "2026-11-27T12:12:00.000Z"
-    },
-    {
       "title": "UAE launches strategic technology partnerships to equip over 80,000 government employees with Agentic AI skills",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNY0JjSXdwenRlNXM4QzMtLXRfYmhvcVFPZ0NtNUN0RzYyMGxFaWpBQU0wLUZDd1E5a1ZjeS1ZQ2s0Ynd2dTNuSTA1Ym9GWkhvSTZGaVh4dGNxQXBTQTJ1NTNpOFNlb3FFVC1Tdk02TjNvUzNyYnNaUVI4RTNZT21UcXR4bGdXVVlvVUo1NG9CZDRwZUQ1TEJEZ1dXR0hoQmg1XzR6dVNCbUJuZEZXWDJCcXJvblBHSnQ1c1c4OElUbXljY0dLY0dIV084QUExd0hUeHJtN0YyTmg4ZG1hYkt6UNIB8AFBVV95cUxPZExyMG56ZjlCTmVqVTVRV0pYZmtwRVJLSlRDb2p3NkRJSm14WmRaUEhaVEdWYkZONUlybXBpblhxVDZJLXZxbmJ1WHQybVJoMWRkQzBxM1NYSUYzMGJkMG1sOVU1SmJYSGdGb3FxR3ZZb0VWUGlMdWdJZmhWc3g1ME1zQk5iMlZrZTlTbHJNN1Z2cW9IcURrR2pudlg1X1ZsUVFJWHBtZVczcFNKVUdWQVVsZDhlV21jbF82MFJDVEtMWm1ZVThMeFFoWTNZaFNYTkM2Z0NrZGg4T2tIU3ZjbnROUk5XMEtLNDNQWUdIdFk?oc=5",
       "source": "Gulf News",
@@ -679,6 +679,12 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS1Z6R1ZJT1FQZ1dJdkd2RVBNNVFLQmxYMVJXMTREbWxuOER5bV9OQlk5dUJBTDJRam9HdW1jRHBUZHJIVjc3ejEzT2h3eU9vaDdXLUlzVzR0cDNvdVItMmxmM1RmNnQ4WWNpalU3MFhaOENGLWJBYzFxb3dKUWtJUDNEVDJkejI5NnpxZDVRSVJ0a01LY0lRd2lNNGFfU19NenF5VkYxR05fUWc5TTVlQ3BlMFBROFFpUExBbHpxVXo4Nko0cm1vcmFHN0w?oc=5",
       "source": "The National",
       "pubDate": "2026-11-27T09:16:28.000Z"
+    },
+    {
+      "title": "Emirates Drug Establishment explores AI applications in drug discovery and regulatory assessment",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQVGJZSnF5TmF1ekktTEdHU3hPbG9CSHFfZmlSRnEzODNETXlxblVuYlBvNjZjNUE2Y0ZXLWRHUy1Ta3NxOFFHd1ZyU3duSGlmMFY2bzBLXzJNUUc1NmhCZHZua2RhT2lXOVhuTnhXZ0NRUkx3Y0JlQ1FHdWZUQXdHaDFoNjBGZUV3al9Xazg1aVh0dGtOVmx2czV2Yy1keDVqUUxQZWNia2hFR2pVVWdGSks2UkRLUUVtRjExcU9KVG1ZYUxnWFVadEtZdlBtMzZGOExaYkVOU2FjRHc?oc=5",
+      "source": "Zawya",
+      "pubDate": "2026-11-27T08:00:00.000Z"
     },
     {
       "title": "UAE enlists 17 AI partners in push to transform 50% of government operations",
