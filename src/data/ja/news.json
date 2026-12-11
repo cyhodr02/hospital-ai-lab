@@ -1,18 +1,18 @@
 {
-  "updatedAt": "2026-12-11T08:41:21.905Z",
-  "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · CBnews · 日経クロステック · デジタル庁 · 厚生労働省 · 現代ビジネス · GIGAZINE",
+  "updatedAt": "2026-12-11T11:17:39.335Z",
+  "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · CBnews · デジタル庁 · 日経クロステック · GIGAZINE · 厚生労働省 · 現代ビジネス · 東洋経済オンライン",
   "items": [
+    {
+      "title": "【AI株押し目買い？2番底？】古河電工とフジクラに明暗？／不透明なAI相場のシナリオ／資金シフト先に「エンタメ」「大手製薬」ほか／割安な安川電機／大穴狙いの「防衛」／最新の株時計／年明けは不透明感解消 | ビジネス | 東洋経済オンライン",
+      "link": "https://toyokeizai.net/articles/-/967435?utm_source=rss&utm_medium=http&utm_campaign=link_back",
+      "source": "東洋経済オンライン",
+      "pubDate": "2026-12-11T10:00:00.000Z"
+    },
     {
       "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
       "link": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
       "source": "ITmedia",
       "pubDate": "2026-12-11T07:00:00.000Z"
-    },
-    {
-      "title": "医療DXに関するダッシュボードを更新しました",
-      "link": "https://www.digital.go.jp/resources/govdashboard/healthcare-dx",
-      "source": "デジタル庁",
-      "pubDate": "2026-12-11T06:00:00.000Z"
     },
     {
       "title": "令和8年度病院情報システム等の刷新に向けた協議会（分科会C）の構成員一覧を掲載しました",
@@ -29,6 +29,12 @@
     {
       "title": "自治体が実施する健康・医療・介護分野の事業のデジタル化（PMH）ー医療費助成に関するダッシュボードを更新しました",
       "link": "https://www.digital.go.jp/resources/govdashboard/pmh-medical-expense-subsidies",
+      "source": "デジタル庁",
+      "pubDate": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "title": "医療DXに関するダッシュボードを更新しました",
+      "link": "https://www.digital.go.jp/resources/govdashboard/healthcare-dx",
       "source": "デジタル庁",
       "pubDate": "2026-12-11T06:00:00.000Z"
     },
@@ -450,20 +456,6 @@
       "link": "https://www.itmedia.co.jp/news/article/2611/12/2000003132/",
       "source": "ITmedia",
       "pubDate": "2026-11-12T02:29:43.000Z"
-    },
-    {
-      "title": "介護被保険者の預貯金把握で「マイナンバー付番を」-厚労省・中間まとめ",
-      "link": "https://www.cbnews.jp/news/entry/20261111175022",
-      "source": "CBnews",
-      "pubDate": "2026-11-11T09:05:00.000Z",
-      "tier": "B"
-    },
-    {
-      "title": "電子カルテ普及 財務省案は「全く容認できず」日医-関連加算の廃止に「断固反対」",
-      "link": "https://www.cbnews.jp/news/entry/20261111172254",
-      "source": "CBnews",
-      "pubDate": "2026-11-11T08:56:00.000Z",
-      "tier": "B"
     }
   ]
 }
