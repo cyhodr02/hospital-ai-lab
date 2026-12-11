@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-11T09:25:34.859Z",
-  "source": "Медвестник · Vademecum · Хабр · Ведомости · Фармвестник · Росздравнадзор",
+  "updatedAt": "2026-12-11T11:09:50.717Z",
+  "source": "Медвестник · Vademecum · Хабр · Ведомости · Фармвестник · Росздравнадзор · ТАСС · Doctor Piter",
   "items": [
+    {
+      "title": "Нейросеть обнаружила у мужчины инсульт, когда помогала ему чинить компьютер",
+      "link": "https://doctorpiter.ru/zdorove/neiroset-obnaruzhila-u-muzhchiny-insult-kogda-pomogala-emu-chinit-kompyuter-id76825439/",
+      "source": "Doctor Piter",
+      "pubDate": "2026-12-11T10:40:10.000Z"
+    },
+    {
+      "title": "В Подмосковье более 300 тыс. человек присоединились к чат-боту \"Денису\" в \"Максе\"",
+      "link": "https://tass.ru/obschestvo/28408283",
+      "source": "ТАСС",
+      "pubDate": "2026-12-11T10:15:51.000Z"
+    },
+    {
+      "title": "В Вологодской области внедрили искусственный интеллект для анализа здоровья пациентов",
+      "link": "https://tass.ru/obschestvo/28408047",
+      "source": "ТАСС",
+      "pubDate": "2026-12-11T10:09:36.000Z"
+    },
     {
       "title": "ИИ‑датчик определяет по дыханию человека, принимает ли он антидепрессанты",
       "link": "https://habr.com/ru/articles/1118638/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118638",
