@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T04:14:40.972Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · TechCrunch · Radiology Business · NEJM AI · The New York Times · BBC News · Healthcare Business Today · The Guardian",
+  "updatedAt": "2026-12-11T06:16:54.410Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · NEJM AI · Radiology Business · The New York Times · BBC News · The Guardian · Healthcare Business Today",
   "items": [
     {
       "title": "Penn Medicine and Layer Health Expand AI-Assisted Clinical Registry Collaboration",
@@ -1483,12 +1483,6 @@
       "link": "https://www.statnews.com/2026/11/11/mdcalc-launches-crosscover-rumble-strip-for-clinical-ai-chatbots/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-11-11T09:30:00.000Z"
-    },
-    {
-      "title": "TigerConnect Smart Room Suite: Integrating Epic, Cloud Alarm Management, and Bedside AI",
-      "link": "https://hitconsultant.net/2026/11/11/tigerconnect-launches-smart-room-suite-bedside-alarms-virtual-care-lee-health/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-11T06:00:00.000Z"
     }
   ]
 }
