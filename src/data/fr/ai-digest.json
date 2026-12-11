@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-10T23:36:26.361Z",
-  "source": "Le Monde·Ouest-France·Libération·ZDNet France·franceinfo·Le Parisien·Numerama·Sud Ouest·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Europe 1·La Croix·Le Figaro·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-11T08:02:24.704Z",
+  "source": "ZDNet France·Le Monde·Ouest-France·Libération·franceinfo·Le Parisien·Numerama·Sud Ouest·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·Les Numériques·Challenges·France 24·Sciences et Avenir·20 Minutes·Europe 1·La Croix·Le Figaro·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "OpenAI veut accélérer la recherche en sciences de la vie avec une IA qui analyse des molécules",
+      "link": "https://www.zdnet.fr/actualites/openai-veut-accelerer-la-recherche-en-sciences-de-la-vie-avec-une-ia-qui-analyse-des-molecules-509965.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-11T09:12:16.000Z"
+    },
+    {
+      "title": "IA : au Texas, le gestionnaire du réseau électrique met un coup de frein à 18 projets de centres de données",
+      "link": "https://www.lemonde.fr/pixels/article/2026/12/11/ia-au-texas-le-gestionnaire-du-reseau-electrique-met-un-coup-de-frein-a-dix-huit-projets-de-centres-de-donnees_6820656_4408996.html",
+      "source": "Le Monde",
+      "pubDate": "2026-12-11T05:12:17.000Z"
+    },
     {
       "title": "Jouets dotés d’IA : la haut-commissaire à l’enfance, Sarah El Haïry, va saisir la Commission européenne et la CNIL",
       "link": "https://www.lemonde.fr/pixels/article/2026/12/10/jouets-dotes-d-ia-la-haut-commissaire-a-l-enfance-sarah-el-hairy-va-saisir-la-commission-europeenne-et-la-cnil_6820359_4408996.html",
@@ -265,6 +277,12 @@
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQRV8tbXRSbUtSa1g4blRVTXN1TGpVYmRrTDhnand1VnRZRnNUWUx6SU9qMnpvU0VmdkI4TlNGRmVjaHQ0blA4TmxZUUlwQ0ZWcjAtTDZJdWxnUVg4RW52VDh2TmhEbGNOcmdEaWRXdlZKYkxmc2RsdEdqWWhzOW1PcjNMWTB1T0xudjFRQmpuQ2pxR18yWkktRkc5ZlJjUnd4WFdSU3Atd29ETjE4ekxqU0RHRGdaeHlEXzY3eW8tY2gxenVxWmkwN0lFOHd0TlpCVWVkWm5yS3RCbzlTemhOTFk2WGlhOHc?oc=5",
       "source": "Sud Ouest",
       "pubDate": "2026-12-04T09:50:09.000Z"
+    },
+    {
+      "title": "Les modèles d'IA avancés pourraient craquer le cryptage de nos données bien plus tôt que prévu, alertent des agences américaines",
+      "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPV1pra2NBV0w3ZlJPcGdoXzJtbWtjM0RxZDFxeUVyV1FFYWZpNkdJeE5qWlRHZjRUVlpKajN0QjhGclBFcHRndlk4UGJPcEJHV3d5cFduWFpoS0hTdGdoMEs3R2xXdWxqVFRzeDhvcktieGRBODFQZDR3YUtYdGRnUG5ORTVpQWlBR0RHVklaMjVxYVFFam0tcEQ2d0pWODMzczZfVF9JMUZHTFB4Wl9QNW81Y0FsRXhVT3R3eXZmSFZvc2F1OExDRHRUMFZhcUNteUViNVAyUEplaXQ2WUZvWW05aXMtMW5YdTNuZ3kzX094aWFMRjlINWxCaHFtTjdqQnVaOXN4UWI0YXAwMUxWTEgwZXlRM0tQUU1qV3hWOEF0NXJ0dmt1d0kzbTRZa3NQZ2dSQ25R?oc=5",
+      "source": "franceinfo",
+      "pubDate": "2026-12-04T08:52:11.000Z"
     },
     {
       "title": "Free va nourrir son IA avec les données de ses abonnés box et mobile, voici comment refuser",

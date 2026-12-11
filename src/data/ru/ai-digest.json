@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-10T23:33:40.536Z",
+  "updatedAt": "2026-12-11T07:58:36.650Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Ученые ИТМО предложили ИИ-подход для более точного редактирования генома",
+      "link": "https://www.cnews.ru/news/line/2026-12-11_uchenye_itmo_predlozhili_ii-podhod",
+      "source": "CNews",
+      "pubDate": "2026-12-11T07:47:00.000Z"
+    },
+    {
+      "title": "Тысяча терминов и восемь часов аудио: Google выпустила модели Gemini Transcribe 1 для расшифровки речи, в том числе русской",
+      "link": "https://3dnews.ru/1152498/tisyacha-terminov-i-vosem-chasov-audio-google-vipustila-modeli-gemini-transcribe-1-dlya-rasshifrovki-rechi-v-tom-chisle-na-russkom",
+      "source": "3DNews",
+      "pubDate": "2026-12-11T07:14:00.000Z"
+    },
+    {
+      "title": "Hybrid: ИИ-агенты меняют путь покупателя",
+      "link": "https://www.cnews.ru/news/line/2026-12-11_hybrid_ii-agenty_menyayut_put",
+      "source": "CNews",
+      "pubDate": "2026-12-11T07:07:00.000Z"
+    },
+    {
+      "title": "Безопасность ИИ-систем — 2026. Часть 3: обзор open source-инструментов для red team",
+      "link": "https://habr.com/ru/companies/ussc/articles/1118710/?utm_campaign=1118710&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-11T06:23:20.000Z"
+    },
+    {
+      "title": "Как появление ИИ-агентов в организациях повлияет на развитие менеджмента?",
+      "link": "https://habr.com/ru/articles/1118714/?utm_campaign=1118714&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-11T05:30:22.000Z"
+    },
+    {
+      "title": "ИИ не должен выдумывать слова пользователя: проверка цитат, чужие алфавиты и цепочка из четырёх моделей",
+      "link": "https://habr.com/ru/articles/1113508/?utm_campaign=1113508&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-11T05:00:24.000Z"
+    },
+    {
+      "title": "Бизнес сокращает нагрузку на колл-центры с помощью ИИ",
+      "link": "https://www.cnews.ru/news/line/2026-12-11_biznes_sokrashchaet_nagruzku",
+      "source": "CNews",
+      "pubDate": "2026-12-11T03:58:00.000Z"
+    },
     {
       "title": "Suno хочет ввести новую систему маркировки для музыки, созданной с помощью ИИ",
       "link": "https://habr.com/ru/articles/1118172/?utm_campaign=1118172&utm_source=habrahabr&utm_medium=rss",
@@ -1759,48 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-11-27_axenix_i_salyut_dlya_biznesa",
       "source": "CNews",
       "pubDate": "2026-11-27T12:09:00.000Z"
-    },
-    {
-      "title": "GigaEdge LLM: модель на 129 млн параметров для умного дома",
-      "link": "https://habr.com/ru/companies/sberbank/articles/1112286/?utm_campaign=1112286&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T12:00:43.000Z"
-    },
-    {
-      "title": "Почему AI-агенту недостаточно доступа к данным: зачем компании контекстная платформа",
-      "link": "https://habr.com/ru/companies/agima/articles/1113106/?utm_campaign=1113106&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T11:14:20.000Z"
-    },
-    {
-      "title": "Минэкономразвития предложило установить правила для сделок с участием ИИ‑агентов",
-      "link": "https://habr.com/ru/articles/1113084/?utm_campaign=1113084&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T10:38:13.000Z"
-    },
-    {
-      "title": "Московская биржа и GigaCowork заключили соглашение о сотрудничестве в развитии ИИ-аналитики для бизнеса",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_moskovskaya_birzha_i_gigacowork",
-      "source": "CNews",
-      "pubDate": "2026-11-27T10:34:00.000Z"
-    },
-    {
-      "title": "В ядре Linux 7.5 планируют добавить специальные инструкции для ИИ‑агентов",
-      "link": "https://habr.com/ru/articles/1113076/?utm_campaign=1113076&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T10:27:34.000Z"
-    },
-    {
-      "title": "SAP готовит сокращение не менее 10 тысяч сотрудников из‑за перестройки бизнеса под ИИ",
-      "link": "https://habr.com/ru/articles/1113072/?utm_campaign=1113072&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T10:22:32.000Z"
-    },
-    {
-      "title": "«Сбер ГигаАгент» научился не только отвечать, но и действовать: ИИ сам разберёт почту, спланирует дела и закажет продукты",
-      "link": "https://3dnews.ru/1151885/sber-nauchil-gigaagenta-vipolnyat-porucheniya-ii-sam-razberyot-pochtu-splaniruet-dela-i-zakaget-produkti",
-      "source": "3DNews",
-      "pubDate": "2026-11-27T10:13:00.000Z"
     }
   ]
 }
