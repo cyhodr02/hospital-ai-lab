@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-11T06:11:53.871Z",
+  "updatedAt": "2026-12-11T10:14:59.063Z",
   "items": [
+    {
+      "title": "이중호 포항세명기독병원 센터장, 국제학회 연자로 잇달아 나서",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018729",
+      "source": "의학신문",
+      "pubDate": "2026-12-11T16:11:34.000Z"
+    },
     {
       "title": "내년 1월 JP모건 , '특허절벽 돌파구-AI 신약개발' 최대 화두",
       "link": "https://www.medipana.com/news/articleView.html?idxno=423950",
@@ -30,6 +36,18 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423939",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-11T10:00:00.000Z"
+    },
+    {
+      "title": "신현송 \"토큰화·AI시대에도 중앙은행 신뢰는 '상수'\"",
+      "link": "https://zdnet.co.kr/view/?no=20261211152605",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-11T08:32:25.000Z"
+    },
+    {
+      "title": "AI가 암호체계 흔든다…국가AI전략위, 양자보안 대응 논의",
+      "link": "https://zdnet.co.kr/view/?no=20261211161455",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-11T08:00:01.000Z"
     },
     {
       "title": "SCL, 진단유전학회 희귀질환진단 심포지엄 참여",
@@ -1902,26 +1920,6 @@
       "pubDate": "2026-11-19T16:00:00.000Z",
       "popular": true,
       "rank": 4
-    },
-    {
-      "title": "아크릴, 의료데이터 표준화·연계 기술력 입증…“병원 AI 도입 지원”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242656",
-      "source": "라포르시안",
-      "pubDate": "2026-11-19T14:59:34.000Z"
-    },
-    {
-      "title": "[동정] 춘천성심 전진평 교수, '심뇌혈관질환 사례수기 공모전' 최우수상",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415613",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-19T12:03:06.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "“진료실 들어온 AI, 검증ㆍ보상 없는 ‘의사 최종 책임’은 위험”",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259393",
-      "source": "의약뉴스",
-      "pubDate": "2026-11-19T11:54:27.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 약사공론 · 디지털투데이 · ZDNet Korea"
