@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-11T05:52:12.409Z",
+  "updatedAt": "2026-12-11T07:59:44.413Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "고대구로병원, 7개 연구플랫폼 4대 혁신센터로 재편 나선다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018733",
+      "source": "의학신문",
+      "pubDate": "2026-12-11T16:49:30.000Z"
+    },
+    {
+      "title": "[포토뉴스] 생명존중희망재단 정윤순 이사장, 고대구로병원 2026 R&D 페어 참석",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018728",
+      "source": "의학신문",
+      "pubDate": "2026-12-11T16:49:30.000Z"
+    },
+    {
+      "title": "어웰, AI 기반 K-의료관광 생태계 구축 3자 업무협약 체결",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243572",
+      "source": "라포르시안",
+      "pubDate": "2026-12-11T16:12:01.000Z"
+    },
+    {
+      "title": "이중호 포항세명기독병원 센터장, 국제학회 연자로 잇달아 나서",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018729",
+      "source": "의학신문",
+      "pubDate": "2026-12-11T16:11:34.000Z"
+    },
+    {
+      "title": "암세포 원리 밝혀질까…구글 AI '알파폴드 키놈' 주목",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722148",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-11T14:54:13.000Z"
+    },
+    {
+      "title": "코어라인소프트, 폐 결절 AI 공급 확대…“지역 종합병원 공략 강화”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243561",
+      "source": "라포르시안",
+      "pubDate": "2026-12-11T14:50:00.000Z"
+    },
+    {
+      "title": "바야다홈헬스케어, AI 플랫폼 하이디 MOU",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200538",
+      "source": "의협신문",
+      "pubDate": "2026-12-11T14:18:00.000Z"
+    },
     {
       "title": "개인정보 노출에 뒤늦게 대응 나선 '식약처'…기업 내부정보 관리는?",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551261",
@@ -67,6 +109,12 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416349",
       "source": "메디칼업저버",
       "pubDate": "2026-12-11T10:54:03.000Z"
+    },
+    {
+      "title": "건국대병원, 새로운 협업문화 ‘WOW Together’ 선포",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243568",
+      "source": "라포르시안",
+      "pubDate": "2026-12-11T10:50:00.000Z"
     },
     {
       "title": "뉴지엄랩, 몽골 테크포헬스 2026서 임상 영양 AI 소개",
@@ -474,7 +522,9 @@
       "title": "식약처, 긴급도입 의료기기 공급체계 정비",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99471",
       "source": "e-의료정보",
-      "pubDate": "2026-12-10T10:21:57.000Z"
+      "pubDate": "2026-12-10T10:21:57.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "AI끼리 협업해 암 치료전략 짠다…간암 예측 정확도 79.5%",
@@ -6349,58 +6399,6 @@
       "pubDate": "2026-11-23T11:36:42.000Z",
       "popular": true,
       "rank": 10
-    },
-    {
-      "title": "“ASMR부터 AI까지”…보훈공단, SNS 소통 2관왕",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253178",
-      "source": "병원신문",
-      "pubDate": "2026-11-23T11:26:00.000Z"
-    },
-    {
-      "title": "뷰노, 안저 영상 판독 보조 ‘뷰노메드 펀더스 AI’ 브라질 출시",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242751",
-      "source": "라포르시안",
-      "pubDate": "2026-11-23T11:15:00.000Z"
-    },
-    {
-      "title": "세종병원, 스마트워치 AI 심전도로 심장기능 저하 조기 발견 가능성 제시",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242743",
-      "source": "라포르시안",
-      "pubDate": "2026-11-23T11:09:39.000Z"
-    },
-    {
-      "title": "고대안암병원, ‘AI·디지털 바이오 메드 서밋 2026’ 개최",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242762",
-      "source": "라포르시안",
-      "pubDate": "2026-11-23T10:40:00.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "고대 안암병원, KUM AI+Digital Bio Med Summit 2026 개최",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415687",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-23T10:37:30.000Z"
-    },
-    {
-      "title": "삼진제약·온택트헬스, ‘SoniX EchoPilot’ 론칭 심포지엄",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017054",
-      "source": "의학신문",
-      "pubDate": "2026-11-23T10:36:50.000Z"
-    },
-    {
-      "title": "삼진제약·온택트헬스, 심장초음파 AI 솔루션 출시",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99060",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-23T10:29:59.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "뷰노, 안저영상 솔루션 'Fundus AI' 브라질 인허가 획득",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81003",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-23T10:28:20.000Z"
     }
   ]
 }
