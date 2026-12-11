@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-11T07:12:24.689Z",
-  "source": "Медвестник · Vademecum · Ведомости · Независимая газета · Фармвестник · Росздравнадзор",
+  "updatedAt": "2026-12-11T09:25:34.859Z",
+  "source": "Медвестник · Vademecum · Хабр · Ведомости · Фармвестник · Росздравнадзор",
   "items": [
+    {
+      "title": "ИИ‑датчик определяет по дыханию человека, принимает ли он антидепрессанты",
+      "link": "https://habr.com/ru/articles/1118638/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1118638",
+      "source": "Хабр",
+      "pubDate": "2026-12-11T08:12:49.000Z"
+    },
     {
       "title": "Дефицит кадров и перебои в лекобеспечении. Что Путин сказал о здравоохранении, подводя итоги года",
       "link": "https://vademec.ru/news/2026/12/10/defitsit-kadrov-i-pereboi-v-lekobespechenii-chto-putin-skazal-o-zdravookhranenii-podvodya-itogi-goda/",
@@ -704,30 +710,6 @@
       "link": "https://medvestnik.ru/content/news/lish-55-vrachei-ambulatornogo-zvena-soobshili-o-gotovnosti-k-prakticheskomu-ispolzovaniu-ii.html",
       "source": "Медвестник",
       "pubDate": "2026-11-12T09:00:00.000Z"
-    },
-    {
-      "title": "Google запустила ИИ-агента для клиник и страховых компаний",
-      "link": "https://medvestnik.ru/content/news/google-zapustila-ii-agenta-dlya-klinik-i-strahovyh-kompanii.html",
-      "source": "Медвестник",
-      "pubDate": "2026-11-11T09:00:00.000Z"
-    },
-    {
-      "title": "Расшифровка эхокардиограмм ИИ не уступает врачам и экономит 50% времени",
-      "link": "https://medvestnik.ru/content/articles/rasshifrovka-ehokardiogramm-ii-ne-ustupaet-vracham-i-ekonomit-50-vremeni.html",
-      "source": "Медвестник",
-      "pubDate": "2026-11-11T09:00:00.000Z"
-    },
-    {
-      "title": "ЦНИИОИЗ представил методические рекомендации по внедрению медизделий с ИИ",
-      "link": "https://www.vademec.ru/news/2026/11/11/tsniioiz-predstavil-metodicheskie-rekomendatsii-po-vnedreniyu-medizdeliy-s-ii/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-11T09:00:00.000Z"
-    },
-    {
-      "title": "FDA одобрило первую в мире систему внутрисосудистого УЗИ на основе ИИ с использованием технологий NVIDIA",
-      "link": "https://www.vademec.ru/news/2026/11/11/fda-odobrilo-pervuyu-v-mire-sistemu-vnutrisosudistogo-uzi-na-osnove-ii-s-ispolzovaniem-tekhnologiy-n/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-11T09:00:00.000Z"
     }
   ]
 }
