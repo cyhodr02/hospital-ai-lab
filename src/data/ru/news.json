@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-11T12:56:59.829Z",
-  "source": "Медвестник · Vademecum · Хабр · Ведомости · Фармвестник · Росздравнадзор · ТАСС · Doctor Piter",
+  "updatedAt": "2026-12-11T15:11:15.252Z",
+  "source": "Медвестник · Vademecum · Хабр · Ведомости · Фармвестник · Росздравнадзор · ТАСС · Doctor Piter · Zdrav.ru · Московский комсомолец",
   "items": [
+    {
+      "title": "Искусственный интеллект на Вологодчине помогает анализировать медкарты пациентов",
+      "link": "https://vologda.mk.ru/social/2026/12/11/iskusstvennyy-intellekt-na-vologodchine-pomogaet-analizirovat-medkarty-pacientov.html",
+      "source": "Московский комсомолец",
+      "pubDate": "2026-12-11T14:42:44.000Z"
+    },
+    {
+      "title": "В Московской области ИИ-ассистент помог врачам поставить почти 6,2 млн диагнозов",
+      "link": "https://www.zdrav.ru/news/1108187-v-moskovskoy-oblasti-ii-assistent-pomog-vracham-postavit-pochti-6-2-mln-diagnozov",
+      "source": "Zdrav.ru",
+      "pubDate": "2026-12-11T13:00:00.000Z"
+    },
     {
       "title": "В Подмосковье ИИ помог врачам поставить почти 6,2 млн диагнозов",
       "link": "https://tass.ru/obschestvo/28408805",
