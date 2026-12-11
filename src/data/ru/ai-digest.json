@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-11T11:44:26.501Z",
+  "updatedAt": "2026-12-11T15:46:26.999Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Как мы внедряем ИИ-агентов в команде разработки 1С",
+      "link": "https://habr.com/ru/companies/infostart/articles/1119046/?utm_campaign=1119046&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-11T14:55:22.000Z"
+    },
+    {
+      "title": "10 вопросов себе, прежде чем покупать платформу ИИ-агентов",
+      "link": "https://habr.com/ru/articles/1119016/?utm_campaign=1119016&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-11T13:54:05.000Z"
+    },
+    {
+      "title": "Семь уровней доверия к ИИ-агентам: почему токенов и mTLS недостаточно",
+      "link": "https://habr.com/ru/companies/piter/articles/1118972/?utm_campaign=1118972&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-11T13:15:30.000Z"
+    },
+    {
+      "title": "Как ИИ-агенты меняют Go-разработку. Итоги тринадцатого митапа MWS",
+      "link": "https://habr.com/ru/companies/ru_mts/articles/1118786/?utm_campaign=1118786&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-11T12:21:09.000Z"
+    },
     {
       "title": "Anthropic обвинили в пиратстве: компания скачивала музыку и книги для обучения ИИ",
       "link": "https://3dnews.ru/1152511/anthropic-obvinili-v-piratstve-kompaniya-skachivala-muziku-i-knigi-dlya-obucheniya-ii",
@@ -1777,30 +1801,6 @@
       "link": "https://habr.com/ru/articles/1113488/?utm_campaign=1113488&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-28T08:31:23.000Z"
-    },
-    {
-      "title": "ИИ-агенты начали атаковать критическую инфраструктуру — Швейцария подтвердила три инцидента",
-      "link": "https://3dnews.ru/1151926/iiagenti-nachali-atakovat-kriticheskuyu-infrastrukturu-shveytsariya-podtverdila-tri-intsidenta",
-      "source": "3DNews",
-      "pubDate": "2026-11-28T07:21:00.000Z"
-    },
-    {
-      "title": "Половина работы моих ИИ-агентов уходит на хозяйство. На деньги 4%",
-      "link": "https://habr.com/ru/articles/1113396/?utm_campaign=1113396&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T18:11:41.000Z"
-    },
-    {
-      "title": "Slonik‑LLM, или Как мы учили модель разработке ядра PostgreSQL",
-      "link": "https://habr.com/ru/companies/postgrespro/articles/1113058/?utm_campaign=1113058&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T16:12:01.000Z"
-    },
-    {
-      "title": "«Сбер» представил мультимодальную ИИ-модель GigaChat Omni — она понимает речь, текст и изображения одновременно",
-      "link": "https://3dnews.ru/1151901/sber-predstavil-multimodalnuyu-iimodel-gigachat-omni-ona-ponimaet-rech-tekst-i-izobrageniya-odnovremenno",
-      "source": "3DNews",
-      "pubDate": "2026-11-27T15:53:00.000Z"
     }
   ]
 }
