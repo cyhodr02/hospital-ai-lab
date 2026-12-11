@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-11T03:50:18.097Z",
+  "updatedAt": "2026-12-11T05:52:12.409Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "개인정보 노출에 뒤늦게 대응 나선 '식약처'…기업 내부정보 관리는?",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551261",
+      "source": "약사공론",
+      "pubDate": "2026-12-11T14:09:27.000Z"
+    },
+    {
+      "title": "인트릭스, AI 답변 내 브랜드 인용 원인 진단 기술 미국 특허 출원",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218351",
+      "source": "AI타임스",
+      "pubDate": "2026-12-11T13:55:00.000Z"
+    },
+    {
+      "title": "연세대·하버드대, 암 치료전략 지원 AI 개발…간암 치료전략 예측 정확도 79.5%",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218325",
+      "source": "AI타임스",
+      "pubDate": "2026-12-11T13:28:18.000Z"
+    },
     {
       "title": "내년 1월 JP모건 , '특허절벽 돌파구-AI 신약개발' 최대 화두",
       "link": "https://www.medipana.com/news/articleView.html?idxno=423950",
@@ -98,7 +116,7 @@
       "source": "히트뉴스",
       "pubDate": "2026-12-11T06:05:00.000Z",
       "popular": true,
-      "rank": 9
+      "rank": 5
     },
     {
       "title": "약물알레르기 모든 의료기관간 공유체계 확대 돼야",
@@ -117,6 +135,12 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018621",
       "source": "의학신문",
       "pubDate": "2026-12-11T05:50:00.000Z"
+    },
+    {
+      "title": "\"AI 에이전트 성패, 기술보다 기업의 준비에 달렸다\"",
+      "link": "https://zdnet.co.kr/view/?no=20261211133308",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-11T04:36:07.000Z"
     },
     {
       "title": "심평원, AI 시대 인권보호 노사 공동선언",
@@ -302,7 +326,7 @@
       "source": "의협신문",
       "pubDate": "2026-12-10T14:37:00.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "셀트리온, 업무 비효율 줄인 임직원 아이디어 발굴",
@@ -6377,36 +6401,6 @@
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81003",
       "source": "히트뉴스",
       "pubDate": "2026-11-23T10:28:20.000Z"
-    },
-    {
-      "title": "노을, 유럽·중남미 의료기기 유통망 확대…20개국과 공급 협력 논의",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422378",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-23T10:22:41.000Z"
-    },
-    {
-      "title": "심부전 치료제 효과 AI로 예측…환자 4161명 분석해 맞춤치료 가능성 확인",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541118",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-11-23T10:15:47.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "이명도 맞춤치료 시대…AI로 환자 3가지 유형 구분",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99052",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-23T09:52:06.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "심부전 치료제 효과, AI로 환자별 예측한다",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99050",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-23T09:46:58.000Z",
-      "popular": true,
-      "rank": 4
     }
   ]
 }
