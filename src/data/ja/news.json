@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-11T05:20:02.957Z",
-  "source": "CBnews・厚生労働省・デジタル庁 · CBnews · GIGAZINE · デジタル庁 · 日経クロステック · 厚生労働省 · 現代ビジネス",
+  "updatedAt": "2026-12-11T08:41:21.905Z",
+  "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · CBnews · 日経クロステック · デジタル庁 · 厚生労働省 · 現代ビジネス · GIGAZINE",
   "items": [
+    {
+      "title": "TOPPANがAI活用セキュリティ支援を提供、2030年度に10億円売り上げ目指す",
+      "link": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news074.html",
+      "source": "ITmedia",
+      "pubDate": "2026-12-11T07:00:00.000Z"
+    },
+    {
+      "title": "医療DXに関するダッシュボードを更新しました",
+      "link": "https://www.digital.go.jp/resources/govdashboard/healthcare-dx",
+      "source": "デジタル庁",
+      "pubDate": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "title": "令和8年度病院情報システム等の刷新に向けた協議会（分科会C）の構成員一覧を掲載しました",
+      "link": "https://www.digital.go.jp/press/1f63230f-4c8a-45ee-a653-25c15491ff57",
+      "source": "デジタル庁",
+      "pubDate": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "title": "【終了】令和8年度「病院情報システム等の刷新に向けた協議会」の構成員の追加募集（分科会C）を開始しました",
+      "link": "https://www.digital.go.jp/news/19b45883-978f-4424-929a-ee8fa5bc20e6",
+      "source": "デジタル庁",
+      "pubDate": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "title": "自治体が実施する健康・医療・介護分野の事業のデジタル化（PMH）ー医療費助成に関するダッシュボードを更新しました",
+      "link": "https://www.digital.go.jp/resources/govdashboard/pmh-medical-expense-subsidies",
+      "source": "デジタル庁",
+      "pubDate": "2026-12-11T06:00:00.000Z"
+    },
     {
       "title": "Google DeepMindが細胞の動作を予測できるAI「AlphaFold Kinome」を発表",
       "link": "https://gigazine.net/news/20261211-alphafold-kinome/",
@@ -402,18 +432,6 @@
       "link": "http://www.asahi.com/articles/ASVC60PSSVC6ULFA00FM.html?ref=rss",
       "source": "朝日新聞",
       "pubDate": "2026-11-15T22:00:00.000Z"
-    },
-    {
-      "title": "自治体が実施する健康・医療・介護分野の事業のデジタル化（PMH）ー医療費助成に関するダッシュボードを更新しました",
-      "link": "https://www.digital.go.jp/resources/govdashboard/pmh-medical-expense-subsidies",
-      "source": "デジタル庁",
-      "pubDate": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "title": "医療DXに関するダッシュボードを更新しました",
-      "link": "https://www.digital.go.jp/resources/govdashboard/healthcare-dx",
-      "source": "デジタル庁",
-      "pubDate": "2026-11-13T06:00:00.000Z"
     },
     {
       "title": "AIに書かせたkintoneのコード、そのまま使って大丈夫？ 無料診断の提供始まる",
