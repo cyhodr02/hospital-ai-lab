@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-10T19:56:27.950Z",
+  "checkedAt": "2026-12-11T19:53:57.072Z",
   "total": 157,
-  "ok": 153,
-  "unknown": 4,
+  "ok": 154,
+  "unknown": 3,
   "unknownList": [
     {
       "url": "https://shirobon.net/doubt/r06/007-q023-00-00-i/",
@@ -15,10 +15,6 @@
     {
       "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307",
       "status": 403
-    },
-    {
-      "url": "https://www.who.int/publications/i/item/9789240084759",
-      "status": 400
     }
   ],
   "dead": []
