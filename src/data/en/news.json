@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-11T20:02:06.633Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · TechCrunch · MedCity News · NEJM AI · Radiology Business · MIT Technology Review · The New York Times · The Guardian · Healthcare Business Today · BBC News",
+  "updatedAt": "2026-12-11T21:43:34.728Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · MIT Technology Review · The New York Times · NEJM AI · The Guardian · BBC News · Radiology Business · Healthcare Business Today",
   "items": [
+    {
+      "title": "Oura closes $625M deal for AI primary care company",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/oura-closes-625m-deal-for-ai-primary-care-company/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-11T21:41:57.000Z"
+    },
     {
       "title": "Stop Buying “Medical AI.” Start Buying a Defined Clinical Capability.",
       "link": "https://hitconsultant.net/2026/12/11/stop-buying-medical-ai-start-buying-defined-clinical-capability-lorenzo-giuntini/",
