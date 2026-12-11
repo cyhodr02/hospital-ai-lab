@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-11T02:17:45.603Z",
+  "updatedAt": "2026-12-11T06:11:53.871Z",
   "items": [
+    {
+      "title": "내년 1월 JP모건 , '특허절벽 돌파구-AI 신약개발' 최대 화두",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=423950",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-11T12:10:00.000Z"
+    },
+    {
+      "title": "서울아산병원, 'AI 업무개선 아이디어 경진대회' 성료",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018701",
+      "source": "의학신문",
+      "pubDate": "2026-12-11T11:53:59.000Z"
+    },
     {
       "title": "서울아산병원, AI 업무개선 아이디어 경진대회 개최",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243539",
@@ -24,6 +36,18 @@
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045393",
       "source": "청년의사",
       "pubDate": "2026-12-11T07:48:41.000Z"
+    },
+    {
+      "title": "\"AI 에이전트 성패, 기술보다 기업의 준비에 달렸다\"",
+      "link": "https://zdnet.co.kr/view/?no=20261211133308",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-11T04:36:07.000Z"
+    },
+    {
+      "title": "STEPI, 기술경영경제학회 '대한민국 기술혁신AX대상' 수상",
+      "link": "https://zdnet.co.kr/view/?no=20261211132057",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-11T04:20:57.000Z"
     },
     {
       "title": "AI 대전환·지방분권·초고령 시대, 미래 사회보장이 나아갈 방향 모색한다",
@@ -87,7 +111,7 @@
       "source": "의협신문",
       "pubDate": "2026-12-10T14:37:00.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "셀트리온, 업무 비효율 줄인 임직원 아이디어 발굴",
@@ -1898,32 +1922,6 @@
       "link": "http://www.newsmp.com/news/articleView.html?idxno=259393",
       "source": "의약뉴스",
       "pubDate": "2026-11-19T11:54:27.000Z"
-    },
-    {
-      "title": "서울본원병원 박성철 병원장, 대한척추외과학회서 AI 기반 척추 진단 연구 발표",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242642",
-      "source": "라포르시안",
-      "pubDate": "2026-11-19T11:14:43.000Z"
-    },
-    {
-      "title": "센트럴서울안과 최재완 원장, 아시아 8개국 녹내장 전문의 대상 '환자 소통' 강연",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242639",
-      "source": "라포르시안",
-      "pubDate": "2026-11-19T10:32:08.000Z"
-    },
-    {
-      "title": "케이사인, 가천대 총장상 수상… AI 시스템 암호화·보안 구축 기여 인정",
-      "link": "https://zdnet.co.kr/view/?no=20261119185922",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-19T09:59:22.000Z"
-    },
-    {
-      "title": "신약개발, AI가 설계하고 로봇이 실험 '자율실험실' 시대 열린다",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016770",
-      "source": "의학신문",
-      "pubDate": "2026-11-19T06:00:00.000Z",
-      "popular": true,
-      "rank": 4
     }
   ],
   "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 약사공론 · 디지털투데이 · ZDNet Korea"
