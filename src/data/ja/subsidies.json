@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T01:36:21.510Z",
+  "updatedAt": "2026-12-11T05:39:45.493Z",
   "items": [
     {
       "id": "a0WfQ000003qLZhUAM",
@@ -19,6 +19,18 @@
       "link": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003l0m2UAA",
       "usePurpose": "新たな事業を行いたい / 研究開発・実証事業を行いたい",
       "catchPhrase": "令和８年度先端医療機器アクセラレーションプロジェクト補助事業",
+      "maxLimit": 100000000,
+      "rate": "補助対象経費の３分の２以内",
+      "area": "東京都",
+      "startDate": "2026-12-11T01:00:00.000Z",
+      "endDate": "2026-12-17T08:00:00.000Z"
+    },
+    {
+      "id": "a0WfQ000003l4EXUAY",
+      "title": "令和８年度先端医療機器アクセラレーションプロジェクト補助事業（継続）",
+      "link": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003l4EXUAY",
+      "usePurpose": "新たな事業を行いたい / 研究開発・実証事業を行いたい",
+      "catchPhrase": "",
       "maxLimit": 100000000,
       "rate": "補助対象経費の３分の２以内",
       "area": "東京都",
