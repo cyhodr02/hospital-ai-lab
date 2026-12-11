@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-10T19:53:18.914Z",
-  "readOk": 8,
+  "checkedAt": "2026-12-11T19:49:50.009Z",
+  "readOk": 11,
   "total": 11,
   "laws": [
     {
@@ -9,8 +9,8 @@
       "baseline": "2025-11-11",
       "current": "2025-11-11",
       "changed": false,
-      "lastRead": "2026-12-09T19:29:33.053Z",
-      "error": "fetch failed"
+      "lastRead": "2026-12-11T19:49:32.889Z",
+      "error": null
     },
     {
       "pcode": "L0020121",
@@ -18,8 +18,8 @@
       "baseline": "2022-07-18",
       "current": "2022-07-18",
       "changed": false,
-      "lastRead": "2026-12-09T19:29:34.570Z",
-      "error": "fetch failed"
+      "lastRead": "2026-12-11T19:49:34.356Z",
+      "error": null
     },
     {
       "pcode": "L0030106",
@@ -27,8 +27,8 @@
       "baseline": "2020-01-15",
       "current": "2020-01-15",
       "changed": false,
-      "lastRead": "2026-12-09T19:29:36.881Z",
-      "error": "fetch failed"
+      "lastRead": "2026-12-11T19:49:36.574Z",
+      "error": null
     },
     {
       "pcode": "L0030120",
@@ -36,7 +36,7 @@
       "baseline": "2023-08-22",
       "current": "2023-08-22",
       "changed": false,
-      "lastRead": "2026-12-10T19:53:04.919Z",
+      "lastRead": "2026-12-11T19:49:37.882Z",
       "error": null
     },
     {
@@ -45,7 +45,7 @@
       "baseline": "2026-09-23",
       "current": "2026-09-23",
       "changed": false,
-      "lastRead": "2026-12-10T19:53:07.921Z",
+      "lastRead": "2026-12-11T19:49:40.498Z",
       "error": null
     },
     {
@@ -54,7 +54,7 @@
       "baseline": "2024-01-22",
       "current": "2024-01-22",
       "changed": false,
-      "lastRead": "2026-12-10T19:53:09.606Z",
+      "lastRead": "2026-12-11T19:49:41.812Z",
       "error": null
     },
     {
@@ -63,7 +63,7 @@
       "baseline": "2022-06-22",
       "current": "2022-06-22",
       "changed": false,
-      "lastRead": "2026-12-10T19:53:11.455Z",
+      "lastRead": "2026-12-11T19:49:43.426Z",
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "baseline": "2025-09-24",
       "current": "2025-09-24",
       "changed": false,
-      "lastRead": "2026-12-10T19:53:13.256Z",
+      "lastRead": "2026-12-11T19:49:45.051Z",
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "baseline": "2026-01-05",
       "current": "2026-01-05",
       "changed": false,
-      "lastRead": "2026-12-10T19:53:14.869Z",
+      "lastRead": "2026-12-11T19:49:46.542Z",
       "error": null
     },
     {
@@ -90,7 +90,7 @@
       "baseline": "2026-01-07",
       "current": "2026-01-07",
       "changed": false,
-      "lastRead": "2026-12-10T19:53:16.435Z",
+      "lastRead": "2026-12-11T19:49:47.949Z",
       "error": null
     },
     {
@@ -99,7 +99,7 @@
       "baseline": "2026-01-14",
       "current": "2026-01-14",
       "changed": false,
-      "lastRead": "2026-12-10T19:53:18.114Z",
+      "lastRead": "2026-12-11T19:49:49.209Z",
       "error": null
     }
   ]
