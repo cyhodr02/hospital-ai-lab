@@ -1,12 +1,26 @@
 {
-  "updatedAt": "2026-12-11T21:20:48.205Z",
+  "updatedAt": "2026-12-11T23:20:04.561Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
     {
       "title": "오픈AI·MSAI 대표 출격, 내달 JP모건헬스케어 달군다",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81623",
       "source": "히트뉴스",
-      "pubDate": "2026-12-12T06:06:00.000Z"
+      "pubDate": "2026-12-12T06:06:00.000Z",
+      "popular": true,
+      "rank": 9
+    },
+    {
+      "title": "[약국에서 바로 쓰는 AI] '클로드가 처음이라면?' 유용한 기본 설정 3가지",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551182",
+      "source": "약사공론",
+      "pubDate": "2026-12-12T05:50:00.000Z"
+    },
+    {
+      "title": "전국 AI 혁신 아이디어 경진대회 대상·우수상 동시 수상",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254082",
+      "source": "병원신문",
+      "pubDate": "2026-12-11T23:14:00.000Z"
     },
     {
       "title": "\"심장혈관 막혔네요\"…CT 영상으로 찾아내는 AI[빠정예진]",
@@ -214,7 +228,9 @@
       "title": "SCL, 진단유전학회 희귀질환진단 심포지엄 참여",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045393",
       "source": "청년의사",
-      "pubDate": "2026-12-11T07:48:41.000Z"
+      "pubDate": "2026-12-11T07:48:41.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "'신약개발 공장화' 내건 프로티나, 잇단 계약에 수익화 탄력",
@@ -6389,18 +6405,6 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=217687",
       "source": "AI타임스",
       "pubDate": "2026-11-23T15:28:17.000Z"
-    },
-    {
-      "title": "루닛, UAE 헬스테크 리딩기업 'M42'와 현지 폐암 조기진단 추진",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017109",
-      "source": "의학신문",
-      "pubDate": "2026-11-23T14:11:05.000Z"
-    },
-    {
-      "title": "의사·약사·간호사 등 국가시험 AI 활용 부정행위 대응법 추진",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017104",
-      "source": "의학신문",
-      "pubDate": "2026-11-23T14:03:17.000Z"
     }
   ]
 }
