@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-11T07:59:44.413Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-11T09:58:24.233Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "[주식] 증시 급락에 바이오株도 약세...제테마 하한가",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81628",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-11T17:28:00.000Z"
+    },
     {
       "title": "고대구로병원, 7개 연구플랫폼 4대 혁신센터로 재편 나선다",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018733",
@@ -147,10 +153,28 @@
       "pubDate": "2026-12-11T09:25:00.000Z"
     },
     {
+      "title": "AI 플랫폼부터 휴머노이드·미래차·바이오까지…中 선전 AI 현장 참관단 모집",
+      "link": "https://www.mk.co.kr/news/society/12232289",
+      "source": "매일경제",
+      "pubDate": "2026-12-11T09:12:27.000Z"
+    },
+    {
       "title": "알지노믹스, 아론티어와 AI 기반 RNA 치료제 개발 MOU",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81602",
       "source": "히트뉴스",
       "pubDate": "2026-12-11T08:47:34.000Z"
+    },
+    {
+      "title": "식약처 \"식의약데이터 포털 개인정보 노출 사과\"",
+      "link": "https://www.newsis.com/view/NISX20261211_0003906006",
+      "source": "뉴시스",
+      "pubDate": "2026-12-11T08:35:27.000Z"
+    },
+    {
+      "title": "신현송 \"토큰화·AI시대에도 중앙은행 신뢰는 '상수'\"",
+      "link": "https://zdnet.co.kr/view/?no=20261211152605",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-11T08:32:25.000Z"
     },
     {
       "title": "SCL, 진단유전학회 희귀질환진단 심포지엄 참여",
@@ -164,7 +188,7 @@
       "source": "히트뉴스",
       "pubDate": "2026-12-11T06:05:00.000Z",
       "popular": true,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "약물알레르기 모든 의료기관간 공유체계 확대 돼야",
@@ -6373,32 +6397,6 @@
       "pubDate": "2026-11-23T11:50:04.000Z",
       "popular": true,
       "rank": 4
-    },
-    {
-      "title": "이명 맞춤 치료 시대 오나···AI 기반 '이명 3가지 유형' 분류",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415688",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-23T11:38:54.000Z"
-    },
-    {
-      "title": "루닛, UAE M42 그룹과 폐암 조기 발견 파트너십 체결",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415682",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-23T11:37:04.000Z"
-    },
-    {
-      "title": "중국 시장 나서는 로킷헬스케어…12월 하이난 첫 수출",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415678",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-23T11:36:55.000Z"
-    },
-    {
-      "title": "심평원, 보건의료 빅데이터 10년 성과 공유…AI 미래 전략 모색",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044791",
-      "source": "청년의사",
-      "pubDate": "2026-11-23T11:36:42.000Z",
-      "popular": true,
-      "rank": 10
     }
   ]
 }
