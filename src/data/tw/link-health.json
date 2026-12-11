@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-10T20:11:43.292Z",
+  "checkedAt": "2026-12-11T20:07:16.709Z",
   "total": 96,
   "ok": 91,
   "unknown": 1,
@@ -11,13 +11,6 @@
   ],
   "dead": [
     {
-      "url": "https://www.mohw.gov.tw/cp-18-88415-1.html",
-      "status": 404,
-      "files": [
-        "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
-      ]
-    },
-    {
       "url": "https://www.mohw.gov.tw/cp-18-88416-1.html",
       "status": 404,
       "files": [
@@ -25,7 +18,7 @@
       ]
     },
     {
-      "url": "https://www.mohw.gov.tw/cp-18-88417-1.html",
+      "url": "https://www.mohw.gov.tw/cp-18-88415-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
@@ -33,6 +26,13 @@
     },
     {
       "url": "https://www.mohw.gov.tw/cp-18-88433-1.html",
+      "status": 404,
+      "files": [
+        "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
+      ]
+    },
+    {
+      "url": "https://www.mohw.gov.tw/cp-18-88417-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
