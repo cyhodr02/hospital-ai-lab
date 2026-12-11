@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-11T04:06:17.323Z",
+  "updatedAt": "2026-12-11T11:57:29.995Z",
   "items": [
+    {
+      "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
+      "link": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
+      "pubDate": "2026-12-11",
+      "kind": "Actualité CNIL",
+      "status": "CNIL"
+    },
     {
       "title": "Ordre du jour de la séance plénière du 10 décembre 2026",
       "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026",
