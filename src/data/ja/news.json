@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-10T22:57:47.445Z",
-  "source": "CBnews・厚生労働省・デジタル庁 · CBnews · 日経クロステック · デジタル庁 · 厚生労働省 · 現代ビジネス · 東洋経済オンライン",
+  "updatedAt": "2026-12-11T05:20:02.957Z",
+  "source": "CBnews・厚生労働省・デジタル庁 · CBnews · GIGAZINE · デジタル庁 · 日経クロステック · 厚生労働省 · 現代ビジネス",
   "items": [
+    {
+      "title": "Google DeepMindが細胞の動作を予測できるAI「AlphaFold Kinome」を発表",
+      "link": "https://gigazine.net/news/20261211-alphafold-kinome/",
+      "source": "GIGAZINE",
+      "pubDate": "2026-12-11T02:42:00.000Z"
+    },
     {
       "title": "香港でも相次ぐ大規模な個人情報漏洩…医療･金融など180万人のデータ流出､AI台頭でサイバーリスク深刻化 | ビジネス | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/966761?utm_source=rss&utm_medium=http&utm_campaign=link_back",
@@ -248,6 +254,12 @@
       "pubDate": "2026-11-27T06:00:00.000Z"
     },
     {
+      "title": "薬事審議会 医療機器・体外診断薬部会を開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77674.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-11-27T05:00:00.000Z"
+    },
+    {
       "title": "精神科オンライン診療 「質の確保」に疑問視-中医協で議論、財政審建議で指摘も",
       "link": "https://www.cbnews.jp/news/entry/20261127113220",
       "source": "CBnews",
@@ -434,12 +446,6 @@
       "source": "CBnews",
       "pubDate": "2026-11-11T08:56:00.000Z",
       "tier": "B"
-    },
-    {
-      "title": "薬事審議会 医療機器・体外診断薬部会を開催します",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77330.html",
-      "source": "厚生労働省",
-      "pubDate": "2026-11-11T05:00:00.000Z"
     }
   ]
 }
