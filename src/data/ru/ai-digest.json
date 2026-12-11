@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-11T15:46:26.999Z",
+  "updatedAt": "2026-12-11T23:19:20.334Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "США готовят «Манхэттенский проект» для ИИ: разработки могут засекретить, а ведущие специалисты рискуют остаться за бортом",
+      "link": "https://3dnews.ru/1152535/ssha-gotovyat-manhettenskiy-proekt-dlya-ii-razrabotki-mogut-zasekretit-a-vedushchie-spetsialisti-riskuyut-ostatsya-za-bortom",
+      "source": "3DNews",
+      "pubDate": "2026-12-11T21:24:00.000Z"
+    },
+    {
+      "title": "OpenAI представила GPT-6.3 Astra — флагманская ИИ-модель научилась сама слышать и видеть",
+      "link": "https://3dnews.ru/1152534/openai-predstavila-gpt63-astra-flagmanskaya-iimodel-nauchilas-sama-slishat-i-videt",
+      "source": "3DNews",
+      "pubDate": "2026-12-11T21:06:00.000Z"
+    },
+    {
+      "title": "[Перевод] GitLab прячет в каждой задаче инструкции для ИИ-агентов, и отключить их настройкой нельзя",
+      "link": "https://habr.com/ru/articles/1118698/?utm_campaign=1118698&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-11T17:30:06.000Z"
+    },
     {
       "title": "Как мы внедряем ИИ-агентов в команде разработки 1С",
       "link": "https://habr.com/ru/companies/infostart/articles/1119046/?utm_campaign=1119046&utm_source=habrahabr&utm_medium=rss",
@@ -1783,24 +1801,6 @@
       "link": "https://habr.com/ru/articles/1113528/?utm_campaign=1113528&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-28T11:47:21.000Z"
-    },
-    {
-      "title": "В Anthropic разработали тест‑приманку для ИИ‑агентов Siren",
-      "link": "https://habr.com/ru/articles/1113520/?utm_campaign=1113520&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-28T11:27:19.000Z"
-    },
-    {
-      "title": "ИИ‑агенты стали управлять частью вычислительных мощностей DeepMind для экспериментов с Gemini",
-      "link": "https://habr.com/ru/articles/1113502/?utm_campaign=1113502&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-28T09:47:11.000Z"
-    },
-    {
-      "title": "Herdr 2 на Windows: среда для нескольких ИИ-агентов в терминале",
-      "link": "https://habr.com/ru/articles/1113488/?utm_campaign=1113488&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-28T08:31:23.000Z"
     }
   ]
 }
