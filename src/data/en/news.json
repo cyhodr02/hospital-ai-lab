@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T15:39:47.020Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · The New York Times · MIT Technology Review · The Guardian · NEJM AI · BBC News · Healthcare Business Today",
+  "updatedAt": "2026-12-12T17:39:02.618Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · MIT Technology Review · The New York Times · NEJM AI · Radiology Business · The Guardian · BBC News · Healthcare Business Today",
   "items": [
     {
       "title": "Zoomlogi Emerges From Stealth With $28M to Build an Agentic AI Operating System for Critical Healthcare Logistics",
@@ -1501,18 +1501,6 @@
       "link": "https://medcitynews.com/2026/11/is-ai-really-saving-hospitals-money-a-new-study-raises-questions-about-the-cost-of-ai-driven-care/",
       "source": "MedCity News",
       "pubDate": "2026-11-12T17:54:03.000Z"
-    },
-    {
-      "title": "M&A: Elligint Health Acquires Laguna Health to Embed Conversational AI Across 13 Million Managed Lives",
-      "link": "https://hitconsultant.net/2026/11/12/elligint-health-acquires-laguna-health-conversational-ai-care-management-helios/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-12T17:00:00.000Z"
-    },
-    {
-      "title": "Orakl Oncology Raises $34M to Predict Cancer Clinical Trial Outcomes with 90% Accuracy",
-      "link": "https://hitconsultant.net/2026/11/12/orakl-oncology-raises-34-million-series-a-predict-cancer-clinical-trial-outcomes/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-12T16:15:00.000Z"
     }
   ]
 }
