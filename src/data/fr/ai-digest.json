@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:39:17.067Z",
+  "updatedAt": "2026-12-12T07:47:32.123Z",
   "source": "Le Monde·20 Minutes·ZDNet France·Ouest-France·Libération·franceinfo·Le Parisien·Numerama·Sud Ouest·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·Les Numériques·Challenges·France 24·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
@@ -60,7 +60,7 @@
       "title": "Jouets équipés d’IA : la haute-commissaire à l’Enfance va saisir la Commission européenne et la Cnil",
       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQemlSTWpTeWR2S29TUTBac1J6d2pFOWRkRDhMa0xlYkt0MUhzVzIyM09NVTVTc05WNXF4UzVUNng3TVU0bE1fUlFtZWY3WVVLTnBpcnVCNG5jdC1kNG0wUGN0UDM2ZEd2TzNHMHNRbXZSVS1TY1BUSmZBOHlVVUFrLVdTSXpjV3dPQmZOZ05MbTlHUi1QZjd6QlFfc3FHeXhwbWc1YWlwLVl0VnpxRTV0WWFBRDhhMUtTOWdfN2ZtMW1sSWpOWnQ5azVGZ09pUHgzTWotU2QtOHM4ZDhtQ25ad0hHbUxqWUM2YWVPbDc3QjB0S21hZjBoal9KR3J2ajlCMHRCVFlCLXphVndaa1J1U0hsT1pRY0pWUGV3?oc=5",
       "source": "Libération",
-      "pubDate": "2026-12-10T15:41:29.000Z"
+      "pubDate": "2026-12-10T15:40:00.000Z"
     },
     {
       "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
@@ -939,15 +939,15 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
       "source": "Ouest-France",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
