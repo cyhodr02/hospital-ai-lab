@@ -1,6 +1,14 @@
 {
-  "updatedAt": "2026-12-11T10:14:59.063Z",
+  "updatedAt": "2026-12-12T02:18:08.174Z",
   "items": [
+    {
+      "title": "오픈AI·MSAI 대표 출격, 내달 JP모건헬스케어 달군다",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81623",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-12T06:06:00.000Z",
+      "popular": true,
+      "rank": 9
+    },
     {
       "title": "이중호 포항세명기독병원 센터장, 국제학회 연자로 잇달아 나서",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018729",
@@ -53,7 +61,9 @@
       "title": "SCL, 진단유전학회 희귀질환진단 심포지엄 참여",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045393",
       "source": "청년의사",
-      "pubDate": "2026-12-11T07:48:41.000Z"
+      "pubDate": "2026-12-11T07:48:41.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "\"AI 에이전트 성패, 기술보다 기업의 준비에 달렸다\"",
@@ -1912,15 +1922,7 @@
       "pubDate": "2026-11-19T16:00:00.000Z",
       "popular": true,
       "rank": 5
-    },
-    {
-      "title": "\"AI 공격 빨라지는데\"…병원 보안은 어떻게 바뀌나",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253028",
-      "source": "병원신문",
-      "pubDate": "2026-11-19T16:00:00.000Z",
-      "popular": true,
-      "rank": 4
     }
   ],
-  "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 약사공론 · 디지털투데이 · ZDNet Korea"
+  "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 약사공론 · 디지털투데이 · ZDNet Korea · 히트뉴스"
 }
