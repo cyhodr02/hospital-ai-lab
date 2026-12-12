@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-12T02:18:08.174Z",
+  "updatedAt": "2026-12-12T09:55:26.609Z",
   "items": [
+    {
+      "title": "[포토뉴스] 고대구로병원, 4대 혁신센터 전환 구상 발표",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018730",
+      "source": "의학신문",
+      "pubDate": "2026-12-12T09:00:00.000Z"
+    },
     {
       "title": "오픈AI·MSAI 대표 출격, 내달 JP모건헬스케어 달군다",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81623",
@@ -1914,14 +1920,6 @@
       "pubDate": "2026-11-19T16:05:00.000Z",
       "popular": true,
       "rank": 3
-    },
-    {
-      "title": "의학한림원, 24일 ‘2026 보건의료R&D혁신 오픈포럼’ 개최",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242663",
-      "source": "라포르시안",
-      "pubDate": "2026-11-19T16:00:00.000Z",
-      "popular": true,
-      "rank": 5
     }
   ],
   "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 약사공론 · 디지털투데이 · ZDNet Korea · 히트뉴스"
