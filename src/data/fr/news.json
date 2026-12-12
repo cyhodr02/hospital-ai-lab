@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-12T08:31:25.480Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Figaro · 20 Minutes · franceinfo · Les Numériques · Le Parisien · Les Échos · Ouest-France · Sud Ouest",
+  "updatedAt": "2026-12-12T10:01:14.996Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Figaro · 20 Minutes · Les Numériques · Le Parisien · Les Échos · Ouest-France · franceinfo · Sud Ouest",
   "items": [
     {
       "title": "Raphaël Pitti : « Témoigner de ce que j’ai vu à Gaza relève aussi de mon devoir de médecin humanitaire »",
@@ -548,12 +548,6 @@
       "link": "http://www.lequotidiendumedecin.fr/actu-medicale/congres/dispositifs-grand-public-denregistrement-du-sommeil-quelle-fiabilite",
       "source": "Le Quotidien du Médecin",
       "pubDate": "2026-11-13T03:00:00.000Z"
-    },
-    {
-      "title": "Google DeepMind dévoile AlphaGenome 2 : une IA pour comprendre comment les cellules lisent l’ADN",
-      "link": "https://www.zdnet.fr/actualites/google-deepmind-devoile-alphagenome-2-une-ia-pour-comprendre-comment-les-cellules-lisent-ladn-507758.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "pubDate": "2026-11-12T09:11:48.000Z"
     }
   ]
 }
