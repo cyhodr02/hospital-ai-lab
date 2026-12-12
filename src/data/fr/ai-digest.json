@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-11T23:21:56.436Z",
-  "source": "20 Minutes·Le Monde·ZDNet France·Ouest-France·Libération·franceinfo·Le Parisien·Numerama·Sud Ouest·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·Les Numériques·Challenges·France 24·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-12T03:39:17.067Z",
+  "source": "Le Monde·20 Minutes·ZDNet France·Ouest-France·Libération·franceinfo·Le Parisien·Numerama·Sud Ouest·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·Les Numériques·Challenges·France 24·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
+      "link": "https://www.lemonde.fr/international/article/2026/12/12/cyberattaques-et-ia-donald-trump-ordonne-un-audit-des-risques-sur-les-systemes-federaux-americains_6821005_3210.html",
+      "source": "Le Monde",
+      "pubDate": "2026-12-12T03:16:38.000Z"
+    },
     {
       "title": "Il fait un AVC, ChatGPT le détecte et lui conseille d’aller à l’hôpital",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWFRKaWRDX2ZaeEZCbzJVbjZUa1ZDNDlOYlNmNDhtbWpETF83b3B6UHVVMERGRnVvZGdTd0dTM191STlGc0wxQXJEZFhUOTZpcFFFZUZxcGhCVnVCM3AxYTFVYk5lNWI5bGhiLU9GTkVmcVdBNzlxLU9qdUQwUDJjNVhuSXQxMTR1STdLcnU3Rmszd1p3T0wyUkNSbjA0bzNYSFZhRXYtZHBidF9VSlF3dGdKOXp3RUVVYU1SQmhSTzU0Y0dVZjdsVlRFaFlBZw?oc=5",
@@ -933,15 +939,15 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
-      "source": "Ouest-France",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
       "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
       "source": "franceinfo",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
+      "source": "Ouest-France",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
