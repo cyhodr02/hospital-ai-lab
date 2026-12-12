@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T08:24:21.208Z",
+  "updatedAt": "2026-12-12T09:58:04.494Z",
   "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · MIT Technology Review · The New York Times · The Guardian · NEJM AI · Healthcare Business Today · BBC News",
   "items": [
     {
@@ -67,6 +67,18 @@
       "link": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
       "source": "MIT Technology Review",
       "pubDate": "2026-12-11T10:00:00.000Z"
+    },
+    {
+      "title": "From AI-ECG To Broader Clinical AI — Understanding the Downstream Consequences of Algorithm Error",
+      "link": "https://ai.nejm.org/doi/full/10.1056/AIp2600722?af=R&rss=currentIssue",
+      "source": "NEJM AI",
+      "pubDate": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "title": "The European Health Data Space Needs AI Model-Sharing Provisions",
+      "link": "https://ai.nejm.org/doi/full/10.1056/AIpc2600832?af=R&rss=currentIssue",
+      "source": "NEJM AI",
+      "pubDate": "2026-12-11T06:00:00.000Z"
     },
     {
       "title": "Penn Medicine and Layer Health Expand AI-Assisted Clinical Registry Collaboration",
