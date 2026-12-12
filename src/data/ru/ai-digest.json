@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-12T11:16:20.794Z",
+  "updatedAt": "2026-12-12T23:07:47.016Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Персональные адаптивные аудиоуроки по технической книге: пайплайн на LLM-агенте и локальном CPU-only TTS",
+      "link": "https://habr.com/ru/articles/1119336/?utm_campaign=1119336&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-12T20:09:15.000Z"
+    },
+    {
+      "title": "Разработчик наорал на Claude, а нейросеть затаила на него обиду и внесла в CLAUDE.md соответствующую запись",
+      "link": "https://habr.com/ru/articles/1119264/?utm_campaign=1119264&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-12T15:42:56.000Z"
+    },
     {
       "title": "Можно ли доверить ИИ свои инвестиции: как работает MCP «Финама»",
       "link": "https://habr.com/ru/companies/finam_broker/articles/1118252/?utm_campaign=1118252&utm_source=habrahabr&utm_medium=rss",
@@ -1789,18 +1801,6 @@
       "link": "https://habr.com/ru/articles/1113622/?utm_campaign=1113622&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-29T09:15:46.000Z"
-    },
-    {
-      "title": "[Перевод] Как быть амбициознее в работе с ИИ: руководство от команды Claude и зачем к MCP-данным прикладывать инструкции",
-      "link": "https://habr.com/ru/articles/1113666/?utm_campaign=1113666&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-29T08:07:41.000Z"
-    },
-    {
-      "title": "Claude обвинили в саботаже ИИ-исследований: Anthropic перегнула с защитой от конкурентов",
-      "link": "https://3dnews.ru/1151934/claude-obvinili-v-sabotage-iiissledovaniy-anthropic-peregnula-s-zashchitoy-ot-konkurentov",
-      "source": "3DNews",
-      "pubDate": "2026-11-29T07:52:00.000Z"
     }
   ]
 }
