@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-12T11:18:59.593Z",
-  "source": "Le Monde·20 Minutes·ZDNet France·Ouest-France·Libération·franceinfo·Le Parisien·Numerama·Sud Ouest·DSIH·Silicon.fr·La Tribune·CNIL·Les Échos·Les Numériques·Challenges·France 24·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-12T15:16:43.354Z",
+  "source": "La Tribune·Le Monde·20 Minutes·ZDNet France·Ouest-France·Libération·franceinfo·Le Parisien·Numerama·Sud Ouest·DSIH·Silicon.fr·CNIL·Les Échos·Les Numériques·Challenges·France 24·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Sommet du G20: le Canada poussera pour une réglementation de l'IA à l'international",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPd1AxdUtWeEM1ODJrVmIxUFZySXdmdEJGMW85SUdyUDdrNkRpX1VpUlp0MFVBQUI4MGl5ejJBRjFHczBXOUVXWDJfeVAxNkJMa1VKUzNZWTNmVFNSUTZQb0pFVkRZeU9xdkhEbDVhSVpEYlp2Z0VWVmxuWVlMWkRaVm1BWjhFSFlZTVN3amJVSDRfWjd6bDZCSWhkTE13R3hjV3p5dThCU2dMNjF5ZGhGUkVLNW1qM0tGMU92eDdwMXNZNVFsNlFGanZTdmc1TXI0OGh2RGFiOHVPX0dEVTE0VTNhZ3FQMlpRTkVF?oc=5",
+      "source": "La Tribune",
+      "pubDate": "2026-12-12T14:08:35.000Z"
+    },
     {
       "title": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
       "link": "https://www.lemonde.fr/international/article/2026/12/12/cyberattaques-et-ia-donald-trump-ordonne-un-audit-des-risques-sur-les-systemes-federaux-americains_6821005_3210.html",
@@ -393,12 +399,6 @@
       "pubDate": "2026-12-03T08:00:00.000Z"
     },
     {
-      "title": "Deux modèles d'intelligence artificielle d'OpenAI réussissent un test de cybersécurité très difficile au Royaume-Uni",
-      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSkpBYnBiNWUyMERmWmNEZFlFaU54Rzl4dFE4c1NuanQzOGhfNjM0SVpwRTVOUVhQNEJhbGREZUE1bVU1Smp1Z0U2VVdpbzlIcnFGUkRHd2NPTTBSVWdVZGl0WHJ2enBNUWxDWDdWTUhfNVdDYXRTX2thV1pubjdHZjc5STkzdmd0emNpQnBqT2RXQVk2ai0zM29PcEIzWWRTTG5NT0FVelNoOGVlbHlIZFhHd045cFRQbDRXeFp2WWI4VU9LSThJanlwN1dadEIyaDNPVkdBMlpZYVZJRWg2QTlyT3BEUWZXaFdpZ1NyNW05MFk?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-12-02T15:42:30.000Z"
-    },
-    {
       "title": "« Résolu dès sa première utilisation » : un test de cybersécurité ultra-difficile pulvérisé par deux IA d’OpenAI",
       "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNcWhHNzA2aXNPbVduczUyWjU1bExCREpKNnNwb0l5SDdMVVpPRkg1MmpVc1Q2d0d3ejVQeDhDdzdHX0dsa0FJOWdSTTZsamFHeHR5YUVoaDRHNXEwa3A3cFRsWTE5YVRKZkV2aVB2cGNlVy1nbTJBQThmMlZpRlJHWTNMVWE2VVRzV203WUNGSGZWTzFiTGJCdTVCSTR3blAwOEVzc1ZXTXc1bmRrdDNtWF9RVFJEZHg2LTVySkRNaHBHeVdfT0lwT20xZjI4eUQ2MTFaRXpmWUxtVGxfMnFSamd4eWtVUEM2M3ZJcTEyTXFRS3FKMUYyM2VYUENjazBqelNHcDVta0hzaE9NSXBpNg?oc=5",
       "source": "Le Parisien",
@@ -427,6 +427,12 @@
       "link": "https://www.zdnet.fr/actualites/google-deepmind-devoile-cellgemma-une-ia-qui-predit-la-reaction-des-cellules-aux-medicaments-509089.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-02T08:12:16.000Z"
+    },
+    {
+      "title": "Deux modèles d'intelligence artificielle d'OpenAI réussissent un test de cybersécurité très difficile au Royaume-Uni",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSkpBYnBiNWUyMERmWmNEZFlFaU54Rzl4dFE4c1NuanQzOGhfNjM0SVpwRTVOUVhQNEJhbGREZUE1bVU1Smp1Z0U2VVdpbzlIcnFGUkRHd2NPTTBSVWdVZGl0WHJ2enBNUWxDWDdWTUhfNVdDYXRTX2thV1pubjdHZjc5STkzdmd0emNpQnBqT2RXQVk2ai0zM29PcEIzWWRTTG5NT0FVelNoOGVlbHlIZFhHd045cFRQbDRXeFp2WWI4VU9LSThJanlwN1dadEIyaDNPVkdBMlpZYVZJRWg2QTlyT3BEUWZXaFdpZ1NyNW05MFk?oc=5",
+      "source": "franceinfo",
+      "pubDate": "2026-12-02T08:00:00.000Z"
     },
     {
       "title": "IA : Deux modèles d’Open AI pulvérisent un test de cybersécurité ultra-difficile",
@@ -843,15 +849,15 @@
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
-      "title": "Cybersécurité : le gouvernement va consacrer 200 millions d'euros pour mieux utiliser l'intelligence artificielle dans la lutte contre les cyberattaques",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbHlUZVltZHZlUlNVMzVTQ29PaGdON1BwZmh2OEZpckVsWGI5MTZac2hPeGM4NlE2RzNaZkhzeWVHQmhaamJqMTJPeGVoMllaNDVQSTlLaGlNYjhqMk9GcFFYVVNSSDF3ZmtTRDc4dVdVb0FGVkFnWEZKYzktMmNTTnk4ZHg2eDMyVnhBX1pFNVdMMXZ1WXltMHh0SElyRVIwcVlZcm9Zbk8xYVZKOG5jb1Fkb0ZlYlZBZjY4S3E3MFY3SlE4TzJKLUo2U2FnZWxRUmRqR2lSUU01MENUQ1VwZ215dE1mZHVEUnZ6eGFGN295NGhyelo1cXJicmtYYTVjUkxRN3c2c2VVWnRmUEw4VmRJb2RvXzF5WmdSNl9XODMtZmZPTnBmd0NjQmxEZDQ?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-11-19T08:00:00.000Z"
-    },
-    {
       "title": "Cybersécurité : Sébastien Lecornu met en garde contre une « menace grave » qui risque de « s’aggraver » avec l’IA",
       "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRUhOSmExTFp3LW11TFh5U3dMRGExRW8yS3FyRFllRXlXNWFvSEs1U0Vsdmx5UlRMTVBia1cwNU9hVlBoTUF0MVBnWmlLTjEzRUEzX0xWQ1dZbWlHVUpGTzJkbGNHUVo1cXB6cnBnRWw4TC1SY1dxSXFOcUxUdmVnSHF2NVlqSFU3b0JIMGNDSVVJQXFGQjk1dmpIZlphSHc4TkZvYzd4THljRXZMT2w0OWVOUDNCS3poalNmTEpndWFLMkFGYWJIY0hULTBsZ2FjRk9EbXZCTmVWYjNuWUozS2JHaUFyZ3FyRXUzVC1JeFdOemNYUVJlMjBzZkYwWFFfdE1OZ1VsOFdxd2pSQW5RUnJOdzBZQQ?oc=5",
       "source": "Ouest-France",
+      "pubDate": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "Cybersécurité : le gouvernement va consacrer 200 millions d'euros pour mieux utiliser l'intelligence artificielle dans la lutte contre les cyberattaques",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbHlUZVltZHZlUlNVMzVTQ29PaGdON1BwZmh2OEZpckVsWGI5MTZac2hPeGM4NlE2RzNaZkhzeWVHQmhaamJqMTJPeGVoMllaNDVQSTlLaGlNYjhqMk9GcFFYVVNSSDF3ZmtTRDc4dVdVb0FGVkFnWEZKYzktMmNTTnk4ZHg2eDMyVnhBX1pFNVdMMXZ1WXltMHh0SElyRVIwcVlZcm9Zbk8xYVZKOG5jb1Fkb0ZlYlZBZjY4S3E3MFY3SlE4TzJKLUo2U2FnZWxRUmRqR2lSUU01MENUQ1VwZ215dE1mZHVEUnZ6eGFGN295NGhyelo1cXJicmtYYTVjUkxRN3c2c2VVWnRmUEw4VmRJb2RvXzF5WmdSNl9XODMtZmZPTnBmd0NjQmxEZDQ?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
@@ -945,15 +951,15 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
       "source": "Ouest-France",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -1221,15 +1227,15 @@
       "pubDate": "2026-10-27T00:00:00.000Z"
     },
     {
-      "title": "Pays-Bas : le gouvernement veut recourir à l’IA pour supprimer 25.000 postes de fonctionnaires",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeHA3d1YyQUswcHp1RDFUMGJoM1g2cDNnUGl4TFh4R1E0U1BxWUtXdlNsbnQ0RUdTNS1OdVliS2JmZ2lYWUZBYnNXd0pjRVhYelNsVTQybHpyV3piams0VHcycDMyU2g1RVZvWjI4YVAzaHFZVUFtaGVZWWVMMUJobGlTWFUtSnlCWWF3bWxSMkdkLS1JMzZJanhZQ283SllkS2pBSG5iWDJ0VHRfeDdhb0I2M2g1Q1dmTFExdC1idkFEVXhxaG5yZHg2TzhHZ3l3NnhZ?oc=5",
-      "source": "Le Figaro",
-      "pubDate": "2026-10-26T07:00:00.000Z"
-    },
-    {
       "title": "Le gouvernement néerlandais veut supprimer 25 000 agents publics et les remplacer par de l’intelligence artificielle",
       "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQa1RPWHNReVFnYUdPWXNjbFM3UzRfRUo0ellKOU1BQ256eTlBaEl0cmdfVHJPc0d0N2RBSkpRc3VaMDdmZTJmQ19ULUJFZHhRLWlUaWZxRDIycFB6Y2drRGtibVcyOTF4Qm96eW9TcEtzeUJrbnFGRWptYmdUREswZFRNWFc0RzBJMXU4NE5GZ0NTSS01aTdzQkpTLVdNV3dqRlNJM2pxNDY2eDFLRjhJMVJ2YXNFSHR5WUlBbDIwUkprOVkzejBoeW9BaG52QTZFeVc2UDRNUzRIVTF6VDhtbTc0dkpnS1JlaGJ3d2FTSGV1dEkwaEJpbVRGcG1HQ3NCdlpkaTRJRy05RmFFQ1U2R2p3R0dIMTBRaWQ5VXpIdXRYWDg?oc=5",
       "source": "Le Parisien",
+      "pubDate": "2026-10-26T07:00:00.000Z"
+    },
+    {
+      "title": "Pays-Bas : le gouvernement veut recourir à l’IA pour supprimer 25.000 postes de fonctionnaires",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeHA3d1YyQUswcHp1RDFUMGJoM1g2cDNnUGl4TFh4R1E0U1BxWUtXdlNsbnQ0RUdTNS1OdVliS2JmZ2lYWUZBYnNXd0pjRVhYelNsVTQybHpyV3piams0VHcycDMyU2g1RVZvWjI4YVAzaHFZVUFtaGVZWWVMMUJobGlTWFUtSnlCWWF3bWxSMkdkLS1JMzZJanhZQ283SllkS2pBSG5iWDJ0VHRfeDdhb0I2M2g1Q1dmTFExdC1idkFEVXhxaG5yZHg2TzhHZ3l3NnhZ?oc=5",
+      "source": "Le Figaro",
       "pubDate": "2026-10-26T07:00:00.000Z"
     },
     {
