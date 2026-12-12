@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-12T03:36:53.392Z",
+  "updatedAt": "2026-12-12T11:16:20.794Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Можно ли доверить ИИ свои инвестиции: как работает MCP «Финама»",
+      "link": "https://habr.com/ru/companies/finam_broker/articles/1118252/?utm_campaign=1118252&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-12T09:25:38.000Z"
+    },
+    {
+      "title": "[Перевод] ИИ‑агенты под капотом — визуальный гайд по инструментам, памяти и контексту",
+      "link": "https://habr.com/ru/articles/1119184/?utm_campaign=1119184&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-12T08:33:20.000Z"
+    },
+    {
+      "title": "Второй агент не читает ваш CLAUDE.md: шесть ошибок, которые ловит ревью кода ИИ-агента",
+      "link": "https://habr.com/ru/articles/1119170/?utm_campaign=1119170&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-12T08:15:30.000Z"
+    },
     {
       "title": "Ваш ИИ-агент мощный, как T-Rex. Но без retrieval он даже не осознаёт, что уже вымер",
       "link": "https://habr.com/ru/articles/1119058/?utm_campaign=1119058&utm_source=habrahabr&utm_medium=rss",
@@ -1783,24 +1801,6 @@
       "link": "https://3dnews.ru/1151934/claude-obvinili-v-sabotage-iiissledovaniy-anthropic-peregnula-s-zashchitoy-ot-konkurentov",
       "source": "3DNews",
       "pubDate": "2026-11-29T07:52:00.000Z"
-    },
-    {
-      "title": "AI для PHP‑разработчиков. Часть 9: Model Context Protocol (MCP) или как подключить AI к существующему PHP‑приложению",
-      "link": "https://habr.com/ru/articles/1113612/?utm_campaign=1113612&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-28T19:58:46.000Z"
-    },
-    {
-      "title": "После хайпа ИИ‑агенты оставят рутину коду",
-      "link": "https://habr.com/ru/articles/1113564/?utm_campaign=1113564&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-28T14:33:53.000Z"
-    },
-    {
-      "title": "Квест на 192 гигабайта RAM: как заставить Windows 11 и VirtualBox отдать всю RAM под локальный ИИ и «зоопарк» агентов",
-      "link": "https://habr.com/ru/articles/1113562/?utm_campaign=1113562&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-28T14:16:58.000Z"
     }
   ]
 }
