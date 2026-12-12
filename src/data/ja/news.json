@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-11T11:17:39.335Z",
-  "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · CBnews · デジタル庁 · 日経クロステック · GIGAZINE · 厚生労働省 · 現代ビジネス · 東洋経済オンライン",
+  "updatedAt": "2026-12-12T02:33:05.478Z",
+  "source": "CBnews・厚生労働省・デジタル庁",
   "items": [
     {
       "title": "【AI株押し目買い？2番底？】古河電工とフジクラに明暗？／不透明なAI相場のシナリオ／資金シフト先に「エンタメ」「大手製薬」ほか／割安な安川電機／大穴狙いの「防衛」／最新の株時計／年明けは不透明感解消 | ビジネス | 東洋経済オンライン",
@@ -43,6 +43,12 @@
       "link": "https://gigazine.net/news/20261211-alphafold-kinome/",
       "source": "GIGAZINE",
       "pubDate": "2026-12-11T02:42:00.000Z"
+    },
+    {
+      "title": "「第12回電子処方箋等検討ワーキンググループ」を開催します（開催案内）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77876.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-12-11T00:00:00.000Z"
     },
     {
       "title": "香港でも相次ぐ大規模な個人情報漏洩…医療･金融など180万人のデータ流出､AI台頭でサイバーリスク深刻化 | ビジネス | 東洋経済オンライン",
@@ -450,12 +456,6 @@
       "link": "https://www.digital.go.jp/procurement",
       "source": "デジタル庁",
       "pubDate": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "title": "Google DeepMind、「AlphaGenome 2」発表 細胞の種類ごとにDNA変異の影響を予測するAI",
-      "link": "https://www.itmedia.co.jp/news/article/2611/12/2000003132/",
-      "source": "ITmedia",
-      "pubDate": "2026-11-12T02:29:43.000Z"
     }
   ]
 }
