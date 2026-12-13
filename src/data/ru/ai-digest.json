@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-13T03:53:55.784Z",
+  "updatedAt": "2026-12-13T08:08:48.163Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Компактные ИИ-модели на одном GPU 2026: решаем изолированные задачи на C++ с коротким контекстом",
+      "link": "https://habr.com/ru/articles/1119360/?utm_campaign=1119360&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-13T07:36:02.000Z"
+    },
     {
       "title": "Персональные адаптивные аудиоуроки по технической книге: пайплайн на LLM‑агенте и локальном CPU‑only TTS",
       "link": "https://habr.com/ru/articles/1119336/?utm_campaign=1119336&utm_source=habrahabr&utm_medium=rss",
@@ -1795,12 +1801,6 @@
       "link": "https://habr.com/ru/articles/1104300/?utm_campaign=1104300&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-29T14:11:49.000Z"
-    },
-    {
-      "title": "Speech Analytics: как обновлять ИИ‑модели и не ломать оценку качества звонков",
-      "link": "https://habr.com/ru/articles/1113622/?utm_campaign=1113622&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-29T09:15:46.000Z"
     }
   ]
 }
