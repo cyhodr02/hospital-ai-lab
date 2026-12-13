@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T06:14:07.376Z",
+  "updatedAt": "2026-12-13T08:13:13.103Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
     {
@@ -13,6 +13,12 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722253",
       "source": "디지털투데이",
       "pubDate": "2026-12-13T08:33:55.000Z"
+    },
+    {
+      "title": "[ZD브리핑] 전국민이 함께 쓰는 '모두의 AI' 15일 나온다",
+      "link": "https://zdnet.co.kr/view/?no=20261213154751",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-13T06:47:51.000Z"
     },
     {
       "title": "“복지 현장에 AI 입혔다”… 현대차 정몽구 재단, 혁신리더 1기 수료",
@@ -6403,12 +6409,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=422424",
       "source": "메디파나뉴스",
       "pubDate": "2026-11-23T17:13:48.000Z"
-    },
-    {
-      "title": "칠곡경북대병원 박준석 교수, 과기정통부 장관 표창",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017119",
-      "source": "의학신문",
-      "pubDate": "2026-11-23T17:00:53.000Z"
     }
   ]
 }
