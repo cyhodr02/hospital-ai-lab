@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-12T19:43:53.254Z",
-  "total": 157,
+  "checkedAt": "2026-12-13T19:43:38.546Z",
+  "total": 158,
   "ok": 154,
-  "unknown": 3,
+  "unknown": 4,
   "unknownList": [
     {
       "url": "https://shirobon.net/doubt/r06/007-q023-00-00-i/",
@@ -15,6 +15,10 @@
     {
       "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307",
       "status": 403
+    },
+    {
+      "url": "https://haip-cip.org/news/20250711/",
+      "status": 0
     }
   ],
   "dead": []
