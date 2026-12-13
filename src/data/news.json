@@ -1,12 +1,38 @@
 {
-  "updatedAt": "2026-12-13T15:20:20.595Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
+  "updatedAt": "2026-12-13T21:10:24.358Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "AI는 더하기가 아니라 곱하기다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018772",
+      "source": "의학신문",
+      "pubDate": "2026-12-14T05:53:58.000Z",
+      "popular": true,
+      "rank": 8
+    },
+    {
+      "title": "[기획] AI 시대, 약사의 경쟁력은 무엇인가",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551270",
+      "source": "약사공론",
+      "pubDate": "2026-12-14T05:53:00.000Z"
+    },
     {
       "title": "비트코인, 양자 공포 덜었지만 반등분 반납…시선은 AI 투자로",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722267",
       "source": "디지털투데이",
       "pubDate": "2026-12-14T00:01:00.000Z"
+    },
+    {
+      "title": "[기고] AI는 이미 진료실에 들어왔다, 규칙은 아직이다",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254010",
+      "source": "병원신문",
+      "pubDate": "2026-12-13T21:00:00.000Z"
+    },
+    {
+      "title": "[오늘의 주요일정]식품의약품안전처(12월14일 월요일)",
+      "link": "https://www.newsis.com/view/NISX20261211_0003905724",
+      "source": "뉴시스",
+      "pubDate": "2026-12-13T20:01:00.000Z"
     },
     {
       "title": "화웨이, AI 칩 출하량 100만개 돌파...공급 부족에도 5년 내 10배 전망",
@@ -6381,34 +6407,6 @@
       "link": "https://www.newsis.com/view/NISX20261124_0003880316",
       "source": "뉴시스",
       "pubDate": "2026-11-23T23:58:45.000Z"
-    },
-    {
-      "title": "근로복지공단 울산병원-UNIST, 의료 AI 공동연구 ‘맞손’",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044820",
-      "source": "청년의사",
-      "pubDate": "2026-11-23T23:38:34.000Z"
-    },
-    {
-      "title": "고대안암병원, 'AI+Digital Bio Med Summit 2026' 개최",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422430",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-23T18:12:28.000Z"
-    },
-    {
-      "title": "오픈AI 연구책임자 \"AGI 달성까지 80% 진전…RSI는 25~50% 수준\"",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217703",
-      "source": "AI타임스",
-      "pubDate": "2026-11-23T17:35:00.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "105병상·AI 입는 대구보훈병원 증축 '첫 삽'",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253181",
-      "source": "병원신문",
-      "pubDate": "2026-11-23T17:18:00.000Z",
-      "popular": true,
-      "rank": 8
     }
   ]
 }
