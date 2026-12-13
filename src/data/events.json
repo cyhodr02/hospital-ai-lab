@@ -1,11 +1,23 @@
 {
-  "updatedAt": "2026-12-13T02:18:34.910Z",
+  "updatedAt": "2026-12-13T06:42:39.339Z",
   "items": [
     {
       "title": "KOSA, AI 산업 변화 반영 직업계고 교과개편안 마련",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722257",
       "source": "디지털투데이",
       "pubDate": "2026-12-13T09:04:54.000Z"
+    },
+    {
+      "title": "직업계고서 AI 에이전트·클라우드 배운다…KOSA, 교과개편 지원",
+      "link": "https://zdnet.co.kr/view/?no=20261213112319",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-13T02:23:19.000Z"
+    },
+    {
+      "title": "라온메타-동물보건사협회, AI 가상실습 콘텐츠 공동개발",
+      "link": "https://zdnet.co.kr/view/?no=20261213111815",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-13T02:20:57.000Z"
     },
     {
       "title": "KOSA, AI 시대 맞춘 직업계고 교과 개편안 제시",
@@ -1900,22 +1912,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=422279",
       "source": "메디파나뉴스",
       "pubDate": "2026-11-19T19:45:43.000Z"
-    },
-    {
-      "title": "딥노이드, AI 병리 판독 보조 효과 확인…“전문의 민감도 향상”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242673",
-      "source": "라포르시안",
-      "pubDate": "2026-11-19T17:20:00.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "딥노이드, 위·대장암 복막 전이 판별 AI 연구 ‘JKMS’ 게재",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016882",
-      "source": "의학신문",
-      "pubDate": "2026-11-19T17:07:28.000Z",
-      "popular": true,
-      "rank": 8
     }
   ],
   "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 약사공론 · 디지털투데이 · ZDNet Korea · 히트뉴스"
