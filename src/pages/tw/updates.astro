@@ -24,7 +24,7 @@ for (const it of items) {
 const count = (kind: string) => items.filter((i) => i.kind === kind).length;
 
 const title = '更新資訊｜AI 新聞、政府公告、活動、影片與專欄的新內容';
-const description = `台灣版最近 ${DAYS} 天新增的 AI 新聞、衛福部公告、教育與活動、推薦影片與專欄，依日期排列。資料自動收集，每日確認。`;
+const description = `台灣版最近 ${DAYS} 天新增的 AI 新聞、衛福部公告、教育與活動、推薦影片與專欄，依日期排列。資料自動收集，每日確認。想快速掌握台灣版最近有哪些新內容，可以從這一頁開始。`;
 const latest = items.length ? new Date(items[0].date) : undefined;
 const siteRoot = Astro.site ? Astro.site.href.replace(/\/$/, '') : 'https://hospital-ai-lab.com';
 const schema = [

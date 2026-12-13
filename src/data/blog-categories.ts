@@ -19,7 +19,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
   {
     label: 'AI도구',
     slug: 'ai-tools',
-    description: '병원 업무에 바로 활용할 수 있는 AI 도구와 실제 사례를 정리합니다. 병원 행정·간호 실무자가 오늘 써 볼 수 있는 활용법과 확인할 점을 담았습니다.',
+    description: '병원 업무에 바로 활용할 수 있는 AI 도구와 실제 사례를 정리합니다. 병원 행정·간호 실무자가 오늘 써 볼 수 있는 활용법과 확인할 점을 담았습니다. 프롬프트 기본기부터 매뉴얼 초안 작성까지 쉬운 말로 설명합니다.',
   },
   {
     label: '칼럼',
@@ -29,7 +29,7 @@ export const BLOG_CATEGORIES: BlogCategory[] = [
   {
     label: '소식',
     slug: 'notice',
-    description: '병원 AI 연구소의 소식과 의료 AI 관련 제도 변화를 전합니다. 병원 행정·간호 실무자가 알아둘 만한 변화를 모았습니다.',
+    description: '병원 AI 연구소의 소식과 의료 AI 관련 제도 변화를 전합니다. 병원 행정·간호 실무자가 알아둘 만한 변화를 모았고, 제도 이야기는 확인할 행동 중심으로 풀어 씁니다.',
   },
 ];
 

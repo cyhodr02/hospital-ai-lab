@@ -13,7 +13,7 @@ import { BASE } from '../../utils/site';
 
 const SITE_JA = '病院AI研究所';
 const DESC_JA =
-  '病院AIの導入・規制・データ活用を、日本の制度と一次資料に基づいて整理したコラムです。医療機関の事務・看護部門が判断に使える形でまとめています。';
+  '病院AIの導入・規制・データ活用を、日本の制度と一次資料に基づいて整理したコラムです。医療機関の事務・看護部門が判断に使える形でまとめています。記事ごとに出典を示し、読んだあとに確認することまで書いています。';
 
 export async function GET(context) {
   const posts = (await getCollection('blogJa', ({ data }) => !data.draft)).sort(

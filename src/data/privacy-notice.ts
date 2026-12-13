@@ -60,7 +60,7 @@ const en: PrivacyNotice = {
 
 const ja: PrivacyNotice = {
   title: 'プライバシーポリシー',
-  description: '病院AI研究所における広告のCookie、アクセス統計、埋め込み動画、プログラム審査ツールへの送信ファイルの扱いと、お問い合わせ先を説明します。',
+  description: '病院AI研究所における広告のCookie、アクセス統計、埋め込み動画、プログラム審査ツールへの送信ファイルの扱いと、お問い合わせ先を説明します。外部サービスを利用する際に、どのような情報が扱われるかも確認できます。',
   lead: 'この案内は hospital-ai-lab.com の日本語ページを対象に、閲覧やツール利用の際の情報の扱いをまとめたものです。',
   sections: [
     {
@@ -96,7 +96,7 @@ const ja: PrivacyNotice = {
 
 const tw: PrivacyNotice = {
   title: '隱私權政策',
-  description: '說明 Hospital AI Lab 如何處理廣告 Cookie、造訪統計、嵌入影片、送交程式審查工具的檔案，以及聯絡方式。',
+  description: '說明 Hospital AI Lab 如何處理廣告 Cookie、造訪統計、嵌入影片、送交程式審查工具的檔案，以及聯絡方式。也說明使用外部服務時會處理哪些資訊。',
   lead: '本說明適用於 hospital-ai-lab.com 的繁體中文頁面，整理您閱覽網站或使用工具時資訊如何處理。',
   sections: [
     {

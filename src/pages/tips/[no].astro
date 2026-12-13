@@ -18,7 +18,7 @@ const next = tips.find((t) => t.no === tip.no + 1);
 const webtoon = webtoonFor(tip.no);
 ---
 
-<BaseLayout title={tip.title} description={tip.story ? `${tip.hook}. 병원 행정·간호 업무에서 AI를 쓸 때 바로 따라 할 수 있는 한 가지 팁.` : `${tip.hook} — ${tip.fullTitle}. 병원 기획·홍보·AI 업무에 바로 쓰는 실무 팁 ${total}가지를 정리했습니다.`}>
+<BaseLayout title={tip.title} description={tip.story ? `${tip.hook}. 병원 행정·간호 업무에서 AI를 쓸 때 바로 따라 할 수 있는 한 가지 팁입니다. 짧은 예시와 출처를 함께 정리했습니다.` : `${tip.hook} — ${tip.fullTitle}. 병원 기획·홍보·AI 업무에 바로 쓰는 실무 팁 ${total}가지를 정리했습니다.`}>
   <div class="container">
     <p class="back"><a href={withBase('/tips/')}>← 실무 팁 목록</a></p>
 

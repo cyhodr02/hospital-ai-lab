@@ -24,7 +24,7 @@ for (const it of items) {
 const count = (kind: string) => items.filter((i) => i.kind === kind).length;
 
 const title = '更新情報｜医療AIニュース・補助金・動画・記事の新着';
-const description = `日本語版に最近${DAYS}日で加わった医療AIニュース、補助金・助成金、おすすめ動画、ブログ記事を、日付順に一覧できます。収集は自動で、毎日確認しています。`;
+const description = `日本語版に最近${DAYS}日で加わった医療AIニュース、補助金・助成金、おすすめ動画、ブログ記事を、日付順に一覧できます。収集は自動で、毎日確認しています。新しい情報を見逃したくない方は、このページから確認できます。`;
 const latest = items.length ? new Date(items[0].date) : undefined;
 const siteRoot = Astro.site ? Astro.site.href.replace(/\/$/, '') : 'https://hospital-ai-lab.com';
 const schema = [
