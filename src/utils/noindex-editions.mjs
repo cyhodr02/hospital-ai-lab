@@ -7,7 +7,9 @@
 //
 // 되돌리려면: 배열에서 그 언어판 코드를 지우거나 비운다. 한 파일, 한 곳이다. (사이트맵·광고·noindex가 모두 이 목록을 따른다.)
 // ⚠️ 새 언어판을 만들면 '색인할 판'인지 여기서 정한다.
-export const NOINDEX_EDITIONS = ['ru', 'id', 'en', 'in', 'sg', 'ph', 'ae', 'ie', 'fr'];
+// 2026-12-13 오너 지시: 애드센스를 당분간 접고 유입·조회수 증가에 집중하므로 9개 판을 다시 색인에 연다(비운 상태).
+// 되돌리려면 예전 목록: ['ru', 'id', 'en', 'in', 'sg', 'ph', 'ae', 'ie', 'fr']
+export const NOINDEX_EDITIONS = [];
 
 /** '/ru/faq/' 같은 경로(base를 뺀 것)가 색인·광고에서 뺀 언어판에 속하는가. 한국어(루트)·ja·tw는 false. */
 export function isNoindexEdition(pathname) {

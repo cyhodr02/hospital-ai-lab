@@ -1130,3 +1130,9 @@ src/assets/fonts/            # 통짜 Pretendard — OG 이미지 생성 전용(
 - **조치(오너가 '외국어 9개 판 noindex+광고 제외'를 선택)**: 목록 한 곳 `src/utils/noindex-editions.mjs`의 `NOINDEX_EDITIONS`(ru·id·en·in·sg·ph·ae·ie·fr)를 따라 ① 그 판 모든 HTML에 `noindex, follow`(astro.config.mjs의 `noindex-editions` 통합이 빌드 뒤 HTML을 고친다 — 레이아웃 9개와 따로 만든 정적 페이지(AI 심사실)를 한곳에서 처리), ② 광고 코드 제외(`adsAllowed`가 false → 레이아웃이 `adsbygoogle.js`를 내지 않음), ③ 사이트맵(`sitemapFilter`·`locale-sitemaps.mjs`)과 robots.txt의 사이트맵 목록에서 제외. 페이지·주소·글·hreflang은 그대로다. `audit-site.mjs`는 그 판들의 '핵심 페이지' 대조를 건너뛴다.
 - **되돌리기**: `NOINDEX_EDITIONS`에서 그 판 코드를 지우거나 비운다(한 줄). 사이트맵·광고·noindex가 모두 따라 돌아온다. 색인에서 이미 빠진 쪽은 다시 크롤링될 때까지 시간이 걸린다.
 - **남은 후보(오너가 이번에 고르지 않음)**: 400자 미만 목록·허브 쪽 noindex(모든 판 약 90장), 한국어판 자동 모음 목록(뉴스·지원사업·행사·영상) noindex. 애드센스 재검토를 요청하려면 AdSense › 사이트에서 hospital-ai-lab.com의 '검토 요청'을 누른다(구글은 보통 며칠~2주).
+
+## 2026-12-13 방향 전환 — 애드센스 중단, 유입·조회수 집중
+- 오너 지시: 애드센스는 3번 보류돼 당분간 접는다. 목표는 유입·조회수 증가.
+- `src/utils/noindex-editions.mjs`의 `NOINDEX_EDITIONS`를 비웠다 → ru·id·en·in·sg·ph·ae·ie·fr 9개 판이 다시 색인 허용, 사이트맵·robots 사이트맵 목록 복귀(예전 목록은 그 파일 주석). 광고 코드는 그대로(애드센스 승인 전에는 아무것도 안 뜸).
+- 같은 날 빙 웹마스터 권장('메타 설명이 짧음')에 따라 ko·ja·tw 짧은 설명문 40여 곳 보강. '인바운드 링크 부족'은 사이트 밖 과제.
+- 주의: 영어권 6개 판은 서로 겹치는 글이 많아(2026-12-02 점검) 구글이 하나만 고를 수 있다 — 판마다 그 나라 제도에 맞춘 글을 유지할 것.
