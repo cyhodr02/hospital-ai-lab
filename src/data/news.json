@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-13T08:13:13.103Z",
+  "updatedAt": "2026-12-13T15:20:20.595Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "비트코인, 양자 공포 덜었지만 반등분 반납…시선은 AI 투자로",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722267",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-14T00:01:00.000Z"
+    },
     {
       "title": "화웨이, AI 칩 출하량 100만개 돌파...공급 부족에도 5년 내 10배 전망",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218384",
@@ -6403,12 +6409,6 @@
       "pubDate": "2026-11-23T17:18:00.000Z",
       "popular": true,
       "rank": 8
-    },
-    {
-      "title": "분당서울대병원, 심부전 치료제 효과 예측 AI 개발",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422424",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-23T17:13:48.000Z"
     }
   ]
 }
