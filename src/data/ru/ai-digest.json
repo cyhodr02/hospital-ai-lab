@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-13T15:19:03.098Z",
+  "updatedAt": "2026-12-13T23:13:33.411Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Кибербез в эпоху ИИ: как случится кибергеддон",
+      "link": "https://habr.com/ru/articles/1119624/?utm_campaign=1119624&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-13T21:37:05.000Z"
+    },
+    {
+      "title": "ИИ перегрузили службы кибербезопасности по всему миру: компании экстренно нанимают специалистов и отказывают новым клиентам",
+      "link": "https://3dnews.ru/1152581/ii-peregruzili-slugbi-kiberbezopasnosti-po-vsemu-miru-kompanii-ekstrenno-nanimayut-spetsialistov-i-otkazivayut-novim-klientam",
+      "source": "3DNews",
+      "pubDate": "2026-12-13T16:19:00.000Z"
+    },
     {
       "title": "Как найти в Метрике гостей из нейросетей, которые записались как «прямые заходы»",
       "link": "https://habr.com/ru/articles/1119512/?utm_campaign=1119512&utm_source=habrahabr&utm_medium=rss",
@@ -33,7 +45,7 @@
       "pubDate": "2026-12-13T08:47:09.000Z"
     },
     {
-      "title": "Компактные ИИ-модели на одном GPU 2026: решаем изолированные задачи на C++ с коротким контекстом",
+      "title": "Компактные ИИ‑модели на одном GPU 2026: решаем изолированные задачи на C++ с коротким контекстом",
       "link": "https://habr.com/ru/articles/1119360/?utm_campaign=1119360&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-13T07:36:02.000Z"
@@ -1789,18 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-11-30_bpmsoft_vypustila_novuyu_platformu",
       "source": "CNews",
       "pubDate": "2026-11-30T07:46:00.000Z"
-    },
-    {
-      "title": "«Туту» и Сбербанк будут развивать ИИ-решения и финансовые сервисы для путешественников",
-      "link": "https://www.cnews.ru/news/line/2026-11-30_tutu_i_sberbank_budut_razvivat",
-      "source": "CNews",
-      "pubDate": "2026-11-30T05:09:00.000Z"
-    },
-    {
-      "title": "Сбербанк представил новое поколение моделей для повышения эффективности ИИ-агентов",
-      "link": "https://www.cnews.ru/news/line/2026-11-30_sberbank_predstavil_novoe",
-      "source": "CNews",
-      "pubDate": "2026-11-30T04:53:00.000Z"
     }
   ]
 }
