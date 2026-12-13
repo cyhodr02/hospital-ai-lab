@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-13T05:49:57.579Z",
-  "source": "中央社·科技新報·健康醫療網·衛生福利部·食品藥物管理署",
+  "updatedAt": "2026-12-13T08:48:12.385Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · 科技橘報",
   "items": [
+    {
+      "title": "鴻海揭醫療模型布局，「把名醫的腦袋變成 AI！」拚三年內完成系列取證",
+      "link": "https://technews.tw/2026/12/13/foxconn-unveils-medical-ai-model-strategy/",
+      "source": "科技新報",
+      "pubDate": "2026-12-13T07:00:43.000Z"
+    },
+    {
+      "title": "防詐不死背公式 台師大推桌遊見人性弱點破解詐騙",
+      "link": "https://www.cna.com.tw/news/ahel/202612130089.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-13T06:29:29.000Z"
+    },
     {
       "title": "AI 只看腹部 3D 外型，就能預測心臟衰竭等疾病風險",
       "link": "https://technews.tw/2026/12/13/new-ai-predicts-disease-risk-from-3d-scans-of-your-abdomen/",
@@ -1279,12 +1291,6 @@
       "link": "https://www.mdnkids.com/content.asp?Link_String_=24BE00000DFSMLI&utm_source=RSS&utm_campaign=RSS",
       "source": "醫療新聞網",
       "pubDate": "2026-11-13T15:00:00.000Z"
-    },
-    {
-      "title": "光麗旗下宸曜啟動 AI 醫療雙引擎！董座王嘉瑋喊第四季轉盈迎收穫期",
-      "link": "https://finance.technews.tw/2026/11/13/g-clinic/",
-      "source": "科技新報",
-      "pubDate": "2026-11-13T08:46:57.000Z"
     }
   ]
 }
