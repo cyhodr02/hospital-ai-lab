@@ -7,7 +7,42 @@
   },
   "sections": [
     {
-      "heading": "TIP 25 — Minta soal 'tahun ini'? Tulis dulu tanggal hari ini",
+      "heading": "TIP 26 — Jawaban AI kurang pas? Ulangi permintaan yang sama dengan kata-kata berbeda",
+      "body": "Walau maksudnya sama, kata yang berbeda bisa menghasilkan jawaban yang berbeda, jadi mengubah permintaan adalah perbaikan tercepat.",
+      "items": []
+    },
+    {
+      "heading": "Jawabannya kurang pas, tetapi Anda mengirim kalimat yang sama lagi",
+      "body": "Anda meminta AI memilah catatan pertanyaan berdasarkan jenis, tetapi AI malah menulis penjelasan panjang. Jika kalimat yang sama dikirim ulang, jawaban serupa mudah muncul lagi. Panduan prompt Google untuk pengembang memperkenalkan tiga cara: ubah susunan kata, ganti dengan tugas serupa yang menghasilkan hal yang sama, dan tukar urutan isi permintaan.",
+      "items": []
+    },
+    {
+      "heading": "Solusi: ubah permintaan terbuka menjadi pilihan ganda",
+      "body": "Dalam contoh panduan itu, model menjawab kategori buku di luar daftar, lalu pertanyaan diubah menjadi pilihan ganda dan jawabannya menjadi singkat. Di bawah ini adaptasi untuk memilah pertanyaan di rumah sakit. Ganti hanya bagian dalam tanda kurung.",
+      "items": [
+        "Pertanyaan di bawah termasuk yang mana: (A pertanyaan fasilitas, B pertanyaan jadwal, C pertanyaan biaya)? Jawab dengan satu huruf saja: A, B, atau C. Pertanyaan: (tempel isinya di sini)"
+      ]
+    },
+    {
+      "heading": "Satu lagi: tukar urutan isi",
+      "body": "Panduan yang sama menyebut bahwa urutan contoh, konteks, dan isi dapat memengaruhi jawaban, dan menyarankan membandingkannya. Ini lebih ringan daripada menulis ulang kalimat; buat dua atau tiga versi dan lihat mana yang lebih baik.",
+      "items": []
+    },
+    {
+      "heading": "Hal yang perlu diingat",
+      "body": "Mengubah permintaan tidak selalu membuat hasil lebih baik, dan benar-tidaknya jawaban tetap harus diperiksa manusia. Panduan itu ditujukan bagi pengembang, sehingga pemakaian di layar obrolan adalah adaptasi. Jangan memasukkan nama pasien atau pegawai dan data pribadi lain ke layanan AI; periksa dahulu pedoman keamanan informasi rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Google, 'Prompt design strategies' (dokumentasi resmi Gemini) https://aistudio.google.com/docs/prompting-strategies",
+        "Tanggal pengecekan sumber: 14 Desember 2026"
+      ]
+    },
+    {
+      "heading": "TIP 25 —Minta soal 'tahun ini'? Tulis dulu tanggal hari ini",
       "body": "Pengetahuan model AI berhenti pada titik waktu tertentu, jadi permintaan yang menyangkut tanggal lebih aman jika disertai tanggal acuan.",
       "items": []
     },

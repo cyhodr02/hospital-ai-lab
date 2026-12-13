@@ -1581,4 +1581,94 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 26,
+    title: 'AI 답이 아쉬우면 같은 부탁을 말만 바꿔 다시 해 보세요',
+    hook: '뜻은 같아도 말이 다르면 답이 달라질 수 있어, 부탁 문장을 바꿔 보는 것이 가장 빠른 개선법입니다',
+    fullTitle: '답이 마음에 들지 않을 때 같은 부탁을 다른 말·객관식·다른 순서로 바꿔 보는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '답이 영 아쉬운데, 같은 말을 또 하고 계신가요',
+        paragraphs: [
+          '문의 메모를 종류별로 나눠 달라고 부탁했는데, AI가 분류 대신 긴 설명을 늘어놓았습니다. 이럴 때 같은 문장을 그대로 다시 보내면 비슷한 답이 돌아오기 쉽습니다.',
+          'Google의 개발자용 프롬프트 안내서는 반복 전략 세 가지를 소개합니다. 같은 뜻이라도 표현을 바꾸면 다른 답이 나올 수 있다, 지시를 따르지 않으면 같은 결과를 내는 비슷한 작업으로 바꿔 본다, 부탁에 담긴 내용의 순서를 바꿔 본다는 것입니다.',
+        ],
+      },
+      {
+        heading: '해법: 주관식 부탁을 객관식으로 바꿔 보세요',
+        paragraphs: [
+          '안내서의 예시에서는 책의 분류를 묻는 부탁에 모델이 보기 밖의 답을 내자, 객관식 문제로 바꿔 짧은 답을 받았습니다. 아래는 이를 병원 문의 분류에 맞게 바꾼 응용 예시입니다. 괄호 안만 바꿔 쓰세요.',
+        ],
+        copy: '아래 문의가 (A 시설 문의, B 일정 문의, C 비용 문의) 중 어디에 해당하는지, A·B·C 중 한 글자만 골라 답해 주세요. 문의: (여기에 내용을 붙여 넣기)',
+      },
+      {
+        heading: '하나만 더: 내용의 순서를 바꿔 보세요',
+        paragraphs: [
+          '같은 안내서는 부탁에 들어가는 예시·배경·본문의 순서가 답에 영향을 줄 수 있으니 순서를 바꿔 비교해 보라고 합니다. 문장 하나만 바꾸는 것보다 부담이 적으니, 두세 가지 버전을 만들어 어느 쪽이 나은지 견주어 보세요.',
+        ],
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '바꿔 본다고 항상 좋아지는 것은 아니고, 답이 맞는지는 여전히 사람이 확인해야 합니다. 위 안내서는 개발자를 위한 문서라, 대화창에서 쓰는 것은 응용입니다.',
+          '환자나 직원의 이름 등 개인정보는 AI 서비스에 넣지 말고, 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Google, \'Prompt design strategies\'(Gemini 공식 문서)', url: 'https://aistudio.google.com/docs/prompting-strategies' },
+    ],
+    checked: '2026-12-14',
+    webtoon: [
+      {
+        caption: '문의 메모를 나눠 달라고 맡기던 날',
+        lines: [{ who: 'staff', text: '종류별로 나눠 줘.' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'typing' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '네! 길게 설명했어요.' },
+          { who: 'staff', text: '분류를 해 달라니까!' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'longdoc' },
+      },
+      {
+        caption: '같은 문장을 그대로 다시 보내면 비슷한 답이 돌아오기 쉽습니다.',
+        lines: [{ who: 'staff', text: '말을 바꿔 볼까?' }],
+        scene: { staff: 'think', bot: 'unsure', prop: 'chats' },
+      },
+      {
+        caption: 'Google의 개발자용 안내서는 표현 바꾸기, 비슷한 작업으로 바꾸기, 순서 바꾸기를 소개합니다.',
+        lines: [{ who: 'bot', text: '말이 달라지면 답도 달라져요.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'steps' },
+      },
+      {
+        caption: '객관식으로 바꾼 응용 예시입니다. 괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '보기에서 고르게 하자!' }],
+        scene: { staff: 'firm', bot: 'ready', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: 'B' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'checklist' },
+      },
+      {
+        caption: '내용의 순서를 바꿔 두세 가지 버전을 견주어 볼 수도 있습니다.',
+        lines: [{ who: 'staff', text: '순서도 바꿔 보자.' }],
+        scene: { staff: 'ask', bot: 'honest', prop: 'order' },
+      },
+      {
+        caption: '꼭 알아 둘 점: 바꿔도 답이 맞는지는 사람이 확인해야 합니다.',
+        lines: [{ who: 'staff', text: '결과는 직접 확인!' }],
+        scene: { staff: 'firm', prop: 'magnify' },
+      },
+      {
+        caption: '환자나 직원의 이름 등 개인정보는 AI 서비스에 넣지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];
