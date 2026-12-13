@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-12T23:09:11.589Z",
-  "source": "Emirates 24|7·Gulf News·Gulf Business·The National·Tahawul Tech·Zawya·Khaleej Times·Arab News·Arabian Business·Tbreak UAE·WAM·Fast Company Middle East·Gulf Today",
+  "updatedAt": "2026-12-13T03:55:45.032Z",
+  "source": "Khaleej Times·Fast Company Middle East·Arabian Business·Emirates 24|7·Gulf News·Gulf Business·The National·Tahawul Tech·Zawya·Arab News·Tbreak UAE·WAM·Gulf Today",
   "items": [
+    {
+      "title": "Global companies hit by cyberattacks: AI effect, third-party risks explained",
+      "link": "https://www.khaleejtimes.com/business/tech/global-cyberattacks-ai-effect-third-party-risks-explained",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-13T02:00:00.000Z"
+    },
+    {
+      "title": "Abu Dhabi wants AI to run government services before you even ask. Can the model go global?",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa0Rrd3pvQjdHRjlYbEVlbjRQemNRZVlXUU9WeXBGMWVuYlpzT2kzNTZPbUF0aV9yMUQySEdaeWxiYmpXLU95bVdTQVlhblM4UGZfVVFxT1VMS3RWbGctSUlqR1FmZ1BRUU85NF9JU0pwelRFWmVCSHRKS0RXQnVadndmdTdvV05BV1pHS0J0SmJqTTdscm5qT09OaVV4R09ZYVB0WHJlS05MSGppRXNmYmNYdE1EcmRVNjRMUTEyYnVsVkRhbzlj?oc=5",
+      "source": "Fast Company Middle East",
+      "pubDate": "2026-12-12T21:32:38.000Z"
+    },
+    {
+      "title": "Dubai rental disputes to be transformed by AI with court translation in more than 80 languages",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTWRrSW0tdVhZM0haZDgyUHBhNzJsMmJMSlRJbmtscUszdy1fVnJVQjlzaTdNYmduLThXdmNOQU4zOHdMZlJoWm9nTjVSQk1zUlVaTUctZmFkaEV0T0V0OTdEVk5MRjZ3SXU0Y1VKczZ3VHdBaS1nWXlVY19YcnJGQjFHTVpqRU9PMG5OTjkxSVBHaUlBOWJOWVRuMm9pdTcxeHIzSmNZVEcxSnRZQ0xUWm1kem01Skkwa3RZQnJfQ0NPOWV3ei10QTZBUll4Zw?oc=5",
+      "source": "Arabian Business",
+      "pubDate": "2026-12-12T20:41:22.000Z"
+    },
     {
       "title": "UAE Cybersecurity Council, Proofpoint announce strategic collaboration to strengthen AI security",
       "link": "https://www.emirates247.com/uae/uae-cybersecurity-council-proofpoint-announce-strategic-collaboration-to-strengthen-ai-security/8757",
@@ -613,12 +631,6 @@
       "link": "https://www.tahawultech.com/features/linkshadow-details-their-new-ai-security-platform/",
       "source": "Tahawul Tech",
       "pubDate": "2026-12-04T12:13:07.000Z"
-    },
-    {
-      "title": "Abu Dhabi wants AI to run government services before you even ask. Can the model go global?",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa0Rrd3pvQjdHRjlYbEVlbjRQemNRZVlXUU9WeXBGMWVuYlpzT2kzNTZPbUF0aV9yMUQySEdaeWxiYmpXLU95bVdTQVlhblM4UGZfVVFxT1VMS3RWbGctSUlqR1FmZ1BRUU85NF9JU0pwelRFWmVCSHRKS0RXQnVadndmdTdvV05BV1pHS0J0SmJqTTdscm5qT09OaVV4R09ZYVB0WHJlS05MSGppRXNmYmNYdE1EcmRVNjRMUTEyYnVsVkRhbzlj?oc=5",
-      "source": "Fast Company Middle East",
-      "pubDate": "2026-12-04T09:18:38.000Z"
     },
     {
       "title": "Abu Dhabi equips government leaders to accelerate AI-driven transformation at 10th Abu Dhabi Government Leadership Forum",

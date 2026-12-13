@@ -1,12 +1,18 @@
 {
-  "updatedAt": "2026-12-12T23:10:18.086Z",
-  "source": "La Tribune·Le Monde·20 Minutes·ZDNet France·Ouest-France·Libération·franceinfo·Le Parisien·Numerama·Sud Ouest·DSIH·Silicon.fr·CNIL·Les Échos·Les Numériques·Challenges·France 24·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-13T03:57:04.903Z",
+  "source": "La Tribune·Les Échos·Le Monde·20 Minutes·ZDNet France·Ouest-France·Libération·franceinfo·Le Parisien·Numerama·Sud Ouest·DSIH·Silicon.fr·CNIL·Les Numériques·Challenges·France 24·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
       "title": "Sommet du G20: le Canada poussera pour une réglementation de l'IA à l'international",
       "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPd1AxdUtWeEM1ODJrVmIxUFZySXdmdEJGMW85SUdyUDdrNkRpX1VpUlp0MFVBQUI4MGl5ejJBRjFHczBXOUVXWDJfeVAxNkJMa1VKUzNZWTNmVFNSUTZQb0pFVkRZeU9xdkhEbDVhSVpEYlp2Z0VWVmxuWVlMWkRaVm1BWjhFSFlZTVN3amJVSDRfWjd6bDZCSWhkTE13R3hjV3p5dThCU2dMNjF5ZGhGUkVLNW1qM0tGMU92eDdwMXNZNVFsNlFGanZTdmc1TXI0OGh2RGFiOHVPX0dEVTE0VTNhZ3FQMlpRTkVF?oc=5",
       "source": "La Tribune",
       "pubDate": "2026-12-12T14:08:35.000Z"
+    },
+    {
+      "title": "Cyberattaques à l'IA : Trump donne 90 jours à l'Etat fédéral pour traquer ses failles",
+      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxONHFEQmozNVAyNHpvWVZWUFV6aFk1N29tYVNKNWhKbUNYWWo2bmtlREVuaGFEUHV6U05aMUFkYnBZWXZSMEhjZWlleTgyWmFSRmZvaEZjTEx2a1V5VWIxbDVMcEpjUkxsVWhucl9aS1YyeWVjRDBWeHlGaFVZRF9Oek95T1ppeW5pek1QNU15eFpBTWhaVklwLWp4UkNjUXcybmpPUThiWEdBNXRpYU5fTm4zV2xITzhvUGxwQ0tQVnpkQWpqMjNwS2pmS3Juc0dfdVVBUVlTZXVmWVQwemZ1ZGNQWFZFUQ?oc=5",
+      "source": "Les Échos",
+      "pubDate": "2026-12-12T11:49:28.000Z"
     },
     {
       "title": "Cyberattaques et IA : Donald Trump ordonne un audit des risques sur les systèmes fédéraux américains",
@@ -849,15 +855,15 @@
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
-      "title": "Cybersécurité : Sébastien Lecornu met en garde contre une « menace grave » qui risque de « s’aggraver » avec l’IA",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRUhOSmExTFp3LW11TFh5U3dMRGExRW8yS3FyRFllRXlXNWFvSEs1U0Vsdmx5UlRMTVBia1cwNU9hVlBoTUF0MVBnWmlLTjEzRUEzX0xWQ1dZbWlHVUpGTzJkbGNHUVo1cXB6cnBnRWw4TC1SY1dxSXFOcUxUdmVnSHF2NVlqSFU3b0JIMGNDSVVJQXFGQjk1dmpIZlphSHc4TkZvYzd4THljRXZMT2w0OWVOUDNCS3poalNmTEpndWFLMkFGYWJIY0hULTBsZ2FjRk9EbXZCTmVWYjNuWUozS2JHaUFyZ3FyRXUzVC1JeFdOemNYUVJlMjBzZkYwWFFfdE1OZ1VsOFdxd2pSQW5RUnJOdzBZQQ?oc=5",
-      "source": "Ouest-France",
-      "pubDate": "2026-11-19T08:00:00.000Z"
-    },
-    {
       "title": "Cybersécurité : le gouvernement va consacrer 200 millions d'euros pour mieux utiliser l'intelligence artificielle dans la lutte contre les cyberattaques",
       "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQbHlUZVltZHZlUlNVMzVTQ29PaGdON1BwZmh2OEZpckVsWGI5MTZac2hPeGM4NlE2RzNaZkhzeWVHQmhaamJqMTJPeGVoMllaNDVQSTlLaGlNYjhqMk9GcFFYVVNSSDF3ZmtTRDc4dVdVb0FGVkFnWEZKYzktMmNTTnk4ZHg2eDMyVnhBX1pFNVdMMXZ1WXltMHh0SElyRVIwcVlZcm9Zbk8xYVZKOG5jb1Fkb0ZlYlZBZjY4S3E3MFY3SlE4TzJKLUo2U2FnZWxRUmRqR2lSUU01MENUQ1VwZ215dE1mZHVEUnZ6eGFGN295NGhyelo1cXJicmtYYTVjUkxRN3c2c2VVWnRmUEw4VmRJb2RvXzF5WmdSNl9XODMtZmZPTnBmd0NjQmxEZDQ?oc=5",
       "source": "franceinfo",
+      "pubDate": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "Cybersécurité : Sébastien Lecornu met en garde contre une « menace grave » qui risque de « s’aggraver » avec l’IA",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRUhOSmExTFp3LW11TFh5U3dMRGExRW8yS3FyRFllRXlXNWFvSEs1U0Vsdmx5UlRMTVBia1cwNU9hVlBoTUF0MVBnWmlLTjEzRUEzX0xWQ1dZbWlHVUpGTzJkbGNHUVo1cXB6cnBnRWw4TC1SY1dxSXFOcUxUdmVnSHF2NVlqSFU3b0JIMGNDSVVJQXFGQjk1dmpIZlphSHc4TkZvYzd4THljRXZMT2w0OWVOUDNCS3poalNmTEpndWFLMkFGYWJIY0hULTBsZ2FjRk9EbXZCTmVWYjNuWUozS2JHaUFyZ3FyRXUzVC1JeFdOemNYUVJlMjBzZkYwWFFfdE1OZ1VsOFdxd2pSQW5RUnJOdzBZQQ?oc=5",
+      "source": "Ouest-France",
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
