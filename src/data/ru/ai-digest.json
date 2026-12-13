@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-13T08:08:48.163Z",
+  "updatedAt": "2026-12-13T11:31:10.630Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Как устроен Omalauncher, Android-лаунчер с Arch Linux и ИИ-агентами",
+      "link": "https://habr.com/ru/articles/1119462/?utm_campaign=1119462&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-13T10:31:39.000Z"
+    },
+    {
+      "title": "Кибератаки с использованием ИИ оказалось возможно сорвать с помощью Tetris и Pong",
+      "link": "https://habr.com/ru/articles/1119412/?utm_campaign=1119412&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-13T09:07:11.000Z"
+    },
+    {
+      "title": "Криптографы призвали Anthropic и OpenAI пересмотреть ограничения на криптоанализ ИИ‑моделей",
+      "link": "https://habr.com/ru/articles/1119408/?utm_campaign=1119408&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-13T08:47:09.000Z"
+    },
     {
       "title": "Компактные ИИ-модели на одном GPU 2026: решаем изолированные задачи на C++ с коротким контекстом",
       "link": "https://habr.com/ru/articles/1119360/?utm_campaign=1119360&utm_source=habrahabr&utm_medium=rss",
@@ -1783,24 +1801,6 @@
       "link": "https://habr.com/ru/articles/1113808/?utm_campaign=1113808&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-29T19:06:08.000Z"
-    },
-    {
-      "title": "Мой метод работы с ИИ. Почему хайповый агент хорош не во всём, где теряется замысел",
-      "link": "https://habr.com/ru/articles/1113778/?utm_campaign=1113778&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-29T16:09:27.000Z"
-    },
-    {
-      "title": "Phasm: зачем я написал свою нативную IDE вокруг терминала и AI-агентов",
-      "link": "https://habr.com/ru/articles/1113764/?utm_campaign=1113764&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-29T15:19:37.000Z"
-    },
-    {
-      "title": "Прогноз клиентской базы, или Туда и обратно: от простых моделей до нейросетей",
-      "link": "https://habr.com/ru/articles/1104300/?utm_campaign=1104300&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-29T14:11:49.000Z"
     }
   ]
 }
