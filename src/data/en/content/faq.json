@@ -94,5 +94,13 @@
     "sources": [
       "https://www.govinfo.gov/content/pkg/FR-2026-12-02/html/2026-24391.htm"
     ]
+  },
+  {
+    "question": "Does the HIPAA Security Rule require us to keep activity records when we use an AI tool?",
+    "answer": "The Security Rule's audit controls standard, 45 CFR 164.312(b), says to implement hardware, software, and/or procedural mechanisms that record and examine activity in information systems that contain or use electronic protected health information. Section 164.308(a)(1)(ii)(D) adds a requirement to regularly review records of information system activity, such as audit logs. The rule does not name AI tools, so ask your privacy or compliance officer how it applies and ask the vendor what its logs capture. This is general information, not legal advice.",
+    "sources": [
+      "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.312",
+      "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.308"
+    ]
   }
 ]

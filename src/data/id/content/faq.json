@@ -92,5 +92,13 @@
     "sources": [
       "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/"
     ]
+  },
+  {
+    "id": "pasien-tarik-persetujuan-3x24-jam",
+    "question": "Jika pasien menarik persetujuan pengolahan datanya, berapa lama RS punya waktu berhenti?",
+    "answer": "Pasal 40 UU Nomor 27 Tahun 2022 tentang Pelindungan Data Pribadi mewajibkan Pengendali Data Pribadi menghentikan pemrosesan data jika persetujuan ditarik kembali, paling lambat 3 x 24 jam sejak permintaan penarikan diterima. Penghapusan data diatur dalam Pasal 43 dan sesuai peraturan perundang-undangan. Rekam medis punya aturan penyimpanan sendiri, jadi pastikan dengan bagian hukum dan rekam medis RS. Ini informasi umum, bukan nasihat hukum.",
+    "sources": [
+      "https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/undangundang+nomor+27+tahun+2022"
+    ]
   }
 ]

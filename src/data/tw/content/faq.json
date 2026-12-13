@@ -92,5 +92,13 @@
     "sources": [
       "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=34"
     ]
+  },
+  {
+    "id": "bingren-yaoqiu-shanchu-ziliao-di11tiao",
+    "question": "病人要求停止使用或刪除他的資料，個資法第11條怎麼說？",
+    "answer": "依全國法規資料庫的《個人資料保護法》第11條，蒐集的特定目的消失或期限屆滿時，應主動或依當事人的請求刪除、停止處理或利用該個人資料，但因執行職務或業務所必須，或經當事人書面同意者，不在此限。違反本法規定蒐集、處理或利用時，也應刪除、停止蒐集、處理或利用。病歷等醫療紀錄另有保存規定，能否刪除請與病歷室或法務確認。這是一般資訊，不是法律意見。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&flno=11"
+    ]
   }
 ]
