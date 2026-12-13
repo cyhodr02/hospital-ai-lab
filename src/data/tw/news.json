@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-12T08:33:35.853Z",
-  "source": "中央社·科技新報·健康醫療網·衛生福利部·食品藥物管理署",
+  "updatedAt": "2026-12-13T02:29:16.233Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · 科技橘報",
   "items": [
+    {
+      "title": "AI 只看腹部 3D 外型，就能預測心臟衰竭等疾病風險",
+      "link": "https://technews.tw/2026/12/13/new-ai-predicts-disease-risk-from-3d-scans-of-your-abdomen/",
+      "source": "科技新報",
+      "pubDate": "2026-12-13T01:30:36.000Z"
+    },
     {
       "title": "單張手機照片就能預測死亡風險，丹麥最新醫療 AI 精準度勝傳統急診評估 34%",
       "link": "https://technews.tw/2026/12/12/medical-ai-predicts-mortality-risk/",
@@ -1285,12 +1291,6 @@
       "link": "https://www.cna.com.tw/news/ahel/202611130132.aspx",
       "source": "中央社",
       "pubDate": "2026-11-13T04:00:00.000Z"
-    },
-    {
-      "title": "男大生摸到硬塊，問 AI 說陰莖得全切？竟是包皮垢惹禍！醫建議 5 症狀快就醫",
-      "link": "https://heho.com.tw/archives/389153",
-      "source": "Heho健康",
-      "pubDate": "2026-11-13T01:57:06.000Z"
     }
   ]
 }
