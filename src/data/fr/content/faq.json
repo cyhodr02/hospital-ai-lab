@@ -82,5 +82,12 @@
     "sources": [
       "https://www.cnil.fr/sites/default/files/2026-11/synthese_ia_en_contexte_de_soin.pdf"
     ]
+  },
+  {
+    "question": "Un modèle d’IA entraîné sur des données de patients est-il anonyme par nature ?",
+    "answer": "Non, on ne peut pas le présumer. La page de la CNIL annonçant la bibliothèque PANAME rappelle, à partir de l’avis du Comité européen de la protection des données, que pour sortir du champ du RGPD il faut une analyse documentée qui, le plus souvent, comporte des tests d’extraction de données. Demandez cette analyse au fournisseur et transmettez-la à votre DPO. Ceci est une information générale, et non un avis juridique.",
+    "sources": [
+      "https://www.cnil.fr/fr/paname"
+    ]
   }
 ]

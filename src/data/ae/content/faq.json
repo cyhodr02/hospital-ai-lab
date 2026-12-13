@@ -85,5 +85,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx"
     ]
+  },
+  {
+    "question": "Is one “I Agree” box enough if our patient app also shares data for another purpose?",
+    "answer": "No, not for the sharing. Section 3.2.6 of the Abu Dhabi DoH Digital Products Governance Standard asks for a privacy notice with affirmative consent at registration or before download, and a separate affirmative consent for sharing data for a specific purpose that names the recipients and purposes. It also asks for opt-out instructions and consent records. This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/24032026--Digital-Products-Governance-Standard.ashx"
+    ]
   }
 ]

@@ -82,5 +82,12 @@
     "sources": [
       "https://www.hpra.ie/regulation/medical-devices/health-institutions-and-healthcare-professionals/managing-field-safety-corrective-actions"
     ]
+  },
+  {
+    "question": "If our own staff build a clinical tool, is it automatically exempt from the medical device rules?",
+    "answer": "No. Article 5(5) of the Medical Device Regulation, as published in 2017, exempts devices made and used only within health institutions from most requirements only if conditions are met, and the Annex I safety and performance requirements still apply. The conditions include a justification that no equivalent device on the market meets the patients' needs and a public declaration. Check the current text with your regulatory lead. This is general information, not legal advice.",
+    "sources": [
+      "https://eur-lex.europa.eu/eli/reg/2017/745/oj"
+    ]
   }
 ]

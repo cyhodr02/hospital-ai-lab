@@ -70,5 +70,13 @@
     "sources": [
       "https://isomer-user-content.by.gov.sg/409/6cd97330-bf07-4251-bb4c-1bc1eaae0edb/regulatory-guidelines-for-telehealth-products-rev-2-1.pdf"
     ]
+  },
+  {
+    "question": "Which medical device classes need product registration with HSA, and where can we check a product?",
+    "answer": "According to HSA's registration overview, Class A devices are exempt from product registration but the company that manufactures or imports them must submit a product notification, while Class B, C and D devices go through product registration. HSA's SHARE page links to the Singapore Medical Device Register, a Class A medical device database and a dealer's licence database. Save a dated search result in the pilot file. This is general information, not legal advice.",
+    "sources": [
+      "https://www.hsa.gov.sg/medical-devices/registration/overview",
+      "https://www.hsa.gov.sg/e-services/share-medical-device/"
+    ]
   }
 ]

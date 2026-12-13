@@ -91,5 +91,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "If a patient withdraws consent, does our AI vendor have to stop too?",
+    "answer": "Under section 6(6) of the DPDP Act, 2023, the data fiduciary must, within a reasonable time, stop processing and make its data processors stop, unless processing without consent is required or authorised by law. Section 8(7) deals with erasure, with an exception where law requires retention. Commencement depends on government notification, so confirm the current position with your compliance team. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]
