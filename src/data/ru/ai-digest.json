@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-13T11:31:10.630Z",
+  "updatedAt": "2026-12-13T15:19:03.098Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Как найти в Метрике гостей из нейросетей, которые записались как «прямые заходы»",
+      "link": "https://habr.com/ru/articles/1119512/?utm_campaign=1119512&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-13T12:47:48.000Z"
+    },
+    {
+      "title": "Власти США хотят создать «рубильник» для ИИ. Разработчики открытых моделей ждут запрета через KYC",
+      "link": "https://habr.com/ru/articles/1119510/?utm_campaign=1119510&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-13T12:46:59.000Z"
+    },
     {
       "title": "Как устроен Omalauncher, Android-лаунчер с Arch Linux и ИИ-агентами",
       "link": "https://habr.com/ru/articles/1119462/?utm_campaign=1119462&utm_source=habrahabr&utm_medium=rss",
@@ -1789,18 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-11-30_sberbank_predstavil_novoe",
       "source": "CNews",
       "pubDate": "2026-11-30T04:53:00.000Z"
-    },
-    {
-      "title": "Anthropic отрицает, что Claude саботирует чужие исследования в сфере ИИ",
-      "link": "https://3dnews.ru/1151948/anthropic-otritsaet-chto-claude-sabotiruet-chugie-issledovaniya-v-sfere-ii",
-      "source": "3DNews",
-      "pubDate": "2026-11-29T22:49:00.000Z"
-    },
-    {
-      "title": "Онлайн‑митап по разработке интерфейсов с помощью ИИ 10 декабря",
-      "link": "https://habr.com/ru/articles/1113808/?utm_campaign=1113808&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-29T19:06:08.000Z"
     }
   ]
 }
