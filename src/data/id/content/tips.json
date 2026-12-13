@@ -7,6 +7,42 @@
   },
   "sections": [
     {
+      "heading": "TIP 25 — Minta soal 'tahun ini'? Tulis dulu tanggal hari ini",
+      "body": "Pengetahuan model AI berhenti pada titik waktu tertentu, jadi permintaan yang menyangkut tanggal lebih aman jika disertai tanggal acuan.",
+      "items": []
+    },
+    {
+      "heading": "Saat tanggal diam-diam meleset",
+      "body": "Anda meminta AI membuat pengumuman pelatihan dan hanya menulis 'selesaikan sebelum akhir bulan depan', lalu tahun atau harinya di draf ternyata berbeda. Dokumentasi resmi Anthropic mencantumkan untuk tiap model tanggal sampai kapan pengetahuannya paling luas dan andal (reliable knowledge cutoff).",
+      "items": []
+    },
+    {
+      "heading": "Solusi: tanggal hari ini dan tenggat di baris pertama",
+      "body": "Panduan prompt Google untuk pengembang juga memuat contoh instruksi agar model mengikuti tanggal saat ini yang diberikan ketika pertanyaannya bergantung pada waktu. Kalimat berikut adalah penerapan kami untuk pengumuman rumah sakit. Ganti bagian dalam kurung.",
+      "items": [
+        "Hari ini (Kamis, 10 Desember 2026). Tenggat penyelesaian pelatihan adalah (Jumat, 29 Januari 2027). Buat draf pengumuman berdasarkan tanggal tersebut. Tandai [perlu dicek] pada bagian yang harus dihitung atau diperkirakan."
+      ]
+    },
+    {
+      "heading": "Aturan yang baru berubah: tempelkan teks aslinya",
+      "body": "Memberi tahu tanggal tidak membuat AI mengetahui perubahan sesudahnya. Panduan Google yang sama menyarankan mengaktifkan sambungan pencarian web bila model mungkin memerlukan fakta terbaru. Di rumah sakit, Anda juga bisa menempelkan teks pedoman yang berlaku dan meminta AI hanya menulis dari teks itu (ini saran kami).",
+      "items": []
+    },
+    {
+      "heading": "Hal yang perlu diketahui",
+      "body": "Ada layanan yang mengetahui tanggal hari ini, ada yang mungkin tidak. Meski tanggal sudah ditulis, AI bisa keliru menghitung hari atau sisa hari, jadi periksa di kalender. Panduan tersebut ditujukan bagi pengembang, sehingga pemakaian di kolom obrolan adalah penerapan. Jangan masukkan nama atau data pribadi pasien dan staf ke layanan AI, dan periksa dulu kebijakan keamanan informasi rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Anthropic, 'Models overview' (dokumentasi resmi) https://platform.claude.com/docs/en/about-claude/models/overview",
+        "Google, 'Prompt design strategies' (dokumentasi Gemini) https://aistudio.google.com/docs/prompting-strategies",
+        "Sumber diperiksa pada 13 Desember 2026"
+      ]
+    },
+    {
       "heading": "TIP 24 — Belum tahu mau minta apa? Minta AI bertanya dulu",
       "body": "Sekalipun Anda belum bisa menyusun permintaan yang lengkap, syarat yang diperlukan akan terkumpul saat Anda menjawab pertanyaan AI.",
       "items": []

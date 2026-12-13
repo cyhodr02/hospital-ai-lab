@@ -1490,4 +1490,95 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 25,
+    title: '"올해", "다음 주"를 물을 때는 오늘 날짜부터 적어 주세요',
+    hook: 'AI가 아는 지식에는 끝나는 시점이 있어, 날짜가 걸린 부탁에는 기준일을 적어 주는 편이 안전합니다',
+    fullTitle: '일정·마감·공지처럼 날짜가 걸린 부탁에 오늘 날짜를 함께 적는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '날짜가 슬쩍 어긋날 때',
+        paragraphs: [
+          '법정 교육 안내 공지를 AI에게 부탁했습니다. "다음 달 말까지 이수"라고만 적었더니, 받은 초안의 연도나 요일이 우리가 생각한 것과 다릅니다. 그대로 게시하면 문의 전화가 이어집니다.',
+          'AI 모델의 지식에는 끝나는 시점이 있습니다. Anthropic의 공식 문서는 모델마다 "믿을 만한 지식 기준 시점(reliable knowledge cutoff)"을 따로 적고, 그날까지의 지식이 가장 폭넓고 믿을 만하다는 뜻이라고 설명합니다.',
+        ],
+      },
+      {
+        heading: '해법: 오늘 날짜와 기준일을 첫 줄에 적으세요',
+        paragraphs: [
+          'Google의 개발자용 프롬프트 안내서도 시점이 중요한 질문에서는 제공한 현재 날짜를 따르라고 모델에게 알려 주는 예시를 싣고 있습니다. 아래는 이를 병원 공지 작업에 맞게 바꾼 응용 예시입니다. 괄호 안만 바꿔 쓰세요.',
+        ],
+        copy: '오늘은 (2026년 12월 10일 목요일)입니다. 이수 마감일은 (2027년 1월 29일 금요일)입니다. 이 날짜를 기준으로 안내문 초안을 써 주세요. 날짜를 새로 계산하거나 추측해야 하는 곳은 [확인 필요]로 표시해 주세요.',
+      },
+      {
+        heading: '하나만 더: 최근에 바뀐 제도는 원문을 붙이세요',
+        paragraphs: [
+          '날짜를 알려 줘도 AI가 그 뒤에 바뀐 내용을 알게 되는 것은 아닙니다. 같은 Google 안내서는 모델이 최신 사실을 알아야 할 수 있을 때는 실시간 웹 검색 연결 기능을 켜라고 권합니다. 병원 실무에서는 올해 지침 원문을 붙여 넣고 "붙인 자료에 있는 내용만 써 달라"고 부탁하는 방법을 함께 쓸 수 있습니다. 이것은 본 사이트의 제안입니다.',
+        ],
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '오늘 날짜를 이미 알고 답하는 서비스도 있을 수 있고 아닐 수도 있습니다. 적어 줘도 요일이나 남은 날수 계산은 틀릴 수 있으니 달력으로 직접 확인하세요. 위 안내서는 개발자를 위한 문서라, 대화창에서 쓰는 것은 응용입니다.',
+          '환자나 직원의 이름 등 개인정보는 AI 서비스에 넣지 말고, 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Anthropic, \'Models overview\'(공식 문서)', url: 'https://platform.claude.com/docs/en/about-claude/models/overview' },
+      { label: 'Google, \'Prompt design strategies\'(Gemini 공식 문서)', url: 'https://aistudio.google.com/docs/prompting-strategies' },
+    ],
+    checked: '2026-12-13',
+    webtoon: [
+      {
+        caption: '법정 교육 안내 공지를 맡기던 날',
+        lines: [{ who: 'staff', text: '다음 달 말까지라고 써 줘.' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'typing' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '네! 날짜까지 넣었어요.' },
+          { who: 'staff', text: '잠깐, 연도가 다르잖아!' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'nodate' },
+      },
+      {
+        caption: 'AI 모델의 지식에는 끝나는 시점이 있습니다. Anthropic 공식 문서는 모델마다 그 기준 시점을 적어 둡니다.',
+        lines: [{ who: 'bot', text: '그 뒤의 일은 모를 수 있어요.' }],
+        scene: { staff: 'think', bot: 'unsure', prop: 'conditions' },
+      },
+      {
+        caption: 'Google의 개발자용 안내서는 시점이 중요할 때 현재 날짜를 모델에게 알려 주는 예시를 싣고 있습니다.',
+        lines: [{ who: 'staff', text: '오늘 날짜부터 알려 주자.' }],
+        scene: { staff: 'happy', bot: 'ready', prop: 'idea' },
+      },
+      {
+        caption: '병원 공지에 맞게 바꾼 응용 예시입니다. 괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '첫 줄에 기준일!' }],
+        scene: { staff: 'firm', bot: 'honest', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: '마감일 기준으로 썼고, 접수 시각은 [확인 필요]로 뒀어요.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'dateok' },
+      },
+      {
+        caption: '최근에 바뀐 제도는 올해 지침 원문을 붙여 넣는 방법을 함께 씁니다(본 사이트의 제안).',
+        lines: [{ who: 'staff', text: '붙인 자료만 써 줘.' }],
+        scene: { staff: 'ask', bot: 'honest', prop: 'upload' },
+      },
+      {
+        caption: '꼭 알아 둘 점: 날짜를 적어 줘도 요일과 날수 계산은 틀릴 수 있습니다.',
+        lines: [{ who: 'staff', text: '달력으로 직접 확인!' }],
+        scene: { staff: 'firm', prop: 'magnify' },
+      },
+      {
+        caption: '환자나 직원의 이름 등 개인정보는 AI 서비스에 넣지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];
