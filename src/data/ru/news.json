@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-12T19:49:18.214Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-13T06:42:14.257Z",
+  "source": "Медвестник · Vademecum · Doctor Piter · Ведомости · Zdrav.ru · Фармвестник · Московский комсомолец · Росздравнадзор",
   "items": [
+    {
+      "title": "ИИ вытесняет офисных работников Петербурга, но бессилен перед слесарями",
+      "link": "https://spb.mk.ru/social/2026/12/13/ii-vytesnyaet-ofisnykh-rabotnikov-peterburga-no-bessilen-pered-slesaryami.html",
+      "source": "Московский комсомолец",
+      "pubDate": "2026-12-13T06:40:26.000Z"
+    },
     {
       "title": "Эксперт Храмов рассказал о рисках для врачей при работе с ИИ",
       "link": "https://tass.ru/obschestvo/28410739",
@@ -739,13 +745,6 @@
       "link": "https://vademec.ru/news/2026/11/14/ii-v-zdravookhranenii-daydzhest-vademecum-za-9-14-noyabrya-2026-goda/",
       "source": "Vademecum",
       "pubDate": "2026-11-14T05:00:00.000Z"
-    },
-    {
-      "title": "В Казахстане предложили усилить контроль за продажей лекарств и медизделий",
-      "link": "https://vademec.ru/news/2026/11/13/v-kazakhstane-predlozhili-usilit-kontrol-za-prodazhey-lekarstv-i-medizdeliy/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-13T06:29:00.000Z",
-      "tier": "B"
     }
   ]
 }
