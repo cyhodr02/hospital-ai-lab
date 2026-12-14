@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T04:16:04.697Z",
-  "source": "Медвестник · Vademecum · Doctor Piter · Ведомости · Zdrav.ru · Фармвестник · Московский комсомолец · Росздравнадзор · Российская газета",
+  "updatedAt": "2026-12-14T06:34:58.045Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "Искусственный интеллект в медицине вошел в практику",
@@ -745,12 +745,6 @@
       "link": "https://habr.com/ru/articles/1107862/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107862",
       "source": "Хабр",
       "pubDate": "2026-11-14T13:06:31.000Z"
-    },
-    {
-      "title": "ИИ в здравоохранении. Дайджест Vademecum за 9–14 ноября 2026 года",
-      "link": "https://vademec.ru/news/2026/11/14/ii-v-zdravookhranenii-daydzhest-vademecum-za-9-14-noyabrya-2026-goda/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-14T05:00:00.000Z"
     }
   ]
 }
