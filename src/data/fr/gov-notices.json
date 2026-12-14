@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-11T11:57:29.995Z",
+  "updatedAt": "2026-12-14T12:15:39.462Z",
   "items": [
+    {
+      "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
+      "link": "https://www.cnil.fr/fr/conseils-risques-manipulation",
+      "pubDate": "2026-12-14",
+      "kind": "Actualité CNIL",
+      "status": "CNIL"
+    },
     {
       "title": "Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?",
       "link": "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles",
