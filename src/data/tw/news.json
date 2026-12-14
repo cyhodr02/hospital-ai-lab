@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T09:21:01.602Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · 科技橘報 · 公視新聞網 · 自由時報",
+  "updatedAt": "2026-12-14T14:42:24.860Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 公視新聞網 · 科技橘報 · ETtoday",
   "items": [
     {
       "title": "短影音恐影響孩子專注力 專家籲每日閱讀1小時",
@@ -79,6 +79,12 @@
       "link": "https://technews.tw/2026/12/13/new-ai-predicts-disease-risk-from-3d-scans-of-your-abdomen/",
       "source": "科技新報",
       "pubDate": "2026-12-13T01:30:36.000Z"
+    },
+    {
+      "title": "AI去泡沫非熊市！去槓桿創造長線買點 分批布局供應鏈",
+      "link": "https://finance.ettoday.net/news/3287807",
+      "source": "ETtoday",
+      "pubDate": "2026-12-12T22:05:00.000Z"
     },
     {
       "title": "單張手機照片就能預測死亡風險，丹麥最新醫療 AI 精準度勝傳統急診評估 34%",
@@ -1333,12 +1339,6 @@
       "link": "https://technews.tw/2026/11/15/in-the-ai-era-can-we-preserve-humanity-in-healthcare/",
       "source": "科技新報",
       "pubDate": "2026-11-14T16:00:06.000Z"
-    },
-    {
-      "title": "探討AI時代如何守住真實 學者籲平台監管、國際合作",
-      "link": "https://news.pts.org.tw/article/835767",
-      "source": "公視新聞網",
-      "pubDate": "2026-11-14T11:51:18.000Z"
     }
   ]
 }
