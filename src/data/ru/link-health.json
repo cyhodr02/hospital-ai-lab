@@ -1,19 +1,15 @@
 {
-  "checkedAt": "2026-12-13T20:02:07.793Z",
+  "checkedAt": "2026-12-14T20:02:33.532Z",
   "total": 131,
-  "ok": 125,
-  "unknown": 6,
+  "ok": 117,
+  "unknown": 14,
   "unknownList": [
     {
-      "url": "https://minzdrav.gov.ru/documents/9646-metodicheskie-rekomendatsii-po-kategorirovaniyu-ob-ektov-kriticheskoy-informatsionnoy-infrastruktury-sfery-zdravoohraneniya",
+      "url": "https://minzdrav.gov.ru/poleznye-resursy/natsionalnye-proekty-rossii-prodolzhitelnaya-i-aktivnaya-zhizn-novye-tehnologii-sberezheniya-zdorovya",
       "status": 0
     },
     {
-      "url": "https://cr.minzdrav.gov.ru/",
-      "status": 503
-    },
-    {
-      "url": "https://www.cnews.ru/news/top/2026-09-15_chatgptdeepseek_i_claude_stali_prikrytiem",
+      "url": "https://minzdrav.gov.ru/documents/9646-metodicheskie-rekomendatsii-po-kategorirovaniyu-ob-ektov-kriticheskoy-informatsionnoy-infrastruktury-sfery-zdravoohraneniya",
       "status": 0
     },
     {
@@ -21,11 +17,47 @@
       "status": 403
     },
     {
-      "url": "https://www.cnews.ru/news/top/2026-09-25_avstralijskie_vlasti_mogut",
+      "url": "https://medvestnik.ru/content/news/sergei-sobyanin-nazval-stoimost-modernizacii-zdravoohraneniya-moskvy-do-2029-goda.html",
+      "status": 0
+    },
+    {
+      "url": "https://cr.minzdrav.gov.ru/",
+      "status": 0
+    },
+    {
+      "url": "https://minzdrav.gov.ru/news/2026/10/20/33149-mihail-murashko-i-german-gref-predstavili-novoe-otechestvennoe-prilozhenie-hudeem-na-zdorovie",
+      "status": 0
+    },
+    {
+      "url": "https://www.pomph.ru/jour/article/view/244",
+      "status": 0
+    },
+    {
+      "url": "https://medvestnik.ru/content/news/lish-55-vrachei-ambulatornogo-zvena-soobshili-o-gotovnosti-k-prakticheskomu-ispolzovaniu-ii.html",
+      "status": 0
+    },
+    {
+      "url": "https://medvestnik.ru/content/news/amerikanskie-vrachi-predlojili-perelojit-otvetstvennost-za-oshibki-ii-na-razrabotchikov.html",
+      "status": 0
+    },
+    {
+      "url": "https://medvestnik.ru/content/news/google-zapustila-ii-agenta-dlya-klinik-i-strahovyh-kompanii.html",
+      "status": 0
+    },
+    {
+      "url": "https://medvestnik.ru/content/news/dlya-medicinskih-programm-s-ii-predlojili-novuu-sistemu-ocenki-riskov.html",
       "status": 0
     },
     {
       "url": "https://www.nii-kpssz.com/jour/article/view/2043/1248",
+      "status": 0
+    },
+    {
+      "url": "https://medvestnik.ru/content/news/bolshe-chetverti-polzovatelei-ii-stalkivalis-s-rashojdeniem-otvetov-neiroseti-i-mneniya-vracha.html",
+      "status": 0
+    },
+    {
+      "url": "https://minzdrav.gov.ru/",
       "status": 0
     }
   ],
