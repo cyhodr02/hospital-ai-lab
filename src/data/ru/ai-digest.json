@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-14T15:59:42.559Z",
+  "updatedAt": "2026-12-14T23:32:25.009Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Глава Anthropic признался, что не знает, как работают ИИ-модели — и другие лидеры индустрии тоже",
+      "link": "https://3dnews.ru/1152638/glava-anthropic-priznalsya-chto-ne-znaet-kak-rabotayut-iimodeli-i-drugie-lideri-industrii-toge",
+      "source": "3DNews",
+      "pubDate": "2026-12-14T22:47:00.000Z"
+    },
+    {
+      "title": "OpenAI представила ИИ-агента Skydive, который управляет ПК со «скоростью мысли» — но стоит он дорого",
+      "link": "https://3dnews.ru/1152634/openai-predstavila-iiagenta-skydive-kotoriy-upravlyaet-pk-so-skorostyu-misli-no-stoit-on-dorogo",
+      "source": "3DNews",
+      "pubDate": "2026-12-14T20:45:00.000Z"
+    },
+    {
+      "title": "От чата с AI-финансовым аналитиком до сервиса",
+      "link": "https://habr.com/ru/articles/1120088/?utm_campaign=1120088&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-14T19:50:59.000Z"
+    },
+    {
+      "title": "Google переделала Gemini в ИИ-агента: нейросеть научилась работать с почтой, покупками и звонками",
+      "link": "https://3dnews.ru/1152626/google-peredelala-gemini-v-iiagenta-neyroset-nauchilas-rabotat-s-pochtoy-pokupkami-i-zvonkami",
+      "source": "3DNews",
+      "pubDate": "2026-12-14T19:22:00.000Z"
+    },
+    {
+      "title": "Гладко было в пулл-реквесте: тринадцать ловушек, в которые попадают ИИ-агенты, обосновывая свой код",
+      "link": "https://habr.com/ru/articles/1120046/?utm_campaign=1120046&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-14T18:18:39.000Z"
+    },
+    {
+      "title": "Гигантская госкомпания будет с помощью ИИ выявлять аномалии энергопотребления у россиян и направлять к ним проверки",
+      "link": "https://www.cnews.ru/news/top/2026-12-14_gigantskaya_goskompaniya_poruchit",
+      "source": "CNews",
+      "pubDate": "2026-12-14T15:35:00.000Z"
+    },
     {
       "title": "OSMI IT и «Академия ИТ-образования» будут совместно развивать программы обучения ИИ",
       "link": "https://www.cnews.ru/news/line/2026-12-14_osmi_it_i_akademiya_it-obrazovaniya",
@@ -1765,42 +1801,6 @@
       "link": "https://3dnews.ru/1151987/google-sobralas-prevratit-poiskovik-v-iiagenta-on-budet-znat-plani-polzovateley",
       "source": "3DNews",
       "pubDate": "2026-11-30T19:40:00.000Z"
-    },
-    {
-      "title": "Архитектура как рельсы для ИИ-агента",
-      "link": "https://habr.com/ru/articles/1114212/?utm_campaign=1114212&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-30T19:17:30.000Z"
-    },
-    {
-      "title": "Глава Anthropic решил замедлить развитие ИИ собственным примером — компания будет делать паузы между поколениями моделей",
-      "link": "https://3dnews.ru/1151975/glava-anthropic-reshil-zamedlit-razvitie-ii-sobstvennim-primerom-kompaniya-budet-delat-pauzi-megdu-pokoleniyami-modeley",
-      "source": "3DNews",
-      "pubDate": "2026-11-30T17:23:00.000Z"
-    },
-    {
-      "title": "Заблокировали Claude? Переносим Claude Code на модели ChatGPT по подписке",
-      "link": "https://habr.com/ru/articles/1114168/?utm_campaign=1114168&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-30T16:13:31.000Z"
-    },
-    {
-      "title": "Почему ИИ ошибается в KPI‑отчетах: как проверить происхождение каждого показателя с помощью Python",
-      "link": "https://habr.com/ru/companies/otus/articles/1101916/?utm_campaign=1101916&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-30T15:15:55.000Z"
-    },
-    {
-      "title": "«Самокат» запускает MCP-сервер: собрать корзину и оплатить заказ теперь можно через ИИ-агента",
-      "link": "https://www.cnews.ru/news/line/2026-11-30_samokat_zapuskaet_mcp-server",
-      "source": "CNews",
-      "pubDate": "2026-11-30T13:16:00.000Z"
-    },
-    {
-      "title": "Как ИИ-агенты создают проблемы, и почему это иногда весело",
-      "link": "https://habr.com/ru/companies/infowatch/articles/1114072/?utm_campaign=1114072&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-30T12:53:02.000Z"
     }
   ]
 }
