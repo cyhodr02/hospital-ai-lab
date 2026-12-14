@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-14T06:35:45.343Z",
+  "updatedAt": "2026-12-14T10:37:49.764Z",
   "items": [
+    {
+      "title": "서울의료원, AI 기반 방문의료·연속진료체계 구축 모색",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018845",
+      "source": "의학신문",
+      "pubDate": "2026-12-14T16:48:19.000Z"
+    },
     {
       "title": "엑스넥시, 미국서 산업용 AI 에이전트 '셀럭스' 소개",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218428",
@@ -41,7 +47,15 @@
       "title": "서울의료원, AI 기반 공공병원 중심 연속진료체계 구축 모색",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243596",
       "source": "라포르시안",
-      "pubDate": "2026-12-14T09:50:00.000Z"
+      "pubDate": "2026-12-14T09:50:00.000Z",
+      "popular": true,
+      "rank": 10
+    },
+    {
+      "title": "대구 의료공백 해소 방안 찾는다…17일 보건의료 공동포럼",
+      "link": "https://www.newsis.com/view/NISX20261214_0003908307",
+      "source": "뉴시스",
+      "pubDate": "2026-12-14T07:28:22.000Z"
     },
     {
       "title": "[기획] AI 시대, 약사의 경쟁력은 무엇인가",
@@ -1894,18 +1908,6 @@
       "link": "https://zdnet.co.kr/view/?no=20261121081600",
       "source": "ZDNet Korea",
       "pubDate": "2026-11-21T02:00:02.000Z"
-    },
-    {
-      "title": "제약바이오협, 하반기 윤리경영 워크숍...CSO 규제부터 AI 마케팅까지",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549491",
-      "source": "약사공론",
-      "pubDate": "2026-11-20T17:14:11.000Z"
-    },
-    {
-      "title": "AI가 먼저 걸렀다…스팸 데이터 개방으로 대량 악성문자·스팸전화 수신 전 차단",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217628",
-      "source": "AI타임스",
-      "pubDate": "2026-11-20T16:02:08.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 약사공론 · 디지털투데이 · ZDNet Korea · 히트뉴스"
