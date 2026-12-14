@@ -1,14 +1,50 @@
 {
-  "updatedAt": "2026-12-13T22:21:38.792Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
+  "updatedAt": "2026-12-14T00:09:09.268Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · AI타임스 · 뉴시스 · 매일경제 · 디지털투데이 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "클로드·제미나이·GPT 등 멀티모달 LLM, 유방암 병리 판독 한계",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416379",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-14T08:42:44.000Z",
+      "popular": true,
+      "rank": 6
+    },
+    {
+      "title": "격리병동에 들어온 AI·디지털트윈…과기정통부, 기술 실증 지원",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722184",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-14T08:30:00.000Z"
+    },
+    {
+      "title": "\"유방암 병리판독 맡긴 AI, 모델마다 판독 달라\"",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99517",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-14T08:29:44.000Z",
+      "popular": true,
+      "rank": 1
+    },
+    {
+      "title": "식약처, AI 의약품 개발 가이드라인 첫 마련",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99515",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-14T08:25:42.000Z",
+      "popular": true,
+      "rank": 4
+    },
+    {
+      "title": "캐시 우드, 비트코인 보안 대응력 우려…변수는 'AI 접근성'",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722288",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-14T08:22:38.000Z"
+    },
     {
       "title": "AI는 더하기가 아니라 곱하기다",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018772",
       "source": "의학신문",
       "pubDate": "2026-12-14T05:53:58.000Z",
       "popular": true,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "[기획] AI 시대, 약사의 경쟁력은 무엇인가",
@@ -21,6 +57,20 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722267",
       "source": "디지털투데이",
       "pubDate": "2026-12-14T00:01:00.000Z"
+    },
+    {
+      "title": "멀티모달 AI, 유방암 병리 판독서 모델별 오류 확인",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254116",
+      "source": "병원신문",
+      "pubDate": "2026-12-13T23:40:00.000Z",
+      "popular": true,
+      "rank": 3
+    },
+    {
+      "title": "AI·디지털트윈으로 감염병 관리…병원 현장서 실증",
+      "link": "https://www.yna.co.kr/view/AKR20261213013700017",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-13T23:30:00.000Z"
     },
     {
       "title": "“내가 놓친 복지 있어?” 질문하니 지원금 신청…모두의 AI 출시임박",
@@ -6361,52 +6411,6 @@
       "pubDate": "2026-11-24T08:50:25.000Z",
       "popular": true,
       "rank": 8
-    },
-    {
-      "title": "'책임' 대신 '판단' 택한 의학한림원…\"AI 책임은 함께 나눠야\"",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044821",
-      "source": "청년의사",
-      "pubDate": "2026-11-24T07:23:21.000Z",
-      "popular": true,
-      "rank": 5
-    },
-    {
-      "title": "美 CDC 보고 감염은 20%뿐…\"감시 밖 의료감염 더 많다\"",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044817",
-      "source": "청년의사",
-      "pubDate": "2026-11-24T06:46:12.000Z"
-    },
-    {
-      "title": "연말 상복 터진 의료기기 업계, 기술·품질·기업문화 전방위 쾌거",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017083",
-      "source": "의학신문",
-      "pubDate": "2026-11-24T05:50:00.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "\"의료AI, 건강검진 활용\"…마이허브, '이곳'과 협력",
-      "link": "https://www.newsis.com/view/NISX20261124_0003881049",
-      "source": "뉴시스",
-      "pubDate": "2026-11-24T05:23:58.000Z"
-    },
-    {
-      "title": "AI 기반 바이오마커·신약개발 표적 발굴 추진",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253197",
-      "source": "병원신문",
-      "pubDate": "2026-11-24T01:22:00.000Z"
-    },
-    {
-      "title": "코어라인 \" AI영상분석, 호흡기질환 분야로 확대\"",
-      "link": "https://www.newsis.com/view/NISX20261124_0003880504",
-      "source": "뉴시스",
-      "pubDate": "2026-11-24T01:02:57.000Z"
-    },
-    {
-      "title": "코어라인소프트 호흡기학회와 AI 임상연구 확대",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172099",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-24T00:56:31.000Z"
     }
   ]
 }
