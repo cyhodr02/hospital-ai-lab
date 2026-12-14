@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-14T02:42:48.269Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · 科技橘報 · 公視新聞網",
+  "updatedAt": "2026-12-14T05:32:13.039Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · 科技橘報 · 公視新聞網 · 自由時報",
   "items": [
+    {
+      "title": "中山大學AI模型精準辨識小蛋白 成癌症治療新方向",
+      "link": "https://www.cna.com.tw/news/aloc/202612140103.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-14T05:19:27.000Z"
+    },
+    {
+      "title": "AI模型精準辨識人體小蛋白 抓出癌症標靶治療新線索",
+      "link": "https://health.ltn.com.tw/article/breakingnews/5672204",
+      "source": "自由時報",
+      "pubDate": "2026-12-14T05:00:49.000Z"
+    },
+    {
+      "title": "Gemini 新增七項第三方應用總數破 70 款，預告支援 Apple Health 搶攻健康管理",
+      "link": "https://technews.tw/2026/12/14/gemini-adds-7-third-party-apps-apple-health-support/",
+      "source": "科技新報",
+      "pubDate": "2026-12-14T04:50:24.000Z"
+    },
+    {
+      "title": "AI 教父預言落空！美國放射科醫師年薪攀至 57 萬美元還是缺人",
+      "link": "https://technews.tw/2026/12/14/a-decade-after-the-godfather-of-ai-said-radiologists-were-obsolete-their-salaries-are-up-to-571k-and-demand-is-growing-fast/",
+      "source": "科技新報",
+      "pubDate": "2026-12-14T04:20:58.000Z"
+    },
+    {
+      "title": "鴻仲砸7億打造智慧綠色工廠 台南生技產業再升級",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5672094",
+      "source": "自由時報",
+      "pubDate": "2026-12-14T03:46:28.000Z"
+    },
     {
       "title": "AI助七病友重拾聲音 合唱感人耶誕金曲",
       "link": "https://news.pts.org.tw/article/839608",
