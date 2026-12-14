@@ -1,7 +1,63 @@
 {
-  "updatedAt": "2026-12-14T03:48:41.489Z",
-  "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-14T06:00:28.894Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "엑스넥시, 미국서 산업용 AI 에이전트 '셀럭스' 소개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218428",
+      "source": "AI타임스",
+      "pubDate": "2026-12-14T14:35:00.000Z"
+    },
+    {
+      "title": "마이크로소프트가 2027년 AI판에 던지는 7가지 질문",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722414",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-14T14:20:25.000Z"
+    },
+    {
+      "title": "씨어스, 호주에 '모비케어' 공급 계약…내년 1월 상용 서비스",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81659",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-14T13:53:27.000Z"
+    },
+    {
+      "title": "구글 딥마인드, 전력망 효율 높일 AI 2종 공개…송전선 과부하 최대 31% 완화",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722398",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-14T13:52:37.000Z"
+    },
+    {
+      "title": "\"AI가 해커 무기 됐다\"…MS 사장, 美 의회에 \"재앙 전에 움직여라\"",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722396",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-14T13:52:27.000Z"
+    },
+    {
+      "title": "미소정보기술, 의료 특화 LLM ‘닥터M(MISO)’공개",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722395",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-14T13:37:57.000Z"
+    },
+    {
+      "title": "신토불이 시대에서 AI의 시대로",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018827",
+      "source": "의학신문",
+      "pubDate": "2026-12-14T13:32:57.000Z"
+    },
+    {
+      "title": "로킷헬스케어, AI ‘신장 재생 플랫폼’ 中 시장 진출 추진",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243621",
+      "source": "라포르시안",
+      "pubDate": "2026-12-14T13:30:53.000Z"
+    },
+    {
+      "title": "시(詩) 전문 잡지 [시와 사상] 겨울호",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200562",
+      "source": "의협신문",
+      "pubDate": "2026-12-14T13:08:00.000Z",
+      "popular": true,
+      "rank": 10
+    },
     {
       "title": "인천성모병원 강영준 교수, AI 유방암 병리 판독 한계 확인",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424070",
@@ -44,7 +100,9 @@
       "title": "비급여 1년 연장된 뇌출혈 모니터링 AI…코어라인소프트 날개다나",
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416395",
       "source": "메디칼업저버",
-      "pubDate": "2026-12-14T10:52:49.000Z"
+      "pubDate": "2026-12-14T10:52:49.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "미소정보기술, 의무기록 작성용 LLM '닥터M' 출시",
@@ -74,7 +132,9 @@
       "title": "식약처, AI 활용 의약품 개발 가이드라인 마련…규제 불확실성 낮춘다",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551327",
       "source": "약사공론",
-      "pubDate": "2026-12-14T10:03:56.000Z"
+      "pubDate": "2026-12-14T10:03:56.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "초록색 타원과 보낸 2년-AI 대장내시경 실사용기",
@@ -92,7 +152,9 @@
       "title": "시그니아, 4개 심층신경망 적용 AI 보청기 ‘맥스’ 국내 출시",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243586",
       "source": "라포르시안",
-      "pubDate": "2026-12-14T09:50:00.000Z"
+      "pubDate": "2026-12-14T09:50:00.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "가톨릭대 의대 의예과 학생팀 ‘CMCin’, 헬스케어 AI 경진대회 동상 수상",
@@ -224,7 +286,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-13T23:40:00.000Z",
       "popular": true,
-      "rank": 2
+      "rank": 1
     },
     {
       "title": "AI·디지털트윈으로 감염병 관리…병원 현장서 실증",
@@ -6345,62 +6407,6 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=217736",
       "source": "AI타임스",
       "pubDate": "2026-11-24T15:27:01.000Z"
-    },
-    {
-      "title": "AI 건강정보 신뢰도 높인다…한양대의료원, 건강백과 개방",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422536",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-24T15:24:33.000Z"
-    },
-    {
-      "title": "AI가 바꾸는 신약개발, 약사에게 요구되는 역량도 달라진다",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549785",
-      "source": "약사공론",
-      "pubDate": "2026-11-24T15:11:10.000Z"
-    },
-    {
-      "title": "신종감염병 위기 대비, 국가·지역 통합 의료대응체계 구축 모색",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99107",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-24T15:00:00.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "암데이터 활용의 안전망…국립암센터, ISMS-P 5년째 유지",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422517",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-24T14:55:55.000Z"
-    },
-    {
-      "title": "[칼럼] AI가 진료비 깎는 시대, 미국의사회가 한국에 던지는 질문",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044835",
-      "source": "청년의사",
-      "pubDate": "2026-11-24T14:29:38.000Z"
-    },
-    {
-      "title": "한양대의료원, 140만자 규모 국·영문 건강백과 DB 무료 개방",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017219",
-      "source": "의학신문",
-      "pubDate": "2026-11-24T14:21:39.000Z"
-    },
-    {
-      "title": "한국생약학회 학술대회 개최…AI 접목한 천연물 연구 방향 모색",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549763",
-      "source": "약사공론",
-      "pubDate": "2026-11-24T14:13:31.000Z"
-    },
-    {
-      "title": "경기도약, 약사윤리부터 AI 활용까지…실무 역량 강화",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549764",
-      "source": "약사공론",
-      "pubDate": "2026-11-24T14:10:15.000Z"
-    },
-    {
-      "title": "2027 상용화 원년 AI 안경, '눈앞의 비서'로 쓰임새 넓힌다",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217726",
-      "source": "AI타임스",
-      "pubDate": "2026-11-24T14:04:34.000Z"
     }
   ]
 }
