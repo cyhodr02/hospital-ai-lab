@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-14T08:31:37.423Z",
+  "updatedAt": "2026-12-14T12:00:56.746Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "[Перевод] Разработка с помощью локальных LLM – наконец-то реальность?",
+      "link": "https://habr.com/ru/companies/otus/articles/1119056/?utm_campaign=1119056&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-14T11:51:07.000Z"
+    },
+    {
+      "title": "МТС проведет новогодний митап об ИИ и разработке",
+      "link": "https://habr.com/ru/companies/ru_mts/articles/1119850/?utm_campaign=1119850&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-14T11:45:22.000Z"
+    },
+    {
+      "title": "Почему AI-агенты обманывают тесты",
+      "link": "https://habr.com/ru/companies/bothub/articles/1119848/?utm_campaign=1119848&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-14T11:44:53.000Z"
+    },
+    {
+      "title": "У трети ИИ-компаний снизилась выручка, а топ-10 обеспечили 91% прироста рынка",
+      "link": "https://www.cnews.ru/news/line/2026-12-14_u_treti_ii-kompanij_snizilas",
+      "source": "CNews",
+      "pubDate": "2026-12-14T10:45:00.000Z"
+    },
+    {
+      "title": "ИТ-холдинг «Т1» разработал методологию для мгновенной проверки жизнеспособности ИИ-проекта",
+      "link": "https://www.cnews.ru/news/line/2026-12-14_it-holding_t1_razrabotal",
+      "source": "CNews",
+      "pubDate": "2026-12-14T10:15:00.000Z"
+    },
+    {
+      "title": "«Экзокостюм» разработчика: как мы переносим мобильные виджеты в BDUI с помощью ИИ‑агентов",
+      "link": "https://habr.com/ru/companies/yandex/articles/1118376/?utm_campaign=1118376&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-14T10:04:21.000Z"
+    },
+    {
+      "title": "Почему мы проверяем за ИИ-агентами даже успешные эксперименты",
+      "link": "https://habr.com/ru/companies/just_ai/articles/1119792/?utm_campaign=1119792&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-14T09:55:56.000Z"
+    },
+    {
+      "title": "OpenAI взяла реванш после провала GPT-6.2 — GPT-6.3 Astra ворвалась в число лучших ИИ-моделей",
+      "link": "https://3dnews.ru/1152600/openai-vzyala-revansh-posle-provala-gpt62-gpt63-astra-vorvalas-v-chislo-luchshih-iimodeley",
+      "source": "3DNews",
+      "pubDate": "2026-12-14T09:26:00.000Z"
+    },
+    {
+      "title": "Центр ИИ МГУ и компания «Сапран» заключили индустриальное партнёрство",
+      "link": "https://www.cnews.ru/news/line/2026-12-14_tsentr_ii_mgu_i_kompaniya_sapran",
+      "source": "CNews",
+      "pubDate": "2026-12-14T09:02:00.000Z"
+    },
     {
       "title": "HRlink расширяет применение ИИ в платформе управления опытом сотрудника",
       "link": "https://www.cnews.ru/news/line/2026-12-14_hrlink_rasshiryaet_primenenie",
@@ -1747,60 +1801,6 @@
       "link": "https://habr.com/ru/articles/1114024/?utm_campaign=1114024&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-11-30T11:37:38.000Z"
-    },
-    {
-      "title": "ИИ‑агенты, SEO, GEO, AEO, LLM и инференс — новые книги в предзаказе",
-      "link": "https://habr.com/ru/companies/piter/articles/1113344/?utm_campaign=1113344&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-30T11:25:33.000Z"
-    },
-    {
-      "title": "Сеть клиник «Будь Здоров» развивает ИИ-сервисы в облаке Cloud X",
-      "link": "https://www.cnews.ru/news/line/2026-11-30_set_klinik_bud_zdorov",
-      "source": "CNews",
-      "pubDate": "2026-11-30T11:18:00.000Z"
-    },
-    {
-      "title": "Click.ru запустил ИИ-хаб — платформу для агентного маркетинга",
-      "link": "https://www.cnews.ru/news/line/2026-11-30_clickru_zapustil_ii-hab_platformu",
-      "source": "CNews",
-      "pubDate": "2026-11-30T11:15:00.000Z"
-    },
-    {
-      "title": "Из Linux вырезали и выбросили огромный кусок кода. Разработчиков выбесили бесконечные отчеты об ошибках, сгенерированные нейросетями",
-      "link": "https://www.cnews.ru/news/top/2026-11-30_iz_linux_vyrezali_i_vybrosili",
-      "source": "CNews",
-      "pubDate": "2026-11-30T11:12:00.000Z"
-    },
-    {
-      "title": "В МТС разработали три способа уменьшения размера нейросетей",
-      "link": "https://www.cnews.ru/news/line/2026-11-30_v_mts_razrabotali_tri_sposoba",
-      "source": "CNews",
-      "pubDate": "2026-11-30T10:43:00.000Z"
-    },
-    {
-      "title": "Я не программист, но собрал воркфлоу с ИИ-узлом на n8n за час. Тестирую ИИ-агента Nod",
-      "link": "https://habr.com/ru/companies/bothub/articles/1112778/?utm_campaign=1112778&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-30T10:25:57.000Z"
-    },
-    {
-      "title": "«Яндекс» расширил возможности «Алисы AI для бизнеса»",
-      "link": "https://www.cnews.ru/news/line/2026-11-30_yandeks_rasshiril_vozmozhnosti",
-      "source": "CNews",
-      "pubDate": "2026-11-30T10:09:00.000Z"
-    },
-    {
-      "title": "ИИ-агент запушил в прод, пока у человека шло собеседование",
-      "link": "https://habr.com/ru/articles/1113966/?utm_campaign=1113966&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-30T09:51:48.000Z"
-    },
-    {
-      "title": "«К2 НейроТех» и Yadro создают единый сервисный контур для ИИ-инфраструктуры",
-      "link": "https://www.cnews.ru/news/line/2026-11-30_k2_nejroteh_i_yadro_sozdayut",
-      "source": "CNews",
-      "pubDate": "2026-11-30T09:12:00.000Z"
     }
   ]
 }
