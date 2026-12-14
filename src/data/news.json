@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T08:34:21.068Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-14T11:02:19.247Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 메디파나뉴스 · 보건복지부",
   "items": [
     {
       "title": "서울의료원, AI 기반 방문의료·연속진료체계 구축 모색",
@@ -80,7 +80,7 @@
       "source": "의협신문",
       "pubDate": "2026-12-14T13:08:00.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 7
     },
     {
       "title": "인천성모병원 강영준 교수, AI 유방암 병리 판독 한계 확인",
@@ -176,7 +176,9 @@
       "title": "서울의료원, AI 기반 공공병원 중심 연속진료체계 구축 모색",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243596",
       "source": "라포르시안",
-      "pubDate": "2026-12-14T09:50:00.000Z"
+      "pubDate": "2026-12-14T09:50:00.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "시그니아, 4개 심층신경망 적용 AI 보청기 ‘맥스’ 국내 출시",
@@ -217,6 +219,12 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416360",
       "source": "메디칼업저버",
       "pubDate": "2026-12-14T09:18:29.000Z"
+    },
+    {
+      "title": "‘KNIH-KSBi Joint Healthcare AI Challenge 2026’ 동상 수상",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254145",
+      "source": "병원신문",
+      "pubDate": "2026-12-14T09:16:00.000Z"
     },
     {
       "title": "클로드·제미나이·GPT 등 멀티모달 LLM, 유방암 병리 판독 한계",
@@ -6397,12 +6405,6 @@
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172126",
       "source": "메디칼타임즈",
       "pubDate": "2026-11-25T00:35:43.000Z"
-    },
-    {
-      "title": "웨이센 AI 내시경 임상 경험 공유…조기위암 연구도 소개",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172119",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-25T00:01:03.000Z"
     }
   ]
 }
