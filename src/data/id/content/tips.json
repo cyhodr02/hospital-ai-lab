@@ -7,6 +7,41 @@
   },
   "sections": [
     {
+      "heading": "TIP 27 — AI itu «pegawai baru yang cerdas». Beri tahu cara kerja rumah sakit Anda dalam satu-dua baris",
+      "body": "AI bisa pintar, tetapi tidak tahu singkatan dan format internal rumah sakit Anda. Satu-dua baris sebelum permintaan membuat jawabannya jauh lebih pas.",
+      "items": []
+    },
+    {
+      "heading": "Bayangkan pegawai baru yang cerdas tetapi belum kenal rumah sakit Anda",
+      "body": "Anda meminta «ringkas serah terima shift», lalu AI menulis panjang dengan format yang tidak dipakai di rumah sakit Anda? Itu bukan karena AI asal-asalan, melainkan karena ia tidak tahu istilah dan format yang berlaku di tempat Anda. Panduan resmi Anthropic (pembuat Claude) menyarankan memperlakukan Claude seperti pegawai baru yang cerdas tetapi belum tahu norma dan alur kerja Anda. Seperti pegawai baru yang lebih dulu diberi tahu singkatan dan format internal, AI pun perlu satu-dua baris yang sama.",
+      "items": []
+    },
+    {
+      "heading": "Solusi: tulis «cara kerja rumah sakit kami» satu-dua baris sebelum permintaan",
+      "body": "Berikut contoh penerapan gagasan itu pada pekerjaan rumah sakit (bukan kutipan panduan). Ganti hanya bagian dalam tanda kurung.",
+      "items": [
+        "Di rumah sakit kami, serah terima shift di bangsal disusun dengan urutan (kondisi pasien, hal yang perlu dicek, hal yang disampaikan ke shift berikutnya). Singkatan yang kami pakai: (singkatan yang berlaku di tempat Anda). Susun catatan berikut sesuai pola ini. Catatan: (tempel isi di sini)"
+      ]
+    },
+    {
+      "heading": "Satu lagi: seperti pada pegawai baru, minta AI bertanya jika belum paham",
+      "body": "Jika sulit menuliskan semua aturan, tambahkan: untuk bagian yang kurang, jangan menebak, tetapi bertanyalah. Ini juga penerapan gagasan panduan tersebut dan membantu mengurangi jawaban yang berbeda dari praktik rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Hal yang perlu diingat",
+      "body": "Meski sudah diberi tahu, jawaban belum tentu benar, jadi format dan isinya tetap perlu diperiksa manusia. Panduan itu ditujukan bagi pengembang, sehingga pemakaian di jendela obrolan merupakan penerapan. Jangan memasukkan nama pasien atau pegawai dan data pribadi lain ke layanan AI; periksa dulu pedoman perlindungan informasi rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Anthropic, «Prompting best practices» (dokumentasi resmi Claude) https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+        "Tanggal pemeriksaan sumber: 15 Desember 2026"
+      ]
+    },
+    {
       "heading": "TIP 26 — Jawaban AI kurang pas? Ulangi permintaan yang sama dengan kata-kata berbeda",
       "body": "Walau maksudnya sama, kata yang berbeda bisa menghasilkan jawaban yang berbeda, jadi mengubah permintaan adalah perbaikan tercepat.",
       "items": []

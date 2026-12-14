@@ -1671,4 +1671,94 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 27,
+    title: 'AI는 "똑똑한 신입"입니다. 우리 병원 방식은 한 줄 알려 주세요',
+    hook: 'AI는 똑똑해도 우리 병원의 약어와 양식은 모릅니다. 부탁 앞에 한두 줄만 보태면 답이 훨씬 맞아 들어갑니다',
+    fullTitle: 'AI에게 병원 내부의 용어·양식·업무 방식을 한두 줄로 알려 주고 부탁하는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '똑똑한데 우리 병원은 모르는 신입이라면',
+        paragraphs: [
+          '"인수인계 요약해 줘"라고 맡겼는데, 우리 병원에서 쓰지 않는 양식으로 길게 정리해 온 적이 있으신가요. AI가 성의가 없어서가 아니라, 우리 병원이 어떤 말을 쓰고 어떤 양식으로 일하는지 모르기 때문입니다.',
+          'Anthropic(Claude를 만든 회사)의 공식 안내서는 Claude를 "똑똑하지만 우리 업무 방식과 규범을 모르는 신입 직원"처럼 생각하라고 설명합니다. 신입에게 일을 맡길 때 병원 약어와 양식을 먼저 알려 주듯, AI에게도 같은 한두 줄을 보태라는 뜻으로 읽을 수 있습니다.',
+        ],
+      },
+      {
+        heading: '해법: 부탁 앞에 "우리 병원 방식"을 한두 줄 적으세요',
+        paragraphs: [
+          '아래는 위 설명을 병원 업무에 맞게 바꾼 응용 예시입니다. 괄호 안만 바꿔 쓰세요.',
+        ],
+        copy: '우리 병원에서는 (병동 인수인계 때 환자 상태·확인할 일·다음 근무자에게 전할 일 순서)로 정리합니다. 약어는 (예: 우리 병동에서 쓰는 약어)를 씁니다. 이 방식에 맞춰 아래 메모를 정리해 주세요. 메모: (여기에 내용을 붙여 넣기)',
+      },
+      {
+        heading: '하나만 더: 신입에게 하듯 "모르는 건 되물어 달라"고 하세요',
+        paragraphs: [
+          '우리 방식 전부를 적기 어렵다면, 빠진 부분은 추측하지 말고 물어봐 달라고 덧붙이세요. 이것도 안내서의 설명을 응용한 것으로, 답이 우리 병원과 다르게 나오는 일을 줄이는 데 도움이 됩니다.',
+        ],
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '알려 준다고 답이 항상 맞는 것은 아니므로 양식과 내용은 사람이 확인해야 합니다. 안내서는 개발자를 위한 문서라, 대화창에서 쓰는 것은 응용입니다.',
+          '환자나 직원의 이름 등 개인정보는 AI 서비스에 넣지 말고, 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Anthropic, \'Prompting best practices\'(Claude 공식 문서)', url: 'https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices' },
+    ],
+    checked: '2026-12-15',
+    webtoon: [
+      {
+        caption: '인수인계 요약을 맡기던 날',
+        lines: [{ who: 'staff', text: '인수인계 요약해 줘.' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'typing' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '네! 길게 정리했어요.' },
+          { who: 'staff', text: '우리 양식이 아닌데…' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'mismatch' },
+      },
+      {
+        caption: '성의가 없어서가 아니라, 우리 병원 방식을 모르기 때문입니다.',
+        lines: [{ who: 'staff', text: '알려 준 적이 없구나.' }],
+        scene: { staff: 'think', bot: 'unsure', prop: 'board' },
+      },
+      {
+        caption: 'Anthropic(Claude를 만든 회사)의 공식 안내서는 Claude를 업무 방식을 모르는 똑똑한 신입처럼 생각하라고 설명합니다.',
+        lines: [{ who: 'bot', text: '알려 주시면 맞출게요.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'idea' },
+      },
+      {
+        caption: '병원 방식을 한두 줄 적는 응용 예시입니다. 괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '우리 순서부터 알려 주자!' }],
+        scene: { staff: 'firm', bot: 'ready', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: '정해 주신 순서로 정리했어요.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'checklist' },
+      },
+      {
+        caption: '빠진 부분은 추측하지 말고 물어봐 달라고 덧붙여도 좋습니다.',
+        lines: [{ who: 'staff', text: '모르면 물어봐 줘.' }],
+        scene: { staff: 'ask', bot: 'honest', prop: 'chats' },
+      },
+      {
+        caption: '꼭 알아 둘 점: 양식과 내용은 사람이 확인해야 합니다.',
+        lines: [{ who: 'staff', text: '결과는 직접 확인!' }],
+        scene: { staff: 'firm', prop: 'magnify' },
+      },
+      {
+        caption: '환자나 직원의 이름 등 개인정보는 AI 서비스에 넣지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];
