@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-14T12:01:30.207Z",
+  "updatedAt": "2026-12-14T16:00:17.480Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "ASUS ExpertBook P3 G1 Dukung Produktivitas dan Mobilitas Kerja Berbasis AI",
+      "link": "https://katadata.co.id/digital/teknologi/6b1feb72aa66a/asus-expertbook-p3-g1-dukung-produktivitas-dan-mobilitas-kerja-berbasis-ai",
+      "source": "Katadata",
+      "pubDate": "2026-12-14T13:37:00.000Z"
+    },
+    {
+      "title": "Prediksi Ancaman Siber 2027: Ransomware Tanpa Enkripsi Sampai Serangan AI",
+      "link": "https://inet.detik.com/security/d-8798097/prediksi-ancaman-siber-2027-ransomware-tanpa-enkripsi-sampai-serangan-ai",
+      "source": "detikINET",
+      "pubDate": "2026-12-14T13:15:20.000Z"
+    },
     {
       "title": "Bill Gates Peringatkan Risiko AI terhadap Keamanan Digital",
       "link": "https://uzone.id/bill-gates-peringatkan-risiko-ai-terhadap-keamanan-digital",
@@ -352,9 +364,9 @@
     },
     {
       "title": "Kapan Siri AI Hadir di Indonesia? Ini Kata Bos Apple",
-      "link": "https://inet.detik.com/consumer/d-8793086/kapan-siri-ai-hadir-di-indonesia-ini-kata-bos-apple",
-      "source": "detikINET",
-      "pubDate": "2026-12-11T04:30:16.000Z"
+      "link": "https://www.liputan6.com/tekno/read/8352365/kapan-siri-ai-hadir-di-indonesia-ini-kata-bos-apple",
+      "source": "Liputan6",
+      "pubDate": "2026-12-11T04:24:56.000Z"
     },
     {
       "title": "Ekosistem AI Nasional Kini Punya Wadah Kolaborasi Baru, Ini Detailnya",
@@ -1789,18 +1801,6 @@
       "link": "https://uzone.id/gemini-rilis-computer-use-ai-agen-yang-bisa-kendalikan-perangkat-mac",
       "source": "Uzone",
       "pubDate": "2026-11-25T05:00:00.000Z"
-    },
-    {
-      "title": "Pelatnas WEC 2026, PB ESI Pakai AI Pantau Performa Atlet",
-      "link": "https://uzone.id/pelatnas-wec-2026-pb-esi-pakai-ai-pantau-performa-atlet",
-      "source": "Uzone",
-      "pubDate": "2026-11-25T03:29:23.000Z"
-    },
-    {
-      "title": "Hadapi Dominasi Algoritma dan Disrupsi AI, Media Asia Tenggara Bentuk Federasi",
-      "link": "https://katadata.co.id/berita/nasional/6b055d8f8cbe1/hadapi-dominasi-algoritma-dan-disrupsi-ai-media-asia-tenggara-bentuk-federasi",
-      "source": "Katadata",
-      "pubDate": "2026-11-24T12:15:00.000Z"
     }
   ]
 }

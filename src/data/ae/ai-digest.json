@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-14T12:03:01.615Z",
-  "source": "Gulf Business·Fast Company Middle East·Arab News·Khaleej Times·Zawya·Tbreak UAE·Arabian Business·Emirates 24|7·Gulf News·The National·Tahawul Tech·WAM·Gulf Today",
+  "updatedAt": "2026-12-14T16:01:03.069Z",
+  "source": "Khaleej Times·Tahawul Tech·Gulf Business·Fast Company Middle East·Arab News·Zawya·Tbreak UAE·Arabian Business·Emirates 24|7·Gulf News·The National·WAM·Gulf Today",
   "items": [
+    {
+      "title": "Cyber recovery takes priority as AI and cloud adoption accelerate in UAE",
+      "link": "https://www.khaleejtimes.com/business/cyber-recovery-takes-priority-as-ai-and-cloud-adoption-accelerate-in-uae",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-14T13:04:40.000Z"
+    },
+    {
+      "title": "UAE CFOs urged to take ownership of AI governance as finance leaders set the agenda for 2027",
+      "link": "https://www.khaleejtimes.com/business/uae-cfos-urged-to-take-ownership-of-ai-governance-as-finance-leaders-set-the-agenda-for-2027",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-14T12:59:48.000Z"
+    },
+    {
+      "title": "No visibility, no security: The new rules of agentic AI Petra Jenner from Splunk by Cisco at GITEX",
+      "link": "https://www.tahawultech.com/features/no-visibility-no-security-the-new-rules-of-agentic-ai-petra-jenner-from-splunk-by-cisco-at-gitex/",
+      "source": "Tahawul Tech",
+      "pubDate": "2026-12-14T10:31:30.000Z"
+    },
     {
       "title": "Kaspersky sees AI security risks rising as Middle East sales grow",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWRBSnJ4NFRHZlhOMVNGeVNUWTRnRE9yeG91X25OakZicWRnRVBnVXpWdTJIcEYxbmFEVTQ2SjBfZHdqU0ZNT2NvVEl2c1k3N2VsQV8tYk9MRUhVcFYzakVjc1J2SXJZbTlvWFBBMGNfckl2T0VSMWlxdTQ5RmotdmRxMUpvWkFuT29kQ3h2M0hNTTluVW96ZURpZ0FNdnpWV3U3TFVwZkpIMHkyRVUw?oc=5",
@@ -12,7 +30,7 @@
       "title": "Microsoft UAE sets out its AI, cybersecurity and cloud priorities for 2027",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUVua2JKM0dOc1FYZ0h1ajBRbFJTWno2NmNLMEtwWUdZSDZTVS16a09kd0RCRDhjMjJadENyZmljSkk5NWFhTXZNR244QnQ0MFZGVFhtZU01Nm1zRGZ6UDM2ZEFuQUVpNGFQWThyMTBVY2I1TW5TY19UUllRQTlGVjA0eVdvRW9WWFgyNENEb1h2ZWxwOUZKdHZmMkJJb295Tkd0d1lPamc?oc=5",
       "source": "Fast Company Middle East",
-      "pubDate": "2026-12-14T08:03:06.000Z"
+      "pubDate": "2026-12-14T08:24:05.000Z"
     },
     {
       "title": "Australian prime minister urges human control of AI amid wave of cyberattacks",
@@ -459,16 +477,16 @@
       "pubDate": "2026-12-08T12:10:00.000Z"
     },
     {
+      "title": "UAE issues federal decree-law regulating use of AI in government entities",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNUg0X1pIVzVnaVRVcjNmSmktS1U1ZWd6XzlsRjRmZjdvVC1OS0dVckdDT0lrU1BwSDR2dGJfNjhGbjlkYzhVMVZmZGgwU3BOa0prWFN1NlpMTTdrYndyREN6VkhZZEJFSi1wV0NGSTRaNGlUY0ZpTTdxUFlnYXBtLWxQQklka2lwNHlReFY5bHVXdTFlbzdRR1g5N1Y2TEEzUEtNM0ZZUFEyVkw3anc00gHKAUFVX3lxTE1SazRTU29hVVV5MzJNSFVKRVE1RjZ6SUxkekd2Um9ack5yRkladWFJN19xbmpkUGhLRUE2UUdORHJMdFMtTnFzbnJIdHBxRmdYZEIxdEJmZWwwQmktVWNnYjF5amZibF90Wl8teVpaOGxRaVlyYXp2N3Ftb2xtNnlrSkVMVnhfZ2dVWl9fVVRVYm9VMW9PTWJzX3lETHZEaWlUaG9HclJ6V3hmUTVHQnVFdXlvemh6RlJORURQSktqODVIS1JXVjl2SFE?oc=5",
+      "source": "Emirates 24|7",
+      "pubDate": "2026-12-08T11:19:00.000Z"
+    },
+    {
       "title": "UAE Government issues Federal Decree-Law regulating use of artificial intelligence systems by federal entities",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZTlUMlAwWThFRjVZRGN1T1BoNmZMb3JhN3dtWjNsNUhhLWNZZktSaWV5Y3FKRllMYVltbzlzWHlHRkRoNnVjR1pRSmtmbFRiRlFBWkljYzVibV9YVXRGVWxrYzBHaFdjQS1kNnk1TmVFY2N3NnRGNi1fVFd1UmNKa0NkWUo?oc=5",
       "source": "WAM",
       "pubDate": "2026-12-08T10:36:58.000Z"
-    },
-    {
-      "title": "UAE issues federal decree-law regulating use of AI in government entities",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHl1N1hPVXlWb0liUlBtVllMcFM5cXJPWWJoZEpLX1hCeVRrZ2sxRnZPWm5HY25qQ3VoYzFEdmFPT1N5Y0FMMkVxN2FrWXpXWVRVR2U3LWc1N3dIX3BlVVlENXd4SXIxVnhrSFZ5R1VqVHg0NkJBd1BMY0xpcUZIU0hSSk9sT1ZnRXNrQkVvVGkyX0hheTBsZmo2UnlCUVhqMGF2ejN3R25YNFJCMlBoMEdtYTZ5d1pPOU1LbVdB0gHQAUFVX3lxTE9YaTNGLTlrVW5TQU9GUXZCcVN0WFBJR1Q5d1lQMFZYTWNpWGpra1NlN2pZMVJLTWRid1NkYmVNZzhhdjRjM2JsQ3VReVBuenZoSl9qcEZJQXprb2Uwc0VWc3JVNTAxV2FHU2J5eUJqNDc5eWlnLWdSdGZ2U2c0MXk0Q1JNcE1ZNzU3eTg2ODNHeGE2SE4xODVjWmUyaGpxNzZIUmY3ckZBcE03STd6Z2xXMG5aMnlQdHM4T2RucmpfaG9UNlZESjBxeXcxS2JFNTc?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-12-08T10:29:52.000Z"
     },
     {
       "title": "UAE issues law regulating use of AI systems in government entities",
@@ -1783,18 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYWxxSXM1RUljdUhONUFQaUpRZkstTlEtM2c4a2thWW9rdG9PS0lJQ2R6U21LT0VIb2lGVGVJY292X1J5MjNORVFpWnRHYW9ZbDM1VXhSTDdsUC1fTXR0dmlkSFo0alhvUGhuODRpTGZYZ3U4dkF5d3o3N1cwMzdHeDlNc3k4UjU2TldGR2otdElFWVozUEUzbmNtcDFHcDNTS1RwQWd6T1VEWklNUzlsOWQ3N18yRTJsYW1OcnNvT0NzYmNkNTFkWlBEUFJHVHFSbVNZVdIB7wFBVV95cUxPY0txc0Ewc3VJUzVJc3ozV184LWp6WFJhM243X09rcGpkemZqR2ZRN1VKWGEtTGxoWDcxalludWJoVEp2U0hITXVrdm0wZ0pFV1ZwM3VNNE9NMFlfaGd4MFcyQk1qTWFlMF9URDhVWWVyMjVUdVJIWDhZUDRybldIWjZORkV2SDBMR0xsUXZmYnNHLXQ2VGNVM0tleXV4MUZ3LWdtRHVzWmlCRHc2MlpnOFM5MjR1V1R2UDl6Z2sySzlkei0xN3Z5ZllvY0pCLVg0elhBdDJ6SnY4VzJFNzA2WGltR1R1T2xjXzhvM2xQYw?oc=5",
       "source": "Emirates 24|7",
       "pubDate": "2026-10-19T07:00:00.000Z"
-    },
-    {
-      "title": "Higher Education Committee reviews legislative developments, university admissions results, AI integration",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQXB3VU9zVTZCbHBOTTNrMTcwbXdiamVvZVZfQWhNT1p2bVhUcjBORHRobWJrbDVzcjFfaVQ5cDhPemdFQnA1OFZ5MUI4Ym8tM0M4V1M2cTk4REZQaEZlQmE4SWxsRzc0RXRfVGhybGlEaS04a1FxVzI3ZkpoQm96a2dqZkVtSW0tbWcwbg?oc=5",
-      "source": "WAM",
-      "pubDate": "2026-10-18T07:00:00.000Z"
-    },
-    {
-      "title": "Abu Dhabi launches global AI company to export 1,200 government services worldwide",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMk9PUm9OZFlPUFc2UFh6RlhadGxEOGlsMy16aTZpSkhfR252VWtVOUl6SVJHWmdMSHF4ZVFPblNDdU44THlzT0o0VTk2OVlzTlc5eG04NTFBSVl0RlFSaWlRMzN6R29EaFhheTQxZFg1cFU1dENmLWpYUnhSSU9jSTZmY2p1QUFwS3AxT01VZ3g2UTNPWEdsenZ3Z2JaYjBDVzJERzVRSjlzSUxqUmhIazFvZGFmV3Fpd0oxdGVYbw?oc=5",
-      "source": "Arabian Business",
-      "pubDate": "2026-10-17T07:00:00.000Z"
     }
   ]
 }
