@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-14T06:00:28.894Z",
+  "updatedAt": "2026-12-14T08:34:21.068Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · ZDNet Korea · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "서울의료원, AI 기반 방문의료·연속진료체계 구축 모색",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018845",
+      "source": "의학신문",
+      "pubDate": "2026-12-14T16:48:19.000Z"
+    },
+    {
+      "title": "건보공단 광주전라제주본부, 3년 연속 지역사회공헌 인정",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018840",
+      "source": "의학신문",
+      "pubDate": "2026-12-14T16:07:03.000Z"
+    },
+    {
+      "title": "가톨릭대 의예과 학생들, 보건의료 AI 경진대회 동상 수상",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424082",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-14T15:40:43.000Z"
+    },
+    {
+      "title": "해남, 논 필지별 기상재해·병해충 예측 관제시스템 구축…AI 상담도 도입",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218399",
+      "source": "AI타임스",
+      "pubDate": "2026-12-14T15:13:21.000Z"
+    },
     {
       "title": "엑스넥시, 미국서 산업용 AI 에이전트 '셀럭스' 소개",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218428",
@@ -83,6 +107,12 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243607",
       "source": "라포르시안",
       "pubDate": "2026-12-14T11:32:03.000Z"
+    },
+    {
+      "title": "광주 378억 규모 AI 노화산업 실증센터…개소 앞서 기업 임상실증 지원 추진",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218397",
+      "source": "AI타임스",
+      "pubDate": "2026-12-14T11:10:00.000Z"
     },
     {
       "title": "상용 AI 유방암 병리 판독 한계 확인…모델별 오류 양상 달라",
@@ -223,6 +253,36 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722288",
       "source": "디지털투데이",
       "pubDate": "2026-12-14T08:22:38.000Z"
+    },
+    {
+      "title": "대구 의료공백 해소 방안 찾는다…17일 보건의료 공동포럼",
+      "link": "https://www.newsis.com/view/NISX20261214_0003908307",
+      "source": "뉴시스",
+      "pubDate": "2026-12-14T07:28:22.000Z"
+    },
+    {
+      "title": "'1조원 규모' 강원 의료 AI 산업화 거점 조성…국회와 맞손",
+      "link": "https://www.yna.co.kr/view/AKR20261214137600062",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-14T07:16:55.000Z"
+    },
+    {
+      "title": "0.6㎜짜리 고기 속 이물도 AI로 잡는다…식약처, 안전강화 논의",
+      "link": "https://www.yna.co.kr/view/AKR20261214132900017",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-14T06:57:36.000Z"
+    },
+    {
+      "title": "\"의료AI 사용량 늘었지만\"…임상 근거 확보 과제",
+      "link": "https://www.newsis.com/view/NISX20261214_0003908047",
+      "source": "뉴시스",
+      "pubDate": "2026-12-14T06:25:45.000Z"
+    },
+    {
+      "title": "데이터 공개없이 안전하게 AI 학습…'지크립토' 과기정통부 AI 챔피언 1위",
+      "link": "https://zdnet.co.kr/view/?no=20261214150913",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-14T06:09:13.000Z"
     },
     {
       "title": "AI는 더하기가 아니라 곱하기다",
@@ -6343,70 +6403,6 @@
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172119",
       "source": "메디칼타임즈",
       "pubDate": "2026-11-25T00:01:03.000Z"
-    },
-    {
-      "title": "뉴로핏 미국 영상검사센터 공략…서틀메디컬과 공급 계약",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172118",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-24T23:57:58.000Z"
-    },
-    {
-      "title": "뉴로핏, 美 의료영상 AI 기업과 공급 계약…알츠하이머 시장 공략",
-      "link": "https://www.hankyung.com/article/202611258481i",
-      "source": "한국경제",
-      "pubDate": "2026-11-24T23:56:45.000Z"
-    },
-    {
-      "title": "\"AI내시경 암 조기진단\"…웨이센, 국제학회 발표",
-      "link": "https://www.newsis.com/view/NISX20261125_0003881988",
-      "source": "뉴시스",
-      "pubDate": "2026-11-24T23:43:05.000Z"
-    },
-    {
-      "title": "한양대의료원, 140만 자 규모 국ㆍ영문 건강백과 데이터베이스 무료 공개 外",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259501",
-      "source": "의약뉴스",
-      "pubDate": "2026-11-24T22:16:47.000Z"
-    },
-    {
-      "title": "양 제약지수 동반 상승, 유가증권시장 제약지수 1만 5000선 회복",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259503",
-      "source": "의약뉴스",
-      "pubDate": "2026-11-24T19:12:08.000Z"
-    },
-    {
-      "title": "[11월 24일 병원·의료소식] 서울대병원, 상계백병원, 한양대학교의료원, 국립암센터, 연세대 융합보건의료대학원·SCL",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99119",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-24T18:22:36.000Z",
-      "popular": true,
-      "rank": 1
-    },
-    {
-      "title": "AI가 '가상 신약개발팀'으로…약학도에 필요한 역량은",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422564",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-24T18:06:18.000Z"
-    },
-    {
-      "title": "한국약학교육학회, 27일 교수역량개발 프로그램 개최",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549798",
-      "source": "약사공론",
-      "pubDate": "2026-11-24T16:26:36.000Z"
-    },
-    {
-      "title": "한양대의료원, 140만자 규모 국·영문 건강백과 DB 무료 공개",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415755",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-24T16:09:14.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "전남 의과 공보의 3년 새 반토막…AI 진단·전문의 원격협진 추진",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217736",
-      "source": "AI타임스",
-      "pubDate": "2026-11-24T15:27:01.000Z"
     }
   ]
 }
