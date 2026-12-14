@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-14T07:37:36.632Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · MIT Technology Review · WIRED · NEJM AI · The New York Times · The Guardian · BBC News · Healthcare Business Today",
+  "updatedAt": "2026-12-14T10:39:42.400Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · Radiology Business · NEJM AI · WIRED · MIT Technology Review · The New York Times · Healthcare Business Today · BBC News · The Guardian · TechCrunch",
   "items": [
+    {
+      "title": "Scaling AI in patient communications without rebuilding security each time",
+      "link": "https://www.healthcaredive.com/spons/scaling-ai-in-patient-communications-without-rebuilding-security-each-time/876501/",
+      "source": "Healthcare Dive",
+      "pubDate": "2026-12-14T10:00:00.000Z"
+    },
+    {
+      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
+      "link": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
+      "source": "MIT Technology Review",
+      "pubDate": "2026-12-14T10:00:00.000Z"
+    },
+    {
+      "title": "AI could make the biggest impact at safety-net hospitals. Can they implement it safely?",
+      "link": "https://www.statnews.com/2026/12/14/deploying-ai-tools-safety-net-hospitals-lessons-parkland-health/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-14T09:30:00.000Z"
+    },
+    {
+      "title": "Radiology practice warns of AI job interview scam",
+      "link": "https://radiologybusiness.com/topics/healthcare-management/leadership/radiology-practice-warns-ai-job-interview-scam",
+      "source": "Radiology Business",
+      "pubDate": "2026-12-14T08:30:36.000Z"
+    },
     {
       "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
       "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/",
