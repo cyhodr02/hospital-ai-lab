@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-14T02:36:37.348Z",
-  "source": "PERSI · ANTARA · Republika · detikJabar · The Conversation Indonesia · PORMIKI",
+  "updatedAt": "2026-12-14T05:28:45.316Z",
+  "source": "PERSI · ANTARA · CNBC Indonesia · detikJabar · The Conversation Indonesia · PORMIKI",
   "items": [
+    {
+      "title": "Bawa Inovasi AI di Sektor Kesehatan, InterSystems Raih Penghargaan Ini",
+      "link": "https://www.cnbcindonesia.com/news/20261213232134-4-793770/bawa-inovasi-ai-di-sektor-kesehatan-intersystems-raih-penghargaan-ini",
+      "source": "CNBC Indonesia",
+      "pubDate": "2026-12-14T04:00:00.000Z"
+    },
     {
       "title": "Sandbox Kesehatan 2027 Dibuka: Peluang Apa untuk Perekam Medis yang Punya Inovasi RME dan AI?",
       "link": "https://pormiki.or.id/sandbox-kesehatan-2027-peluang-perekam-medis-inovasi-rme-ai/",
@@ -469,12 +475,6 @@
       "link": "https://health.detik.com/berita-detikhealth/d-8752581/pacar-ai-mulai-ganggu-mental-health-dokter-jiwa-sarankan-teknik-ini",
       "source": "detikHealth",
       "pubDate": "2026-11-14T10:07:28.000Z"
-    },
-    {
-      "title": "Viral Pacaran dengan AI, Ini 3 Indikasi Mulai Ganggu Kesehatan Mental",
-      "link": "https://health.detik.com/berita-detikhealth/d-8752339/viral-pacaran-dengan-ai-ini-3-indikasi-mulai-ganggu-kesehatan-mental",
-      "source": "detikHealth",
-      "pubDate": "2026-11-14T04:07:08.000Z"
     }
   ]
 }
