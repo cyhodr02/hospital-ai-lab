@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-13T23:14:07.861Z",
+  "updatedAt": "2026-12-14T03:47:48.997Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Huawei Pura X Max Punya AI Pose Ideas, Bantu Gak Mati Gaya Saat Foto",
+      "link": "https://inet.detik.com/consumer/d-8796924/huawei-pura-x-max-punya-ai-pose-ideas-bantu-gak-mati-gaya-saat-foto",
+      "source": "detikINET",
+      "pubDate": "2026-12-14T03:45:08.000Z"
+    },
+    {
+      "title": "CEO Anthropic Claude soal AI: Sulit Diprediksi dan Berpotensi Berbahaya",
+      "link": "https://katadata.co.id/digital/teknologi/6b1f639d66f04/ceo-anthropic-claude-soal-ai-sulit-diprediksi-dan-berpotensi-berbahaya",
+      "source": "Katadata",
+      "pubDate": "2026-12-14T03:33:00.000Z"
+    },
+    {
+      "title": "OpenAI Rilis GPT-6.3 Astra, Seberapa Andal dalam Bikin Video dan Animasi?",
+      "link": "https://www.liputan6.com/tekno/read/8353175/openai-rilis-gpt-63-astra-seberapa-andal-dalam-bikin-video-dan-animasi",
+      "source": "Liputan6",
+      "pubDate": "2026-12-14T03:14:39.000Z"
+    },
+    {
+      "title": "Tren Baru Investasi: Mengenal AI Trading, Cara Kerja, dan Solusi Agentic Trading",
+      "link": "https://katadata.co.id/finansial/bursa/6b1f576112908/tren-baru-investasi-mengenal-ai-trading-cara-kerja-dan-solusi-agentic-trading",
+      "source": "Katadata",
+      "pubDate": "2026-12-14T02:41:00.000Z"
+    },
+    {
+      "title": "AI Ancam Desainer Pemula, Ilustrator Monez Ungkap Cara Bertahan",
+      "link": "https://inet.detik.com/cyberlife/d-8796864/ai-ancam-desainer-pemula-ilustrator-monez-ungkap-cara-bertahan",
+      "source": "detikINET",
+      "pubDate": "2026-12-14T02:15:57.000Z"
+    },
+    {
+      "title": "AI Trading 2026: Cara Cek Legalitas, Cara Kerja, Bedanya dengan Robot Trading",
+      "link": "https://katadata.co.id/finansial/bursa/6b1f505554d22/ai-trading-2026-cara-cek-legalitas-cara-kerja-bedanya-dengan-robot-trading",
+      "source": "Katadata",
+      "pubDate": "2026-12-14T02:11:00.000Z"
+    },
+    {
+      "title": "Remaja 16 Tahun Ini Raup Rp 1,7 Miliar dari Aplikasi Video AI",
+      "link": "https://inet.detik.com/business/d-8796856/remaja-16-tahun-ini-raup-rp-1-7-miliar-dari-aplikasi-video-ai",
+      "source": "detikINET",
+      "pubDate": "2026-12-14T01:45:09.000Z"
+    },
+    {
+      "title": "Telkom Andalkan AI, TARA Layani 14 Ribu Pertanyaan Sebulan",
+      "link": "https://uzone.id/telkom-andalkan-ai-tara-layani-14-ribu-pertanyaan-sebulan",
+      "source": "Uzone",
+      "pubDate": "2026-12-14T01:00:00.000Z"
+    },
+    {
+      "title": "Mengenal Anomali AI Tung Tung Sahur yang Diperebutkan di Pengadilan AS",
+      "link": "https://www.cnnindonesia.com/teknologi/20261214075045-192-1438424/mengenal-anomali-ai-tung-tung-sahur-yang-diperebutkan-di-pengadilan-as",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-14T00:55:57.000Z"
+    },
+    {
+      "title": "AI Tidak Mengurangi Beban, Hanya Memindahkannya",
+      "link": "https://katadata.co.id/indepth/opini/6b1d28ce445e4/ai-tidak-mengurangi-beban-hanya-memindahkannya",
+      "source": "Katadata",
+      "pubDate": "2026-12-13T23:45:00.000Z"
+    },
     {
       "title": "Fortinet prediksi agen AI jadi sasaran baru kejahatan siber pada 2027",
       "link": "https://www.antaranews.com/berita/5918891/fortinet-prediksi-agen-ai-jadi-sasaran-baru-kejahatan-siber-pada-2027",
@@ -31,6 +91,12 @@
       "link": "https://inet.detik.com/cyberlife/d-8795892/bos-anthropic-akan-bagikan-rp-44-triliun-untuk-jutaan-anak-amerika",
       "source": "detikINET",
       "pubDate": "2026-12-13T06:00:18.000Z"
+    },
+    {
+      "title": "AI Berisiko Picu Kepunahan, Investor Anthropic Desak Aturan Ketat",
+      "link": "https://www.liputan6.com/tekno/read/8348953/ai-berisiko-picu-kepunahan-investor-anthropic-desak-aturan-ketat",
+      "source": "Liputan6",
+      "pubDate": "2026-12-13T05:55:06.000Z"
     },
     {
       "title": "Karyawan Raksasa AI Takut Kiamat, Ramai-ramai Bangun Bunker",
@@ -1735,72 +1801,6 @@
       "link": "https://www.antaranews.com/berita/5874251/astrazeneca-perluas-deteksi-kanker-paru-berbasis-kecerdasan-buatan",
       "source": "ANTARA",
       "pubDate": "2026-11-24T05:07:21.000Z"
-    },
-    {
-      "title": "Induk Instagram Prediksi Tren Bisnis 2027, Agen AI Bakal Jadi Asisten Belanja",
-      "link": "https://katadata.co.id/digital/e-commerce/6b0506e393df3/induk-instagram-prediksi-tren-bisnis-2027-agen-ai-bakal-jadi-asisten-belanja",
-      "source": "Katadata",
-      "pubDate": "2026-11-24T03:39:00.000Z"
-    },
-    {
-      "title": "Telkomsel Rilis OCTA AI, Paket Saldo Token Buat Akses 69 Model AI",
-      "link": "https://uzone.id/telkomsel-rilis-octa-ai-paket-saldo-token-buat-akses-69-model-ai",
-      "source": "Uzone",
-      "pubDate": "2026-11-24T03:30:00.000Z"
-    },
-    {
-      "title": "Cerita Pedagang Jakarta Latih Robot AI Dibayar Rp10 Ribu, Data Pribadi Terancam",
-      "link": "https://katadata.co.id/digital/teknologi/6b05041af19ff/cerita-pedagang-jakarta-latih-robot-ai-dibayar-rp10-ribu-data-pribadi-terancam",
-      "source": "Katadata",
-      "pubDate": "2026-11-24T03:27:00.000Z"
-    },
-    {
-      "title": "Telkomsel Rilis OCTA: Rp100 Ribu Bisa Akses 69 Model AI ChatGPT hingga DeepSeek",
-      "link": "https://katadata.co.id/digital/teknologi/6b05016f1bc6c/telkomsel-rilis-octa-rp100-ribu-bisa-akses-69-model-ai-chatgpt-hingga-deepseek",
-      "source": "Katadata",
-      "pubDate": "2026-11-24T03:15:00.000Z"
-    },
-    {
-      "title": "Teka-Teki Matematika Paling Tersohor Diklaim Dipecahkan Claude AI",
-      "link": "https://inet.detik.com/cyberlife/d-8766817/teka-teki-matematika-paling-tersohor-diklaim-dipecahkan-claude-ai",
-      "source": "detikINET",
-      "pubDate": "2026-11-24T01:45:45.000Z"
-    },
-    {
-      "title": "Panel PBB: Model terdepan bukan satu-satunya jalan menuju kapasitas AI",
-      "link": "https://www.antaranews.com/berita/5873783/panel-pbb-model-terdepan-bukan-satu-satunya-jalan-menuju-kapasitas-ai",
-      "source": "ANTARA",
-      "pubDate": "2026-11-23T17:03:08.000Z"
-    },
-    {
-      "title": "PalmCo gandeng ITS manfaatkan drone AI efisiensi pengelolaan sawit",
-      "link": "https://www.antaranews.com/berita/5873743/palmco-gandeng-its-manfaatkan-drone-ai-efisiensi-pengelolaan-sawit",
-      "source": "ANTARA",
-      "pubDate": "2026-11-23T16:17:33.000Z"
-    },
-    {
-      "title": "Susun Rencana Liburan Lebih Praktis dengan Gemini Notebook di Samsung Galaxy Z Fold8",
-      "link": "https://www.liputan6.com/tekno/read/8340699/susun-rencana-liburan-lebih-praktis-dengan-gemini-notebook-di-samsung-galaxy-z-fold8",
-      "source": "Liputan6",
-      "pubDate": "2026-11-23T12:13:45.000Z"
-    },
-    {
-      "title": "Telkomsel Rilis Paket AI Token mulai Rp100 Ribu, Apa Fungsinya?",
-      "link": "https://www.cnnindonesia.com/teknologi/20261123171028-213-1430480/telkomsel-rilis-paket-ai-token-mulai-rp100-ribu-apa-fungsinya",
-      "source": "CNN Indonesia",
-      "pubDate": "2026-11-23T11:30:29.000Z"
-    },
-    {
-      "title": "Beban Kerja AI Makin Berat, Pusat Data di Indonesia Dituntut Ramah Lingkungan",
-      "link": "https://www.liputan6.com/tekno/read/8340889/beban-kerja-ai-makin-berat-pusat-data-di-indonesia-dituntut-ramah-lingkungan",
-      "source": "Liputan6",
-      "pubDate": "2026-11-23T11:07:29.000Z"
-    },
-    {
-      "title": "Dibayar Rp10 Ribu per Jam, Pedagang Rekam Aktivitas Jualan untuk Latih AI",
-      "link": "https://finance.detik.com/foto-bisnis/d-8765683/dibayar-rp10-ribu-per-jam-pedagang-rekam-aktivitas-jualan-untuk-latih-ai",
-      "source": "detikFinance",
-      "pubDate": "2026-11-23T11:00:51.000Z"
     }
   ]
 }
