@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-07T13:50:20.717Z",
+  "updatedAt": "2026-12-14T05:11:00.932Z",
   "country": "Japan",
   "window": {
-    "from": "2025-12-07",
-    "to": "2026-12-07"
+    "from": "2025-12-14",
+    "to": "2026-12-14"
   },
   "totals": {
-    "surgery": 4485,
-    "drug": 760,
-    "disease": 8720,
-    "trials": 423
+    "surgery": 4536,
+    "drug": 772,
+    "disease": 8795,
+    "trials": 420
   },
   "sections": {
     "surgery": [
@@ -25,13 +25,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43044744",
-        "title": "Insulin plays a key role in dysregulation of energy homeostasis in tumor-bearing mice that is ameliorated by olanzapine and diazoxide",
-        "source": "Eur J Pharmacol",
+        "id": "PMID 43044715",
+        "title": "Ovarian Carcinoma Immunoreactive Antigen domain-containing protein 2 (OCIAD2) maintains bone marrow hematopoietic stem and progenitor cells during steady state hematopoiesis",
+        "source": "Cell Signal",
         "date": "2026-11-17",
-        "authors": "Ikeda H, Yonemochi N, Shimizu T et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43044744/",
-        "doi": "10.1016/j.ejphar.2026.179583"
+        "authors": "Sinha A, Praveen W, Sinha S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43044715/",
+        "doi": "10.1016/j.cellsig.2026.113004"
       },
       {
         "kind": "paper",
@@ -52,6 +52,16 @@
         "authors": "Otsuka R, Saito S, Fujimoto N et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43011506/",
         "doi": "10.1002/deo2.70466"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43019931",
+        "title": "OSS: Open suturing skills vision-based assessment challenge 2024-2025",
+        "source": "Med Image Anal",
+        "date": "2026-11-05",
+        "authors": "Hoffmann H, Bady S, Boer C et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43019931/",
+        "doi": "10.1016/j.media.2026.104359"
       },
       {
         "kind": "paper",
@@ -95,13 +105,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42914899",
-        "title": "Time-delay deformation cytometry reveals a Piezo1-dependent viscomechanical transition driving glioblastoma invasion",
-        "source": "Biosens Bioelectron",
-        "date": "2026-10-21",
-        "authors": "Zeng C, Xu C, Shao C et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42914899/",
-        "doi": "10.1016/j.bios.2026.119355"
+        "id": "PMID 42926027",
+        "title": "Structural integrity of the EpoR WSXWS region is required for ligand-independent JAK2-V617F signaling and tumorigenesis",
+        "source": "Cell Signal",
+        "date": "2026-10-24",
+        "authors": "Funakoshi-Tago M, Sakata T, Ueda F et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42926027/",
+        "doi": "10.1016/j.cellsig.2026.112948"
       },
       {
         "kind": "paper",
@@ -122,19 +132,19 @@
         "authors": "Asano K, Nakama T, Obunai K",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43001223/",
         "doi": "10.1016/j.jvscit.2026.102543"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42843117",
-        "title": "Laparoscopic transfer of in vitro fertilized gene-edited embryos in pigs",
-        "source": "Theriogenology",
-        "date": "2026-10-05",
-        "authors": "Nagahara M, Namula Z, Hirata M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42843117/",
-        "doi": "10.1016/j.theriogenology.2026.118244"
       }
     ],
     "drug": [
+      {
+        "kind": "paper",
+        "id": "PMID 42747040",
+        "title": "Japanese subgroup analysis of AQUILA trial: daratumumab vs active monitoring in high-risk smoldering multiple myeloma",
+        "source": "Jpn J Clin Oncol",
+        "date": "2026-12-08",
+        "authors": "Suzuki K, Kosugi H, Ito T et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42747040/",
+        "doi": "10.1093/jjco/hyag146"
+      },
       {
         "kind": "paper",
         "id": "PMID 43138782",
@@ -154,6 +164,26 @@
         "authors": "Kuboki Y, Koyama T, Ikeda M et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42709571/",
         "doi": "10.1158/2326-6066.CIR-25-0855"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43171278",
+        "title": "Comparison of Plasma Skin Regeneration Treatment and 1064 nm Picosecond Fractional Laser in Asian Enlarged Pores: A Prospective, Randomized, Controlled Evaluator-Blinded Trial",
+        "source": "Skin Res Technol",
+        "date": "2026-12-01",
+        "authors": "Takaya K",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43171278/",
+        "doi": "10.1111/srt.70365"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43155453",
+        "title": "Efficacy and Safety of Nadofaragene Firadenovec for Bacillus Calmette-Guérin-Unresponsive Non-Muscle-Invasive Bladder Cancer: 12-Month Results of a Japanese Phase 3 Study",
+        "source": "Int J Urol",
+        "date": "2026-12-01",
+        "authors": "Inoue K, Kikuchi E, Nishiyama H et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155453/",
+        "doi": "10.1111/iju.70745"
       },
       {
         "kind": "paper",
@@ -177,13 +207,23 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42742405",
-        "title": "Amivantamab plus Pembrolizumab in Previously Untreated Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma: Results from the Phase Ib/II OrigAMI-4 Study",
-        "source": "Clin Cancer Res",
-        "date": "2026-12-01",
-        "authors": "Kao HF, Harrington K, Bhatia A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42742405/",
-        "doi": "10.1158/1078-0432.CCR-26-1372"
+        "id": "PMID 43110604",
+        "title": "Allogeneic induced pluripotent stem cell-derived cardiomyocyte patch transplantation for ischaemic cardiomyopathy: a first-in-human, open-label, single-arm, multicentre clinical trial",
+        "source": "EBioMedicine",
+        "date": "2026-11-30",
+        "authors": "Kawamura T, Miyagawa S, Matsushita S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43110604/",
+        "doi": "10.1016/j.ebiom.2026.106585"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43111415",
+        "title": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer",
+        "source": "N Engl J Med",
+        "date": "2026-11-25",
+        "authors": "Geyer CE Jr, Bardia A, Hurvitz SA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43111415/",
+        "doi": "10.1056/NEJMoa2608669"
       },
       {
         "kind": "paper",
@@ -197,6 +237,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43025376",
+        "title": "Safety and immunogenicity of the LC16m8 vaccine against mpox during outbreak deployment in Colombia: a hybrid, multicentre, open-label, randomised controlled trial and observational cohort study",
+        "source": "EBioMedicine",
+        "date": "2026-11-13",
+        "authors": "Álvarez-Moreno CA, Tomotsugu N, Gaitán-Duarte H et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43025376/",
+        "doi": "10.1016/j.ebiom.2026.106549"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43008753",
         "title": "Risovalisib for PIK3CA-mutated recurrent or persistent ovarian clear cell carcinoma: a single-arm, multicentre, phase 2 trial",
         "source": "Lancet Oncol",
@@ -204,59 +254,19 @@
         "authors": "Li J, Yonemori K, Niimi K et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43008753/",
         "doi": "10.1016/S1470-2045(26)00337-2"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42962687",
-        "title": "Efficacy and safety of oral orforglipron in Japanese participants with obesity disease (ATTAIN-J): a double-blind, randomised, placebo-controlled, parallel-group, phase 3 trial",
-        "source": "Lancet Diabetes Endocrinol",
-        "date": "2026-10-30",
-        "authors": "Yokote K, Yamauchi T, Shingaki T et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42962687/",
-        "doi": "10.1016/S2213-8587(26)00232-9"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42950862",
-        "title": "Talazoparib plus enzalutamide versus placebo plus enzalutamide in metastatic androgen pathway modulator-resistant (castration-resistant) prostate cancer (TALAPRO-2): a biomarker analysis of circulating tumour DNA and cells for prognosis and molecular profiling",
-        "source": "Lancet Oncol",
-        "date": "2026-10-28",
-        "authors": "Yip SM, Laird AD, Agarwal N et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42950862/",
-        "doi": "10.1016/S1470-2045(26)00355-4"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42933636",
-        "title": "Extended follow-up of tarlatamab in patients with small-cell lung cancer after platinum-based chemotherapy in the randomized phase III DeLLphi-304 study",
-        "source": "Ann Oncol",
-        "date": "2026-10-26",
-        "authors": "Rudin CM, Ahn MJ, Schuler M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42933636/",
-        "doi": "10.1016/j.annonc.2026.10.095"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42933455",
-        "title": "Efzofitimod versus placebo in patients with pulmonary sarcoidosis (EFZO-FIT): a multicentre, randomised, double-blind, placebo-controlled, phase 3 trial",
-        "source": "Lancet Respir Med",
-        "date": "2026-10-26",
-        "authors": "Culver DA, Bonella F, Gupta R et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42933455/",
-        "doi": "10.1016/S2213-2600(26)00283-3"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42926106",
-        "title": "Final results of nivolumab plus ipilimumab versus nivolumab or chemotherapy in microsatellite instability-high/mismatch repair-deficient metastatic colorectal cancer from CheckMate 8HW",
-        "source": "Ann Oncol",
-        "date": "2026-10-24",
-        "authors": "Lonardi S, Lenz HJ, Elez E et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42926106/",
-        "doi": "10.1016/j.annonc.2026.09.009"
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43169720",
+        "title": "Underwater Versus Conventional Cold Snare Polypectomy for Small Non-Ampullary Duodenal Epithelial Tumors: A Prospective Historically Controlled Study",
+        "source": "DEN Open",
+        "date": "2026-12-10",
+        "authors": "Sato K, Hashiguchi K, Kurohama H et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43169720/",
+        "doi": "10.1002/deo2.70480"
+      },
       {
         "kind": "paper",
         "id": "PMID 43128882",
@@ -296,6 +306,16 @@
         "authors": "Komura Y, Kondo N, Sueki H et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43000072/",
         "doi": "10.1016/j.jad.2026.122718"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42998512",
+        "title": "Prognostic validity of the Asian Working Group for Sarcopenia 2025 criteria in patients undergoing hemodialysis: A multicenter retrospective cohort study",
+        "source": "Arch Gerontol Geriatr",
+        "date": "2026-10-29",
+        "authors": "Tsujimoto N, Matsuzawa R, Harada M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42998512/",
+        "doi": "10.1016/j.archger.2026.106462"
       },
       {
         "kind": "paper",
@@ -339,16 +359,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42810565",
-        "title": "Periprocedural myocardial infarction and clinical outcomes in diffuse vs focal coronary artery disease",
-        "source": "Am Heart J",
-        "date": "2026-09-29",
-        "authors": "Zhang H, Munhoz D, Heggermont W et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42810565/",
-        "doi": "10.1016/j.ahj.2026.107617"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42762877",
         "title": "Efficacy and safety of Suhuang Zhike Capsule for post-infectious cough: A multicenter, single-arm, open-label phase IV study",
         "source": "J Ethnopharmacol",
@@ -359,32 +369,33 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42732135",
-        "title": "Intensive Endoscopic Resection for Downstaging of Superficial Non-ampullary Duodenal Epithelial Tumor Burden in Familial Adenomatous Polyposis: A Single-center Retrospective Study on Long-term Clinical Outcome",
-        "source": "DEN Open",
-        "date": "2026-09-11",
-        "authors": "Kawamura R, Yamada M, Takamaru H et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42732135/",
-        "doi": "10.1002/deo2.70419"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42729693",
-        "title": "Current Status and Unmet Needs of EUS Education in Japan: A Nationwide Survey Focusing on Screening EUS, EUS-Guided Sampling, and Interventional EUS",
-        "source": "DEN Open",
-        "date": "2026-09-10",
-        "authors": "Hijioka S, Yasuda I, Irisawa A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42729693/",
-        "doi": "10.1002/deo2.70430"
+        "id": "PMID 42749012",
+        "title": "Genetic diversity of spotted fever group Rickettsia and Dabieshan tick virus detected in ticks collected from suburban forest areas of Gifu, Central Japan",
+        "source": "Parasitol Int",
+        "date": "2026-09-16",
+        "authors": "Shimada M, Fujii Y, Okajima M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42749012/",
+        "doi": "10.1016/j.parint.2026.103392"
       }
     ],
     "trials": [
       {
         "kind": "trial",
+        "id": "NCT07789015",
+        "title": "A Study to Understand How Nerandomilast Works in People With Active Idiopathic Inflammatory Myopathies",
+        "source": "Boehringer Ingelheim",
+        "date": "2026-12-14",
+        "phase": "Phase 3",
+        "conditions": "Idiopathic Inflammatory Myopathies",
+        "intervention": "Placebo, Nerandomilast",
+        "url": "https://clinicaltrials.gov/study/NCT07789015"
+      },
+      {
+        "kind": "trial",
         "id": "NCT07926334",
         "title": "A Study of BI 4015092, Alone or in Combination With Other Cancer Treatment, in Patients With Advanced Cancer That Has a KRAS G12D Mutation",
         "source": "Boehringer Ingelheim",
-        "date": "2026-12-07",
+        "date": "2026-12-08",
         "phase": "Phase 1",
         "conditions": "Advanced or Metastatic Solid Tumors With KRAS G12D Mutation",
         "intervention": "BI 4015092, Cetuximab",
@@ -392,14 +403,14 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07926308",
-        "title": "Real-world Outcome of Zongertinib in Japan (J-HERZ)",
-        "source": "Boehringer Ingelheim",
-        "date": "2026-12-04",
-        "phase": "",
-        "conditions": "Non-small Cell Lung Cancer",
-        "intervention": "Zongertinib",
-        "url": "https://clinicaltrials.gov/study/NCT07926308"
+        "id": "NCT07984015",
+        "title": "A Clinical Trial of TQB2922 Injection (Subcutaneous Injection) Combined With Platinum-Containing Chemotherapy Versus Platinum-Containing Chemotherapy for Advanced Non-Squamous Non-Small Cell Lung Cancer Previously Treated With EGFR-TKI.",
+        "source": "Shanghai Chia Tai Tianqing Pharmaceutical Technology Development Co., Ltd.",
+        "date": "2026-12-01",
+        "phase": "Phase 3",
+        "conditions": "Non-squamous, Non-small Cell Lung Cancer",
+        "intervention": "TQB2922 injection, Carboplatin Injection",
+        "url": "https://clinicaltrials.gov/study/NCT07984015"
       },
       {
         "kind": "trial",
@@ -414,17 +425,6 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07900633",
-        "title": "A Study of Eloralintide (LY3841136) in Participants With Obesity or Overweight, Type 2 Diabetes, and Increased Cardiovascular Risk",
-        "source": "Eli Lilly and Company",
-        "date": "2026-12-01",
-        "phase": "Phase 3",
-        "conditions": "Obesity, Overweight, Cardiovascular Diseases",
-        "intervention": "Eloralintide, Placebo",
-        "url": "https://clinicaltrials.gov/study/NCT07900633"
-      },
-      {
-        "kind": "trial",
         "id": "NCT07805785",
         "title": "A Study to Assess the Efficacy and Safety of Treprostinil Palmitil Inhalation Powder (TPIP) in Participants With Progressive Pulmonary Fibrosis (PPF)",
         "source": "Insmed Incorporated",
@@ -433,6 +433,17 @@
         "conditions": "Progressive Pulmonary Fibrosis, Interstitial Lung Disease",
         "intervention": "Treprostinil Palmitil Inhalation Powder, Placebo",
         "url": "https://clinicaltrials.gov/study/NCT07805785"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07900633",
+        "title": "A Study of Eloralintide (LY3841136) in Participants With Obesity or Overweight, Type 2 Diabetes, and Increased Cardiovascular Risk",
+        "source": "Eli Lilly and Company",
+        "date": "2026-12-01",
+        "phase": "Phase 3",
+        "conditions": "Obesity, Overweight, Cardiovascular Diseases",
+        "intervention": "Eloralintide, Placebo",
+        "url": "https://clinicaltrials.gov/study/NCT07900633"
       },
       {
         "kind": "trial",
@@ -458,6 +469,17 @@
       },
       {
         "kind": "trial",
+        "id": "NCT07871214",
+        "title": "A Study to Assess The Safety and Tolerability of Pumitamig-Based Therapy Administered Before Surgery in Participants With Early-Stage Non-Small Cell Lung Cancer (ROSETTA Lung-220)",
+        "source": "Bristol-Myers Squibb",
+        "date": "2026-11-30",
+        "phase": "Phase 2",
+        "conditions": "Early-Stage Non-Small Cell Lung Cancer",
+        "intervention": "Pumitamig, Carboplatin",
+        "url": "https://clinicaltrials.gov/study/NCT07871214"
+      },
+      {
+        "kind": "trial",
         "id": "NCT07838194",
         "title": "Clinical Trial of NXT007 for the Prophylactic Treatment of Hemophilia A in Infants and Children",
         "source": "Hoffmann-La Roche",
@@ -480,17 +502,6 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07871214",
-        "title": "A Study to Assess The Safety and Tolerability of Pumitamig-Based Therapy Administered Before Surgery in Participants With Early-Stage Non-Small Cell Lung Cancer (ROSETTA Lung-220)",
-        "source": "Bristol-Myers Squibb",
-        "date": "2026-11-30",
-        "phase": "Phase 2",
-        "conditions": "Early-Stage Non-Small Cell Lung Cancer",
-        "intervention": "Pumitamig, Carboplatin",
-        "url": "https://clinicaltrials.gov/study/NCT07871214"
-      },
-      {
-        "kind": "trial",
         "id": "NCT07790198",
         "title": "Tezepelumab CRSwNP Real World Study (CREW Study)",
         "source": "AstraZeneca",
@@ -499,17 +510,6 @@
         "conditions": "Chronic Rhinosinusitis With Nasal Polyps",
         "intervention": "Tezepelumab",
         "url": "https://clinicaltrials.gov/study/NCT07790198"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07823790",
-        "title": "ONO-4915 in Patients With Primary Sjogren's Disease",
-        "source": "Ono Pharmaceutical Co., Ltd.",
-        "date": "2026-11-24",
-        "phase": "Phase 2",
-        "conditions": "Sjogren's Disease",
-        "intervention": "ONO-4915, Placebo",
-        "url": "https://clinicaltrials.gov/study/NCT07823790"
       }
     ]
   }

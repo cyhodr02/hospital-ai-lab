@@ -1,18 +1,78 @@
 {
-  "updatedAt": "2026-12-07T13:50:20.717Z",
+  "updatedAt": "2026-12-14T05:11:00.932Z",
   "country": "Indonesia",
   "window": {
-    "from": "2025-12-07",
-    "to": "2026-12-07"
+    "from": "2025-12-14",
+    "to": "2026-12-14"
   },
   "totals": {
-    "surgery": 213,
-    "drug": 31,
-    "disease": 961,
-    "trials": 39
+    "surgery": 218,
+    "drug": 32,
+    "disease": 968,
+    "trials": 43
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43173039",
+        "title": "Oblique Lateral Interbody Fusion Vs Conventional Open Surgery for Lumbar Spinal Tuberculosis: A Systematic Review and Meta-Analysis",
+        "source": "Int J Spine Surg",
+        "date": "2026-12-11",
+        "authors": "Pangaribuan V, Subagio EA, Faris M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173039/",
+        "doi": "10.14444/8996"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43170667",
+        "title": "Correction: Soluplus®-based dissolving microarray patches loaded with colchicine: towards a minimally invasive treatment and management of gout",
+        "source": "Biomater Sci",
+        "date": "2026-12-11",
+        "authors": "Anjani QK, Sabri AHB, Moreno-Castellanos N et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43170667/",
+        "doi": "10.1039/d6bm90104b"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43162345",
+        "title": "The surgeon decides, the robot assists: Why the future of knee arthroplasty is augmentation, not autonomy!",
+        "source": "Knee Surg Sports Traumatol Arthrosc",
+        "date": "2026-12-10",
+        "authors": "Hirschmann MT, Kayaalp ME, Aichmair A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43162345/",
+        "doi": "10.1002/ksa.70739"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43159855",
+        "title": "Teaching Residents to Pause and Reframe: Case-based Discussion for Cognitive Nontechnical Skills in Laparoscopic Cholecystectomy",
+        "source": "J Surg Educ",
+        "date": "2026-12-09",
+        "authors": "Nugroho A, Lalisang TJM, Warsinggih et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43159855/",
+        "doi": "10.1016/j.jsurg.2026.104268"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43163613",
+        "title": "Reported performance of extraction methods in dried blood spot bioanalysis: A systematic review",
+        "source": "Biochem Biophys Rep",
+        "date": "2026-12-01",
+        "authors": "Pinanga YDM, Audre LE, Fikra MA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43163613/",
+        "doi": "10.1016/j.bbrep.2026.102920"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43175341",
+        "title": "Axis-Guided Single-Port Omental Vascularized Lymph Node Transfer for Advanced Breast Cancer-Related Lymphedema",
+        "source": "J Clin Med",
+        "date": "2026-11-30",
+        "authors": "Park JK, Lee C, Lee G et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43175341/",
+        "doi": "10.3390/jcm15239389"
+      },
       {
         "kind": "paper",
         "id": "PMID 43144380",
@@ -32,16 +92,6 @@
         "authors": "Hanafi RV, Christy K, Widjaja D et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43050036/",
         "doi": "10.1007/s11695-026-09050-0"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43044052",
-        "title": "Fecal Microbiota Transplantation in Patients With Cirrhosis: A Systematic Review and Meta-Analysis of Efficacy and Safety",
-        "source": "J Clin Gastroenterol",
-        "date": "2026-11-18",
-        "authors": "Budiman RA, Dirjayanto VJ, Gani RA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43044052/",
-        "doi": "10.1097/MCG.0000000000002470"
       },
       {
         "kind": "paper",
@@ -65,26 +115,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42725629",
-        "title": "Concurrent Long Thoracic and Lateral Cutaneous Intercostal Nerve Entrapment After Chest Tube Thoracostomy Causing Scapular Winging and Chest Wall Pain: Diagnosis With Ultrasound and Treatment With Hydrodissection",
-        "source": "Pain Pract",
-        "date": "2026-11-01",
-        "authors": "Yoon Y, Lam KHS, Su DC et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42725629/",
-        "doi": "10.1111/papr.70195"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42892359",
-        "title": "Current and emerging trends in the teaching of direct posterior resin composites in Indonesian dental schools: a cross-sectional study",
-        "source": "J Dent",
-        "date": "2026-10-17",
-        "authors": "Daood U, Malik NA, Sidhu P et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42892359/",
-        "doi": "10.1016/j.jdent.2026.107120"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42880437",
         "title": "Optical biosensors for cancer diagnosis and monitoring",
         "source": "Clin Chim Acta",
@@ -102,39 +132,19 @@
         "authors": "Urakami I, Fukushima S, Tsuji S et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42869182/",
         "doi": "10.1016/j.jiac.2026.103103"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43006038",
-        "title": "Robot-assisted retrograde intrarenal surgery for residual superior calyceal stone after multiple endourological interventions: a case report",
-        "source": "Int J Surg Case Rep",
-        "date": "2026-10-01",
-        "authors": "Wicaksono A, Parikesit D, Atmoko W et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43006038/",
-        "doi": "10.1097/RC9.0000000000000954"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42878557",
-        "title": "Antibiotic-Loaded Hydrogel, Calcium Bead, and Cement in Periprosthetic Joint Infection Following Hip-Knee Arthroplasty: A Systematic Review and Meta-Analysis of Commercially Available Products",
-        "source": "J Am Acad Orthop Surg Glob Res Rev",
-        "date": "2026-10-01",
-        "authors": "Novriansyah R, Respati DRP, Sadjidah ZF et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42878557/",
-        "doi": "10.5435/JAAOSGlobal-D-25-00304"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42969003",
-        "title": "Transcatheter closure of a quadriform atrial septal defect with a custom double-fenestrated occluder: A case report",
-        "source": "Fujita Med J",
-        "date": "2026-09-25",
-        "authors": "Utamayasa IKA, Putri AY, Kartikasari DP et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42969003/",
-        "doi": "10.20407/fmj.2026-005"
       }
     ],
     "drug": [
+      {
+        "kind": "paper",
+        "id": "PMID 43162015",
+        "title": "The efficacy of electrolyte beverage in maintaining hydration in healthy adults with fasting-induced dehydration: A randomized controlled crossover trial",
+        "source": "Asia Pac J Clin Nutr",
+        "date": "2026-12-01",
+        "authors": "Prihandari R, Rahmi Y, Kusumastuty I et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43162015/",
+        "doi": "10.6133/apjcn.202612_35(6).0005"
+      },
       {
         "kind": "paper",
         "id": "PMID 42748641",
@@ -244,19 +254,59 @@
         "authors": "Donovan J, Hung TT, Hiep NTT et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42309188/",
         "doi": "10.1016/j.jinf.2026.106796"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42160742",
-        "title": "Efficacy of a World Health Organization-Guided Self-Help Intervention for Reducing Psychological Distress in Afghan Refugees: Randomized Controlled Trial",
-        "source": "JMIR Ment Health",
-        "date": "2026-05-20",
-        "authors": "Nickerson A, Kurt G, Specker P et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42160742/",
-        "doi": "10.2196/89928"
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43166708",
+        "title": "Overlapping stunting, wasting, and underweight among children under five years: composite anthropometric failure and its determinants in a national survey",
+        "source": "Clin Nutr ESPEN",
+        "date": "2026-12-10",
+        "authors": "Lubis A, Ibrahim F, Pratiwi H et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43166708/",
+        "doi": "10.1016/j.clnesp.2026.105288"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43164085",
+        "title": "Care Bundle Delivery and In-Hospital Outcomes in Intracerebral Hemorrhage: An International Registry-Based Analysis",
+        "source": "Stroke",
+        "date": "2026-12-10",
+        "authors": "Aslan T, Neto GAM, de Souza AC et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43164085/",
+        "doi": "10.1161/STROKEAHA.126.057043"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43175937",
+        "title": "Molecular Detection and Phylogenetic Analysis of Theileria spp. in Dairy Cattle from Northeastern Thailand Across Two Survey Periods",
+        "source": "Animals (Basel)",
+        "date": "2026-12-07",
+        "authors": "Wu L, Porntrakulpipat S, Sangmaneedet S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43175937/",
+        "doi": "10.3390/ani16233900"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43148590",
+        "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023",
+        "source": "Lancet Rheumatol",
+        "date": "2026-12-07",
+        "authors": "GBD 2023 Low Back Pain Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148590/",
+        "doi": "10.1016/S2665-9913(26)00281-X"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43147380",
+        "title": "Risk of major arrhythmic events in patients with non-type 1 Brugada ECG patterns: a systematic review and meta-analysis",
+        "source": "Egypt Heart J",
+        "date": "2026-12-07",
+        "authors": "Handayani A, Fujiansyah D, Lubis IM",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43147380/",
+        "doi": "10.1186/s43044-026-00810-y"
+      },
       {
         "kind": "paper",
         "id": "PMID 43145121",
@@ -289,23 +339,23 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43132962",
-        "title": "Long-term dengue control in a hyperendemic setting following a city-wide Wolbachia deployment",
-        "source": "Nat Med",
-        "date": "2026-12-03",
-        "authors": "Indriani C, Supriyati E, Arguni E et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43132962/",
-        "doi": "10.1038/s41591-026-04764-1"
+        "id": "PMID 43164795",
+        "title": "Drug-Eluting Stents Vs Drug-Coated Balloons According to Lesion Length in Femoropopliteal Disease: K-VIS ELLA Registry",
+        "source": "JACC Cardiovasc Interv",
+        "date": "2026-12-02",
+        "authors": "Lee J, Kemalasari AD, Jin IT et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43164795/",
+        "doi": "10.1016/j.jcin.2026.10.017"
       },
       {
         "kind": "paper",
-        "id": "PMID 43118987",
-        "title": "Global, regional, and national dengue burden, 1990-2023: a systematic analysis from the Global Burden of Disease Study 2023",
-        "source": "Lancet Infect Dis",
+        "id": "PMID 43163316",
+        "title": "Postoperative management following hip fracture fixation: an international survey of experts",
+        "source": "OTA Int",
         "date": "2026-12-01",
-        "authors": "GBD 2023 Dengue Collaborators",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43118987/",
-        "doi": "10.1016/S1473-3099(26)00528-1"
+        "authors": "Oberlohr V, Miclau T 3rd, Kohn MA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43163316/",
+        "doi": "10.1097/OI9.0000000000000531"
       },
       {
         "kind": "paper",
@@ -319,63 +369,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43116099",
-        "title": "A lagrange multiplier diagnostic framework for structural spatial autoregressive models with latent variables",
-        "source": "MethodsX",
-        "date": "2026-11-13",
-        "authors": "Anekawati A, Otok BW, Purhadi et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43116099/",
-        "doi": "10.1016/j.mex.2026.104253"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43001082",
-        "title": "Prevalence of Undernutrition and Its Associated Factors Among Pregnant Women Attending a Healthcare Facility in Kabul, Afghanistan",
-        "source": "Public Health Chall",
-        "date": "2026-11-07",
-        "authors": "Ezadi Z, Mohaqiq M, Fitriangga A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43001082/",
-        "doi": "10.1002/puh2.70453"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42962462",
-        "title": "Maternal history of child marriage, educational attainment, and children's vaccination: Evidence from the Indonesian Demographic and Health Survey, 2017",
-        "source": "Vaccine",
-        "date": "2026-10-30",
-        "authors": "Baskoro AT, Padmawati RS, Prabandari YS et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42962462/",
-        "doi": "10.1016/j.vaccine.2026.129271"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42954795",
-        "title": "Divergent temporal patterns in adolescent behavioural risk factors across sex, age, and region in Indonesia: a national repeated cross-sectional study, 2007-2023",
-        "source": "Glob Health Action",
-        "date": "2026-10-29",
-        "authors": "Maba AP, Edwards E, Khan A",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42954795/",
-        "doi": "10.1080/16549716.2026.2752484"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42927731",
-        "title": "The predictive value of early clinical and electrodiagnostic markers on short- and long-term functional outcomes in Guillain-Barré Syndrome: a systematic review and exploratory meta-analysis",
-        "source": "J Clin Neurosci",
-        "date": "2026-10-25",
-        "authors": "Gunawan PY, Wijaya JH",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42927731/",
-        "doi": "10.1016/j.jocn.2026.112348"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42887775",
-        "title": "Global prevalence of equine piroplasmosis: A systematic review and meta-analysis of evidence from 2020 to 2025",
-        "source": "Vet J",
-        "date": "2026-10-17",
-        "authors": "Firdausy LW, Fikri F, Wicaksono AP et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42887775/",
-        "doi": "10.1016/j.tvjl.2026.106941"
+        "id": "PMID 42982068",
+        "title": "Global, regional, and national burden of gallbladder and biliary diseases in 204 countries and territories, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023",
+        "source": "Lancet Gastroenterol Hepatol",
+        "date": "2026-11-04",
+        "authors": "GBD 2023 Gallbladder and Biliary Disease Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42982068/",
+        "doi": "10.1016/S2468-1253(26)00259-1"
       }
     ],
     "trials": [
@@ -502,14 +502,14 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07937462",
-        "title": "The Efficacy and Safety of DLBS1442 in Patients With Primary Dysmenorrhea",
-        "source": "Dexa Medica Group",
-        "date": "2026-08-01",
-        "phase": "Phase 2 / Phase 3",
-        "conditions": "Primary Dysmenorrhea",
-        "intervention": "DLBS1442, Placebo",
-        "url": "https://clinicaltrials.gov/study/NCT07937462"
+        "id": "NCT07984652",
+        "title": "Propolis Microcapsules for Primary Dysmenorrhea in Adolescents",
+        "source": "Universitas Indonesia",
+        "date": "2026-08-03",
+        "phase": "N/A",
+        "conditions": "Primary Dysmenorrhea (PD)",
+        "intervention": "Indonesian propolis microcapsules, Mefenamic acid 500 mg",
+        "url": "https://clinicaltrials.gov/study/NCT07984652"
       }
     ]
   }

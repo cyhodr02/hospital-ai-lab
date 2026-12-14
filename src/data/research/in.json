@@ -1,37 +1,47 @@
 {
-  "updatedAt": "2026-12-07T13:50:20.717Z",
+  "updatedAt": "2026-12-14T05:11:00.932Z",
   "country": "India",
   "window": {
-    "from": "2025-12-07",
-    "to": "2026-12-07"
+    "from": "2025-12-14",
+    "to": "2026-12-14"
   },
   "totals": {
-    "surgery": 2660,
-    "drug": 468,
-    "disease": 6876,
-    "trials": 148
+    "surgery": 2689,
+    "drug": 481,
+    "disease": 6926,
+    "trials": 143
   },
   "sections": {
     "surgery": [
       {
         "kind": "paper",
-        "id": "PMID 43146374",
-        "title": "Predictors of success in laparoscopic vesicovaginal fistula repair: A retrospective study from a tertiary care center",
-        "source": "Urologia",
-        "date": "2026-12-07",
-        "authors": "Singh S, Gunjan K, Chandra V et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43146374/",
-        "doi": "10.1177/03915603261513855"
+        "id": "PMID 43118798",
+        "title": "Label-free infrared spectral cytopathology of exfoliated oral mucosal cells for the detection of leukoplakia using machine learning",
+        "source": "Spectrochim Acta A Mol Biomol Spectrosc",
+        "date": "2026-11-28",
+        "authors": "Talukdar PJ, Banerjee S, Das SK et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43118798/",
+        "doi": "10.1016/j.saa.2026.129235"
       },
       {
         "kind": "paper",
-        "id": "PMID 43094274",
-        "title": "Microbiome-based therapeutic strategies for hepatocellular carcinoma via the gut-liver axis",
-        "source": "Gut Microbes",
-        "date": "2026-11-25",
-        "authors": "Dadwal T, Bhuker S, Wahid M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43094274/",
-        "doi": "10.1080/19490976.2026.2765063"
+        "id": "PMID 43110874",
+        "title": "Biomechanical assessment of a novel hybrid TPMS lattice-based hip implant to reduce stress shielding",
+        "source": "J Mech Behav Biomed Mater",
+        "date": "2026-11-28",
+        "authors": "Nhaichaniya GK, Kumar M, Dayal R et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43110874/",
+        "doi": "10.1016/j.jmbbm.2026.107724"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43044715",
+        "title": "Ovarian Carcinoma Immunoreactive Antigen domain-containing protein 2 (OCIAD2) maintains bone marrow hematopoietic stem and progenitor cells during steady state hematopoiesis",
+        "source": "Cell Signal",
+        "date": "2026-11-17",
+        "authors": "Sinha A, Praveen W, Sinha S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43044715/",
+        "doi": "10.1016/j.cellsig.2026.113004"
       },
       {
         "kind": "paper",
@@ -42,6 +52,16 @@
         "authors": "Nautiyal D, Chauhan N, Jain U",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43020260/",
         "doi": "10.1016/j.biocel.2026.107070"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43019702",
+        "title": "The diagnostic and prognostic roles of mitochondrial DNA (mtDNA) in oral cancer",
+        "source": "Arch Oral Biol",
+        "date": "2026-10-28",
+        "authors": "Ashique S, Behzadi B, Chaudhary P et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43019702/",
+        "doi": "10.1016/j.archoralbio.2026.106794"
       },
       {
         "kind": "paper",
@@ -95,16 +115,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42826760",
-        "title": "Identification of a shared blood-brain transcriptomic signature in Parkinson's disease using bioinformatic and network pharmacology approaches",
-        "source": "Neuroscience",
-        "date": "2026-10-02",
-        "authors": "Mohammad H, Singh A, Bansal D",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42826760/",
-        "doi": "10.1016/j.neuroscience.2026.09.044"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42804955",
         "title": "Histopathologic and immunophenotypic features distinguishing recurrent primary biliary cholangitis from liver allograft rejection",
         "source": "Ann Diagn Pathol",
@@ -122,19 +132,49 @@
         "authors": "Birua GJS, Sadashiva N, Thimmarayappa A et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42925652/",
         "doi": "10.1016/j.clineuro.2026.109657"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42800456",
-        "title": "Impact of surgical strategy on functional outcome and recurrence in spinal arachnoid cysts",
-        "source": "Clin Neurol Neurosurg",
-        "date": "2026-09-24",
-        "authors": "Kamble A, Mishra S, Garg K et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42800456/",
-        "doi": "10.1016/j.clineuro.2026.109658"
       }
     ],
     "drug": [
+      {
+        "kind": "paper",
+        "id": "PMID 43171009",
+        "title": "Efficacy and safety of probiotic supplementation on serum testosterone levels, inflammatory biomarkers and oxidative stress in women with polycystic ovarian syndrome: a randomized double-blind placebo-controlled trial",
+        "source": "Eur J Nutr",
+        "date": "2026-12-11",
+        "authors": "Karthik J, Priyadharsini R, Devi R S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43171009/",
+        "doi": "10.1007/s00394-026-04185-3"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43153621",
+        "title": "Efficacy of Add-on Ayurveda and Yoga Intervention on Reproductive and Metabolic Outcomes in Women With Polyendocrine Metabolic Ovarian Syndrome Undergoing Ovulation Induction Cycles: Protocol for a Multicenter, Open-Label, Assessor-Blinded Randomized Controlled Trial",
+        "source": "JMIR Res Protoc",
+        "date": "2026-12-08",
+        "authors": "Mahey R, Kalaivani M, Bahadur A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43153621/",
+        "doi": "10.2196/97739"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43152944",
+        "title": "Open mesh inguinal hernioplasty: a prospective RCT using mosquito net mesh versus polypropylene mesh",
+        "source": "Hernia",
+        "date": "2026-12-08",
+        "authors": "Srivastava K, Singhal J, Agarwal AK",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43152944/",
+        "doi": "10.1007/s10029-026-03936-9"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43159642",
+        "title": "Phase III Randomized Study of Physician's Choice Therapy Versus Best Supportive Care in Second-Line or Later Head and Neck Cancer With Poor Performance Status",
+        "source": "JCO Glob Oncol",
+        "date": "2026-12-01",
+        "authors": "Patil V, Noronha V, Karpe A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43159642/",
+        "doi": "10.1200/GO-26-00167"
+      },
       {
         "kind": "paper",
         "id": "PMID 43004775",
@@ -154,6 +194,16 @@
         "authors": "Agarwal A, Biswas S, Aggarwal A et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43056610/",
         "doi": "10.1097/HC9.0000000000001088"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43003106",
+        "title": "Cardiovascular outcomes with survodutide in adults with obesity at increased cardiovascular risk (SYNCHRONIZE-CVOT): a double-blind, randomised, placebo-controlled, phase 3 trial",
+        "source": "Lancet",
+        "date": "2026-11-09",
+        "authors": "Bozkurt B, le Roux CW, Wharton S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43003106/",
+        "doi": "10.1016/S0140-6736(26)02140-9"
       },
       {
         "kind": "paper",
@@ -177,6 +227,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 42911185",
+        "title": "Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis",
+        "source": "N Engl J Med",
+        "date": "2026-10-22",
+        "authors": "Rizk DV, Barratt J, Suzuki Y et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42911185/",
+        "doi": "10.1056/NEJMoa2609127"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42878247",
         "title": "Pharmacokinetics of Rifapentine and Desacetyl Rifapentine in Maternal Plasma and Breast Milk & Infant Cord Blood and Plasma: A Model-Based Analysis of Mother-Infant Pairs for Tuberculosis Prevention",
         "source": "Clin Pharmacol Ther",
@@ -194,69 +254,29 @@
         "authors": "Hummel M, Liu M, Jagtap S et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42873096/",
         "doi": "10.1080/17425247.2026.2748749"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42875607",
-        "title": "Efficacy and safety of lisocabtagene maraleucel in adult Japanese patients with relapsed or refractory follicular lymphoma: 31-month follow-up of the phase 2 TRANSCEND FL study",
-        "source": "Int J Clin Oncol",
-        "date": "2026-10-14",
-        "authors": "Makita S, Goto H, Izutsu K et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42875607/",
-        "doi": "10.1007/s10147-026-03199-5"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42950657",
-        "title": "A prospective, open-label randomized controlled trial: efficacy of prednisolone with vitamin B12 versus prednisolone in children with infantile epileptic spasms syndrome",
-        "source": "Seizure",
-        "date": "2026-10-10",
-        "authors": "Gowda VK, Balachandradhara D, Shivanna SK et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42950657/",
-        "doi": "10.1016/j.seizure.2026.10.004"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42854397",
-        "title": "Inhibition of hIAPP amyloid aggregation by the polyherbal formulation NAMIG-5: a bench-to-bedside translational study",
-        "source": "Biophys Chem",
-        "date": "2026-10-02",
-        "authors": "Nama P, Roy D, Bhunia PK et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42854397/",
-        "doi": "10.1016/j.bpc.2026.107720"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42782448",
-        "title": "Efficacy and Safety of EG12014 (Biosimilar Trastuzumab) Compared to Reference Trastuzumab in HER2-Positive Early Breast Cancer: A Phase III Randomized Study",
-        "source": "Adv Ther",
-        "date": "2026-09-24",
-        "authors": "Huang CS, Dzagnidze G, Grohmann-Izay B et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42782448/",
-        "doi": "10.1007/s12325-026-03781-3"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42764399",
-        "title": "Effect of Semaglutide on Thigh Skeletal Muscle Volume, Fat Infiltration and Physical Function in People With Obesity: Secondary Analysis of STEP UP",
-        "source": "Diabetes Obes Metab",
-        "date": "2026-09-20",
-        "authors": "Hjelmesæth J, Bhat S, Garvey WT et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42764399/",
-        "doi": "10.1111/dom.71323"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42753563",
-        "title": "Efficacy of trans cervical Foley with or without extra amniotic saline infusion on induction delivery interval among women undergoing trial of labour after caesarean section at term: a randomized controlled trial",
-        "source": "Eur J Obstet Gynecol Reprod Biol",
-        "date": "2026-09-13",
-        "authors": "Suvarnna K, Jha N, Sagili H et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42753563/",
-        "doi": "10.1016/j.ejogrb.2026.115443"
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43178644",
+        "title": "Effectiveness and Tolerability of a Fixed-Dose Combination of Metoprolol Extended Release, Telmisartan, and Chlorthalidone in Patients With Essential Hypertension and Stable Coronary Artery Disease: The MECHANO Real-World Electronic Medical Record Study",
+        "source": "Cardiol Res",
+        "date": "2026-12-04",
+        "authors": "Vijaykumar M, Pande A, Kumari NR et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43178644/",
+        "doi": "10.14740/cr2262"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43098232",
+        "title": "Biocontrol potential of Thermomyces dupontii chitinase against Fusarium wilt in Cicer arietinum: disease severity and defense-related biochemical responses",
+        "source": "Int J Biol Macromol",
+        "date": "2026-11-26",
+        "authors": "Kumari R, Verma V, Chawade A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43098232/",
+        "doi": "10.1016/j.ijbiomac.2026.155436"
+      },
       {
         "kind": "paper",
         "id": "PMID 43097879",
@@ -269,6 +289,26 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43149118",
+        "title": "ESBL-producing E. coli at the poultry-human-environment interface: A one health study in backyard systems of Karnataka, southern India",
+        "source": "Food Microbiol",
+        "date": "2026-11-23",
+        "authors": "Nayakvadi S, Ramamurthy AS, Prakash K et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43149118/",
+        "doi": "10.1016/j.fm.2026.105374"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43074154",
+        "title": "Updated Incidence of Cochlear Implantation Shows Recent Uptick Among Adult Candidates in the United States",
+        "source": "Otol Neurotol",
+        "date": "2026-11-19",
+        "authors": "Hennesy TB, Manchaiah V, Mosley B et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43074154/",
+        "doi": "10.1097/MAO.0000000000005112"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43039150",
         "title": "Silent brain infarction and clinical outcomes in rheumatic mitral stenosis: A prospective cohort study",
         "source": "Int J Cardiol",
@@ -276,6 +316,16 @@
         "authors": "Naik N, Mantoo MR, Roy A et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43039150/",
         "doi": "10.1016/j.ijcard.2026.135046"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43020195",
+        "title": "Dynamics of a vector-host epidemic model with generalized nonlinear incidence functions and distinct dispersal kernels",
+        "source": "Math Biosci",
+        "date": "2026-11-12",
+        "authors": "Dey S, Kar TK, Tridane A",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43020195/",
+        "doi": "10.1016/j.mbs.2026.109856"
       },
       {
         "kind": "paper",
@@ -319,66 +369,27 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42966286",
-        "title": "Fungal biofilm-associated infections in immunocompromised African populations: A narrative review of Candidozyma auris emergence, antifungal resistance mechanisms, and laboratory detection algorithms",
-        "source": "Diagn Microbiol Infect Dis",
-        "date": "2026-10-26",
-        "authors": "Ukolobi O, Jacob JN, Akpo MO et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42966286/",
-        "doi": "10.1016/j.diagmicrobio.2026.117711"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42933316",
-        "title": "Evaluating the impact of intraoperative neuromonitoring on neurological outcomes and extent of resection in pediatric supratentorial brain tumor surgery: a systematic review and meta-analysis",
-        "source": "J Clin Neurosci",
-        "date": "2026-10-26",
-        "authors": "Vadali S, Oguz E, Addanki RND et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42933316/",
-        "doi": "10.1016/j.jocn.2026.112355"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42950641",
-        "title": "Self-reported disease management knowledge by cardiac rehabilitation use multinationally and its correlates",
-        "source": "Patient Educ Couns",
-        "date": "2026-10-25",
-        "authors": "Shaubnaum SS, Grace SL, Farias MSQ et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42950641/",
-        "doi": "10.1016/j.pec.2026.110366"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42925837",
-        "title": "Interhemispheric hygroma as a predictor of post-traumatic hydrocephalus after decompressive craniectomy: a phenotype-specific systematic review and meta-analysis",
-        "source": "J Clin Neurosci",
-        "date": "2026-10-24",
-        "authors": "Ganesh S, Joseph J",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42925837/",
-        "doi": "10.1016/j.jocn.2026.112342"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43135509",
-        "title": "Pancreatic Exocrine Insufficiency in Indian MASLD: Prevalence and Predictors Versus Health-check Controls",
-        "source": "J Clin Exp Hepatol",
-        "date": "2026-10-21",
-        "authors": "Gujjarlapudi D, Pasam KK, Srihita M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43135509/",
-        "doi": "10.1016/j.jceh.2026.103690"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42925659",
-        "title": "Evaluation of Ceftriaxone-Sulbactam-EDTA against Carbapenem-resistant Enterobacterales and non-fermenters: correlating in vitro susceptibility with molecular detection of carbapenemase genes by Xpert Carba-R",
-        "source": "Diagn Microbiol Infect Dis",
-        "date": "2026-10-21",
-        "authors": "Kulkarni S, Gupta A, Patil NP et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42925659/",
-        "doi": "10.1016/j.diagmicrobio.2026.117702"
+        "id": "PMID 42982068",
+        "title": "Global, regional, and national burden of gallbladder and biliary diseases in 204 countries and territories, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023",
+        "source": "Lancet Gastroenterol Hepatol",
+        "date": "2026-11-04",
+        "authors": "GBD 2023 Gallbladder and Biliary Disease Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42982068/",
+        "doi": "10.1016/S2468-1253(26)00259-1"
       }
     ],
     "trials": [
+      {
+        "kind": "trial",
+        "id": "NCT07801027",
+        "title": "A Trial of Pembrolizumab With Chemotherapy or Chemoradiotherapy in Participants From India With Different Types of Cancer (MK-3475-G44/KEYNOTE-G44)",
+        "source": "Merck Sharp & Dohme LLC",
+        "date": "2026-12-04",
+        "phase": "Phase 4",
+        "conditions": "Neoplasm Malignant, Gastric Neoplasms, Gastroesophageal Junction Adenocarcinoma",
+        "intervention": "Pembrolizumab, Cisplatin",
+        "url": "https://clinicaltrials.gov/study/NCT07801027"
+      },
       {
         "kind": "trial",
         "id": "NCT07768709",
@@ -411,17 +422,6 @@
         "conditions": "Obesity",
         "intervention": "eloralintide and tirzepatide, Eloralintide",
         "url": "https://clinicaltrials.gov/study/NCT07881432"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07806591",
-        "title": "A Study of Darolutamide Plus Androgen Deprivation Therapy in Patients With Metastatic Hormone-sensitive Prostate Cancer in India",
-        "source": "Bayer",
-        "date": "2026-11-30",
-        "phase": "",
-        "conditions": "Metastatic Hormone-Sensitive Prostate Cancer (mHSPC)",
-        "intervention": "Darolutamide plus androgen deprivation therapy",
-        "url": "https://clinicaltrials.gov/study/NCT07806591"
       },
       {
         "kind": "trial",
@@ -458,6 +458,17 @@
       },
       {
         "kind": "trial",
+        "id": "NCT07441408",
+        "title": "Long-term Extension Study to Evaluate Safety and Tolerability of Admilparant in Participants With Pulmonary Fibrosis",
+        "source": "Bristol-Myers Squibb",
+        "date": "2026-11-12",
+        "phase": "Phase 3",
+        "conditions": "Pulmonary Fibrosis",
+        "intervention": "BMS-986278",
+        "url": "https://clinicaltrials.gov/study/NCT07441408"
+      },
+      {
+        "kind": "trial",
         "id": "NCT07931547",
         "title": "A Research Study Investigating How Well Zenagamtide Lowers Blood Sugar and Body Weight Compared to Placebo in People With Type 2 Diabetes and Chronic Kidney Disease Treated With Once Daily Basal Insulin Alone or in Combination With Metformin, SGLT2i, or Both",
         "source": "Novo Nordisk A/S",
@@ -466,17 +477,6 @@
         "conditions": "Type 2 Diabetes, Chronic Kidney Disease",
         "intervention": "Placebo, Zenagamtide",
         "url": "https://clinicaltrials.gov/study/NCT07931547"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07838155",
-        "title": "A Study of Donanemab (LY3002813) in Participants With Early Symptomatic Alzheimer's Disease",
-        "source": "Eli Lilly and Company",
-        "date": "2026-11-01",
-        "phase": "Phase 4",
-        "conditions": "Alzheimer Disease",
-        "intervention": "Donanemab",
-        "url": "https://clinicaltrials.gov/study/NCT07838155"
       },
       {
         "kind": "trial",
@@ -491,6 +491,17 @@
       },
       {
         "kind": "trial",
+        "id": "NCT07838155",
+        "title": "A Study of Donanemab (LY3002813) in Participants With Early Symptomatic Alzheimer's Disease",
+        "source": "Eli Lilly and Company",
+        "date": "2026-11-01",
+        "phase": "Phase 4",
+        "conditions": "Alzheimer Disease",
+        "intervention": "Donanemab",
+        "url": "https://clinicaltrials.gov/study/NCT07838155"
+      },
+      {
+        "kind": "trial",
         "id": "NCT07825259",
         "title": "A Study of Itraconazole and Posaconazole for Chronic Pulmonary Aspergillosis",
         "source": "Post Graduate Institute of Medical Education and Research, Chandigarh",
@@ -499,17 +510,6 @@
         "conditions": "Chronic Pulmonary Aspergillosis",
         "intervention": "Posaconazole Delayed Release Oral Tablet, Itraconazole (ITZ)",
         "url": "https://clinicaltrials.gov/study/NCT07825259"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07907120",
-        "title": "Cost-Effectiveness of Upfront Supplemental Anaesthesia in Symptomatic Irreversible Pulpitis",
-        "source": "Jamia Millia Islamia",
-        "date": "2026-10-30",
-        "phase": "Phase 4",
-        "conditions": "Irreversible Pulpitis, Anesthesia, Local",
-        "intervention": "Inferior Alveolar Nerve Block With 2% Lidocaine With 1:80,000 Adrenaline, Upfront Buccal Infiltration With 4% Articaine With 1:100,000 Adrenaline",
-        "url": "https://clinicaltrials.gov/study/NCT07907120"
       }
     ]
   }

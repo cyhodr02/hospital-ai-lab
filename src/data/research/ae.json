@@ -1,18 +1,48 @@
 {
-  "updatedAt": "2026-12-07T13:50:20.717Z",
+  "updatedAt": "2026-12-14T05:11:00.932Z",
   "country": "United Arab Emirates",
   "window": {
-    "from": "2025-12-07",
-    "to": "2026-12-07"
+    "from": "2025-12-14",
+    "to": "2026-12-14"
   },
   "totals": {
-    "surgery": 176,
-    "drug": 18,
-    "disease": 669,
+    "surgery": 182,
+    "drug": 17,
+    "disease": 665,
     "trials": 17
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43173102",
+        "title": "Consensus-based clinical recommendations for patient-specific subperiosteal implants in the rehabilitation of severe jaw atrophy: an international Delphi study",
+        "source": "Int J Oral Maxillofac Surg",
+        "date": "2026-12-11",
+        "authors": "Vaira LA, De Riu G, Biglio A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173102/",
+        "doi": "10.1016/j.ijom.2026.11.019"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42964749",
+        "title": "Fontan-related protein-losing enteropathy: A comprehensive review of pathophysiology and current therapies",
+        "source": "World J Clin Pediatr",
+        "date": "2026-12-09",
+        "authors": "Al Atrash E, Zourob D, Alghfeli H et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42964749/",
+        "doi": "10.5409/wjcp.119970"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43154472",
+        "title": "Comparison of Survival and Development of Comorbidities Between Adolescents/Young Adults and Middle-Aged Adults After Allogeneic Hematopoietic Cell Transplantation for Acute Myeloid Leukemia",
+        "source": "Transplant Cell Ther",
+        "date": "2026-12-08",
+        "authors": "Reda E, Obaidallah N, Moya TA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43154472/",
+        "doi": "10.1016/j.jtct.2026.12.003"
+      },
       {
         "kind": "paper",
         "id": "PMID 43142812",
@@ -45,6 +75,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43173855",
+        "title": "The Ovarian Cancer Microbiome and Systemic Therapy: Mechanisms, Clinical Evidence, and Translational Perspectives",
+        "source": "Cancers (Basel)",
+        "date": "2026-11-27",
+        "authors": "Ebrahim NAA, Salama RAA, Soliman SMA",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173855/",
+        "doi": "10.3390/cancers18233806"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43079134",
         "title": "Clinical outcomes of posterior-stabilized versus cruciate-retaining ANTHEM total knee arthroplasty using imageless robotic-assisted personalized alignment: a retrospective comparative cohort study",
         "source": "J Robot Surg",
@@ -52,6 +92,16 @@
         "authors": "Albelooshi A, Babikir E, Khan ZA et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43079134/",
         "doi": "10.1007/s11701-026-04219-2"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43157610",
+        "title": "Robotic-assisted surgical repair of a recurrent complex sigmoid neovaginal prolapse in Mayer-Rokitansky-Küster-Hauser syndrome type 2: a case report",
+        "source": "Int J Surg Case Rep",
+        "date": "2026-11-24",
+        "authors": "Kanth SH, Shafi A, Younis MU et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43157610/",
+        "doi": "10.1097/RC9.0000000000001177"
       },
       {
         "kind": "paper",
@@ -65,36 +115,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43052511",
-        "title": "Ultrasound-Guided Transversus Abdominis Plane Block in Adults with Severe Obesity Undergoing Laparoscopic Bariatric Surgery: A Systematic Review and Meta-Analysis",
-        "source": "Obes Surg",
-        "date": "2026-11-19",
-        "authors": "Afridi A, Qadri M, Aqibullah F et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43052511/",
-        "doi": "10.1007/s11695-026-09055-9"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43091981",
-        "title": "Distribution and Cytotoxic Potential of NK Cell Subsets in Conventional and Immune-Protective Anesthetic Strategies: A Randomized Study in Colorectal Cancer Patients",
-        "source": "Int J Mol Sci",
-        "date": "2026-11-18",
-        "authors": "de Knijff PPC, Vulcano TJ, Jongman RM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43091981/",
-        "doi": "10.3390/ijms272210362"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 22593919",
-        "title": "MPV17-Related Mitochondrial DNA Maintenance Syndrome",
-        "source": "",
-        "date": "2026-11-17",
-        "authors": "Adam MP, Bick S, Mirzaa GM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/22593919/",
-        "doi": ""
-      },
-      {
-        "kind": "paper",
         "id": "PMID 43023807",
         "title": "Predicting Motor Recovery in the Subacute Phase of Stroke: The Role of Passive Motor Task and Electroencephalogram Brain Networks",
         "source": "Brain Connect",
@@ -105,16 +125,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43003361",
-        "title": "Total Hip Arthroplasty versus Hemiarthroplasty for Displaced Fragility Femoral Neck Fractures in Older Adults: A Systematic Review and Meta-Analysis of Mortality, Reoperation, and Surgical Complications",
-        "source": "J Arthroplasty",
-        "date": "2026-11-09",
-        "authors": "Pierce TP, Badawi JM, Alhammadi H et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43003361/",
-        "doi": "10.1016/j.arth.2026.11.037"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 43034826",
         "title": "Extensor Pollicis Longus Rupture After Distal Radius Fracture: Incidence, Associations, and Functional Outcomes in a Prospective Cohort",
         "source": "J Hand Surg Glob Online",
@@ -122,16 +132,6 @@
         "authors": "Sayed-Noor AS, Abo Jouma HA, Al-Amiry B et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43034826/",
         "doi": "10.1016/j.jhsg.2026.101179"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42972640",
-        "title": "Subtype-Specific Treatment of Autoimmune Myocarditis: Current Evidence and Clinical Approach",
-        "source": "Cardiol Rev",
-        "date": "2026-11-03",
-        "authors": "Goh ZY, Ahmad R, Chadalavada B et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42972640/",
-        "doi": "10.1097/CRD.0000000000001507"
       }
     ],
     "drug": [
@@ -259,6 +259,66 @@
     "disease": [
       {
         "kind": "paper",
+        "id": "PMID 43180975",
+        "title": "Evaluation of carbapenemase production in biofilm-producing nosocomial uropathogenic clinical isolates of Pseudomonas aeruginosa",
+        "source": "Future Microbiol",
+        "date": "2026-12-13",
+        "authors": "Abo-Alella D, Abdelmoniem W, Tantawy E et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43180975/",
+        "doi": "10.1080/17460913.2026.2767500"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43162349",
+        "title": "Low consistency of clinical outcome reporting in anterior shoulder instability literature: A systematic review",
+        "source": "Knee Surg Sports Traumatol Arthrosc",
+        "date": "2026-12-10",
+        "authors": "Mewhinney E, Ybema S, Sampalli N et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43162349/",
+        "doi": "10.1002/ksa.70736"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43161514",
+        "title": "Association of Coronary Artery Disease ​with Cardiac Amyloidosis",
+        "source": "Curr Cardiol Rep",
+        "date": "2026-12-10",
+        "authors": "Chacar S, Farid N, Tamim RM et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43161514/",
+        "doi": "10.1007/s11886-026-02448-3"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43163818",
+        "title": "Green synthesis, cytotoxic activity, and AI-assisted identification of novel 1,2,3-triazole diamide hybrids as potential dual ADORA3/MAPK-14 modulators",
+        "source": "RSC Adv",
+        "date": "2026-12-09",
+        "authors": "Ashour HF, Darwish KM, Selim KB et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43163818/",
+        "doi": "10.1039/d6ra07853b"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43173768",
+        "title": "Beyond the Extremity: Exploring Spinal Contributions to Peripheral Pain: A Narrative Review",
+        "source": "Healthcare (Basel)",
+        "date": "2026-12-07",
+        "authors": "El Melhat AM, Saab IM, Youssef ASA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43173768/",
+        "doi": "10.3390/healthcare14234234"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43148590",
+        "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023",
+        "source": "Lancet Rheumatol",
+        "date": "2026-12-07",
+        "authors": "GBD 2023 Low Back Pain Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148590/",
+        "doi": "10.1016/S2665-9913(26)00281-X"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43126432",
         "title": "Prevalence of enlarged perivascular spaces in cerebral small vessel disease: a systematic review and meta-analysis across geographic regions",
         "source": "Exp Neurol",
@@ -289,93 +349,33 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42971260",
-        "title": "Dupilumab in Pediatric Eosinophilic Esophagitis",
-        "source": "Pediatrics",
-        "date": "2026-12-01",
-        "authors": "Russo G, Alsarhan A, Slae M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42971260/",
-        "doi": "10.1542/peds.2026-076556"
+        "id": "PMID 43020195",
+        "title": "Dynamics of a vector-host epidemic model with generalized nonlinear incidence functions and distinct dispersal kernels",
+        "source": "Math Biosci",
+        "date": "2026-11-12",
+        "authors": "Dey S, Kar TK, Tridane A",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43020195/",
+        "doi": "10.1016/j.mbs.2026.109856"
       },
       {
         "kind": "paper",
-        "id": "PMID 43066086",
-        "title": "PCSK9 inhibitors and atherosclerotic plaque regression and stabilisation across major arterial beds: a systematic review with narrative synthesis",
-        "source": "Atheroscler Plus",
-        "date": "2026-11-10",
-        "authors": "Mansour OY, Ozdemir AO, Nasr N et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43066086/",
-        "doi": "10.1016/j.athplu.2026.100625"
+        "id": "PMID 42982068",
+        "title": "Global, regional, and national burden of gallbladder and biliary diseases in 204 countries and territories, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023",
+        "source": "Lancet Gastroenterol Hepatol",
+        "date": "2026-11-04",
+        "authors": "GBD 2023 Gallbladder and Biliary Disease Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42982068/",
+        "doi": "10.1016/S2468-1253(26)00259-1"
       },
       {
         "kind": "paper",
-        "id": "PMID 42993445",
-        "title": "Guillain-Barré Syndrome Following Bariatric Surgery: A Systematic Literature Review",
-        "source": "Obes Surg",
-        "date": "2026-11-06",
-        "authors": "Aljaberi A, Nair SC, Kamrul-Hasan ABM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42993445/",
-        "doi": "10.1007/s11695-026-08996-5"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42961629",
-        "title": "The Global Burden of Migraine: A Narrative Review and Expert Perspective on Disease Burden, Unmet Needs, and Policy Priorities",
-        "source": "Neurol Ther",
-        "date": "2026-10-30",
-        "authors": "Rocha JV, Tassorelli C, Chowdhury D et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42961629/",
-        "doi": "10.1007/s40120-026-01076-x"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42962323",
-        "title": "Spatiotemporal evolution of SARS-CoV-2 Omicron variant and its lineages in India: Insights from geographic zone-based phylogenomics",
-        "source": "Virology",
-        "date": "2026-10-16",
-        "authors": "Nair SSD, Wasimuddin, Bhaskar Y et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42962323/",
-        "doi": "10.1016/j.virol.2026.111103"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42854402",
-        "title": "Perceptions of decompressive craniectomy following endovascular thrombectomy in the Middle East and North Africa: A multi-specialty cross-sectional survey of attitudes, reported practices, and barriers",
-        "source": "J Clin Neurosci",
-        "date": "2026-10-09",
-        "authors": "Mansour OY, Hassan T, Al-Jehani HM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42854402/",
-        "doi": "10.1016/j.jocn.2026.112331"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42833102",
-        "title": "Combating colistin- and cefotaxime-resistant Shiga toxin-producing Escherichia coli in dairy-based products: Occurrence, characterization, and ε-poly-L-lysine growth inactivation",
-        "source": "Int J Food Microbiol",
-        "date": "2026-10-01",
-        "authors": "Elafify M, Khalifa HO, Xiang Q et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42833102/",
-        "doi": "10.1016/j.ijfoodmicro.2026.112095"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42861068",
-        "title": "Rubella and congenital rubella syndrome in the GCC countries: A retrospective ecological analysis of elimination progress and scenario-based projections, 2020-2024",
-        "source": "J Virus Erad",
-        "date": "2026-09-23",
-        "authors": "Al Awaidy ST, Mustafa AAM, Al Aamri S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42861068/",
-        "doi": "10.1016/j.jve.2026.100636"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42706469",
-        "title": "Breast-Conserving Surgery Versus Mastectomy After Neoadjuvant Therapy: A Survival Analysis",
-        "source": "Ann Surg Oncol",
-        "date": "2026-09-07",
-        "authors": "Catanuto G, Rocco N, Benson JR et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42706469/",
-        "doi": "10.1245/s10434-026-20465-y"
+        "id": "PMID 43163890",
+        "title": "A Scoping Review of Rare Kidney Disease Epidemiology",
+        "source": "Kidney Int Rep",
+        "date": "2026-10-28",
+        "authors": "Agarwal N, Bulanov N, Reddy S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43163890/",
+        "doi": "10.1016/j.ekir.2026.107165"
       }
     ],
     "trials": [

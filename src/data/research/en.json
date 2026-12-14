@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-07T13:50:20.717Z",
+  "updatedAt": "2026-12-14T05:11:00.932Z",
   "country": "United States",
   "window": {
-    "from": "2025-12-07",
-    "to": "2026-12-07"
+    "from": "2025-12-14",
+    "to": "2026-12-14"
   },
   "totals": {
-    "surgery": 11131,
-    "drug": 2681,
-    "disease": 30890,
-    "trials": 3640
+    "surgery": 11202,
+    "drug": 2710,
+    "disease": 31095,
+    "trials": 3600
   },
   "sections": {
     "surgery": [
@@ -22,6 +22,56 @@
         "authors": "Habiba UE, Greene DL, Sarwar I et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43135327/",
         "doi": "10.1016/j.reth.2026.101208"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43111142",
+        "title": "The SAGES Critical View of Safety challenge: A global benchmark for AI-assisted surgical quality assessment",
+        "source": "Med Image Anal",
+        "date": "2026-11-26",
+        "authors": "Alapatt D, Eckhoff J, Lyu Z et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43111142/",
+        "doi": "10.1016/j.media.2026.104401"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43169279",
+        "title": "Impact of humeral stem length on proximal bone resorption after primary reverse total shoulder arthroplasty with a metaphyseal press-fit stem (Altivate RSP): a matched retrospective cohort study",
+        "source": "J Shoulder Elb Arthroplast",
+        "date": "2026-11-16",
+        "authors": "Beleckas CM, Chatterji R, Lezak BA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43169279/",
+        "doi": "10.1016/j.jsea.2026.100129"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43163524",
+        "title": "Topical vancomycin in elbow arthroplasty: a retrospective cohort analysis",
+        "source": "J Shoulder Elb Arthroplast",
+        "date": "2026-11-16",
+        "authors": "Pyle AN, Arif HA, Bloodworth A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43163524/",
+        "doi": "10.1016/j.jsea.2026.100130"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43163937",
+        "title": "The use of recombinant human bone morphogenetic protein-2 in revision reverse shoulder arthroplasty with glenoid bone loss on secondary revision surgery rates with minimum 2-year follow-up",
+        "source": "J Shoulder Elb Arthroplast",
+        "date": "2026-11-06",
+        "authors": "Phillips T, Mousad A, Beleckas CM et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43163937/",
+        "doi": "10.1016/j.jsea.2026.100126"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43151672",
+        "title": "Emerging Role of Histotripsy in the Management of Hepatic Malignancies: A Systematic Review",
+        "source": "J Clin Exp Hepatol",
+        "date": "2026-11-05",
+        "authors": "Behal M, Ganesh S, Sathik N et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43151672/",
+        "doi": "10.1016/j.jceh.2026.103699"
       },
       {
         "kind": "paper",
@@ -82,56 +132,6 @@
         "authors": "Polam V, Stokes L, Nahr AD et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43140423/",
         "doi": "10.1016/j.jsea.2026.100113"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43106990",
-        "title": "Stemless anatomic total shoulder arthroplasty: a comparison between European and US literature",
-        "source": "J Shoulder Elb Arthroplast",
-        "date": "2026-10-27",
-        "authors": "Adio AA, Gonzalez-Morgado D, Parmar T et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43106990/",
-        "doi": "10.1016/j.jsea.2026.100114"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42959279",
-        "title": "Trans-endplate delivery of arginine-based poly (ester amide) for structure-preserving therapy of intervertebral disc degeneration",
-        "source": "Bioact Mater",
-        "date": "2026-10-22",
-        "authors": "Ling Z, Guo Q, Tong T et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42959279/",
-        "doi": "10.1016/j.bioactmat.2026.09.039"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42981803",
-        "title": "Thermoresponsive chitosan/silk fibroin/PVA/PVP hydrogel loaded with BDNF promotes functional recovery after stroke",
-        "source": "Biomater Adv",
-        "date": "2026-10-18",
-        "authors": "Bhuiyan MH, Gowing EK, Zellhuber-McMillan U et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42981803/",
-        "doi": "10.1016/j.bioadv.2026.215259"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43140424",
-        "title": "Risk Factors for Symptomatic Nonunion Following Medial Humeral Epicondyle Fracture Fixation in Children",
-        "source": "J Pediatr Soc North Am",
-        "date": "2026-10-10",
-        "authors": "Streeter SR, Cañete-Campos I, Moser AM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43140424/",
-        "doi": "10.1016/j.jposna.2026.100481"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43045305",
-        "title": "Acute-on-Chronic Liver Failure: Definitions, Management, Prognostication, and Transplantation",
-        "source": "Clin Liver Dis",
-        "date": "2026-10-09",
-        "authors": "Yagan L, Mohan R, Hernaez R",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43045305/",
-        "doi": "10.1016/j.cld.2026.08.010"
       }
     ],
     "drug": [
@@ -144,6 +144,16 @@
         "authors": "Ozaydin M, Ersoy I, Isik IB et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43033834/",
         "doi": "10.1016/j.ijcard.2026.135073"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43014327",
+        "title": "Safety and efficacy of weekly pemvidutide versus placebo for metabolic dysfunction-associated steatohepatitis (IMPACT): 48-week results from a multicentre, randomised, double-blind, phase 2b study",
+        "source": "Lancet Gastroenterol Hepatol",
+        "date": "2026-11-11",
+        "authors": "Noureddin M, Alkhouri N, Loomba R et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43014327/",
+        "doi": "10.1016/S2468-1253(26)00263-3"
       },
       {
         "kind": "paper",
@@ -237,16 +247,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42906503",
-        "title": "Phase 2 trial to evaluate the safety and immunogenicity of a 25-valent pneumococcal conjugate vaccine (IVT-PCV25) in infants",
-        "source": "Vaccine",
-        "date": "2026-10-21",
-        "authors": "Bravo L, Bermal N, Alberto E et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42906503/",
-        "doi": "10.1016/j.vaccine.2026.129268"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42887787",
         "title": "Aberrant amygdala subregion volumes in youth at high risk for bipolar disorder predict antidepressant-induced adverse events",
         "source": "J Affect Disord",
@@ -257,6 +257,46 @@
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43169036",
+        "title": "Liver disease burden, determinants, and care pathways among migrant populations in Europe: a scoping review",
+        "source": "Lancet Reg Health Eur",
+        "date": "2026-12-02",
+        "authors": "Kondili LA, Buti M, Negro F et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43169036/",
+        "doi": "10.1016/j.lanepe.2026.101952"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43151710",
+        "title": "Neurologic adverse events of linezolid-containing regimens in drug-resistant tuberculosis: A systematic review and Meta-analysis",
+        "source": "J Clin Tuberc Other Mycobact Dis",
+        "date": "2026-12-01",
+        "authors": "Ghafari N, Nasiri MJ, Goudarzi M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43151710/",
+        "doi": "10.1016/j.jctube.2026.100651"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43157106",
+        "title": "Timing of statin initiation and lifetime cumulative LDL cholesterol burden: a Swedish registry-based modelling study",
+        "source": "Lancet Reg Health Eur",
+        "date": "2026-11-30",
+        "authors": "Schubert J, Cars T, Leosdottir M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43157106/",
+        "doi": "10.1016/j.lanepe.2026.101947"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43151026",
+        "title": "First episode psychosis and cause-specific mortality: a population-based matched cohort study from Chile",
+        "source": "Lancet Reg Health Am",
+        "date": "2026-11-27",
+        "authors": "Rodriguez KM, Varela LF, Medina E et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43151026/",
+        "doi": "10.1016/j.lana.2026.101721"
+      },
       {
         "kind": "paper",
         "id": "PMID 43105118",
@@ -276,6 +316,16 @@
         "authors": "Almeida R, Santo P, Souza M et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43095626/",
         "doi": "10.1002/deo2.70441"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43078386",
+        "title": "Microscopic and molecular detection of blood pathogens in reptiles from South Carolina (USA)",
+        "source": "Parasitol Int",
+        "date": "2026-11-24",
+        "authors": "Pavľáková B, Majláthová V, McElroy EJ et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43078386/",
+        "doi": "10.1016/j.parint.2026.103418"
       },
       {
         "kind": "paper",
@@ -326,190 +376,140 @@
         "authors": "Nottingham SM, Christiansen MF, Coats H",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43116021/",
         "doi": "10.1016/j.ijnsa.2026.100752"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43066160",
-        "title": "Regional and national burden and aetiologies of non-COVID lower respiratory infections in Latin America and the Caribbean, 1990-2023: a secondary analysis of the global burden of disease study 2023",
-        "source": "Lancet Reg Health Am",
-        "date": "2026-11-13",
-        "authors": "Sanabria-Herrera N, Gutierrez VA, Martínez LF et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43066160/",
-        "doi": "10.1016/j.lana.2026.101686"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43038589",
-        "title": "Automated extraction of seizures and ictal-interictal continuum patterns from EEG reports to enable large-scale neurophysiology and neurocritical care research",
-        "source": "Int J Med Inform",
-        "date": "2026-11-13",
-        "authors": "Sartipi S, Godfrey DS, Tauțan AM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43038589/",
-        "doi": "10.1016/j.ijmedinf.2026.106816"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43000073",
-        "title": "Predictors of depressive symptom emergence and recurrence in youth at risk of mood disorders: Findings from the T-RAD study",
-        "source": "J Affect Disord",
-        "date": "2026-11-11",
-        "authors": "Chin Fatt CR, Vasu S, Carmody TJ et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43000073/",
-        "doi": "10.1016/j.jad.2026.122724"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43033560",
-        "title": "Substance use to DSM-5 substance-specific and any substance use disorder in the U.S., 2021-2024",
-        "source": "Addict Behav",
-        "date": "2026-11-09",
-        "authors": "McCabe SE, McCabe VV, Dickinson K et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43033560/",
-        "doi": "10.1016/j.addbeh.2026.108907"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43003352",
-        "title": "Brief interpersonal therapy reduces anxiety during pregnancy: A randomized clinical trial",
-        "source": "J Affect Disord",
-        "date": "2026-11-09",
-        "authors": "Demers CH, Curci SG, Hennessey EP et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43003352/",
-        "doi": "10.1016/j.jad.2026.122723"
       }
     ],
     "trials": [
       {
         "kind": "trial",
-        "id": "NCT07926334",
-        "title": "A Study of BI 4015092, Alone or in Combination With Other Cancer Treatment, in Patients With Advanced Cancer That Has a KRAS G12D Mutation",
-        "source": "Boehringer Ingelheim",
-        "date": "2026-12-07",
+        "id": "NCT07958873",
+        "title": "Longitudinal Investigation of Weight and Migraine With Atogepant in Clinical Obesity Settings",
+        "source": "Hartford Hospital",
+        "date": "2026-12-14",
+        "phase": "Phase 4",
+        "conditions": "Migraine, Obesity & Overweight",
+        "intervention": "Atogepant 60 mg",
+        "url": "https://clinicaltrials.gov/study/NCT07958873"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07943377",
+        "title": "Safety, Tolerability, and Pharmacokinetics of Supratherapeutic Doses of ALG-000184 (Parts A and B) and the Absorption, Metabolism, Excretion, and Absolute Bioavailability of ALG-001075 Following a Single Oral Dose of [14C]ALG-000184 and a Single Intravenous Dose of [13C7,15N1]ALG-001075 (Part C)",
+        "source": "Aligos Therapeutics",
+        "date": "2026-12-14",
         "phase": "Phase 1",
-        "conditions": "Advanced or Metastatic Solid Tumors With KRAS G12D Mutation",
-        "intervention": "BI 4015092, Cetuximab",
-        "url": "https://clinicaltrials.gov/study/NCT07926334"
+        "conditions": "Healthy Participants",
+        "intervention": "ALG-000184, Placebo",
+        "url": "https://clinicaltrials.gov/study/NCT07943377"
       },
       {
         "kind": "trial",
-        "id": "NCT07583745",
-        "title": "Study of EPN-701 for the Treatment of Calciphylaxis",
-        "source": "Sagar U. Nigwekar, MD, MMSc",
-        "date": "2026-12-07",
+        "id": "NCT07806695",
+        "title": "Islet Function in Gestational Diabetes",
+        "source": "Mayo Clinic",
+        "date": "2026-12-14",
+        "phase": "Phase 1",
+        "conditions": "Gestational Diabetes Mellitus",
+        "intervention": "Exendin 9-39",
+        "url": "https://clinicaltrials.gov/study/NCT07806695"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07583303",
+        "title": "BSB-2002 After Cyclophosphamide and Fludarabine for the Treatment of Relapsed or Refractory Acute Myeloid Leukemia Patients With NPM1 Mutation",
+        "source": "City of Hope Medical Center",
+        "date": "2026-12-14",
+        "phase": "Phase 1",
+        "conditions": "Recurrent Acute Myeloid Leukemia, Refractory Acute Myeloid Leukemia",
+        "intervention": "Biospecimen Collection, Bone Marrow Aspiration",
+        "url": "https://clinicaltrials.gov/study/NCT07583303"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07789015",
+        "title": "A Study to Understand How Nerandomilast Works in People With Active Idiopathic Inflammatory Myopathies",
+        "source": "Boehringer Ingelheim",
+        "date": "2026-12-14",
+        "phase": "Phase 3",
+        "conditions": "Idiopathic Inflammatory Myopathies",
+        "intervention": "Placebo, Nerandomilast",
+        "url": "https://clinicaltrials.gov/study/NCT07789015"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07823322",
+        "title": "A Study to Evaluate INCA33890 in the Treatment of Circulating Tumor DNA-Positive Stage II/III Microsatellite Stable Colorectal Cancer After Curative Resection and Chemotherapy",
+        "source": "Incyte Corporation",
+        "date": "2026-12-14",
         "phase": "Phase 2",
-        "conditions": "Calciphylaxis",
-        "intervention": "EPN-701 (Oral), Placebo (Normal Saline)",
-        "url": "https://clinicaltrials.gov/study/NCT07583745"
+        "conditions": "CRC (Colorectal Cancer)",
+        "intervention": "INCA33890",
+        "url": "https://clinicaltrials.gov/study/NCT07823322"
       },
       {
         "kind": "trial",
-        "id": "NCT07889232",
-        "title": "Tocilizumab Combined With First-Line Chemo-Immunotherapy in Metastatic Non-Small Cell Lung Cancer",
-        "source": "VA Office of Research and Development",
-        "date": "2026-12-07",
+        "id": "NCT07908524",
+        "title": "MK-2870-U01 Substudy 1: A Clinical Trial of Sacituzumab Tirumotecan to Treat Prostate Cancer (MK-2870-01A)",
+        "source": "Merck Sharp & Dohme LLC",
+        "date": "2026-12-14",
         "phase": "Phase 1 / Phase 2",
-        "conditions": "Metastatic Non-Small Cell Lung Cancer, Cancer-Associated Weight Loss, Elevated Inflammatory Markers",
-        "intervention": "Tocilizumab, Pembrolizumab",
-        "url": "https://clinicaltrials.gov/study/NCT07889232"
+        "conditions": "Metastatic Castration-resistant Prostate Cancer",
+        "intervention": "Sacituzumab tirumotecan, Rescue medication",
+        "url": "https://clinicaltrials.gov/study/NCT07908524"
       },
       {
         "kind": "trial",
-        "id": "NCT07939841",
-        "title": "N-Acetylcysteine (NAC) in Primary Sclerosing Cholangitis (PSC)",
-        "source": "Brigham and Women's Hospital",
-        "date": "2026-12-05",
+        "id": "NCT07603856",
+        "title": "A Study Evaluating The Combination of Immunotherapy With Radiotherapy in Non-Small Cell Lung Cancer",
+        "source": "University of Chicago",
+        "date": "2026-12-12",
         "phase": "Phase 2",
-        "conditions": "Primary Sclerosing Cholangitis (PSC)",
-        "intervention": "N-Acetylcysteine (NAC) Treatment",
-        "url": "https://clinicaltrials.gov/study/NCT07939841"
+        "conditions": "Non-Small Cell Lung Cancer, Metastatic Lung Cancer",
+        "intervention": "Investigator Choice Immunotherapy (for example: pembrolizumab, cemiplimab, durvalumab, ipilimumab plus nivolumab), Investigator Choice Chemotherapy (for example docetaxel with or without ramucirumab, gemcitabine, or other National Comprehensive Cancer Network (NCCN)-recommended treatments)",
+        "url": "https://clinicaltrials.gov/study/NCT07603856"
       },
       {
         "kind": "trial",
-        "id": "NCT07493577",
-        "title": "Induced Suppression of Platelet Activity in Aneurysmal Subarachnoid Hemorrhage Management-2 (iSPASM-2)",
-        "source": "Dr David Hasan, M.D.",
-        "date": "2026-12-05",
-        "phase": "Phase 1 / Phase 2",
-        "conditions": "Aneurysmal Subarachnoid Hemorrhage",
-        "intervention": "Tirofiban, Placebo",
-        "url": "https://clinicaltrials.gov/study/NCT07493577"
+        "id": "NCT07703514",
+        "title": "Safety and Immunogenicity of Chimeric Hemagglutinin mRNA Vaccine Candidates",
+        "source": "National Institute of Allergy and Infectious Diseases (NIAID)",
+        "date": "2026-12-11",
+        "phase": "Phase 1",
+        "conditions": "Influenza",
+        "intervention": "cH15/3, cH4/3",
+        "url": "https://clinicaltrials.gov/study/NCT07703514"
       },
       {
         "kind": "trial",
-        "id": "NCT07920952",
-        "title": "Effects of Ad Libitum Ultra-Processed Diet on Brain Dopamine in Humans",
-        "source": "National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK)",
-        "date": "2026-12-03",
-        "phase": "N/A",
-        "conditions": "Healthy Volunteers",
-        "intervention": "[11C] raclopride, liquid nutritive stimulus",
-        "url": "https://clinicaltrials.gov/study/NCT07920952"
+        "id": "NCT06252610",
+        "title": "PET/MRI of Primary Sclerosing Cholangitis",
+        "source": "Massachusetts General Hospital",
+        "date": "2026-12-10",
+        "phase": "",
+        "conditions": "PSC",
+        "intervention": "Radiotracer Injection, Contrast Media, Magnetic Resonance",
+        "url": "https://clinicaltrials.gov/study/NCT06252610"
       },
       {
         "kind": "trial",
-        "id": "NCT07158606",
-        "title": "Understanding Treatment Outcomes and Immunologic Mechanisms in Altuviiio Immune Tolerance Induction",
-        "source": "Versiti Blood Health",
-        "date": "2026-12-01",
-        "phase": "Phase 4",
-        "conditions": "Hemophilia A With Inhibitor",
-        "intervention": "efanesoctacog alpha, Emicizumab",
-        "url": "https://clinicaltrials.gov/study/NCT07158606"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07247006",
-        "title": "Ketamine-Assisted Psychotherapy for Treatment-Resistant Depression",
-        "source": "University of Rochester",
-        "date": "2026-12-01",
+        "id": "NCT07169617",
+        "title": "Testing the SurVaxM Vaccine for Lung Cancer Prevention",
+        "source": "National Cancer Institute (NCI)",
+        "date": "2026-12-10",
         "phase": "Phase 2",
-        "conditions": "Treatment Resistant Depression (TRD), Chronic Pain",
-        "intervention": "Ketamine hydrochloride injection",
-        "url": "https://clinicaltrials.gov/study/NCT07247006"
+        "conditions": "Lung Carcinoma",
+        "intervention": "Biospecimen Collection, Montanide ISA 51 VG",
+        "url": "https://clinicaltrials.gov/study/NCT07169617"
       },
       {
         "kind": "trial",
-        "id": "NCT07938294",
-        "title": "Sotatercept in the Treatment of Methamphetamine-Associated Pulmonary Arterial Hypertension",
-        "source": "Oregon Health and Science University",
-        "date": "2026-12-01",
+        "id": "NCT07981363",
+        "title": "Personalized Thromboelastography-Guided Thromboprophylaxis After Endovascular Revascularization for Peripheral Artery Disease",
+        "source": "Massachusetts General Hospital",
+        "date": "2026-12-10",
         "phase": "Phase 4",
-        "conditions": "Pulmonary Arterial Hypertension (PAH), Methamphetamine Use Disorder",
-        "intervention": "Sotatercept",
-        "url": "https://clinicaltrials.gov/study/NCT07938294"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07923734",
-        "title": "Study of Electrocardiogram (ECG) Safety of Sezaby in Neonatal Seizures",
-        "source": "Sun Pharma Advanced Research Company Limited",
-        "date": "2026-12-01",
-        "phase": "Phase 4",
-        "conditions": "Neonatal Seizure",
-        "intervention": "Sezaby",
-        "url": "https://clinicaltrials.gov/study/NCT07923734"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07972458",
-        "title": "A Phase 1/2 Study of IAM217 in Advanced/Metastatic Cancers",
-        "source": "Iambic Therapeutics, Inc",
-        "date": "2026-12-01",
-        "phase": "Phase 1 / Phase 2",
-        "conditions": "Advanced and/or Metastatic Solid Cancers, Triple Negative Breast Cancer (TNBC), Uterine Carcinosarcoma",
-        "intervention": "IAM217",
-        "url": "https://clinicaltrials.gov/study/NCT07972458"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07925801",
-        "title": "Relacorilant in Patients With Poorly Controlled Type 2 Diabetes and Autonomous Cortisol Secretion",
-        "source": "The University of Texas Health Science Center at San Antonio",
-        "date": "2026-12-01",
-        "phase": "Phase 1 / Phase 2",
-        "conditions": "Type 2 Diabetes, Hypercortisolism",
-        "intervention": "Relacorilant",
-        "url": "https://clinicaltrials.gov/study/NCT07925801"
+        "conditions": "Peripheral Arterial Disease, Thrombosis, Stenosis of Artery",
+        "intervention": "Aspirin, Clopidogrel",
+        "url": "https://clinicaltrials.gov/study/NCT07981363"
       }
     ]
   }

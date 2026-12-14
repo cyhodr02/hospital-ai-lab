@@ -1,18 +1,28 @@
 {
-  "updatedAt": "2026-12-07T13:50:20.717Z",
+  "updatedAt": "2026-12-14T05:11:00.932Z",
   "country": "Philippines",
   "window": {
-    "from": "2025-12-07",
-    "to": "2026-12-07"
+    "from": "2025-12-14",
+    "to": "2026-12-14"
   },
   "totals": {
     "surgery": 73,
     "drug": 17,
-    "disease": 372,
+    "disease": 377,
     "trials": 14
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43167473",
+        "title": "Robotic right adrenalectomy: a systematic review of study-level perioperative outcomes and \"how I do it\" technical guide on behalf of TROGSS - The Robotic Global Surgical Society",
+        "source": "J Robot Surg",
+        "date": "2026-12-11",
+        "authors": "Fantola G, Pizzolon C, Martí MBE et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43167473/",
+        "doi": "10.1007/s11701-026-04226-3"
+      },
       {
         "kind": "paper",
         "id": "PMID 43145004",
@@ -122,16 +132,6 @@
         "authors": "Ramirez-Paliza Y, Kasimieh O, Sanha V et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42714791/",
         "doi": "10.1007/s11255-026-05383-y"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42750301",
-        "title": "Current status of fertility preservation for borderline ovarian tumor in Asian regions: results from ASGO-special task force for fertility preservation; part I. Fertility-sparing treatment for borderline ovarian tumor",
-        "source": "J Gynecol Oncol",
-        "date": "2026-09-07",
-        "authors": "Kuji S, Muhammad S, Kumari S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42750301/",
-        "doi": "10.3802/jgo.2027.38.e24"
       }
     ],
     "drug": [
@@ -259,6 +259,66 @@
     "disease": [
       {
         "kind": "paper",
+        "id": "PMID 43181407",
+        "title": "The need for a neonatal bilirubin screening program in the Philippines",
+        "source": "Semin Perinatol",
+        "date": "2026-12-13",
+        "authors": "Villanueva-Uy MET, Mantaring Iii JBV, Velasco BAE",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43181407/",
+        "doi": "10.1016/j.semperi.2026.152340"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43166926",
+        "title": "The risk factors and long-term burden of lower respiratory infections, an observational multinational community-cohort study in 25 high-, middle- and low-income countries: The Prospective Urban Rural Epidemiology (PURE) study",
+        "source": "Eur Respir J",
+        "date": "2026-12-10",
+        "authors": "Duong M, Islam S, Rangarajan S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43166926/",
+        "doi": "10.1183/13993003.00701-2025"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43164085",
+        "title": "Care Bundle Delivery and In-Hospital Outcomes in Intracerebral Hemorrhage: An International Registry-Based Analysis",
+        "source": "Stroke",
+        "date": "2026-12-10",
+        "authors": "Aslan T, Neto GAM, de Souza AC et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43164085/",
+        "doi": "10.1161/STROKEAHA.126.057043"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43155972",
+        "title": "Beyond comparison: rethinking the use of dalys in radiation-related cancer risk assessment",
+        "source": "J Radiol Prot",
+        "date": "2026-12-09",
+        "authors": "Isla AGA, Gillespie JC, Torres MKB et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155972/",
+        "doi": "10.1088/1361-6498/aec3af"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43150553",
+        "title": "Corruption as a structural correlate of global cancer outcomes",
+        "source": "J Natl Cancer Inst",
+        "date": "2026-12-07",
+        "authors": "Menon TP, Jella TK, Swami N et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43150553/",
+        "doi": "10.1093/jnci/djag482"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43148590",
+        "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023",
+        "source": "Lancet Rheumatol",
+        "date": "2026-12-07",
+        "authors": "GBD 2023 Low Back Pain Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148590/",
+        "doi": "10.1016/S2665-9913(26)00281-X"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43137837",
         "title": "Japanese quail farming in the tropics: a 2019 baseline survey of production systems, management practices, and economic performance in CALABARZON, Philippines",
         "source": "Trop Anim Health Prod",
@@ -276,6 +336,16 @@
         "authors": "Burn H, Hoffman J, Kanwar T et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43137564/",
         "doi": "10.1002/14651858.CD016304.pub2"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43159086",
+        "title": "Pregnancy, Peripartum, and Neonatal Outcomes in Women With Myasthenia Gravis",
+        "source": "JAMA Netw Open",
+        "date": "2026-12-01",
+        "authors": "Breiner A, Matic A, Talarico R et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43159086/",
+        "doi": "10.1001/jamanetworkopen.2026.48078"
       },
       {
         "kind": "paper",
@@ -306,76 +376,6 @@
         "authors": "Harrington B, Selim J, Perias GAS et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43115258/",
         "doi": "10.1002/pmf2.70501"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42410685",
-        "title": "Harnessing Wild Peanut Genetic Resources for Field Resistance to Tomato Spotted Wilt and Late Leaf Spot Diseases",
-        "source": "Plant Dis",
-        "date": "2026-11-26",
-        "authors": "Maharjan N, Culbreath AK, Gonzales MC et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42410685/",
-        "doi": "10.1094/PDIS-02-26-0339-RE"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42985640",
-        "title": "Symptomatic Vertebral Artery Loop Formations: A Scoping Review of Epidemiology, Pathogenesis, and Treatment",
-        "source": "Neurosurg Pract",
-        "date": "2026-11-05",
-        "authors": "Tiangco DAL, Sih IMY",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42985640/",
-        "doi": "10.1227/neuprac.0000000000000322"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42970911",
-        "title": "Artificial intelligence-enabled interventions for smoking cessation: a systematic review and meta-analysis of randomised controlled trials",
-        "source": "Int J Med Inform",
-        "date": "2026-10-29",
-        "authors": "Adebisi YA, Alhur AA, Ogunkola IO et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42970911/",
-        "doi": "10.1016/j.ijmedinf.2026.106788"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42836822",
-        "title": "Acquisition of novel arrays via horizontal gene transfer rewires CRISPR-mediated defense in Pseudomonas aeruginosa",
-        "source": "J Bacteriol",
-        "date": "2026-10-06",
-        "authors": "Malaluan RPP, Dy RLV",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42836822/",
-        "doi": "10.1128/jb.00339-26"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42754841",
-        "title": "Artificial Intelligence in Extended Reality and Digital Rehabilitation Technologies for Fall Prevention in Older Adults: A Rapid Review of the Evidence",
-        "source": "NeuroRehabilitation",
-        "date": "2026-09-17",
-        "authors": "Haris M, Martins BA, Cai B et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42754841/",
-        "doi": "10.1177/10538135261488430"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42703794",
-        "title": "Transition of children with chronic gastrointestinal and liver disease to adult care: A multicentre Asian survey of paediatric gastroenterologists",
-        "source": "J Pediatr Gastroenterol Nutr",
-        "date": "2026-09-07",
-        "authors": "Ee SC, Vimalesvaran S, Lee WS et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42703794/",
-        "doi": "10.1002/jpn3.70561"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42538856",
-        "title": "A mechanistic model integrating multi-source data for operational prediction of rice sheath blight at regional scale",
-        "source": "Pest Manag Sci",
-        "date": "2026-08-01",
-        "authors": "Tian Y, Jin Z, Darvishzadeh R et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42538856/",
-        "doi": "10.1002/ps.71147"
       }
     ],
     "trials": [

@@ -1,18 +1,38 @@
 {
-  "updatedAt": "2026-12-07T13:50:20.717Z",
+  "updatedAt": "2026-12-14T05:11:00.932Z",
   "country": "Russia",
   "window": {
-    "from": "2025-12-07",
-    "to": "2026-12-07"
+    "from": "2025-12-14",
+    "to": "2026-12-14"
   },
   "totals": {
-    "surgery": 382,
-    "drug": 87,
-    "disease": 829,
-    "trials": 8
+    "surgery": 389,
+    "drug": 92,
+    "disease": 845,
+    "trials": 7
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43170997",
+        "title": "22-Fr minimally invasive (MiLEP) versus 26-Fr standard endoscopic laser enucleation of the prostate: a prospective multicenter comparative study",
+        "source": "World J Urol",
+        "date": "2026-12-11",
+        "authors": "Perri D, Costi C, Besana U et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43170997/",
+        "doi": "10.1007/s00345-026-06984-z"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43149898",
+        "title": "Robot-assisted versus laparoscopic common bile duct exploration for choledocholithiasis: a systematic review and meta-analysis of comparative studies",
+        "source": "J Robot Surg",
+        "date": "2026-12-08",
+        "authors": "Sadek MNR, Mohammed MR, Khazali MH et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43149898/",
+        "doi": "10.1007/s11701-026-04314-4"
+      },
       {
         "kind": "paper",
         "id": "PMID 43143136",
@@ -35,6 +55,26 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43176630",
+        "title": "Intra-Arterial Co-Transplantation of Mesenchymal Stromal Cells and Neural Precursor Cells Promotes Early Lesion Reduction After Experimental Ischemic Stroke in Rats",
+        "source": "Cells",
+        "date": "2026-12-02",
+        "authors": "Namestnikova D, Cherkashova E, Samoilova E et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43176630/",
+        "doi": "10.3390/cells15232201"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43175414",
+        "title": "Management of Recurrent Gynecological Bleeding in a Patient Supported with a Left Ventricular Assist Device",
+        "source": "J Clin Med",
+        "date": "2026-12-02",
+        "authors": "Simonenko M, Komlichenko E, Kohreidze N et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43175414/",
+        "doi": "10.3390/jcm15239463"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42969321",
         "title": "Robot-Assisted Radical Prostatectomy Using the Hugo RAS System: The First 15 Cases by a First-Year Novice Surgeon Without Prior Console Experiences",
         "source": "Int J Med Robot",
@@ -42,6 +82,16 @@
         "authors": "Yang CH, Barbulescu DV, Marian L et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42969321/",
         "doi": "10.1002/rcs.70249"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43176277",
+        "title": "The Diagnostic Potential of MicroRNAs in Type 1 Diabetes: A Meta-Analysis of Studies",
+        "source": "Int J Mol Sci",
+        "date": "2026-11-30",
+        "authors": "Marakhovskaya T, Bolbat A, Glushkova O et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43176277/",
+        "doi": "10.3390/ijms272310838"
       },
       {
         "kind": "paper",
@@ -82,59 +132,19 @@
         "authors": "Eftekharian S, Rastkar S",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43057549/",
         "doi": "10.1016/j.pdpdt.2026.105723"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43088944",
-        "title": "Endoscopic OCT with Attenuation Mapping for In Vivo Assessment of \"Thin Endometrium\" State: A Descriptive Case Series",
-        "source": "Diagnostics (Basel)",
-        "date": "2026-11-18",
-        "authors": "Gubarkova EV, Potapov AL, Sovetsky AA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43088944/",
-        "doi": "10.3390/diagnostics16223863"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43039234",
-        "title": "A Multicenter Study of Allogeneic Hematopoietic Stem Cell Transplantation in Nijmegen Breakage Syndrome with Conditioning Regimen Based on Reduced Doses of Treosulfan",
-        "source": "Transplant Cell Ther",
-        "date": "2026-11-16",
-        "authors": "Laberko A, Skorobogatova E, Slesarchuk O et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43039234/",
-        "doi": "10.1016/j.jtct.2026.11.030"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43081291",
-        "title": "Posterior Mediastinal Müllerian Cyst (Hattori's Cyst): A Case Report and Review of Pathogenesis and Diagnostic Features",
-        "source": "Pathophysiology",
-        "date": "2026-11-13",
-        "authors": "Berikkhanov Z, Bekchintaeva S, Akulov Z et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43081291/",
-        "doi": "10.3390/pathophysiology33040086"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43028564",
-        "title": "Machine-Learning-Assisted Risk Stratification for Tuberculosis Infection in High-Risk Groups Receiving Immunosuppressive Therapy",
-        "source": "Diagnostics (Basel)",
-        "date": "2026-11-09",
-        "authors": "Starshinova A, Sabirova A, Koroteeva O et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43028564/",
-        "doi": "10.3390/diagnostics16213693"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42994553",
-        "title": "Accuracy of robotic computer-assisted implant surgery in fully edentulous patients: a systematic review and meta-analysis",
-        "source": "J Dent",
-        "date": "2026-11-06",
-        "authors": "Zhu Y, Unkovskiy A, Chen J et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42994553/",
-        "doi": "10.1016/j.jdent.2026.107155"
       }
     ],
     "drug": [
+      {
+        "kind": "paper",
+        "id": "PMID 42873487",
+        "title": "Safety and Efficacy of Acute Normovolemic Hemodilution in Female Patients: A Secondary Analysis of the ANH Trial",
+        "source": "JAMA Surg",
+        "date": "2026-12-01",
+        "authors": "Pruna A, Scandroglio AM, Lei C et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42873487/",
+        "doi": "10.1001/jamasurg.2026.4786"
+      },
       {
         "kind": "paper",
         "id": "PMID 43056654",
@@ -154,6 +164,16 @@
         "authors": "Mauras N, Skorodok Y, Iotova V et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42372104/",
         "doi": "10.1210/clinem/dgag260"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43168396",
+        "title": "[Personalized interval normobaric hypoxic-hyperoxic training with biofeedback in the treatment of chronic prostatitis: focus on prostate-specific antigen dynamics and autonomic status]",
+        "source": "Urologiia",
+        "date": "2026-11-01",
+        "authors": "Makhov M K, Miziev I A, Musukaeva A B et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43168396/",
+        "doi": "10.18565/urology.2026.5.35-38"
       },
       {
         "kind": "paper",
@@ -234,29 +254,89 @@
         "authors": "Vergote I, Cibula D, Powell M et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42705254/",
         "doi": "10.1016/S1470-2045(26)00223-8"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42695588",
-        "title": "Pre-Seasonal Treatment With Recombinant Carrier-Based Birch Vaccine Improves Birch Pollen Allergy",
-        "source": "Allergy",
-        "date": "2026-09-04",
-        "authors": "Khaitov MR, Byazrova MG, Smolnikov EV et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42695588/",
-        "doi": "10.1111/all.70504"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42742547",
-        "title": "[Comparative analysis of comprehensive treatment outcomes in patients with chronic bacterial prostatitis with the addition of the multicomponent complex AndrOPREN]",
-        "source": "Urologiia",
-        "date": "2026-09-01",
-        "authors": "Chelidze I D, Bryanskikh E P, Kindarov I Z et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42742547/",
-        "doi": ""
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43166926",
+        "title": "The risk factors and long-term burden of lower respiratory infections, an observational multinational community-cohort study in 25 high-, middle- and low-income countries: The Prospective Urban Rural Epidemiology (PURE) study",
+        "source": "Eur Respir J",
+        "date": "2026-12-10",
+        "authors": "Duong M, Islam S, Rangarajan S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43166926/",
+        "doi": "10.1183/13993003.00701-2025"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43160544",
+        "title": "Advanced Calcium Modification Strategies in Coronary Chronic Total Occlusions Percutaneous Coronary Interventions: Analysis from the PROGRESS-CTO registry",
+        "source": "Am J Cardiol",
+        "date": "2026-12-09",
+        "authors": "Carvalho PEP, Konstantinos S, Strepkos D et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43160544/",
+        "doi": "10.1016/j.amjcard.2026.11.047"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43160540",
+        "title": "Comparison of Post-Dilation Strategies Following Provisional Coronary Bifurcation Stenting: Insights From the PROGRESS-BIFURCATION Registry",
+        "source": "Am J Cardiol",
+        "date": "2026-12-09",
+        "authors": "Vichos T, Tsourous M, Akyel A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43160540/",
+        "doi": "10.1016/j.amjcard.2026.12.010"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43155340",
+        "title": "Bat-associated chigger mites (Acariformes: Trombiculidae) in Russia and Central Asia: species composition, multiparasitism and DNA barcoding",
+        "source": "Exp Appl Acarol",
+        "date": "2026-12-08",
+        "authors": "Kazakov DV, Stekolnikov AA, Sheykin SD et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43155340/",
+        "doi": "10.1007/s10493-026-01216-w"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43177327",
+        "title": "Calibration-Aware Task-Sufficient Sensing for Robust Control of a Nonlinear Reactor with Actuator Uncertainty",
+        "source": "Sensors (Basel)",
+        "date": "2026-12-07",
+        "authors": "Wang S, Javed M",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43177327/",
+        "doi": "10.3390/s26237745"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43149775",
+        "title": "The prevalence of mirror-image building blocks in glycobiology",
+        "source": "Nat Rev Chem",
+        "date": "2026-12-07",
+        "authors": "Derda R, Lowary TL, Molinaro A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43149775/",
+        "doi": "10.1038/s41570-026-00896-7"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43148590",
+        "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023",
+        "source": "Lancet Rheumatol",
+        "date": "2026-12-07",
+        "authors": "GBD 2023 Low Back Pain Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148590/",
+        "doi": "10.1016/S2665-9913(26)00281-X"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43176377",
+        "title": "Beyond Proliferation: GLP-1 Receptor Agonists and Biliary Epithelial Regeneration",
+        "source": "Int J Mol Sci",
+        "date": "2026-12-03",
+        "authors": "Lee AA, Khotina VA, Kashirskikh DA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43176377/",
+        "doi": "10.3390/ijms272310939"
+      },
       {
         "kind": "paper",
         "id": "PMID 43132220",
@@ -289,16 +369,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43102519",
-        "title": "Short term outcomes of bladder stone treatment alone or with concomitant prostate surgery in the BLAST registry",
-        "source": "World J Urol",
-        "date": "2026-11-27",
-        "authors": "Giulioni C, Gauhar V, Yuen SKK et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43102519/",
-        "doi": "10.1007/s00345-026-06933-w"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 43135551",
         "title": "The role of the clinical pharmacist in contrast media safety assessment",
         "source": "Explor Res Clin Soc Pharm",
@@ -306,76 +376,6 @@
         "authors": "Kovačević T, Stijaković J, Barišić V et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43135551/",
         "doi": "10.1016/j.rcsop.2026.100880"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43072621",
-        "title": "High Prevalence of Retinal Ischemic Perivascular Lesions in Central Serous Chorioretinopathy Patients",
-        "source": "Am J Ophthalmol",
-        "date": "2026-11-23",
-        "authors": "Maltsev DS, Kulikov AN, Kalinicheva YA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43072621/",
-        "doi": "10.1016/j.ajo.2026.11.015"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43072473",
-        "title": "Alexander Lyubishchev and the issues of evolutionary theory. What should a modern theory of evolution look like?",
-        "source": "Biosystems",
-        "date": "2026-11-23",
-        "authors": "Melkikh AV, Sukhoverkhov AV",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43072473/",
-        "doi": "10.1016/j.biosystems.2026.106027"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43068966",
-        "title": "Rewritable Chirality of Metasurfaces with Permittivity-Asymmetric Flatband Quasi-Bound States in the Continuum",
-        "source": "Adv Sci (Weinh)",
-        "date": "2026-11-22",
-        "authors": "Jiang T, Hu H, Gryb D et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43068966/",
-        "doi": "10.1002/advs.78870"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42950173",
-        "title": "KEYNOTE-867: A Phase III, Randomized, Double-Blind Study of Stereotactic Body Radiotherapy With Pembrolizumab for Unresected Stage I or II Non-Small Cell Lung Cancer",
-        "source": "J Clin Oncol",
-        "date": "2026-10-28",
-        "authors": "Jabbour SK, Sótér S, Eaton M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42950173/",
-        "doi": "10.1200/JCO-26-00404"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42740441",
-        "title": "Prevalence of urinary incontinence and pelvic organ prolapse among women in Armenia: a nationwide cross-sectional survey using the Armenian Pelvic Floor Bother Questionnaire",
-        "source": "Curr Opin Obstet Gynecol",
-        "date": "2026-10-27",
-        "authors": "Shadyan G, Badalian SS, Grigoryan Z et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42740441/",
-        "doi": "10.1097/GCO.0000000000001142"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42901429",
-        "title": "Temporal trends and outcomes of intravascular imaging in chronic total occlusion interventions: insights from the PROGRESS-CTO registry",
-        "source": "Int J Cardiol",
-        "date": "2026-10-20",
-        "authors": "Akyel A, Carvalho PEP, Vichos T et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42901429/",
-        "doi": "10.1016/j.ijcard.2026.134997"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42894801",
-        "title": "Automated segmentation and clinical characterization of layered plaque in intracoronary optical coherence tomography",
-        "source": "Int J Cardiol Heart Vasc",
-        "date": "2026-10-09",
-        "authors": "van der Waerden RGA, van der Zande JL, Saitta S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42894801/",
-        "doi": "10.1016/j.ijcha.2026.102025"
       }
     ],
     "trials": [
@@ -428,7 +428,7 @@
         "id": "NCT07575867",
         "title": "CLOT-LESS - CLOsure Tailored: LEss Antithrombotic Strategy After LAAC for Stroke Prevention",
         "source": "National Medical Research Center for Therapy and Preventive Medicine",
-        "date": "2026-04-01",
+        "date": "2026-04-14",
         "phase": "",
         "conditions": "Atrial Fibrillation, Stroke Prevention in Patients With Atrial Fibrillation, Left Atrial Appendage Closure",
         "intervention": "Left Atrial Appendage Closure, Apixaban 2.5 mg BID",
@@ -455,17 +455,6 @@
         "conditions": "Vulvar Lichen Sclerosus",
         "intervention": "Dynamic Quadripolar Radiofrequency (DQRF), Topical high-potency corticosteroid",
         "url": "https://clinicaltrials.gov/study/NCT07363733"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07595003",
-        "title": "Efficacy, Safety, and Tolerability of 4-MUST, 128 mg Tablets in Chronic Cholecystitis and Biliary Dyskinesia",
-        "source": "Valenta Pharm JSC",
-        "date": "2025-12-12",
-        "phase": "Phase 3",
-        "conditions": "Chronic Cholecystitis, Biliary Dyskinesia",
-        "intervention": "4-MUST, Placebo",
-        "url": "https://clinicaltrials.gov/study/NCT07595003"
       }
     ]
   }
