@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-14T20:32:40.949Z",
-  "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스",
+  "updatedAt": "2026-12-14T22:20:25.579Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · AI타임스 · 한국경제 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "의약품 개발에 AI 쓸 때 지켜야 할 원칙…식약처, 첫 가이드라인 제정",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045463",
+      "source": "청년의사",
+      "pubDate": "2026-12-15T06:12:17.000Z"
+    },
+    {
+      "title": "병원 문 나선 환자, 누가 돌볼까…서울의료원 'AI 연속진료' 모색",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045457",
+      "source": "청년의사",
+      "pubDate": "2026-12-15T06:07:09.000Z"
+    },
+    {
+      "title": "빅파마, AI 신약개발 경쟁 가속···후보물질 발굴 기간도 단축",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416367",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-15T06:02:04.000Z"
+    },
+    {
+      "title": "선진입 의료기술 후속 평가 ‘법적 분쟁’ 빈번...권리구제·제도 보완 과제",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018856",
+      "source": "의학신문",
+      "pubDate": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "title": "[기획] AI 시대, 약국은 어떻게 달라져야 하는가",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551271",
+      "source": "약사공론",
+      "pubDate": "2026-12-15T05:55:00.000Z"
+    },
+    {
+      "title": "장비 경쟁 넘어 ‘운영 효율화·인바운드’로…코리아더마 2026 달군 병원 DX 솔루션",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018858",
+      "source": "의학신문",
+      "pubDate": "2026-12-15T05:50:00.000Z"
+    },
+    {
+      "title": "AI바이오·메디시티대구협의회, 17일 보건의료 공동포럼 개최",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018855",
+      "source": "의학신문",
+      "pubDate": "2026-12-15T05:46:59.000Z"
+    },
+    {
+      "title": "[반려동물] \"집 비운 사이 발 핥고 귀 긁는 모습 기록\"…펫업계 파고든 AI",
+      "link": "https://www.yna.co.kr/view/AKR20261214129100030",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-14T22:00:03.000Z"
+    },
     {
       "title": "운동 돕던 재활로봇…인지재활에 낙상 예방까지 넘본다",
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172543",
@@ -174,7 +222,9 @@
       "title": "'AI 활용 의약품 개발' 가이드라인 마련",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018775",
       "source": "의학신문",
-      "pubDate": "2026-12-14T10:24:03.000Z"
+      "pubDate": "2026-12-14T10:24:03.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "애브비 AI 신약 디자인 협력 제휴",
@@ -6355,58 +6405,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=422593",
       "source": "메디파나뉴스",
       "pubDate": "2026-11-25T08:41:13.000Z"
-    },
-    {
-      "title": "[in-터뷰] \"자궁경부암 AI 검진으로 의료 접근성 높여 글로벌 시장 개척\"",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242831",
-      "source": "라포르시안",
-      "pubDate": "2026-11-25T08:28:34.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "대웅 영업·관리 씨어스 \"광주 거점으로 씽크 전국 확장\"",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172141",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-25T06:19:28.000Z"
-    },
-    {
-      "title": "대구가톨릭대병원 김준영 교수, 정형외과초음파학회 우수 학술상",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017242",
-      "source": "의학신문",
-      "pubDate": "2026-11-25T06:18:44.000Z"
-    },
-    {
-      "title": "양산부산대병원, AI 기반 의료혁신 연구 심포지엄 개최",
-      "link": "https://www.yna.co.kr/view/AKR20261125127000052",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-25T06:12:09.000Z"
-    },
-    {
-      "title": "사용기한 지난 습윤밴드 판매…약국 30만원 합의에 의견 분분",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549813",
-      "source": "약사공론",
-      "pubDate": "2026-11-25T05:53:00.000Z",
-      "popular": true,
-      "rank": 5
-    },
-    {
-      "title": "충북TP 입주기업, AI로 역노화 장내미생물 치료제 개발나서",
-      "link": "https://www.yna.co.kr/view/AKR20261125108100064",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-25T05:06:49.000Z"
-    },
-    {
-      "title": "AI 로봇 사고 나면 누구 책임?…\"車처럼 '식별번호' 달고 책임보험 의무화 해야\"",
-      "link": "https://www.newsis.com/view/NISX20261125_0003882590",
-      "source": "뉴시스",
-      "pubDate": "2026-11-25T05:02:47.000Z"
-    },
-    {
-      "title": "우주서 세포 배양하고 AI로 위성 관제…우주신기술 4건 신규 지정",
-      "link": "https://www.newsis.com/view/NISX20261125_0003882160",
-      "source": "뉴시스",
-      "pubDate": "2026-11-25T04:30:00.000Z"
     }
   ]
 }
