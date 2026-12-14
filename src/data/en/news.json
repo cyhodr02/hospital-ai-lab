@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-14T20:56:51.958Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · TechCrunch · Radiology Business · The Verge · WIRED · MIT Technology Review · The New York Times · NEJM AI · The Guardian · BBC News · Healthcare Business Today",
+  "updatedAt": "2026-12-14T22:50:57.996Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · The Verge · TechCrunch · NEJM AI · WIRED · The New York Times · MIT Technology Review · The Guardian · BBC News · Radiology Business · Healthcare Business Today",
   "items": [
+    {
+      "title": "UnitedHealth’s new AI frontier: Litigation",
+      "link": "https://www.beckershospitalreview.com/legal-regulatory-issues/unitedhealths-new-ai-frontier-litigation/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-14T22:38:45.000Z"
+    },
+    {
+      "title": "Less treatment, more accurate AI: Breast cancer news to know",
+      "link": "https://www.beckershospitalreview.com/research-analysis/less-treatment-more-accurate-ai-what-to-know-from-sabcs-2026/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-14T22:25:41.000Z"
+    },
     {
       "title": "Apple rolls out AI-powered Health app, adds lab test purchasing",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/disruptors/apple-rolls-out-ai-powered-health-app-adds-lab-test-purchasing/",
