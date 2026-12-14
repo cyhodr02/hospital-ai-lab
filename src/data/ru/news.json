@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-14T15:30:37.076Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-14T17:10:11.398Z",
+  "source": "Медвестник · Vademecum · Doctor Piter · Rusbase · Ведомости · iXBT · Фармвестник · Росздравнадзор · Московский комсомолец",
   "items": [
+    {
+      "title": "Татарстанцам рассказали, заменит ли ИИ врача",
+      "link": "https://kazan.mk.ru/social/2026/12/14/tatarstancam-rasskazali-zamenit-li-ii-vracha.html",
+      "source": "Московский комсомолец",
+      "pubDate": "2026-12-14T16:30:00.000Z"
+    },
+    {
+      "title": "«Яндекс» разработал ИИ-тренажёр для развития речи — нейросеть подбирает индивидуальные упражнения",
+      "link": "https://rb.ru/news/yandeks-razrabotal-ii-trenazhyor-dlya-razvitiya-rechi-nejroset-podbiraet-individualnye-uprazhneniya/",
+      "source": "Rusbase",
+      "pubDate": "2026-12-14T15:30:00.000Z"
+    },
     {
       "title": "В Госдуме предложили создать единого оператора для перераспределения лекарств",
       "link": "https://www.zdrav.ru/news/1108217-v-gosdume-predlozhili-sozdat-edinogo-operatora-dlya-pereraspredeleniya-lekarstv",
