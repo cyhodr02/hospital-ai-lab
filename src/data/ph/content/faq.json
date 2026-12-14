@@ -97,5 +97,12 @@
     "sources": [
       "https://lawphil.net/statutes/repacts/ra2012/ra_10175_2012.html"
     ]
+  },
+  {
+    "question": "Kapag AI vendor ang magpoproseso ng datos ng pasyente, sino pa rin ang may pananagutan sa ilalim ng Data Privacy Act?",
+    "answer": "Sa Republic Act 10173, Section 14, puwedeng ipasa ng personal information controller ang pagproseso sa ibang partido, pero nananatili sa controller ang pananagutan na may tamang safeguard para manatiling kumpidensyal ang impormasyon at masunod ang batas. Sa Section 21, responsable rin ang controller sa impormasyong ipinasa sa third party, at dapat may itinalagang taong accountable. Ang sensitibong datos ay may sariling mahigpit na kondisyon sa Section 13. Pangkalahatang impormasyon ito at hindi legal advice; itanong sa DPO.",
+    "sources": [
+      "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
+    ]
   }
 ]
