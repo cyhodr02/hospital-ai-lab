@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-14T03:47:48.997Z",
+  "updatedAt": "2026-12-14T08:32:21.817Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Rentetan Serangan Siber Lumpuhkan Layanan Global, AI Biang Keroknya?",
+      "link": "https://www.cnnindonesia.com/teknologi/20261214142533-185-1438641/rentetan-serangan-siber-lumpuhkan-layanan-global-ai-biang-keroknya",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-14T07:31:54.000Z"
+    },
+    {
+      "title": "Janji Prabowo di Forum Bisnis AS: Pangkas BUMN hingga Efisiensi dengan AI",
+      "link": "https://katadata.co.id/berita/industri/6b1f814fc995d/janji-prabowo-di-forum-bisnis-as-pangkas-bumn-hingga-efisiensi-dengan-ai",
+      "source": "Katadata",
+      "pubDate": "2026-12-14T05:40:00.000Z"
+    },
+    {
+      "title": "AI ARTEX Diduga Dipakai Bobol CIA dan Sistem Ujian AS, Kini Data SMK Indonesia",
+      "link": "https://katadata.co.id/digital/teknologi/6b1f810b0abf2/ai-artex-diduga-dipakai-bobol-cia-dan-sistem-ujian-as-kini-data-smk-indonesia",
+      "source": "Katadata",
+      "pubDate": "2026-12-14T05:39:00.000Z"
+    },
+    {
+      "title": "Bak Pandemi, Perusahaan Keamanan Kewalahan Hadapi Serangan AI",
+      "link": "https://inet.detik.com/security/d-8796954/bak-pandemi-perusahaan-keamanan-kewalahan-hadapi-serangan-ai",
+      "source": "detikINET",
+      "pubDate": "2026-12-14T04:45:57.000Z"
+    },
+    {
+      "title": "Serangan Siber Kian Masif, PM Australian Mengadu ke Bos-bos AI",
+      "link": "https://www.cnnindonesia.com/teknologi/20261214110404-192-1438516/pm-australia-bertemu-bos-ai-minta-bantuan-hadapi-serangan-siber",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-14T04:13:12.000Z"
+    },
+    {
+      "title": "OpenAI Rilis GPT-6.3 Astra, Seberapa Andal Bikin Video dan Animasi?",
+      "link": "https://www.liputan6.com/tekno/read/8353175/openai-rilis-gpt-63-astra-seberapa-andal-bikin-video-dan-animasi",
+      "source": "Liputan6",
+      "pubDate": "2026-12-14T03:52:50.000Z"
+    },
     {
       "title": "Huawei Pura X Max Punya AI Pose Ideas, Bantu Gak Mati Gaya Saat Foto",
       "link": "https://inet.detik.com/consumer/d-8796924/huawei-pura-x-max-punya-ai-pose-ideas-bantu-gak-mati-gaya-saat-foto",
@@ -1765,42 +1801,6 @@
       "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8767450/singapura-kerek-proyeksi-ekonomi-2026-jadi-6-gara-gara-ai",
       "source": "detikFinance",
       "pubDate": "2026-11-24T07:12:32.000Z"
-    },
-    {
-      "title": "Peringatan Keras Pemuda Ajaib Usai AI Pecahkan Soal Matematika Tersulit",
-      "link": "https://inet.detik.com/cyberlife/d-8767301/peringatan-keras-pemuda-ajaib-usai-ai-pecahkan-soal-matematika-tersulit",
-      "source": "detikINET",
-      "pubDate": "2026-11-24T06:15:52.000Z"
-    },
-    {
-      "title": "Era Baru Physical AI: Mengapa Kecepatan Prosesor Saja Tak Cukup untuk Menggerakkan Robot?",
-      "link": "https://www.liputan6.com/tekno/read/8341086/era-baru-physical-ai-mengapa-kecepatan-prosesor-saja-tak-cukup-untuk-menggerakkan-robot",
-      "source": "Liputan6",
-      "pubDate": "2026-11-24T06:06:32.000Z"
-    },
-    {
-      "title": "AI Superhuman Diprediksi Muncul Akhir 2027, Pekerja Manusia Terancam",
-      "link": "https://katadata.co.id/digital/teknologi/6b052835c20f4/ai-superhuman-diprediksi-muncul-akhir-2027-pekerja-manusia-terancam",
-      "source": "Katadata",
-      "pubDate": "2026-11-24T06:01:00.000Z"
-    },
-    {
-      "title": "Amazon dan eBay diminta hentikan jual mainan anak AI",
-      "link": "https://www.antaranews.com/berita/5874263/amazon-dan-ebay-diminta-hentikan-jual-mainan-anak-ai",
-      "source": "ANTARA",
-      "pubDate": "2026-11-24T05:13:11.000Z"
-    },
-    {
-      "title": "Kemenag integrasikan AI dan STEM dengan nilai-nilai agama di madrasah",
-      "link": "https://www.antaranews.com/berita/5874255/kemenag-integrasikan-ai-dan-stem-dengan-nilai-nilai-agama-di-madrasah",
-      "source": "ANTARA",
-      "pubDate": "2026-11-24T05:10:50.000Z"
-    },
-    {
-      "title": "AstraZeneca perluas deteksi kanker paru berbasis kecerdasan buatan",
-      "link": "https://www.antaranews.com/berita/5874251/astrazeneca-perluas-deteksi-kanker-paru-berbasis-kecerdasan-buatan",
-      "source": "ANTARA",
-      "pubDate": "2026-11-24T05:07:21.000Z"
     }
   ]
 }

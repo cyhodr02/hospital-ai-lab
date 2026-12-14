@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-13T23:13:33.411Z",
+  "updatedAt": "2026-12-14T08:31:37.423Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "HRlink расширяет применение ИИ в платформе управления опытом сотрудника",
+      "link": "https://www.cnews.ru/news/line/2026-12-14_hrlink_rasshiryaet_primenenie",
+      "source": "CNews",
+      "pubDate": "2026-12-14T08:20:00.000Z"
+    },
+    {
+      "title": "Полигон для ИИ-агента изнутри: изоляция, faketime, метрики и ночные прогоны",
+      "link": "https://habr.com/ru/companies/bitrix/articles/1119622/?utm_campaign=1119622&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-14T08:00:45.000Z"
+    },
+    {
+      "title": "Южноуральский бизнес в полтора раза чаще внедряет ИИ-инструменты в деловое общение",
+      "link": "https://www.cnews.ru/news/line/2026-12-14_yuzhnouralskij_biznes_v_poltora",
+      "source": "CNews",
+      "pubDate": "2026-12-14T07:57:00.000Z"
+    },
+    {
+      "title": "Ozon, «Лаборатория Касперского» и Positive Technologies рассказали, как ИИ изменил борьбу с киберугрозами в 2026 году",
+      "link": "https://www.cnews.ru/news/line/2026-12-14_ozonlaboratoriya_kasperskogo",
+      "source": "CNews",
+      "pubDate": "2026-12-14T07:44:00.000Z"
+    },
+    {
+      "title": "Ключевые риски использования ИИ в платформенных решениях в 2026 году",
+      "link": "https://www.cnews.ru/news/line/2026-12-14_klyuchevye_riski_ispolzovaniya",
+      "source": "CNews",
+      "pubDate": "2026-12-14T06:10:00.000Z"
+    },
+    {
+      "title": "Агенты ИИ не заменили разработчиков. Они создали новую роль уборщиков кода",
+      "link": "https://habr.com/ru/companies/codesrc_it/articles/1117924/?utm_campaign=1117924&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-14T05:00:27.000Z"
+    },
+    {
+      "title": "ИТ-компания KTS запустила платформу Agent Builder для внедрения ИИ-агентов в бизнес-процессы",
+      "link": "https://www.cnews.ru/news/line/2026-12-14_it-kompaniya_kts_zapustila",
+      "source": "CNews",
+      "pubDate": "2026-12-14T04:17:00.000Z"
+    },
     {
       "title": "Кибербез в эпоху ИИ: как случится кибергеддон",
       "link": "https://habr.com/ru/articles/1119624/?utm_campaign=1119624&utm_source=habrahabr&utm_medium=rss",
@@ -1759,48 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-11-30_k2_nejroteh_i_yadro_sozdayut",
       "source": "CNews",
       "pubDate": "2026-11-30T09:12:00.000Z"
-    },
-    {
-      "title": "Cloud.ru и «Аскона» объединяют технологии: облачные решения и ИИ повысят качество клиентского сервиса",
-      "link": "https://www.cnews.ru/news/line/2026-11-30_cloudru_i_askona_obedinyayut",
-      "source": "CNews",
-      "pubDate": "2026-11-30T09:05:00.000Z"
-    },
-    {
-      "title": "Программная инженерия 2.0: как учить разработчиков, когда код уже пишет нейросеть",
-      "link": "https://habr.com/ru/articles/1113912/?utm_campaign=1113912&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-30T08:37:30.000Z"
-    },
-    {
-      "title": "Cloud.ru и Axenix помогут бизнесу ускорить внедрение ИИ-агентов и работу с данными",
-      "link": "https://www.cnews.ru/news/line/2026-11-30_cloudru_i_axenix_pomogut_biznesu",
-      "source": "CNews",
-      "pubDate": "2026-11-30T08:33:00.000Z"
-    },
-    {
-      "title": "Создатель Heretic прекратил разработку инструмента для снятия ограничений с LLM",
-      "link": "https://habr.com/ru/articles/1113878/?utm_campaign=1113878&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-30T08:17:22.000Z"
-    },
-    {
-      "title": "Cloud.ru и ГК ФСК будут развивать ИИ-решения для строительного бизнеса",
-      "link": "https://www.cnews.ru/news/line/2026-11-30_cloudru_i_gk_fsk_budut_razvivat",
-      "source": "CNews",
-      "pubDate": "2026-11-30T08:15:00.000Z"
-    },
-    {
-      "title": "Как мы заменили каскад моделей одной нейросетью и ускорили расчёт карты осадков в пять раз",
-      "link": "https://habr.com/ru/companies/yandex/articles/1113172/?utm_campaign=1113172&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-11-30T08:00:03.000Z"
-    },
-    {
-      "title": "BPMSoft выпустила новую платформу 2.0 с вайб-кодингом и ИИ-агентами",
-      "link": "https://www.cnews.ru/news/line/2026-11-30_bpmsoft_vypustila_novuyu_platformu",
-      "source": "CNews",
-      "pubDate": "2026-11-30T07:46:00.000Z"
     }
   ]
 }
