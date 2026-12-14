@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-14T02:38:56.079Z",
+  "updatedAt": "2026-12-14T05:30:19.723Z",
   "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · CBnews · デジタル庁 · 日経クロステック · GIGAZINE",
   "items": [
+    {
+      "title": "AIが日常タスクにどれだけ役立つかを測定するベンチマーク「PSIVal」をMetaが発表、数年にわたって持続するタスクでの性能を測定可能",
+      "link": "https://gigazine.net/news/20261214-meta-psival/",
+      "source": "GIGAZINE",
+      "pubDate": "2026-12-14T03:25:00.000Z"
+    },
     {
       "title": "AIでアルツハイマー病の研究論文約1万4700本を調査したら著名な17の研究グループによる画像の使い回しが発覚",
       "link": "https://gigazine.net/news/20261214-reused-data-alzheimers-papers/",
