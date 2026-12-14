@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-14T17:15:20.574Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · NEJM AI · WIRED · The New York Times · BBC News · Healthcare Business Today · The Guardian · MIT Technology Review · TechCrunch",
+  "updatedAt": "2026-12-14T18:58:51.150Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · NEJM AI · WIRED · The New York Times · BBC News · Healthcare Business Today · The Guardian · MIT Technology Review · TechCrunch · The Verge",
   "items": [
+    {
+      "title": "Apple’s iOS 27.3 update expands Siri AI",
+      "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+      "source": "The Verge",
+      "pubDate": "2026-12-14T18:32:19.000Z"
+    },
+    {
+      "title": "The AI clone economy",
+      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Technology Review",
+      "pubDate": "2026-12-14T18:07:49.000Z"
+    },
     {
       "title": "77% of CFOs report surprise AI agent costs, but few are worried",
       "link": "https://www.beckershospitalreview.com/finance/77-of-cfos-report-surprise-ai-agent-costs-but-few-are-worried/",
