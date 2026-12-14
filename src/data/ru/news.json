@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T11:32:10.066Z",
-  "source": "Медвестник · Vademecum · iXBT · Ведомости · Zdrav.ru · Росздравнадзор · Doctor Piter · Фармвестник",
+  "updatedAt": "2026-12-14T13:15:05.635Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "В Госдуме предложили создать единого оператора для перераспределения лекарств",
@@ -567,15 +567,15 @@
       "pubDate": "2026-11-23T14:35:57.000Z"
     },
     {
-      "title": "Половина медорганизаций считает управление ИИ одной из главных уязвимостей",
-      "link": "https://medvestnik.ru/content/news/polovina-medorganizacii-schitaet-upravlenie-ii-odnoi-iz-glavnyh-uyazvimostei.html",
-      "source": "Медвестник",
-      "pubDate": "2026-11-23T09:00:00.000Z"
-    },
-    {
       "title": "Разработан фреймворк для оценки траекторного темпа старения",
       "link": "https://www.vademec.ru/news/2026/11/23/razrabotan-freymvork-dlya-otsenki-traektornogo-tempa-stareniya/",
       "source": "Vademecum",
+      "pubDate": "2026-11-23T09:00:00.000Z"
+    },
+    {
+      "title": "Половина медорганизаций считает управление ИИ одной из главных уязвимостей",
+      "link": "https://medvestnik.ru/content/news/polovina-medorganizacii-schitaet-upravlenie-ii-odnoi-iz-glavnyh-uyazvimostei.html",
+      "source": "Медвестник",
       "pubDate": "2026-11-23T09:00:00.000Z"
     },
     {
@@ -751,12 +751,6 @@
       "link": "https://ria.ru/20261115/zdorove-2131651199.html",
       "source": "РИА Новости",
       "pubDate": "2026-11-15T06:56:06.000Z"
-    },
-    {
-      "title": "Как в ответы ИИ попасть медицинскому сайту с комплаенсом",
-      "link": "https://habr.com/ru/articles/1107862/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1107862",
-      "source": "Хабр",
-      "pubDate": "2026-11-14T13:06:31.000Z"
     }
   ]
 }
