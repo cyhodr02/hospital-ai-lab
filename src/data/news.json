@@ -1,7 +1,57 @@
 {
-  "updatedAt": "2026-12-14T01:53:27.319Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 의학신문 · 히트뉴스 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-14T03:48:41.489Z",
+  "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "인천성모병원 강영준 교수, AI 유방암 병리 판독 한계 확인",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424070",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-14T12:14:33.000Z"
+    },
+    {
+      "title": "가톨릭의대생들의 의미 있는 외도…AI 경진대회 입상",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200560",
+      "source": "의협신문",
+      "pubDate": "2026-12-14T11:53:00.000Z",
+      "popular": true,
+      "rank": 9
+    },
+    {
+      "title": "미소정보기술, 의사·환자간 대화로 의무기록 쓰는 '닥터M' 공개",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218408",
+      "source": "AI타임스",
+      "pubDate": "2026-12-14T11:40:00.000Z"
+    },
+    {
+      "title": "코어라인소프트 “뇌출혈 AI ‘에이뷰 뉴로캐드’ 비급여 사용 1년 연장”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243607",
+      "source": "라포르시안",
+      "pubDate": "2026-12-14T11:32:03.000Z"
+    },
+    {
+      "title": "상용 AI 유방암 병리 판독 한계 확인…모델별 오류 양상 달라",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018801",
+      "source": "의학신문",
+      "pubDate": "2026-12-14T11:00:17.000Z"
+    },
+    {
+      "title": "씨어스, 호주서 ‘모비케어’ 상업화 계약…“영어권 첫 매출 가시화”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243604",
+      "source": "라포르시안",
+      "pubDate": "2026-12-14T10:53:06.000Z"
+    },
+    {
+      "title": "비급여 1년 연장된 뇌출혈 모니터링 AI…코어라인소프트 날개다나",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416395",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-14T10:52:49.000Z"
+    },
+    {
+      "title": "미소정보기술, 의무기록 작성용 LLM '닥터M' 출시",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416390",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-14T10:52:14.000Z"
+    },
     {
       "title": "'AI 활용 의약품 개발' 가이드라인 마련",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018775",
@@ -19,6 +69,12 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018794",
       "source": "의학신문",
       "pubDate": "2026-12-14T10:17:06.000Z"
+    },
+    {
+      "title": "식약처, AI 활용 의약품 개발 가이드라인 마련…규제 불확실성 낮춘다",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551327",
+      "source": "약사공론",
+      "pubDate": "2026-12-14T10:03:56.000Z"
     },
     {
       "title": "초록색 타원과 보낸 2년-AI 대장내시경 실사용기",
@@ -76,7 +132,7 @@
       "source": "메디칼업저버",
       "pubDate": "2026-12-14T08:42:44.000Z",
       "popular": true,
-      "rank": 4
+      "rank": 1
     },
     {
       "title": "격리병동에 들어온 AI·디지털트윈…과기정통부, 기술 실증 지원",
@@ -119,6 +175,24 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551270",
       "source": "약사공론",
       "pubDate": "2026-12-14T05:53:00.000Z"
+    },
+    {
+      "title": "호주 일차의료 파고드는 씨어스…검사 건별 매출 승부",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172537",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-14T02:21:12.000Z"
+    },
+    {
+      "title": "\"AI 의약품 개발 지원\"…식약처, 가이드라인 제정",
+      "link": "https://www.newsis.com/view/NISX20261214_0003907551",
+      "source": "뉴시스",
+      "pubDate": "2026-12-14T01:57:00.000Z"
+    },
+    {
+      "title": "건국대 2027학년도 정시 1472명 선발…인공지능(AI)학과 첫 개설",
+      "link": "https://zdnet.co.kr/view/?no=20261214104306",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-14T01:43:06.000Z"
     },
     {
       "title": "[투자 라운지]김치원 카카오벤처스 부대표 “의사가 못 보는 것 찾아내는 의료 AI 주목… 기술 넘어 글로벌 사업성 갖춘 기업에 투자”",
@@ -6327,88 +6401,6 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=217726",
       "source": "AI타임스",
       "pubDate": "2026-11-24T14:04:34.000Z"
-    },
-    {
-      "title": "한국에자이, 초고령사회 인지건강·디지털 헬스케어 협력 모색",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549750",
-      "source": "약사공론",
-      "pubDate": "2026-11-24T13:43:18.000Z"
-    },
-    {
-      "title": "한양대의료원, AI 학습용 건강백과 DB 무료 공개…상용 서비스 개발에도 활용",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242812",
-      "source": "라포르시안",
-      "pubDate": "2026-11-24T13:26:27.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "삼성바이오에피스, 정병인 부사장 승진…임원 3명 발탁",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541135",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-11-24T11:54:37.000Z",
-      "popular": true,
-      "rank": 5
-    },
-    {
-      "title": "의료 AI, 환자 건강결과 개선에 초점 맞춰야",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200211",
-      "source": "의협신문",
-      "pubDate": "2026-11-24T11:29:00.000Z"
-    },
-    {
-      "title": "로킷헬스케어, 장기재생 기술로 유럽 항노화 시장 진출 추진",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422486",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-24T11:10:20.000Z"
-    },
-    {
-      "title": "부광약품이 초기 투자한 덴마크 RNA 신약기업 TPT 출범",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541132",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-11-24T11:09:29.000Z",
-      "popular": true,
-      "rank": 6
-    },
-    {
-      "title": "아모레퍼시픽, 日서 뷰티 테크 전략 공개",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017180",
-      "source": "의학신문",
-      "pubDate": "2026-11-24T11:07:30.000Z",
-      "popular": true,
-      "rank": 6
-    },
-    {
-      "title": "건협, 제16회 글로벌 의료서비스 대상 수상",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017172",
-      "source": "의학신문",
-      "pubDate": "2026-11-24T10:56:58.000Z"
-    },
-    {
-      "title": "자격의 자격...AI 시대의 혼용과 활용",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200207",
-      "source": "의협신문",
-      "pubDate": "2026-11-24T10:32:00.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "인천시약·병원회, 손잡고 '환자 중심 건강관리' 모델 구축",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549689",
-      "source": "약사공론",
-      "pubDate": "2026-11-24T10:00:00.000Z"
-    },
-    {
-      "title": "[영상] 약국·병원, 환자 중심 건강관리 모델 구축에 맞손",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549687",
-      "source": "약사공론",
-      "pubDate": "2026-11-24T10:00:00.000Z"
-    },
-    {
-      "title": "진료부터 복약관리까지…인천 병원·약국 연계 시동",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422432",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-24T10:00:00.000Z"
     }
   ]
 }
