@@ -1,12 +1,18 @@
 {
-  "updatedAt": "2026-12-15T16:12:55.404Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · The Verge · TechCrunch · NEJM AI · WIRED · The New York Times · MIT Technology Review · The Guardian · BBC News · Radiology Business · Healthcare Business Today",
+  "updatedAt": "2026-12-15T17:59:26.406Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · The Verge · TechCrunch · NEJM AI · WIRED · The New York Times · MIT Technology Review · The Guardian · BBC News · Radiology Business · Healthcare Business Today · JAMA Network",
   "items": [
     {
       "title": "How Can Mayo Clinic Solutions Studio Help Unlock Your Clinical AI Breakthrough?",
       "link": "https://medcitynews.com/2026/12/how-can-mayo-clinic-solutions-studio-help-unlock-your-clinical-ai-breakthrough/",
       "source": "MedCity News",
       "pubDate": "2026-12-15T12:30:00.000Z"
+    },
+    {
+      "title": "How AMA and the Federation of State Medical Boards Differ When it Comes to Regulating AI",
+      "link": "https://medcitynews.com/2026/12/how-ama-and-the-federation-of-state-medical-boards-differ-when-it-comes-to-regulating-ai/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-15T10:00:00.000Z"
     },
     {
       "title": "Burnham plans to embed AI across UK public services and economy",
@@ -19,6 +25,18 @@
       "link": "https://www.statnews.com/2026/12/14/science-sleuths-using-ai-flag-nobel-winner-david-baker-paper/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-12-15T03:52:00.000Z"
+    },
+    {
+      "title": "Like Self-Driving Cars, Who or What Do We Actually Want Driving Health Care?",
+      "link": "https://jamanetwork.com/journals/jama/fullarticle/2857041",
+      "source": "JAMA Network",
+      "pubDate": "2026-12-15T00:00:00.000Z"
+    },
+    {
+      "title": "Service Use After Introduction of AI-Enabled Prior Authorization in Medicare",
+      "link": "https://jamanetwork.com/journals/jama/fullarticle/2855989",
+      "source": "JAMA Network",
+      "pubDate": "2026-12-15T00:00:00.000Z"
     },
     {
       "title": "UnitedHealth’s new AI frontier: Litigation",
