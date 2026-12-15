@@ -1,6 +1,80 @@
 {
-  "updatedAt": "2026-12-14T10:37:49.764Z",
+  "updatedAt": "2026-12-15T02:14:39.234Z",
   "items": [
+    {
+      "title": "국가신약개발사업 609개 과제 중 빛난 9개 신약개발 성과",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551408",
+      "source": "약사공론",
+      "pubDate": "2026-12-15T11:04:26.000Z"
+    },
+    {
+      "title": "아주대병원, MRI로 뇌 나이 3분 만에 예측하는 AI 개발",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424156",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-15T10:46:36.000Z"
+    },
+    {
+      "title": "'식육 이물질' 인공지능이 찾아낸다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018883",
+      "source": "의학신문",
+      "pubDate": "2026-12-15T10:13:43.000Z"
+    },
+    {
+      "title": "건강검진 데이터로 면역기능 상태 미리 안다",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200575",
+      "source": "의협신문",
+      "pubDate": "2026-12-15T10:10:00.000Z"
+    },
+    {
+      "title": "차움·차의과학대, 건강검진 데이터로 면역세포 활성도 저하 AI 예측",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424143",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-15T09:36:18.000Z"
+    },
+    {
+      "title": "병원 문 나선 환자, 누가 돌볼까…서울의료원 'AI 연속진료' 모색",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045457",
+      "source": "청년의사",
+      "pubDate": "2026-12-15T06:07:09.000Z"
+    },
+    {
+      "title": "[기획] AI 시대, 약국은 어떻게 달라져야 하는가",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551271",
+      "source": "약사공론",
+      "pubDate": "2026-12-15T05:55:00.000Z"
+    },
+    {
+      "title": "장비 경쟁 넘어 ‘운영 효율화·인바운드’로…코리아더마 2026 달군 병원 DX 솔루션",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018858",
+      "source": "의학신문",
+      "pubDate": "2026-12-15T05:50:00.000Z"
+    },
+    {
+      "title": "AI바이오·메디시티대구협의회, 17일 보건의료 공동포럼 개최",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018855",
+      "source": "의학신문",
+      "pubDate": "2026-12-15T05:46:59.000Z"
+    },
+    {
+      "title": "\"병원 연구를 미래 의료로\"…고대구로병원, 논의",
+      "link": "https://www.newsis.com/view/NISX20261215_0003909083",
+      "source": "뉴시스",
+      "pubDate": "2026-12-15T00:48:42.000Z"
+    },
+    {
+      "title": "은성의료재단 좋은병원들, ‘2027년도 경영전략 워크숍’ 성료",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=254160",
+      "source": "병원신문",
+      "pubDate": "2026-12-14T21:25:35.000Z",
+      "popular": true,
+      "rank": 8
+    },
+    {
+      "title": "서울의료원, AI기반 연속진료 심포지엄 성료 外",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259916",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-14T19:40:48.000Z"
+    },
     {
       "title": "서울의료원, AI 기반 방문의료·연속진료체계 구축 모색",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018845",
@@ -49,7 +123,7 @@
       "source": "라포르시안",
       "pubDate": "2026-12-14T09:50:00.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 6
     },
     {
       "title": "대구 의료공백 해소 방안 찾는다…17일 보건의료 공동포럼",
@@ -1828,86 +1902,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=422378",
       "source": "메디파나뉴스",
       "pubDate": "2026-11-23T10:22:41.000Z"
-    },
-    {
-      "title": "임상정보로 심부전 치료제 반응 예측하는 AI 도구 개발",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242732",
-      "source": "라포르시안",
-      "pubDate": "2026-11-23T09:19:20.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "이명도 맞춤치료시대…AI 기반 ‘3가지 유형’ 분류",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200172",
-      "source": "의협신문",
-      "pubDate": "2026-11-23T09:18:00.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "삼진제약·온택트헬스, 심장초음파 AI 솔루션 선봬",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422369",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-23T09:03:35.000Z"
-    },
-    {
-      "title": "서울성모병원, AI로 이명 환자 3개 유형 분류…치료 반응 차이 확인",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242735",
-      "source": "라포르시안",
-      "pubDate": "2026-11-23T08:55:00.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "대전시, 정부혁신박람회서 AI 의료정보조회 챗봇 전시",
-      "link": "https://www.yna.co.kr/view/AKR20261123084100063",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-23T02:47:09.000Z"
-    },
-    {
-      "title": "삼진제약, 심장초음파 AI 'SoniX EchoPilot' 론칭",
-      "link": "https://www.newsis.com/view/NISX20261123_0003878843",
-      "source": "뉴시스",
-      "pubDate": "2026-11-23T01:12:24.000Z"
-    },
-    {
-      "title": "의학한림원, 23일 ‘의료 인공지능 윤리 연구 공청회’ 개최",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242729",
-      "source": "라포르시안",
-      "pubDate": "2026-11-22T18:55:00.000Z",
-      "popular": true,
-      "rank": 1
-    },
-    {
-      "title": "의료기기산업, '공정거래·윤리경영' 고삐 죈다…CSO·간납·AI보안 총망라",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3016980",
-      "source": "의학신문",
-      "pubDate": "2026-11-21T20:09:47.000Z"
-    },
-    {
-      "title": "AI 스마트홈 헬스케어 글로벌 협력 컨퍼런스 개최",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253104",
-      "source": "병원신문",
-      "pubDate": "2026-11-21T13:17:00.000Z"
-    },
-    {
-      "title": "과기정통부, '청소년 로보틱스 챌린지' 결선 개최",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=717070",
-      "source": "디지털투데이",
-      "pubDate": "2026-11-21T11:00:00.000Z"
-    },
-    {
-      "title": "MTN, 오는 25일 '2026 서울퓨처포럼' 개최…韓 AI 경제 생존 전략 제시",
-      "link": "https://www.newsis.com/view/NISX20261121_0003877748",
-      "source": "뉴시스",
-      "pubDate": "2026-11-21T06:59:58.000Z"
-    },
-    {
-      "title": "미래 피지컬 AI 인재 한자리에…청소년 114명, 로봇 실력 겨룬다",
-      "link": "https://zdnet.co.kr/view/?no=20261121081600",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-21T02:00:02.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 메디팜스투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 약사공론 · 디지털투데이 · ZDNet Korea · 히트뉴스"
