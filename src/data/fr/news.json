@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-15T07:22:15.282Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · 20 Minutes · Ouest-France · Les Échos · franceinfo · Le Parisien · Egora · Sud Ouest",
+  "updatedAt": "2026-12-15T09:43:06.364Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · 20 Minutes · Ouest-France · Les Échos · franceinfo · Le Parisien · Egora · Sud Ouest · Hospimedia · Libération",
   "items": [
+    {
+      "title": "Dépistage de cancers, rappels de vaccins, remboursements : bientôt un assistant IA public de conseil en santé",
+      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNbVpBR2Q4M3lZYWExdWx2bGRKWGhERzBtTThhVXJlc2xoUDJjb0FDU1kwYU5OckRtTGo2d1pDR0tLYVl4cnpPWkR2dVlVamIxZ1NpaFdQYlJXNVQxQlFoU1dfNXZBMHQzU2VZNVAyaFBSVTZtZEVzal9CNlpxa2hqN3NlbTd5djRGbEo4cGplWnIxeDNDcGJ5aHRPYXlWekZvTmFxVUI1elI3eTBaR3pUX3BtT1pOSTgwOTBmX1FvM1FLcUMwdGM5LUtuLXczaTNnY05KeEttTl95MUJ1eXI4YVVBaW9VQ0g1U0wxQnc3ZzhWMUo5TVB6TVphQUx4bjN4dzFKNk45TC11eUUtYnVJ?oc=5",
+      "source": "Libération",
+      "pubDate": "2026-12-15T09:12:00.000Z"
+    },
     {
       "title": "« Maintenant, les patients arrivent avec le diagnostic de ChatGPT »… Quand l’IA joue au docteur avant la consultation",
       "link": "https://www.20minutes.fr/sante/4269415-20261215-maintenant-patients-arrivent-diagnostic-chatgpt-quand-ia-joue-docteur-avant-consultation?at_medium=display&at_campaign=149",
@@ -53,6 +59,12 @@
     {
       "title": "L’IA laissera des traces. Qui pourra les lire ?",
       "link": "https://dsih.fr/articles/6505/lia-laissera-des-traces-qui-pourra-les-lire",
+      "source": "DSIH",
+      "pubDate": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "title": "Attaque IA d'Hugging Face : quels futurs possibles pour la cyber",
+      "link": "https://dsih.fr/articles/6512/attaque-ia-dhugging-face-quels-futurs-possibles-pour-la-cyber",
       "source": "DSIH",
       "pubDate": "2026-12-14T00:00:00.000Z"
     },
