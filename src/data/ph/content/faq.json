@@ -104,5 +104,12 @@
     "sources": [
       "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
     ]
+  },
+  {
+    "question": "May parusa ba ang Data Privacy Act kapag ginamit ng vendor ang datos ng pasyente sa ibang layunin?",
+    "answer": "Sa Republic Act 10173, Section 28, may parusang pagkakakulong at multa ang pagproseso ng sensitive personal information sa hindi awtorisadong layunin: 2 hanggang 7 taon at multang ₱500,000 hanggang ₱2,000,000. Sa Section 32, ang pagbubunyag ng sensitibong impormasyon sa third party nang walang pahintulot ay may parusang 3 hanggang 5 taon at ₱500,000 hanggang ₱2,000,000. Ayon sa Section 34, sa korporasyon ay ang mga responsableng opisyal ang pananagutin. Ang LawPhil ay transkripsyon, hindi opisyal na gazette. Pangkalahatang impormasyon ito at hindi legal advice; itanong sa DPO.",
+    "sources": [
+      "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
+    ]
   }
 ]
