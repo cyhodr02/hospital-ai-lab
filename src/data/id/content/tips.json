@@ -7,6 +7,41 @@
   },
   "sections": [
     {
+      "heading": "TIP 28 — Sebelum menumpuk kata 'JANGAN PERNAH' pada AI, lunakkan dulu",
+      "body": "Penekanan keras terasa lebih aman, tetapi model AI terbaru bisa menerapkannya lebih luas daripada yang Anda maksud.",
+      "items": []
+    },
+    {
+      "heading": "Sudah pakai tiga tanda seru, hasilnya malah aneh",
+      "body": "Pernahkah Anda menulis 'jangan pakai istilah medis sama sekali!!!'? Setelah sekali mendapat jawaban yang meleset, kalimat kita mudah menjadi makin keras. Panduan resmi Anthropic (pembuat Claude) menjelaskan bahwa sebagian model Claude terbaru lebih peka terhadap instruksi, sehingga bahasa keras yang dulu ditambahkan agar alat tidak terlupakan kini bisa membuatnya dipakai berlebihan. Alih-alih 'CRITICAL: You MUST' (sangat penting: Anda WAJIB), panduan itu menyarankan bahasa biasa, misalnya 'gunakan alat ini ketika...'.",
+      "items": []
+    },
+    {
+      "heading": "Solusinya: hilangkan penekanan, tulis kapan dan bagaimana",
+      "body": "Penjelasan di panduan itu menyangkut cara pengembang menyuruh model memakai alat. Kalimat berikut adalah contoh penerapan kami untuk tulisan di rumah sakit. Ganti bagian dalam kurung saja.",
+      "items": [
+        "Tolong buatkan (pengumuman jam besuk untuk keluarga pasien). Gunakan bahasa yang mudah dipahami oleh orang yang baru pertama kali membacanya. Jika istilah medis benar-benar diperlukan, beri artinya dalam kurung. Isi: (tempel informasinya di sini)"
+      ]
+    },
+    {
+      "heading": "Satu lagi: tambahkan satu baris alasan",
+      "body": "Panduan yang sama memberi contoh: daripada hanya melarang tanda elipsis, lebih baik jelaskan bahwa jawaban akan dibacakan oleh mesin teks-ke-suara yang tidak tahu cara melafalkan elipsis. Menurut panduan, Claude dapat menggeneralisasi dari penjelasan seperti itu.",
+      "items": []
+    },
+    {
+      "heading": "Yang perlu Anda tahu",
+      "body": "Menghilangkan penekanan tidak menjamin instruksi selalu diikuti, jadi hasilnya tetap harus diperiksa orang. Panduan ini dokumen untuk pengembang tentang Claude; AI lain atau jendela obrolan bisa berperilaku berbeda. Jangan memasukkan nama pasien atau pegawai dan data pribadi lain ke layanan AI, dan cek dulu aturan keamanan informasi di rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Anthropic, 'Prompting best practices' (dokumentasi resmi Claude) https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices",
+        "Tanggal pemeriksaan sumber: 16 Desember 2026"
+      ]
+    },
+    {
       "heading": "TIP 27 — AI itu «pegawai baru yang cerdas». Beri tahu cara kerja rumah sakit Anda dalam satu-dua baris",
       "body": "AI bisa pintar, tetapi tidak tahu singkatan dan format internal rumah sakit Anda. Satu-dua baris sebelum permintaan membuat jawabannya jauh lebih pas.",
       "items": []

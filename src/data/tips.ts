@@ -1761,4 +1761,94 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 28,
+    title: 'AI에게 "절대", "반드시"를 겹쳐 쓰기 전에 말을 낮춰 보세요',
+    hook: '강조를 세게 할수록 말을 잘 들을 것 같지만, 최근 AI 모델은 그 말을 지나치게 넓게 적용할 수 있습니다',
+    fullTitle: 'AI에게 강한 강조 표현 대신 평소 말투와 이유로 부탁하는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '느낌표를 세 개 붙였더니 더 이상해졌다면',
+        paragraphs: [
+          '"쉬운 말로 써!!! 절대 전문용어 쓰지 마!!!"처럼 부탁한 적이 있으신가요. 한번 어긋난 답을 받고 나면 말이 점점 세지기 쉽습니다.',
+          'Anthropic(Claude를 만든 회사)의 공식 안내서는 일부 최신 Claude 모델이 지시에 더 민감하게 반응해서, 예전에 도구를 잘 안 쓰던 문제를 고치려고 넣은 강한 표현이 이제는 지나친 반응을 부를 수 있다고 설명합니다. "CRITICAL: You MUST"(매우 중요: 반드시) 같은 말 대신 "이럴 때 이 도구를 쓰세요"처럼 평소 말투로 쓰라고 권합니다.',
+        ],
+      },
+      {
+        heading: '해법: 강조는 빼고, 언제 그렇게 할지와 이유를 적으세요',
+        paragraphs: [
+          '안내서의 설명은 개발자가 도구 사용을 지시하는 상황에 관한 것입니다. 아래는 이를 병원의 글쓰기 부탁에 응용한 예시입니다. 괄호 안만 바꿔 쓰세요.',
+        ],
+        copy: '(보호자에게 보내는 면회 안내문)을 써 주세요. 처음 읽는 분도 알 수 있게 쉬운 말로 써 주세요. 전문용어가 꼭 필요할 때는 뜻을 괄호로 덧붙여 주세요. 내용: (여기에 안내할 내용 붙여 넣기)',
+      },
+      {
+        heading: '하나만 더: 왜 그런지 한 줄 붙이세요',
+        paragraphs: [
+          '같은 안내서는 "말줄임표를 절대 쓰지 마"라고만 하기보다, 답을 음성으로 읽어 주는데 읽는 프로그램이 말줄임표를 발음하지 못한다고 이유를 알려 주는 편이 낫다고 예를 듭니다. Claude가 그 이유에서 다른 경우까지 일반화할 수 있다는 설명입니다.',
+        ],
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '강조를 뺀다고 지시가 항상 지켜지는 것은 아닙니다. 결과물은 사람이 확인해야 합니다. 안내서는 Claude에 관한 개발자 문서라, 다른 AI나 대화창에서는 다를 수 있습니다.',
+          '환자나 직원의 이름 등 개인정보는 AI 서비스에 넣지 말고, 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Anthropic, \'Prompting best practices\'(Claude 공식 문서)', url: 'https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices' },
+    ],
+    checked: '2026-12-16',
+    webtoon: [
+      {
+        caption: '면회 안내문을 맡기던 날',
+        lines: [{ who: 'staff', text: '절대!!! 전문용어 쓰지 마!!!' }],
+        scene: { staff: 'firm', bot: 'ready', prop: 'typing' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '네! 용어를 전부 빼 버렸어요.' },
+          { who: 'staff', text: '병동 이름까지 사라졌어!' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'mismatch' },
+      },
+      {
+        caption: '꾸며 낸 상황입니다. 강한 말은 필요한 범위보다 넓게 적용될 수 있습니다.',
+        lines: [{ who: 'staff', text: '내가 너무 세게 말했나?' }],
+        scene: { staff: 'think', bot: 'unsure', prop: 'conditions' },
+      },
+      {
+        caption: 'Anthropic(Claude를 만든 회사)의 공식 안내서는 일부 최신 모델에는 강한 표현 대신 평소 말투를 쓰라고 권합니다.',
+        lines: [{ who: 'bot', text: '차분히 말해 주셔도 알아들어요.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'idea' },
+      },
+      {
+        caption: '병원 안내문에 응용한 예시입니다. 괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '언제 어떻게 할지 적어 보자!' }],
+        scene: { staff: 'firm', bot: 'ready', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: '꼭 필요한 용어는 뜻을 괄호로 적었어요.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'checklist' },
+      },
+      {
+        caption: '이유를 한 줄 붙이면 AI가 다른 경우까지 짐작하는 데 도움이 될 수 있습니다.',
+        lines: [{ who: 'staff', text: '처음 읽는 보호자가 보니까.' }],
+        scene: { staff: 'ask', bot: 'honest', prop: 'chats' },
+      },
+      {
+        caption: '꼭 알아 둘 점: 결과물은 사람이 확인해야 합니다.',
+        lines: [{ who: 'staff', text: '내용은 직접 확인!' }],
+        scene: { staff: 'firm', prop: 'magnify' },
+      },
+      {
+        caption: '환자나 직원의 이름 등 개인정보는 AI 서비스에 넣지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];
