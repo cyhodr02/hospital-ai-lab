@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-15T14:37:15.470Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 經濟日報 · 遠見雜誌",
+  "updatedAt": "2026-12-15T20:04:11.311Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 經濟日報 · 遠見雜誌 · 中央廣播電臺",
   "items": [
+    {
+      "title": "[國際] 英國17日發布10年計畫 重點推動可信賴AI",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1057677",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-15T12:10:26.000Z"
+    },
     {
       "title": "蘋果釋出iOS27.3版軟體更新，Siri AI支援繁中",
       "link": "https://www.gvm.com.tw/article/135354",
@@ -19,6 +25,12 @@
       "link": "https://www.cna.com.tw/news/ahel/202612150243.aspx",
       "source": "中央社",
       "pubDate": "2026-12-15T09:34:12.000Z"
+    },
+    {
+      "title": "[生活] 衛福部推動數位醫療創新 石崇良：盼減輕醫護負擔",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1057592",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-15T07:23:19.000Z"
     },
     {
       "title": "駭客利用AI代理人框架發動供應鏈攻擊，數百家企業受害",
