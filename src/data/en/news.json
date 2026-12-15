@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-15T17:59:26.406Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · The Verge · TechCrunch · NEJM AI · WIRED · The New York Times · MIT Technology Review · The Guardian · BBC News · Radiology Business · Healthcare Business Today · JAMA Network",
+  "updatedAt": "2026-12-15T19:59:08.630Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · The Verge · NEJM AI · WIRED · Radiology Business · MIT Technology Review · The New York Times · The Guardian · JAMA Network",
   "items": [
+    {
+      "title": "Dr. Oz says clinical AI can deliver care at scale",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/dr-oz-says-clinical-ai-can-deliver-care-at-scale/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-15T19:49:54.000Z"
+    },
+    {
+      "title": "Affordability to test health executives in 2027: Deloitte",
+      "link": "https://www.beckershospitalreview.com/finance/affordability-to-test-health-executives-in-2027-deloitte/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-15T19:19:38.000Z"
+    },
+    {
+      "title": "Most hospitals use AI for billing, sparking questions about healthcare costs: KFF",
+      "link": "https://www.healthcaredive.com/news/most-hospitals-use-ai-for-billing-sparking-questions-about-healthcare-cost/877371/",
+      "source": "Healthcare Dive",
+      "pubDate": "2026-12-15T15:48:52.000Z"
+    },
     {
       "title": "How Can Mayo Clinic Solutions Studio Help Unlock Your Clinical AI Breakthrough?",
       "link": "https://medcitynews.com/2026/12/how-can-mayo-clinic-solutions-studio-help-unlock-your-clinical-ai-breakthrough/",
