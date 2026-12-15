@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-15T11:12:18.483Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-15T13:01:42.991Z",
+  "source": "Медвестник · Vademecum · Doctor Piter · Хабр · 3DNews · CNews · Ведомости · Независимая газета · Фармвестник · Росздравнадзор",
   "items": [
+    {
+      "title": "Греф: ИИ, робототехника и здравоохранение – самые перспективные направления сотрудничества России и Индии",
+      "link": "https://www.ng.ru/news/852965.html",
+      "source": "Независимая газета",
+      "pubDate": "2026-12-15T12:40:00.000Z"
+    },
+    {
+      "title": "От разработки лекарств до биологических угроз: почему учёные решили следить за нейросетями",
+      "link": "https://habr.com/ru/companies/speshu_ai/articles/1120362/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120362",
+      "source": "Хабр",
+      "pubDate": "2026-12-15T12:29:43.000Z"
+    },
+    {
+      "title": "Минздрав готовит механизм снижения класса потенциального риска применения медизделий с ИИ",
+      "link": "https://vademec.ru/news/2026/12/15/minzdrav-vyrabatyvaet-mekhanizm-snizheniya-klassa-potentsialnogo-riska-primeneniya-u-medizdeliy-s-ii/",
+      "source": "Vademecum",
+      "pubDate": "2026-12-15T11:14:00.000Z"
+    },
+    {
+      "title": "Созданы компьютерные игры-приманки, которые отвлекают ИИ от взлома инфраструктуры",
+      "link": "https://www.cnews.ru/news/top/2026-12-15_eksperty_po_kiberzashchite",
+      "source": "CNews",
+      "pubDate": "2026-12-15T09:54:00.000Z"
+    },
     {
       "title": "Регулятор планирует понизить класс риска для медизделий с ИИ",
       "link": "https://medvestnik.ru/content/news/regulyator-planiruet-ponizit-klassa-riska-dlya-medizdelii-s-ii.html",
