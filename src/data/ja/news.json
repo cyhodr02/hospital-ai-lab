@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-15T02:22:58.087Z",
-  "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · CBnews · デジタル庁 · 日経クロステック · GIGAZINE · 東洋経済オンライン",
+  "updatedAt": "2026-12-15T05:21:26.237Z",
+  "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · CBnews · デジタル庁 · 日経クロステック · Impress Watch · 東洋経済オンライン",
   "items": [
+    {
+      "title": "アップル、iOS 27.3など配信開始 Siri AI強化、Safariに垂直タブ",
+      "link": "https://www.watch.impress.co.jp/docs/news/2164855.html",
+      "source": "Impress Watch",
+      "pubDate": "2026-12-15T03:30:37.000Z"
+    },
     {
       "title": "[ITmedia Mobile] 「iOS 27.3」配信開始 「Siri AI」で写真やメールを最大1000件一括操作可能に SafariやiPhone Duoの新機能も",
       "link": "https://www.itmedia.co.jp/mobile/articles/2612/15/news055.html",
@@ -25,6 +31,12 @@
       "link": "https://gigazine.net/news/20261214-reused-data-alzheimers-papers/",
       "source": "GIGAZINE",
       "pubDate": "2026-12-14T02:30:00.000Z"
+    },
+    {
+      "title": "第７回 健康・医療・介護情報利活用検討会 医療等情報の二次利用に関するワーキンググループの開催案内",
+      "link": "https://www.mhlw.go.jp/stf/shingi/0001210262_00108.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-12-14T00:00:00.000Z"
     },
     {
       "title": "IRISOアリーナ横手はAIカメラ5台で試合を同時中継、アマチュア需要に照準",
@@ -341,6 +353,12 @@
     {
       "title": "第45回「肢体不自由児・者の美術展／デジタル写真展」の開催",
       "link": "https://www.mhlw.go.jp/stf/newpage_77691.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-11-27T00:00:00.000Z"
+    },
+    {
+      "title": "「第20回薬局・薬剤師の機能強化等に関する検討会」の開催について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77518.html",
       "source": "厚生労働省",
       "pubDate": "2026-11-27T00:00:00.000Z"
     },
