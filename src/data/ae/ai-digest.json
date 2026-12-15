@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-14T23:34:54.181Z",
-  "source": "Arab News·Khaleej Times·Tahawul Tech·Gulf Business·Fast Company Middle East·Zawya·Tbreak UAE·Arabian Business·Emirates 24|7·Gulf News·The National·WAM·Gulf Today",
+  "updatedAt": "2026-12-15T03:51:28.404Z",
+  "source": "Arab News·Khaleej Times·Gulf Business·Tahawul Tech·Fast Company Middle East·Zawya·The National·Tbreak UAE·Arabian Business·Emirates 24|7·Gulf News·WAM·Gulf Today",
   "items": [
     {
       "title": "UK PM Burnham pledges AI safety to be G20 ‘urgent priority’ in 2027",
@@ -21,16 +21,16 @@
       "pubDate": "2026-12-14T12:59:48.000Z"
     },
     {
+      "title": "Kaspersky sees AI security risks rising as Middle East sales grow",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNV81ZXprQ0txWFBBUERISEFZaGczY25sUi1uT0NENnpKV1c1dWtZNWZQTC1VT1Z2MDE2dV91anppa08xM0JDM2ZZM0dOTm1wTW81Vl9FeFdidFE3YUxfWkdfbVZSeWpuOHN3ZVRYN1VTbERUZF9pUkFMSVRpMTVfREZMS1B3dWI4OGNiVnpKVHFNWlVDaHN4VFlkZkpuRlFpdUFyV1pZRDM4U0U?oc=5",
+      "source": "Gulf Business",
+      "pubDate": "2026-12-14T11:15:00.000Z"
+    },
+    {
       "title": "No visibility, no security: The new rules of agentic AI Petra Jenner from Splunk by Cisco at GITEX",
       "link": "https://www.tahawultech.com/features/no-visibility-no-security-the-new-rules-of-agentic-ai-petra-jenner-from-splunk-by-cisco-at-gitex/",
       "source": "Tahawul Tech",
       "pubDate": "2026-12-14T10:31:30.000Z"
-    },
-    {
-      "title": "Kaspersky sees AI security risks rising as Middle East sales grow",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWRBSnJ4NFRHZlhOMVNGeVNUWTRnRE9yeG91X25OakZicWRnRVBnVXpWdTJIcEYxbmFEVTQ2SjBfZHdqU0ZNT2NvVEl2c1k3N2VsQV8tYk9MRUhVcFYzakVjc1J2SXJZbTlvWFBBMGNfckl2T0VSMWlxdTQ5RmotdmRxMUpvWkFuT29kQ3h2M0hNTTluVW96ZURpZ0FNdnpWV3U3TFVwZkpIMHkyRVUw?oc=5",
-      "source": "Gulf Business",
-      "pubDate": "2026-12-14T08:30:54.000Z"
     },
     {
       "title": "Microsoft UAE sets out its AI, cybersecurity and cloud priorities for 2027",
@@ -61,6 +61,12 @@
       "link": "https://www.arabnews.com/corporate-and-sponsored-content/huawei-cloud-rolls-out-enterprise-ai-products-at-gitex-global-2026-3016302",
       "source": "Arab News",
       "pubDate": "2026-12-13T10:41:23.000Z"
+    },
+    {
+      "title": "When AI acts on a government's behalf, who answers for it?",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSEN5MUI0OUhEYjNDRm5BaU9jdmtocWdQLTlwdDVKclEtTTMzSHpVWDZOdHBYSlhMUWVULWRDanpsbnpiaDRUOEo5amt2bWotcVBsLU9OaWhaRmN5czdYQzAyLUFqTDdhQ2JCNFJKUXlRc1RDNzE2UzdxOXgyUXU3LWpuLVJOMDEtQkVlcnVtYXVnbXdDZmFLNV9TcFl6UVNRUGw3ZHhlTnB1cXZqX0dpSUNZYUY?oc=5",
+      "source": "The National",
+      "pubDate": "2026-12-13T08:00:00.000Z"
     },
     {
       "title": "OpenAI Astra: cyber capabilities, safeguards and release plans",
@@ -103,12 +109,6 @@
       "link": "https://gulfnews.com/world/could-ai-put-your-job-at-risk-10-skills-employers-want-workers-to-learn-in-2027-1.500780778",
       "source": "Gulf News",
       "pubDate": "2026-12-12T02:00:00.000Z"
-    },
-    {
-      "title": "When AI acts on a government's behalf, who answers for it?",
-      "link": "https://www.thenationalnews.com/opinion/comment/2026/12/11/artificial-intelligence-ai-smart-dubai-mira-government/",
-      "source": "The National",
-      "pubDate": "2026-12-11T17:45:00.000Z"
     },
     {
       "title": "LinkShadow brings visibility and control to enterprise AI security",
@@ -483,16 +483,16 @@
       "pubDate": "2026-12-08T12:10:00.000Z"
     },
     {
-      "title": "UAE issues federal decree-law regulating use of AI in government entities",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNUg0X1pIVzVnaVRVcjNmSmktS1U1ZWd6XzlsRjRmZjdvVC1OS0dVckdDT0lrU1BwSDR2dGJfNjhGbjlkYzhVMVZmZGgwU3BOa0prWFN1NlpMTTdrYndyREN6VkhZZEJFSi1wV0NGSTRaNGlUY0ZpTTdxUFlnYXBtLWxQQklka2lwNHlReFY5bHVXdTFlbzdRR1g5N1Y2TEEzUEtNM0ZZUFEyVkw3anc00gHKAUFVX3lxTE1SazRTU29hVVV5MzJNSFVKRVE1RjZ6SUxkekd2Um9ack5yRkladWFJN19xbmpkUGhLRUE2UUdORHJMdFMtTnFzbnJIdHBxRmdYZEIxdEJmZWwwQmktVWNnYjF5amZibF90Wl8teVpaOGxRaVlyYXp2N3Ftb2xtNnlrSkVMVnhfZ2dVWl9fVVRVYm9VMW9PTWJzX3lETHZEaWlUaG9HclJ6V3hmUTVHQnVFdXlvemh6RlJORURQSktqODVIS1JXVjl2SFE?oc=5",
-      "source": "Emirates 24|7",
-      "pubDate": "2026-12-08T11:19:00.000Z"
-    },
-    {
       "title": "UAE Government issues Federal Decree-Law regulating use of artificial intelligence systems by federal entities",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZTlUMlAwWThFRjVZRGN1T1BoNmZMb3JhN3dtWjNsNUhhLWNZZktSaWV5Y3FKRllMYVltbzlzWHlHRkRoNnVjR1pRSmtmbFRiRlFBWkljYzVibV9YVXRGVWxrYzBHaFdjQS1kNnk1TmVFY2N3NnRGNi1fVFd1UmNKa0NkWUo?oc=5",
       "source": "WAM",
       "pubDate": "2026-12-08T10:36:58.000Z"
+    },
+    {
+      "title": "UAE issues federal decree-law regulating use of AI in government entities",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHl1N1hPVXlWb0liUlBtVllMcFM5cXJPWWJoZEpLX1hCeVRrZ2sxRnZPWm5HY25qQ3VoYzFEdmFPT1N5Y0FMMkVxN2FrWXpXWVRVR2U3LWc1N3dIX3BlVVlENXd4SXIxVnhrSFZ5R1VqVHg0NkJBd1BMY0xpcUZIU0hSSk9sT1ZnRXNrQkVvVGkyX0hheTBsZmo2UnlCUVhqMGF2ejN3R25YNFJCMlBoMEdtYTZ5d1pPOU1LbVdB0gHQAUFVX3lxTE9YaTNGLTlrVW5TQU9GUXZCcVN0WFBJR1Q5d1lQMFZYTWNpWGpra1NlN2pZMVJLTWRid1NkYmVNZzhhdjRjM2JsQ3VReVBuenZoSl9qcEZJQXprb2Uwc0VWc3JVNTAxV2FHU2J5eUJqNDc5eWlnLWdSdGZ2U2c0MXk0Q1JNcE1ZNzU3eTg2ODNHeGE2SE4xODVjWmUyaGpxNzZIUmY3ckZBcE03STd6Z2xXMG5aMnlQdHM4T2RucmpfaG9UNlZESjBxeXcxS2JFNTc?oc=5",
+      "source": "Gulf News",
+      "pubDate": "2026-12-08T10:29:52.000Z"
     },
     {
       "title": "UAE issues law regulating use of AI systems in government entities",
