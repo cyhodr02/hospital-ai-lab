@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T18:29:26.556Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부 · 한국경제",
+  "updatedAt": "2026-12-15T20:30:24.250Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · 의약뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
     {
       "title": "박카스 이끌었던 최호진 전 동아제약 사장, 현장 경험 책으로 펴내",
@@ -15,10 +15,22 @@
       "pubDate": "2026-12-15T21:32:02.000Z"
     },
     {
+      "title": "혁신 의료기기 시장 진입 빨라지나…각국 허가제도 손질",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172561",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-15T20:20:00.000Z"
+    },
+    {
       "title": "추가이, 프론티어와 AI 기반 공유결합 신약 개발 협력",
       "link": "http://www.newsmp.com/news/articleView.html?idxno=259943",
       "source": "의약뉴스",
       "pubDate": "2026-12-15T20:07:48.000Z"
+    },
+    {
+      "title": "건기식 질문에…수입금지 식품 알려준 '모두의 AI'",
+      "link": "https://www.newsis.com/view/NISX20261215_0003909802",
+      "source": "뉴시스",
+      "pubDate": "2026-12-15T20:02:00.000Z"
     },
     {
       "title": "복지부, AI 기반 지역의료 수요예측·재난대응 시스템 개발 추진",
@@ -74,7 +86,7 @@
       "source": "e-의료정보",
       "pubDate": "2026-12-15T16:16:05.000Z",
       "popular": true,
-      "rank": 6
+      "rank": 4
     },
     {
       "title": "K-MELLODDY, 연합학습 신약개발 플랫폼 고도화 추진",
@@ -212,7 +224,9 @@
       "title": "국가신약개발사업 609개 과제 중 빛난 9개 신약개발 성과",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551408",
       "source": "약사공론",
-      "pubDate": "2026-12-15T11:04:26.000Z"
+      "pubDate": "2026-12-15T11:04:26.000Z",
+      "popular": true,
+      "rank": 5
     },
     {
       "title": "다산제약, 연속흐름화학 연구로 KFLEX 최우수상",
@@ -6385,20 +6399,6 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=242903",
       "source": "라포르시안",
       "pubDate": "2026-11-26T10:15:34.000Z"
-    },
-    {
-      "title": "AI 의사 오인광고 행정처분 내린다",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017380",
-      "source": "의학신문",
-      "pubDate": "2026-11-26T10:12:44.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "스타강사 이지영, 분당서울대병원에 발전후원금 3억 기부",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242904",
-      "source": "라포르시안",
-      "pubDate": "2026-11-26T09:59:36.000Z"
     }
   ]
 }
