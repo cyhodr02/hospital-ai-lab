@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-15T07:18:38.383Z",
+  "updatedAt": "2026-12-15T09:39:50.872Z",
   "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · The Verge · TechCrunch · NEJM AI · WIRED · The New York Times · MIT Technology Review · The Guardian · BBC News · Radiology Business · Healthcare Business Today",
   "items": [
+    {
+      "title": "Burnham plans to embed AI across UK public services and economy",
+      "link": "https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology",
+      "source": "The Guardian",
+      "pubDate": "2026-12-15T07:33:37.000Z"
+    },
     {
       "title": "UnitedHealth’s new AI frontier: Litigation",
       "link": "https://www.beckershospitalreview.com/legal-regulatory-issues/unitedhealths-new-ai-frontier-litigation/",
@@ -85,6 +91,12 @@
       "link": "https://radiologybusiness.com/topics/healthcare-management/leadership/radiology-practice-warns-ai-job-interview-scam",
       "source": "Radiology Business",
       "pubDate": "2026-12-14T08:30:36.000Z"
+    },
+    {
+      "title": "Clinician-Reported Major Errors during Deployment of an Ambient AI Scribe in Norwegian Outpatient Care: A Case Study",
+      "link": "https://ai.nejm.org/doi/full/10.1056/AIcs2600962?af=R&rss=currentIssue",
+      "source": "NEJM AI",
+      "pubDate": "2026-12-14T06:00:00.000Z"
     },
     {
       "title": "I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here",
