@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-15T03:52:34.806Z",
-  "source": "Silicon.fr·Les Échos·DSIH·Numerama·Challenges·La Tribune·Le Monde·20 Minutes·ZDNet France·Ouest-France·Libération·franceinfo·Le Parisien·Sud Ouest·CNIL·Les Numériques·France 24·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-15T08:07:52.680Z",
+  "source": "Le Monde·Silicon.fr·Les Échos·DSIH·Numerama·Challenges·La Tribune·20 Minutes·ZDNet France·Ouest-France·Libération·franceinfo·Le Parisien·Sud Ouest·CNIL·Les Numériques·France 24·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "« L’IA était un assistant du dev, aujourd’hui le dev est l’assistant de l’IA » : l’inquiétude des développeurs pour leur emploi",
+      "link": "https://www.lemonde.fr/campus/article/2026/12/15/l-ia-etait-un-assistant-du-dev-aujourd-hui-le-dev-est-l-assistant-de-l-ia-l-inquietude-des-developpeurs-pour-leur-emploi_6821783_4401467.html",
+      "source": "Le Monde",
+      "pubDate": "2026-12-15T05:30:05.000Z"
+    },
     {
       "title": "Cybersécurité, agents, armes : l’INESIA livre son premier diagnostic des risques de l’IA",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPY1lXQ2t6RTdKWklnMWVBS09wZ3NCX1hHcXJZdmtKN3JHZ3pxRFdxel9rRE5tM0E5UndBbFhfdEtsTDdHMy1OTXhNdW9YZjhpV0NtSWx2SWJncG11cVRBMHpreWZSUGhoNmYyLUd0V0ZiTXJTajJpd09FZzNtaS0tQ256dEhZdmd2eTluQ0xNVEZYYi1wenRqQ3dRODRHbW5udlNOVVdlRWJzaFk1OEpLQkVRVnItVGVWeW1PWVdjTDJldEVXczQzeWwwZ9IB0AFBVV95cUxNYmxZWjE1dGY0SEwzNUdCSW1MbVVXZFZLd2ZxR0RjNk1ZbnVmckY3U3R6QV9vd280Vm11NWxFcWhoWmxLS2oyNndvbnNPSGtZZzVVbC1qRGNKWk5CcjRpWFBUTFI5bFNDTVUyQ2RIaXlmWExNLUhGak16M2ROWmRxWDZZRENWNGRrVWJ0YnQ4Uk9yZzJoOEhLQWI3UWd6SGNLSXA4M0JYVWd6U2tVUGR5S3gtYWJWZG1XTG84bmVyVDduNy1oZEVxY2Y2d2h0X1l3?oc=5",
@@ -17,6 +23,12 @@
     {
       "title": "Comment informer les patients quand une IA intervient dans leurs soins ?",
       "link": "https://dsih.fr/articles/6508/comment-informer-les-patients-quand-une-ia-intervient-dans-leurs-soins",
+      "source": "DSIH",
+      "pubDate": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "title": "Attaque IA d'Hugging Face : quels futurs possibles pour la cyber",
+      "link": "https://dsih.fr/articles/6512/attaque-ia-dhugging-face-quels-futurs-possibles-pour-la-cyber",
       "source": "DSIH",
       "pubDate": "2026-12-14T00:00:00.000Z"
     },
@@ -1245,6 +1257,12 @@
       "pubDate": "2026-11-06T08:00:00.000Z"
     },
     {
+      "title": "« Les entreprises préfèrent des profils capables d'intégrer et de mettre l'IA en production plutôt que des spécialistes du prompt »",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOak5OOU93UGtmaFhlLUlELVdpRmlBSTZhRFZKWEJxYjlxR0lhcEI4V1JXTDczV1A4MXY4TG9Ob1lULVJBNjNJdDd1NkdHZDBobWltLTdrTDNnRUJxNWhXTS1MRDhwblFNVFRVTktIN0tzbGlySHlTWno4cDhUakdQWkxnZzVYSEtJX0pmVmVmRE8yaDRnREhWei02bWxBd3lEUHB0SVh5bFhzSlBxWUU0OGNMVmxYSEhCODJFcnkxOVVZdnd6cmFfVGJsTy00a213NlpSMXhkTVdSYTdBM3ZXN2dIZnR4MWNUanRjVEd0a19lV0l0dV9CS2QwLWNDM0VjOHVPZHhtLWs3RnFzRzFsRg?oc=5",
+      "source": "Les Échos",
+      "pubDate": "2026-11-02T08:00:00.000Z"
+    },
+    {
       "title": "Plans de départs et licenciements massifs : derrière l’« annus horribilis » pour l’emploi dans la tech américaine, l’ombre de l’IA",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQd0oyd3VMekFya0ktWmgtZE9uRFJabnEzTHNNRXd5b1J5THRLQlB3alo5NFZTRWVaLVVabDhvVkxETkFESTVaUjZQOXpxTTdDZmFpWktINEJaQ0tja2hwbHB2YkpqNnhkeTBSMHNXOW52eEpkc2JUSU51eF9aNHVkNnc4bHBxZDZTQml2dWljeGgyMEZhLW5WRVp5eEFkejU4OGNJR0w2YVlGTTU5TWYyQ1dJQi1Mb0p5RXZxOEZDYmhpcHJRODdkUUpmNXFuMk92Y1J3aEt2YnZUei1SMHowNG9QSmVRckdLNTQycjRaUXJVcngzRUhnSkVOV2lqZ3Z6bEROdQ?oc=5",
       "source": "Le Figaro",
@@ -1275,15 +1293,15 @@
       "pubDate": "2026-10-27T00:00:00.000Z"
     },
     {
-      "title": "Pays-Bas : le gouvernement veut recourir à l’IA pour supprimer 25.000 postes de fonctionnaires",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeHA3d1YyQUswcHp1RDFUMGJoM1g2cDNnUGl4TFh4R1E0U1BxWUtXdlNsbnQ0RUdTNS1OdVliS2JmZ2lYWUZBYnNXd0pjRVhYelNsVTQybHpyV3piams0VHcycDMyU2g1RVZvWjI4YVAzaHFZVUFtaGVZWWVMMUJobGlTWFUtSnlCWWF3bWxSMkdkLS1JMzZJanhZQ283SllkS2pBSG5iWDJ0VHRfeDdhb0I2M2g1Q1dmTFExdC1idkFEVXhxaG5yZHg2TzhHZ3l3NnhZ?oc=5",
-      "source": "Le Figaro",
-      "pubDate": "2026-10-26T07:00:00.000Z"
-    },
-    {
       "title": "Le gouvernement néerlandais veut supprimer 25 000 agents publics et les remplacer par de l’intelligence artificielle",
       "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQa1RPWHNReVFnYUdPWXNjbFM3UzRfRUo0ellKOU1BQ256eTlBaEl0cmdfVHJPc0d0N2RBSkpRc3VaMDdmZTJmQ19ULUJFZHhRLWlUaWZxRDIycFB6Y2drRGtibVcyOTF4Qm96eW9TcEtzeUJrbnFGRWptYmdUREswZFRNWFc0RzBJMXU4NE5GZ0NTSS01aTdzQkpTLVdNV3dqRlNJM2pxNDY2eDFLRjhJMVJ2YXNFSHR5WUlBbDIwUkprOVkzejBoeW9BaG52QTZFeVc2UDRNUzRIVTF6VDhtbTc0dkpnS1JlaGJ3d2FTSGV1dEkwaEJpbVRGcG1HQ3NCdlpkaTRJRy05RmFFQ1U2R2p3R0dIMTBRaWQ5VXpIdXRYWDg?oc=5",
       "source": "Le Parisien",
+      "pubDate": "2026-10-26T07:00:00.000Z"
+    },
+    {
+      "title": "Pays-Bas : le gouvernement veut recourir à l’IA pour supprimer 25.000 postes de fonctionnaires",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeHA3d1YyQUswcHp1RDFUMGJoM1g2cDNnUGl4TFh4R1E0U1BxWUtXdlNsbnQ0RUdTNS1OdVliS2JmZ2lYWUZBYnNXd0pjRVhYelNsVTQybHpyV3piams0VHcycDMyU2g1RVZvWjI4YVAzaHFZVUFtaGVZWWVMMUJobGlTWFUtSnlCWWF3bWxSMkdkLS1JMzZJanhZQ283SllkS2pBSG5iWDJ0VHRfeDdhb0I2M2g1Q1dmTFExdC1idkFEVXhxaG5yZHg2TzhHZ3l3NnhZ?oc=5",
+      "source": "Le Figaro",
       "pubDate": "2026-10-26T07:00:00.000Z"
     },
     {
