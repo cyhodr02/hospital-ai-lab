@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-14T12:15:39.462Z",
+  "updatedAt": "2026-12-15T08:37:19.126Z",
   "items": [
+    {
+      "title": "Rapport social unique",
+      "link": "https://www.cnil.fr/fr/rapport-social-unique",
+      "pubDate": "2026-12-15",
+      "kind": "Actualité CNIL",
+      "status": "CNIL"
+    },
     {
       "title": "8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne",
       "link": "https://www.cnil.fr/fr/conseils-risques-manipulation",
