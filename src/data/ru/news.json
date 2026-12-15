@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-15T03:14:33.143Z",
-  "source": "Медвестник · Vademecum · Doctor Piter · Rusbase · Ведомости · iXBT · Фармвестник · Росздравнадзор · Московский комсомолец · Хабр",
+  "updatedAt": "2026-12-15T07:15:23.629Z",
+  "source": "Медвестник · Vademecum · Doctor Piter · Хабр · 3DNews · Rusbase · Ведомости · Фармвестник · Росздравнадзор",
   "items": [
+    {
+      "title": "Вышла iOS 27.3 и обновления других ОС Apple — Siri стала умнее, Safari получил новые функции, «Здоровье» обновилось",
+      "link": "https://3dnews.ru/1152639",
+      "source": "3DNews",
+      "pubDate": "2026-12-15T06:43:00.000Z"
+    },
     {
       "title": "Токены под контролем: гайд по экономии на контексте LLM через векторную базу и RAG",
       "link": "https://habr.com/ru/companies/docdoc/articles/1119864/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119864",
@@ -763,12 +769,6 @@
       "link": "https://www.zdrav.ru/articles/4293671557-iskusstvennyy-intellekt-v-medicine-kontrol-kachestva",
       "source": "Zdrav.ru",
       "pubDate": "2026-11-15T11:00:00.000Z"
-    },
-    {
-      "title": "Психолог рассказал, почему опасно советоваться с ИИ по поводу здоровья",
-      "link": "https://ria.ru/20261115/zdorove-2131651199.html",
-      "source": "РИА Новости",
-      "pubDate": "2026-11-15T06:56:06.000Z"
     }
   ]
 }
