@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-15T04:48:16.143Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 매일경제 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-15T06:49:14.508Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 매일경제 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 한국경제",
   "items": [
+    {
+      "title": "AI 금융시대 인터넷은행 과제는…규제 개편 논의 본격화",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722647",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-15T14:36:09.000Z"
+    },
+    {
+      "title": "CT·MRI 시대를 넘어 AI 시대로…신경과 의사의 경쟁력은",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045419",
+      "source": "청년의사",
+      "pubDate": "2026-12-15T14:31:24.000Z"
+    },
+    {
+      "title": "히포티앤씨, 한전과 전력망 AI 지능화 성과…중기부 장관상 수상",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243676",
+      "source": "라포르시안",
+      "pubDate": "2026-12-15T14:10:00.000Z"
+    },
+    {
+      "title": "루닛, 英 정부 170억 투입 ‘세계 최대’ 유방암 AI 임상 합류",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018926",
+      "source": "의학신문",
+      "pubDate": "2026-12-15T14:09:23.000Z"
+    },
+    {
+      "title": "政, CSO 준법관리 기준 도입…재위탁 시 원위탁자 사전동의 의무화",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416435",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-15T14:06:38.000Z"
+    },
+    {
+      "title": "좋은병원들, AI 기반 병원 경영 혁신·미래 전략 논의",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018915",
+      "source": "의학신문",
+      "pubDate": "2026-12-15T14:00:49.000Z"
+    },
+    {
+      "title": "제이앤피메디, FDA 심사관 시선으로 본 인허가 해법 제시",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018922",
+      "source": "의학신문",
+      "pubDate": "2026-12-15T13:45:09.000Z"
+    },
     {
       "title": "마이허브 양혁 대표, 중기부 장관 표창 수상…의료 AI 생태계 활성화 공로",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018917",
@@ -241,6 +283,18 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018855",
       "source": "의학신문",
       "pubDate": "2026-12-15T05:46:59.000Z"
+    },
+    {
+      "title": "원주시, 건보공단·심평원과 의료 피지컬AI 산업화 본격 추진",
+      "link": "https://www.yna.co.kr/view/AKR20261215112600062",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-15T05:04:19.000Z"
+    },
+    {
+      "title": "보건복지부, AI로 행정 혁신 이끈다, ‘2026 보건복지부 제1회 AI 해커톤 경진대회’ 개최",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492934&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-15T05:00:00.000Z"
     },
     {
       "title": "英 여성 70만명 유방암 AI 실증…루닛 국가검진 도전",
@@ -6347,62 +6401,6 @@
       "pubDate": "2026-11-26T06:05:00.000Z",
       "popular": true,
       "rank": 4
-    },
-    {
-      "title": "[경력채용] 대웅제약, 셀트리온, 비씨월드제약, 한국의약연구소",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81104",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-26T06:01:00.000Z"
-    },
-    {
-      "title": "CT·MRI도 AI 패권 경쟁…세계 의료기기 기업 美 시카고 집결",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422601",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-26T06:00:00.000Z"
-    },
-    {
-      "title": "AI로 '약사' 사칭 약 추천하면 불법…27일부터 광고 규제",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549944",
-      "source": "약사공론",
-      "pubDate": "2026-11-26T05:50:00.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "AI 시대 보건의료데이터의 윤리적 활용 방안 논의 제9회 국가생명윤리포럼 개최",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492670&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-11-26T05:04:00.000Z"
-    },
-    {
-      "title": "RSNA 참석하는 딥노이드…\"의료AI 연구 8편 발표\"",
-      "link": "https://www.newsis.com/view/NISX20261126_0003884503",
-      "source": "뉴시스",
-      "pubDate": "2026-11-26T04:49:59.000Z"
-    },
-    {
-      "title": "AI 시대, 의료데이터 더 안전하고 쉽게 활용 「보건의료데이터 활용 가이드라인」 전부개정",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492668&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-11-26T03:05:00.000Z"
-    },
-    {
-      "title": "\"쓰리빌리언, AI 활용 '희귀질환 진단' 혁신\"…중기장관상[2026 의료AI 산업대상]",
-      "link": "https://www.newsis.com/view/NISX20261126_0003883652",
-      "source": "뉴시스",
-      "pubDate": "2026-11-26T03:01:00.000Z"
-    },
-    {
-      "title": "\"에이아이트릭스, AI로 환자 상태악화 예측\"…식약처장상[2026 의료AI 산업대상]",
-      "link": "https://www.newsis.com/view/NISX20261126_0003883658",
-      "source": "뉴시스",
-      "pubDate": "2026-11-26T03:01:00.000Z"
-    },
-    {
-      "title": "\"스카이랩스, 반지형 혈압계로 변화주도\"…벤처협회장상[2026 의료AI 산업대상]",
-      "link": "https://www.newsis.com/view/NISX20261126_0003883664",
-      "source": "뉴시스",
-      "pubDate": "2026-11-26T03:01:00.000Z"
     }
   ]
 }
