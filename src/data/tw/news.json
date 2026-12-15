@@ -1,12 +1,48 @@
 {
-  "updatedAt": "2026-12-15T02:24:49.462Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署",
+  "updatedAt": "2026-12-15T05:23:01.958Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 自由時報 · 經濟日報 · 中央廣播電臺",
   "items": [
+    {
+      "title": "衛福部啟動次世代數位醫療創新合作 公私協力升級民眾醫療照護",
+      "link": "https://www.mohw.gov.tw/cp-16-88763-1.html",
+      "source": "衛生福利部",
+      "pubDate": "2026-12-15T05:00:00.000Z"
+    },
+    {
+      "title": "台大急診2措施「大廳不再塞滿候床」 院長：來300人也沒問題",
+      "link": "https://health.ettoday.net/news/3288991",
+      "source": "ETtoday",
+      "pubDate": "2026-12-15T04:12:00.000Z"
+    },
+    {
+      "title": "數位韌性論壇》台灣日遭網攻200萬次！蕭美琴揭6大防線：能源醫療已被盯上",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5673049",
+      "source": "自由時報",
+      "pubDate": "2026-12-15T03:18:30.000Z"
+    },
     {
       "title": "蘋果推27.3版軟體更新 Siri AI支援繁體中文更個人化",
       "link": "https://www.cna.com.tw/news/ait/202612150026.aspx",
       "source": "中央社",
       "pubDate": "2026-12-15T00:46:21.000Z"
+    },
+    {
+      "title": "12月15日盤前／市場檢視 AI 投資變現能力 台股技術籌碼皆弱勢 操作保持資金彈性",
+      "link": "https://money.udn.com/money/story/5607/9941103",
+      "source": "經濟日報",
+      "pubDate": "2026-12-15T00:00:39.000Z"
+    },
+    {
+      "title": "[生活] AI監測蜂巢生態 捷克理工大學揭開蜜蜂鮮為人知習性",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1057442",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-14T11:19:07.000Z"
+    },
+    {
+      "title": "[財經] AI融資疑慮升溫、輝達擬改銷售模式 專家：需求才是關鍵",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1057417",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-14T09:50:24.000Z"
     },
     {
       "title": "短影音恐影響孩子專注力 專家籲每日閱讀1小時",
@@ -1321,24 +1357,6 @@
       "link": "https://www.rti.org.tw/news?uid=3&pid=1051592",
       "source": "中央廣播電臺",
       "pubDate": "2026-11-15T06:04:00.000Z"
-    },
-    {
-      "title": "黃仁勳辭輝達執行長 專家：AI發展趨健康、台產業鏈不受影響",
-      "link": "https://money.udn.com/money/story/5612/9879744",
-      "source": "經濟日報",
-      "pubDate": "2026-11-15T04:00:36.000Z"
-    },
-    {
-      "title": "台灣ACC史瓦帝尼15年院慶 展現數位教育智慧醫療成果",
-      "link": "https://www.cna.com.tw/news/aopl/202611150149.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-15T04:00:00.000Z"
-    },
-    {
-      "title": "黃仁勳辭輝達執行長 專家：AI發展趨健康、台灣產業鏈不受影響",
-      "link": "https://www.cna.com.tw/news/afe/202611150052.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-15T03:53:55.000Z"
     }
   ]
 }
