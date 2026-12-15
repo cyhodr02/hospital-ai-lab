@@ -1,11 +1,11 @@
 {
-  "checkedAt": "2026-12-14T20:40:57.004Z",
+  "checkedAt": "2026-12-15T20:37:05.708Z",
   "total": 20,
   "ok": 7,
   "unknown": 13,
   "unknownList": [
     {
-      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/070426Analytics-and-Reporting-Standard.ashx",
+      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx",
       "status": 0
     },
     {
@@ -17,11 +17,7 @@
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx",
-      "status": 0
-    },
-    {
-      "url": "https://www.doh.gov.ae/-/media/A78104416DF2440E89AC90FB75F11055.ashx",
+      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/070426Analytics-and-Reporting-Standard.ashx",
       "status": 0
     },
     {
@@ -30,6 +26,10 @@
     },
     {
       "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/11126_Data_Access_Standard.ashx",
+      "status": 0
+    },
+    {
+      "url": "https://www.doh.gov.ae/-/media/A78104416DF2440E89AC90FB75F11055.ashx",
       "status": 0
     },
     {
