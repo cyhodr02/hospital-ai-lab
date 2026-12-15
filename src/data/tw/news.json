@@ -1,12 +1,42 @@
 {
-  "updatedAt": "2026-12-15T05:23:01.958Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 自由時報 · 經濟日報 · 中央廣播電臺",
+  "updatedAt": "2026-12-15T08:50:38.259Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · ETtoday · 經濟日報",
   "items": [
+    {
+      "title": "蘋果「健康」App 導入 AI 分析與健康年齡評估，新增瘦瘦針族專屬訓練",
+      "link": "https://technews.tw/2026/12/15/apple-health-app-glp-1/",
+      "source": "科技新報",
+      "pubDate": "2026-12-15T07:11:13.000Z"
+    },
+    {
+      "title": "醫學授課時數縮短 陽明交大導入AI打造教育新模式",
+      "link": "https://news.ltn.com.tw/news/life/breakingnews/5673360",
+      "source": "自由時報",
+      "pubDate": "2026-12-15T06:36:46.000Z"
+    },
+    {
+      "title": "AI估值過高迫使市場轉向 亞洲2027年IPO聚焦穩健產業",
+      "link": "https://www.cna.com.tw/news/aopl/202612150129.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-15T05:20:06.000Z"
+    },
     {
       "title": "衛福部啟動次世代數位醫療創新合作 公私協力升級民眾醫療照護",
       "link": "https://www.mohw.gov.tw/cp-16-88763-1.html",
       "source": "衛生福利部",
       "pubDate": "2026-12-15T05:00:00.000Z"
+    },
+    {
+      "title": "教育部發布AI教學指引 列不歧視、護隱私等7原則",
+      "link": "https://www.cna.com.tw/news/ahel/202612150121.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-15T04:58:47.000Z"
+    },
+    {
+      "title": "環境部開放資料上架 每筆空氣品質監測數據都查得到",
+      "link": "https://www.cna.com.tw/news/ahel/202612150112.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-15T04:39:27.000Z"
     },
     {
       "title": "台大急診2措施「大廳不再塞滿候床」 院長：來300人也沒問題",
@@ -1351,12 +1381,6 @@
       "link": "https://www.cna.com.tw/news/ahel/202611150179.aspx",
       "source": "中央社",
       "pubDate": "2026-11-15T11:26:39.000Z"
-    },
-    {
-      "title": "[政治] 久違醫界活動 柯文哲低調出席台灣醫學週",
-      "link": "https://www.rti.org.tw/news?uid=3&pid=1051592",
-      "source": "中央廣播電臺",
-      "pubDate": "2026-11-15T06:04:00.000Z"
     }
   ]
 }
