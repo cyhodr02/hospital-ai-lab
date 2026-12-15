@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-14T22:20:25.579Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · AI타임스 · 한국경제 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
+  "updatedAt": "2026-12-15T00:21:06.967Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "대웅제약 '씽크', 지역 필수의료로 확산…세명종합병원 전 병동 구축",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424137",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-15T08:58:43.000Z"
+    },
+    {
+      "title": "마티카바이오랩스·큐어닉스, 바이오의약품 품질시험법 공동 개발",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81687",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-15T08:56:38.000Z"
+    },
+    {
+      "title": "AI 심리상담부터 정신건강의학과 연계까지···'마인드 인사이드' 출시",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416420",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-15T07:34:22.000Z"
+    },
     {
       "title": "의약품 개발에 AI 쓸 때 지켜야 할 원칙…식약처, 첫 가이드라인 제정",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045463",
@@ -43,6 +61,18 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018855",
       "source": "의학신문",
       "pubDate": "2026-12-15T05:46:59.000Z"
+    },
+    {
+      "title": "세브란스 개발 ‘AI 구급차’ 현장 실증 나서",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254173",
+      "source": "병원신문",
+      "pubDate": "2026-12-15T00:12:00.000Z"
+    },
+    {
+      "title": "세명종합병원 전 병동에 '씽크' 공급…\"역량 강화\"",
+      "link": "https://www.newsis.com/view/NISX20261215_0003908962",
+      "source": "뉴시스",
+      "pubDate": "2026-12-15T00:04:28.000Z"
     },
     {
       "title": "[반려동물] \"집 비운 사이 발 핥고 귀 긁는 모습 기록\"…펫업계 파고든 AI",
@@ -158,7 +188,7 @@
       "source": "의협신문",
       "pubDate": "2026-12-14T13:08:00.000Z",
       "popular": true,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "인천성모병원 강영준 교수, AI 유방암 병리 판독 한계 확인",
@@ -184,7 +214,9 @@
       "title": "코어라인소프트 “뇌출혈 AI ‘에이뷰 뉴로캐드’ 비급여 사용 1년 연장”",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243607",
       "source": "라포르시안",
-      "pubDate": "2026-12-14T11:32:03.000Z"
+      "pubDate": "2026-12-14T11:32:03.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "광주 378억 규모 AI 노화산업 실증센터…개소 앞서 기업 임상실증 지원 추진",
@@ -258,7 +290,7 @@
       "source": "라포르시안",
       "pubDate": "2026-12-14T09:50:00.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 7
     },
     {
       "title": "시그니아, 4개 심층신경망 적용 AI 보청기 ‘맥스’ 국내 출시",
@@ -266,7 +298,7 @@
       "source": "라포르시안",
       "pubDate": "2026-12-14T09:50:00.000Z",
       "popular": true,
-      "rank": 7
+      "rank": 5
     },
     {
       "title": "가톨릭대 의대 의예과 학생팀 ‘CMCin’, 헬스케어 AI 경진대회 동상 수상",
@@ -306,7 +338,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-14T09:16:00.000Z",
       "popular": true,
-      "rank": 4
+      "rank": 3
     },
     {
       "title": "클로드·제미나이·GPT 등 멀티모달 LLM, 유방암 병리 판독 한계",
@@ -6373,38 +6405,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017272",
       "source": "의학신문",
       "pubDate": "2026-11-25T09:42:37.000Z"
-    },
-    {
-      "title": "\"AI로 10년 내 암 치료 어렵다…신약 개발 4년 단축이 현실적\"",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=717965",
-      "source": "디지털투데이",
-      "pubDate": "2026-11-25T09:41:53.000Z"
-    },
-    {
-      "title": "뉴로핏, 美 서틀메디컬과 플랫폼 연동·공급 계약…“북미 시장 공략”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242835",
-      "source": "라포르시안",
-      "pubDate": "2026-11-25T09:34:51.000Z"
-    },
-    {
-      "title": "숫자로 본 ‘니어닥’ 6개월, 국내 진료실 ‘AI 차팅’ 시대 본격 개막",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017266",
-      "source": "의학신문",
-      "pubDate": "2026-11-25T09:14:41.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "웨이센, KDDW서 AI 내시경 ‘웨이메드 엔도’ 임상 성과 발표",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242833",
-      "source": "라포르시안",
-      "pubDate": "2026-11-25T08:45:00.000Z"
-    },
-    {
-      "title": "웨이센, AI 내시경 임상 사례 공개…조기위암 연구도",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422593",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-25T08:41:13.000Z"
     }
   ]
 }
