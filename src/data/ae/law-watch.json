@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T20:04:06.966Z",
+  "checkedAt": "2026-12-15T20:07:07.259Z",
   "readOk": 1,
   "total": 10,
   "laws": [
@@ -24,7 +24,7 @@
       "current": "Mon, 09 Sep 2024 08:09:45 GMT | 276863 | W/\"4397f-191d5d4e528\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-14T20:02:23.708Z",
+      "lastRead": "2026-12-15T20:05:30.509Z",
       "error": null
     },
     {
@@ -49,7 +49,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-11-15T09:45:55.666Z",
-      "error": "unable to verify the first certificate"
+      "error": "Client network socket disconnected before secure TLS connection was established"
     },
     {
       "id": "doh-dsii",
@@ -61,7 +61,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-11-15T09:45:56.520Z",
-      "error": "unable to verify the first certificate"
+      "error": "Client network socket disconnected before secure TLS connection was established"
     },
     {
       "id": "doh-retention",
@@ -73,7 +73,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-11-15T09:45:57.306Z",
-      "error": "unable to verify the first certificate"
+      "error": "Client network socket disconnected before secure TLS connection was established"
     },
     {
       "id": "doh-analytics",
