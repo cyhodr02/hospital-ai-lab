@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-15T15:13:51.815Z",
-  "source": "Медвестник · Vademecum · Doctor Piter · Хабр · 3DNews · CNews · Ведомости · Независимая газета · Фармвестник · Росздравнадзор",
+  "updatedAt": "2026-12-15T17:01:16.244Z",
+  "source": "Медвестник · Vademecum · Doctor Piter · Хабр · 3DNews · CNews · Ведомости · Независимая газета · Фармвестник · Росздравнадзор · ТАСС · Коммерсантъ",
   "items": [
+    {
+      "title": "ИИ-стоматолог часть 3",
+      "link": "https://habr.com/ru/articles/1120510/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120510",
+      "source": "Хабр",
+      "pubDate": "2026-12-15T16:49:05.000Z"
+    },
+    {
+      "title": "Врачам прописали ИИ // Нейросети лучше человека составляют заключения по итогу беседы с пациентом",
+      "link": "https://www.kommersant.ru/doc/9185801",
+      "source": "Коммерсантъ",
+      "pubDate": "2026-12-15T16:31:40.000Z"
+    },
+    {
+      "title": "В Вологодской области обработано свыше 260 тыс. медицинских исследований с помощью ИИ",
+      "link": "https://tass.ru/obschestvo/28420069",
+      "source": "ТАСС",
+      "pubDate": "2026-12-15T15:34:56.000Z"
+    },
     {
       "title": "424 названия одной пломбы: разберет ли нейросеть прайсы клиник и сколько токенов на это уйдет",
       "link": "https://habr.com/ru/articles/1120420/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1120420",
