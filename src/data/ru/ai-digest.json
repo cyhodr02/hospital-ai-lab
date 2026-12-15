@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-15T11:48:57.681Z",
+  "updatedAt": "2026-12-15T15:47:09.559Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Релиз DeepSeek-V4.1-Flash-1214: открытая модель сравнялась с GPT-6.2 Sol в агентных бенчмарках",
+      "link": "https://habr.com/ru/companies/selectel/articles/1120424/?utm_campaign=1120424&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-15T15:30:57.000Z"
+    },
+    {
+      "title": "Как поделить один GPU между несколькими LLM в Kubernetes и что получает каждая модель",
+      "link": "https://habr.com/ru/companies/vktech/articles/1120432/?utm_campaign=1120432&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-15T14:57:26.000Z"
+    },
+    {
+      "title": "AI-харнессы для локальных LLM: от Pi и Oh My Pi до FreeHand с субагентами",
+      "link": "https://habr.com/ru/articles/1120422/?utm_campaign=1120422&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-15T14:09:09.000Z"
+    },
+    {
+      "title": "424 названия одной пломбы: разберет ли нейросеть прайсы клиник и сколько токенов на это уйдет",
+      "link": "https://habr.com/ru/articles/1120420/?utm_campaign=1120420&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-15T14:08:29.000Z"
+    },
+    {
+      "title": "[Перевод] Когда ИИ-агентам действительно стоит общаться друг с другом",
+      "link": "https://habr.com/ru/companies/hexlet/articles/1120400/?utm_campaign=1120400&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-15T13:41:26.000Z"
+    },
+    {
+      "title": "«Кросстех»: хакеры усилят атаки на цепочки поставок через ИИ-провайдеров и open source-модели",
+      "link": "https://www.cnews.ru/news/line/2026-12-15_krossteh_hakery_usilyat",
+      "source": "CNews",
+      "pubDate": "2026-12-15T13:31:00.000Z"
+    },
     {
       "title": "Как я сделала свой AI-агент — от идеи до v0.9.0: устройство памяти, Prompt Caching, MCP и подводные камни разработки",
       "link": "https://habr.com/ru/articles/1120304/?utm_campaign=1120304&utm_source=habrahabr&utm_medium=rss",
@@ -1765,42 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-01_sibirskaya_kletchatka_sokratila",
       "source": "CNews",
       "pubDate": "2026-12-01T11:10:00.000Z"
-    },
-    {
-      "title": "Ночной агент, CJM за полтора часа и конструктор интерфейса из живых компонентов — что придумали на AI-хакатоне Авито",
-      "link": "https://habr.com/ru/companies/avito/articles/1109834/?utm_campaign=1109834&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-01T10:51:46.000Z"
-    },
-    {
-      "title": "Ученые МФТИ научили ИИ-модель предсказывать вязкость масел без раскрытия точного состава",
-      "link": "https://www.cnews.ru/news/line/2026-12-01_uchenye_mfti_nauchili_ii-model",
-      "source": "CNews",
-      "pubDate": "2026-12-01T10:33:00.000Z"
-    },
-    {
-      "title": "Какими нейросетями пользуются разработчики из России",
-      "link": "https://habr.com/ru/companies/amvera/articles/1114512/?utm_campaign=1114512&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-01T10:27:58.000Z"
-    },
-    {
-      "title": "Зачем Anthropic откладывает обучение новой модели — и почему этого ей мало",
-      "link": "https://habr.com/ru/companies/speshu_ai/articles/1114506/?utm_campaign=1114506&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-01T10:07:33.000Z"
-    },
-    {
-      "title": "Открытые ИИ-модели догоняют закрытые: Hugging Face подвела итоги осени 2026 года",
-      "link": "https://habr.com/ru/companies/otus/articles/1114488/?utm_campaign=1114488&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-01T09:47:47.000Z"
-    },
-    {
-      "title": "Что будет, если ведение финансов полностью доверить ИИ-агенту? Спойлер: ничего хорошего",
-      "link": "https://habr.com/ru/companies/ru_mts/articles/1106970/?utm_campaign=1106970&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-01T07:40:01.000Z"
     }
   ]
 }

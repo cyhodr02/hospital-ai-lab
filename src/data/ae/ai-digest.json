@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-15T11:50:25.432Z",
-  "source": "Tahawul Tech·Khaleej Times·Arab News·Gulf Business·Fast Company Middle East·Zawya·The National·Tbreak UAE·Arabian Business·Emirates 24|7·Gulf News·WAM·Gulf Today",
+  "updatedAt": "2026-12-15T15:48:28.953Z",
+  "source": "Arab News·Khaleej Times·Tahawul Tech·Gulf Business·Fast Company Middle East·Zawya·The National·Tbreak UAE·Arabian Business·Emirates 24|7·Gulf News·WAM·Gulf Today",
   "items": [
+    {
+      "title": "Saudi electricity procurement embraces data and AI",
+      "link": "https://www.arabnews.com/saudi-arabia/saudi-electricity-procurement-embraces-data-and-ai-3016545",
+      "source": "Arab News",
+      "pubDate": "2026-12-15T14:40:39.000Z"
+    },
+    {
+      "title": "Which are the jobs that come in the AI line of fire?",
+      "link": "https://www.khaleejtimes.com/business/which-are-the-jobs-that-come-in-the-ai-line-of-fire",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-15T14:12:51.000Z"
+    },
+    {
+      "title": "The change-masters of AI governance",
+      "link": "https://www.tahawultech.com/features/the-change-masters-of-ai-governance/",
+      "source": "Tahawul Tech",
+      "pubDate": "2026-12-15T12:58:21.000Z"
+    },
     {
       "title": "Kalaam Telecom advances resilience-first digital infrastructure and enterprise AI",
       "link": "https://www.tahawultech.com/features/kalaam-telecom-advances-resilience-first-digital-infrastructure-and-enterprise-ai/",
@@ -811,6 +829,12 @@
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeEEzTWt1YkhSM3B4MVIwTjd2QTBUSkd1UEhXZGhhVjhNSjc1SkdMQUc3YzEtQTVuOThXZUJ3UW1fWHR3SEEzckl1WmlNSmtncGdHMTlXV011cUM1ekNkTF9KOVRpMW02UUdSOHRXZGxnczFGOEJjX21oVURMbEdtWHd0XzFmRkx4SFNlWWRtNFZSQW5hSmhnaktRN2o3R0NCY09jdE16TDFUOGMxQzB6WHRVQ2RPQzBzTFZKOTdlVGUtVG9FNTBvcmZseTJSTlNKaXBZ0gHjAUFVX3lxTE5DeXMwMkpLYk1ZUHplQlZWaERwWktESkdwZlF0RURWSnhfVW5FcHBETGpWWm1XeGRVWS1UcUtOenRWVVBmZV9zMHluVklCNUhzMndZU1RkbjBNTm9RRUNMSmd2SzE3UERzck84TldoZ05qZ3lCaXQzeWtiR0NTLVdWOUo2Y2JrUDFZVXZnNklmVENKaG5WR0VOT1FNQzRrQXowajkxRWpOYWQzbXdHTGtpYVRIczJGX0FQck1FNWpzdmU2eG00Ym53b2JLZUgzakVRb0h5OGRYLU9FZUJ3QTdaZTlJ?oc=5",
       "source": "Gulf News",
       "pubDate": "2026-11-30T09:08:53.000Z"
+    },
+    {
+      "title": "Techie Tonic: Data privacy is knocking on every boardroom door as AI accelerates across the UAE",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQTGhSRkpyNGRXOW9heEFWYy1VaEgzYTZZZF9rd3FyLU82dTlPRlNFV0MzUWVzYkt3NHVGYWU3M3k2T21TVFBTUFZTTl85S0x2N05KRjFqQTRQVDEyQm9GV1pWTUozTlNIcjEzT2M4QjFuekZXTm1xeDl4S1preW5ST0pyZk1aQWhwbkJwWGNta1pObFh5MWhFNXdFTDIzSUMwNWxicUZlcDY0WUpTc2Q3NlU1STl4TGw0T1h6UzJYNVNjWm12eVJtLWZLbnljS3FkaUNRaNIB5AFBVV95cUxPN3JiS2t2WFlBMHJXbFlUSFptdDBKTlpmekNsdzFvLWRPa2dGeWpRUlpoUHVLbWVBVGRhZVM4UDNyQTN4SlVtZlpjeE1OMTYxckEyeURfcDJKdkdZa2g0Ulp5Zy1NbG5YZGxROWlFWGw5WVlnNmJWZmhUWkNxX0FiWEJJcDZMaG15dkM4QmJmOVhSXzNNWXJ5cWVaVjJydEFvMW9saG14b1pqR1RURktRN3JOWVhoWmwyU1VxSnpITGdHeHY1d2hFNmtEMjk0MTFrNDNGTENxcGZQXzRYUWpPYzViSnk?oc=5",
+      "source": "Gulf News",
+      "pubDate": "2026-11-30T08:00:00.000Z"
     },
     {
       "title": "OpenAI is helping Abu Dhabi build a ‘machine-readable government’ and cut ADNOC’s operational costs",
@@ -1776,30 +1800,6 @@
       "title": "DoH publishes AI Clinician Framework to guide responsible research into AI clinician systems",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUzNERk5IekRYZGVoTGJRYWFRMHlHZk9ONkFNTndQcnlhS0lNMHJTVjFnQ0dIV083M0swdmlLVExtY0E2LXVQc1JHVHN0amZUSVNjQW9pUHdWVHlQYU9ja1QxeUY1ckFWdmhITEhWVlpRVG5qU295dE5mSzZ6bF9MMVEyNA?oc=5",
       "source": "WAM",
-      "pubDate": "2026-10-21T07:00:00.000Z"
-    },
-    {
-      "title": "Moro Hub and SentinelOne partner to bring AI security to the UAE",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQd08wbldSbDBIbEVRWW9jV3hrMWtLU25mWUFYYURBQ2hRVy1fenFrUHlNX0M4UjJrek41RXJLdUk5WlFRU2VFcXJGRkFDU2tLenpmakZaVk1xR1d1UkJRNldBeFRGRWF0eVZCNHltakZEVnZFZDU5R29nUUdrZWZJZHFrZWZyN0NUajQ5TGJBWmV0dzdMdTJjMEE4QmlmNGROeVhWSDVybmZET1RSeXUyWEd6U1MxcGY0QmpZMlA1N1BrUmxP?oc=5",
-      "source": "Zawya",
-      "pubDate": "2026-10-21T07:00:00.000Z"
-    },
-    {
-      "title": "Mediclinic Middle East, Commure collaborate to advance AI-enabled clinical care in UAE",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMGtFWEVRZDRGaFpWaEx4d3JyelBsME03b045c3hUUjhrWmYxWkh6ZGVJOGNhWWdvOUgtMUlQbDR4eXVnVkFnYzZxeUYwdl9mQmU0aXdkdFozV2paSVYxTjUtVHdEV1I3LVd3UGtqSlFqSmhON3J5b1lPRFVic3Fwc3otdmQ3LWI0RXowNnBWdndxQQ?oc=5",
-      "source": "WAM",
-      "pubDate": "2026-10-21T07:00:00.000Z"
-    },
-    {
-      "title": "Abu Dhabi Future Health Summit showcases AI advances in disease detection",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQVhTT0hNNnU3QVBiZHhEa0w3Mkl4SGRlaFBUcXlQTmFPdXRjNkR4Qnk5QUhYQTJxS01KQWRnQVpNaVdENFFmNVg0R3VfeXY3MkdUeDlUajlvb0tJT3JuODYwZEVXd2I3Z1dVNURKUmdvMWx1ZGd2VUVMeG5YWk1RUVpva0N0SDVVRTNCREliUjZBLXlXeFgteTc1bDZaTlBjRC1zeGRiMVRsUnhPTjdhT1M3c3ZXTTVL0gHLAUFVX3lxTE44QTMyeElqd2tIaUF3aUZEaTdSSVpRSy0xZHVwQ09uNkdhallPX0drQnZOc1dnbXNXSUZhLXllQnc0MzFEVS1FbVdMbDZLQ3p6Q3dSdjgxUlZva0swN0NVamFiQlBTVUQ2cEpQZmdnV1Y4eG5mMjgzcFpWa3pwNHlBY3JMVU04ZnRGSndQVmdFZ0hyRmhDOXFkRXBzb1hDSThDUDNKdlI2ZzBSb21rcjhLQ0NJZTllNVg4RTRTS2xSVkJjU3gyWlVCZTlz?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-10-21T07:00:00.000Z"
-    },
-    {
-      "title": "Dubai to host fourth Arab AI Researchers initiative in November",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPclJFZ1ZJNktLME1BRXk1X0lWdXRiVkpPMVRyU01TUW5HNkFTS191Q0xZV2JiNmdHUV9QbnplR0FsSTBpdFlXemtudUdqRXNlVjhJa1NPb1pSdE14cXR0N3FXVWJ6TDFEdjB2R2dWZXM4V1lNSUZ6eEJOa3h2a09TOThsaWl3bzZwSnNUeThnUkJKVEVEaGdGS2UzRVdhSWd3bTRpYU1XTQ?oc=5",
-      "source": "Gulf Today",
       "pubDate": "2026-10-21T07:00:00.000Z"
     }
   ]
