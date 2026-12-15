@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-15T02:53:58.634Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 매일경제 · 보건복지부",
+  "updatedAt": "2026-12-15T04:48:16.143Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 매일경제 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "마이허브 양혁 대표, 중기부 장관 표창 수상…의료 AI 생태계 활성화 공로",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018917",
+      "source": "의학신문",
+      "pubDate": "2026-12-15T13:10:41.000Z"
+    },
+    {
+      "title": "제약 혁신 민·관협의체, 제약사 CSO 관리·감독 의무 구체화",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424166",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-15T12:13:18.000Z"
+    },
+    {
+      "title": "톡신 팔고, 백신 키우고, CAR-T 겨눈다… '3각 편대' 띄우는 아이진",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81677",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-15T12:05:00.000Z"
+    },
+    {
+      "title": "세브란스 개발 'AI 구급차' 서울 서북권 달린다",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551420",
+      "source": "약사공론",
+      "pubDate": "2026-12-15T11:54:24.000Z"
+    },
     {
       "title": "대웅제약, 세명종합병원 90병상에 '씽크' 공급",
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416433",
@@ -217,6 +241,18 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018855",
       "source": "의학신문",
       "pubDate": "2026-12-15T05:46:59.000Z"
+    },
+    {
+      "title": "英 여성 70만명 유방암 AI 실증…루닛 국가검진 도전",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172557",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-15T04:41:30.000Z"
+    },
+    {
+      "title": "'비대면' 틀에 갇힌 인뱅, ‘AI 에이전트’ 시대 문턱서 규제 벽에 섰다",
+      "link": "https://zdnet.co.kr/view/?no=20261215111234",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-15T02:46:06.000Z"
     },
     {
       "title": "MRI로 3분 만에 ‘뇌 나이’ 측정…아주대병원, 치매 위험 예측 AI 개발",
@@ -508,7 +544,7 @@
       "source": "라포르시안",
       "pubDate": "2026-12-14T09:50:00.000Z",
       "popular": true,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "시그니아, 4개 심층신경망 적용 AI 보청기 ‘맥스’ 국내 출시",
@@ -6367,42 +6403,6 @@
       "link": "https://www.newsis.com/view/NISX20261126_0003883664",
       "source": "뉴시스",
       "pubDate": "2026-11-26T03:01:00.000Z"
-    },
-    {
-      "title": "\"지능형 플랫폼 병원선도\"…한림대의료원, 산업부장관상[2026 의료AI 산업대상]",
-      "link": "https://www.newsis.com/view/NISX20261126_0003883728",
-      "source": "뉴시스",
-      "pubDate": "2026-11-26T03:01:00.000Z"
-    },
-    {
-      "title": "동물실험 대체·암환자 심리지원…공공데이터·AI 활용대회 대상",
-      "link": "https://www.yna.co.kr/view/AKR20261126025600530",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-26T03:00:13.000Z"
-    },
-    {
-      "title": "의료데이터 가명처리 심의 위험도별 차등화…LLM 활용기준 마련",
-      "link": "https://www.yna.co.kr/view/AKR20261126036700530",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-26T03:00:11.000Z"
-    },
-    {
-      "title": "의료데이터 가명처리 문턱 낮춘다…가이드라인 전면 개정",
-      "link": "https://www.newsis.com/view/NISX20261126_0003884036",
-      "source": "뉴시스",
-      "pubDate": "2026-11-26T03:00:00.000Z"
-    },
-    {
-      "title": "\"의료현장 바꾸는 K-의료AI\"…한림대의료원 등 4곳 수상[2026 의료AI 산업대상]",
-      "link": "https://www.newsis.com/view/NISX20261126_0003883671",
-      "source": "뉴시스",
-      "pubDate": "2026-11-26T03:00:00.000Z"
-    },
-    {
-      "title": "\"토종 AI로 해킹 공격 막아라\"…총상금 1억 규모 'AI 해킹방어대회' 본선 내달 개막",
-      "link": "https://www.newsis.com/view/NISX20261126_0003883916",
-      "source": "뉴시스",
-      "pubDate": "2026-11-26T03:00:00.000Z"
     }
   ]
 }
