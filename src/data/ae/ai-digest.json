@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-15T08:06:32.728Z",
-  "source": "Arab News·Khaleej Times·Gulf Business·Tahawul Tech·Fast Company Middle East·Zawya·The National·Tbreak UAE·Arabian Business·Emirates 24|7·Gulf News·WAM·Gulf Today",
+  "updatedAt": "2026-12-15T11:50:25.432Z",
+  "source": "Tahawul Tech·Khaleej Times·Arab News·Gulf Business·Fast Company Middle East·Zawya·The National·Tbreak UAE·Arabian Business·Emirates 24|7·Gulf News·WAM·Gulf Today",
   "items": [
+    {
+      "title": "Kalaam Telecom advances resilience-first digital infrastructure and enterprise AI",
+      "link": "https://www.tahawultech.com/features/kalaam-telecom-advances-resilience-first-digital-infrastructure-and-enterprise-ai/",
+      "source": "Tahawul Tech",
+      "pubDate": "2026-12-15T10:25:53.000Z"
+    },
+    {
+      "title": "Apple indefinitely delays some AI smartwatch features over privacy concerns",
+      "link": "https://www.khaleejtimes.com/business/tech/apple-delays-some-ai-smartwatch-features-privacy-concerns",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-15T08:42:11.000Z"
+    },
     {
       "title": "UK PM Burnham pledges AI safety to be G20 ‘urgent priority’ in 2027",
       "link": "https://www.arabnews.com/world/uk-pm-burnham-pledges-ai-safety-to-be-g20-urgent-priority-in-2027-3016463",
@@ -489,16 +501,16 @@
       "pubDate": "2026-12-08T12:10:00.000Z"
     },
     {
+      "title": "UAE issues federal decree-law regulating use of AI in government entities",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNUg0X1pIVzVnaVRVcjNmSmktS1U1ZWd6XzlsRjRmZjdvVC1OS0dVckdDT0lrU1BwSDR2dGJfNjhGbjlkYzhVMVZmZGgwU3BOa0prWFN1NlpMTTdrYndyREN6VkhZZEJFSi1wV0NGSTRaNGlUY0ZpTTdxUFlnYXBtLWxQQklka2lwNHlReFY5bHVXdTFlbzdRR1g5N1Y2TEEzUEtNM0ZZUFEyVkw3anc00gHKAUFVX3lxTE1SazRTU29hVVV5MzJNSFVKRVE1RjZ6SUxkekd2Um9ack5yRkladWFJN19xbmpkUGhLRUE2UUdORHJMdFMtTnFzbnJIdHBxRmdYZEIxdEJmZWwwQmktVWNnYjF5amZibF90Wl8teVpaOGxRaVlyYXp2N3Ftb2xtNnlrSkVMVnhfZ2dVWl9fVVRVYm9VMW9PTWJzX3lETHZEaWlUaG9HclJ6V3hmUTVHQnVFdXlvemh6RlJORURQSktqODVIS1JXVjl2SFE?oc=5",
+      "source": "Emirates 24|7",
+      "pubDate": "2026-12-08T11:19:00.000Z"
+    },
+    {
       "title": "UAE Government issues Federal Decree-Law regulating use of artificial intelligence systems by federal entities",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZTlUMlAwWThFRjVZRGN1T1BoNmZMb3JhN3dtWjNsNUhhLWNZZktSaWV5Y3FKRllMYVltbzlzWHlHRkRoNnVjR1pRSmtmbFRiRlFBWkljYzVibV9YVXRGVWxrYzBHaFdjQS1kNnk1TmVFY2N3NnRGNi1fVFd1UmNKa0NkWUo?oc=5",
       "source": "WAM",
       "pubDate": "2026-12-08T10:36:58.000Z"
-    },
-    {
-      "title": "UAE issues federal decree-law regulating use of AI in government entities",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHl1N1hPVXlWb0liUlBtVllMcFM5cXJPWWJoZEpLX1hCeVRrZ2sxRnZPWm5HY25qQ3VoYzFEdmFPT1N5Y0FMMkVxN2FrWXpXWVRVR2U3LWc1N3dIX3BlVVlENXd4SXIxVnhrSFZ5R1VqVHg0NkJBd1BMY0xpcUZIU0hSSk9sT1ZnRXNrQkVvVGkyX0hheTBsZmo2UnlCUVhqMGF2ejN3R25YNFJCMlBoMEdtYTZ5d1pPOU1LbVdB0gHQAUFVX3lxTE9YaTNGLTlrVW5TQU9GUXZCcVN0WFBJR1Q5d1lQMFZYTWNpWGpra1NlN2pZMVJLTWRid1NkYmVNZzhhdjRjM2JsQ3VReVBuenZoSl9qcEZJQXprb2Uwc0VWc3JVNTAxV2FHU2J5eUJqNDc5eWlnLWdSdGZ2U2c0MXk0Q1JNcE1ZNzU3eTg2ODNHeGE2SE4xODVjWmUyaGpxNzZIUmY3ckZBcE03STd6Z2xXMG5aMnlQdHM4T2RucmpfaG9UNlZESjBxeXcxS2JFNTc?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-12-08T10:29:52.000Z"
     },
     {
       "title": "UAE issues law regulating use of AI systems in government entities",
@@ -1788,18 +1800,6 @@
       "title": "Dubai to host fourth Arab AI Researchers initiative in November",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPclJFZ1ZJNktLME1BRXk1X0lWdXRiVkpPMVRyU01TUW5HNkFTS191Q0xZV2JiNmdHUV9QbnplR0FsSTBpdFlXemtudUdqRXNlVjhJa1NPb1pSdE14cXR0N3FXVWJ6TDFEdjB2R2dWZXM4V1lNSUZ6eEJOa3h2a09TOThsaWl3bzZwSnNUeThnUkJKVEVEaGdGS2UzRVdhSWd3bTRpYU1XTQ?oc=5",
       "source": "Gulf Today",
-      "pubDate": "2026-10-21T07:00:00.000Z"
-    },
-    {
-      "title": "Seven Korean companies showcase latest AI healthcare solutions in Abu Dhabi",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRnFzeG0yQ0N0NEJQSFh1Vy11UE9GUUJwTl9qVU5vbUZBOW5iOWx5R3NxbUxPLWd4Y245LWF4amhNcGw5OUtpX3NGQ1dnWXNuLXg4ZHFSbHlUb2djV3JKNnZfQVBkRTF5eElQaHR0aEVHdXdTbW9zeGg1bDZHelowdFd6RldLNEFHYWY5dEdiSkk?oc=5",
-      "source": "WAM",
-      "pubDate": "2026-10-21T07:00:00.000Z"
-    },
-    {
-      "title": "M42 plans new Bahrain healthcare facility with 20 specialties, launches AI-powered platform",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNTHotZnNoWlVjeVpfNHFIVWMzUE8zWDhaTXpWVnNzdjgtUF8xcTJUVUFDSHd0X2JhLWp2SU1YMDNJcHFqTGt2NHhSOXY3S0huemYwZmtoVFg3c18yNkRVYktRMG15YVB0NW5KWVN4cHFJSlFWU2p6SWVvU2dDb2pGVEhIX0FkcmVDWkZraGhueWIzRmFwanVvYWRYU1Z0WkpwSkJuUmo2bw?oc=5",
-      "source": "Gulf Business",
       "pubDate": "2026-10-21T07:00:00.000Z"
     }
   ]

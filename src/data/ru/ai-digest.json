@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-15T08:04:54.495Z",
+  "updatedAt": "2026-12-15T11:48:57.681Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Как я сделала свой AI-агент — от идеи до v0.9.0: устройство памяти, Prompt Caching, MCP и подводные камни разработки",
+      "link": "https://habr.com/ru/articles/1120304/?utm_campaign=1120304&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-15T10:47:27.000Z"
+    },
+    {
+      "title": "LLM генерирует гипотезы по диалектической модели. Реализация на n8n",
+      "link": "https://habr.com/ru/companies/bothub/articles/1120102/?utm_campaign=1120102&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-15T08:46:10.000Z"
+    },
+    {
+      "title": "ГК Luxms выпустила продукт для защиты данных при работе с ИИ",
+      "link": "https://www.cnews.ru/news/line/2026-12-15_gk_luxms_vypustila_produkt",
+      "source": "CNews",
+      "pubDate": "2026-12-15T08:39:00.000Z"
+    },
+    {
+      "title": "ИИ-агенты в багбаунти: Claude Code, Codex и Gemini CLI",
+      "link": "https://habr.com/ru/companies/pt/articles/1115712/?utm_campaign=1115712&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-15T08:30:17.000Z"
+    },
     {
       "title": "Viridian-8B: современная архитектура локальных LLM-моделей",
       "link": "https://habr.com/ru/companies/sberbank/articles/1112484/?utm_campaign=1112484&utm_source=habrahabr&utm_medium=rss",
@@ -1777,30 +1801,6 @@
       "link": "https://habr.com/ru/companies/ru_mts/articles/1106970/?utm_campaign=1106970&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-01T07:40:01.000Z"
-    },
-    {
-      "title": "Медицинский центр академика Ройтберга внедрил корпоративного ИИ-ассистента BPMSoft",
-      "link": "https://www.cnews.ru/news/line/2026-12-01_meditsinskij_tsentr_akademika",
-      "source": "CNews",
-      "pubDate": "2026-12-01T07:01:00.000Z"
-    },
-    {
-      "title": "ИИ-агент гадает, почему тормозит Vue. Дал ему данные: MCP-сервер для vue-why-render",
-      "link": "https://habr.com/ru/articles/1111824/?utm_campaign=1111824&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-01T07:00:56.000Z"
-    },
-    {
-      "title": "[Перевод] Как ведущие ИИ‑лаборатории объединяют знания RL‑экспертов в одной модели: разбираем MOPD",
-      "link": "https://habr.com/ru/companies/otus/articles/1110884/?utm_campaign=1110884&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-01T05:20:48.000Z"
-    },
-    {
-      "title": "Вайбкодинг для самых маленьких. Часть 2: Как заставить ИИ‑агента следовать правилам",
-      "link": "https://habr.com/ru/articles/1113968/?utm_campaign=1113968&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-01T05:00:47.000Z"
     }
   ]
 }
