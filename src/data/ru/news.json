@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-14T17:10:11.398Z",
-  "source": "Медвестник · Vademecum · Doctor Piter · Rusbase · Ведомости · iXBT · Фармвестник · Росздравнадзор · Московский комсомолец",
+  "updatedAt": "2026-12-15T03:14:33.143Z",
+  "source": "Медвестник · Vademecum · Doctor Piter · Rusbase · Ведомости · iXBT · Фармвестник · Росздравнадзор · Московский комсомолец · Хабр",
   "items": [
+    {
+      "title": "Токены под контролем: гайд по экономии на контексте LLM через векторную базу и RAG",
+      "link": "https://habr.com/ru/companies/docdoc/articles/1119864/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1119864",
+      "source": "Хабр",
+      "pubDate": "2026-12-15T02:00:45.000Z"
+    },
     {
       "title": "Татарстанцам рассказали, заменит ли ИИ врача",
       "link": "https://kazan.mk.ru/social/2026/12/14/tatarstancam-rasskazali-zamenit-li-ii-vracha.html",
