@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-15T11:50:55.170Z",
-  "source": "RTÉ·Irish Examiner·Irish Independent·Irish Tech News·Silicon Republic·Business Post·Irish Medical Times·TheJournal.ie·Irish Legal News·The Irish Times",
+  "updatedAt": "2026-12-15T23:28:34.141Z",
+  "source": "Irish Independent·RTÉ·Irish Examiner·Irish Tech News·Silicon Republic·Business Post·Irish Medical Times·TheJournal.ie·Irish Legal News·The Irish Times",
   "items": [
+    {
+      "title": "Healthtech firm sues HSE after it pulled AI platform over concerns about patient safety risks",
+      "link": "https://www.independent.ie/irish-news/courts/healthtech-firm-sues-hse-after-it-pulled-ai-platform-over-concerns-about-patient-safety-risks/a/166152454.html",
+      "source": "Irish Independent",
+      "pubDate": "2026-12-15T16:47:00.000Z"
+    },
     {
       "title": "Politics - impact of AI on jobs and citizenship bill",
       "link": "https://www.rte.ie/news/politics/2026/1215/1602956-politics-ai-leaders-citizenship/",
@@ -13,6 +19,12 @@
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hUUtNUG1VRXBlX0M5dl9WeTNuck92RVNyMjNJSmpSdmRacFRKQW5XdHEySjJyVmt0Z1hUbU1GVXc0aXplZEY3Z1VNbFlVZjQzZ3FmREpROHRnSWI1blhhVG9fcw?oc=5",
       "source": "Irish Examiner",
       "pubDate": "2026-12-15T05:46:00.000Z"
+    },
+    {
+      "title": "Irish security experts warn of worsening cyber situation in coming months as AI exposes more systems",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNTVpMTC1wMEREZk5JTGtIMVBzVlV0MENUU2h1NkhvU2VfWENGWEtpejFRS3FsZ3ZaUzFPMUEwQngtN2VLdHpjVkk4ZWhXakphUTBHa05aQ1FXUVprS1dUVklnNEt3aV9jUm1oYmd6bUczWk0zUkpRLWlTUG9mWGltWE05LXZkbUF6ZzFPREdUcmVISE8yWlR4QlNLelYyM2FrR25rWUdGM2w5WUZ2TldNZV9vRXZxeklqMDI2TEN4MXgwOVN6YmtsdmtIR1ZhYldndXdaSFdqcjhLbWdDRFhaWDR4OXpYZy1w?oc=5",
+      "source": "Irish Independent",
+      "pubDate": "2026-12-15T05:30:00.000Z"
     },
     {
       "title": "Healthtech firm sues HSE after it pulled AI tool due to patient safety concerns",
@@ -153,15 +165,15 @@
       "pubDate": "2026-12-01T08:35:00.000Z"
     },
     {
-      "title": "State cybersecurity agency warns of 'elevated cyber risk' after advanced AI attacks",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIWmFiR2Q0Y1lWZndZaUprSXI2Rm4zVG03MFgxMlR1THdwSnJqZmFvbG9mUG5BZjh4Qjh6YkJkLWtoQUNFWUQ5aXBmMHVvUTBiQVNhRzFjMHc3MVdyMkx6Nnh5QQ?oc=5",
-      "source": "Irish Examiner",
-      "pubDate": "2026-12-01T08:00:00.000Z"
-    },
-    {
       "title": "Dublin AI Lab plans 20 startups, 100 jobs in 2027",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFJvbVhJZzdQN1FabERxb0ZOdlRweGN4OVVxRFBiVGVDMjQ1T3hHU3doX0dKRndyU2RXQVg3azVLZ3FlU1FjRUNhakNnU0VqdG9OZzR2RUxTd1RUb1B5NmhtRGpWTXRyYmxTd2ZDUjJsTzhLVFFXUDJ3Y2xHM3dlWVdXRk9iNUtGZ0hwNHVXQlJxZDVybDhCRVFhT2drSHdEYkE?oc=5",
       "source": "RTÉ",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "State cybersecurity agency warns of 'elevated cyber risk' after advanced AI attacks",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIWmFiR2Q0Y1lWZndZaUprSXI2Rm4zVG03MFgxMlR1THdwSnJqZmFvbG9mUG5BZjh4Qjh6YkJkLWtoQUNFWUQ5aXBmMHVvUTBiQVNhRzFjMHc3MVdyMkx6Nnh5QQ?oc=5",
+      "source": "Irish Examiner",
       "pubDate": "2026-12-01T08:00:00.000Z"
     },
     {
