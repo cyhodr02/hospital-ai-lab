@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-15T09:12:21.393Z",
+  "updatedAt": "2026-12-15T10:55:18.312Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · 메디파나뉴스 · AI타임스 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "AI로 안검하수 수술 효과 정량화…충남대병원 우수발표상",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424215",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-15T18:41:02.000Z"
+    },
+    {
+      "title": "환자 평가부터 이송병원 추천까지…구급현장에 AI 투입",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424210",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-15T18:27:48.000Z"
+    },
+    {
+      "title": "지역의료 수요예측부터 재난 대응까지…AI 활용 보건의료정책 확대",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243699",
+      "source": "라포르시안",
+      "pubDate": "2026-12-15T18:19:32.000Z"
+    },
     {
       "title": "대한약학회, 한국 약학 80년 집대성…새로운 100년 향한 첫발",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424186",
@@ -6375,24 +6393,6 @@
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99164",
       "source": "e-의료정보",
       "pubDate": "2026-11-26T09:33:49.000Z"
-    },
-    {
-      "title": "고대 구로병원, 한국화학융합시험硏과 MOU 체결",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415805",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-26T09:30:35.000Z"
-    },
-    {
-      "title": "산전 위험인자 분석…건국대병원 양승우 교수 학술상",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422708",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-26T09:30:35.000Z"
-    },
-    {
-      "title": "크레스콤, 북미방사선학회서 근골격계 AI 6종 공개",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422706",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-26T09:30:00.000Z"
     }
   ]
 }
