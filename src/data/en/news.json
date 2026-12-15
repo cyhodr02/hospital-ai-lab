@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-15T21:47:03.855Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · MIT Technology Review · WIRED · NEJM AI · The New York Times · JAMA Network · The Guardian",
+  "updatedAt": "2026-12-15T23:53:30.212Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · MedCity News · STAT · HIT Consultant · NEJM AI · WIRED · MIT Technology Review · The New York Times · Radiology Business · The Guardian · JAMA Network",
   "items": [
+    {
+      "title": "Tampa General CEO: AI should give clinicians time back, not take jobs",
+      "link": "https://www.beckershospitalreview.com/finance/tampa-general-ceo-ai-should-give-clinicians-time-back-not-take-jobs/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-15T22:14:36.000Z"
+    },
     {
       "title": "50% of Patients Ready for Colonoscopy Without a Staff Phone Call: Four Lessons in Agentic AI from Mile Bluff",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/50-of-patients-ready-for-colonoscopy-without-a-staff-phone-call-four-lessons-in-agentic-ai-from-mile-bluff/",
@@ -31,6 +37,12 @@
       "link": "https://medcitynews.com/2026/12/how-can-mayo-clinic-solutions-studio-help-unlock-your-clinical-ai-breakthrough/",
       "source": "MedCity News",
       "pubDate": "2026-12-15T12:30:00.000Z"
+    },
+    {
+      "title": "The Coder Is Not Optional: Why AI in the Revenue Cycle Needs a Human of Record",
+      "link": "https://hitconsultant.net/2026/12/15/coder-is-not-optional-why-ai-in-the-revenue-cycle-needs-a-human-of-record-bilal-mughal/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-15T11:44:00.000Z"
     },
     {
       "title": "How AMA and the Federation of State Medical Boards Differ When it Comes to Regulating AI",
