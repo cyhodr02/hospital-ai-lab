@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-15T20:46:53.936Z",
-  "source": "Медвестник · Vademecum · Doctor Piter · Хабр · 3DNews · CNews · Ведомости · Независимая газета · Фармвестник · Росздравнадзор · Коммерсантъ",
+  "updatedAt": "2026-12-15T22:47:09.368Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "Картина дня: дайджест главных новостей от 15 декабря 2026 года",
@@ -57,12 +57,6 @@
       "pubDate": "2026-12-15T12:29:43.000Z"
     },
     {
-      "title": "Минздрав готовит механизм снижения класса потенциального риска применения медизделий с ИИ",
-      "link": "https://vademec.ru/news/2026/12/15/minzdrav-vyrabatyvaet-mekhanizm-snizheniya-klassa-potentsialnogo-riska-primeneniya-u-medizdeliy-s-ii/",
-      "source": "Vademecum",
-      "pubDate": "2026-12-15T11:14:00.000Z"
-    },
-    {
       "title": "Созданы компьютерные игры-приманки, которые отвлекают ИИ от взлома инфраструктуры",
       "link": "https://www.cnews.ru/news/top/2026-12-15_eksperty_po_kiberzashchite",
       "source": "CNews",
@@ -72,6 +66,12 @@
       "title": "Регулятор планирует понизить класс риска для медизделий с ИИ",
       "link": "https://medvestnik.ru/content/news/regulyator-planiruet-ponizit-klassa-riska-dlya-medizdelii-s-ii.html",
       "source": "Медвестник",
+      "pubDate": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "title": "Минздрав готовит механизм снижения класса потенциального риска применения медизделий с ИИ",
+      "link": "https://www.vademec.ru/news/2026/12/15/minzdrav-vyrabatyvaet-mekhanizm-snizheniya-klassa-potentsialnogo-riska-primeneniya-u-medizdeliy-s-ii/",
+      "source": "Vademecum",
       "pubDate": "2026-12-15T09:00:00.000Z"
     },
     {
