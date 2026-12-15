@@ -102,5 +102,12 @@
       "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.312",
       "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164/subpart-C/section-164.308"
     ]
+  },
+  {
+    "question": "If most hospitals use AI for billing, what should we still check ourselves?",
+    "answer": "KFF's December 2026 analysis of the 2025 AHA IT survey found that 58% of 2,506 community hospitals used AI for at least one of three billing or claims purposes. It reports adoption, not accuracy, error rates or bias, and it says the answers do not show how extensively the tools are used. So name a reviewer for each task and sample your own AI-assisted claims against the chart. This is general information, not billing or legal advice.",
+    "sources": [
+      "https://www.kff.org/health-costs/about-six-in-ten-surveyed-hospitals-used-ai-for-billing-or-claims-purposes-in-2025/"
+    ]
   }
 ]
