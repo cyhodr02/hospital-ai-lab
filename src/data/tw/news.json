@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-15T11:21:45.396Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · ETtoday · 經濟日報",
+  "updatedAt": "2026-12-15T14:37:15.470Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 經濟日報 · 遠見雜誌",
   "items": [
+    {
+      "title": "蘋果釋出iOS27.3版軟體更新，Siri AI支援繁中",
+      "link": "https://www.gvm.com.tw/article/135354",
+      "source": "遠見雜誌",
+      "pubDate": "2026-12-15T11:22:00.000Z"
+    },
     {
       "title": "Siri AI繁體中文版正式登場！iOS 27.3系統免費更新5大功能亮點一次看",
       "link": "https://money.udn.com/money/story/5612/9941788",
@@ -13,6 +19,18 @@
       "link": "https://www.cna.com.tw/news/ahel/202612150243.aspx",
       "source": "中央社",
       "pubDate": "2026-12-15T09:34:12.000Z"
+    },
+    {
+      "title": "駭客利用AI代理人框架發動供應鏈攻擊，數百家企業受害",
+      "link": "https://www.ithome.com.tw/news/181346",
+      "source": "iThome",
+      "pubDate": "2026-12-15T07:12:50.000Z"
+    },
+    {
+      "title": "國科會揭臺灣智慧國家行動方案，拚十年建置至少2GW主權AI算力基礎設施、帶動千億美元投資",
+      "link": "https://www.ithome.com.tw/news/181351",
+      "source": "iThome",
+      "pubDate": "2026-12-15T07:12:47.000Z"
     },
     {
       "title": "蘋果「健康」App 導入 AI 分析與健康年齡評估，新增瘦瘦針族專屬訓練",
@@ -55,6 +73,12 @@
       "link": "https://health.ettoday.net/news/3288991",
       "source": "ETtoday",
       "pubDate": "2026-12-15T04:12:00.000Z"
+    },
+    {
+      "title": "衛福部與直覺公司簽MOU 推動數位醫療創新",
+      "link": "https://www.cna.com.tw/news/ahel/202612150328.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-15T04:00:00.000Z"
     },
     {
       "title": "數位韌性論壇》台灣日遭網攻200萬次！蕭美琴揭6大防線：能源醫療已被盯上",
@@ -1387,12 +1411,6 @@
       "link": "https://technews.tw/2026/11/16/ai-tool-trained-on-40-million-photos-study-suggests-an-older-looking-appearance-may-be-a-warning-sign-for-health-issues/",
       "source": "科技新報",
       "pubDate": "2026-11-16T01:33:37.000Z"
-    },
-    {
-      "title": "教育學術年會倡改革 籲立專法界定管教權、充實高教經費",
-      "link": "https://www.cna.com.tw/news/ahel/202611150179.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-15T11:26:39.000Z"
     }
   ]
 }
