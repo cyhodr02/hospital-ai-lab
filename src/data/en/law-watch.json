@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-14T19:54:09.778Z",
+  "checkedAt": "2026-12-15T19:56:18.654Z",
   "readOk": 5,
   "total": 5,
   "laws": [
@@ -11,7 +11,7 @@
       "current": "2026-11-19",
       "pending": false,
       "changed": true,
-      "lastRead": "2026-12-14T19:54:05.141Z",
+      "lastRead": "2026-12-15T19:56:14.417Z",
       "error": null
     },
     {
@@ -22,7 +22,7 @@
       "current": "2026-11-19",
       "pending": false,
       "changed": true,
-      "lastRead": "2026-12-14T19:54:06.095Z",
+      "lastRead": "2026-12-15T19:56:15.252Z",
       "error": null
     },
     {
@@ -30,10 +30,10 @@
       "name": "45 CFR Part 170 (health IT certification program)",
       "baseline": "2026-10-28",
       "baselinePending": false,
-      "current": "2026-10-28",
+      "current": "2026-12-11",
       "pending": false,
-      "changed": false,
-      "lastRead": "2026-12-14T19:54:07.057Z",
+      "changed": true,
+      "lastRead": "2026-12-15T19:56:16.087Z",
       "error": null
     },
     {
@@ -44,7 +44,7 @@
       "current": "2025-01-15",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-14T19:54:08.012Z",
+      "lastRead": "2026-12-15T19:56:17.018Z",
       "error": null
     },
     {
@@ -55,7 +55,7 @@
       "current": "2024-07-05",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-14T19:54:08.977Z",
+      "lastRead": "2026-12-15T19:56:17.853Z",
       "error": null
     }
   ]
