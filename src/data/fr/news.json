@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-15T15:21:19.900Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · 20 Minutes · Ouest-France · Les Échos · franceinfo · Le Parisien · Egora · Sud Ouest · Hospimedia · Libération · France 24",
+  "updatedAt": "2026-12-15T17:06:34.184Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · 20 Minutes · Ouest-France · Les Échos · franceinfo · Le Parisien · Egora · Sud Ouest · Hospimedia · Libération · France 24 · ZDNet France",
   "items": [
+    {
+      "title": "\"L'IA est en train de prendre la place des salariés\" : une pétition réclame le droit de choisir entre un robot et un conseiller humain au service client",
+      "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-est-en-train-de-prendre-la-place-des-salaries-une-petition-reclame-le-droit-de-choisir-entre-un-robot-et-un-conseiller-humain-au-service-client_8330478.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "pubDate": "2026-12-15T16:14:28.000Z"
+    },
     {
       "title": "\"Si j'ai été déportée, c'est bien parce qu'elle était au pouvoir\" : ce que disait Ginette Kolinka à propos de l'extrême droite",
       "link": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/si-j-ai-ete-deportee-c-est-bien-parce-qu-elle-etait-au-pouvoir-ce-que-disait-ginette-kolinka-a-propos-de-l-extreme-droite_8329965.html#xtor=RSS-3-[lestitres]",
@@ -43,6 +49,12 @@
       "link": "https://www.lemonde.fr/idees/article/2026/12/15/les-jouets-ia-sont-pour-les-enfants-un-parent-de-substitution-une-figure-d-attachement-artificielle_6821790_3232.html",
       "source": "Le Monde",
       "pubDate": "2026-12-15T06:00:08.000Z"
+    },
+    {
+      "title": "J'ai testé la nouvelle distribution Debian FyshOS : elle est rapide, et amusante (oui !)",
+      "link": "https://www.zdnet.fr/pratique/jai-teste-la-nouvelle-distribution-debian-fyshos-elle-est-rapide-et-amusante-oui-510205.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-15T05:12:54.000Z"
     },
     {
       "title": "Assurance maladie : vers une intelligence artificielle publique pour répondre aux questions de santé ? Le gouvernement l’envisage dès 2027",
