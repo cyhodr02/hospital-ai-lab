@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T11:20:53.688Z",
+  "updatedAt": "2026-12-15T13:08:51.794Z",
   "source": "BusinessWorld · Inquirer.net · Bilyonaryo Business · OpenGov Asia · eSecurity Planet · MLex · Traders Union · CoinGeek · Philippine Information Agency · Bloomberg Law News · Newsbytes.PH · AI Insider",
   "items": [
     {
@@ -519,12 +519,6 @@
       "pubDate": "2026-11-15T08:00:00.000Z"
     },
     {
-      "title": "President Marcos Establishes National AI Council via New Executive Order",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkh2YTFoZkZiNHVhY0VmcC1hb0ctQ19xbWZBcEVSb3dHTlg3dWFYc3A0am1RU0pvU0tOeEVPcVhqRkxvY2M0OGdnNDU0bkFWTHgtNFRGN2ttVjJTcThIQzUxWk5XaHMxTURxWldiRXIySGJYbHhUM1lzSXVjRjM0QkVkQ2lEOWxoYWNtTDU1aHdkSGJaR3FmSWhoQ0dfTUE?oc=5",
-      "source": "ManilaShaker",
-      "pubDate": "2026-11-15T08:00:00.000Z"
-    },
-    {
       "title": "Marcos signs EO forming National AI Council",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyRWpDdS1Xc083NUZfa0o5M0d5UXNMLVRtWlhqYkJjdmFibnMyMEZMdEhfRVBpTUplTF9zS2c2V1R5WGxqSVNFNzZsZnVzMlNzX3BzWGE1VkVuVVI3WUpRUERnTXM?oc=5",
       "source": "Unbox PH",
@@ -537,15 +531,21 @@
       "pubDate": "2026-11-15T08:00:00.000Z"
     },
     {
+      "title": "President Marcos signs executive order setting direction for AI governance in PH",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMUVHTFlwVnBMX3QwVTBPR2l6cW0xRVdUQl9SdWh4NFRQTlpuZmdoNHdhQ2l2TGF4WWhlSU1CMG0xRWFzdTBndnRONElLeXFvTGd4dHZrMk11SnB5NXVhWEpkQlh2N2plM2Z2ZjBHMUUyZEtZV1YwU1pmbmlGck9qNWpqM1Vab21YNVVsaHI0OXBDbVoyMEJ4NVhZUEVZcUQzTTVKRF9NanFLTmdRaUtoag?oc=5",
+      "source": "YugaTech",
+      "pubDate": "2026-11-15T08:00:00.000Z"
+    },
+    {
       "title": "Castro: AI must not erode Filipino hospitality",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb1drRXhOZGh6SEVzR0FMS1lTekVsWEt4Q0E5UjhRR0habFpManBydFgwcXFLeHBHaEowNURaVnpRQUY5QWdROUpiUE1KTmFiSGNvS1QyY1hxS3hnYldzT2pxVGg4bFhFX25TMjFTT0N6NDZvRHM1R2tIVmtsYWozNnpB?oc=5",
       "source": "VERA Files",
       "pubDate": "2026-11-15T08:00:00.000Z"
     },
     {
-      "title": "President Marcos signs executive order setting direction for AI governance in PH",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMUVHTFlwVnBMX3QwVTBPR2l6cW0xRVdUQl9SdWh4NFRQTlpuZmdoNHdhQ2l2TGF4WWhlSU1CMG0xRWFzdTBndnRONElLeXFvTGd4dHZrMk11SnB5NXVhWEpkQlh2N2plM2Z2ZjBHMUUyZEtZV1YwU1pmbmlGck9qNWpqM1Vab21YNVVsaHI0OXBDbVoyMEJ4NVhZUEVZcUQzTTVKRF9NanFLTmdRaUtoag?oc=5",
-      "source": "YugaTech",
+      "title": "President Marcos Establishes National AI Council via New Executive Order",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkh2YTFoZkZiNHVhY0VmcC1hb0ctQ19xbWZBcEVSb3dHTlg3dWFYc3A0am1RU0pvU0tOeEVPcVhqRkxvY2M0OGdnNDU0bkFWTHgtNFRGN2ttVjJTcThIQzUxWk5XaHMxTURxWldiRXIySGJYbHhUM1lzSXVjRjM0QkVkQ2lEOWxoYWNtTDU1aHdkSGJaR3FmSWhoQ0dfTUE?oc=5",
+      "source": "ManilaShaker",
       "pubDate": "2026-11-15T08:00:00.000Z"
     },
     {
@@ -615,6 +615,12 @@
       "pubDate": "2026-11-14T08:00:00.000Z"
     },
     {
+      "title": "Marcos signs EO 131, creating a National AI Council and quarterly AI reports",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMFFnd3IxM1NuNkNGRUFtblgyNGxsdTkwQ0RsM0l5S0Njd2tBMTh0QlFzM2xWcTN4M1lGR1VwMG16eDVVcUcxWDA1SF93Q2tLel9abkRSTkFVS3dBUzZmYkZ6Zk9ZV0RCUHkzRjZrM19IUmNSV0VNVjBseVR2SU9aejkwekl0TUU?oc=5",
+      "source": "astig.ph",
+      "pubDate": "2026-11-14T08:00:00.000Z"
+    },
+    {
       "title": "Marcos creates National AI Council to ensure ‘responsible, safe, ethical’ tech use in PH — Palace",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNUVOQ1FMLWN6VmlTV1lBekVnUV9sY1RaZEZSOVlCUGQ5aklLRjlhMk92dVFTaFlqZjJZWE5jYkFtZi1QT2xFZWdYY29WTzhhOVdIb1Z5SFVZNzRTNTJqSEhRaTk4ajA1RzN0Sy10dk12NFl5U1VlZ0FHMjVqVVVPYVAyTV9DQ2hwZUVBbHFzdzRhWVRzZ2RNZjZkaGtKcDFxcmNiSWsxZmd4cHFxbHlsYXo4NXctU2RFYUdfUDZpWXRpQnlyM3Z4ZzJiMDY5VEtBOXFDNnBjc0UyTjY4TnhkOQ?oc=5",
       "source": "ABS-CBN",
@@ -627,27 +633,21 @@
       "pubDate": "2026-11-14T08:00:00.000Z"
     },
     {
-      "title": "No free rein for AI: Marcos orders framework for responsible tech use",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVHNCeHF2YlFQckhVRkJsdFpIa2EtcExaLXJWR1JRRUtqRDF3RUtMemNxb3RaZmFJZ2pXMzAxU3JOb2dIMnpqdm9Zczc0clJhTjdUNUU1NmszdjU5ZWJiQU5GWjBCaldCMk1xTExlMGJxVTZkSTgzRUp0VjI3aUVOZTdIcUZiLWF5dDZ6VkdJaENkTllCeTNlbg?oc=5",
-      "source": "Politiko.com.ph",
-      "pubDate": "2026-11-14T08:00:00.000Z"
-    },
-    {
       "title": "Marcos signs EO adopting AI framework, creates national council",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMnRwQmsxZWZuWHhvcmxnYW1ZcEpPYXE4TjRiRFNSaE1zbV8zSUhTRXJTN1VpUTFaZjYwMWUzMHdLY2lDdHo2NUltR25Ub29mMjBWQzVjeXZ1Q2FpNjVWXzBQZTJMQ2hFU3RzbWxSMkVGZV9qakJib3Z6U01zcFd6d0tLY2VRTnBlYjFqZ2UxaENDUU1SZ3NIU0ptTlJmYVQyUFdaOTNsb2VsU285M0NaREVQb01oLXFsa3R0RFB4V2tudmVHWWfSAcsBQVVfeXFMUE5sZ1NhRFppZkRoSVoxZGsyb21rMGF6QUNsMDI3UFhmaHZjNzh3LW50MzFZT2tRdEQ5RGt1OGw3Ym40WUxIVzhXYkFIamVVdjkwa2t4eHZHN3N3elc4TEhtWXpJZ1kzNDdNV1V1UnlvNndfV1B6Wnlvb2Y4T0xFVFIwMGdmWGFKbFNQYVY5SV9SM3NiTnlrams3cUQtRU1CanRDX1BiaEduYWtUUThfTWZRSXU5ek9jd1JFNWRTOWIzQTNWekk2d2kydms?oc=5",
       "source": "GMA Network",
       "pubDate": "2026-11-14T08:00:00.000Z"
     },
     {
-      "title": "Marcos signs order creating national AI council, adopting governance framework",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYW8xLVFmYlcwMHFGelpvWVhyR2lXZjhmUjJJaERuZHN4cGRVY2RRaER0QWg5MlZxLWFvM2wtdV9Yeml3c2ZhU3QtRnRnUDdHMnZvdW91bE1GQ0ttSDlRVG93d1M2eU9MWERUMGpEYkhFd2J5NDZXVDFkNXFFX0ZnTjR1Z2I1Y1lSV0RoQnRoRWtHamNpRWVBcVlRUklid0F0YkREMVU4Z3Q1dw?oc=5",
-      "source": "DZRH News",
+      "title": "No free rein for AI: Marcos orders framework for responsible tech use",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVHNCeHF2YlFQckhVRkJsdFpIa2EtcExaLXJWR1JRRUtqRDF3RUtMemNxb3RaZmFJZ2pXMzAxU3JOb2dIMnpqdm9Zczc0clJhTjdUNUU1NmszdjU5ZWJiQU5GWjBCaldCMk1xTExlMGJxVTZkSTgzRUp0VjI3aUVOZTdIcUZiLWF5dDZ6VkdJaENkTllCeTNlbg?oc=5",
+      "source": "Politiko.com.ph",
       "pubDate": "2026-11-14T08:00:00.000Z"
     },
     {
-      "title": "Marcos signs EO 131, creating a National AI Council and quarterly AI reports",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMFFnd3IxM1NuNkNGRUFtblgyNGxsdTkwQ0RsM0l5S0Njd2tBMTh0QlFzM2xWcTN4M1lGR1VwMG16eDVVcUcxWDA1SF93Q2tLel9abkRSTkFVS3dBUzZmYkZ6Zk9ZV0RCUHkzRjZrM19IUmNSV0VNVjBseVR2SU9aejkwekl0TUU?oc=5",
-      "source": "astig.ph",
+      "title": "Marcos signs order creating national AI council, adopting governance framework",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYW8xLVFmYlcwMHFGelpvWVhyR2lXZjhmUjJJaERuZHN4cGRVY2RRaER0QWg5MlZxLWFvM2wtdV9Yeml3c2ZhU3QtRnRnUDdHMnZvdW91bE1GQ0ttSDlRVG93d1M2eU9MWERUMGpEYkhFd2J5NDZXVDFkNXFFX0ZnTjR1Z2I1Y1lSV0RoQnRoRWtHamNpRWVBcVlRUklid0F0YkREMVU4Z3Q1dw?oc=5",
+      "source": "DZRH",
       "pubDate": "2026-11-14T08:00:00.000Z"
     },
     {
@@ -987,15 +987,15 @@
       "pubDate": "2026-09-23T07:00:00.000Z"
     },
     {
-      "title": "CHEd just issued AI rules for Philippine colleges: here is what students must now do",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OWURvSHBzMUk5S0IxeVVMbW5PZkpsSTdmemcyS2lQcGtoeGE4VWQ4T1NwcmoxOGhOM3BSOURlOFhEZE51b2tscWY2TUpjdmRpNHFfbjBPY2xpZmxhNktsbFF5blNja1FwdW52Smd2aWFyOVliSkEtUzVDaDgxQQ?oc=5",
-      "source": "astig.ph",
-      "pubDate": "2026-09-22T07:00:00.000Z"
-    },
-    {
       "title": "CHEd sets rules on AI use in higher education",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZd3FLT2NETlpkVTZZTkUxRG05YWtPYlBJekFkZ0k2S182TjhveTd3OWhzV1dHczJONVMyZXo4cTZoN1ZWank5UFlpc25YZUNGdXNHWkpvMnJ0UG9kcGh4X01uSFRlYU45X2JpaDJDazMxRE1tdWhNeDlGMTE5MVk?oc=5",
       "source": "Manila Bulletin",
+      "pubDate": "2026-09-22T07:00:00.000Z"
+    },
+    {
+      "title": "CHEd just issued AI rules for Philippine colleges: here is what students must now do",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OWURvSHBzMUk5S0IxeVVMbW5PZkpsSTdmemcyS2lQcGtoeGE4VWQ4T1NwcmoxOGhOM3BSOURlOFhEZE51b2tscWY2TUpjdmRpNHFfbjBPY2xpZmxhNktsbFF5blNja1FwdW52Smd2aWFyOVliSkEtUzVDaDgxQQ?oc=5",
+      "source": "astig.ph",
       "pubDate": "2026-09-22T07:00:00.000Z"
     },
     {
@@ -1539,15 +1539,15 @@
       "pubDate": "2026-07-03T07:00:00.000Z"
     },
     {
-      "title": "AI could unlock $79B for PH by 2030, says Accenture",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM3ZkTW9pdlpFd0pMYjVEM2h5Y1NZY3lta003M1owNzB6bU1Bc2FTd2RacTJ0X3JWbmZfSFVIUVZuZ3VxVV9JMXpoVWg4ekhaOEZwYk5IOVV4UTdscThRMlVXX2FtM3hyaVU5dlRtclVRV3pHNEFfcG5CeHlMbUpYVjUydmw2NGlKREE?oc=5",
-      "source": "Newsbytes.PH",
-      "pubDate": "2026-06-30T07:00:00.000Z"
-    },
-    {
       "title": "The AI Reckoning: What artificial intelligence means for Philippine jobs, BPO, and real estate",
       "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQMk5SX3hEdE9Rb2xKT1pQVWUxMDRqTTZZdk5QSkdRY25ab1hTMG9ad0wxTDNTMHB4NHc0a1J4RDJ2ejRNbHFvVFdybE0tTklEZGJWVTJuSU1XR0I4Y2pWSlgwdjJteHRWazNUeWpyci1xQTE1NnpxcWpMbG5kcGZNMlpXMFctZDk1X3g3UmktYTd2THFfTGg0bW96a0pLVlc3cWJ4bXV0ai12SWp2Ul9UMXBNTklIc1V4djFwZUZqUnBWbmhJOFgwUHY5QnFKVGE3OE5iWGkwdTh2Vkx0UjZfcnJienFQZTQyWDFMOEUzZDnSAfYBQVVfeXFMTk1tQmhJSHlOVjBWZzNzLXFNQVNkR2pici1DdFd5REtKM2d5dS1LMFBvY2ZTcktYZG42bUtLcWVIRHhfX21DWFE3NVV6dXNYaEVSd0xSQ2RiaFpkYWpIQmxZZE0yNUFFMDI1Ukx1MVE2R2lIQmNUV0JVQ2FIai0zTlJwQnh1cEkySVBYOXNaTWlvcUV4c3RpRWVlampaR21jRjF3SjF0b2JtbzFiVGdRVThiSnhzQVNKaFNDeVBaMzF0UWdGWmptV0J3ZGRYVDRPMXo1azRVSWtHUHBfLXUyVmxRblNnR3o1LUtVWm9ZOFlQVnRFLTJB?oc=5",
       "source": "The Manila Times",
+      "pubDate": "2026-06-30T07:00:00.000Z"
+    },
+    {
+      "title": "AI could unlock $79B for PH by 2030, says Accenture",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM3ZkTW9pdlpFd0pMYjVEM2h5Y1NZY3lta003M1owNzB6bU1Bc2FTd2RacTJ0X3JWbmZfSFVIUVZuZ3VxVV9JMXpoVWg4ekhaOEZwYk5IOVV4UTdscThRMlVXX2FtM3hyaVU5dlRtclVRV3pHNEFfcG5CeHlMbUpYVjUydmw2NGlKREE?oc=5",
+      "source": "Newsbytes.PH",
       "pubDate": "2026-06-30T07:00:00.000Z"
     },
     {
@@ -1695,15 +1695,15 @@
       "pubDate": "2026-05-18T07:00:00.000Z"
     },
     {
-      "title": "U.S., Philippines Moving ‘Very Quickly’ on 4,000-Acre AI Hub Plan",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTkJyRXhmY2lZM3piWXZoLXdmcHVKSEN0SDFVM2VmaEtHZnBGSWJWXzViYVNWWXFCdEdQUUlVTlZ4YUpKVnBmMjRDSE5ZRi1oSVltLVA0eHZvNTlKS0dyQ0M3RUlBcDNyaEZiMEdsUUpCbWtQRkhnOHdodmtxdGY5OVFRaml1bFBpTlRhd3NQMjBSdUZuZ0tpRnp3Z3J0WDhXaFEyV2hjLWh2YzRQ?oc=5",
-      "source": "SupplyChainBrain",
-      "pubDate": "2026-05-18T07:00:00.000Z"
-    },
-    {
       "title": "PTV. . WATCH: Philippine officials said that no diplomatic immunity was granted to the United States for the first AI industrial hub to be built in New Clark City under the Pax Silica initiative and that its operations will be in accordance with existing Philippine laws. U.S. Under Secretary for Economic Affairs Jacob Helberg, meanwhile, brought American investors during his visit to the proposed site today, May 18. The development of the country’s critical minerals into “green-tech” technology is also expected under the Pax Silica initiative, with the government rejecting claims that this will turn the Philippines into a war production hub. | via Patrick de Jesus",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTGNGaTREdUFCS1hXV3N6ZlZock9tRGFBZm5QUm9qTkR5azJmT2x1MG5pd1RLV256VWdpcGFNcElFYVhRRXBtUFp0c1RGbUIyeGpPQ3g1REVTV1Q4cFlIMVpIRERPNDY3RDNGNUlMeTU0OTN2cmxYUXZmdUMzU3ZDa1lBaXcwUzZaUVl3UFNIN0FPZDBUbUpnMkZFcnBPU1U3cmlEVDZGZGtpRzRvNnZ4R2oyS0J6WVJQWktCZDdxVl9DQWVqcnRWLV9uTm9HVm9wUGc?oc=5",
       "source": "Facebook",
+      "pubDate": "2026-05-18T07:00:00.000Z"
+    },
+    {
+      "title": "U.S., Philippines Moving ‘Very Quickly’ on 4,000-Acre AI Hub Plan",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTkJyRXhmY2lZM3piWXZoLXdmcHVKSEN0SDFVM2VmaEtHZnBGSWJWXzViYVNWWXFCdEdQUUlVTlZ4YUpKVnBmMjRDSE5ZRi1oSVltLVA0eHZvNTlKS0dyQ0M3RUlBcDNyaEZiMEdsUUpCbWtQRkhnOHdodmtxdGY5OVFRaml1bFBpTlRhd3NQMjBSdUZuZ0tpRnp3Z3J0WDhXaFEyV2hjLWh2YzRQ?oc=5",
+      "source": "SupplyChainBrain",
       "pubDate": "2026-05-18T07:00:00.000Z"
     },
     {
