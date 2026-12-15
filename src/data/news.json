@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-15T10:55:18.312Z",
+  "updatedAt": "2026-12-15T12:41:41.299Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · 메디파나뉴스 · AI타임스 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "충남대학교병원 송승한 교수팀, 대한성형외과학회 우수발표상",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018947",
+      "source": "의학신문",
+      "pubDate": "2026-12-15T21:32:02.000Z"
+    },
+    {
+      "title": "추가이, 프론티어와 AI 기반 공유결합 신약 개발 협력",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259943",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-15T20:07:48.000Z"
+    },
+    {
+      "title": "복지부, AI 기반 지역의료 수요예측·재난대응 시스템 개발 추진",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018875",
+      "source": "의학신문",
+      "pubDate": "2026-12-15T20:00:00.000Z"
+    },
     {
       "title": "AI로 안검하수 수술 효과 정량화…충남대병원 우수발표상",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424215",
@@ -366,7 +384,9 @@
       "title": "선진입 의료기술 후속 평가 ‘법적 분쟁’ 빈번...권리구제·제도 보완 과제",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018856",
       "source": "의학신문",
-      "pubDate": "2026-12-15T06:00:00.000Z"
+      "pubDate": "2026-12-15T06:00:00.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "[기획] AI 시대, 약국은 어떻게 달라져야 하는가",
@@ -6375,24 +6395,6 @@
       "link": "https://www.hankyung.com/article/2026112631771",
       "source": "한국경제",
       "pubDate": "2026-11-26T09:47:17.000Z"
-    },
-    {
-      "title": "AI 이용한 ‘가짜 약사·의사’ 영상 규제 국민건강증진법 개정안 나왔다",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549958",
-      "source": "약사공론",
-      "pubDate": "2026-11-26T09:43:00.000Z"
-    },
-    {
-      "title": "AI로 의사 사칭한 건강정보 영상…수정·삭제 명령 법제화 추진",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81114",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-26T09:42:24.000Z"
-    },
-    {
-      "title": "대웅제약 AI 병상 모니터링 ‘씽크’, 부산 소나무병원 80병상 도입",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99164",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-26T09:33:49.000Z"
     }
   ]
 }
