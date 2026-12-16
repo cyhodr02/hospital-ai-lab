@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T19:24:13.507Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · 20 Minutes · franceinfo · ZDNet France · Hospimedia · Le Parisien · Les Échos · Egora · Sud Ouest · Ouest-France · France 24 · Libération",
+  "updatedAt": "2026-12-16T20:17:46.535Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · 20 Minutes · ZDNet France · Hospimedia · Le Parisien · Les Échos · Egora · Sud Ouest · Ouest-France · France 24 · Libération · franceinfo",
   "items": [
     {
       "title": "Assistant public d'IA en santé : le modèle dialogue, l'algorithme oriente",
@@ -650,12 +650,6 @@
       "link": "https://dsih.fr/articles/6467/transparence-de-lia-les-obligations-precisees",
       "source": "DSIH",
       "pubDate": "2026-11-17T00:00:00.000Z"
-    },
-    {
-      "title": "IA en santé : comment la solution DALVIA Vox (Docaposte) répond aux enjeux de souveraineté et besoins terrain",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOZDRPY1NFSlR6NlhfWmZ0NjZ3RmFfOVZsNEFIVi1fblg5N0NhcFl2OGNVU1Q3dWstMC1SYXVPM1dCN2puMm5EOTVRZGxqejJubE52bW5yaENRbHZtckFocWRFM1I4SWhPUEVZSEd3dTRPT2xmek5tREMyaFhXY18xX2NRX29VQ0FId1ZNZnJsNUVBSjR1Tk1acmd6SjA4MWN3NFNNd2UxV2ZFWExUczVXUVgweThnOWZMcmwteXlSTFM5aEk0dk5Dd3lzRnhQYW92?oc=5",
-      "source": "DSIH",
-      "pubDate": "2026-11-16T20:17:00.000Z"
     }
   ]
 }
