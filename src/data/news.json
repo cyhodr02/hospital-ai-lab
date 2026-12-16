@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-15T22:27:00.207Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 메디파나뉴스 · 한국경제 · 의약뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-16T00:22:36.464Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · 한국경제 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "로킷헬스케어, 당뇨발 재생플랫폼 글로벌 상업화 속도",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424263",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-16T09:18:20.000Z"
+    },
+    {
+      "title": "케이메디허브, 의료기기 제품화 지원 225건…내년 AI 전환 집중",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424257",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-16T08:59:09.000Z"
+    },
+    {
+      "title": "난공략 표적에 AI 접목…日 주가이, 10억달러 신약 동맹",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424246",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-16T08:07:08.000Z"
+    },
     {
       "title": "\"돌봄의 빈틈 파고든 AI, 이제는 제도가 답할 차례\"",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81729",
@@ -17,6 +35,12 @@
     {
       "title": "뇌경색 치료 효과와 위험성 예측 AI 개발",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018874",
+      "source": "의학신문",
+      "pubDate": "2026-12-16T06:00:00.000Z"
+    },
+    {
+      "title": "의료 AI, 임상 성과 기반 ‘기관 단위 보상’ 제언",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018977",
       "source": "의학신문",
       "pubDate": "2026-12-16T06:00:00.000Z"
     },
@@ -37,6 +61,12 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551463",
       "source": "약사공론",
       "pubDate": "2026-12-16T05:51:00.000Z"
+    },
+    {
+      "title": "서울의료원, AI기반 연속진료 심포지엄 성료",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254232",
+      "source": "병원신문",
+      "pubDate": "2026-12-15T23:24:00.000Z"
     },
     {
       "title": "\"배 아픈데 어떤약을\"…답변 못하는 '모두의 AI', 왜?",
@@ -128,7 +158,7 @@
       "source": "e-의료정보",
       "pubDate": "2026-12-15T16:16:05.000Z",
       "popular": true,
-      "rank": 2
+      "rank": 1
     },
     {
       "title": "K-MELLODDY, 연합학습 신약개발 플랫폼 고도화 추진",
@@ -306,7 +336,9 @@
       "title": "광명성애병원, AI 기반 스마트병동 오픈...“환자 안전 강화”",
       "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200579",
       "source": "의협신문",
-      "pubDate": "2026-12-15T10:54:00.000Z"
+      "pubDate": "2026-12-15T10:54:00.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "아주대병원, MRI로 뇌 나이 3분 만에 예측하는 AI 개발",
@@ -354,7 +386,9 @@
       "title": "구급대원 돕는 'AI 플랫폼' 단말기 탑재, 현장 실증 진행",
       "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200576",
       "source": "의협신문",
-      "pubDate": "2026-12-15T10:19:00.000Z"
+      "pubDate": "2026-12-15T10:19:00.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "'식육 이물질' 인공지능이 찾아낸다",
@@ -422,7 +456,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-15T08:40:00.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 8
     },
     {
       "title": "AI로 지역별 의료수요 예측한다…재난시 환자 이송도 최적화",
@@ -6385,38 +6419,6 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=217793",
       "source": "AI타임스",
       "pubDate": "2026-11-26T11:33:28.000Z"
-    },
-    {
-      "title": "화순전남대병원, 암 환자 진료서류 AI로 요약…의료진 기록 업무 40% 단축 목표",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217791",
-      "source": "AI타임스",
-      "pubDate": "2026-11-26T11:31:24.000Z"
-    },
-    {
-      "title": "구글 AI 논문 6편에 RSA·비트코인 보안 흔들?…\"영향권 밖\" 전문가 진단",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718358",
-      "source": "디지털투데이",
-      "pubDate": "2026-11-26T11:31:11.000Z"
-    },
-    {
-      "title": "이원헬스케어, AI 청구 점검 솔루션 ‘파로’ 공개…“삭감 위험 사전 탐지”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242935",
-      "source": "라포르시안",
-      "pubDate": "2026-11-26T11:30:00.000Z"
-    },
-    {
-      "title": "'AI 가짜 의사' 의약품 추천 광고 금지…27일부터 본격 시행",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549975",
-      "source": "약사공론",
-      "pubDate": "2026-11-26T11:12:55.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "엑스엘에이트, AI 통번역 ‘이벤트캣’ 헬스케어 행사 공급 확대",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242932",
-      "source": "라포르시안",
-      "pubDate": "2026-11-26T10:52:00.000Z"
     }
   ]
 }
