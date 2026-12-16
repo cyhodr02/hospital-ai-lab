@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-16T03:52:31.541Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · 한국경제 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
+  "updatedAt": "2026-12-16T04:53:20.861Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · 한국경제 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제 · 디지털투데이",
   "items": [
+    {
+      "title": "보건복지부, '2026 제1회 AI 해커톤 경진대회' 개최",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424317",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-16T13:37:29.000Z"
+    },
+    {
+      "title": "의료AI 8개 사업 성과 공개…내년 인허가·병원 도입 본격 지원",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722922",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-16T13:30:00.000Z"
+    },
     {
       "title": "KRPIA, 글로벌 제약사 AI 준법관리 사례 공유",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424309",
@@ -192,7 +204,9 @@
       "title": "의료 AI, 임상 성과 기반 ‘기관 단위 보상’ 제언",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018977",
       "source": "의학신문",
-      "pubDate": "2026-12-16T06:00:00.000Z"
+      "pubDate": "2026-12-16T06:00:00.000Z",
+      "popular": true,
+      "rank": 8
     },
     {
       "title": "장기 예후 예측으로 영역 넓히는 '심초음파 AI'···임상 검증 필수",
@@ -211,6 +225,12 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551463",
       "source": "약사공론",
       "pubDate": "2026-12-16T05:51:00.000Z"
+    },
+    {
+      "title": "아이 건강 묻고 암 재발 살핀다…의료AI, 일상으로 확장",
+      "link": "https://www.newsis.com/view/NISX20261216_0003910953",
+      "source": "뉴시스",
+      "pubDate": "2026-12-16T04:30:00.000Z"
     },
     {
       "title": "JW홀딩스, 피지컬AI 뛰어든다…\"엑스탈파이와 계약\"",
@@ -6377,28 +6397,6 @@
       "pubDate": "2026-11-26T16:34:16.000Z",
       "popular": true,
       "rank": 9
-    },
-    {
-      "title": "코스닥 제약지수 상승세 유지",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259549",
-      "source": "의약뉴스",
-      "pubDate": "2026-11-26T16:33:09.000Z"
-    },
-    {
-      "title": "건강검진전문기관협의회, ‘AI로 여는 평생 건강관리’ 국회 토론회 개최",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253282",
-      "source": "병원신문",
-      "pubDate": "2026-11-26T16:18:10.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "스타강사 이지영, 분당서울대병원에 후원금 3억 원 기부",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253276",
-      "source": "병원신문",
-      "pubDate": "2026-11-26T16:10:55.000Z",
-      "popular": true,
-      "rank": 3
     }
   ]
 }
