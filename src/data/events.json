@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-16T01:42:25.280Z",
+  "updatedAt": "2026-12-16T05:14:35.502Z",
   "items": [
+    {
+      "title": "복지부, ‘2026년 보건의료데이터 정책심의위원회’ 개최",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424322",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-16T14:02:27.000Z"
+    },
+    {
+      "title": "보건복지부, '2026 제1회 AI 해커톤 경진대회' 개최",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424317",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-16T13:37:29.000Z"
+    },
+    {
+      "title": "의료AI 8개 사업 성과 공개…내년 인허가·병원 도입 본격 지원",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722922",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-16T13:30:00.000Z"
+    },
+    {
+      "title": "성빈센트병원, AI 활용 의료 질 향상 활동성과 인정",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019024",
+      "source": "의학신문",
+      "pubDate": "2026-12-16T11:01:27.000Z"
+    },
+    {
+      "title": "차의학연구원, 세포·유전자치료제 상용화 위한 연구개발 전략 제시",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551516",
+      "source": "약사공론",
+      "pubDate": "2026-12-16T10:58:00.000Z"
+    },
     {
       "title": "한국, 세계 4번째로 국제 유전자 데이터 협력체 가입",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722758",
@@ -12,6 +42,18 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722755",
       "source": "디지털투데이",
       "pubDate": "2026-12-16T10:00:00.000Z"
+    },
+    {
+      "title": "\"클라우드 자산, 이미 뚫렸다고 가정하고 방어해야\"…AI 자율 해킹도 온다",
+      "link": "https://www.newsis.com/view/NISX20261216_0003911383",
+      "source": "뉴시스",
+      "pubDate": "2026-12-16T05:09:51.000Z"
+    },
+    {
+      "title": "아이 건강 묻고 암 재발 살핀다…의료AI, 일상으로 확장",
+      "link": "https://www.newsis.com/view/NISX20261216_0003910953",
+      "source": "뉴시스",
+      "pubDate": "2026-12-16T04:30:00.000Z"
     },
     {
       "title": "가천대 길병원, 수련교육 디지털 전환 플랫폼 개발",
@@ -55,7 +97,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-15T17:40:00.000Z",
       "popular": true,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "혈관학회 “초고령사회 한국, 혈관질환 부담 커져… AI와 예방으로 대응해야”",
@@ -119,7 +161,7 @@
       "source": "의학신문",
       "pubDate": "2026-12-15T13:45:09.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "제약 혁신 민·관협의체, 제약사 CSO 관리·감독 의무 구체화",
@@ -141,7 +183,7 @@
       "source": "약사공론",
       "pubDate": "2026-12-15T11:04:26.000Z",
       "popular": true,
-      "rank": 5
+      "rank": 2
     },
     {
       "title": "아주대병원, MRI로 뇌 나이 3분 만에 예측하는 AI 개발",
@@ -1854,53 +1896,7 @@
       "link": "https://www.newsis.com/view/NISX20261125_0003882076",
       "source": "뉴시스",
       "pubDate": "2026-11-25T03:00:00.000Z"
-    },
-    {
-      "title": "세계 시장 진출 이끈 보건산업 성과 공유... ‘2026 보건산업 성과교류회’ 개최",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492653&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-11-25T01:05:00.000Z"
-    },
-    {
-      "title": "\"AI내시경 암 조기진단\"…웨이센, 국제학회 발표",
-      "link": "https://www.newsis.com/view/NISX20261125_0003881988",
-      "source": "뉴시스",
-      "pubDate": "2026-11-24T23:43:05.000Z"
-    },
-    {
-      "title": "내년 정부 AI 예산 1.6배 확대…풀스택 AX 수출 추진",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217751",
-      "source": "AI타임스",
-      "pubDate": "2026-11-24T18:17:40.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "한국약학교육학회, 27일 교수역량개발 프로그램 개최",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549798",
-      "source": "약사공론",
-      "pubDate": "2026-11-24T16:26:36.000Z"
-    },
-    {
-      "title": "AI가 바꾸는 신약개발, 약사에게 요구되는 역량도 달라진다",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549785",
-      "source": "약사공론",
-      "pubDate": "2026-11-24T15:11:10.000Z"
-    },
-    {
-      "title": "신종감염병 위기 대비, 국가·지역 통합 의료대응체계 구축 모색",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99107",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-24T15:00:00.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "한국생약학회 학술대회 개최…AI 접목한 천연물 연구 방향 모색",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549763",
-      "source": "약사공론",
-      "pubDate": "2026-11-24T14:13:31.000Z"
     }
   ],
-  "source": "청년의사 · 의협신문 · 의학신문 · 라포르시안 · 메디칼업저버 · e-의료정보 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 디지털투데이 · 보건복지부"
+  "source": "청년의사 · 의협신문 · 의학신문 · 라포르시안 · 메디칼업저버 · e-의료정보 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 디지털투데이 · 보건복지부 · 메디파나뉴스"
 }
