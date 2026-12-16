@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-16T09:05:04.583Z",
+  "updatedAt": "2026-12-16T09:59:53.618Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "한독 이동국 상무, ‘2026 올해의 CIO상’ 수상",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045517",
+      "source": "청년의사",
+      "pubDate": "2026-12-16T18:14:12.000Z"
+    },
     {
       "title": "엔비디아, 0.018초 만에 판단 내리는 에이전트용 오픈 모델 공개",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218520",
@@ -55,6 +61,18 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723069",
       "source": "디지털투데이",
       "pubDate": "2026-12-16T16:02:00.000Z"
+    },
+    {
+      "title": "한국아스트라제네카, 서울대병원과 임상시험 혁신 협력",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551558",
+      "source": "약사공론",
+      "pubDate": "2026-12-16T15:50:32.000Z"
+    },
+    {
+      "title": "KRPIA, 글로벌 제약사 준법경영 실천 사례 공유",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551557",
+      "source": "약사공론",
+      "pubDate": "2026-12-16T15:47:31.000Z"
     },
     {
       "title": "심평원, AI가 읽는 심사기준 첫 공개…심사·청구 자동화 기반 마련",
@@ -6365,26 +6383,6 @@
       "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492696&act=view",
       "source": "보건복지부",
       "pubDate": "2026-11-27T07:27:00.000Z"
-    },
-    {
-      "title": "뇌졸중 골든타임 지킬 의사가 사라진다…신경과학회의 경고",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044959",
-      "source": "청년의사",
-      "pubDate": "2026-11-27T07:02:22.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "서울대병원, 심박출량 추정하는 AI 의료기기 식약처 제조인증 획득",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253327",
-      "source": "병원신문",
-      "pubDate": "2026-11-27T06:33:00.000Z"
-    },
-    {
-      "title": "KMI한국의학연구소, AI 기반 근골격 동작분석 연구성과 공유 심포지엄 개최",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253318",
-      "source": "병원신문",
-      "pubDate": "2026-11-27T06:23:00.000Z"
     }
   ]
 }
