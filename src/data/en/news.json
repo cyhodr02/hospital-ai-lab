@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-16T21:17:39.411Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · NEJM AI · MIT Technology Review · Radiology Business · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-16T22:14:58.535Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · MIT Technology Review · Radiology Business · The Guardian · JAMA Network · Healthcare Business Today",
   "items": [
+    {
+      "title": "Why revenue cycle AI isn’t paying off yet: McKinsey",
+      "link": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/why-revenue-cycle-ai-isnt-paying-off-yet-mckinsey/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-16T22:01:36.000Z"
+    },
+    {
+      "title": "SuperDial Raises $38.5M to Scale Its AI Platform for Healthcare Revenue Cycle Teams",
+      "link": "https://hitconsultant.net/2026/12/16/superdial-raises-38-5m-scale-ai-platform-healthcare-revenue-cycle-teams/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-16T21:44:04.000Z"
+    },
+    {
+      "title": "Healthcare among 9 sectors in Missouri’s AI cyber emergency declaration",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/healthcare-among-9-sectors-in-missouris-ai-cyber-emergency-declaration/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-16T21:37:05.000Z"
+    },
+    {
+      "title": "How StoneBridge Senior Living Rehired 101 Former Employees in 12 Months With AI-Powered Alumni Management",
+      "link": "https://www.healthcarebusinesstoday.com/stonebridge-senior-living-ai-employee-rehiring/",
+      "source": "Healthcare Business Today",
+      "pubDate": "2026-12-16T21:18:25.000Z"
+    },
     {
       "title": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time",
       "link": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/",
@@ -19,6 +43,12 @@
       "link": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-12-16T18:26:10.000Z"
+    },
+    {
+      "title": "Got Health or Biological Data? There’s a Buyer for You, But Preparation Is Key",
+      "link": "https://hitconsultant.net/2026/12/16/got-health-or-biological-data-buyer-preparation-is-key-orrick/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-16T16:35:00.000Z"
     },
     {
       "title": "Should health systems manage AI agents like employees? 5 leaders weigh in",
@@ -1621,18 +1651,6 @@
       "link": "https://hitconsultant.net/2026/11/16/innovaccer-chime-survey-healthcare-ai-2030-three-times-work-same-staff/",
       "source": "HIT Consultant",
       "pubDate": "2026-11-16T23:49:05.000Z"
-    },
-    {
-      "title": "Cook Children’s names chief data, analytics officer",
-      "link": "https://www.beckershospitalreview.com/hospital-executive-moves/cook-childrens-names-chief-data-analytics-officer/",
-      "source": "Becker's Hospital Review",
-      "pubDate": "2026-11-16T21:59:18.000Z"
-    },
-    {
-      "title": "‘We’re seeing it now’: Providence CEO on the AI productivity boom",
-      "link": "https://www.beckershospitalreview.com/finance/were-seeing-it-now-providence-ceo-on-the-ai-productivity-boom/",
-      "source": "Becker's Hospital Review",
-      "pubDate": "2026-11-16T21:39:55.000Z"
     }
   ]
 }
