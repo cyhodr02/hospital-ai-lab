@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-16T18:11:40.546Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · NEJM AI · MIT Technology Review · Radiology Business · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-16T19:18:46.996Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · NEJM AI · MIT Technology Review · The Guardian · JAMA Network",
   "items": [
+    {
+      "title": "What 7 health system CHROs are adding to their job descriptions in 2027",
+      "link": "https://www.beckershospitalreview.com/workforce/what-7-health-system-chros-are-adding-to-their-job-descriptions-in-2027/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-16T18:27:05.000Z"
+    },
+    {
+      "title": "STAT+: Were your 2026 health AI predictions right?",
+      "link": "https://www.statnews.com/2026/12/16/were-your-2026-health-ai-predictions-right-ai-prognosis/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-16T18:26:10.000Z"
+    },
     {
       "title": "Should health systems manage AI agents like employees? 5 leaders weigh in",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/should-health-systems-manage-ai-agents-like-employees-5-leaders-weigh-in/",
@@ -87,10 +99,28 @@
       "pubDate": "2026-12-15T19:19:38.000Z"
     },
     {
+      "title": "Arul Health Raises More Than $2M to Expand AI-Powered Care Navigation to Every Patient, by Text & Phone",
+      "link": "https://hitconsultant.net/2026/12/15/arul-health-raises-more-than-2-million-expand-ai-powered-care-navigation-text-phone/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-15T16:00:00.000Z"
+    },
+    {
       "title": "Most hospitals use AI for billing, sparking questions about healthcare costs: KFF",
       "link": "https://www.healthcaredive.com/news/most-hospitals-use-ai-for-billing-sparking-questions-about-healthcare-cost/877371/",
       "source": "Healthcare Dive",
       "pubDate": "2026-12-15T15:48:52.000Z"
+    },
+    {
+      "title": "M&A: Haveli Investments Agrees to Acquire Tecsys for $645M to Accelerate Healthcare AI and Platform Growth",
+      "link": "https://hitconsultant.net/2026/12/15/tecsys-enters-arrangement-agreement-with-haveli-investments/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-15T15:00:00.000Z"
+    },
+    {
+      "title": "NOHO Launches With Owned Compounding Pharmacy, Clinicians, and AI Software",
+      "link": "https://hitconsultant.net/2026/12/15/noho-powers-infrastructure-and-care-system-for-the-peptide-economy/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-15T14:00:00.000Z"
     },
     {
       "title": "How Can Mayo Clinic Solutions Studio Help Unlock Your Clinical AI Breakthrough?",
