@@ -1,4 +1,5 @@
 ---
+import ViewCounts from '../../../components/ViewCounts.astro';
 // Blog — 대만어판(정체자) 블로그 목록. 다른 언어판 글과는 번역 관계가 아니라
 // hreflang을 걸지 않는다(뉴스 목록과 같은 이유, HANDOFF.md 5-3절 참고).
 import { getCollection } from 'astro:content';
@@ -61,7 +62,7 @@ const collectionPage = {
             </a>
             <p class="tw-blog-desc">{post.data.description}</p>
             <span class="tw-blog-meta">
-              {post.data.category} · <time datetime={post.data.pubDate.toISOString()}>{fmt.format(post.data.pubDate)}</time>
+              {post.data.category} · <time datetime={post.data.pubDate.toISOString()}>{fmt.format(post.data.pubDate)}</time> <span class="views" data-view-path={withBase(`/tw/blog/${post.id}/`)} hidden></span>
             </span>
           </li>
         ))}
@@ -70,6 +71,7 @@ const collectionPage = {
       <p class="tw-empty">{twI18n.ui.noItems}</p>
     )
   }
+  <ViewCounts loc="tw" />
 </TwLayout>
 
 <style>

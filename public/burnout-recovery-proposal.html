@@ -267,6 +267,7 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:14px;color
       <span><b>경제학박사(Ph.D.) CAi</b> · 병원AI연구소</span>
       <span>2026년 12월 16일</span>
       <span>읽는 데 약 8분</span>
+        <span id="views" hidden></span>
     </div>
     <div class="btns">
       <a class="btn solid" href="#summary">한 장 요약 보기</a>
@@ -576,6 +577,13 @@ footer{padding:40px 0 60px;border-top:1px solid var(--line);font-size:14px;color
   }
   window.addEventListener('beforeprint',function(){document.querySelectorAll('.reveal').forEach(function(el){el.classList.add('in');});});
 })();
+</script>
+<script data-goatcounter="https://hospital-ai-lab.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>
+fetch('https://hospital-ai-lab.goatcounter.com/counter/'+encodeURIComponent(location.pathname)+'.json')
+  .then(function(r){return r.json();})
+  .then(function(d){var el=document.getElementById('views');el.textContent='조회 '+Number(String(d.count||0).replace(/\D/g,'')).toLocaleString('ko-KR')+'회';el.hidden=false;})
+  .catch(function(){});
 </script>
 </body>
 </html>

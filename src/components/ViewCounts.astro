@@ -42,7 +42,7 @@ const LABEL = {
             fetch('https://' + GC + '.goatcounter.com/counter/' + encodeURIComponent(p) + '.json')
               .then(function (r) { return r.json(); })
               .then(function (d) {
-                var n = Number(d.count || 0);
+                var n = Number(String(d.count || 0).replace(/\D/g, ''));
                 el.textContent = (n === 1 && ONE ? ONE : TPL).replace('{n}', n.toLocaleString(LANG));
                 el.hidden = false;
               })

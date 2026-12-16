@@ -1,4 +1,5 @@
 ---
+import ViewCounts from '../../../components/ViewCounts.astro';
 // Blog — list of the English edition. ko↔en posts are independent writing, not translations, so
 // hreflang을 걸지 않는다(뉴스 목록과 같은 이유, HANDOFF.md 5-3절 참고).
 import { getCollection } from 'astro:content';
@@ -65,7 +66,7 @@ const collectionPage = {
             </a>
             <p class="en-blog-desc">{post.data.description}</p>
             <span class="en-blog-meta">
-              {post.data.category} · <time datetime={post.data.pubDate.toISOString()}>{fmt.format(post.data.pubDate)}</time>
+              {post.data.category} · <time datetime={post.data.pubDate.toISOString()}>{fmt.format(post.data.pubDate)}</time> <span class="views" data-view-path={withBase(`/in/blog/${post.id}/`)} hidden></span>
             </span>
           </li>
         ))}
@@ -74,6 +75,7 @@ const collectionPage = {
       <p class="en-empty">{en.ui.noItems}</p>
     )
   }
+  <ViewCounts loc="in" />
 </InLayout>
 
 <style>

@@ -1,4 +1,5 @@
 ---
+import ViewCounts from '../../../components/ViewCounts.astro';
 // Блог — 러시아어판 블로그 목록. ko↔ru 글은 번역이 아닌 독립 집필이라
 // hreflang을 걸지 않는다(뉴스 목록과 같은 이유, HANDOFF.md 5-3절 참고).
 import { getCollection } from 'astro:content';
@@ -62,7 +63,7 @@ const collectionPage = {
             </a>
             <p class="ru-blog-desc">{post.data.description}</p>
             <span class="ru-blog-meta">
-              {post.data.category} · <time datetime={post.data.pubDate.toISOString()}>{fmt.format(post.data.pubDate)}</time>
+              {post.data.category} · <time datetime={post.data.pubDate.toISOString()}>{fmt.format(post.data.pubDate)}</time> <span class="views" data-view-path={withBase(`/ru/blog/${post.id}/`)} hidden></span>
             </span>
           </li>
         ))}
@@ -71,6 +72,7 @@ const collectionPage = {
       <p class="ru-empty">{ru.ui.noItems}</p>
     )
   }
+  <ViewCounts loc="ru" />
 </RuLayout>
 
 <style>

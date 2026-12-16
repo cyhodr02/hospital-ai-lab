@@ -1,4 +1,5 @@
 ---
+import ViewCounts from '../../../components/ViewCounts.astro';
 import { extendDescription } from '../../../utils/meta';
 import { execSync } from 'node:child_process';
 import { getCollection, render } from 'astro:content';
@@ -119,7 +120,7 @@ const blogPosting = {
 >
   <div class="ru-post-meta">
     <span class="ru-chip">{post.data.category}</span>
-    <time datetime={post.data.pubDate.toISOString()}>{fmt.format(post.data.pubDate)}</time>
+    <time datetime={post.data.pubDate.toISOString()}>{fmt.format(post.data.pubDate)}</time> <span class="views" data-view-path={withBase(`/ru/blog/${post.id}/`)} hidden></span>
     {/* 저자 표시 — BlogPosting JSON-LD가 author를 선언하므로 화면에도
         같은 사실이 보여야 한다(구글은 비가시 콘텐츠 마크업을 금지한다). */}
     <span class="ru-byline">
@@ -170,6 +171,7 @@ const blogPosting = {
   <SubscribeCta loc="ru" />
 
   <p class="ru-back"><a href={withBase('/ru/blog/')}>← {ru.nav.blog}</a></p>
+  <ViewCounts loc="ru" />
 </RuLayout>
 
 <style>
