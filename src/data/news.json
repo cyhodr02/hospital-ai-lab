@@ -1,12 +1,84 @@
 {
-  "updatedAt": "2026-12-16T00:22:36.464Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · 한국경제 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-16T02:05:26.431Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · 한국경제 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "JW홀딩스, 中 엑스탈파이와 맞손… AI 로봇 기반 실험실시스템 공급",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81744",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-16T10:58:24.000Z"
+    },
+    {
+      "title": "JW홀딩스, 신약개발 넘어 연구자동화 시장 진출",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99582",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-16T10:29:40.000Z"
+    },
+    {
+      "title": "KRPIA, “AI 시대 제약 윤리경영 기준도 변화”",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99579",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-16T10:22:16.000Z"
+    },
+    {
+      "title": "한독 이동국 상무 ‘올해의 CIO상’ 수상",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99577",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-16T10:19:12.000Z"
+    },
+    {
+      "title": "AI가 읽는 건강보험 심사기준…심평원, 17개 항목 첫 공개",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424277",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-16T10:11:26.000Z"
+    },
+    {
+      "title": "제약계, AI 활용 늘면서 준법경영 과제도 변화...도입 단계부터 준법원칙 반영",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243718",
+      "source": "라포르시안",
+      "pubDate": "2026-12-16T10:01:02.000Z"
+    },
+    {
+      "title": "케이메디허브, ‘융합혁신지원단’ 참여…“의료기업 제품화 지원”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243703",
+      "source": "라포르시안",
+      "pubDate": "2026-12-16T09:47:09.000Z"
+    },
+    {
+      "title": "JW홀딩스, 엑스탈파이와 독점 계약…피지컬 AI 사업 본격화",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424269",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-16T09:45:47.000Z"
+    },
+    {
+      "title": "KRPIA, 글로벌 제약사 AI 활용·윤리경영 사례 공유",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416458",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-16T09:28:06.000Z"
+    },
+    {
+      "title": "한독 이동국 디지털전략실 상무, '올해의 CIO상' 제조산업 부문 수상",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424264",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-16T09:21:12.000Z"
+    },
     {
       "title": "로킷헬스케어, 당뇨발 재생플랫폼 글로벌 상업화 속도",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424263",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-16T09:18:20.000Z"
+    },
+    {
+      "title": "와이즈스톤, 살루스케어 250만 명 페놈 데이터 품질인증",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243705",
+      "source": "라포르시안",
+      "pubDate": "2026-12-16T09:16:00.000Z"
+    },
+    {
+      "title": "제이앤피메디, 호주 바이오인텔렉트와 맞손",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019006",
+      "source": "의학신문",
+      "pubDate": "2026-12-16T09:10:43.000Z"
     },
     {
       "title": "케이메디허브, 의료기기 제품화 지원 225건…내년 AI 전환 집중",
@@ -61,6 +133,24 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551463",
       "source": "약사공론",
       "pubDate": "2026-12-16T05:51:00.000Z"
+    },
+    {
+      "title": "JW홀딩스, 피지컬AI 뛰어든다…\"엑스탈파이와 계약\"",
+      "link": "https://www.newsis.com/view/NISX20261216_0003911122",
+      "source": "뉴시스",
+      "pubDate": "2026-12-16T01:54:58.000Z"
+    },
+    {
+      "title": "배터와이, 세계 첫 조직형 에이전트 ‘마루온 AI’ 출시",
+      "link": "https://www.mk.co.kr/news/society/12235374",
+      "source": "매일경제",
+      "pubDate": "2026-12-16T01:36:26.000Z"
+    },
+    {
+      "title": "'찾아가는 검진부터 AI돌봄까지'…김제시, 치매 통합관리 강화",
+      "link": "https://www.yna.co.kr/view/AKR20261216047200055",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-16T00:27:50.000Z"
     },
     {
       "title": "서울의료원, AI기반 연속진료 심포지엄 성료",
@@ -126,7 +216,9 @@
       "title": "지역의료 수요예측부터 재난 대응까지…AI 활용 보건의료정책 확대",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243699",
       "source": "라포르시안",
-      "pubDate": "2026-12-15T18:19:32.000Z"
+      "pubDate": "2026-12-15T18:19:32.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "대한약학회, 한국 약학 80년 집대성…새로운 100년 향한 첫발",
@@ -170,7 +262,9 @@
       "title": "TIPA, ‘ValueUP 데모데이’ 개최…“기술기업 10곳 투자 유치 추진”",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243683",
       "source": "라포르시안",
-      "pubDate": "2026-12-15T16:10:00.000Z"
+      "pubDate": "2026-12-15T16:10:00.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "신약개발연구조합·디써클, AI 기반 산학연 R&D 협력체계 구축",
@@ -284,7 +378,7 @@
       "source": "메디칼업저버",
       "pubDate": "2026-12-15T11:21:58.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "건보공단·한국수력원자력, 내부통제 역량 강화 업무협약 맺어",
@@ -374,7 +468,9 @@
       "title": "루닛, 英 정부 주도 대규모 유방암 검진 AI 임상 연구 참여",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243652",
       "source": "라포르시안",
-      "pubDate": "2026-12-15T10:27:05.000Z"
+      "pubDate": "2026-12-15T10:27:05.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "대웅제약, 세명종합병원 전 병동에 AI 병상 모니터링 ‘씽크’ 공급",
@@ -456,7 +552,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-15T08:40:00.000Z",
       "popular": true,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "AI로 지역별 의료수요 예측한다…재난시 환자 이송도 최적화",
@@ -556,7 +652,9 @@
       "title": "3분 만에 ‘뇌 나이’ 예측하는 AI 나왔다",
       "link": "https://www.khanews.com/news/articleView.html?idxno=254186",
       "source": "병원신문",
-      "pubDate": "2026-12-15T01:45:00.000Z"
+      "pubDate": "2026-12-15T01:45:00.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "환자 중증도 예측부터 이송 병원까지 추천하는 'AI 구급차'",
@@ -6319,106 +6417,6 @@
       "pubDate": "2026-11-26T13:35:19.000Z",
       "popular": true,
       "rank": 7
-    },
-    {
-      "title": "쓰기 쉽고, 싸고 실제로 된다…히츠 '하이퍼랩3'로 시장공략 본격화",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81123",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-26T13:34:57.000Z"
-    },
-    {
-      "title": "포낙, AI 실무 교육 개최…“전문센터 디지털 마케팅 역량 강화”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242928",
-      "source": "라포르시안",
-      "pubDate": "2026-11-26T13:25:00.000Z"
-    },
-    {
-      "title": "증상 너머 질병의 기전으로…신경과 진료의 패러다임 전환",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422743",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-26T13:14:53.000Z"
-    },
-    {
-      "title": "보건의료인 국시 AI 커닝 ‘사실무근’",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253298",
-      "source": "병원신문",
-      "pubDate": "2026-11-26T12:43:00.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "의료데이터 가명처리, 외부 위탁 길 열렸다",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044915",
-      "source": "청년의사",
-      "pubDate": "2026-11-26T12:24:06.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "“AI 진료ㆍ서면 초안 대신해도 최종 판단과 책임은 전문가 몫”",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259543",
-      "source": "의약뉴스",
-      "pubDate": "2026-11-26T12:21:51.000Z"
-    },
-    {
-      "title": "政, 보건의료데이터 활용 가이드라인 전면 개정",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415817",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-26T12:04:23.000Z"
-    },
-    {
-      "title": "일반 구독형 챗GPT·제미나이에 의료데이터 활용 못한다",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81118",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-26T12:02:00.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "동물대체시험 전문인력 본격 양성한다",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017440",
-      "source": "의학신문",
-      "pubDate": "2026-11-26T12:01:17.000Z"
-    },
-    {
-      "title": "보건의료데이터 활용 문턱 낮춘다",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017401",
-      "source": "의학신문",
-      "pubDate": "2026-11-26T12:00:00.000Z"
-    },
-    {
-      "title": "줌 원격의료 플랫폼 기업 투자",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017190",
-      "source": "의학신문",
-      "pubDate": "2026-11-26T12:00:00.000Z"
-    },
-    {
-      "title": "미 뇌동맥류 감지·추적 AI 승인",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017175",
-      "source": "의학신문",
-      "pubDate": "2026-11-26T12:00:00.000Z"
-    },
-    {
-      "title": "의사 국시 법규 만점자 20명→137명…\"보건의료인 시험도 전수조사를\"",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044921",
-      "source": "청년의사",
-      "pubDate": "2026-11-26T11:55:44.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "27일부터 'AI 가짜 의사·교수' 추천 광고 금지…위반 시 영업정지",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217797",
-      "source": "AI타임스",
-      "pubDate": "2026-11-26T11:38:28.000Z",
-      "popular": true,
-      "rank": 5
-    },
-    {
-      "title": "농촌진흥청, 토마토 물·양분 자동 공급 AI 개발…관리시간 최대 80% 단축",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217793",
-      "source": "AI타임스",
-      "pubDate": "2026-11-26T11:33:28.000Z"
     }
   ]
 }
