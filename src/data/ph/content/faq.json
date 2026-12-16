@@ -111,5 +111,12 @@
     "sources": [
       "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
     ]
+  },
+  {
+    "question": "Puwede bang i-access mula sa bahay ng staff ng pampublikong ospital ang datos ng pasyente?",
+    "answer": "Ayon sa Section 23 ng Republic Act 10173, maliban kung iba ang payo ng National Privacy Commission, ang sensitibong impormasyong hawak ng ahensya ng gobyerno ay hindi maaaring dalhin o i-access sa labas ng ari-arian ng gobyerno kung walang aprubadong kahilingan mula sa pinuno ng ahensya. Kapag aprubado, hanggang 1,000 records sa isang pagkakataon at kailangan ang encryption. Pangkalahatang impormasyon ito at hindi legal advice; itanong sa DPO.",
+    "sources": [
+      "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
+    ]
   }
 ]

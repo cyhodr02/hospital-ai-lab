@@ -78,5 +78,12 @@
       "https://www.hsa.gov.sg/medical-devices/registration/overview",
       "https://www.hsa.gov.sg/e-services/share-medical-device/"
     ]
+  },
+  {
+    "question": "Does our AI device supplier need an HSA dealer’s licence?",
+    "answer": "HSA says you need a dealer’s licence if you manufacture, import or wholesale medical devices in Singapore. It describes importer’s, wholesaler’s and manufacturer’s licences, and says a wholesaler’s licence is not required for supply to end-users. Ask the supplier which role it has, which licence it holds and its expiry date. This is general information, not legal advice.",
+    "sources": [
+      "https://www.hsa.gov.sg/medical-devices/manufacturing-import-and-supply/dealers-licence/apply/"
+    ]
   }
 ]

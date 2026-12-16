@@ -92,5 +92,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/24032026--Digital-Products-Governance-Standard.ashx"
     ]
+  },
+  {
+    "question": "Can we just ask the vendor to delete our data when an AI pilot ends?",
+    "answer": "Not as a first step. The Abu Dhabi DoH Data Storage and Retention Standard sets a minimum of 25 years for health data, bars destruction of data under legal hold, and requires Data Owner approval before disposal (sections 3.2.2.1, 3.2.2.7 and 3.2.2.10). It also expects destruction records and verification. Check what must be kept, then agree the method and proof in writing. This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2025/Data-Storage-and-Retention_Standard.ashx"
+    ]
   }
 ]

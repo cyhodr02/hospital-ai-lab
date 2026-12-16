@@ -89,5 +89,12 @@
     "sources": [
       "https://eur-lex.europa.eu/eli/reg/2017/745/oj"
     ]
+  },
+  {
+    "question": "Can our AI vendor bring in another company to process patient data without asking us?",
+    "answer": "Where the vendor is your processor, Data Protection Commission guidance says the contract must require your prior specific or general written authorisation for sub-processors. With general authorisation, you should still be able to object in advance to each new one, and the processor remains directly liable to you for how a sub-processor performs. Ask your Data Protection Officer to check the clause. This is general information, not legal advice.",
+    "sources": [
+      "https://www.dataprotection.ie/en/organisations/know-your-obligations/controller-and-processor-relationships"
+    ]
   }
 ]

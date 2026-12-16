@@ -89,5 +89,12 @@
     "sources": [
       "https://www.cnil.fr/fr/paname"
     ]
+  },
+  {
+    "question": "Le personnel peut-il utiliser une IA générative grand public pour un document de travail ?",
+    "answer": "La CNIL admet un service grand public pour des usages non confidentiels, avec des garanties appropriées, par exemple sans comptes de messagerie personnels. Elle recommande de ne jamais partager d’informations confidentielles telles que des données personnelles, et d’encadrer l’usage par une charte et une formation. Avant tout essai, demandez l’avis de votre DPO. Ceci est une information générale, et non un avis juridique.",
+    "sources": [
+      "https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative"
+    ]
   }
 ]

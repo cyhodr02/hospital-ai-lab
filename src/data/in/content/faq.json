@@ -98,5 +98,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "Can a patient ask us to correct data that our AI tool already copied?",
+    "answer": "Section 12 of the DPDP Act, 2023 gives a right to correction, completion and updating where the person had consented to the processing, and the data fiduciary must act on the request. Map which vendor tools hold a copy and how each gets the change. Section 17(4) limits some duties for State bodies, and commencement depends on government notification. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]
