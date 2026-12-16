@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-16T10:32:53.493Z",
-  "source": "CBnews・厚生労働省・デジタル庁",
+  "updatedAt": "2026-12-16T22:19:09.431Z",
+  "source": "CBnews・厚生労働省・デジタル庁 · 日経クロステック · デジタル庁 · CBnews · 厚生労働省",
   "items": [
+    {
+      "title": "病院内で使う国産の現場AI登場、機微データを海外に出さない",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03855/121500003/",
+      "source": "日経クロステック",
+      "pubDate": "2026-12-16T20:00:00.000Z"
+    },
     {
       "title": "自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）に係る「医療費助成オンライン資格確認の導入済み医療機関・薬局リスト」「システム利用規約（医療機関等向け）」を更新しました",
       "link": "https://www.digital.go.jp/policies/health/public-medical-hub",
@@ -503,12 +509,6 @@
       "link": "https://gigazine.net/news/20261117-windows-coding-agent-telemetry/",
       "source": "GIGAZINE",
       "pubDate": "2026-11-17T07:45:00.000Z"
-    },
-    {
-      "title": "脳に外付けメモリーを埋め込めば、記憶力が増強できる…となれば、開頭手術を受ける人は増えるのか？ 科学者が「20年後を大予想」",
-      "link": "https://gendai.media/articles/-/172582",
-      "source": "現代ビジネス",
-      "pubDate": "2026-11-16T21:45:00.000Z"
     }
   ]
 }
