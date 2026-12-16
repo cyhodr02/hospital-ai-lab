@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-16T02:52:16.321Z",
-  "source": "Arab News·Khaleej Times·Tahawul Tech·Gulf Business·Fast Company Middle East·Zawya·The National·Tbreak UAE·Arabian Business·Emirates 24|7·Gulf News·WAM·Gulf Today",
+  "updatedAt": "2026-12-16T07:07:34.119Z",
+  "source": "Gulf News·Arab News·Khaleej Times·Tahawul Tech·Gulf Business·Fast Company Middle East·Zawya·The National·Tbreak UAE·Arabian Business·Emirates 24|7·WAM·Gulf Today",
   "items": [
+    {
+      "title": "Trump open to AI safety talks with China but rejects global regulation",
+      "link": "https://gulfnews.com/world/americas/trump-open-to-ai-safety-talks-with-china-but-rejects-global-regulation-1.500785471",
+      "source": "Gulf News",
+      "pubDate": "2026-12-16T04:08:10.000Z"
+    },
+    {
+      "title": "Jobs most at risk from AI: In the 'line of fire'",
+      "link": "https://gulfnews.com/technology/jobs-most-at-risk-from-ai-in-the-line-of-fire-1.500784039",
+      "source": "Gulf News",
+      "pubDate": "2026-12-16T03:28:02.000Z"
+    },
     {
       "title": "Saudi electricity procurement embraces data and AI",
       "link": "https://www.arabnews.com/saudi-arabia/saudi-electricity-procurement-embraces-data-and-ai-3016545",
@@ -687,16 +699,16 @@
       "pubDate": "2026-12-06T11:50:09.000Z"
     },
     {
-      "title": "Will AI replace IT jobs? Infosys founder Narayana Murthy has advice for firms",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlY3d3lkRkc3T3hpZFFPM3pnSjI5UndRUlRrS3YyNU5MNXJZS2FzV2NLYTUyNy1xdzVUb2phdTFHaVhlNWxnYldxY3hkNzFHQmdlM2F3WjdZOF9ydVJaYlI5QjRwOG1kZXg5NGVfZTNmUmFGYjRuaUIxWmp5SVNseDA5VzNrV2tmLS1ZSDZkeThzNi02X0Nkak5Td1JIbkxUMmRxSTJqRDlfbmxWelJlUDBpZURuUmxkRnhkNtIBzAFBVV95cUxPOFQ5MTZDbmpPSnlDNGtCZ2JaWDRkSkNfZTFHaWFROWhRNjlCdUNOS2NESE1NVVpGX092YVFHQm5FZFBGSjUwRWhOTjRDNnMwUFFRSnJlQmRZdnVtNnRwT1hoYnNZTFV3dVNQbGVzV2prZktzTjhEclY0dFJBcWZuc0hMRmZNRGRNSXl5dUljemFmbm5vdmtaN3JyQVA4aVlfeHlHNUVuZU1xeHBCS1NIWmR4T2Fsa1Y1SHFPa3dSWlE3VVFBcEZOMzMzZFg?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-12-06T11:03:24.000Z"
-    },
-    {
       "title": "UAE jobs: AI literacy to dominate skills by 2032 as employers plan bigger workforces, says WEF",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYzNfazBhTmhYQUplX3VicWp3VDdBZ2phWTNsUmo1NDVvVll4cnlLVjlnX3l1MWRJeHd6S3lpWHBHSlVMaVJGQkx0V3BzZ2hueXZzZ3RpT1ZEMldPbkVWNHg3MzRCWFc4aDBaQmo4TzB5SmR4VG1yTzZGVVlzYkx0bDBXakJaNFI3UEVFakxXVnh3cnkzZXlBRHozVDM2OUxzWS0xOG9xUGhaZVpRRGpfZzlaZG1oUC1yVTNmZ2l4WFBtMmpJd1NuUWNB0gHSAUFVX3lxTE1VcHhUZW5Qd0k1eFpnczZzMGFfN3otOFcwem83eWt5TkZLNnBJcE96NXJrQmk0MlRiQW1CNDRXamRfZ2EtT0hkS1QwQkFtaGNPeE1lbUM3Yk9zbnBISFRFTFI5d2dLQ0NueWs2bE1sT3daQ0tGdF84QnZmNmlNdlZJemNDZUxSR1hXenhLX3Y2QlJWX0pVZmhBSk9FMm5lWGZaWkVLMG44RWNqVHFSM0xfUVFzcHZVY0ZCenl6T25LQVZ1NGNOUnhIZFJQT1JJY1ZVQQ?oc=5",
       "source": "Khaleej Times",
       "pubDate": "2026-12-06T09:16:09.000Z"
+    },
+    {
+      "title": "Will AI replace IT jobs? Infosys founder Narayana Murthy has advice for firms",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlY3d3lkRkc3T3hpZFFPM3pnSjI5UndRUlRrS3YyNU5MNXJZS2FzV2NLYTUyNy1xdzVUb2phdTFHaVhlNWxnYldxY3hkNzFHQmdlM2F3WjdZOF9ydVJaYlI5QjRwOG1kZXg5NGVfZTNmUmFGYjRuaUIxWmp5SVNseDA5VzNrV2tmLS1ZSDZkeThzNi02X0Nkak5Td1JIbkxUMmRxSTJqRDlfbmxWelJlUDBpZURuUmxkRnhkNtIBzAFBVV95cUxPOFQ5MTZDbmpPSnlDNGtCZ2JaWDRkSkNfZTFHaWFROWhRNjlCdUNOS2NESE1NVVpGX092YVFHQm5FZFBGSjUwRWhOTjRDNnMwUFFRSnJlQmRZdnVtNnRwT1hoYnNZTFV3dVNQbGVzV2prZktzTjhEclY0dFJBcWZuc0hMRmZNRGRNSXl5dUljemFmbm5vdmtaN3JyQVA4aVlfeHlHNUVuZU1xeHBCS1NIWmR4T2Fsa1Y1SHFPa3dSWlE3VVFBcEZOMzMzZFg?oc=5",
+      "source": "Gulf News",
+      "pubDate": "2026-12-06T08:00:00.000Z"
     },
     {
       "title": "UAE jobs: AI vacancies surge 86% as overall job advertisements fall 10%",
@@ -939,12 +951,6 @@
       "pubDate": "2026-11-26T17:07:26.000Z"
     },
     {
-      "title": "Cisco and OpenAI launch Shirudo to combat AI-driven cyberattacks, block Java4shell exploits",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ1NyRURMdkVkQ3ZRRGtKX05BTXlPRTRHaDAyN1Q0WUM2QzRNYjRkemthS2liZ3I5T0lCMFNieW13Tm5leXlfUkVJYndSdkl0b1BaSTRhdEtvTF8xRF9WcGVYaFY3b2phdDRsWmY4S2ZOQ3lMLTAzS3E0dWRJWUhpZ0p1a19CWXJ1N0hFMngxVFkxMTN0SEsxSXhoVU5fMlhfeVR0MHl1b2licVBibVhhWjVmWnRiM2k5ZV9NYlFmakc4WEhnZExObVp1bEdHbGMwc3FRdw?oc=5",
-      "source": "Gulf Business",
-      "pubDate": "2026-11-26T13:12:30.000Z"
-    },
-    {
       "title": "Nearly half of UAE consumers use AI agents to make shopping decisions on their behalf, says new study",
       "link": "https://www.khaleejtimes.com/business/nearly-half-of-uae-consumers-use-ai-agents-to-make-shopping-decisions-on-their-behalf-says-new-study",
       "source": "Khaleej Times",
@@ -960,6 +966,12 @@
       "title": "Is the 9-to-5 job dying? AI could change how UAE workers are paid, expert warns",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNalBaZ0tEdW1qVmVlMWxfOWl2eXVSb2VUSzNUeXhZdTlHc0sxLVdZaVEzbUtjM1gtZXZDRmdjQ1BIOWhYb0pWYm5DQmx0X1U3VXdkWFg4NFdSMEpvazlmRTM1V0k1UmRHZDdfa2tLNXRHU1FwTXRlb1hmbUhORV9zNEdaSHFwcXlfb0FF0gGTAUFVX3lxTE4wblBEbkozdVQybDlKdjhOVENiMFhMaE9FVUJXaHRzdVQxLVFBVUJWWkNEZVVXd3FnRWNVbzlPNVhocTVwTjVZX21kT0dNNE1OQXdENGpzRERxRHpVV3h6Tl9ST2JEeHk4R1RSbWlYQ3BDMFZGTm1tU3FxaXVCQWp1NUZaTFQ0RmZxc29qM3N3R3lsWQ?oc=5",
       "source": "Khaleej Times",
+      "pubDate": "2026-11-26T08:00:00.000Z"
+    },
+    {
+      "title": "Cisco and OpenAI launch Shirudo to combat AI-driven cyberattacks, block Java4shell exploits",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ1NyRURMdkVkQ3ZRRGtKX05BTXlPRTRHaDAyN1Q0WUM2QzRNYjRkemthS2liZ3I5T0lCMFNieW13Tm5leXlfUkVJYndSdkl0b1BaSTRhdEtvTF8xRF9WcGVYaFY3b2phdDRsWmY4S2ZOQ3lMLTAzS3E0dWRJWUhpZ0p1a19CWXJ1N0hFMngxVFkxMTN0SEsxSXhoVU5fMlhfeVR0MHl1b2licVBibVhhWjVmWnRiM2k5ZV9NYlFmakc4WEhnZExObVp1bEdHbGMwc3FRdw?oc=5",
+      "source": "Gulf Business",
       "pubDate": "2026-11-26T08:00:00.000Z"
     },
     {
@@ -1789,18 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGY2YWp1SDdtYnVXODg0Y1Y5Tmo0QnhtOW5Ibjg4U3MtQ0R5c3B0T1ppbFdzQ0xjc0p5UjRGZktfT3FOZlFpb3FCRnp5Q3pSQjNZSmtyd2VmMFlsSGhmcFpoLTNjYkF0b2RNcTBDQ2wzd2M3OW5EZmNENF94RWdaX01aNl9XOENiYzYtM196LVJFZnY1T0JWMHJ2bHczVEJCMi15OTNLYUdQY255TGNhb0dXd1VFOHhOOWJMOFBYbGhsaWVUSlNqMXBkbjBNMTNXaElQUmNzWlItUE1YTTRkUdIB8wFBVV95cUxQdkdudTJyNXk3WnBIcE5yOWRtbGtjS0plaDRIaXFaMjJ0bXg4Z0ZwV29PMVp4WktRbFpEbVJpbnBnZWpza2NONEN0SDU5S0hTNV85bWQzR3ZPTm9uaWtqTHJNbWhjdmJPbElpSEhHcV8zTGp2Smh1bU9JTFpuLV9EU0hWcVFWOHFZN0I1bkNwSkFjUmFKOFdURjc2N3lPY2xES0ZiLVo2allJdWgxZm54M1VENHhlbUJiNnhqYkV2TmFYQVVDMFZPVTU1bHVCQXQySG9PNzBFcTRUVzliNWFvVEVmRXB0M2hiaTJuTmQ4N0prYUU?oc=5",
       "source": "Gulf News",
       "pubDate": "2026-10-22T07:00:00.000Z"
-    },
-    {
-      "title": "OpenAI to sell its top models on Google Cloud in latest enterprise push",
-      "link": "https://www.emirates247.com/technology/openai-to-sell-gpt-6-astra-and-codex-on-google-cloud-expanding-enterprise-ai-distribution/6990",
-      "source": "Emirates 24|7",
-      "pubDate": "2026-10-21T12:05:00.000Z"
-    },
-    {
-      "title": "DoH publishes AI Clinician Framework to guide responsible research into AI clinician systems",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUzNERk5IekRYZGVoTGJRYWFRMHlHZk9ONkFNTndQcnlhS0lNMHJTVjFnQ0dIV083M0swdmlLVExtY0E2LXVQc1JHVHN0amZUSVNjQW9pUHdWVHlQYU9ja1QxeUY1ckFWdmhITEhWVlpRVG5qU295dE5mSzZ6bF9MMVEyNA?oc=5",
-      "source": "WAM",
-      "pubDate": "2026-10-21T07:00:00.000Z"
     }
   ]
 }

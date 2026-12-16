@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-15T23:26:41.139Z",
+  "updatedAt": "2026-12-16T07:05:09.009Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Как мы заставили ИИ писать документацию интерфейса вместо нас",
+      "link": "https://habr.com/ru/articles/1119772/?utm_campaign=1119772&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-16T06:09:29.000Z"
+    },
     {
       "title": "ИИ-агент M**a Muse наконец может управлять компьютерами на Windows",
       "link": "https://3dnews.ru/1152697/iiagent-meta-muse-nakonets-moget-upravlyat-kompyuterami-na-windows",
@@ -1795,12 +1801,6 @@
       "link": "https://habr.com/ru/companies/otus/articles/1104714/?utm_campaign=1104714&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-01T18:45:55.000Z"
-    },
-    {
-      "title": "Балансировка трафика в ИИ‑кластерах по законам Кирхгофа: в 50 раз быстрее классических алгоритмов",
-      "link": "https://habr.com/ru/articles/1114294/?utm_campaign=1114294&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-01T18:18:46.000Z"
     }
   ]
 }
