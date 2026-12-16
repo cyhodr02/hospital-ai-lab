@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-16T22:44:26.981Z",
+  "updatedAt": "2026-12-16T23:42:24.550Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "동물실험 대체 어디까지…EMA, 신약개발 시험기준 손질",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424367",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-17T07:43:09.000Z"
+    },
     {
       "title": "K-MELLODDY, 신약 AI 예측 사람 대상으로 확대",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424348",
@@ -33,6 +39,12 @@
       "pubDate": "2026-12-16T23:22:04.000Z"
     },
     {
+      "title": "부산시, AI 스마트요양원 5곳 개소…센서로 호흡·심박수 측정",
+      "link": "https://www.yna.co.kr/view/AKR20261217023700051",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-16T23:01:50.000Z"
+    },
+    {
       "title": "케이메디허브, 의료기기 기업 기술지원 225건...내년 AX 집중 지원",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019107",
       "source": "의학신문",
@@ -58,7 +70,7 @@
       "source": "AI타임스",
       "pubDate": "2026-12-16T17:34:40.000Z",
       "popular": true,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "\"IPTV 무기는 유·무선 데이터…AI 시대 새 먹거리 모색해야\"",
@@ -364,7 +376,9 @@
       "title": "심평원, AI 친화적 심사기준 첫 공개…고시 17개 항목",
       "link": "https://www.khanews.com/news/articleView.html?idxno=254294",
       "source": "병원신문",
-      "pubDate": "2026-12-16T06:13:00.000Z"
+      "pubDate": "2026-12-16T06:13:00.000Z",
+      "popular": true,
+      "rank": 2
     },
     {
       "title": "차의학연구원 내년 전략은?…AI신약·세포치료제",
@@ -6385,20 +6399,6 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550054",
       "source": "약사공론",
       "pubDate": "2026-11-27T09:48:03.000Z"
-    },
-    {
-      "title": "제89차 의료현안 관련 대한의사협회 정례브리핑",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200287",
-      "source": "의협신문",
-      "pubDate": "2026-11-27T09:35:00.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "KMI, 12월 8일 'AI 기반 근골격 동작분석 연구' 심포지엄",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017517",
-      "source": "의학신문",
-      "pubDate": "2026-11-27T09:32:03.000Z"
     }
   ]
 }
