@@ -7,6 +7,41 @@
   },
   "sections": [
     {
+      "heading": "TIP 29 — Sudah menempel dokumen? Minta AI menjawab hanya dari dokumen itu",
+      "body": "Walaupun Anda sudah menempelkan peraturan atau surat edaran, AI bisa mencampurkan pengetahuan umumnya ke dalam jawaban.",
+      "items": []
+    },
+    {
+      "heading": "Bertanya soal aturan rumah sakit sendiri, jawabannya bercampur cerita lain",
+      "body": "Pernahkah Anda menempelkan peraturan cuti rumah sakit lalu bertanya 'berapa hari sebelumnya cuti harus diajukan?', tetapi jawabannya bercampur penjelasan umum yang tidak ada di peraturan? Makin meyakinkan jawabannya, makin sulit membedakan mana aturan kita dan mana pengetahuan umum AI. Panduan resmi Anthropic (perusahaan pembuat Claude) menyebut salah satu cara mengurangi halusinasi, yaitu informasi keliru yang dikarang AI: perintahkan secara tegas agar hanya memakai informasi dari dokumen yang diberikan, bukan pengetahuan umumnya.",
+      "items": []
+    },
+    {
+      "heading": "Solusinya: tempel dokumen, lalu batasi jawabannya dengan satu kalimat",
+      "body": "Ganti bagian dalam kurung saja.",
+      "items": [
+        "Jawablah hanya berdasarkan isi (peraturan cuti rumah sakit kami) di bawah ini. Jangan memakai pengetahuan umum atau contoh dari lembaga lain. Jika jawabannya tidak ada di dokumen, tulis 'Tidak ada di dokumen'. Pertanyaan: (tulis pertanyaan) Dokumen: (tempel peraturannya di sini)"
+      ]
+    },
+    {
+      "heading": "Satu lagi: tentukan juga apa yang ditulis jika jawabannya tidak ada",
+      "body": "Jika cakupannya dipersempit, bisa saja jawabannya tidak ada di dokumen. Panduan yang sama juga menyebut izin bagi AI untuk berkata 'saya tidak tahu' sebagai cara dasar mengurangi halusinasi. Kalimat terakhir 'Tidak ada di dokumen' berfungsi untuk itu.",
+      "items": []
+    },
+    {
+      "heading": "Yang perlu Anda tahu",
+      "body": "Panduan itu menyatakan cara-cara ini sangat mengurangi halusinasi tetapi tidak menghilangkannya sepenuhnya, dan informasi penting harus selalu diperiksa. Periksa sendiri apakah isi jawaban memang ada di dokumen. Panduan ini dokumen untuk pengembang tentang Claude; AI lain atau jendela obrolan bisa berperilaku berbeda. Jangan memasukkan dokumen yang memuat nama pasien atau pegawai dan data pribadi lain ke layanan AI, dan cek dulu aturan keamanan informasi di rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Anthropic, 'Reduce hallucinations' (dokumentasi resmi Claude) https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+        "Tanggal pemeriksaan sumber: 17 Desember 2026"
+      ]
+    },
+    {
       "heading": "TIP 28 — Sebelum menumpuk kata 'JANGAN PERNAH' pada AI, lunakkan dulu",
       "body": "Penekanan keras terasa lebih aman, tetapi model AI terbaru bisa menerapkannya lebih luas daripada yang Anda maksud.",
       "items": []

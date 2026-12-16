@@ -1851,4 +1851,94 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 29,
+    title: '자료를 붙였다면 "이 자료 안에서만 답해 달라"고 적으세요',
+    hook: '규정이나 공문을 붙여 넣고 물어도, AI는 자기가 알던 일반 지식을 섞어 답할 수 있습니다',
+    fullTitle: 'AI에게 붙여 넣은 자료 안에서만 답하도록 범위를 정해 주는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '우리 병원 규정을 물었는데, 다른 병원 이야기가 섞였다면',
+        paragraphs: [
+          '병원 내부 규정을 붙여 넣고 "연차는 며칠 전에 신청해야 하나요?"라고 물었더니, 규정에 없는 일반적인 이야기가 섞여 나온 적이 있으신가요. 답이 그럴듯해서 어디까지가 우리 규정이고 어디부터가 AI의 일반 지식인지 구분하기 어렵습니다.',
+          'Anthropic(Claude를 만든 회사)의 공식 안내서는 AI가 사실이 아닌 내용을 지어내는 일(환각)을 줄이는 방법 가운데 하나로, 제공한 문서의 정보만 쓰고 일반 지식은 쓰지 말라고 분명히 지시하는 방법을 소개합니다.',
+        ],
+      },
+      {
+        heading: '해법: 자료를 붙이고, 답의 범위를 한 줄로 정하세요',
+        paragraphs: [
+          '괄호 안만 바꿔 쓰세요.',
+        ],
+        copy: '아래 (우리 병원 휴가 규정)에 있는 내용만 근거로 답해 주세요. 일반적인 상식이나 다른 기관의 사례는 쓰지 말아 주세요. 자료에 답이 없으면 "자료에 없음"이라고 적어 주세요. 질문: (여기에 질문) 자료: (여기에 규정 붙여 넣기)',
+      },
+      {
+        heading: '하나만 더: 답이 없을 때 할 말도 정해 주세요',
+        paragraphs: [
+          '범위를 좁히면 자료에 답이 없는 경우가 생깁니다. 같은 안내서는 AI에게 "모른다"고 말해도 된다고 허락하는 것도 환각을 줄이는 기본 방법으로 꼽습니다. 위 문장의 마지막 줄 "자료에 없음"이 그 역할을 합니다.',
+        ],
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '안내서는 이런 방법이 환각을 크게 줄여 주지만 완전히 없애지는 못한다고 밝히고, 중요한 정보는 항상 확인하라고 권합니다. 답에 나온 내용이 실제로 자료에 있는지 직접 찾아보세요. 안내서는 Claude에 관한 개발자 문서라, 다른 AI나 대화창에서는 다를 수 있습니다.',
+          '환자나 직원의 이름 등 개인정보가 담긴 자료는 AI 서비스에 넣지 말고, 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Anthropic, \'Reduce hallucinations\'(Claude 공식 문서)', url: 'https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/reduce-hallucinations' },
+    ],
+    checked: '2026-12-17',
+    webtoon: [
+      {
+        caption: '휴가 규정을 물어보던 날',
+        lines: [{ who: 'staff', text: '규정 붙였어. 연차는 며칠 전에 신청해?' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'upload' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '보통 병원에서는요…' },
+          { who: 'staff', text: '“보통”말고 우리 규정 말이야!' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'mismatch' },
+      },
+      {
+        caption: '꾸며 낸 상황입니다. 자료를 줘도 AI가 일반 지식을 섞어 답할 수 있습니다.',
+        lines: [{ who: 'staff', text: '어디까지가 우리 규정이지?' }],
+        scene: { staff: 'think', bot: 'unsure', prop: 'magnify' },
+      },
+      {
+        caption: 'Anthropic(Claude를 만든 회사)의 공식 안내서는 제공한 문서의 정보만 쓰고 일반 지식은 쓰지 말라고 분명히 지시하는 방법을 소개합니다.',
+        lines: [{ who: 'bot', text: '범위를 정해 주시면 그 안에서 답할게요.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'idea' },
+      },
+      {
+        caption: '괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '이 자료 안에서만 답해 줘!' }],
+        scene: { staff: 'firm', bot: 'ready', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: '규정 제몇 조에 따르면… 나머지는 자료에 없음.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'quotes' },
+      },
+      {
+        caption: '답이 없을 때 할 말도 정해 주세요. “모른다”고 말해도 된다는 허락도 환각을 줄이는 기본 방법입니다.',
+        lines: [{ who: 'staff', text: '없으면 “자료에 없음”이라고 해 줘.' }],
+        scene: { staff: 'ask', bot: 'honest', prop: 'notfound' },
+      },
+      {
+        caption: '꼭 알아 둘 점: 이 방법도 환각을 완전히 없애지는 못합니다.',
+        lines: [{ who: 'staff', text: '자료에 정말 있는지 직접 확인!' }],
+        scene: { staff: 'firm', prop: 'checklist' },
+      },
+      {
+        caption: '환자나 직원의 이름 등 개인정보가 담긴 자료는 AI 서비스에 넣지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];
