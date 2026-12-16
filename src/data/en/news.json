@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-16T20:10:56.571Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · NEJM AI · MIT Technology Review · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-16T21:17:39.411Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · NEJM AI · MIT Technology Review · Radiology Business · The Guardian · JAMA Network",
   "items": [
+    {
+      "title": "Report: Frontier AI Models Practicing Medicine Fail Most of the Time",
+      "link": "https://medcitynews.com/2026/12/report-frontier-ai-models-practicing-medicine-fail-most-of-the-time/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-16T21:10:16.000Z"
+    },
     {
       "title": "What 7 health system CHROs are adding to their job descriptions in 2027",
       "link": "https://www.beckershospitalreview.com/workforce/what-7-health-system-chros-are-adding-to-their-job-descriptions-in-2027/",
@@ -19,6 +25,12 @@
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/should-health-systems-manage-ai-agents-like-employees-5-leaders-weigh-in/",
       "source": "Becker's Hospital Review",
       "pubDate": "2026-12-16T16:08:41.000Z"
+    },
+    {
+      "title": "Medicare AI prior authorization model shows early success, CMS says",
+      "link": "https://www.healthcaredive.com/news/medicare-ai-prior-authorization-model-shows-early-success-cms-says/886038/",
+      "source": "Healthcare Dive",
+      "pubDate": "2026-12-16T16:07:08.000Z"
     },
     {
       "title": "AMA outlines 6 recommendations for state clinical AI sandboxes",
