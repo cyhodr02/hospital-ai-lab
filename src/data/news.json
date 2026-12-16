@@ -1,12 +1,36 @@
 {
-  "updatedAt": "2026-12-16T02:05:26.431Z",
+  "updatedAt": "2026-12-16T02:51:43.021Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · 한국경제 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "AI가 읽는 건강보험 심사기준…심평원, '머신리더블' 첫 공개",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045492",
+      "source": "청년의사",
+      "pubDate": "2026-12-16T11:22:33.000Z"
+    },
+    {
+      "title": "로킷헬스케어, 싱가포르·요르단 등 2개국 특허 취득",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416461",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-16T11:12:21.000Z"
+    },
+    {
+      "title": "성빈센트병원, AI 활용 의료 질 향상 활동성과 인정",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019024",
+      "source": "의학신문",
+      "pubDate": "2026-12-16T11:01:27.000Z"
+    },
     {
       "title": "JW홀딩스, 中 엑스탈파이와 맞손… AI 로봇 기반 실험실시스템 공급",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81744",
       "source": "히트뉴스",
       "pubDate": "2026-12-16T10:58:24.000Z"
+    },
+    {
+      "title": "심평원, AI가 직접 읽고 활용할 수 있는 심사기준 데이터 공개",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243730",
+      "source": "라포르시안",
+      "pubDate": "2026-12-16T10:45:00.000Z"
     },
     {
       "title": "JW홀딩스, 신약개발 넘어 연구자동화 시장 진출",
@@ -398,7 +422,7 @@
       "source": "약사공론",
       "pubDate": "2026-12-15T11:04:26.000Z",
       "popular": true,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "다산제약, 연속흐름화학 연구로 KFLEX 최우수상",
@@ -552,7 +576,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-15T08:40:00.000Z",
       "popular": true,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "AI로 지역별 의료수요 예측한다…재난시 환자 이송도 최적화",
@@ -6387,36 +6411,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017449",
       "source": "의학신문",
       "pubDate": "2026-11-26T14:10:55.000Z"
-    },
-    {
-      "title": "미래 신경과 진료, 조기진단·정밀치료·안전관리로",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99171",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-26T14:10:00.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "국가 바이오빅데이터 활용 본격화…1만5386개 품질 점검 기준 마련",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017448",
-      "source": "의학신문",
-      "pubDate": "2026-11-26T14:08:11.000Z"
-    },
-    {
-      "title": "대구가톨릭대의료원, 음성인식 기반 의무기록 작성 Voice EMR 고도화",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415827",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-26T13:51:34.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "AI가 의사 대체?…\"오히려 의사 책임 더 커질 것\"",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044923",
-      "source": "청년의사",
-      "pubDate": "2026-11-26T13:35:19.000Z",
-      "popular": true,
-      "rank": 7
     }
   ]
 }
