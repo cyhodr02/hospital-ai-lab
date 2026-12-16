@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-16T09:26:10.284Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-16T10:24:06.100Z",
+  "source": "Медвестник · Vademecum · Doctor Piter · 3DNews · CNews · Ведомости · Независимая газета · Фармвестник · Коммерсантъ",
   "items": [
+    {
+      "title": "Новая ИИ-модель OpenAI в два раза ускорила построение 3D-карт молекул",
+      "link": "https://pharmvestnik.ru/content/news/novaya-ii-model-openai-v-dva-raza-uskorila-postroenie-3d-kart-molekul.html",
+      "source": "Фармвестник",
+      "pubDate": "2026-12-16T09:35:26.000Z"
+    },
     {
       "title": "Герман Греф: искусственный интеллект, робототехника и здравоохранение – самые перспективные направления сотрудничества России и Индии",
       "link": "https://www.mk-mari.ru/economics/2026/12/16/german-gref-iskusstvennyy-intellekt-robototekhnika-i-zdravookhranenie-samye-perspektivnye-napravleniya-sotrudnichestva-rossii-i-indii.html",
@@ -829,12 +835,6 @@
       "link": "https://www.zdrav.ru/news/1107892-uchenye-uskoryat-sozdanie-protivoopuholevyh-lekarstv-s-pomoshchyu-neyroseti",
       "source": "Zdrav.ru",
       "pubDate": "2026-11-17T07:00:00.000Z"
-    },
-    {
-      "title": "ВОЗ: ИИ уже помогает выявлять вспышки инфекций",
-      "link": "https://www.zdrav.ru/news/1107887-voz-ii-uzhe-pomogaet-vyyavlyat-vspyshki-infekciy",
-      "source": "Zdrav.ru",
-      "pubDate": "2026-11-16T10:00:00.000Z"
     }
   ]
 }
