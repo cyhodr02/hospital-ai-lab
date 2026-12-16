@@ -1,11 +1,29 @@
 {
-  "updatedAt": "2026-12-16T05:14:35.502Z",
+  "updatedAt": "2026-12-16T09:26:50.511Z",
   "items": [
+    {
+      "title": "\"IPTV 무기는 유·무선 데이터…AI 시대 새 먹거리 모색해야\"",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723075",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-16T17:19:32.000Z"
+    },
+    {
+      "title": "한국AI의료헬스케어연구원, 스마트의료기기 국제표준화 전략 모색",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243742",
+      "source": "라포르시안",
+      "pubDate": "2026-12-16T14:45:00.000Z"
+    },
     {
       "title": "복지부, ‘2026년 보건의료데이터 정책심의위원회’ 개최",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424322",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-16T14:02:27.000Z"
+    },
+    {
+      "title": "\"혈관 나이는 거꾸로 갈 수 있습니다\"",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200600",
+      "source": "의협신문",
+      "pubDate": "2026-12-16T13:53:00.000Z"
     },
     {
       "title": "보건복지부, '2026 제1회 AI 해커톤 경진대회' 개최",
@@ -42,6 +60,12 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722755",
       "source": "디지털투데이",
       "pubDate": "2026-12-16T10:00:00.000Z"
+    },
+    {
+      "title": "차의학연구원 내년 전략은?…AI신약·세포치료제",
+      "link": "https://www.newsis.com/view/NISX20261216_0003911632",
+      "source": "뉴시스",
+      "pubDate": "2026-12-16T06:06:59.000Z"
     },
     {
       "title": "\"클라우드 자산, 이미 뚫렸다고 가정하고 방어해야\"…AI 자율 해킹도 온다",
@@ -1872,30 +1896,6 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=242858",
       "source": "라포르시안",
       "pubDate": "2026-11-25T11:40:00.000Z"
-    },
-    {
-      "title": "30분 걸리던 암 부피 측정 5분으로…PET-CT의 AI 활용",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422617",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-25T10:24:07.000Z"
-    },
-    {
-      "title": "[ZD SW 투데이] 포스코DX, 직원이 만든 AI 현장 투입 속도",
-      "link": "https://zdnet.co.kr/view/?no=20261125141142",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-25T07:56:15.000Z"
-    },
-    {
-      "title": "양산부산대병원, AI 기반 의료혁신 연구 심포지엄 개최",
-      "link": "https://www.yna.co.kr/view/AKR20261125127000052",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-25T06:12:09.000Z"
-    },
-    {
-      "title": "AI가 짠 코드, 보안은 누가 챙기나…KISA, 내달 정책 포럼",
-      "link": "https://www.newsis.com/view/NISX20261125_0003882076",
-      "source": "뉴시스",
-      "pubDate": "2026-11-25T03:00:00.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 의학신문 · 라포르시안 · 메디칼업저버 · e-의료정보 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 디지털투데이 · 보건복지부 · 메디파나뉴스"
