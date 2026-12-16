@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-16T07:07:34.119Z",
-  "source": "Gulf News·Arab News·Khaleej Times·Tahawul Tech·Gulf Business·Fast Company Middle East·Zawya·The National·Tbreak UAE·Arabian Business·Emirates 24|7·WAM·Gulf Today",
+  "updatedAt": "2026-12-16T10:58:40.273Z",
+  "source": "Tahawul Tech·Zawya·Gulf News·Gulf Business·Arab News·Khaleej Times·Fast Company Middle East·The National·Tbreak UAE·Arabian Business·Emirates 24|7·WAM·Gulf Today",
   "items": [
+    {
+      "title": "Forescout strengthens cyber resilience in an era of AI-driven threats",
+      "link": "https://www.tahawultech.com/features/forescout-strengthens-cyber-resilience-in-an-era-of-ai-driven-threats/",
+      "source": "Tahawul Tech",
+      "pubDate": "2026-12-16T10:22:43.000Z"
+    },
+    {
+      "title": "LinkShadow advances enterprise AI security with Cybermesh X",
+      "link": "https://www.tahawultech.com/features/linkshadow-advances-enterprise-ai-security-with-cybermesh-x/",
+      "source": "Tahawul Tech",
+      "pubDate": "2026-12-16T09:54:43.000Z"
+    },
+    {
+      "title": "ServiceNow warns ungoverned agentic AI exposure is compounding inside enterprises",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeWtSeFY2dFFkcVJiQThYMVIxYXpXMnl3ajVLZ2lSWDZaaUZNUUU1c1NtZ0haYjBtekNWNXJheHBxUVNFQUFfTFNpaWo3cjhYLUZOODBzaFNHWkl5blgwbEdRMmZPck5GZ3ZrWHM1dFdIbVVTZmZ4Ynctb1d0aE9DRS1yVlVoSUZXMWlTZlkyNHAwcGtXbEdOeGRfbDJGOWRxd1ItcV9Zb2dTNHF1VUdCZWRjTVZrc0lUUFEzN3pUOVNudUlIS2VLeVFILXQ5bjdCQWM2a0p6NnctOVk?oc=5",
+      "source": "Zawya",
+      "pubDate": "2026-12-16T07:24:00.000Z"
+    },
     {
       "title": "Trump open to AI safety talks with China but rejects global regulation",
       "link": "https://gulfnews.com/world/americas/trump-open-to-ai-safety-talks-with-china-but-rejects-global-regulation-1.500785471",
@@ -13,6 +31,12 @@
       "link": "https://gulfnews.com/technology/jobs-most-at-risk-from-ai-in-the-line-of-fire-1.500784039",
       "source": "Gulf News",
       "pubDate": "2026-12-16T03:28:02.000Z"
+    },
+    {
+      "title": "Dubai rental disputes: New AI tool enables court hearings in over 80 languages",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHVhd0NtV0xGN3ktazhjSHVqWE5LLXJNVU4xNWJFRTNnNlZPQm1ubWM0YXQzTUZ4NUFtZXFsMlVHa0lhYnI2VndMNUxWWnlhakpCQXF4VnVUdkR6dUw4cGRDSjFnZWN4SV9HOEM4elhLSTZPYTE1bGpyZXJNSWZiR2UzMEwxeGJLbld6MUtuTXpwUTVZcHBMRlU1QmRFRG95blhYaWhVaUNCdHZHc24xcVdEamI?oc=5",
+      "source": "Gulf Business",
+      "pubDate": "2026-12-15T20:30:34.000Z"
     },
     {
       "title": "Saudi electricity procurement embraces data and AI",
@@ -63,16 +87,16 @@
       "pubDate": "2026-12-14T12:59:48.000Z"
     },
     {
-      "title": "Kaspersky sees AI security risks rising as Middle East sales grow",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNV81ZXprQ0txWFBBUERISEFZaGczY25sUi1uT0NENnpKV1c1dWtZNWZQTC1VT1Z2MDE2dV91anppa08xM0JDM2ZZM0dOTm1wTW81Vl9FeFdidFE3YUxfWkdfbVZSeWpuOHN3ZVRYN1VTbERUZF9pUkFMSVRpMTVfREZMS1B3dWI4OGNiVnpKVHFNWlVDaHN4VFlkZkpuRlFpdUFyV1pZRDM4U0U?oc=5",
-      "source": "Gulf Business",
-      "pubDate": "2026-12-14T11:15:00.000Z"
-    },
-    {
       "title": "No visibility, no security: The new rules of agentic AI Petra Jenner from Splunk by Cisco at GITEX",
       "link": "https://www.tahawultech.com/features/no-visibility-no-security-the-new-rules-of-agentic-ai-petra-jenner-from-splunk-by-cisco-at-gitex/",
       "source": "Tahawul Tech",
       "pubDate": "2026-12-14T10:31:30.000Z"
+    },
+    {
+      "title": "Kaspersky sees AI security risks rising as Middle East sales grow",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNcWRBSnJ4NFRHZlhOMVNGeVNUWTRnRE9yeG91X25OakZicWRnRVBnVXpWdTJIcEYxbmFEVTQ2SjBfZHdqU0ZNT2NvVEl2c1k3N2VsQV8tYk9MRUhVcFYzakVjc1J2SXJZbTlvWFBBMGNfckl2T0VSMWlxdTQ5RmotdmRxMUpvWkFuT29kQ3h2M0hNTTluVW96ZURpZ0FNdnpWV3U3TFVwZkpIMHkyRVUw?oc=5",
+      "source": "Gulf Business",
+      "pubDate": "2026-12-14T08:30:54.000Z"
     },
     {
       "title": "Microsoft UAE sets out its AI, cybersecurity and cloud priorities for 2027",
@@ -339,12 +363,6 @@
       "pubDate": "2026-12-09T20:18:44.000Z"
     },
     {
-      "title": "Dubai rental disputes: New AI tool enables court hearings in over 80 languages",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORHVhd0NtV0xGN3ktazhjSHVqWE5LLXJNVU4xNWJFRTNnNlZPQm1ubWM0YXQzTUZ4NUFtZXFsMlVHa0lhYnI2VndMNUxWWnlhakpCQXF4VnVUdkR6dUw4cGRDSjFnZWN4SV9HOEM4elhLSTZPYTE1bGpyZXJNSWZiR2UzMEwxeGJLbld6MUtuTXpwUTVZcHBMRlU1QmRFRG95blhYaWhVaUNCdHZHc24xcVdEamI?oc=5",
-      "source": "Gulf Business",
-      "pubDate": "2026-12-09T18:34:44.000Z"
-    },
-    {
       "title": "TAMM launches GovIQ at GITEX Global 2026, as Abu Dhabi Government’s agentic AI app passes five million users",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPTHh4M1JqLUFKNTRzVkp5NERwWWgyQnc0VjkzZW1oMnlTOHdZQVJyQ2U3OHFEWW9Qd0NhcnFwcXNQWmNvbExvY2dIV1U1dE9VLTJNeTRVM2pvT2R0Si1DZThyQW83c0pCM2k0Z2FMdkljUWRMVDF5ZmVlanc2cWxYVDBWN3ZPb1VxZ045SnhLSkMtNzZSUWVkYzZBYk1kN1VoWGxJOFV4RXBUWUJzR25VeXFHWDNUTFVoOFVLT2JTQWpNZFZYaTROQ3VrdG91OEp2S1NNWG5jcTlZNU5GX2gtNHBDOVdTemhxdWJOYTZhRGpwVkJQOWdCY2pWUGQzTkdGQVE?oc=5",
       "source": "Zawya",
@@ -531,16 +549,16 @@
       "pubDate": "2026-12-08T12:10:00.000Z"
     },
     {
-      "title": "UAE issues federal decree-law regulating use of AI in government entities",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNUg0X1pIVzVnaVRVcjNmSmktS1U1ZWd6XzlsRjRmZjdvVC1OS0dVckdDT0lrU1BwSDR2dGJfNjhGbjlkYzhVMVZmZGgwU3BOa0prWFN1NlpMTTdrYndyREN6VkhZZEJFSi1wV0NGSTRaNGlUY0ZpTTdxUFlnYXBtLWxQQklka2lwNHlReFY5bHVXdTFlbzdRR1g5N1Y2TEEzUEtNM0ZZUFEyVkw3anc00gHKAUFVX3lxTE1SazRTU29hVVV5MzJNSFVKRVE1RjZ6SUxkekd2Um9ack5yRkladWFJN19xbmpkUGhLRUE2UUdORHJMdFMtTnFzbnJIdHBxRmdYZEIxdEJmZWwwQmktVWNnYjF5amZibF90Wl8teVpaOGxRaVlyYXp2N3Ftb2xtNnlrSkVMVnhfZ2dVWl9fVVRVYm9VMW9PTWJzX3lETHZEaWlUaG9HclJ6V3hmUTVHQnVFdXlvemh6RlJORURQSktqODVIS1JXVjl2SFE?oc=5",
-      "source": "Emirates 24|7",
-      "pubDate": "2026-12-08T11:19:00.000Z"
-    },
-    {
       "title": "UAE Government issues Federal Decree-Law regulating use of artificial intelligence systems by federal entities",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZTlUMlAwWThFRjVZRGN1T1BoNmZMb3JhN3dtWjNsNUhhLWNZZktSaWV5Y3FKRllMYVltbzlzWHlHRkRoNnVjR1pRSmtmbFRiRlFBWkljYzVibV9YVXRGVWxrYzBHaFdjQS1kNnk1TmVFY2N3NnRGNi1fVFd1UmNKa0NkWUo?oc=5",
       "source": "WAM",
       "pubDate": "2026-12-08T10:36:58.000Z"
+    },
+    {
+      "title": "UAE issues federal decree-law regulating use of AI in government entities",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHl1N1hPVXlWb0liUlBtVllMcFM5cXJPWWJoZEpLX1hCeVRrZ2sxRnZPWm5HY25qQ3VoYzFEdmFPT1N5Y0FMMkVxN2FrWXpXWVRVR2U3LWc1N3dIX3BlVVlENXd4SXIxVnhrSFZ5R1VqVHg0NkJBd1BMY0xpcUZIU0hSSk9sT1ZnRXNrQkVvVGkyX0hheTBsZmo2UnlCUVhqMGF2ejN3R25YNFJCMlBoMEdtYTZ5d1pPOU1LbVdB0gHQAUFVX3lxTE9YaTNGLTlrVW5TQU9GUXZCcVN0WFBJR1Q5d1lQMFZYTWNpWGpra1NlN2pZMVJLTWRid1NkYmVNZzhhdjRjM2JsQ3VReVBuenZoSl9qcEZJQXprb2Uwc0VWc3JVNTAxV2FHU2J5eUJqNDc5eWlnLWdSdGZ2U2c0MXk0Q1JNcE1ZNzU3eTg2ODNHeGE2SE4xODVjWmUyaGpxNzZIUmY3ckZBcE03STd6Z2xXMG5aMnlQdHM4T2RucmpfaG9UNlZESjBxeXcxS2JFNTc?oc=5",
+      "source": "Gulf News",
+      "pubDate": "2026-12-08T10:29:52.000Z"
     },
     {
       "title": "UAE issues law regulating use of AI systems in government entities",
@@ -1783,24 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVXZ5RjVYNmktX3o4b1djQWxPakZWZGo5NnYtVWdUa2FpYUtURmVXd3ZCZkN0dXZNUHRWem5ZRzhaSkNlY2NJaV84RVo5bUVzQzhqV3ViajhPWjk3WVVYZ2hjRUE3UnJLaEQ3Wm43WTF3bG42UnJNMjFIX2M4OVJVSk9aeVUxWlBjbWs4RUkyMm94UlkwRmRtck5aclhoQmhHRjJoNURIUFNGdm5ObXdoc3VkREtKZmp0SDVN0gHOAUFVX3lxTE1RQnRGQWJvSUxwbkRRcVJ0N1haVGFsV2xMZktuQVRUSUl3NVZ1Nk9qLWhhaDQ3ZGcwanFTSEJsQWszOVh3N0FJS1JjYmxZUVJNSXI0MjUwT0xvUHV1cFcxeUIyNXJ4MFFHa3BpSXNMX3lFZk93RXNEVk9MbzRTVDNTeWhmV1pOc1BNZGFnczc5Ulk0UWtIWVpIRDdORi1PRlhwRENtdjU0M0lxc25FRGVrb25hM0FyWjlseHlaUGphdS1zSU0yeEVod1Nucm5n?oc=5",
       "source": "Gulf News",
       "pubDate": "2026-10-23T07:00:00.000Z"
-    },
-    {
-      "title": "M42 launches AI-powered Ossi platform at Future Health Summit",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdGZ1Y000R3BWMER6ajJWUmgtUVQ4Yk16Q3lXYl8zU3VHclFBTzcwZy03R3ZJT3ctcUZjMV9RcmRPMERsTDB1ck9zQ1dOWWFNUVBLcFhNWHpsMndpcW0weC1NM3dINWJiWmxUbmdPSkhrREN1UVlZVVNyRlZGeU83SXZ2QUZ5VndNUmc?oc=5",
-      "source": "WAM",
-      "pubDate": "2026-10-22T07:00:00.000Z"
-    },
-    {
-      "title": "Abu Dhabi's M42 launches AI platform to give doctors more time with patients",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZnJMQXhJQmtXMVcza3daQUgzNjEyYjZVeHphNnRzWkV4ZHJYOGFDUzU0ZGRYV3pzNjd6Z1R0OV9GLUZVZERFcmlMaVM0N01VMm1kWVVlVmhTLXRlX1NLS3NVY2h1ZU0wcVQ2MHRUdnVIdnFtbE9HS296cDJ5UnhOS2xsQkxQYzNTUUE?oc=5",
-      "source": "The National",
-      "pubDate": "2026-10-22T07:00:00.000Z"
-    },
-    {
-      "title": "Burjeel Hospital partners with South Korea’s ARPI to advance AI-powered cardiac diagnostics",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZGY2YWp1SDdtYnVXODg0Y1Y5Tmo0QnhtOW5Ibjg4U3MtQ0R5c3B0T1ppbFdzQ0xjc0p5UjRGZktfT3FOZlFpb3FCRnp5Q3pSQjNZSmtyd2VmMFlsSGhmcFpoLTNjYkF0b2RNcTBDQ2wzd2M3OW5EZmNENF94RWdaX01aNl9XOENiYzYtM196LVJFZnY1T0JWMHJ2bHczVEJCMi15OTNLYUdQY255TGNhb0dXd1VFOHhOOWJMOFBYbGhsaWVUSlNqMXBkbjBNMTNXaElQUmNzWlItUE1YTTRkUdIB8wFBVV95cUxQdkdudTJyNXk3WnBIcE5yOWRtbGtjS0plaDRIaXFaMjJ0bXg4Z0ZwV29PMVp4WktRbFpEbVJpbnBnZWpza2NONEN0SDU5S0hTNV85bWQzR3ZPTm9uaWtqTHJNbWhjdmJPbElpSEhHcV8zTGp2Smh1bU9JTFpuLV9EU0hWcVFWOHFZN0I1bkNwSkFjUmFKOFdURjc2N3lPY2xES0ZiLVo2allJdWgxZm54M1VENHhlbUJiNnhqYkV2TmFYQVVDMFZPVTU1bHVCQXQySG9PNzBFcTRUVzliNWFvVEVmRXB0M2hiaTJuTmQ4N0prYUU?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-10-22T07:00:00.000Z"
     }
   ]
 }

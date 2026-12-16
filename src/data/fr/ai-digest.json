@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-15T23:29:15.448Z",
-  "source": "Sud Ouest·Numerama·Silicon.fr·Le Monde·ZDNet France·France 24·Les Échos·DSIH·Challenges·La Tribune·20 Minutes·Ouest-France·Libération·franceinfo·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-16T10:59:50.451Z",
+  "source": "franceinfo·ZDNet France·Sud Ouest·Numerama·Silicon.fr·Le Monde·France 24·Les Échos·DSIH·Challenges·La Tribune·20 Minutes·Ouest-France·Libération·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Pour la premi&#xE8;re fois, Meta, Anthropic et OpenAI ont travaill&#xE9; ensemble pour d&#xE9;manteler un r&#xE9;seau de recrutement militaire russe",
+      "link": "https://www.franceinfo.fr/internet/reseaux-sociaux/pour-la-premiere-fois-meta-anthropic-et-openai-ont-travaille-ensemble-pour-demanteler-un-reseau-de-recrutement-militaire-russe_8331552.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "pubDate": "2026-12-16T09:13:28.000Z"
+    },
+    {
+      "title": "OpenAI demande à Washington de créer une agence fédérale pour encadrer les IA les plus puissantes",
+      "link": "https://www.zdnet.fr/actualites/openai-demande-a-washington-de-creer-une-agence-federale-pour-encadrer-les-ia-les-plus-puissantes-510246.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-16T09:12:55.000Z"
+    },
     {
       "title": "Emploi : l’Union européenne veut interdire les licenciements par l’intelligence artificielle et consacrer le droit à la déconnexion",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSXA4NkpJMVFNUkdnTWFNVm02bEpfczEyZ0FndU9JZ1JqeWVFOFQtSy1hTUtjb0lyTEJNSGJDaWlPX3ZNbkRDQlNubUowamNoa2lUSDR4bmxLelhpUzBHUTgyQWJicEN1b1IyRGVLSUNTZTF0cGtVbUhuR3hXY1k0SjNybHlwVjNwc3M1RklqZkZyWHpYVGxZcktVMUFDMzlDcW1wTU1IdE5SX0hJNXMxYkhYZnRoUjk4Y0xZTHh2TlFLVHFjaGJKSlVEQjFTZklFXzU3YUR1N0Z2TlBkbGpnVFd2U09YVlNkcDhUMkFNczJPSmlCU0NfSFJ4YXMxYk13TzQzVl9Cc050SEtIeUpN?oc=5",
@@ -447,12 +459,6 @@
       "pubDate": "2026-12-04T05:51:05.000Z"
     },
     {
-      "title": "L'Europe veut muscler la cybersécurité face aux craintes liées à l'IA et au quantique",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaS1rM3VNd0N3aXZ2UUdaS0lKa2M4MUpRZkZJX1c0cWFWZ2NEb1ctOWRfRFBzeVJJR29SRU9ENHZ1NGljaHNHcEF5UlhKaFZPbW1tSEVOWE5kQkFqdXcxS1BVQnNYR0REMmFnTi1pTzNld1ZGNzBHTTFuSUFuR21tWFp2NXB2SmU0UExOX09mU252ZElTandEZVdRYWVqY2NJd01PMVNiOUl2aTJWTWw2YVZ2VlEtQUlLQVFPMWl2UVo2Rnh4emc3Z0VlbGFaVjVfUl95N0ZLRmR6US1NSXlGVDFFRXFhNHR5ZzBMWURTNA?oc=5",
-      "source": "France 24",
-      "pubDate": "2026-12-03T18:37:30.000Z"
-    },
-    {
       "title": "IA : une annonce des Etats-Unis sème à nouveau le trouble sur la sécurité des échanges en ligne",
       "link": "https://www.lemonde.fr/pixels/article/2026/12/03/ia-une-annonce-des-etats-unis-seme-a-nouveau-le-trouble-sur-la-securite-des-echanges-en-ligne_6817882_4408996.html",
       "source": "Le Monde",
@@ -504,6 +510,12 @@
       "title": "« L'IA pourrait casser le chiffrement de nos données plus tôt que prévu » : le directeur technique d'Orange Cyberdefense fait le point sur l'alerte rouge américaine",
       "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOWFdxVUd2aEhfZUxXdkNQTGUwb3RMSEZnbVVvNmpmc01LQW16a244YnhkX3ZlUDVXNVQ0WjRtekp6aEc4a2RLN25ubW9MZTRzR3R2RjlNNHBISEZoZnFpNkllZmpWS05acUNRTGtrdmxMUmV5MUR2dW9oRE53TXFkOWpmSEh2R01JekVQc3ZXYkFZU2lLOXZzZ1hsY2lBWEJwMlZNZzNSb1BFQUEzY01iRzJCWmhGN0FJWUMyUVJPWFNaeTBUZGU1UjJhYWhTNndTTjBQaWIzYVM4eGs5LS03czRyWGFJbTRIcUEwVllfcWRkSW9fYWFOMTcwNnZCcmpWT0prQUxYRmE0YnBJVXRDZEhzUkd3aHp4TmxRMllhWk95MFZtcnZveUtIYkNMNkFDdUE?oc=5",
       "source": "Les Échos",
+      "pubDate": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "title": "L'Europe veut muscler la cybersécurité face aux craintes liées à l'IA et au quantique",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaS1rM3VNd0N3aXZ2UUdaS0lKa2M4MUpRZkZJX1c0cWFWZ2NEb1ctOWRfRFBzeVJJR29SRU9ENHZ1NGljaHNHcEF5UlhKaFZPbW1tSEVOWE5kQkFqdXcxS1BVQnNYR0REMmFnTi1pTzNld1ZGNzBHTTFuSUFuR21tWFp2NXB2SmU0UExOX09mU252ZElTandEZVdRYWVqY2NJd01PMVNiOUl2aTJWTWw2YVZ2VlEtQUlLQVFPMWl2UVo2Rnh4emc3Z0VlbGFaVjVfUl95N0ZLRmR6US1NSXlGVDFFRXFhNHR5ZzBMWURTNA?oc=5",
+      "source": "France 24",
       "pubDate": "2026-12-03T08:00:00.000Z"
     },
     {
@@ -591,16 +603,16 @@
       "pubDate": "2026-12-01T09:12:59.000Z"
     },
     {
-      "title": "Un site du gouvernement canadien visé par des «entités malveillantes» dopées à l’IA",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQjVuMm4yTFZodWhnU1JSb2M2Tm9qc09IYmpHWHJia0pYMUxMblNhdzg3ZWY4YTdIbERoX3Z1TW44SjB5bnZvZlY3ZDlVZmpzUGc0dFNfaWR3NjVHVDhxUXphT2NYM0JnVnc4bnMxaEc1QWNxTjZHUHhodU1RSmJWdE1OTURqX1BRZnNLNXZtRGhpV1JyWW50c3h3WjQtaHRiVFlfQ2ZyNDRHMVV6SFMwdHh1eGpiWEhKQWlCal83QXoxMzdxUTIydm9PVEJGWEFCdVdUVUYxZ2ZHR2JoaVNVVExJOThHZjhvWWhTbWtiRm1zc1Z0TmRUTGhB?oc=5",
-      "source": "Libération",
-      "pubDate": "2026-12-01T08:28:00.000Z"
-    },
-    {
       "title": "Anthropic teste les normes du NIST avec Claude, aucun risque pour vos données",
       "link": "https://www.zdnet.fr/actualites/anthropic-teste-les-normes-du-nist-avec-claude-aucun-risque-pour-vos-donnees-508970.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-01T08:12:02.000Z"
+    },
+    {
+      "title": "Un site du gouvernement canadien visé par des «entités malveillantes» dopées à l’IA",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPQjVuMm4yTFZodWhnU1JSb2M2Tm9qc09IYmpHWHJia0pYMUxMblNhdzg3ZWY4YTdIbERoX3Z1TW44SjB5bnZvZlY3ZDlVZmpzUGc0dFNfaWR3NjVHVDhxUXphT2NYM0JnVnc4bnMxaEc1QWNxTjZHUHhodU1RSmJWdE1OTURqX1BRZnNLNXZtRGhpV1JyWW50c3h3WjQtaHRiVFlfQ2ZyNDRHMVV6SFMwdHh1eGpiWEhKQWlCal83QXoxMzdxUTIydm9PVEJGWEFCdVdUVUYxZ2ZHR2JoaVNVVExJOThHZjhvWWhTbWtiRm1zc1Z0TmRUTGhB?oc=5",
+      "source": "Libération",
+      "pubDate": "2026-12-01T08:00:00.000Z"
     },
     {
       "title": "Cyberattaque menée avec l'aide de l'IA au Canada : certaines données «compromises», selon Mark Carney",
@@ -1059,21 +1071,9 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "25 000 offres d'emploi supprimées sur France Travail à cause de l'IA : quels secteurs sont concernés",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSFVGVGpBa3k1LWEtTG1ZdExwbmkweWRaemh2UEozQ2ZiazJKMEQ4bUM1YjNmcGFYZWJKcVJoMzU3RUx0LUQwcUZZWHFoa1BuTk5mZXhUQUxyQ3VRQzJ6THhRa08wLVV4NnVsOS12VEROM3R3VlkybXpvbm5JVEpuaHlycXgzNlNid3N6ZkRNMFFfN0NQTUFSZnFDVzNWbEp6dnBrTXdwYm1Pd3d1UjBrUEZVbVZKZjQ3SUlUaUhQdnQtdnZ2WHU1RG9kMndyWmxqOS16RTE4RGM3ckJGWEkyYXMyWVhRZ1ZPbVpsbzFFWlBDSnROODJRc3VZTlRUTWpDZVE?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "IA : déjà des dizaines de milliers d’offres d’emploi en moins selon une étude, quels sont les métiers les plus exposés ?",
       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPRndSWjZSNVNlWlpQZE5CNjhpQkd3NzVmUlladmV1VmtBc1I2V2ROS1pLT1NQemExdG9xS3o0eUVPZTA3Y01abmNvelRzRlItUzhXVHRvYVoxT1laOWVhN1VMNnZVRzlmSFVNcjE4MlExOTVVekxKTlJ3ZHN0clI5WjNsR2Jtbm5oZzJTUVdjeWZBcEEwaFpqaUVoSTlPYTJSNWNxN1ZlN3ZlN285TlZrdkNPc1E0ZkVzU1p6MjMzZzFXWE9qSGVNemloRUVGSjRyc0ZZc3NiV2Jvd1dWdlVTV1QxQnBvVlVSY2pWb0VsSWsyUmtOMFVJNXNSbWFIX1paZkhJSm9VZDMxNlI2TmtKWWVDcVFGQWt1cGxCU09IUUpPZmdFX08xQllR?oc=5",
       "source": "Sud Ouest",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
-      "source": "franceinfo",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -1098,6 +1098,18 @@
       "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
       "source": "Ouest-France",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "25 000 offres d'emploi supprimées sur France Travail à cause de l'IA : quels secteurs sont concernés",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSFVGVGpBa3k1LWEtTG1ZdExwbmkweWRaemh2UEozQ2ZiazJKMEQ4bUM1YjNmcGFYZWJKcVJoMzU3RUx0LUQwcUZZWHFoa1BuTk5mZXhUQUxyQ3VRQzJ6THhRa08wLVV4NnVsOS12VEROM3R3VlkybXpvbm5JVEpuaHlycXgzNlNid3N6ZkRNMFFfN0NQTUFSZnFDVzNWbEp6dnBrTXdwYm1Pd3d1UjBrUEZVbVZKZjQ3SUlUaUhQdnQtdnZ2WHU1RG9kMndyWmxqOS16RTE4RGM3ckJGWEkyYXMyWVhRZ1ZPbVpsbzFFWlBDSnROODJRc3VZTlRUTWpDZVE?oc=5",
+      "source": "franceinfo",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Selon France Travail, près de 4 employeurs sur 10 utilisent ou testent l’IA, 70 % d’entre eux attendent que leurs salariés fassent de même",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQMnBpVjdFdGZCcG9UZXkxbWg4VVNYeWhPeDkyaGJpUW5QaEJzNmo0blhqbVJZU2owaFczZUR5dVlfMGZzLTZSY3RWOVJFd09qdDVQRjhfRUcteF9sQnhtVlhvQlVWOGtFdkNwRDI0cU96UlYwSGNqc1JhbnY3S21ET01Vd1JXY3FUMlVfUllVQW1rOE9SMkVwWUc0RlN4cUFqdFY4LTZQN0phZ0wyUDdWMGV3WjlNd0ttNGlOOWNqQ0Voc051em15NlJraGFkRkdpMHplTUtSWmd4VVdWakFhUXZnME1jVlI4dEVReVVRQlpLV2xyX0ZaSVRDMVhoUHhvTXdOWkhEVXk5dG1GcTJGQmVFWk1WVk9T?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {

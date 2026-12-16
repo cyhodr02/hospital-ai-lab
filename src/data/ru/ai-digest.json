@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-16T07:05:09.009Z",
+  "updatedAt": "2026-12-16T10:57:21.081Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "100 лучших исследований ИИ за 2026 год от alphaXiv",
+      "link": "https://habr.com/ru/companies/bothub/articles/1120744/?utm_campaign=1120744&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-16T10:50:12.000Z"
+    },
+    {
+      "title": "ТПП Пензенской области внедрила ИИ-сервис: валидация бизнес-идеи за 12 минут вместо четырёх недель и в 20–60 раз дешевле агентского исследования",
+      "link": "https://www.cnews.ru/news/line/2026-12-16_tpp_penzenskoj_oblasti_vnedrila",
+      "source": "CNews",
+      "pubDate": "2026-12-16T10:34:00.000Z"
+    },
+    {
+      "title": "«Соцтех» своими силами разработал ИИ-подсказки для техподдержки на платформе SimpleOne",
+      "link": "https://www.cnews.ru/news/line/2026-12-16_sotsteh_svoimi_silami_razrabotal",
+      "source": "CNews",
+      "pubDate": "2026-12-16T10:27:00.000Z"
+    },
+    {
+      "title": "Появился компьютерный червь, который охотится на ИИ-агентов — AI-Hulud заражает инструкции для нейросетей",
+      "link": "https://3dnews.ru/1152715/poyavilsya-kompyuterniy-cherv-kotoriy-ohotitsya-na-iiagentov-aihulud-zaragaet-instruktsii-dlya-neyrosetey",
+      "source": "3DNews",
+      "pubDate": "2026-12-16T10:26:00.000Z"
+    },
+    {
+      "title": "«Аксиома ИскИн» в Едином реестре российского ПО: платформа корпоративного ИИ с отраслевыми базами знаний",
+      "link": "https://www.cnews.ru/news/line/2026-12-16_aksioma_iskin_v_edinom",
+      "source": "CNews",
+      "pubDate": "2026-12-16T09:54:00.000Z"
+    },
+    {
+      "title": "УЦСБ и «Солар»: треть российских компаний рассматривает возможность делегирования решений ИИ",
+      "link": "https://www.cnews.ru/news/line/2026-12-16_utssb_i_solar_tret_rossijskih",
+      "source": "CNews",
+      "pubDate": "2026-12-16T09:40:00.000Z"
+    },
+    {
+      "title": "«Лаборатория Касперского» обнаружила вредоносные ИИ-модели на открытой платформе для разработчиков Hugging Face",
+      "link": "https://www.cnews.ru/news/line/2026-12-16_laboratoriya_kasperskogo",
+      "source": "CNews",
+      "pubDate": "2026-12-16T08:30:00.000Z"
+    },
+    {
+      "title": "Google представила лучшую ИИ-модель принятия решений Gemini Decision 2",
+      "link": "https://3dnews.ru/1152708/google-predstavila-luchshuyu-iimodel-prinyatiya-resheniy-gemini-decision-2",
+      "source": "3DNews",
+      "pubDate": "2026-12-16T08:02:00.000Z"
+    },
+    {
+      "title": "«Блазар» представила платформу Blazar AI VA для защиты корпоративного ИИ",
+      "link": "https://www.cnews.ru/news/line/2026-12-16_blazar_predstavila_platformu",
+      "source": "CNews",
+      "pubDate": "2026-12-16T07:34:00.000Z"
+    },
     {
       "title": "Как мы заставили ИИ писать документацию интерфейса вместо нас",
       "link": "https://habr.com/ru/articles/1119772/?utm_campaign=1119772&utm_source=habrahabr&utm_medium=rss",
@@ -1747,60 +1801,6 @@
       "link": "https://habr.com/ru/companies/yandex/articles/1114438/?utm_campaign=1114438&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-02T07:01:23.000Z"
-    },
-    {
-      "title": "Агент для кода без Cursor и без аккаунта Anthropic: что работает из России в конце 2026",
-      "link": "https://habr.com/ru/articles/1111498/?utm_campaign=1111498&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-02T07:00:07.000Z"
-    },
-    {
-      "title": "ИИ-агент ослабляет 20% старых тестов: что даёт храповик в дополнение к гейту PDLC",
-      "link": "https://habr.com/ru/articles/1114748/?utm_campaign=1114748&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-02T06:38:00.000Z"
-    },
-    {
-      "title": "НИУ ВШЭ и китайский SLAI разработают технологии генеративного ИИ нового поколения",
-      "link": "https://www.cnews.ru/news/line/2026-12-02_niu_vshe_i_kitajskij_slai_razrabotayut",
-      "source": "CNews",
-      "pubDate": "2026-12-02T06:27:00.000Z"
-    },
-    {
-      "title": "Разработка на 1С в эпоху ИИ: итоги 2026 года и прогнозы на 2027",
-      "link": "https://habr.com/ru/companies/infostart/articles/1114834/?utm_campaign=1114834&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-02T06:19:51.000Z"
-    },
-    {
-      "title": "«Яковлев» внедрил ИИ для обеспечения безопасности труда при производстве SJ-100",
-      "link": "https://www.cnews.ru/news/line/2026-12-02_yakovlev_vnedril_ii_dlya",
-      "source": "CNews",
-      "pubDate": "2026-12-02T06:15:00.000Z"
-    },
-    {
-      "title": "Сбер2B: 60% компаний в России хотят получить возврат инвестиций в ИИ менее чем за два года",
-      "link": "https://www.cnews.ru/news/line/2026-12-02_sber2b_60_kompanij_v_rossii",
-      "source": "CNews",
-      "pubDate": "2026-12-02T03:43:00.000Z"
-    },
-    {
-      "title": "Hugging Face: открытые ИИ-модели почти догнали лучшие проприетарные в программировании, но провалились в науке",
-      "link": "https://3dnews.ru/1152058/hugging-face-otkritie-iimodeli-pochti-dognali-luchshie-proprietarnie-v-programmirovanii-no-provalilis-v-nauke",
-      "source": "3DNews",
-      "pubDate": "2026-12-01T21:28:00.000Z"
-    },
-    {
-      "title": "Amazon представила Ergo — «одну из самых мощных в мире» ИИ-моделей с открытыми весами",
-      "link": "https://3dnews.ru/1152052/amazon-predstavila-ergo-odnu-iz-samih-moshchnih-v-mire-iimodeley-s-otkritimi-vesami",
-      "source": "3DNews",
-      "pubDate": "2026-12-01T20:56:00.000Z"
-    },
-    {
-      "title": "[Перевод] Я отдал управление домашней лабораторией ИИ‑агенту — и сам стал его помощником",
-      "link": "https://habr.com/ru/companies/otus/articles/1104714/?utm_campaign=1104714&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-01T18:45:55.000Z"
     }
   ]
 }
