@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-16T15:21:34.276Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · NEJM AI · MIT Technology Review · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-16T16:14:19.195Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · NEJM AI · MIT Technology Review · Radiology Business · The Guardian · JAMA Network",
   "items": [
+    {
+      "title": "Should health systems manage AI agents like employees? 5 leaders weigh in",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/should-health-systems-manage-ai-agents-like-employees-5-leaders-weigh-in/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-16T16:08:41.000Z"
+    },
     {
       "title": "AMA outlines 6 recommendations for state clinical AI sandboxes",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/ama-outlines-6-recommendations-for-state-clinical-ai-sandboxes/",
@@ -1585,18 +1591,6 @@
       "link": "https://www.beckershospitalreview.com/finance/were-seeing-it-now-providence-ceo-on-the-ai-productivity-boom/",
       "source": "Becker's Hospital Review",
       "pubDate": "2026-11-16T21:39:55.000Z"
-    },
-    {
-      "title": "HLTH26: OpenAI Expands ChatGPT for Healthcare: Computer-Use Agents, 99% Clinical Safety Benchmarks, and 20+ Integrated Health Tech Plugins",
-      "link": "https://hitconsultant.net/2026/11/16/openai-launches-healthcare-computer-use-agents-clinical-search-20-plugins/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-16T16:11:00.000Z"
-    },
-    {
-      "title": "Health AI spend doubles as providers invest in clinical copilots, front-office AI",
-      "link": "https://www.healthcaredive.com/news/health-ai-spend-doubles-as-providers-invest-in-clinical-copilots-front-off/874752/",
-      "source": "Healthcare Dive",
-      "pubDate": "2026-11-16T15:57:01.000Z"
     }
   ]
 }
