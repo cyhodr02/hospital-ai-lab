@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-16T14:29:51.379Z",
+  "updatedAt": "2026-12-16T15:21:34.276Z",
   "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · NEJM AI · MIT Technology Review · The Guardian · JAMA Network",
   "items": [
+    {
+      "title": "AMA outlines 6 recommendations for state clinical AI sandboxes",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/ama-outlines-6-recommendations-for-state-clinical-ai-sandboxes/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-16T15:07:06.000Z"
+    },
+    {
+      "title": "8 AI tools adding costs instead of cutting them",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/8-ai-tools-adding-costs-instead-of-cutting-them/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-16T15:02:49.000Z"
+    },
     {
       "title": "STAT+: GSK, hungry for data to fuel AI models of the immune system, strikes deal with Onyx Bio",
       "link": "https://www.statnews.com/2026/12/16/gsk-onyx-bio-ai-immune-data-deal/?utm_campaign=rss",
@@ -1585,24 +1597,6 @@
       "link": "https://www.healthcaredive.com/news/health-ai-spend-doubles-as-providers-invest-in-clinical-copilots-front-off/874752/",
       "source": "Healthcare Dive",
       "pubDate": "2026-11-16T15:57:01.000Z"
-    },
-    {
-      "title": "Remedy Robotics Raises $62M to Advance Remote Endovascular Stroke Robotics Toward FDA Approval",
-      "link": "https://hitconsultant.net/2026/11/16/remedy-robotics-raises-62-million-series-b-dcvc-endovascular-stroke-robotics/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-16T15:14:00.000Z"
-    },
-    {
-      "title": "Safety and Regulation Must Lead the Way in Healthcare AI Innovation",
-      "link": "https://medcitynews.com/2026/11/safety-and-regulation-must-lead-the-way-in-healthcare-ai-innovation/",
-      "source": "MedCity News",
-      "pubDate": "2026-11-16T14:47:00.000Z"
-    },
-    {
-      "title": "Apple, OpenEvidence launch conversational health AI study and app",
-      "link": "https://www.healthcaredive.com/news/apple-openevidence-conversational-health-ai-study-app/874714/",
-      "source": "Healthcare Dive",
-      "pubDate": "2026-11-16T14:32:50.000Z"
     }
   ]
 }
