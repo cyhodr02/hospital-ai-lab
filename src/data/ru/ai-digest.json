@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-16T14:57:41.015Z",
+  "updatedAt": "2026-12-16T22:43:32.552Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Как устроен OpenAI Skydive и почему будущее за рилтайм агентами",
+      "link": "https://habr.com/ru/articles/1121004/?utm_campaign=1121004&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-16T21:49:38.000Z"
+    },
+    {
+      "title": "Платформа разработки ПО с ИИ: почему быстрый код не означает быстрый релиз",
+      "link": "https://habr.com/ru/companies/diasoft_company/articles/1120908/?utm_campaign=1120908&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-16T16:08:03.000Z"
+    },
+    {
+      "title": "Четыре регистра, 932 записи и один отчет. Как передать ИИ контекст конфигурации 1С",
+      "link": "https://habr.com/ru/companies/infostart/articles/1120896/?utm_campaign=1120896&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-16T16:01:03.000Z"
+    },
+    {
+      "title": "Четыре штата США подали в суд на ИИ-гигантов — требуют остановить разработку «сверхопасных» нейросетей",
+      "link": "https://3dnews.ru/1152726/chetire-shtata-ssha-podali-v-sud-na-iigigantov-trebuyut-ostanovit-razrabotku-sverhopasnih-neyrosetey",
+      "source": "3DNews",
+      "pubDate": "2026-12-16T15:12:00.000Z"
+    },
+    {
+      "title": "Россияне смогут бесплатно пользоваться ИИ-агентом",
+      "link": "https://www.cnews.ru/news/line/2026-12-16_rossiyane_smogut_besplatno",
+      "source": "CNews",
+      "pubDate": "2026-12-16T15:00:00.000Z"
+    },
     {
       "title": "OpenAI научила ИИ приспосабливать эксплойты под жертву прямо во время взлома — разумеется, ради безопасности",
       "link": "https://3dnews.ru/1152720/openai-nauchila-ii-prisposablivat-eksployti-pod-gertvu-pryamo-vo-vremya-vzloma-razumeetsya-radi-bezopasnosti",
@@ -195,7 +225,7 @@
       "pubDate": "2026-12-15T08:39:00.000Z"
     },
     {
-      "title": "ИИ-агенты в багбаунти: Claude Code, Codex и Gemini CLI",
+      "title": "ИИ‑агенты в багбаунти: Claude Code, Codex и Gemini CLI",
       "link": "https://habr.com/ru/companies/pt/articles/1115712/?utm_campaign=1115712&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-15T08:30:17.000Z"
@@ -1771,36 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-02_just_ai_predstavila_just_talk_sintez",
       "source": "CNews",
       "pubDate": "2026-12-02T10:08:00.000Z"
-    },
-    {
-      "title": "В России создают новую диагностическую систему с ИИ для повышения эффективности ЭКО",
-      "link": "https://www.cnews.ru/news/line/2026-12-02_v_rossii_sozdayut_novuyu_diagnosticheskuyu",
-      "source": "CNews",
-      "pubDate": "2026-12-02T09:42:00.000Z"
-    },
-    {
-      "title": "Сказ о том, как я набивал шишки на локальных моделях и почему принципиально не отдал разработку дорогому ИИ",
-      "link": "https://habr.com/ru/articles/1114952/?utm_campaign=1114952&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-02T09:35:37.000Z"
-    },
-    {
-      "title": "JetBrains выпустила мобильное приложение для управления ИИ-агентами в IDE",
-      "link": "https://habr.com/ru/companies/otus/articles/1114872/?utm_campaign=1114872&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-02T09:25:19.000Z"
-    },
-    {
-      "title": "ИИ научился жульничать, но не у всех это получается одинаково: модели OpenAI и Anthropic оказались честнее конкурентов",
-      "link": "https://3dnews.ru/1152072/ii-nauchilsya-gulnichat-no-ne-u-vseh-eto-poluchaetsya-odinakovo-modeli-openai-i-anthropic-okazalis-chestnee-konkurentov",
-      "source": "3DNews",
-      "pubDate": "2026-12-02T09:24:00.000Z"
-    },
-    {
-      "title": "Как мы привлекли LLM‑агентов к разработке платформы BI.ZONE Education",
-      "link": "https://habr.com/ru/companies/bizone/articles/1113992/?utm_campaign=1113992&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-02T09:08:22.000Z"
     }
   ]
 }
