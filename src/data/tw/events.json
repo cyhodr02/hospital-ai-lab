@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-16T01:35:52.358Z",
-  "source": "中央社 · 衛生福利部 · 食品藥物管理署 · iThome · 科技橘報 · 遠見雜誌 · 新頭殼 · 自由時報",
+  "updatedAt": "2026-12-16T05:03:19.916Z",
+  "source": "中央社 · 衛生福利部 · 食品藥物管理署 · iThome · 科技橘報 · 遠見雜誌 · 新頭殼 · 自由時報 · 中央廣播電臺",
   "items": [
+    {
+      "title": "[政治] 台北上海雙城論邁入第17年 盧山：以交流凝聚共識、促進合作",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1057759",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-16T02:07:46.000Z"
+    },
     {
       "title": "2026數位韌性論壇》行政院長卓榮泰：強化數位韌性 守護國家安全",
       "link": "https://ec.ltn.com.tw/article/paper/1782488",
@@ -25,6 +31,12 @@
       "link": "https://ec.ltn.com.tw/article/breakingnews/5673665",
       "source": "自由時報",
       "pubDate": "2026-12-15T09:53:14.000Z"
+    },
+    {
+      "title": "[政治] 卓榮泰：AI發展機會與風險並存 政府強化數位韌性守護國安",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1057614",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-15T08:20:36.000Z"
     },
     {
       "title": "醫學授課時數縮短 陽明交大導入AI打造教育新模式",
