@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-16T07:06:50.657Z",
+  "updatedAt": "2026-12-16T08:05:07.597Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "로봇이 실험하는 '자율실험실'…JW홀딩스, 국내 독점 판매",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045511",
+      "source": "청년의사",
+      "pubDate": "2026-12-16T16:36:31.000Z"
+    },
+    {
+      "title": "JW홀딩스, 엑스탈파이와 손잡고 피지컬 AI 사업 본격화 外",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259976",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-16T16:29:32.000Z"
+    },
+    {
+      "title": "한국아스트라제네카-서울대병원 차세대 임상시험 혁신 위한 전략적 파트너십 체결",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259973",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-16T16:18:39.000Z"
+    },
+    {
+      "title": "한국아스트라제네카-서울대병원, 임상시험 혁신 가속화 전략적 파트너십",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243752",
+      "source": "라포르시안",
+      "pubDate": "2026-12-16T16:12:03.000Z"
+    },
+    {
+      "title": "한국AZ-서울대병원, 임상시험 혁신·연구 역량 강화 맞손",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416480",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-16T16:05:55.000Z"
+    },
+    {
+      "title": "JW홀딩스, 엑스탈파이 자율실험실 국내 독점 판매…피지컬 AI 사업 진출",
+      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541356",
+      "source": "메디팜스투데이",
+      "pubDate": "2026-12-16T16:05:47.000Z"
+    },
     {
       "title": "JP모건 \"AI 투자, 2027년 정점 찍는다\"…데이터센터 다음은 어디?",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723069",
@@ -382,7 +418,7 @@
       "source": "라포르시안",
       "pubDate": "2026-12-15T18:19:32.000Z",
       "popular": true,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "대한약학회, 한국 약학 80년 집대성…새로운 100년 향한 첫발",
@@ -6351,46 +6387,6 @@
       "pubDate": "2026-11-27T05:53:00.000Z",
       "popular": true,
       "rank": 5
-    },
-    {
-      "title": "의사·간호사 국시 만점자 7배 '급증'…약사 국시는 60% 감소",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550008",
-      "source": "약사공론",
-      "pubDate": "2026-11-27T05:50:00.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "차세대 항암제 어디까지 왔나…'ESMO Asia 2026' 來 4일 개막",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422778",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-27T05:45:00.000Z"
-    },
-    {
-      "title": "딥페이크·온라인 폭력 등 AI 시대 아동 위기, ‘아동의 시선’으로 해법 찾는다",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492690&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-11-27T04:14:00.000Z"
-    },
-    {
-      "title": "보건의료데이터 가이드라인 전면 개정",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253294",
-      "source": "병원신문",
-      "pubDate": "2026-11-26T21:22:51.000Z",
-      "popular": true,
-      "rank": 6
-    },
-    {
-      "title": "파마리서치, 리쥬란코스메틱 정부인증…해외 정품 보호 강화",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422781",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-26T21:03:23.000Z"
-    },
-    {
-      "title": "ACI, AI 해킹 확산 속 핵심 인프라 보안 6단계 제시",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718580",
-      "source": "디지털투데이",
-      "pubDate": "2026-11-26T21:02:38.000Z"
     }
   ]
 }
