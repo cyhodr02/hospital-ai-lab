@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-15T22:56:53.445Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 經濟日報 · 遠見雜誌 · 中央廣播電臺 · 科技橘報",
+  "updatedAt": "2026-12-16T01:50:29.677Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 遠見雜誌 · iThome · 醫療新聞網 · 科技橘報",
   "items": [
+    {
+      "title": "兩岸教師交流 探討AI時代語文教育",
+      "link": "https://www.mdnkids.com/content.asp?Link_String_=24CG00000SYYGIJ&utm_source=RSS&utm_campaign=RSS",
+      "source": "醫療新聞網",
+      "pubDate": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "title": "Healthcare+ Expo Taiwan 2026：次世代醫療 AI 落地與生態系跨域整合",
+      "link": "https://technews.tw/2026/12/16/healthcare-expo-taiwan-2026/",
+      "source": "科技新報",
+      "pubDate": "2026-12-15T23:00:58.000Z"
+    },
     {
       "title": "2026 台灣機器人挑戰賽決賽報告：13 組 Physical AI 作品走進真實任務",
       "link": "https://techorange.com/2026/12/16/2026-taiwan-robotics-conference-challenge/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
@@ -1423,12 +1435,6 @@
       "link": "https://news.ltn.com.tw/news/life/breakingnews/5642660",
       "source": "自由時報",
       "pubDate": "2026-11-16T09:04:51.000Z"
-    },
-    {
-      "title": "4 千萬張照片訓練 AI 工具 ，研究：外貌顯老恐是健康警訊",
-      "link": "https://technews.tw/2026/11/16/ai-tool-trained-on-40-million-photos-study-suggests-an-older-looking-appearance-may-be-a-warning-sign-for-health-issues/",
-      "source": "科技新報",
-      "pubDate": "2026-11-16T01:33:37.000Z"
     }
   ]
 }
