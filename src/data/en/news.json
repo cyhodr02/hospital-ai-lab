@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T07:40:19.081Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · NEJM AI · MIT Technology Review · The New York Times · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-16T09:29:48.311Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · NEJM AI · Radiology Business · MIT Technology Review · The New York Times · The Guardian · JAMA Network",
   "items": [
     {
       "title": "Smirk Health Raises $12M to Scale Portable Mobile Health Benefits",
@@ -1591,12 +1591,6 @@
       "link": "https://www.statnews.com/2026/11/16/ai-company-tom-health-fix-primary-care-new-tool/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-11-16T11:00:00.000Z"
-    },
-    {
-      "title": "FDA clears new AI software for brain aneurysm detection",
-      "link": "https://radiologybusiness.com/topics/artificial-intelligence/fda-clears-new-ai-software-brain-aneurysm-detection",
-      "source": "Radiology Business",
-      "pubDate": "2026-11-16T07:41:09.000Z"
     }
   ]
 }
