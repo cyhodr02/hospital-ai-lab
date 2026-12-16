@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-16T10:57:21.081Z",
+  "updatedAt": "2026-12-16T14:57:41.015Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "OpenAI научила ИИ приспосабливать эксплойты под жертву прямо во время взлома — разумеется, ради безопасности",
+      "link": "https://3dnews.ru/1152720/openai-nauchila-ii-prisposablivat-eksployti-pod-gertvu-pryamo-vo-vremya-vzloma-razumeetsya-radi-bezopasnosti",
+      "source": "3DNews",
+      "pubDate": "2026-12-16T13:14:00.000Z"
+    },
+    {
+      "title": "ИИ научился заметать следы — исследование показало, как нейросети скрываются от систем контроля",
+      "link": "https://3dnews.ru/1152719/ii-nauchilsya-zametat-sledi-issledovanie-pokazalo-kak-neyroseti-skrivayutsya-ot-sistem-kontrolya",
+      "source": "3DNews",
+      "pubDate": "2026-12-16T12:32:00.000Z"
+    },
+    {
+      "title": "Nvidia представила открытую ИИ-модель принятия решений Nemotron 3.5 Decision",
+      "link": "https://3dnews.ru/1152716/nvidia-predstavila-otkrituyu-iimodel-prinyatiya-resheniy-nemotron-35-decision",
+      "source": "3DNews",
+      "pubDate": "2026-12-16T12:05:30.000Z"
+    },
+    {
+      "title": "В Токио появился первый в мире отдел из ИИ‑сотрудников",
+      "link": "https://habr.com/ru/articles/1120766/?utm_campaign=1120766&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-16T11:37:43.000Z"
+    },
+    {
+      "title": "Персональный ИИ‑агент «Яндекса» станет бесплатным для всех россиян на месяц",
+      "link": "https://habr.com/ru/articles/1120762/?utm_campaign=1120762&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-16T11:28:18.000Z"
+    },
     {
       "title": "100 лучших исследований ИИ за 2026 год от alphaXiv",
       "link": "https://habr.com/ru/companies/bothub/articles/1120744/?utm_campaign=1120744&utm_source=habrahabr&utm_medium=rss",
@@ -1771,36 +1801,6 @@
       "link": "https://habr.com/ru/companies/bizone/articles/1113992/?utm_campaign=1113992&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-02T09:08:22.000Z"
-    },
-    {
-      "title": "Институты для ИИ: почему мало научить каждого агента вести себя правильно",
-      "link": "https://habr.com/ru/companies/ru_mts/articles/1112138/?utm_campaign=1112138&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-02T08:20:49.000Z"
-    },
-    {
-      "title": "«Логистическая платформа ATI.SU» запустила ИИ-ассистента в мобильном приложении «АТИ Грузы и Транспорт»",
-      "link": "https://www.cnews.ru/news/line/2026-12-02_logisticheskaya_platforma",
-      "source": "CNews",
-      "pubDate": "2026-12-02T08:10:00.000Z"
-    },
-    {
-      "title": "Академия АйТи подготовила сотрудников «Фольманн» к безопасной работе с ИИ",
-      "link": "https://www.cnews.ru/news/line/2026-12-02_akademiya_ajti_podgotovila",
-      "source": "CNews",
-      "pubDate": "2026-12-02T07:45:00.000Z"
-    },
-    {
-      "title": "Сбербанк выпустил открытую модель мира Kandinsky WM 1.5 и показал генеративный симулятор вождения на ее основе",
-      "link": "https://www.cnews.ru/news/line/2026-12-02_sberbank_vypustil_otkrytuyu",
-      "source": "CNews",
-      "pubDate": "2026-12-02T07:26:00.000Z"
-    },
-    {
-      "title": "У нас так не пишут: как мы учили ИИ‑агентов писать код в проекте, где легаси копилось 12 лет",
-      "link": "https://habr.com/ru/companies/yandex/articles/1114438/?utm_campaign=1114438&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-02T07:01:23.000Z"
     }
   ]
 }

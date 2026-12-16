@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-16T10:59:50.451Z",
+  "updatedAt": "2026-12-16T15:00:34.636Z",
   "source": "franceinfo·ZDNet France·Sud Ouest·Numerama·Silicon.fr·Le Monde·France 24·Les Échos·DSIH·Challenges·La Tribune·20 Minutes·Ouest-France·Libération·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "L'utilisation de l'intelligence artificielle dans le processus de recrutement des salari&#xE9;s prend de l'ampleur",
+      "link": "https://www.franceinfo.fr/replay-radio/le-tour-de-la-question/l-utilisation-de-l-intelligence-artificielle-dans-le-processus-de-recrutement-des-salaries-prend-de-l-ampleur_8331399.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "pubDate": "2026-12-16T11:58:20.000Z"
+    },
     {
       "title": "Pour la premi&#xE8;re fois, Meta, Anthropic et OpenAI ont travaill&#xE9; ensemble pour d&#xE9;manteler un r&#xE9;seau de recrutement militaire russe",
       "link": "https://www.franceinfo.fr/internet/reseaux-sociaux/pour-la-premiere-fois-meta-anthropic-et-openai-ont-travaille-ensemble-pour-demanteler-un-reseau-de-recrutement-militaire-russe_8331552.html#xtor=RSS-3-[lestitres]",
@@ -13,6 +19,18 @@
       "link": "https://www.zdnet.fr/actualites/openai-demande-a-washington-de-creer-une-agence-federale-pour-encadrer-les-ia-les-plus-puissantes-510246.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-16T09:12:55.000Z"
+    },
+    {
+      "title": "8 façons dont les agents IA ont transformé nos achats de Noël pendant la Cyber Week",
+      "link": "https://www.zdnet.fr/actualites/8-facons-dont-les-agents-ia-ont-transforme-nos-achats-de-noel-pendant-la-cyber-week-510312.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-16T04:12:45.000Z"
+    },
+    {
+      "title": "95 % des entreprises utilisent l'IA, mais seules 10 % disposent des mesures de sécurité nécessaires pour en garantir la sécurité",
+      "link": "https://www.zdnet.fr/actualites/95-des-entreprises-utilisent-lia-mais-seules-10-disposent-des-mesures-de-securite-necessaires-pour-en-garantir-la-securite-510294.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-16T01:12:54.000Z"
     },
     {
       "title": "Emploi : l’Union européenne veut interdire les licenciements par l’intelligence artificielle et consacrer le droit à la déconnexion",
@@ -1071,6 +1089,12 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
+      "title": "25 000 offres d'emploi supprimées sur France Travail à cause de l'IA : quels secteurs sont concernés",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSFVGVGpBa3k1LWEtTG1ZdExwbmkweWRaemh2UEozQ2ZiazJKMEQ4bUM1YjNmcGFYZWJKcVJoMzU3RUx0LUQwcUZZWHFoa1BuTk5mZXhUQUxyQ3VRQzJ6THhRa08wLVV4NnVsOS12VEROM3R3VlkybXpvbm5JVEpuaHlycXgzNlNid3N6ZkRNMFFfN0NQTUFSZnFDVzNWbEp6dnBrTXdwYm1Pd3d1UjBrUEZVbVZKZjQ3SUlUaUhQdnQtdnZ2WHU1RG9kMndyWmxqOS16RTE4RGM3ckJGWEkyYXMyWVhRZ1ZPbVpsbzFFWlBDSnROODJRc3VZTlRUTWpDZVE?oc=5",
+      "source": "franceinfo",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
       "title": "IA : déjà des dizaines de milliers d’offres d’emploi en moins selon une étude, quels sont les métiers les plus exposés ?",
       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPRndSWjZSNVNlWlpQZE5CNjhpQkd3NzVmUlladmV1VmtBc1I2V2ROS1pLT1NQemExdG9xS3o0eUVPZTA3Y01abmNvelRzRlItUzhXVHRvYVoxT1laOWVhN1VMNnZVRzlmSFVNcjE4MlExOTVVekxKTlJ3ZHN0clI5WjNsR2Jtbm5oZzJTUVdjeWZBcEEwaFpqaUVoSTlPYTJSNWNxN1ZlN3ZlN285TlZrdkNPc1E0ZkVzU1p6MjMzZzFXWE9qSGVNemloRUVGSjRyc0ZZc3NiV2Jvd1dWdlVTV1QxQnBvVlVSY2pWb0VsSWsyUmtOMFVJNXNSbWFIX1paZkhJSm9VZDMxNlI2TmtKWWVDcVFGQWt1cGxCU09IUUpPZmdFX08xQllR?oc=5",
       "source": "Sud Ouest",
@@ -1098,12 +1122,6 @@
       "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
       "source": "Ouest-France",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "title": "25 000 offres d'emploi supprimées sur France Travail à cause de l'IA : quels secteurs sont concernés",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSFVGVGpBa3k1LWEtTG1ZdExwbmkweWRaemh2UEozQ2ZiazJKMEQ4bUM1YjNmcGFYZWJKcVJoMzU3RUx0LUQwcUZZWHFoa1BuTk5mZXhUQUxyQ3VRQzJ6THhRa08wLVV4NnVsOS12VEROM3R3VlkybXpvbm5JVEpuaHlycXgzNlNid3N6ZkRNMFFfN0NQTUFSZnFDVzNWbEp6dnBrTXdwYm1Pd3d1UjBrUEZVbVZKZjQ3SUlUaUhQdnQtdnZ2WHU1RG9kMndyWmxqOS16RTE4RGM3ckJGWEkyYXMyWVhRZ1ZPbVpsbzFFWlBDSnROODJRc3VZTlRUTWpDZVE?oc=5",
-      "source": "franceinfo",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
