@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-16T05:25:45.437Z",
-  "source": "Dugout Philippines · BusinessWorld · Inquirer.net · Bilyonaryo Business · OpenGov Asia · eSecurity Planet · MLex · Traders Union · CoinGeek · Philippine Information Agency · Bloomberg Law News · Newsbytes.PH",
+  "updatedAt": "2026-12-16T06:26:34.627Z",
+  "source": "Rappler · Dugout Philippines · BusinessWorld · The Manila Times · Inquirer.net · Bilyonaryo Business · OpenGov Asia · eSecurity Planet · MLex · Traders Union · CoinGeek · Philippine Information Agency",
   "items": [
+    {
+      "title": "[ANALYSIS] AI agent swarms: How scared should Filipinos be?",
+      "link": "https://www.rappler.com/technology/ai-agent-swarms-how-scared-filipinos/",
+      "source": "Rappler",
+      "pubDate": "2026-12-16T05:41:32.000Z"
+    },
     {
       "title": "Philippine AI Crawler Study Reveals 43 Unresolved Robots.txt Policies Across 264 Website Domains",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5iYlZPWkxHcEMtQ1ZYOU1BcndsMTBxOEcxNEk2blk0U0xTazg3U1ZVdUpIcXpmRnhPNjV0QlhsV1ZRWllnWDhkQ0xBS2Izb21iY3FqWUhMRFQ3MDFoYzBKM1AyNUhKS3FZS3BCeVUtTFZCd2I5NEVGMU9QU3ZYUQ?oc=5",
@@ -19,6 +25,12 @@
       "link": "https://bworldonline.com/research/2026/12/13/800485/philippine-banking-industry-ramps-up-ai-governance-as-threats-multiply/",
       "source": "BusinessWorld",
       "pubDate": "2026-12-13T10:28:47.000Z"
+    },
+    {
+      "title": "AI security can no longer move at human speed",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYVZieXBNQ21MZVAyN0FaTUUzWkFfdVF6djgwQzNmSFQ0U2hCLTVOTUluQjZQNWVKcE16TUs2emptNXZNVjdkZEF3Sk9HRENub2R0TGxZZUNpU3BtZWdQMncxUmRCTV9rSnNKb2Y4cEZ3SmRIbkZ1aEZON2M3YmpONWQtV0ZpaFlubE54U2RpMU5KeXNmZEhvcG1OWjN4dnNidkMxNUFtcnI5UEpoZjdvVDJUY21wQXNnVHI1ZNIBwgFBVV95cUxPcjNhbVVDY0RmcmNhNWxuZERWYjQwSlk3S1Yza201MEdPSzRyYlE4eEFPVGNWY3FSRXNjQVN0UVA0UUkyU0t0cjRrWDAxWGF6LWp0SlBFb3JMM0NVR29ET003YnB4VnhGY3JYUERzN25Jb3ZsLVQ0U1F6RFNkVkxMV3UwY0Q3YS1ZNFlqWmFVRmluSzRSb3EwUUxtU1NiWWlvcXhjYmYtSnRJbXZWbWloWnhBVUppeUtLa0ozYVIxSEtGZw?oc=5",
+      "source": "The Manila Times",
+      "pubDate": "2026-12-12T16:06:00.000Z"
     },
     {
       "title": "UP techpreneur: Filipino ‘diskarte’ an advantage in age of AI",
@@ -363,15 +375,15 @@
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
-      "title": "Marcos pushes AI adoption, regional cooperation vs illegal fishing at APEC",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaFQwYTJrOXlKMFEzSGExVUVfRklPSnBIMGE2cnJwYjNrN2s3WHBSQUNDOWRDRnhpUXgtVGJCRzBZaENHM1lWYXVIZS1CeTY3TDM2dzNITHRoXzBobE55aUNBRjlZZF9lTHM1dnM5dzZZLXVuOVFjN0FwWG12QXhvUExhTTlsVG9Oa3h5Ylh0dGZBZkRJMEFDQWlZSi1HN0pheVQ4cUpvVQ?oc=5",
-      "source": "Philippine News Agency",
-      "pubDate": "2026-11-19T08:00:00.000Z"
-    },
-    {
       "title": "AI makes BPO easier, but workers fear what comes next",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdUtpYkd2cnpETXRVeGdPMlV0RDlabVQ3UWd5c1lSYURKVlFpdzM2TDFKWUZ6TWlwQTBFSWpvSXc3Uk9KSFRQMElUQlM3LWcweEpNMnNqMkhhNndvWklCLS1RQi1Td1pwOExmVnh4ZHp4SlM3cUNrZTBjSmw2eG5HUUI0c2I3LWRFQjF2eFhn?oc=5",
       "source": "Davao Today",
+      "pubDate": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "Marcos pushes AI adoption, regional cooperation vs illegal fishing at APEC",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNaFQwYTJrOXlKMFEzSGExVUVfRklPSnBIMGE2cnJwYjNrN2s3WHBSQUNDOWRDRnhpUXgtVGJCRzBZaENHM1lWYXVIZS1CeTY3TDM2dzNITHRoXzBobE55aUNBRjlZZF9lTHM1dnM5dzZZLXVuOVFjN0FwWG12QXhvUExhTTlsVG9Oa3h5Ylh0dGZBZkRJMEFDQWlZSi1HN0pheVQ4cUpvVQ?oc=5",
+      "source": "Philippine News Agency",
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
@@ -1789,18 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPa2k5OFZyRXVCZnR6R1RQVHBDaVFIUGl0M2lST2NlZ2w1UnpQRWFXa005dmtPM0sxYzVMOHdsQ2ZnVlBDbVRscXFCeXRHVkZzOUNFUVBLNkxOc1J3d0ZSSkRlNW1sV094T0dINDhGTUNodWNjMUpKUHdMQ3o1S1M5dmZyakIyUdIBiwFBVV95cUxOTUNIQUFHbDNDN3dZSTJjNW1FUFlOUEtGdkd6a09OYjZzVlM1X2VLaHJPRHRwcGNjbmtXdlhLUU9YaXdTUDZ3UXhkektrYzNQWXZtSFJJbjVxeWlYNXVZd3pWMTd1M1R3X0tkTDJZV200eWw0Y2RtNkJfQ09yRXZJcFBYTGJpNHNwWVRF?oc=5",
       "source": "Inquirer.net",
       "pubDate": "2026-04-30T07:00:00.000Z"
-    },
-    {
-      "title": "Advancing Financial Inclusion in the Philippines through Digital Platforms and AI Deployment",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR2VQMTBOQ2dxR1AyUXRPYjdPcEloTHcwYzJsd2FwaGlselc5VW1hRDZ4WUNwNklHYmlOTVRrcG5IcjVXLVIyTFZCZHhseGwtZk1LZ2QxdzV3aXJtaDY1M3UyZHZ1N3duZXdVTXRZM3JiUVB4akdUQk5GUmJ1ckpjSGlLNU91bi05UHM1LWxLbjFVWGlfZ2NEc1hEczJZWUJMRG1KTmFDNVRnM25UUTRleVJ6QlUzNlBPcEhCSFJ4TVRkRGJpck5Gdko2UmRGaDU2MGFv?oc=5",
-      "source": "PIDS - Philippine Institute for Development Studies",
-      "pubDate": "2026-04-27T07:00:00.000Z"
-    },
-    {
-      "title": "What’s holding back AI adoption in the Philippines?",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0dEeHZwX1kxYXVRM19YM0V5QW1yZmFHWG9zbXd4WjRpcDZCc1ZCTkZfUGRnNmRLcUtDWjdpYndqZkhMc3pkOERiYks5YmlTWXJLTEhRNHBrcEVKQVB1ZFVnWEtXMHlIcVIxRVM1Sjc2cHExX0tjdVFnTnpGTFV1OFhZWnRtbWtuRUE2RE1jZWNud9IBlwFBVV95cUxNUERXd3htWWd6MExQcDhzUzVGeE5HWVFnRVY1S21kTVk3a216eTE0S1U1UDBra3NtNUJnTk0tZEJXUlM0QVU3X19jQlh2Wm9oR2tCVFR3WlNTWkZZSGlFcEF0bVZCaDFMOEsxeEpqeTNsM19ZVUhsLW5KeHNhbGlLckxyRXdZWGlnb3hHaHhzd09TdG11VXZN?oc=5",
-      "source": "Inquirer Technology",
-      "pubDate": "2026-04-24T07:00:00.000Z"
     }
   ]
 }
