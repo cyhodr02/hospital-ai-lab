@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-16T07:45:30.020Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 遠見雜誌 · iThome · 經濟日報 · 醫療新聞網 · 科技橘報",
+  "updatedAt": "2026-12-16T10:35:10.986Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 遠見雜誌 · 經濟日報 · 醫療新聞網 · 科技橘報 · Heho健康 · 中央廣播電臺",
   "items": [
+    {
+      "title": "用藥安全隱憂！醫院藥學會調查：民眾以AI查詢用藥資訊比率超車藥師",
+      "link": "https://money.udn.com/money/story/5612/9944300",
+      "source": "經濟日報",
+      "pubDate": "2026-12-16T10:17:17.000Z"
+    },
+    {
+      "title": "2026 台灣醫療科技展回顧／從血糖監測到 AI 助聽器，9 大照護亮點一次看",
+      "link": "https://heho.com.tw/archives/390510",
+      "source": "Heho健康",
+      "pubDate": "2026-12-16T10:00:00.000Z"
+    },
     {
       "title": "桃竹苗14家公所打造健保數位化服務新亮點",
       "link": "https://www.mohw.gov.tw/cp-16-88776-1.html",
@@ -43,6 +55,12 @@
       "link": "https://www.cna.com.tw/news/ahel/202612160098.aspx",
       "source": "中央社",
       "pubDate": "2026-12-16T03:46:38.000Z"
+    },
+    {
+      "title": "[專題] 中國年輕人向AI尋求陪伴 卻可能隨時失去它",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1057765",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-16T02:04:17.000Z"
     },
     {
       "title": "旅宿導入AI虛擬管家納補助範圍 最高可獲30萬元",
@@ -1477,12 +1495,6 @@
       "link": "https://www.cna.com.tw/news/afe/202611160251.aspx",
       "source": "中央社",
       "pubDate": "2026-11-16T11:18:21.000Z"
-    },
-    {
-      "title": "教育部助攻AI科技到智慧醫療 青年創業團隊花博秀創新實力",
-      "link": "https://news.ltn.com.tw/news/life/breakingnews/5642660",
-      "source": "自由時報",
-      "pubDate": "2026-11-16T09:04:51.000Z"
     }
   ]
 }
