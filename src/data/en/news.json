@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-15T23:53:30.212Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · MedCity News · STAT · HIT Consultant · NEJM AI · WIRED · MIT Technology Review · The New York Times · Radiology Business · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-16T01:44:47.114Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · MedCity News · STAT · HIT Consultant · WIRED · Radiology Business · MIT Technology Review · NEJM AI · The New York Times · The Guardian · JAMA Network",
   "items": [
+    {
+      "title": "Elucid Raises $80M With GE HealthCare to Scale Cardiovascular AI",
+      "link": "https://hitconsultant.net/2026/12/15/elucid-upsizes-series-d-financing-80-million-ge-healthcare-iag-capital-partners/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-16T00:22:38.000Z"
+    },
     {
       "title": "Tampa General CEO: AI should give clinicians time back, not take jobs",
       "link": "https://www.beckershospitalreview.com/finance/tampa-general-ceo-ai-should-give-clinicians-time-back-not-take-jobs/",
@@ -109,6 +115,12 @@
       "link": "https://www.beckershospitalreview.com/finance/77-of-cfos-report-surprise-ai-agent-costs-but-few-are-worried/",
       "source": "Becker's Hospital Review",
       "pubDate": "2026-12-14T17:02:00.000Z"
+    },
+    {
+      "title": "After Best Buy Buyback: Current Health Raises $17M to Scale Global Delivery Transformation of Advanced Therapies",
+      "link": "https://hitconsultant.net/2026/12/14/current-health-raises-17-million-scale-global-delivery-transformation-advanced-therapies/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-14T17:00:00.000Z"
     },
     {
       "title": "Memorial Hermann taps president of clinical enterprise, physician-in-chief",
@@ -1591,24 +1603,6 @@
       "link": "https://ai.nejm.org/doi/full/10.1056/AIra2600064?af=R&rss=currentIssue",
       "source": "NEJM AI",
       "pubDate": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "title": "Apple launches new app to study how people use AI for health",
-      "link": "https://techcrunch.com/2026/11/15/apple-launches-new-app-to-study-how-people-use-ai-for-health/",
-      "source": "TechCrunch",
-      "pubDate": "2026-11-16T01:30:00.000Z"
-    },
-    {
-      "title": "Apple’s new study looks to improve the effectiveness of AI health tools",
-      "link": "https://www.theverge.com/tech/1033355/apples-new-study-looks-to-improve-the-effectiveness-of-ai-health-tools",
-      "source": "The Verge",
-      "pubDate": "2026-11-16T01:26:56.000Z"
-    },
-    {
-      "title": "STAT+: Apple and OpenEvidence launch experimental health chat app",
-      "link": "https://www.statnews.com/2026/11/15/apple-openevidence-launch-health-chat-app-experiment-ai/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-16T01:25:43.000Z"
     }
   ]
 }
