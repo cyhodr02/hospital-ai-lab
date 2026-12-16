@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-16T20:51:17.445Z",
+  "updatedAt": "2026-12-16T21:48:38.302Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "K-MELLODDY, 신약 AI 예측 사람 대상으로 확대",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424348",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "title": "AI 에이전트, 병원 진료와 일상 속 건강관리 잇는다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019115",
+      "source": "의학신문",
+      "pubDate": "2026-12-17T05:55:00.000Z"
+    },
+    {
+      "title": "식약처, 개인정보 유출 공식 인정…AI 학습용 데이터 관리체계 재검토",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551564",
+      "source": "약사공론",
+      "pubDate": "2026-12-17T05:53:00.000Z"
+    },
+    {
+      "title": "화면 밖으로 나온 AI, 의료·일상 속으로…‘CES 2027’ 디지털 헬스 판도 바꾼다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019093",
+      "source": "의학신문",
+      "pubDate": "2026-12-17T05:50:00.000Z"
+    },
     {
       "title": "정부, 바이오데이터 통합 플랫폼 구축ㆍ거점 클러스터 최대 5곳 지정 추진 外",
       "link": "http://www.newsmp.com/news/articleView.html?idxno=259981",
@@ -24,7 +48,9 @@
       "title": "한독 이동국 상무, ‘2026 올해의 CIO상’ 수상",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045517",
       "source": "청년의사",
-      "pubDate": "2026-12-16T18:14:12.000Z"
+      "pubDate": "2026-12-16T18:14:12.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "엔비디아, 0.018초 만에 판단 내리는 에이전트용 오픈 모델 공개",
@@ -74,7 +100,9 @@
       "title": "JW홀딩스, 엑스탈파이 자율실험실 국내 독점 판매…피지컬 AI 사업 진출",
       "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541356",
       "source": "메디팜스투데이",
-      "pubDate": "2026-12-16T16:05:47.000Z"
+      "pubDate": "2026-12-16T16:05:47.000Z",
+      "popular": true,
+      "rank": 4
     },
     {
       "title": "JP모건 \"AI 투자, 2027년 정점 찍는다\"…데이터센터 다음은 어디?",
@@ -98,7 +126,9 @@
       "title": "심평원, AI가 읽는 심사기준 첫 공개…심사·청구 자동화 기반 마련",
       "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541352",
       "source": "메디팜스투데이",
-      "pubDate": "2026-12-16T15:35:14.000Z"
+      "pubDate": "2026-12-16T15:35:14.000Z",
+      "popular": true,
+      "rank": 5
     },
     {
       "title": "정부, AI 용어 우리말로...'하이퍼스케일러'는 '대규모 데이터센터 기업'",
@@ -116,7 +146,9 @@
       "title": "신약개발 데이터 장벽 넘어선 'K-MELLODDY'… AI모델 고도화 나서",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81746",
       "source": "히트뉴스",
-      "pubDate": "2026-12-16T14:04:02.000Z"
+      "pubDate": "2026-12-16T14:04:02.000Z",
+      "popular": true,
+      "rank": 4
     },
     {
       "title": "복지부, ‘2026년 보건의료데이터 정책심의위원회’ 개최",
@@ -188,7 +220,9 @@
       "title": "AI가 읽는 건강보험 심사기준…심평원, '머신리더블' 첫 공개",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045492",
       "source": "청년의사",
-      "pubDate": "2026-12-16T11:22:33.000Z"
+      "pubDate": "2026-12-16T11:22:33.000Z",
+      "popular": true,
+      "rank": 4
     },
     {
       "title": "로킷헬스케어, 싱가포르·요르단 등 2개국 특허 취득",
@@ -6363,30 +6397,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017517",
       "source": "의학신문",
       "pubDate": "2026-11-27T09:32:03.000Z"
-    },
-    {
-      "title": "분당서울대병원, AI 배아 분석 솔루션 ‘비타 엠브리오’ 도입",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242958",
-      "source": "라포르시안",
-      "pubDate": "2026-11-27T09:30:36.000Z"
-    },
-    {
-      "title": "창업·벤처 규제 전담기구 출범…부처 간 이견 조정·개선 권고",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81158",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-27T08:52:14.000Z"
-    },
-    {
-      "title": "[in-터뷰] “보건의료기술 평가 ‘학술·정책 플랫폼’ 역할 확대”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242954",
-      "source": "라포르시안",
-      "pubDate": "2026-11-27T08:45:00.000Z"
-    },
-    {
-      "title": "케이메디허브, 의료기기 AI 전환에 460억 규모 R&D",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422792",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-27T08:22:52.000Z"
     }
   ]
 }
