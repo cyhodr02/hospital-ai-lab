@@ -52,7 +52,7 @@ const FOREIGN = {
 
 // 언어 전환 링크 등 모든 페이지에 있는 자국 밖 표기는 허용한다
 const ALLOWED_FOREIGN =
-  /한국어|日本語|Русский|Русская версия|Bahasa Indonesia|繁體中文|English|조영호|병원|연구소|Hospital AI Lab/g;
+  /한국어|日本語|Русский|Русская версия|Bahasa Indonesia|繁體中文|English|병원|연구소|Hospital AI Lab/g;
 
 // 소개 성격의 글이라 외부 출처가 없어도 되는 글(저자 사실의 근거는 briefing.md)
 const SOURCE_EXEMPT = new Set(['/blog/starting-hospital-ai-lab/']);

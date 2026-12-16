@@ -1,0 +1,47 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { withBase } from '../../utils/site';
+
+// 신사업 기획안 공유 (2026-12-16 오너 지시). 기획안 본문은 public/의 정적 인포그래픽이다.
+// 새 기획안을 올리면 아래 목록에 한 항목을 더하고, astro.config.mjs의 customPages에도 주소를 넣는다.
+const proposals = [
+  {
+    href: '/burnout-recovery-proposal.html',
+    title: '번아웃 회복 검진 + 폰 없는 1일 프로그램',
+    date: '2026-12-16',
+    summary:
+      'AI 효율화로 업무 강도가 높아진 직장인을 위해, 번아웃 회복 검진과 휴대폰 없는 하루 회복 프로그램, 검진 후 오프라인 라운지를 묶은 B2B 검진 신사업 기획안입니다.',
+  },
+];
+---
+
+<BaseLayout
+  title="병원 신사업 기획안 — 번아웃 회복 검진 인포그래픽"
+  description="병원 신사업 아이디어를 한눈에 보는 인포그래픽으로 공유합니다. 첫 번째는 번아웃 회복 검진과 휴대폰 없는 1일 프로그램 기획안입니다."
+>
+  <div class="container">
+    <header class="page-head">
+      <h1>신사업 기획안</h1>
+      <p>경제학박사(Ph.D.) CAi가 병원에서 검토해 볼 만한 신사업 구상을 인포그래픽으로 공유합니다.</p>
+    </header>
+
+    <ul class="proposal-list">
+      {proposals.map((p) => (
+        <li>
+          <h2><a href={withBase(p.href)}>{p.title}</a></h2>
+          <p class="date">{p.date}</p>
+          <p>{p.summary}</p>
+          <p><a href={withBase(p.href)}>인포그래픽 보기 →</a></p>
+        </li>
+      ))}
+    </ul>
+    <p class="note">기획안은 제안 단계의 구상이며 실제 운영 중인 상품이 아닙니다. 구성·내용·표현의 지적재산권은 작성자에게 있습니다.</p>
+  </div>
+</BaseLayout>
+
+<style>
+  .proposal-list { list-style: none; padding: 0; display: grid; gap: 1.25rem; }
+  .proposal-list li { border: 1px solid rgba(128, 128, 128, 0.35); border-radius: 12px; padding: 1.5rem; }
+  .proposal-list h2 { margin: 0 0 0.25rem; font-size: 1.25rem; }
+  .date, .note { font-size: 0.9rem; opacity: 0.75; }
+</style>

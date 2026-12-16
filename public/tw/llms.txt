@@ -4,7 +4,7 @@
 
 網站：https://hospital-ai-lab.com/tw/
 完整版（單一檔案）：https://hospital-ai-lab.com/tw/llms-full.txt
-作者：曺永熩（Youngho Cho），Hospital AI Lab 主持人。作者資料：https://hospital-ai-lab.com/tw/about/
+作者：CAi（經濟學博士），Hospital AI Lab 主持人。作者資料：https://hospital-ai-lab.com/tw/about/
 
 ## 這個網站回答什麼問題
 

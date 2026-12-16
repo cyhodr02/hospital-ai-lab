@@ -182,12 +182,11 @@ const isActive = (href: string) =>
 // 언어판이 달라도 엔티티는 하나여야 검색엔진이 혼동하지 않는다.
 // name에는 성명만 넣고, 다른 표기는 alternateName으로 분리한다(괄호까지
 // 이름으로 기계에 읽히지 않게 — ja판과 같은 이유).
-// 영문 이름 'Youngho Cho'는 briefing.md에 적힌 값이다(CLAUDE.md 절대 원칙: briefing.md에 없는 값 창작 금지).
+// 저자 표기는 briefing.md의 «운영자 이름»(CAi)을 따른다. 다른 이름은 넣지 않는다.
 const person = {
   '@type': 'Person',
   '@id': `${siteRoot}/#person`,
   name: en.profile.nameShort,
-  alternateName: ['조영호'],
   jobTitle: en.profile.role,
   url: `${siteRoot}${withBase('/fr/about/')}`,
   sameAs: SAME_AS,

@@ -3,7 +3,7 @@
 > Informasi praktis RME, SATUSEHAT, pelindungan data, dan AI untuk administrasi, perencanaan, dan keperawatan rumah sakit di Indonesia. Ditulis ulang berdasarkan peraturan Indonesia dan naskah resmi (JDIH Kemenkes, JDIH Komdigi, siaran pers Kemenkes); bukan terjemahan dari edisi Korea.
 
 Situs: https://hospital-ai-lab.com/id/
-Penulis: Youngho Cho (Hospital AI Lab). Versi lengkap satu berkas: https://hospital-ai-lab.com/id/llms-full.txt · Fakta kunci per pasal: https://hospital-ai-lab.com/id/fakta/
+Penulis: CAi, Ph.D. (Hospital AI Lab). Versi lengkap satu berkas: https://hospital-ai-lab.com/id/llms-full.txt · Fakta kunci per pasal: https://hospital-ai-lab.com/id/fakta/
 Profil: https://hospital-ai-lab.com/id/about/
 
 ## Pertanyaan yang dijawab situs ini

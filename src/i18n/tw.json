@@ -62,12 +62,12 @@
     "underConstruction": "繁體中文版仍在建置中。其他欄目會在來源查證完成後陸續開放。"
   },
   "profile": {
-    "name": "曺永熩（Youngho Cho / 조영호）",
+    "name": "CAi（經濟學博士）",
     "role": "Hospital AI Lab 主持人（병원 AI 연구소）",
     "education": "統計學碩士、經濟學博士。",
     "educationShort": "統計學碩士、經濟學博士",
     "youtube": "YouTube 頻道",
-    "nameShort": "曺永熩"
+    "nameShort": "CAi"
   },
   "home": {
     "metaTitle": "醫院智慧醫療與 AI 規範實務｜年表、資安、補助公告",
@@ -130,7 +130,7 @@
     "notice": "以下回答是一般性的法規說明，不是針對個案的法律意見。實際判斷請洽主管機關。"
   },
   "about": {
-    "metaTitle": "關於作者｜曺永熩與 Hospital AI Lab",
+    "metaTitle": "關於作者｜CAi與 Hospital AI Lab",
     "metaDescription": "Hospital AI Lab 由在綜合醫院工作的實務工作者經營，從醫院行政與護理的角度整理醫療 AI 資訊。第一次來到本站，可以先從這一頁了解本站的立場與內容。",
     "pageTitle": "關於作者",
     "lead": "本站由一位在醫院裡工作的人經營，不是科技廠商經營的網站。",

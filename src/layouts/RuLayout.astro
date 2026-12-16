@@ -179,13 +179,11 @@ const isActive = (href: string) =>
 // 언어판이 달라도 엔티티는 하나여야 검색엔진이 혼동하지 않는다.
 // name에는 성명만 넣고, 다른 표기는 alternateName으로 분리한다(괄호까지
 // 이름으로 기계에 읽히지 않게 — ja판과 같은 이유).
-// 키릴 표기 "Чо Ёнхо"는 콘체비치 표기법 기준으로 오너가 2026-08-12 확인했다
-// (briefing.md에 없는 값을 임의로 만들지 않았다 — CLAUDE.md 절대 원칙).
+// 저자 표기는 briefing.md의 «운영자 이름»(CAi)을 따른다. 다른 이름은 넣지 않는다.
 const person = {
   '@type': 'Person',
   '@id': `${siteRoot}/#person`,
   name: ru.profile.nameShort,
-  alternateName: ['조영호', 'Youngho Cho'],
   jobTitle: ru.profile.role,
   url: `${siteRoot}${withBase('/ru/about/')}`,
   sameAs: SAME_AS,

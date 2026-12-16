@@ -320,7 +320,7 @@ npm run build    # 배포본 생성(dist/)
 | i18n 라우팅 | `astro.config.mjs` | **`prefixDefaultLocale: false` 절대 바꾸지 말 것.** true가 되면 기존 한국어 URL이 전부 `/ko/` 아래로 밀려 검색 자산이 통째로 날아간다 |
 | 레이아웃 | `src/layouts/JaLayout.astro` | 한국어 `BaseLayout`과 **완전히 분리**했다. 한 파일에 조건문으로 합치지 말 것 |
 | 디자인 토큰 | `src/styles/ja-tokens.css` | 선택자는 반드시 `[data-locale='ja'] body` — `html`에만 걸면 `global.css`의 `body` 규칙이 이겨서 일본어 조판이 적용되지 않는다(실제로 한 번 겪음) |
-| 운영자 이름 | `src/i18n/ja.json`의 `profile.name`/`nameShort` | 한자 **曺永熩**(2026-07-31 오너 확인). JSON-LD `name`에는 한자만 넣고 요미가나·한글·영문은 `alternateName`에 둔다 — 괄호까지 이름으로 읽히지 않게 |
+| 운영자 이름 | `profile.name` | CAi, Ph.D. — 2026-12-16 오너 지시로 실명 표기를 모두 삭제. 다시 넣지 말 것 |
 | 본문 콘텐츠 | `src/data/ja/content/*.json` (JSON) | 2026-08-03에 TS→JSON으로 옮김. `pages.ts`·`glossary.ts`·`faq.ts`는 **JSON을 읽어 타입만 붙이는 얇은 로더**다. 관리자가 브라우저에서 편집하므로 TS로 되돌리지 말 것 |
 | 일본어판 관리자 | `/admin-ja/` (`src/pages/admin-ja.astro`) | 한국어판과 **같은 계정**으로 로그인. 화면은 한국어, 편집 대상만 일본어. 한국어판 `/admin/`에서 링크 |
 | 메뉴 노출 | `src/data/ja/content/nav.json` | 관리자 '공개 상태' 패널이 여기를 고친다. JaLayout이 `enabled`인 것만 표시(홈은 항상 표시) |
@@ -358,7 +358,7 @@ npm run build    # 배포본 생성(dist/)
 | 레이아웃 | `src/layouts/RuLayout.astro` | ja판과 동일한 2컬럼+브레드크럼+상시 사이드바 구조 재사용(설계 판단, 사실 아님). `koPath`뿐 아니라 `jaPath?`도 받아 3자 hreflang 지원 |
 | hreflang 3자 상호참조 | `BaseLayout.astro`(`alternates` prop, `jaPath`는 레거시 호환용으로 유지)·`JaLayout.astro`(`ruPath` prop 추가) | ko/ja/ru 6쌍(ko→ja,ko→ru,ja→ko,ja→ru,ru→ko,ru→ja)이 전부 서로를 가리켜야 유효. 페이지를 새로 만들 때마다 6쌍 체크리스트로 확인할 것 |
 | 디자인 토큰 | `src/styles/ru-tokens.css` | 선택자는 `[data-locale='ru'] body`(html에만 걸면 global.css에 짐, ja가 실제로 겪은 버그). **폰트 재정의 없음** — Pretendard가 키릴을 이미 지원해 ja처럼 시스템 폰트로 전환할 필요가 없었다(실측 확인) |
-| 운영자 이름 키릴 표기 | `Чо Ёнхо` | 콘체비치 표기법 기준, 2026-08-13 오너가 직접 확인·확정(ja의 曺永熩 확인 절차와 동일 원칙 — briefing.md에 없는 값을 임의로 만들지 않음) |
+| 운영자 이름 | `profile.name` | CAi, Ph.D. — 2026-12-16 오너 지시로 실명 표기를 모두 삭제. 다시 넣지 말 것 |
 | 본문 콘텐츠 | `src/data/ru/content/*.json` + 얇은 로더(`pages.ts`·`glossary.ts`·`faq.ts`) | 관리자가 브라우저에서 편집 |
 | 러시아어판 관리자 | `/admin-ru/` (`src/pages/admin-ru.astro`) | 한국어판과 **같은 계정**으로 로그인. 화면은 한국어, 편집 대상만 러시아어. 한국어판 `/admin/`에서 링크 |
 | 메뉴 노출 | `src/data/ru/content/nav.json` | RuLayout이 `enabled`인 것만 표시(홈은 항상 표시) |
@@ -400,7 +400,7 @@ npm run build    # 배포본 생성(dist/)
 | 레이아웃 | `src/layouts/IdLayout.astro` | RuLayout 구조 복제(2컬럼·브레드크럼·상시 사이드바). 다른 레이아웃과 **합치지 말 것** |
 | 디자인 토큰 | `src/styles/id-tokens.css` | 선택자는 반드시 `[data-locale='id'] body` — html에만 걸면 global.css가 이긴다(ja가 겪은 버그). 주조색 `#0a5470`(청록)으로 다른 언어판과 구분 |
 | 폰트 | 별도 처리 없음 | 인도네시아어는 라틴 문자라 Pretendard 동적 서브셋이 그대로 적용된다(ja처럼 시스템 폰트로 바꿀 필요 없음) |
-| 운영자 이름 | `src/i18n/id.json`의 `profile.name` | 라틴 문자권이라 **음역이 필요 없다** — `Youngho Cho (조영호)` 그대로. 한글은 JSON-LD `alternateName`에 둔다 |
+| 운영자 이름 | `profile.name` | CAi, Ph.D. — 2026-12-16 오너 지시로 실명 표기를 모두 삭제. 다시 넣지 말 것 |
 | 본문 콘텐츠 | `src/data/id/content/*.json` | `glossary.ts`·`faq.ts`는 JSON을 읽어 타입만 붙이는 얇은 로더. TS에 본문을 직접 쓰지 말 것 |
 | 메뉴 노출 | `src/data/id/content/nav.json` | 현재 8개(홈·소개·블로그·뉴스·정부 프로그램·영상·용어집·FAQ), 한국어판 순서에 맞춤. **내용 없는 페이지는 메뉴에도 홈 카드에도 걸지 않는다** |
 | 뉴스 자동 수집 | `scripts/fetch-id-news.mjs` + `.github/workflows/update-id-news.yml` | 수집원은 **PERSI**(인도네시아병원협회 워드프레스 REST API — 한국어판 병원신문 자리)와 **ANTARA**(국영 통신사 태그 지면 5종). 3시간 간격. 아래 '수집원 교체' 참고 |
@@ -462,7 +462,7 @@ npm run build    # 배포본 생성(dist/)
 | 폰트 | `--tw-font`(시스템 폰트) | ⚠️ **Pretendard를 쓰지 말 것.** 한자 자형을 충분히 담고 있지 않아 글자마다 폰트가 갈린다(일본어판과 같은 이유). `PingFang TC` → `微軟正黑體` → `Noto Sans TC` 순. ⚠️ 간체자용 SC 폰트를 넣지 말 것 — 자형이 다르다 |
 | 제목 길이 예산 | `TwLayout.astro`의 `TITLE_BUDGET` | **40자**. IdLayout에서 복제할 때 라틴 문자 기준 65자가 딸려 왔는데, 한자는 글자 폭이 넓어 그대로 두면 잘린다. 한국어·일본어판과 같은 값으로 맞췄다 |
 | 표기 원칙 | `src/i18n/tw.json`의 `_comment` | 대만 표기를 쓴다: 軟體·資訊·資料·人工智慧·演算法·品質. **중국 大陸 표기(软件·人工智能)를 섞지 말 것** |
-| 저자 이름 | `profile.name` | 로마자 표기를 그대로 쓴다. **한자 음역을 만들지 않았다** — 일본어판의 曺永熩는 오너가 확정해 준 표기지만 대만식 표기는 확인받은 바가 없다 |
+| 운영자 이름 | `profile.name` | CAi, Ph.D. — 2026-12-16 오너 지시로 실명 표기를 모두 삭제. 다시 넣지 말 것 |
 | 뉴스 자동 수집 | `scripts/fetch-tw-news.mjs` + `.github/workflows/update-tw-news.yml` | 3시간 간격. 수집원은 아래 참고 |
 | 정부 자원 | `src/data/tw/content/gov-support.json` | ⚠️ 자동 수집이 아니다. 아래 참고 |
 | 블로그 자동 발행 | **아직 예외에 없음** | ja·ru·id는 오너의 별도 지시로 CLAUDE.md 자동 발행 예외에 들어갔다. **blogTw는 오너 확인 전까지 draft: true + PR** |
@@ -995,7 +995,7 @@ src/assets/fonts/            # 통짜 Pretendard — OG 이미지 생성 전용(
 - **사실 검증 절대 원칙**: 모든 사실 주장에 객관적 출처. 할루시네이션 금지. 조금이라도 의심되면 싣지 않는다. (CLAUDE.md 참조)
 - **누구나 이해하기 쉽게 쓴다**: 전문·통계 용어는 풀어서 설명. 블로그·소개 등 모든 글에 공통 적용.
 - 저자 관련 사실은 briefing.md에 있는 것만.
-  - **실명(조영호)·학력(통계학 석사·경제학 박사)은 2026-07-27 오너 지시로 공개 전환**했다(SEO/GEO 작업).
+  - **저자 표기는 「경제학박사(Ph.D.) CAi」(2026-12-16 오너 지시, 실명 삭제). 학력(통계학 석사·경제학 박사)은 2026-07-27 오너 지시로 공개 전환**했다(SEO/GEO 작업).
     현재 `/about/` 화면, JSON-LD(SchemaOrg.astro), `llms.txt` 세 곳에 나간다. 근거는 briefing.md에 기록됨.
   - **SAS KOREA 수상 이력은 계속 비공개.** 위 공개 전환의 승인 범위가 아니었다. 공개하려면 오너에게 따로 확인할 것.
   - ⚠️ 구조화 데이터·llms.txt는 검색엔진·AI가 기계 수집하므로, 되돌려도 외부 캐시·학습분은 남을 수 있다.

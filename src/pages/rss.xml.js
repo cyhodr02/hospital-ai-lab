@@ -30,7 +30,7 @@ export async function GET(context) {
         pubDate: post.data.pubDate,
         categories: [post.data.category],
         // RSS 2.0 author는 "이메일 (이름)" 형식 — 네이버 RSS 권장 항목(2026-10-24).
-        author: `${CONTACT_EMAIL} (조영호)`,
+        author: `${CONTACT_EMAIL} (CAi)`,
         // base(하위 경로)까지 포함해야 GitHub Pages 임시 주소에서도 링크가 살아 있다.
         link: `${BASE}/blog/${post.id}/`,
         content,

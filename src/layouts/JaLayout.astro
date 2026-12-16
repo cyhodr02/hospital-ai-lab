@@ -174,14 +174,11 @@ const isActive = (href: string) =>
 // 한국어판 SchemaOrg와 같은 @id를 쓴다. 같은 조직·같은 사람이므로
 // 언어판이 달라도 엔티티는 하나여야 검색엔진이 혼동하지 않는다.
 // name には氏名だけを入れ、読み仮名は alternateName に分ける。
-// 「曺永熩（チョ・ヨンホ）」をそのまま name にすると、括弧まで氏名の一部として
-// 機械に読まれてしまう。韓国語版の Person(#person) と同一人物なので、
-// ハングル表記も alternateName に併記して同一性を示す。
+// 저자 표기는 briefing.md의 «운영자 이름»(CAi)을 따른다. 다른 이름은 넣지 않는다.
 const person = {
   '@type': 'Person',
   '@id': `${siteRoot}/#person`,
   name: ja.profile.nameShort,
-  alternateName: ['チョ・ヨンホ', '조영호', 'Youngho Cho'],
   jobTitle: ja.profile.role,
   url: `${siteRoot}${withBase('/ja/about/')}`,
   sameAs: SAME_AS,

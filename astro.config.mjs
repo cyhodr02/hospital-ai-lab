@@ -87,6 +87,7 @@ export default defineConfig({
       // 같은 주소를 언어판별 사이트맵에도 넣는다(src/utils/locale-sitemaps.mjs의 STATIC_PAGES).
       customPages: [
         `${site}/ai-judge/`,
+        `${site}/burnout-recovery-proposal.html`,
         `${site}/ja/ai-judge/`,
         `${site}/ru/ai-judge/`,
         `${site}/id/ai-judge/`,
