@@ -1,5 +1,5 @@
 ---
-title: "Buying AI software? Ask which HSA licence your supplier holds"
+title: "Buying AI software? Which HSA licence does your vendor hold?"
 description: "Registration is one check, the supplier's licence is another. Four questions to put to an AI device vendor before your hospital signs in Singapore."
 pubDate: 2026-12-16
 category: "AI Tools"
