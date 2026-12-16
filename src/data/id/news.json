@@ -1,12 +1,19 @@
 {
-  "updatedAt": "2026-12-16T13:38:03.812Z",
-  "source": "PERSI·ANTARA",
+  "updatedAt": "2026-12-16T19:22:24.168Z",
+  "source": "PERSI · ANTARA · The Conversation Indonesia · PORMIKI",
   "items": [
     {
       "title": "iOS 27.3 Hadir dengan Fitur Baru, Siri AI Makin Pintar hingga Aplikasi Health Berubah",
       "link": "https://www.viva.co.id/gaya-hidup/digilife/1950954-ios-273-hadir-dengan-fitur-baru-siri-ai-makin-pintar-hingga-aplikasi-health-berubah",
       "source": "Viva",
       "pubDate": "2026-12-15T20:04:00.000Z"
+    },
+    {
+      "title": "SSKlaim SATUSEHAT: Kelengkapan Resume Medis Kini Dinilai Skor, Apa yang Harus Disiapkan PMIK?",
+      "link": "https://pormiki.or.id/ssklaim-satusehat-confidence-level-resume-medis-pmik/",
+      "source": "PORMIKI",
+      "pubDate": "2026-12-14T09:14:04.000Z",
+      "tier": "B"
     },
     {
       "title": "Bawa Inovasi AI di Sektor Kesehatan, InterSystems Raih Penghargaan Ini",
@@ -27,6 +34,13 @@
       "pubDate": "2026-12-13T09:00:00.000Z"
     },
     {
+      "title": "3 PNPK Baru Kemenkes Desember 2026: Apa Dampaknya bagi Koding dan Dokumentasi Rekam Medis Anak?",
+      "link": "https://pormiki.or.id/3-pnpk-baru-kemenkes-desember-2026-dampak-koding-dokumentasi-rekam-medis-anak/",
+      "source": "PORMIKI",
+      "pubDate": "2026-12-13T06:55:30.000Z",
+      "tier": "B"
+    },
+    {
       "title": "Bedah Robotik Jadi Era Baru Kesehatan Perempuan, Operasi Ginekologi Makin Presisi",
       "link": "https://lifestyle.sindonews.com/read/1782735/155/bedah-robotik-jadi-era-baru-kesehatan-perempuan-operasi-ginekologi-makin-presisi-1797091922",
       "source": "Sindonews",
@@ -45,6 +59,13 @@
       "pubDate": "2026-12-12T13:43:06.000Z"
     },
     {
+      "title": "BPJS Selamatkan Rp3,8 Triliun Dana JKN: Kesalahan Koding Kini Jadi Sorotan Utama",
+      "link": "https://pormiki.or.id/bpjs-selamatkan-rp38-triliun-dana-jkn-kesalahan-koding-sorotan-utama/",
+      "source": "PORMIKI",
+      "pubDate": "2026-12-12T02:37:56.000Z",
+      "tier": "B"
+    },
+    {
       "title": "Dijuluki TIME sebagai Wasit AI, Dario Amodei Justru Tersandung Kasus Jutaan Buku Bajakan Rp55 triliun",
       "link": "https://tekno.sindonews.com/read/1782469/207/dijuluki-time-sebagai-wasit-ai-dario-amodei-justru-tersandung-kasus-jutaan-buku-bajakan-rp55-triliun-1797037937",
       "source": "Sindonews",
@@ -55,6 +76,20 @@
       "link": "https://www.jpnn.com/news/majukan-layanan-bedah-ginekologi-rs-emc-alam-sutera-hadirkan-inovasi-bedah-robotik",
       "source": "JPNN",
       "pubDate": "2026-12-11T08:45:00.000Z"
+    },
+    {
+      "title": "Kemenkes Raih Penghargaan BSSN: 42 Ribu Fasyankes Terhubung SATUSEHAT, Data Pasien Makin Terjaga",
+      "link": "https://pormiki.or.id/kemenkes-raih-penghargaan-bssn-42-ribu-fasyankes-satusehat/",
+      "source": "PORMIKI",
+      "pubDate": "2026-12-11T01:51:20.000Z",
+      "tier": "B"
+    },
+    {
+      "title": "Ransomware Mengincar Rumah Sakit: Amankan RME Sebelum Data Pasien Bocor",
+      "link": "https://pormiki.or.id/keamanan-siber-rme-ransomware-rumah-sakit/",
+      "source": "PORMIKI",
+      "pubDate": "2026-12-10T01:25:18.000Z",
+      "tier": "B"
     },
     {
       "title": "Teknologi Robot Bedah Makin Canggih, Satu Sayatan Bisa Operasi Area Tubuh Paling Sulit Dijangkau",
@@ -75,6 +110,13 @@
       "pubDate": "2026-12-09T13:38:53.000Z"
     },
     {
+      "title": "UU 28/2026 Satu Data Indonesia: Apa Artinya buat Rekam Medis dan Data Kesehatan?",
+      "link": "https://pormiki.or.id/uu-28-2026-satu-data-indonesia-rekam-medis/",
+      "source": "PORMIKI",
+      "pubDate": "2026-12-09T12:26:37.000Z",
+      "tier": "B"
+    },
+    {
       "title": "Dian Sastrowardoyo Dukung 6 Inovasi AI Karya Perempuan Muda, Ada Teknologi Kesehatan hingga Pangan",
       "link": "https://www.liputan6.com/lifestyle/read/8350889/dian-sastrowardoyo-dukung-6-inovasi-ai-karya-perempuan-muda-ada-teknologi-kesehatan-hingga-pangan",
       "source": "Liputan6",
@@ -85,6 +127,13 @@
       "link": "https://news.detik.com/bbc-world/d-8790178/chatgpt-dituding-terlibat-kematian-manusia-dokter-ingatkan-bahaya-ai",
       "source": "detikNews",
       "pubDate": "2026-12-09T07:19:45.000Z"
+    },
+    {
+      "title": "Cara Cek Kecukupan SKP di SATUSEHAT SDMK dan skp.kemkes.go.id",
+      "link": "https://pormiki.or.id/cara-cek-kecukupan-skp-satusehat-sdmk/",
+      "source": "PORMIKI",
+      "pubDate": "2026-12-09T02:47:52.000Z",
+      "tier": "B"
     },
     {
       "title": "ChatGPT dituding terlibat kematian manusia, para dokter peringatkan bahaya penggunaan AI",
