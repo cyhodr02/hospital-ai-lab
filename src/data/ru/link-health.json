@@ -1,23 +1,19 @@
 {
-  "checkedAt": "2026-12-15T20:05:26.455Z",
-  "total": 131,
-  "ok": 108,
-  "unknown": 23,
+  "checkedAt": "2026-12-16T19:27:23.705Z",
+  "total": 133,
+  "ok": 111,
+  "unknown": 22,
   "unknownList": [
-    {
-      "url": "https://www.garant.ru/products/ipo/prime/doc/71776120/",
-      "status": 502
-    },
     {
       "url": "https://www.vademec.ru/news/2026/08/18/moskovskaya-oblast-zakupit-superkompyutery-dlya-uskoreniya-raboty-meditsinskikh-ii/",
       "status": 0
     },
     {
-      "url": "https://www.vademec.ru/news/2026/05/23/ii-v-zdravookhranenii-daydzhest-vademecum-za-17-23-maya-2026-goda/",
+      "url": "https://www.vademec.ru/news/2026/08/24/spk-razrabotal-proekt-trudovoy-funktsii-medrabotnikov-po-ispolzovaniyu-ii/",
       "status": 0
     },
     {
-      "url": "https://www.vademec.ru/news/2026/08/24/spk-razrabotal-proekt-trudovoy-funktsii-medrabotnikov-po-ispolzovaniyu-ii/",
+      "url": "https://www.vademec.ru/news/2026/05/23/ii-v-zdravookhranenii-daydzhest-vademecum-za-17-23-maya-2026-goda/",
       "status": 0
     },
     {
@@ -37,10 +33,6 @@
       "status": 0
     },
     {
-      "url": "https://www.garant.ru/products/ipo/prime/doc/414102657/",
-      "status": 502
-    },
-    {
       "url": "https://www.vademec.ru/news/2026/10/01/molodye-lyudi-zadayushchie-ii-voprosy-o-zdorove-chashche-pokazyvayut-priznaki-trevogi-i-depressii/",
       "status": 0
     },
@@ -53,11 +45,11 @@
       "status": 0
     },
     {
-      "url": "https://www.vademec.ru/news/2026/10/28/issledovanie-75-meditsinskikh-ii-otvetov-soderzhat-farm-brend/",
+      "url": "https://www.vademec.ru/news/2026/10/26/meta-analiz-kontrol-vracha-za-klinicheskim-ii-ne-garantiruet-bezopasnost/",
       "status": 0
     },
     {
-      "url": "https://www.vademec.ru/news/2026/10/26/meta-analiz-kontrol-vracha-za-klinicheskim-ii-ne-garantiruet-bezopasnost/",
+      "url": "https://www.vademec.ru/news/2026/10/28/issledovanie-75-meditsinskikh-ii-otvetov-soderzhat-farm-brend/",
       "status": 0
     },
     {
@@ -94,6 +86,10 @@
     },
     {
       "url": "https://vademec.ru/news/2026/11/21/ii-v-zdravookhranenii-daydzhest-vademecum-za-16-21-noyabrya-2026-goda/",
+      "status": 0
+    },
+    {
+      "url": "https://www.vademec.ru/news/2026/12/15/minzdrav-vyrabatyvaet-mekhanizm-snizheniya-klassa-potentsialnogo-riska-primeneniya-u-medizdeliy-s-ii/",
       "status": 0
     }
   ],
