@@ -1,12 +1,16 @@
 {
-  "checkedAt": "2026-12-15T20:04:15.435Z",
-  "total": 53,
+  "checkedAt": "2026-12-16T19:25:56.161Z",
+  "total": 54,
   "ok": 47,
-  "unknown": 1,
+  "unknown": 2,
   "unknownList": [
     {
       "url": "https://www.healthcaredive.com/news/healthcare-struggles-to-scale-ai-past-pilot-stage-google-report/874609/",
       "status": 403
+    },
+    {
+      "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-11-01/title-45.xml?part=164&section=164.514",
+      "status": 406
     }
   ],
   "dead": [
