@@ -1,12 +1,30 @@
 {
-  "updatedAt": "2026-12-16T05:51:35.518Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · 한국경제 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제 · 디지털투데이 · ZDNet Korea",
+  "updatedAt": "2026-12-16T07:06:50.657Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "JP모건 \"AI 투자, 2027년 정점 찍는다\"…데이터센터 다음은 어디?",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723069",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-16T16:02:00.000Z"
+    },
+    {
+      "title": "심평원, AI가 읽는 심사기준 첫 공개…심사·청구 자동화 기반 마련",
+      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541352",
+      "source": "메디팜스투데이",
+      "pubDate": "2026-12-16T15:35:14.000Z"
+    },
     {
       "title": "정부, AI 용어 우리말로...'하이퍼스케일러'는 '대규모 데이터센터 기업'",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218507",
       "source": "AI타임스",
       "pubDate": "2026-12-16T14:49:55.000Z"
+    },
+    {
+      "title": "한국AI의료헬스케어연구원, 스마트의료기기 국제표준화 전략 모색",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243742",
+      "source": "라포르시안",
+      "pubDate": "2026-12-16T14:45:00.000Z"
     },
     {
       "title": "신약개발 데이터 장벽 넘어선 'K-MELLODDY'… AI모델 고도화 나서",
@@ -19,6 +37,12 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=424322",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-16T14:02:27.000Z"
+    },
+    {
+      "title": "\"혈관 나이는 거꾸로 갈 수 있습니다\"",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200600",
+      "source": "의협신문",
+      "pubDate": "2026-12-16T13:53:00.000Z"
     },
     {
       "title": "보건복지부, '2026 제1회 AI 해커톤 경진대회' 개최",
@@ -201,10 +225,28 @@
       "pubDate": "2026-12-16T08:07:08.000Z"
     },
     {
+      "title": "심평원, AI 친화적 심사기준 첫 공개…고시 17개 항목",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254294",
+      "source": "병원신문",
+      "pubDate": "2026-12-16T06:13:00.000Z"
+    },
+    {
+      "title": "차의학연구원 내년 전략은?…AI신약·세포치료제",
+      "link": "https://www.newsis.com/view/NISX20261216_0003911632",
+      "source": "뉴시스",
+      "pubDate": "2026-12-16T06:06:59.000Z"
+    },
+    {
       "title": "\"돌봄의 빈틈 파고든 AI, 이제는 제도가 답할 차례\"",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81729",
       "source": "히트뉴스",
       "pubDate": "2026-12-16T06:02:00.000Z"
+    },
+    {
+      "title": "\"4년연속 우수\"…고대구로병원, 기술사업화 성과",
+      "link": "https://www.newsis.com/view/NISX20261216_0003911574",
+      "source": "뉴시스",
+      "pubDate": "2026-12-16T06:01:36.000Z"
     },
     {
       "title": "수익성 한계에 직면한 日 스즈켄…물류 자동화로 돌파구",
@@ -224,7 +266,7 @@
       "source": "의학신문",
       "pubDate": "2026-12-16T06:00:00.000Z",
       "popular": true,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "장기 예후 예측으로 영역 넓히는 '심초음파 AI'···임상 검증 필수",
@@ -6349,52 +6391,6 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718580",
       "source": "디지털투데이",
       "pubDate": "2026-11-26T21:02:38.000Z"
-    },
-    {
-      "title": "인공지능 사다 쓰던 병원들 이제는 '직접 만든다'",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172189",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-26T20:30:00.000Z"
-    },
-    {
-      "title": "의료데이터 활용 문턱 낮춘다…AI 환자정보 학습엔 제동",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422776",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-26T19:27:22.000Z"
-    },
-    {
-      "title": "국내 첫 닥터헬기 15년 맞은 길병원, AI 기반 '스마트 HEMS'로 도약",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017488",
-      "source": "의학신문",
-      "pubDate": "2026-11-26T18:33:38.000Z",
-      "popular": true,
-      "rank": 10
-    },
-    {
-      "title": "뷰노 ‘딥카스’, 中 하이난 보아오 슈퍼병원서 첫 현지 검증 돌입",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017484",
-      "source": "의학신문",
-      "pubDate": "2026-11-26T18:21:42.000Z"
-    },
-    {
-      "title": "의대생이 함께 설계한 의료 AI 교육…한국형 모델의 국제 공유",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422771",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-26T18:07:12.000Z"
-    },
-    {
-      "title": "타임X AI, 알츠하이머 혈액검사 ‘알츠온 플러스’ 쿠웨이트 판매 승인",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242948",
-      "source": "라포르시안",
-      "pubDate": "2026-11-26T17:33:11.000Z"
-    },
-    {
-      "title": "딥노이드, RSNA 2026서 의료영상 AI 연구 8편 채택",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242947",
-      "source": "라포르시안",
-      "pubDate": "2026-11-26T17:14:42.000Z",
-      "popular": true,
-      "rank": 2
     }
   ]
 }
