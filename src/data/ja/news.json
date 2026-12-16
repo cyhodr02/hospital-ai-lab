@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-15T22:55:18.219Z",
-  "source": "CBnews・厚生労働省・デジタル庁",
+  "updatedAt": "2026-12-16T07:44:16.655Z",
+  "source": "CBnews・厚生労働省・デジタル庁 · CBnews · 厚生労働省 · デジタル庁 · GIGAZINE · 日経クロステック",
   "items": [
+    {
+      "title": "自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）に係る「医療費助成オンライン資格確認の導入済み医療機関・薬局リスト」「システム利用規約（医療機関等向け）」を更新しました",
+      "link": "https://www.digital.go.jp/policies/health/public-medical-hub",
+      "source": "デジタル庁",
+      "pubDate": "2026-12-16T06:00:00.000Z"
+    },
+    {
+      "title": "AI・デジタル改革推進会議（第2回）の議事録を掲載しました",
+      "link": "https://www.digital.go.jp/councils/ai_digital/030f4a66-ed3d-44f6-88db-4108b394e5cd",
+      "source": "デジタル庁",
+      "pubDate": "2026-12-16T06:00:00.000Z"
+    },
+    {
+      "title": "令和８年度第３回 厚生科学審議会医薬品医療機器制度部会の開催について（Web併用）",
+      "link": "https://www.mhlw.go.jp/stf/newpage_77962.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-12-16T05:00:00.000Z"
+    },
+    {
+      "title": "薬の情報管理に関する記事を公開しました～電子処方箋で薬の情報管理・共有をもっと便利に～",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78010.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-12-16T00:00:00.000Z"
+    },
     {
       "title": "熟練の知を生かす現場AI ソフトバンクは基地局、JR東日本は鉄道保守に",
       "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03855/121400001/",
@@ -492,12 +516,6 @@
       "source": "CBnews",
       "pubDate": "2026-11-16T08:32:00.000Z",
       "tier": "B"
-    },
-    {
-      "title": "自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）に係る「医療費助成オンライン資格確認の導入済み医療機関・薬局リスト」を更新しました",
-      "link": "https://www.digital.go.jp/policies/health/public-medical-hub",
-      "source": "デジタル庁",
-      "pubDate": "2026-11-16T06:00:00.000Z"
     }
   ]
 }
