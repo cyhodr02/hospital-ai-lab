@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-16T07:43:25.177Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · 20 Minutes · Ouest-France · Les Échos · franceinfo · Le Parisien · Egora · Sud Ouest · Hospimedia · Libération · France 24 · ZDNet France",
+  "updatedAt": "2026-12-16T08:37:56.782Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · 20 Minutes · franceinfo · ZDNet France · Hospimedia · Le Parisien · Les Échos · Egora · Sud Ouest · Ouest-France · Libération",
   "items": [
+    {
+      "title": "OpenAI demande à Washington de créer une agence fédérale pour encadrer les IA les plus puissantes",
+      "link": "https://www.zdnet.fr/actualites/openai-demande-a-washington-de-creer-une-agence-federale-pour-encadrer-les-ia-les-plus-puissantes-510246.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-16T09:12:55.000Z"
+    },
     {
       "title": "\"L'IA est en train de prendre la place des salariés\" : une pétition réclame le droit de choisir entre un robot et un conseiller humain au service client",
       "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-est-en-train-de-prendre-la-place-des-salaries-une-petition-reclame-le-droit-de-choisir-entre-un-robot-et-un-conseiller-humain-au-service-client_8330478.html#xtor=RSS-3-[lestitres]",
@@ -632,12 +638,6 @@
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPY1RmQVVZcHNYc1lvM1loeW1LYlEzblpUWmN4dUlFWkF0MlUyNlI2OGxXUUREWDFfeVFHQW9vSEZSN1J5d0FkcmNKWmpqMGhqYUlVeEVvNW9MMnVUYTBfdjVjSndXOTNOY1RJTTN1Wi1QOGphcjA3dll1MDdIOTRjNldfeTBONHpHZEh4QnNaYmxqcjNOb2lSUkVzUGtXX1J0OHBOX3Z5dFBOX2dVT2FDREZQc3hkQVVKM1QxT0MwTEF3UQ?oc=5",
       "source": "DSIH",
       "pubDate": "2026-11-16T13:03:00.000Z"
-    },
-    {
-      "title": "Apple recrute 200 000 cobayes pour tester son IA médicale sur iPhone",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVnp1RF9TSFJ3b0VHWTNJVlhROFVQOC1Gb3BXd2Q2V3NTOG9FN0oyM3lFdF9GSm4wSkJ2NXFwLTNWNzJmdGlEV2xCZ2t3b2E1UzgwMWhFMDNXTTNBQWttZEYwWlBfMHp0N1h5S0M2bkY5X2VwRnpWUzRXVDQyTFkzTm45TVAxTU9SajFjOEVzYTNaUTJVSmkxNFFfc1dDR2pnY0VwMXJaWHpmMTVNZmNtdw?oc=5",
-      "source": "Numerama",
-      "pubDate": "2026-11-16T08:37:34.000Z"
     }
   ]
 }
