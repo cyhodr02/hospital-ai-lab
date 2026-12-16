@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T09:36:21.420Z",
-  "source": "Irish Independent · TheJournal.ie · Medical Independent · Irish Medical Times · The Irish Times · RTÉ · BreakingNews.ie · Business Post · Irish Examiner · Silicon Republic · Irish Tech News",
+  "updatedAt": "2026-12-16T10:31:56.018Z",
+  "source": "Irish Independent · TheJournal.ie · Medical Independent · Irish Medical Times · The Irish Times · RTÉ · Business Post · BreakingNews.ie · Irish Examiner · Silicon Republic · Irish Tech News",
   "items": [
     {
       "title": "Healthtech firm sues HSE after it pulled AI platform over concerns about patient safety risks",
@@ -85,12 +85,6 @@
       "link": "https://www.rte.ie/news/business/2026/1121/1600029-ai-impact-economy/",
       "source": "RTÉ",
       "pubDate": "2026-11-21T07:00:25.000Z"
-    },
-    {
-      "title": "NeuroAI: Can a digital health display explain human intelligence?",
-      "link": "https://irishtechnews.ie/neuroai-can-digital-health-explain-intelligence/",
-      "source": "Irish Tech News",
-      "pubDate": "2026-11-16T10:30:06.000Z"
     }
   ]
 }
