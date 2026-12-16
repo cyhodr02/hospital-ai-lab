@@ -1,4 +1,5 @@
 ---
+import TotalViews from '../components/TotalViews.astro';
 import { fitDescription } from '../utils/meta';
 // 대만어판(정체자) 전용 레이아웃 (2026-09-06 신설, IdLayout 구조 복제)
 //
@@ -545,6 +546,7 @@ const year = new Date().getFullYear();
         }
         <p>{tw.ui.disclaimer}</p>
         <p style="margin-top:10px">© {year} {SITE_TW}</p>
+        <TotalViews loc="tw" />
       </div>
     </footer>
   </body>

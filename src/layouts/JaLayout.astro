@@ -1,4 +1,5 @@
 ---
+import TotalViews from '../components/TotalViews.astro';
 import { fitDescription } from '../utils/meta';
 // 일본어판 전용 레이아웃 (2026-07-31 신설)
 //
@@ -562,6 +563,7 @@ const year = new Date().getFullYear();
         }
         <p>{ja.ui.disclaimer}</p>
         <p style="margin-top:10px">© {year} 病院AI研究所（HOSPITAL AI LAB）</p>
+        <TotalViews loc="ja" />
       </div>
     </footer>
 

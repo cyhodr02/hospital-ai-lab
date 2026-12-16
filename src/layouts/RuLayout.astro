@@ -1,4 +1,5 @@
 ---
+import TotalViews from '../components/TotalViews.astro';
 import { fitDescription } from '../utils/meta';
 // 러시아어판 전용 레이아웃 (2026-08-12 신설)
 //
@@ -564,6 +565,7 @@ const year = new Date().getFullYear();
         }
         <p>{ru.ui.disclaimer}</p>
         <p style="margin-top:10px">© {year} {SITE_RU}</p>
+        <TotalViews loc="ru" />
       </div>
     </footer>
   </body>

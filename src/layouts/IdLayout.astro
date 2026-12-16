@@ -1,4 +1,5 @@
 ---
+import TotalViews from '../components/TotalViews.astro';
 import { fitDescription } from '../utils/meta';
 // 인도네시아어판 전용 레이아웃 (2026-09-05 신설, RuLayout 구조 복제)
 //
@@ -550,6 +551,7 @@ const year = new Date().getFullYear();
         }
         <p>{id.ui.disclaimer}</p>
         <p style="margin-top:10px">© {year} {SITE_ID}</p>
+        <TotalViews loc="id" />
       </div>
     </footer>
   </body>

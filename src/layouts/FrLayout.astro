@@ -1,4 +1,5 @@
 ---
+import TotalViews from '../components/TotalViews.astro';
 import { fitDescription } from '../utils/meta';
 // 프랑스어판 전용 레이아웃 (2026-11-15 신설 — 아일랜드판 IeLayout을 바탕으로 복제)
 //
@@ -567,6 +568,7 @@ const year = new Date().getFullYear();
         }
         <p>{en.ui.disclaimer}</p>
         <p style="margin-top:10px">© {year} {SITE_EN}</p>
+        <TotalViews loc="fr" />
       </div>
     </footer>
   </body>
