@@ -1,12 +1,18 @@
 {
-  "updatedAt": "2026-12-16T10:35:10.986Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 遠見雜誌 · 經濟日報 · 醫療新聞網 · 科技橘報 · Heho健康 · 中央廣播電臺",
+  "updatedAt": "2026-12-16T13:41:30.293Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 遠見雜誌 · 科技橘報 · 醫療新聞網 · Heho健康",
   "items": [
     {
       "title": "用藥安全隱憂！醫院藥學會調查：民眾以AI查詢用藥資訊比率超車藥師",
       "link": "https://money.udn.com/money/story/5612/9944300",
       "source": "經濟日報",
       "pubDate": "2026-12-16T10:17:17.000Z"
+    },
+    {
+      "title": "讀墨電子書年度報告 受AI影響新書增4成、全站銷售成長34%",
+      "link": "https://www.cna.com.tw/news/acul/202612160295.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-16T10:07:43.000Z"
     },
     {
       "title": "2026 台灣醫療科技展回顧／從血糖監測到 AI 助聽器，9 大照護亮點一次看",
@@ -1483,18 +1489,6 @@
       "link": "https://www.mdnkids.com/content.asp?Link_String_=24BH00000YDAPXG&utm_source=RSS&utm_campaign=RSS",
       "source": "醫療新聞網",
       "pubDate": "2026-11-17T00:00:00.000Z"
-    },
-    {
-      "title": "威強電攜百視美搶攻智醫商機 聚焦邊緣AI應用",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5642945",
-      "source": "自由時報",
-      "pubDate": "2026-11-16T12:37:56.000Z"
-    },
-    {
-      "title": "國科會科學技術白皮書草案聚焦9大議題 主權AI與太空入列",
-      "link": "https://www.cna.com.tw/news/afe/202611160251.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-16T11:18:21.000Z"
     }
   ]
 }
