@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-16T09:26:50.511Z",
+  "updatedAt": "2026-12-17T01:33:40.404Z",
   "items": [
+    {
+      "title": "서울성모병원, 정보보호·AI 국제인증 6종 동시 획득",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045537",
+      "source": "청년의사",
+      "pubDate": "2026-12-17T09:59:25.000Z"
+    },
+    {
+      "title": "화면 밖으로 나온 AI, 의료·일상 속으로…‘CES 2027’ 디지털 헬스 판도 바꾼다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019093",
+      "source": "의학신문",
+      "pubDate": "2026-12-17T05:50:00.000Z"
+    },
+    {
+      "title": "“성장을 넘어 더 큰 가능성으로”‘2026 바이오헬스 미래인재 어워드 & 포럼’ 개최",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492983&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-17T00:05:00.000Z"
+    },
+    {
+      "title": "바이오헬스 미래인재 시상…첫 의사과학자상에 이정호 교수",
+      "link": "https://www.newsis.com/view/NISX20261216_0003911916",
+      "source": "뉴시스",
+      "pubDate": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "title": "정부, 바이오데이터 통합 플랫폼 구축ㆍ거점 클러스터 최대 5곳 지정 추진 外",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=259981",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-16T23:22:04.000Z"
+    },
     {
       "title": "\"IPTV 무기는 유·무선 데이터…AI 시대 새 먹거리 모색해야\"",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723075",
@@ -11,7 +41,9 @@
       "title": "한국AI의료헬스케어연구원, 스마트의료기기 국제표준화 전략 모색",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243742",
       "source": "라포르시안",
-      "pubDate": "2026-12-16T14:45:00.000Z"
+      "pubDate": "2026-12-16T14:45:00.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "복지부, ‘2026년 보건의료데이터 정책심의위원회’ 개최",
@@ -1864,38 +1896,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017326",
       "source": "의학신문",
       "pubDate": "2026-11-25T16:30:03.000Z"
-    },
-    {
-      "title": "국민 100만명 바이오데이터 연구 활용 속도...AI로 표준화 추진",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017336",
-      "source": "의학신문",
-      "pubDate": "2026-11-25T16:14:42.000Z"
-    },
-    {
-      "title": "감염병 전임상 인재 양성, AI-BIO 융합으로 고도화",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=549889",
-      "source": "약사공론",
-      "pubDate": "2026-11-25T14:02:56.000Z"
-    },
-    {
-      "title": "좋은병원들, ‘제3회 디지털 혁신 데이(GooDID)’ 개최",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017312",
-      "source": "의학신문",
-      "pubDate": "2026-11-25T13:29:42.000Z"
-    },
-    {
-      "title": "[동정] 강남성심 이석현 교수, AI 기반 PET-CT 임상 사례 발표",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415784",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-25T13:15:58.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "씨어스, 광주지사 개소…“의료 AI 전국 확산 거점 구축”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242858",
-      "source": "라포르시안",
-      "pubDate": "2026-11-25T11:40:00.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 의학신문 · 라포르시안 · 메디칼업저버 · e-의료정보 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 디지털투데이 · 보건복지부 · 메디파나뉴스"
