@@ -15,6 +15,7 @@ export const siteNav: SiteNavItem[] = [
   { href: '/about/', label: '소개', desc: '연구소가 무엇을 왜 하는지, 연구 분야와 운영 원칙' },
   { href: '/blog/', label: '블로그', desc: '논문 리뷰·AI 도구·칼럼·소식' },
   { href: '/proposals/', label: '신사업 기획안', desc: '병원 신사업 기획안을 인포그래픽으로 공유' },
+  { href: '/ai-tools/', label: 'AI 도구 검색', desc: '하고 싶은 일을 적어 깃허브의 AI 도구 찾기' },
   { href: '/news/', label: 'AI 뉴스', desc: '메디칼타임즈·병원신문의 의료 AI 기사 모음' },
   { href: '/gov-support/', label: '정부 지원사업', desc: '병원이 확인할 정부 지원사업과 보도자료' },
   { href: '/events/', label: 'AI 교육·행사', desc: '의료 AI 교육과정·행사 소식' },

@@ -88,6 +88,7 @@ export default defineConfig({
       customPages: [
         `${site}/ai-judge/`,
         `${site}/burnout-recovery-proposal.html`,
+        `${site}/ai-tools/`,
         `${site}/ja/ai-judge/`,
         `${site}/ru/ai-judge/`,
         `${site}/id/ai-judge/`,
