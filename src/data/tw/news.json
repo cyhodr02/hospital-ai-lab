@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-17T10:28:07.087Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 自由時報 · Heho健康",
+  "updatedAt": "2026-12-17T13:44:33.752Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 經濟日報 · 自由時報 · Heho健康",
   "items": [
+    {
+      "title": "NeoCloud 頻傳資金風險 緯創林憲銘：AI 發展腳步過快、未來可望改善",
+      "link": "https://money.udn.com/money/story/5612/9946935",
+      "source": "經濟日報",
+      "pubDate": "2026-12-17T11:37:35.000Z"
+    },
+    {
+      "title": "健康台灣深耕計畫啟動新局 衛生福利部所屬醫院與雙和醫院（BOT案）成立「七星聯盟」戰隊深化醫療合作",
+      "link": "https://www.mohw.gov.tw/cp-16-88792-1.html",
+      "source": "衛生福利部",
+      "pubDate": "2026-12-17T10:49:00.000Z"
+    },
     {
       "title": "Anthropic、Arm合作擴展AI代理人硬體標準MHS",
       "link": "https://www.ithome.com.tw/news/181407",
@@ -1477,12 +1489,6 @@
       "link": "https://money.udn.com/money/story/5612/9885053",
       "source": "經濟日報",
       "pubDate": "2026-11-17T14:03:40.000Z"
-    },
-    {
-      "title": "邦睿生技 AI 精子檢測儀 獲國家藥物科技獎金質獎",
-      "link": "https://money.udn.com/money/story/5612/9884875",
-      "source": "經濟日報",
-      "pubDate": "2026-11-17T12:11:40.000Z"
     }
   ]
 }
