@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:23:39.930Z",
+  "updatedAt": "2026-12-17T20:10:31.322Z",
   "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · NEJM AI · WIRED · The Guardian · JAMA Network",
   "items": [
     {
@@ -19,6 +19,12 @@
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/transforming-benefits-administration-and-how-unified-data-can-aid-ai-readiness-and-deployment/",
       "source": "Becker's Hospital Review",
       "pubDate": "2026-12-17T17:58:03.000Z"
+    },
+    {
+      "title": "Tufts Medicine and GE HealthCare Announce 10-Year Care Alliance for Advanced, AI-Powered Imaging",
+      "link": "https://hitconsultant.net/2026/12/17/tufts-medicine-ge-healthcare-10-year-care-alliance-ai-powered-imaging/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-17T16:11:00.000Z"
     },
     {
       "title": "Texas hospital district credits Claude in $500K-plus cyberattack recovery",
@@ -43,6 +49,12 @@
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/epic-helps-shape-wisconsins-healthcare-ai-legislation/",
       "source": "Becker's Hospital Review",
       "pubDate": "2026-12-17T15:05:15.000Z"
+    },
+    {
+      "title": "Sharp HealthCare and WellStack Partner to Modernize Enterprise Data, Analytics, and Agentic AI",
+      "link": "https://hitconsultant.net/2026/12/17/sharp-healthcare-wellstack-partner-modernize-enterprise-data-analytics-agentic-ai/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-17T14:02:00.000Z"
     },
     {
       "title": "STAT+: Epic’s lobbying over AI laws in its home state",
