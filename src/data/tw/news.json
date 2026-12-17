@@ -1,12 +1,24 @@
 {
-  "updatedAt": "2026-12-17T07:46:04.370Z",
-  "source": "中央社·科技新報·健康醫療網·衛生福利部·食品藥物管理署",
+  "updatedAt": "2026-12-17T10:28:07.087Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 自由時報 · Heho健康",
   "items": [
     {
       "title": "Anthropic、Arm合作擴展AI代理人硬體標準MHS",
       "link": "https://www.ithome.com.tw/news/181407",
       "source": "iThome",
       "pubDate": "2026-12-17T10:12:51.000Z"
+    },
+    {
+      "title": "委任ChatGPT打官司！縮胸手術人妻告保險公司一審勝訴",
+      "link": "https://news.ltn.com.tw/news/world/breakingnews/5675850",
+      "source": "自由時報",
+      "pubDate": "2026-12-17T08:33:20.000Z"
+    },
+    {
+      "title": "MedTech醫療科技雙周報第54期：北榮結合Agentic AI與FHIR打造臨床AI助理，還用機器人串聯化療藥品調配與配送",
+      "link": "https://www.ithome.com.tw/news/181454",
+      "source": "iThome",
+      "pubDate": "2026-12-17T05:12:29.000Z"
     },
     {
       "title": "盼揪出罹癌、失智風險！ 中研院攜台大建亞洲最大蛋白質體庫",
@@ -1471,18 +1483,6 @@
       "link": "https://money.udn.com/money/story/5612/9884875",
       "source": "經濟日報",
       "pubDate": "2026-11-17T12:11:40.000Z"
-    },
-    {
-      "title": "台股特效藥挨轟失靈 金管會拋3觀察「密切注意」",
-      "link": "https://finance.ettoday.net/news/3273850",
-      "source": "ETtoday",
-      "pubDate": "2026-11-17T09:47:00.000Z"
-    },
-    {
-      "title": "Apple 想知道人們怎麼跟 AI 聊健康，20 萬人研究在美國開跑",
-      "link": "https://www.inside.com.tw/article/42933-apple-launches-research-study-to-explore-the-use-of-ai-for-health",
-      "source": "INSIDE",
-      "pubDate": "2026-11-17T08:04:00.000Z"
     }
   ]
 }
