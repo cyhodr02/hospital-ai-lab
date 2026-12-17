@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-17T04:55:45.590Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-17T05:51:59.812Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "전남대병원 올해의 10대 뉴스…1위는 'AI 대전환'",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424445",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-17T14:21:30.000Z"
+    },
+    {
+      "title": "국가AI전략위, AI 시대 민주주의 대응 방안 논의",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723436",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-17T14:00:00.000Z"
+    },
+    {
+      "title": "동아제약, '2026 소비자 ESG 혁신대상' 서비스혁신상 수상",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424440",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-17T13:56:08.000Z"
+    },
+    {
+      "title": "2027년 의료 AI, 기술 혁신 넘어 의료체계 재편의 동력으로",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243778",
+      "source": "라포르시안",
+      "pubDate": "2026-12-17T13:15:00.000Z"
+    },
     {
       "title": "구글, 제미나이가 10대 소녀에 가출 권유해 피소",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218544",
@@ -13,6 +37,12 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218543",
       "source": "AI타임스",
       "pubDate": "2026-12-17T12:40:33.000Z"
+    },
+    {
+      "title": "약사 국가시험 부정행위자 응시 제한 '더' 강화될까",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551591",
+      "source": "약사공론",
+      "pubDate": "2026-12-17T12:00:00.000Z"
     },
     {
       "title": "한국보건산업진흥원, '2025 바이오헬스산업백서' 발간",
@@ -176,13 +206,25 @@
       "source": "약사공론",
       "pubDate": "2026-12-17T05:53:00.000Z",
       "popular": true,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "화면 밖으로 나온 AI, 의료·일상 속으로…‘CES 2027’ 디지털 헬스 판도 바꾼다",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019093",
       "source": "의학신문",
       "pubDate": "2026-12-17T05:50:00.000Z"
+    },
+    {
+      "title": "서울성모병원, 정보보호 풀스택 및 AI 국제표준 인증 6종 동시 획득",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254361",
+      "source": "병원신문",
+      "pubDate": "2026-12-17T05:17:00.000Z"
+    },
+    {
+      "title": "대구디지털혁신진흥원, 의료AI 산업 생태계 확장 성과",
+      "link": "https://www.mk.co.kr/news/society/12236629",
+      "source": "매일경제",
+      "pubDate": "2026-12-17T05:12:55.000Z"
     },
     {
       "title": "분당차병원, AI 기반 경영혁신 가속",
@@ -250,7 +292,7 @@
       "source": "의학신문",
       "pubDate": "2026-12-16T21:35:46.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 7
     },
     {
       "title": "한독 이동국 상무, ‘2026 올해의 CIO상’ 수상",
@@ -6353,52 +6395,6 @@
       "link": "https://www.newsis.com/view/NISX20261127_0003886003",
       "source": "뉴시스",
       "pubDate": "2026-11-28T01:01:00.000Z"
-    },
-    {
-      "title": "류승민 서울의료원 과장, 보건의료기술진흥 유공 복지부 장관 표창",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017589",
-      "source": "의학신문",
-      "pubDate": "2026-11-27T21:43:43.000Z"
-    },
-    {
-      "title": "\"진단넘어 방사선 피폭 해결\"…의료AI의 새 도전[빠정예진]",
-      "link": "https://www.newsis.com/view/NISX20261127_0003886224",
-      "source": "뉴시스",
-      "pubDate": "2026-11-27T21:01:00.000Z"
-    },
-    {
-      "title": "수익화 압박 커진 의료 AI 시장…기술 전환까지 '이중고'",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172147",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-27T20:30:00.000Z"
-    },
-    {
-      "title": "대구가톨릭대학교의료원, Voice EMR 고도화",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253341",
-      "source": "병원신문",
-      "pubDate": "2026-11-27T18:52:13.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "신약은 팔고 플랫폼은 남긴다…이노보테라퓨틱스의 IPO 전략",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044993",
-      "source": "청년의사",
-      "pubDate": "2026-11-27T18:34:26.000Z",
-      "popular": true,
-      "rank": 5
-    },
-    {
-      "title": "복지부 산하 5개 공공기관, 자체감사 역량 강화 업무협약",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017581",
-      "source": "의학신문",
-      "pubDate": "2026-11-27T18:30:33.000Z"
-    },
-    {
-      "title": "고대안암병원 김재우 교수팀, 의료기술혁신학회 우수구연상 수상",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017580",
-      "source": "의학신문",
-      "pubDate": "2026-11-27T18:30:33.000Z"
     }
   ]
 }
