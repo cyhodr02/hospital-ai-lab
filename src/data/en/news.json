@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-17T21:15:32.987Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · WIRED · NEJM AI · Radiology Business · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-17T22:11:41.841Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · TechCrunch · NEJM AI · WIRED · HIT Consultant · The Guardian · Radiology Business · JAMA Network",
   "items": [
+    {
+      "title": "Oracle’s $28.2B Cerner bet: Where it stands today",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/oracles-28-2b-cerner-bet-where-it-stands-today/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-17T21:55:30.000Z"
+    },
+    {
+      "title": "Penn Medicine’s AI enables research without sharing patient records",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/penn-medicines-ai-enables-research-without-sharing-patient-records/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-17T21:42:12.000Z"
+    },
+    {
+      "title": "Why Do Feds Care About AI Researchers’ Sex Lives?",
+      "link": "https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/",
+      "source": "WIRED",
+      "pubDate": "2026-12-17T21:19:42.000Z"
+    },
     {
       "title": "6 revenue cycle company CEO moves in 2026",
       "link": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/6-revenue-cycle-company-ceo-moves-in-2026/",
