@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-17T22:11:41.841Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · TechCrunch · NEJM AI · WIRED · HIT Consultant · The Guardian · Radiology Business · JAMA Network",
+  "updatedAt": "2026-12-17T23:06:22.662Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · TechCrunch · WIRED · NEJM AI · The Guardian · JAMA Network",
   "items": [
+    {
+      "title": "SuperDial Raises $38.5M to Scale Its AI Platform for Healthcare Revenue Cycle Teams",
+      "link": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/superdial-raises-38-5m-to-scale-its-ai-platform-for-healthcare-revenue-cycle-teams/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-17T22:53:50.000Z"
+    },
     {
       "title": "Oracle’s $28.2B Cerner bet: Where it stands today",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/oracles-28-2b-cerner-bet-where-it-stands-today/",
@@ -139,12 +145,6 @@
       "link": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/why-revenue-cycle-ai-isnt-paying-off-yet-mckinsey/",
       "source": "Becker's Hospital Review",
       "pubDate": "2026-12-16T22:01:36.000Z"
-    },
-    {
-      "title": "SuperDial Raises $38.5M to Scale Its AI Platform for Healthcare Revenue Cycle Teams",
-      "link": "https://hitconsultant.net/2026/12/16/superdial-raises-38-5m-scale-ai-platform-healthcare-revenue-cycle-teams/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-12-16T21:44:04.000Z"
     },
     {
       "title": "Healthcare among 9 sectors in Missouri’s AI cyber emergency declaration",
