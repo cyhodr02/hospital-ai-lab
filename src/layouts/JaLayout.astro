@@ -16,6 +16,8 @@ import '../styles/ja-refresh.css';
 import ja from '../i18n/ja.json';
 import { growth } from '../i18n/growth';
 import navConfig from '../data/ja/content/nav.json';
+import LocaleNav from '../components/LocaleNav.astro';
+import { buildNavEntries } from '../data/nav-groups';
 import linkHealth from '../data/ja/link-health.json';
 import { lastModifiedForPath } from '../utils/git-lastmod.mjs';
 import { organizationShared } from '../utils/entity';
@@ -162,11 +164,8 @@ const nav = navConfig
     label: navLabels[item.key] ?? item.key,
   }));
 
-// 主従二段のメニュー(2026-10-31): 主要6項目を大きく、その他の資料を下の段に小さく出す。
-// 並び順と表示/非表示は、これまでどおり nav.json(管理画面)が決める。ここは段の振り分けだけ。
-const PRIMARY_KEYS = ['home', 'practice', 'subsidies', 'news', 'patients', 'blog'];
-const navPrimary = nav.filter((n) => PRIMARY_KEYS.includes(n.key));
-const navSecondary = nav.filter((n) => !PRIMARY_KEYS.includes(n.key));
+// 묶음 + 하위 항목 메뉴(2026-12-18, 한국어판과 같은 형태). 묶음 정의는 src/data/nav-groups.ts, 이름은 i18n의 navGroups.
+const navEntries = buildNavEntries(nav, (ja as any).navGroups ?? {});
 
 const isActive = (href: string) =>
   href === '/ja/' ? canonicalPath === '/ja/' : canonicalPath.startsWith(href);
@@ -391,41 +390,7 @@ const year = new Date().getFullYear();
       </div>
     </header>
 
-    <nav class="ja-nav" aria-label="メインメニュー">
-      <ul class="ja-nav-primary">
-        {
-          navPrimary.map((item) => (
-            <li>
-              <a
-                href={withBase(item.href)}
-                aria-current={isActive(item.href) ? 'page' : undefined}
-              >
-                {item.label}
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-      {
-        navSecondary.length > 0 && (
-          <div class="ja-nav-secondary">
-            <ul class="ja-nav-secondary-inner">
-              <li class="ja-nav-label">資料</li>
-              {navSecondary.map((item) => (
-                <li>
-                  <a
-                    href={withBase(item.href)}
-                    aria-current={isActive(item.href) ? 'page' : undefined}
-                  >
-                    {item.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )
-      }
-    </nav>
+    <LocaleNav locale="ja" cls="ja" entries={navEntries} homeHref="/ja/" currentPath={canonicalPath} label="メインメニュー" />
 
     {/* ホームなど、画面いっぱいの幅で見せたい帯(ヒーロー)用。使わないページでは何も出ない */}
     <slot name="hero" />

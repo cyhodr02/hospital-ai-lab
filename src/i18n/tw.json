@@ -22,7 +22,9 @@
     "nhiCardReception": "健保卡櫃檯應對",
     "cyberChecklist": "資安自我檢核",
     "templates": "使用規範範本",
-    "research": "醫療技術與論文"
+    "research": "醫療技術與論文",
+    "aiTools": "AI 工具搜尋",
+    "proposals": "新事業企劃案"
   },
   "footer": {
     "about": "關於作者",
@@ -181,5 +183,12 @@
       }
     ],
     "contactHeading": "聯絡方式"
+  },
+  "navGroups": {
+    "read": "閱讀",
+    "news": "最新消息",
+    "learn": "學習",
+    "practice": "實務與制度",
+    "tools": "AI 工具"
   }
 }

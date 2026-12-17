@@ -83,6 +83,8 @@ export function sourceFileForPath(pathname, base = '/') {
   // public/에 둔 정적 페이지
   if (path === '/ai-tools') return 'public/ai-tools';
   if (path === '/burnout-recovery-proposal.html') return 'public/burnout-recovery-proposal.html';
+  const proposalLang = path.match(new RegExp(`^/(${LOCALES})/burnout-recovery-proposal\\.html$`));
+  if (proposalLang) return `src/data/proposals/i18n/${proposalLang[1] === 'in' || proposalLang[1] === 'sg' || proposalLang[1] === 'ae' || proposalLang[1] === 'ie' ? 'en' : proposalLang[1]}.ts`;
 
   const dynamic = DYNAMIC_ROUTE_SOURCES.find((r) => r.pattern.test(path));
   if (dynamic) return dynamic.file;

@@ -24,7 +24,9 @@
     "mynumberReception": "マイナ保険証 窓口対応",
     "cyberChecklist": "サイバー自己点検",
     "templates": "院内ルール雛形",
-    "research": "医療技術・論文"
+    "research": "医療技術・論文",
+    "aiTools": "AIツール検索",
+    "proposals": "新規事業の企画案"
   },
   "footer": {
     "about": "運営者について",
@@ -204,5 +206,12 @@
     "pageLead": "医療AIの導入を検討する立場でよく出てくる疑問をまとめました。質問をクリックすると回答が開きます。",
     "notice": "回答は日本の制度を前提に記載しています。制度は改正されることがありますので、重要な判断の際は各出典の原文で最新の内容をご確認ください。",
     "countLabel": "掲載件数"
+  },
+  "navGroups": {
+    "read": "読みもの",
+    "news": "ニュース",
+    "learn": "学ぶ",
+    "practice": "実務・制度",
+    "tools": "AIツール"
   }
 }

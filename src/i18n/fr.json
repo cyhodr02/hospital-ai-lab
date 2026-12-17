@@ -24,7 +24,9 @@
     "dataChecklist": "Liste données",
     "templates": "Modèles",
     "series": "Séries d'articles",
-    "research": "Recherche médicale"
+    "research": "Recherche médicale",
+    "aiTools": "Recherche d'outils IA",
+    "proposals": "Projets de nouvelles activités"
   },
   "footer": {
     "about": "À propos",
@@ -195,5 +197,12 @@
     "whyBody": "Les attentes en matière de vie privée, les pratiques de sécurité et la façon dont les organisations adoptent l’IA évoluent plus vite que la presse médicale spécialisée ne peut le rapporter. Une grande partie de ce dont discutent d’abord les médias technologiques généralistes parvient aux hôpitaux quelques mois plus tard sous la forme d’une attente d’un régulateur ou d’une ligne d’un contrat fournisseur.",
     "sourcesTitle": "Sources",
     "empty": "Rien ici pour le moment."
+  },
+  "navGroups": {
+    "read": "Lire",
+    "news": "Actualités",
+    "learn": "Apprendre",
+    "practice": "Pratique et cadre",
+    "tools": "Outils IA"
   }
 }

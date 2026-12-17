@@ -1,0 +1,151 @@
+---
+// AI 도구 검색 화면 — 12개 언어판이 이 컴포넌트 하나를 쓴다(2026-12-18).
+// 검색 로직은 public/ai-tools/{app,search,data}.js(정적 파일, 한국어 문구를 키로 한 사전으로 번역),
+// 화면 틀(markup-ko.html)은 한국어 원본을 만들 때 그 판 언어로 바꿔 끼운다.
+// 번역은 src/data/ai-tools/i18n/*.ts. 한 키라도 빠지면 빌드가 멈춘다(한국어가 섞여 나가지 않게).
+import BaseLayout from '../layouts/BaseLayout.astro';
+import JaLayout from '../layouts/JaLayout.astro';
+import RuLayout from '../layouts/RuLayout.astro';
+import IdLayout from '../layouts/IdLayout.astro';
+import TwLayout from '../layouts/TwLayout.astro';
+import EnLayout from '../layouts/EnLayout.astro';
+import InLayout from '../layouts/InLayout.astro';
+import SgLayout from '../layouts/SgLayout.astro';
+import PhLayout from '../layouts/PhLayout.astro';
+import AeLayout from '../layouts/AeLayout.astro';
+import IeLayout from '../layouts/IeLayout.astro';
+import FrLayout from '../layouts/FrLayout.astro';
+import ViewCounts from './ViewCounts.astro';
+import markupKo from '../data/ai-tools/markup-ko.html?raw';
+import { getAiTools, LOCS, type Loc } from '../data/ai-tools';
+import '../styles/ai-tools.css';
+
+interface Props { loc: Loc }
+const { loc } = Astro.props;
+const isKo = loc === 'ko';
+const { page, map } = getAiTools(loc);
+
+const LAYOUT = { ko: BaseLayout, ja: JaLayout, ru: RuLayout, id: IdLayout, tw: TwLayout, en: EnLayout, in: InLayout, sg: SgLayout, ph: PhLayout, ae: AeLayout, ie: IeLayout, fr: FrLayout } as const;
+const Layout = LAYOUT[loc] as any;
+
+const SITE = 'https://hospital-ai-lab.com';
+const prefix = (l: Loc, p: string) => (l === 'ko' ? p : `/${l}${p}`);
+const myPath = prefix(loc, '/ai-tools/');
+const pathOf = Object.fromEntries(LOCS.map((l) => [l, prefix(l, '/ai-tools/')])) as Record<Loc, string>;
+const homeHref = isKo ? '/' : `/${loc}/`;
+
+// ── 화면 틀 번역 ──
+const escAttr = (s: string) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;');
+const escText = (s: string) => s.replace(/&(?!(?:amp|lt|gt|quot|#\d+);)/g, '&amp;');
+const lookup = (k: string) => {
+  const v = map.get(k.trim());
+  if (v === undefined) throw new Error(`AI 도구 번역 누락(화면 틀): ${loc} «${k.trim()}»`);
+  return v;
+};
+let markup = markupKo;
+if (!isKo) {
+  markup = markup
+    .replace(/<!--[\s\S]*?-->/g, '')
+    .replace(/>([^<>]*[가-힣][^<>]*)</g, (_m, t: string) => '>' + t.replace(t.trim(), escText(lookup(t))) + '<')
+    .replace(/(placeholder|title|aria-label)="([^"]*[가-힣][^"]*)"/g, (_m, a: string, v: string) => `${a}="${escAttr(lookup(v))}"`);
+  if (/[가-힣]/.test(markup)) throw new Error(`AI 도구 화면 틀에 한국어가 남음: ${loc}`);
+}
+
+// ── 구조화 데이터 ──
+const url = `${SITE}${myPath}`;
+const faqNode = {
+  '@type': 'FAQPage',
+  '@id': `${url}#faq`,
+  mainEntity: page.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
+};
+const appNode = {
+  '@type': 'WebApplication',
+  '@id': `${url}#app`,
+  name: page.crumb,
+  url,
+  applicationCategory: 'UtilitiesApplication',
+  operatingSystem: 'Web',
+  inLanguage: page.locale,
+  isAccessibleForFree: true,
+  offers: { '@type': 'Offer', price: '0', priceCurrency: 'KRW' },
+  publisher: { '@id': `${SITE}/#organization` },
+};
+const graph = isKo
+  ? [
+      { '@type': 'WebPage', '@id': url, url, name: page.title, description: page.description, inLanguage: page.locale, isPartOf: { '@type': 'WebSite', name: '병원 AI 연구소', url: `${SITE}/` } },
+      { ...appNode, publisher: { '@type': 'Organization', name: '병원 AI 연구소', url: `${SITE}/` } },
+      { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: page.crumbHome, item: `${SITE}/` }, { '@type': 'ListItem', position: 2, name: page.crumb, item: url }] },
+      faqNode,
+    ]
+  : [appNode, faqNode]; // WebPage·BreadcrumbList는 각 언어판 레이아웃이 만든다
+const ld = JSON.stringify({ '@context': 'https://schema.org', '@graph': graph });
+
+// ── 소개·FAQ ──
+const about = page.aboutIntro.replace('{checklist}', prefix(loc, '/checklist/')).replace('{judge}', prefix(loc, '/ai-judge/'));
+
+// ── 화면에 넘기는 사전 ──
+const ait = JSON.stringify({ lang: loc === 'in' || loc === 'sg' || loc === 'ae' || loc === 'ie' ? 'en' : loc, locale: page.locale, dict: Object.fromEntries(map) }).replace(/</g, '\\u003c');
+
+// ── 레이아웃에 넘기는 값 ──
+const others = Object.fromEntries(LOCS.filter((l) => l !== loc && l !== 'ko').map((l) => [`${l}Path`, pathOf[l]]));
+const layoutProps: Record<string, any> = isKo
+  ? { title: page.title, description: page.description, alternates: Object.fromEntries(LOCS.filter((l) => l !== 'ko').map((l) => [l, pathOf[l]])) }
+  : { title: page.title, description: page.description, crumb: page.crumb, koPath: pathOf.ko, ...others };
+
+// 다른 언어판 레이아웃에서 본문 변수 이름만 바꿔 색을 따라가게 한다.
+const v = (n: string) => `var(--${loc}-${n})`;
+const foreignStyle = isKo ? undefined :
+  `--color-bg:${v('base')};--color-surface:${v('surface')};--color-surface-2:${v('surface')};--color-text:${v('text')};--color-heading:${v('text')};--color-muted:${v('text-sub')};--color-border:${v('border')};--color-primary:${v('primary')};--color-primary-strong:${v('primary-dk')};--color-primary-soft:${v('surface')};--color-primary-border:${v('border')};--btn-bg:${v('btn-bg')};--btn-bg-hover:${v('btn-bg-hover')};--btn-fg:${v('btn-fg')}`;
+---
+
+<Layout {...layoutProps}>
+  <script type="application/ld+json" is:inline set:html={ld}></script>
+  <div class:list={['aitools-wrap', isKo ? 'container' : 'aitools-foreign']} style={foreignStyle}>
+    <header class={isKo ? 'page-head' : 'aitools-head'}>
+      <h1>{page.h1[0]}<em>{page.h1[1]}</em>{page.h1[2]}</h1>
+      <p class={isKo ? 'lead' : 'aitools-lead'} id="heroSub"></p>
+      <p class="lab-links"><a href={homeHref}>{page.home}</a> <span class="views" data-view-path={myPath} hidden></span></p>
+    </header>
+    <div id="aitools">
+      <div class="lab-note" set:html={page.notice} />
+      <Fragment set:html={markup} />
+      <p class="foot-note" set:html={page.footNote} />
+    </div>
+    <section class="lab-about" aria-labelledby="aboutTitle">
+      <h2 id="aboutTitle">{page.aboutTitle}</h2>
+      <p set:html={about} />
+      <ul>
+        {page.examples.map(([q, d]) => (
+          <li><a href={`#q=${encodeURIComponent(q).replace(/%20/g, '+')}`}>{q}</a> · {d}</li>
+        ))}
+      </ul>
+      <h2>{page.faqTitle}</h2>
+      {page.faq.map(([q, a]) => (<><h3>{q}</h3><p>{a}</p></>))}
+    </section>
+  </div>
+  <ViewCounts loc={loc} />
+  <script is:inline set:html={`window.AIT=${ait};`}></script>
+  <script is:inline src="/ai-tools/data.js"></script>
+  <script is:inline>document.getElementById('asOf').textContent=new Date(window.PORTAL_DATA.generated).toLocaleDateString(window.AIT.locale,{timeZone:'Asia/Seoul'});</script>
+  <script is:inline src="/ai-tools/search.js"></script>
+  <script is:inline src="/ai-tools/app.js"></script>
+  <script is:inline>
+    // 예시 링크를 누르면 검색창에 넣고 위로 올라간다
+    document.querySelectorAll('.lab-about a[href^="#q="]').forEach(function(l){l.addEventListener('click',function(e){e.preventDefault();var q=document.getElementById('q');q.value=l.textContent;q.dispatchEvent(new Event('input',{bubbles:true}));window.scrollTo(0,0);});});
+  </script>
+</Layout>
+
+<style is:global>
+  /* 외국어판 레이아웃 안에서: 사이드바를 접고 도구 화면을 넓게 쓴다 */
+  [class$='-shell']:has(.aitools-foreign) { display: block; }
+  [class$='-shell']:has(.aitools-foreign) > aside { display: none; }
+  [class$='-shell']:has(.aitools-foreign) > main { max-width: none; width: 100%; }
+  .aitools-foreign { max-width: 1180px; margin: 0 auto; padding: 0 0 3rem; }
+  .aitools-foreign .aitools-head { padding: 1rem 0 .5rem; }
+  .aitools-foreign .aitools-head h1 { font-size: clamp(1.5rem, 1.2rem + 1.5vw, 2.2rem); line-height: 1.3; margin: 0 0 .5rem; }
+  .aitools-foreign .aitools-head h1 em { font-style: normal; color: var(--color-primary); }
+  .aitools-foreign .aitools-lead { margin: .25rem 0 .5rem; max-width: 52rem; color: var(--color-muted); }
+  .aitools-foreign .lab-links { margin: .5rem 0 1rem; font-size: .9rem; color: var(--color-muted); }
+  .aitools-foreign #aitools { font-family: inherit; font-size: 14.5px; }
+  .aitools-foreign .lab-about { max-width: 52rem; margin: 2.5rem 0 0; line-height: 1.75; }
+</style>

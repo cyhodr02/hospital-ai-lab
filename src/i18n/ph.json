@@ -24,7 +24,9 @@
     "dataChecklist": "Checklist ng datos",
     "templates": "Mga template",
     "series": "Serye ng artikulo",
-    "research": "Medical research"
+    "research": "Medical research",
+    "aiTools": "Paghahanap ng AI tool",
+    "proposals": "Mga panukalang bagong negosyo"
   },
   "footer": {
     "about": "Tungkol sa amin",
@@ -196,5 +198,12 @@
     "whyBody": "Mas mabilis magbago ang inaasahan sa privacy ng datos, ang praktika sa seguridad at ang paraan ng pag-aampon ng AI ng mga organisasyon kaysa maiulat ng espesyalistang medical press. Karamihan sa pinag-uusapan muna ng pangkalahatang media ng teknolohiya ay darating sa mga ospital makalipas ang ilang buwan bilang inaasahan ng regulator o linya sa kontrata ng vendor.",
     "sourcesTitle": "Mga pinagmulan",
     "empty": "Wala pang laman."
+  },
+  "navGroups": {
+    "read": "Basahin",
+    "news": "Balita",
+    "learn": "Matuto",
+    "practice": "Praktika at patakaran",
+    "tools": "Mga AI tool"
   }
 }

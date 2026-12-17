@@ -23,7 +23,9 @@
     "rmeChecklist": "Daftar periksa RME",
     "cyberChecklist": "Daftar periksa keamanan data",
     "templates": "Contoh kebijakan",
-    "research": "Teknologi & riset medis"
+    "research": "Teknologi & riset medis",
+    "aiTools": "Pencarian alat AI",
+    "proposals": "Usulan bisnis baru"
   },
   "footer": {
     "about": "Tentang Penulis",
@@ -193,5 +195,12 @@
     "whyBody": "Aturan pelindungan data pribadi, pendekatan keamanan informasi, dan praktik penerapan AI di organisasi berubah lebih cepat daripada yang sempat ditulis media kesehatan. Banyak hal yang mula-mula dibahas di media teknologi umum, beberapa bulan kemudian sampai ke rumah sakit dalam bentuk persyaratan regulator atau butir dalam proposal vendor.",
     "sourcesTitle": "Sumber",
     "empty": "Belum ada materi."
+  },
+  "navGroups": {
+    "read": "Bacaan",
+    "news": "Kabar",
+    "learn": "Belajar",
+    "practice": "Praktik & regulasi",
+    "tools": "Alat AI"
   }
 }

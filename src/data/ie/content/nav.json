@@ -118,5 +118,15 @@
     "href": "/ie/templates/",
     "key": "templates",
     "enabled": true
+  },
+  {
+    "href": "/ie/ai-tools/",
+    "key": "aiTools",
+    "enabled": true
+  },
+  {
+    "href": "/ie/proposals/",
+    "key": "proposals",
+    "enabled": true
   }
 ]

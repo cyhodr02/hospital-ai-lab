@@ -19,6 +19,8 @@ import '../styles/en-luxe.css';
 import en from '../i18n/en.json';
 import { growth } from '../i18n/growth';
 import navConfig from '../data/en/content/nav.json';
+import LocaleNav from '../components/LocaleNav.astro';
+import { buildNavEntries } from '../data/nav-groups';
 import linkHealth from '../data/en/link-health.json';
 import lawWatch from '../data/en/law-watch.json';
 import { lastModifiedForPath } from '../utils/git-lastmod.mjs';
@@ -166,10 +168,8 @@ const nav = navConfig
     label: navLabels[item.key] ?? item.key,
   }));
 
-// Two-level menu: 6 primary items shown large, the rest in a second row.
-const PRIMARY_KEYS = ['home', 'practice', 'govSupport', 'news', 'patients', 'blog'];
-const navPrimary = nav.filter((n) => PRIMARY_KEYS.includes(n.key));
-const navSecondary = nav.filter((n) => !PRIMARY_KEYS.includes(n.key));
+// 묶음 + 하위 항목 메뉴(2026-12-18, 한국어판과 같은 형태). 묶음 정의는 src/data/nav-groups.ts, 이름은 i18n의 navGroups.
+const navEntries = buildNavEntries(nav, (en as any).navGroups ?? {});
 
 const isActive = (href: string) =>
   href === '/en/' ? canonicalPath === '/en/' : canonicalPath.startsWith(href);
@@ -393,35 +393,7 @@ const year = new Date().getFullYear();
       </div>
     </header>
 
-    <nav class="en-nav" aria-label="Main menu">
-      <ul class="en-nav-primary">
-        {
-          navPrimary.map((item) => (
-            <li>
-              <a href={withBase(item.href)} aria-current={isActive(item.href) ? 'page' : undefined}>
-                {item.label}
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-      {
-        navSecondary.length > 0 && (
-          <div class="en-nav-secondary">
-            <ul class="en-nav-secondary-inner">
-              <li class="en-nav-label">More</li>
-              {navSecondary.map((item) => (
-                <li>
-                  <a href={withBase(item.href)} aria-current={isActive(item.href) ? 'page' : undefined}>
-                    {item.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )
-      }
-    </nav>
+    <LocaleNav locale="en" cls="en" entries={navEntries} homeHref="/en/" currentPath={canonicalPath} label="Main menu" />
 
     {/* Full-width slot (home hero). Pages that do not use it render nothing. */}
     <slot name="hero" />

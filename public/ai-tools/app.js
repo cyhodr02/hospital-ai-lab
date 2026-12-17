@@ -2,15 +2,36 @@
 (() => {
   'use strict';
 
+  // ── 다국어(2026-12-18) ── 한국어 문구가 곧 사전의 키다. 사전에 없으면 한국어 그대로 보인다.
+  const AIT = window.AIT || {};
+  const LANG = AIT.lang || 'ko';
+  const LOCALE = AIT.locale || 'ko-KR';
+  const DICT = AIT.dict || {};
+  const T = (ko, v) => {
+    let r = Object.prototype.hasOwnProperty.call(DICT, ko) ? DICT[ko] : ko;
+    if (v) r = r.replace(/\{(\w+)\}/g, (m, k) => (k in v ? v[k] : m));
+    return r;
+  };
+  const hasKoStr = x => /[가-힣]/.test(x);
+
   const DATA = window.PORTAL_DATA;
-  const CATS = DATA.categories;
-  const GOALS = DATA.goals;
+  const CATS = {}; for (const [k, v] of Object.entries(DATA.categories)) CATS[k] = T(v);
+  const GOALS = {}; for (const [k, v] of Object.entries(DATA.goals)) GOALS[k] = T(v);
   // 자동 수집분(짧은 배열 형식)을 큐레이션과 같은 모양으로 펼침
   const AUTO = (DATA.auto || []).map(a => ({
-    id: a[0], name: a[0].split('/')[1], cat: a[1], summary: a[2] || '(설명 없음)', features: [], tags: a[9] || [], platforms: a[13] || [],
+    id: a[0], name: a[0].split('/')[1], cat: a[1], summary: a[2] || T('(설명 없음)'), features: [], tags: a[9] || [], platforms: a[13] || [],
     install: null, difficulty: 0, requires: [], goals: a[12] || [], audience: [], description: '', stars: a[3], forks: a[4],
     created: a[5], pushed: a[6], license: a[7], language: a[8], topics: a[9] || [], homepage: a[10], archived: false, issues: a[11], auto: true,
   }));
+  // 한국어 설명은 큐레이션 항목에만 있다. 외국어판에서는 한국어 문장 대신 저장소의 영어 원문 설명을 보여 준다.
+  if (LANG !== 'ko') {
+    for (const it of DATA.items) {
+      if (it.description) { it.summary = it.description; it.description = ''; }
+      else if (hasKoStr(it.summary)) it.summary = '';
+      it.features = [];
+      it.requires = (it.requires || []).filter(r => !hasKoStr(r));
+    }
+  }
   const ITEMS = [...DATA.items, ...AUTO];
   const BY_ID = new Map(ITEMS.map(it => [it.id.toLowerCase(), it]));
   const DAY = 86400000;
@@ -18,13 +39,13 @@
   const PAGE = 60;
 
   const LABELS = {
-    audience: { dev: '개발자', nondev: '비개발자·입문자', designer: '디자이너', researcher: '연구자·분석가' },
-    difficulty: { 1: '쉬움 — 명령 한 줄/앱 설치', 2: '보통 — 환경 준비 필요', 3: '어려움 — GPU·서버·설정 많음', 0: '미확인 (자동 수집)' },
-    diffShort: { 1: '쉬움', 2: '보통', 3: '어려움', 0: '미확인' },
-    source: { curated: '큐레이션 (한국어 설명·설치법)', auto: '자동 수집 (GitHub 토픽)' },
-    status: { active: '활발 (30일 내 업데이트)', slow: '가끔 업데이트 (6개월 내)', stale: '업데이트 정체 (6개월+)', archived: '보관됨 (개발 중단)' },
-    statusShort: { active: '● 활발', slow: '● 가끔 업데이트', stale: '● 정체', archived: '■ 보관됨' },
-    license: { free: '자유롭게 사용 (MIT·Apache·BSD)', copyleft: '공개 의무 (GPL·AGPL)', other: '기타·확인 필요' },
+    audience: { dev: T('개발자'), nondev: T('비개발자·입문자'), designer: T('디자이너'), researcher: T('연구자·분석가') },
+    difficulty: { 1: T('쉬움 — 명령 한 줄/앱 설치'), 2: T('보통 — 환경 준비 필요'), 3: T('어려움 — GPU·서버·설정 많음'), 0: T('미확인 (자동 수집)') },
+    diffShort: { 1: T('쉬움'), 2: T('보통'), 3: T('어려움'), 0: T('미확인') },
+    source: { curated: T('큐레이션 (한국어 설명·설치법)'), auto: T('자동 수집 (GitHub 토픽)') },
+    status: { active: T('활발 (30일 내 업데이트)'), slow: T('가끔 업데이트 (6개월 내)'), stale: T('업데이트 정체 (6개월+)'), archived: T('보관됨 (개발 중단)') },
+    statusShort: { active: T('● 활발'), slow: T('● 가끔 업데이트'), stale: T('● 정체'), archived: T('■ 보관됨') },
+    license: { free: T('자유롭게 사용 (MIT·Apache·BSD)'), copyleft: T('공개 의무 (GPL·AGPL)'), other: T('기타·확인 필요') },
   };
   const STAR_STEPS = [0, 1000, 5000, 10000, 30000, 50000, 100000];
   // ── 유틸 ──
@@ -32,15 +53,15 @@
   const $$ = (s, el = document) => [...el.querySelectorAll(s)];
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const days = iso => Math.max(0, (NOW - new Date(iso).getTime()) / DAY);
-  const fmtNum = n => (n ?? 0).toLocaleString('ko-KR');
-  const fmtShort = n => n >= 10000 ? `${(n / 10000).toFixed(n >= 100000 ? 0 : 1)}만` : fmtNum(n);
+  const fmtNum = n => (n ?? 0).toLocaleString(LOCALE);
+  const fmtShort = n => LANG === 'ko' ? (n >= 10000 ? `${(n / 10000).toFixed(n >= 100000 ? 0 : 1)}만` : fmtNum(n)) : new Intl.NumberFormat(LOCALE, { notation: 'compact', maximumFractionDigits: 1 }).format(n ?? 0);
   const fmtDate = iso => { const d = new Date(iso); return `${d.getFullYear()}.${String(d.getMonth() + 1).padStart(2, '0')}.${String(d.getDate()).padStart(2, '0')}`; };
   const ago = iso => {
     const d = days(iso);
-    if (d < 1) return '오늘';
-    if (d < 31) return `${Math.floor(d)}일 전`;
-    if (d < 365) return `${Math.floor(d / 30.4)}개월 전`;
-    return `${(d / 365).toFixed(1)}년 전`;
+    if (d < 1) return T('오늘');
+    if (d < 31) return T('{n}일 전', { n: Math.floor(d) });
+    if (d < 365) return T('{n}개월 전', { n: Math.floor(d / 30.4) });
+    return T('{n}년 전', { n: (d / 365).toFixed(1) });
   };
   const velocity = it => it.stars / Math.max(1, days(it.created));
   const statusOf = it => it.archived ? 'archived' : days(it.pushed) <= 30 ? 'active' : days(it.pushed) <= 180 ? 'slow' : 'stale';
@@ -60,7 +81,7 @@
   async function copy(text) {
     try { await navigator.clipboard.writeText(text); }
     catch { const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
-    toast('복사했어요 — 터미널에 붙여넣으세요');
+    toast(T('복사했어요 — 터미널에 붙여넣으세요'));
   }
 
   // ── 검색 인덱스 ──
@@ -70,7 +91,7 @@
     it._status = statusOf(it);
     it._license = licenseGroup(it.license);
     it._year = yearGroup(it.created);
-    it._lang = it.language || '기타';
+    it._lang = it.language || T('기타');
     it._source = it.auto ? 'auto' : 'curated';
     it._hay = {
       name: `${it.name} ${it.id}`.toLowerCase(),
@@ -162,7 +183,7 @@
       case 'audience': return Object.entries(LABELS.audience);
       case 'difficulty': return ['1', '2', '3', '0'].map(k => [k, LABELS.difficulty[k]]);
       case 'status': return Object.entries(LABELS.status);
-      case 'year': return ['2026', '2025', '2024', '2023 이전'].map(y => [y, y === '2023 이전' ? y : `${y}년`]);
+      case 'year': return ['2026', '2025', '2024', '2023 이전'].map(y => [y, y === '2023 이전' ? T('2023 이전') : T('{y}년', { y })]);
       case 'license': return Object.entries(LABELS.license);
       case 'lang': {
         const c = {}; ITEMS.forEach(it => c[it._lang] = (c[it._lang] || 0) + 1);
@@ -190,7 +211,7 @@
     $('#goalChips').innerHTML = Object.entries(GOALS).map(([k, v]) =>
       `<button class="chip ${state.goals.has(k) ? 'on' : ''}" data-goal="${k}">${esc(v)}<span class="n">${gc[k] || 0}</span></button>`).join('');
     $('#f-stars').value = state.minStars;
-    $('#f-stars-label').textContent = state.minStars ? `${fmtNum(STAR_STEPS[state.minStars])}+` : '제한 없음';
+    $('#f-stars-label').textContent = state.minStars ? `${fmtNum(STAR_STEPS[state.minStars])}+` : T('제한 없음');
   }
   function matchesExceptGoals(it) {
     const g = state.goals; state.goals = new Set();
@@ -198,11 +219,11 @@
   }
   function renderActive() {
     const chips = [];
-    if (state.q) chips.push(['q', '', `검색: ${state.q}`]);
+    if (state.q) chips.push(['q', '', T('검색: {q}', { q: state.q })]);
     state.goals.forEach(g => chips.push(['goal', g, GOALS[g]]));
     for (const f of FACETS) state[f].forEach(v => {
       const lab = (facetOptions(f).find(o => o[0] === v) || [v, v])[1];
-      chips.push([f, v, f === 'difficulty' ? `난이도 ${LABELS.diffShort[v]}` : lab]);
+      chips.push([f, v, f === 'difficulty' ? T('난이도 {d}', { d: LABELS.diffShort[v] }) : lab]);
     });
     if (state.minStars) chips.push(['stars', '', `★ ${fmtNum(STAR_STEPS[state.minStars])}+`]);
     $('#activeFilters').innerHTML = chips.map(([f, v, l]) => `<button class="af" data-f="${f}" data-v="${esc(v)}">${esc(l)}</button>`).join('');
@@ -214,16 +235,16 @@
       <span class="badge cat">${esc(CATS[it.cat])}</span>
       <span class="badge st-${it._status}" title="${esc(LABELS.status[it._status])}">${LABELS.statusShort[it._status]}</span>
       ${isNew(it) ? '<span class="badge new">NEW</span>' : ''}
-      ${it.auto ? '<span class="badge auto" title="GitHub 토픽으로 자동 수집·분류된 저장소입니다">자동 수집</span>'
-        : `<span class="badge auto" title="출처와 하나하나 대조하지 않은 자동 정리 참고 정보입니다">참고 정보</span><span class="badge" title="설치 난이도">난이도 ${LABELS.diffShort[it.difficulty]}</span>`}
+      ${it.auto ? `<span class="badge auto" title="${esc(T('GitHub 토픽으로 자동 수집·분류된 저장소입니다'))}">${esc(T('자동 수집'))}</span>`
+        : `<span class="badge auto" title="${esc(T('출처와 하나하나 대조하지 않은 자동 정리 참고 정보입니다'))}">${esc(T('참고 정보'))}</span><span class="badge" title="${esc(T('설치 난이도'))}">${esc(T('난이도 {d}', { d: LABELS.diffShort[it.difficulty] }))}</span>`}
     </div>`;
   }
   // 설명엔 없고 README에만 근거가 있거나, 근거가 약해 '더 보기'로 펼친 결과임을 알려 줌
   function findHint(it) {
     if (!state.q || !curScores) return '';
     const tags = [];
-    if (curScores.more.has(it)) tags.push('근거가 약한 결과');
-    if (curScores.via.has(it)) tags.push('README에서 찾음');
+    if (curScores.more.has(it)) tags.push(T('근거가 약한 결과'));
+    if (curScores.via.has(it)) tags.push(T('README에서 찾음'));
     return tags.length ? `<div class="find-hint">${tags.map(esc).join(' · ')}</div>` : '';
   }
   function card(it) {
@@ -235,7 +256,7 @@
           <h3 data-open="${esc(it.id)}">${esc(it.name)}</h3>
           <a class="repo" href="https://github.com/${esc(it.id)}" target="_blank" rel="noopener">${esc(it.id)}</a>
         </div>
-        <button class="fav-btn ${fav ? 'on' : ''}" data-fav="${esc(it.id)}" title="즐겨찾기">${fav ? '★' : '☆'}</button>
+        <button class="fav-btn ${fav ? 'on' : ''}" data-fav="${esc(it.id)}" title="${esc(T('즐겨찾기'))}">${fav ? '★' : '☆'}</button>
       </div>
       ${badges(it)}
       ${findHint(it)}
@@ -243,27 +264,27 @@
       ${it.auto
         ? (it.topics.length ? `<div class="topics">${it.topics.slice(0, 7).map(t => `<span>${esc(t)}</span>`).join('')}</div>` : '')
         : `<ul class="features">${it.features.slice(0, 3).map(f => `<li>${esc(f)}</li>`).join('')}</ul>`}
-      ${it.platforms.length ? `<div class="compat">호환: ${it.platforms.slice(0, 5).map(p => `<span>${esc(p)}</span>`).join('')}</div>` : ''}
+      ${it.platforms.length ? `<div class="compat">${esc(T('호환:'))} ${it.platforms.slice(0, 5).map(p => `<span>${esc(p)}</span>`).join('')}</div>` : ''}
       <div class="meta">
         <span class="stars" title="${fmtNum(it.stars)}">★ <b>${fmtShort(it.stars)}</b></span>
-        <span title="저장소 생성 후 하루 평균 별">🔥 하루 ${fmtNum(Math.round(velocity(it)))}</span>
-        <span title="저장소 생성일">출시 ${fmtDate(it.created)}</span>
-        <span title="${fmtDate(it.pushed)}">업데이트 ${ago(it.pushed)}</span>
+        <span title="${esc(T('저장소 생성 후 하루 평균 별'))}">🔥 ${esc(T('하루'))} ${fmtNum(Math.round(velocity(it)))}</span>
+        <span title="${esc(T('저장소 생성일'))}">${esc(T('출시'))} ${fmtDate(it.created)}</span>
+        <span title="${fmtDate(it.pushed)}">${esc(T('업데이트'))} ${ago(it.pushed)}</span>
         ${it.language ? `<span>${esc(it.language)}</span>` : ''}
-        <span>${esc(it.license && it.license !== 'NOASSERTION' ? it.license : '라이선스 확인')}</span>
+        <span>${esc(it.license && it.license !== 'NOASSERTION' ? it.license : T('라이선스 확인'))}</span>
       </div>
       <div class="card-actions">
-        <button class="btn primary" data-open="${esc(it.id)}">상세·설치법</button>
-        ${isCmd(it.install) ? `<button class="btn" data-copy="${esc(copyable(it.install))}" title="${esc(copyable(it.install))}">⧉ 설치 명령</button>`
-          : it.auto ? `<button class="btn" data-readme-inline="${esc(it.id)}">설치 명령 찾기</button>` : ''}
-        <label class="cmp-check"><input type="checkbox" data-cmp="${esc(it.id)}" ${inCmp ? 'checked' : ''}>비교</label>
+        <button class="btn primary" data-open="${esc(it.id)}">${esc(T('상세·설치법'))}</button>
+        ${isCmd(it.install) ? `<button class="btn" data-copy="${esc(copyable(it.install))}" title="${esc(copyable(it.install))}">⧉ ${esc(T('설치 명령'))}</button>`
+          : it.auto ? `<button class="btn" data-readme-inline="${esc(it.id)}">${esc(T('설치 명령 찾기'))}</button>` : ''}
+        <label class="cmp-check"><input type="checkbox" data-cmp="${esc(it.id)}" ${inCmp ? 'checked' : ''}>${esc(T('비교'))}</label>
       </div>
     </article>`;
   }
   function table(list) {
     const th = (k, l) => `<th data-sort="${k}">${l}${state.sort === k ? ' ▾' : ''}</th>`;
     return `<div class="table-wrap"><table class="tbl"><thead><tr>
-      ${th('name', '이름')}<th>분류</th><th>무엇을 하나요</th>${th('stars', '별')}${th('velocity', '하루 별')}${th('created', '출시')}${th('pushed', '업데이트')}${th('easy', '난이도')}<th>라이선스</th><th></th>
+      ${th('name', T('이름'))}<th>${T('분류')}</th><th>${T('무엇을 하나요')}</th>${th('stars', T('별'))}${th('velocity', T('하루 별'))}${th('created', T('출시'))}${th('pushed', T('업데이트'))}${th('easy', T('난이도 열'))}<th>${T('라이선스')}</th><th></th>
     </tr></thead><tbody>${list.map(it => `<tr>
       <td><div class="t-name" data-open="${esc(it.id)}">${esc(it.name)}</div><span class="repo">${esc(it.id)}</span></td>
       <td><span class="badge cat">${esc(CATS[it.cat])}</span></td>
@@ -278,23 +299,25 @@
     </tr>`).join('')}</tbody></table></div>`;
   }
 
-  const EXAMPLES = ['AI 티 안나는 글', '토큰 아끼는 플러그인', 'PPT 만들어주는', '회의록 자동으로', '내 컴퓨터에서 무료로', '사이트 정보 긁어오기', '목소리 복제', '코딩 몰라도 앱 만들기'];
+  const EXAMPLES = LANG === 'ko'
+    ? ['AI 티 안나는 글', '토큰 아끼는 플러그인', 'PPT 만들어주는', '회의록 자동으로', '내 컴퓨터에서 무료로', '사이트 정보 긁어오기', '목소리 복제', '코딩 몰라도 앱 만들기']
+    : ['meeting notes', 'speech to text', 'PDF question answering', 'run locally free', 'web scraping', 'slide generator', 'image generation', 'voice cloning'];
   function renderInterp() {
     const box = $('#interp');
     if (!state.q) {
-      box.innerHTML = `<span class="ip-label">이렇게도 찾아져요:</span>${EXAMPLES.map(e => `<button class="ip-ex" data-example="${esc(e)}">${esc(e)}</button>`).join('')}`;
+      box.innerHTML = `<span class="ip-label">${esc(T('이렇게도 찾아져요:'))}</span>${EXAMPLES.map(e => `<button class="ip-ex" data-example="${esc(e)}">${esc(e)}</button>`).join('')}`;
       return;
     }
     const a = engine.analyze(state.q);
     const parts = [];
     a.intents.forEach(k => parts.push(`<span class="ip-intent">${esc(k)}</span>`));
     a.groups.filter(g => !g.intent).forEach(g => parts.push(`<span class="ip-word">${esc(g.label)}</span>`));
-    let html = parts.length ? `<span class="ip-label">이렇게 이해했어요:</span>${parts.join('<span class="ip-plus">+</span>')}` : '';
-    if (a.fixes.length) html += `<span class="ip-note">오타 교정: ${a.fixes.map(([f, t]) => `${esc(f)} → <b>${esc(t)}</b>`).join(', ')}</span>`;
-    if (a.ignored.length) html += `<span class="ip-note">찾지 못한 말: ${a.ignored.map(esc).join(', ')}</span>`;
+    let html = parts.length ? `<span class="ip-label">${esc(T('이렇게 이해했어요:'))}</span>${parts.join('<span class="ip-plus">+</span>')}` : '';
+    if (a.fixes.length) html += `<span class="ip-note">${esc(T('오타 교정:'))} ${a.fixes.map(([f, t]) => `${esc(f)} → <b>${esc(t)}</b>`).join(', ')}</span>`;
+    if (a.ignored.length) html += `<span class="ip-note">${esc(T('찾지 못한 말:'))} ${a.ignored.map(esc).join(', ')}</span>`;
     const relaxed = engine.run(state.q).relaxed || [];
-    if (relaxed.length) html += `<span class="ip-note">조건을 <b>모두</b> 만족하는 결과는 없어서 <b>${relaxed.map(esc).join(', ')}</b> 조건은 빼고 보여드려요</span>`;
-    if (!a.groups.length && state.q.trim()) html = `<span class="ip-note">구체적인 단어가 없어서 전체를 보여드려요. 예: ${EXAMPLES.slice(0, 3).map(e => `<button class="ip-ex" data-example="${esc(e)}">${esc(e)}</button>`).join('')}</span>`;
+    if (relaxed.length) html += `<span class="ip-note">${T('조건을 <b>모두</b> 만족하는 결과는 없어서 <b>{c}</b> 조건은 빼고 보여드려요', { c: relaxed.map(esc).join(', ') })}</span>`;
+    if (!a.groups.length && state.q.trim()) html = `<span class="ip-note">${esc(T('구체적인 단어가 없어서 전체를 보여드려요. 예:'))} ${EXAMPLES.slice(0, 3).map(e => `<button class="ip-ex" data-example="${esc(e)}">${esc(e)}</button>`).join('')}</span>`;
     box.innerHTML = html;
   }
 
@@ -308,7 +331,7 @@
     $('#list').insertAdjacentHTML('beforeend', chunk.map(card).join(''));
     const rest = lastList.length - state.limit;
     $('#more').hidden = rest <= 0;
-    $('#more').textContent = `더 보기 (${fmtNum(rest)}개 남음)`;
+    $('#more').textContent = T('더 보기 ({n}개 남음)', { n: fmtNum(rest) });
     renderWeakMore(rest);
   }
   // 기본 결과를 다 본 뒤에, 숨겨 둔 '근거가 약한 결과'를 펼치는 버튼
@@ -316,7 +339,7 @@
     const n = state.q && !state.weak ? weakRows().length : 0;
     const btn = $('#weakMore');
     btn.hidden = !n || rest > 0;
-    btn.innerHTML = `근거가 약한 결과 ${fmtNum(n)}개 더 보기 <small>README에서만 언급되거나 흔한 말로만 걸린 저장소</small>`;
+    btn.innerHTML = `${esc(T('근거가 약한 결과 {n}개 더 보기', { n: fmtNum(n) }))} <small>${esc(T('README에서만 언급되거나 흔한 말로만 걸린 저장소'))}</small>`;
   }
   let weakQ = '';
   function render(keepLimit) {
@@ -325,20 +348,20 @@
     if (state.q && !state.sortTouched) state.sort = 'relevance';
     if (!state.q && state.sort === 'relevance') state.sort = 'stars';
     const sel = $('#sort');
-    if (!sel.querySelector('option[value=relevance]') && state.q) sel.insertAdjacentHTML('afterbegin', '<option value="relevance">관련도 순</option>');
+    if (!sel.querySelector('option[value=relevance]') && state.q) sel.insertAdjacentHTML('afterbegin', `<option value="relevance">${esc(T('관련도 순'))}</option>`);
     if (!state.q) sel.querySelector('option[value=relevance]')?.remove();
     sel.value = state.sort;
 
     const list = filtered();
     lastList = list;
-    $('#resultCount').innerHTML = `${fmtNum(list.length)}개 <small>/ 전체 ${fmtNum(ITEMS.length)}개</small>`;
+    $('#resultCount').innerHTML = T('{n}개 <small>/ 전체 {t}개</small>', { n: fmtNum(list.length), t: fmtNum(ITEMS.length) });
     const shown = list.slice(0, state.limit);
     const box = $('#list');
     box.className = state.view === 'table' ? '' : 'grid';
     box.innerHTML = state.view === 'table' ? (list.length ? table(shown) : '') : shown.map(card).join('');
     const rest = list.length - shown.length;
     $('#more').hidden = rest <= 0;
-    $('#more').textContent = `더 보기 (${fmtNum(rest)}개 남음)`;
+    $('#more').textContent = T('더 보기 ({n}개 남음)', { n: fmtNum(rest) });
     renderWeakMore(rest);
     $('#empty').hidden = list.length > 0;
     scheduleLiveMore();
@@ -368,7 +391,7 @@
   function toggleCompare(id, on) {
     const i = compare.indexOf(id);
     if (on && i < 0) {
-      if (compare.length >= 4) { toast('최대 4개까지 비교할 수 있어요'); $$(`[data-cmp="${CSS.escape(id)}"]`).forEach(c => c.checked = false); return; }
+      if (compare.length >= 4) { toast(T('최대 4개까지 비교할 수 있어요')); $$(`[data-cmp="${CSS.escape(id)}"]`).forEach(c => c.checked = false); return; }
       compare.push(id);
     } else if (!on && i >= 0) compare.splice(i, 1);
     $$('[data-cmp]').forEach(c => c.checked = compare.includes(c.dataset.cmp));
@@ -378,29 +401,29 @@
     $('#compareBar').hidden = compare.length === 0;
     $('#compareItems').innerHTML = compare.map(id => `<button class="af" data-uncmp="${esc(id)}">${esc(BY_ID.get(id.toLowerCase()).name)}</button>`).join('');
     $('#openCompare').disabled = compare.length < 2;
-    $('#openCompare').textContent = compare.length < 2 ? '2개 이상 선택' : `${compare.length}개 비교하기`;
+    $('#openCompare').textContent = compare.length < 2 ? T('2개 이상 선택') : T('{n}개 비교하기', { n: compare.length });
   }
   function openCompare() {
     const its = compare.map(id => BY_ID.get(id.toLowerCase()));
     const row = (label, fn) => `<tr><th>${label}</th>${its.map(it => `<td>${fn(it)}</td>`).join('')}</tr>`;
     const best = (fn, max = true) => { const v = its.map(fn); return max ? Math.max(...v) : Math.min(...v); };
     const topStars = best(it => it.stars), topVel = best(velocity);
-    openModal(`<h2 style="margin:0 0 14px">도구 비교</h2><div class="table-wrap"><table class="tbl cmp-table"><tbody>
-      ${row('이름', it => `<span class="t-name" data-open="${esc(it.id)}">${esc(it.name)}</span><br><span class="repo">${esc(it.id)}</span>`)}
-      ${row('분류', it => esc(CATS[it.cat]))}
-      ${row('무엇을 하나요', it => esc(it.summary))}
-      ${row('주요 기능', it => `<ul class="features">${it.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul>`)}
-      ${row('별', it => `${it.stars === topStars ? '🏆 ' : ''}${fmtNum(it.stars)}`)}
-      ${row('하루 평균 별', it => `${velocity(it) === topVel ? '🔥 ' : ''}${fmtNum(Math.round(velocity(it)))}`)}
-      ${row('출시(생성)', it => fmtDate(it.created))}
-      ${row('최근 업데이트', it => `${fmtDate(it.pushed)} (${ago(it.pushed)})`)}
-      ${row('상태', it => LABELS.status[it._status])}
-      ${row('난이도', it => `${diffDots(it.difficulty)} ${LABELS.diffShort[it.difficulty]}`)}
-      ${row('필요 조건', it => esc(it.requires.join(', ') || '없음'))}
-      ${row('호환 도구', it => esc(it.platforms.join(', ') || '-'))}
-      ${row('언어', it => esc(it.language || '-'))}
-      ${row('라이선스', it => `${esc(it.license || '-')}<br><small>${LABELS.license[it._license]}</small>`)}
-      ${row('설치', it => isCmd(it.install) ? `<code>${esc(copyable(it.install))}</code>` : esc(it.install || '-'))}
+    openModal(`<h2 style="margin:0 0 14px">${esc(T('도구 비교'))}</h2><div class="table-wrap"><table class="tbl cmp-table"><tbody>
+      ${row(T('이름'), it => `<span class="t-name" data-open="${esc(it.id)}">${esc(it.name)}</span><br><span class="repo">${esc(it.id)}</span>`)}
+      ${row(T('분류'), it => esc(CATS[it.cat]))}
+      ${row(T('무엇을 하나요'), it => esc(it.summary))}
+      ${row(T('주요 기능'), it => `<ul class="features">${it.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul>`)}
+      ${row(T('별'), it => `${it.stars === topStars ? '🏆 ' : ''}${fmtNum(it.stars)}`)}
+      ${row(T('하루 평균 별'), it => `${velocity(it) === topVel ? '🔥 ' : ''}${fmtNum(Math.round(velocity(it)))}`)}
+      ${row(T('출시(생성)'), it => fmtDate(it.created))}
+      ${row(T('최근 업데이트'), it => `${fmtDate(it.pushed)} (${ago(it.pushed)})`)}
+      ${row(T('상태'), it => LABELS.status[it._status])}
+      ${row(T('난이도'), it => `${diffDots(it.difficulty)} ${LABELS.diffShort[it.difficulty]}`)}
+      ${row(T('필요 조건'), it => esc(it.requires.join(', ') || T('없음')))}
+      ${row(T('호환 도구'), it => esc(it.platforms.join(', ') || '-'))}
+      ${row(T('언어'), it => esc(it.language || '-'))}
+      ${row(T('라이선스'), it => `${esc(it.license || '-')}<br><small>${LABELS.license[it._license]}</small>`)}
+      ${row(T('설치'), it => isCmd(it.install) ? `<code>${esc(copyable(it.install))}</code>` : esc(it.install || '-'))}
     </tbody></table></div>`);
   }
 
@@ -417,19 +440,19 @@
   }
   function cmdBlock(text) {
     return isCmd(text)
-      ? `<div class="cmd"><code>${esc(copyable(text))}</code><button data-copy="${esc(copyable(text))}">복사</button></div>`
+      ? `<div class="cmd"><code>${esc(copyable(text))}</code><button data-copy="${esc(copyable(text))}">${esc(T('복사'))}</button></div>`
       : `<div class="cmd plain"><code>${esc(text)}</code></div>`;
   }
   function openDetail(id) {
     const it = BY_ID.get(id.toLowerCase());
     if (!it) return;
     const warn = [];
-    if (it._status === 'archived') warn.push('이 저장소는 보관(archived) 상태라 더 이상 개발되지 않아요. 아래 “비슷한 도구”의 대안을 함께 살펴보세요.');
-    else if (it._status === 'stale') warn.push('6개월 넘게 업데이트가 없어요. 최신 모델·도구와 호환되는지 확인하세요.');
-    if (it.goals.includes('security')) warn.push('보안 도구입니다. 반드시 본인 소유이거나 서면 허가를 받은 대상에만 사용하세요.');
-    if (/Deep-Live-Cam/.test(it.id)) warn.push('얼굴 교체 도구입니다. 당사자 동의 없는 사용은 불법이 될 수 있어요.');
-    if (!it.auto) warn.push('한국어 설명·설치법은 자동 정리한 참고 정보이며 출처와 대조하지 않았어요. README로 확인하세요.');
-    if (it.auto) warn.push('GitHub 토픽으로 자동 수집·분류된 저장소예요. 분류가 정확하지 않을 수 있으니 README를 꼭 확인하세요.');
+    if (it._status === 'archived') warn.push(T('이 저장소는 보관(archived) 상태라 더 이상 개발되지 않아요. 아래 “비슷한 도구”의 대안을 함께 살펴보세요.'));
+    else if (it._status === 'stale') warn.push(T('6개월 넘게 업데이트가 없어요. 최신 모델·도구와 호환되는지 확인하세요.'));
+    if (it.goals.includes('security')) warn.push(T('보안 도구입니다. 반드시 본인 소유이거나 서면 허가를 받은 대상에만 사용하세요.'));
+    if (/Deep-Live-Cam/.test(it.id)) warn.push(T('얼굴 교체 도구입니다. 당사자 동의 없는 사용은 불법이 될 수 있어요.'));
+    if (!it.auto) warn.push(T('한국어 설명·설치법은 자동 정리한 참고 정보이며 출처와 대조하지 않았어요. README로 확인하세요.'));
+    if (it.auto) warn.push(T('GitHub 토픽으로 자동 수집·분류된 저장소예요. 분류가 정확하지 않을 수 있으니 README를 꼭 확인하세요.'));
     const sims = similar(it);
     openModal(`
       <div class="d-head">
@@ -441,38 +464,38 @@
       ${it.description ? `<p class="d-desc">“${esc(it.description)}”</p>` : ''}
       ${warn.map(w => `<div class="warn-box">⚠ ${esc(w)}</div>`).join('')}
       <div class="d-stats">
-        <div class="stat"><small>★ 별</small><b>${fmtNum(it.stars)}</b></div>
-        <div class="stat"><small>🔥 하루 평균 별</small><b>${fmtNum(Math.round(velocity(it)))}</b></div>
-        <div class="stat"><small>출시 (저장소 생성)</small><b>${fmtDate(it.created)}</b></div>
-        <div class="stat"><small>최근 업데이트</small><b>${ago(it.pushed)}</b></div>
-        <div class="stat"><small>포크</small><b>${fmtNum(it.forks)}</b></div>
-        <div class="stat"><small>언어</small><b>${esc(it.language || '-')}</b></div>
-        <div class="stat"><small>라이선스</small><b>${esc(it.license || '-')}</b></div>
+        <div class="stat"><small>${esc(T('★ 별'))}</small><b>${fmtNum(it.stars)}</b></div>
+        <div class="stat"><small>${esc(T('🔥 하루 평균 별'))}</small><b>${fmtNum(Math.round(velocity(it)))}</b></div>
+        <div class="stat"><small>${esc(T('출시 (저장소 생성)'))}</small><b>${fmtDate(it.created)}</b></div>
+        <div class="stat"><small>${esc(T('최근 업데이트'))}</small><b>${ago(it.pushed)}</b></div>
+        <div class="stat"><small>${esc(T('포크'))}</small><b>${fmtNum(it.forks)}</b></div>
+        <div class="stat"><small>${esc(T('언어'))}</small><b>${esc(it.language || '-')}</b></div>
+        <div class="stat"><small>${esc(T('라이선스'))}</small><b>${esc(it.license || '-')}</b></div>
       </div>
-      ${it.features.length ? `<div class="d-sec"><h4>주요 기능</h4><ul>${it.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul></div>` : ''}
-      ${it.topics.length && it.auto ? `<div class="d-sec"><h4>GitHub 토픽</h4><div class="topics">${it.topics.map(t => `<span>${esc(t)}</span>`).join('')}</div></div>` : ''}
-      ${it.goals.length || it.audience.length ? `<div class="d-sec"><h4>이럴 때 추천</h4><div class="badges">
+      ${it.features.length ? `<div class="d-sec"><h4>${esc(T('주요 기능'))}</h4><ul>${it.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul></div>` : ''}
+      ${it.topics.length && it.auto ? `<div class="d-sec"><h4>${esc(T('GitHub 토픽'))}</h4><div class="topics">${it.topics.map(t => `<span>${esc(t)}</span>`).join('')}</div></div>` : ''}
+      ${it.goals.length || it.audience.length ? `<div class="d-sec"><h4>${esc(T('이럴 때 추천'))}</h4><div class="badges">
         ${it.goals.map(g => `<span class="badge cat">${esc(GOALS[g])}</span>`).join('')}
         ${it.audience.map(a => `<span class="badge">${esc(LABELS.audience[a])}</span>`).join('')}
       </div></div>` : ''}
-      ${it.platforms.length ? `<div class="d-sec"><h4>함께 쓰는 도구</h4><div class="compat">${it.platforms.map(p => `<span>${esc(p)}</span>`).join('')}</div></div>` : ''}
-      ${it.auto ? `<div class="d-sec"><h4>설치·사용</h4>
-        <p style="margin:0 0 8px;color:var(--muted)">README의 코드 블록에서 설치 명령을 찾아 보여드려요. 실행 전에 <a href="https://github.com/${esc(it.id)}#readme" target="_blank" rel="noopener">README</a>에서 맥락을 확인하세요.</p>
-        <div id="readmeCmds"><button class="btn" data-readme="${esc(it.id)}" data-autoload>README 읽는 중…</button></div></div>`
-      : `<div class="d-sec"><h4>빠른 시작</h4><ol class="steps">
-        <li><b>준비물</b> — ${esc(it.requires.join(', ') || '특별히 없음')} <small style="color:var(--faint)">(난이도: ${LABELS.difficulty[it.difficulty]})</small></li>
-        <li><b>설치</b>${cmdBlock(it.install || 'README 참고')}</li>
-        <li><b>사용법 확인</b> — 실행 전 <a href="https://github.com/${esc(it.id)}#readme" target="_blank" rel="noopener">README</a>에서 최신 설치·설정 방법을 확인하세요.
-          <div id="readmeCmds" style="margin-top:8px"><button class="btn" data-readme="${esc(it.id)}">README에서 다른 설치 명령 찾기</button></div></li>
+      ${it.platforms.length ? `<div class="d-sec"><h4>${esc(T('함께 쓰는 도구'))}</h4><div class="compat">${it.platforms.map(p => `<span>${esc(p)}</span>`).join('')}</div></div>` : ''}
+      ${it.auto ? `<div class="d-sec"><h4>${esc(T('설치·사용'))}</h4>
+        <p style="margin:0 0 8px;color:var(--muted)">${esc(T('README의 코드 블록에서 설치 명령을 찾아 보여드려요. 실행 전에 README에서 맥락을 확인하세요.')).replace('README', `<a href="https://github.com/${esc(it.id)}#readme" target="_blank" rel="noopener">README</a>`)}</p>
+        <div id="readmeCmds"><button class="btn" data-readme="${esc(it.id)}" data-autoload>${esc(T('README 읽는 중…'))}</button></div></div>`
+      : `<div class="d-sec"><h4>${esc(T('빠른 시작'))}</h4><ol class="steps">
+        <li><b>${esc(T('준비물'))}</b> — ${esc(it.requires.join(', ') || T('특별히 없음'))} <small style="color:var(--faint)">(${esc(T('난이도:'))} ${LABELS.difficulty[it.difficulty]})</small></li>
+        <li><b>${esc(T('설치'))}</b>${cmdBlock(it.install || T('README 참고'))}</li>
+        <li><b>${esc(T('사용법 확인'))}</b> — ${esc(T('실행 전 README에서 최신 설치·설정 방법을 확인하세요.')).replace('README', `<a href="https://github.com/${esc(it.id)}#readme" target="_blank" rel="noopener">README</a>`)}
+          <div id="readmeCmds" style="margin-top:8px"><button class="btn" data-readme="${esc(it.id)}">${esc(T('README에서 다른 설치 명령 찾기'))}</button></div></li>
       </ol></div>`}
-      ${sims.length ? `<div class="d-sec"><h4>비슷한 도구 · 대안</h4><div class="similar">${sims.map(o =>
+      ${sims.length ? `<div class="d-sec"><h4>${esc(T('비슷한 도구 · 대안'))}</h4><div class="similar">${sims.map(o =>
         `<button class="sim" data-open="${esc(o.id)}"><b>${esc(o.name)} <span style="color:var(--star);font-weight:600;font-size:12px">★ ${fmtShort(o.stars)}</span></b><small>${esc(o.summary)}</small></button>`).join('')}</div></div>` : ''}
       <div class="d-links">
-        <a class="btn primary" href="https://github.com/${esc(it.id)}" target="_blank" rel="noopener">GitHub에서 보기 ↗</a>
-        ${it.homepage ? `<a class="btn" href="${esc(it.homepage)}" target="_blank" rel="noopener">공식 사이트 ↗</a>` : ''}
-        <a class="btn" href="https://github.com/${esc(it.id)}/issues" target="_blank" rel="noopener">이슈 (${fmtNum(it.issues)})</a>
-        <a class="btn" href="https://github.com/${esc(it.id)}/releases" target="_blank" rel="noopener">릴리스</a>
-        <button class="btn" data-fav="${esc(it.id)}">${favs.has(it.id) ? '★ 즐겨찾기됨' : '☆ 즐겨찾기'}</button>
+        <a class="btn primary" href="https://github.com/${esc(it.id)}" target="_blank" rel="noopener">${esc(T('GitHub에서 보기 ↗'))}</a>
+        ${it.homepage ? `<a class="btn" href="${esc(it.homepage)}" target="_blank" rel="noopener">${esc(T('공식 사이트 ↗'))}</a>` : ''}
+        <a class="btn" href="https://github.com/${esc(it.id)}/issues" target="_blank" rel="noopener">${esc(T('이슈 ({n})', { n: fmtNum(it.issues) }))}</a>
+        <a class="btn" href="https://github.com/${esc(it.id)}/releases" target="_blank" rel="noopener">${esc(T('릴리스'))}</a>
+        <button class="btn" data-fav="${esc(it.id)}">${esc(favs.has(it.id) ? T('★ 즐겨찾기됨') : T('☆ 즐겨찾기'))}</button>
       </div>`);
     const auto = $('#modalBody [data-autoload]');
     if (auto) showReadmeCommands(auto);
@@ -488,7 +511,7 @@
   const INSTALL_RE = /^\s*(?:\$\s*)?((?:npm|npx|pnpm|yarn|bun|bunx|pip3?|pipx|uv|uvx|brew|curl|wget|docker|docker-compose|go install|cargo install|git clone|claude (?:mcp|plugin)|\/plugin|irm|winget|ollama)\b.*)$/i;
   async function readmeCommands(id) {
     const res = await fetch(`https://raw.githubusercontent.com/${id}/HEAD/README.md`);
-    if (!res.ok) throw new Error(`README를 불러오지 못했어요 (${res.status})`);
+    if (!res.ok) throw new Error(T('README를 불러오지 못했어요 ({s})', { s: res.status }));
     const text = await res.text();
     const found = [];
     let inCode = false;
@@ -506,13 +529,13 @@
   }
   async function showReadmeCommands(btn) {
     const id = btn.dataset.readme, box = btn.parentElement;
-    btn.disabled = true; btn.textContent = 'README 읽는 중…';
+    btn.disabled = true; btn.textContent = T('README 읽는 중…');
     try {
       const cmds = await readmeCommands(id);
       box.innerHTML = cmds.length
-        ? `<small style="color:var(--faint)">README의 코드 블록에서 찾은 명령 (자동 추출 — 실행 전 맥락을 확인하세요)</small>
-           <div style="display:flex;flex-direction:column;gap:6px;margin-top:6px">${cmds.map(c => `<div class="cmd"><code>${esc(c)}</code><button data-copy="${esc(c)}">복사</button></div>`).join('')}</div>`
-        : '<small style="color:var(--faint)">README에서 설치 명령을 찾지 못했어요. GitHub에서 직접 확인해 주세요.</small>';
+        ? `<small style="color:var(--faint)">${esc(T('README의 코드 블록에서 찾은 명령 (자동 추출 — 실행 전 맥락을 확인하세요)'))}</small>
+           <div style="display:flex;flex-direction:column;gap:6px;margin-top:6px">${cmds.map(c => `<div class="cmd"><code>${esc(c)}</code><button data-copy="${esc(c)}">${esc(T('복사'))}</button></div>`).join('')}</div>`
+        : `<small style="color:var(--faint)">${esc(T('README에서 설치 명령을 찾지 못했어요. GitHub에서 직접 확인해 주세요.'))}</small>`;
     } catch (e) { box.innerHTML = `<small style="color:var(--bad)">${esc(e.message)}</small>`; }
   }
 
@@ -523,9 +546,9 @@
     if (res.status === 403 || res.status === 429) {
       const reset = +res.headers.get('x-ratelimit-reset');
       const wait = reset ? Math.max(1, Math.ceil(reset - Date.now() / 1000)) : 60;
-      const err = new Error(`GitHub 검색 한도에 걸렸어요. 약 ${wait}초 뒤에 다시 시도하세요.`); err.wait = wait; throw err;
+      const err = new Error(T('GitHub 검색 한도에 걸렸어요. 약 {w}초 뒤에 다시 시도하세요.', { w: wait })); err.wait = wait; throw err;
     }
-    if (!res.ok) throw new Error(`GitHub 응답 오류 (${res.status})`);
+    if (!res.ok) throw new Error(T('GitHub 응답 오류 ({s})', { s: res.status }));
     return res.json();
   }
 
@@ -543,7 +566,7 @@
         let json;
         try { json = await ghSearch(batch.map(r => `repo:${r}`).join(' '), 'stars', 100); }
         catch (e) {
-          if (e.wait && e.wait < 90) { toast(`한도 대기 중… ${e.wait}초`); await new Promise(r => setTimeout(r, (e.wait + 1) * 1000)); i -= 6; continue; }
+          if (e.wait && e.wait < 90) { toast(T('한도 대기 중… {w}초', { w: e.wait })); await new Promise(r => setTimeout(r, (e.wait + 1) * 1000)); i -= 6; continue; }
           throw e;
         }
         for (const r of json.items || []) {
@@ -559,9 +582,9 @@
       const snap = Object.fromEntries(ITEMS.filter(it => !it.auto).map(it => [it.id, [it.stars, it.forks, it.pushed, it.archived, it.issues]]));
       localStorage.setItem('arf:snap', JSON.stringify({ at: new Date().toISOString(), snap }));
       setDateLabels(new Date().toISOString());
-      toast(`${updated}개 저장소를 최신 정보로 갱신했어요`);
+      toast(T('{n}개 저장소를 최신 정보로 갱신했어요', { n: updated }));
     } catch (e) { toast(e.message); }
-    btn.disabled = false; btn.textContent = '↻ 별 새로고침';
+    btn.disabled = false; btn.textContent = T('↻ 별 새로고침');
   }
   function loadSnapshot() {
     try {
@@ -580,8 +603,8 @@
     $('#footDate').textContent = label;
     const curated = ITEMS.length - AUTO.length;
     $('#heroSub').innerHTML = AUTO.length
-      ? `GitHub AI 저장소 <b>${fmtNum(ITEMS.length)}개</b> 색인 (큐레이션 ${curated} + 자동 수집 ${fmtNum(AUTO.length)}) · 색인에 없으면 GitHub 전체를 실시간으로 함께 찾아요 · 데이터 ${label} 기준`
-      : `엄선한 AI 에이전트·플러그인·스킬·MCP·모델 <b>${curated}개</b> · GitHub 데이터 ${label} 기준`;
+      ? T('GitHub AI 저장소 <b>{n}개</b> 색인 (큐레이션 {c} + 자동 수집 {a}) · 색인에 없으면 GitHub 전체를 실시간으로 함께 찾아요 · 데이터 {l} 기준', { n: fmtNum(ITEMS.length), c: curated, a: fmtNum(AUTO.length), l: label })
+      : T('엄선한 AI 에이전트·플러그인·스킬·MCP·모델 <b>{c}개</b> · GitHub 데이터 {l} 기준', { c: curated, l: label });
   }
 
   // ── 메인 검색에 붙는 GitHub 실시간 결과 ──
@@ -597,7 +620,7 @@
     const key = en;
     if (liveCache.has(key)) { paintLiveMore(key, liveCache.get(key)); return; }
     $('#liveMoreBody').innerHTML = '';
-    $('#liveMoreStatus').textContent = 'GitHub 전체에서 찾는 중…';
+    $('#liveMoreStatus').textContent = T('GitHub 전체에서 찾는 중…');
     liveTimer = setTimeout(async () => {
       const seq = ++liveSeq;
       try {
@@ -609,7 +632,7 @@
   }
   function paintLiveMore(key, json) {
     const extra = json.items.filter(r => !BY_ID.has(r.full_name.toLowerCase()));
-    $('#liveMoreStatus').innerHTML = `GitHub 전체 검색 “<b>${esc(key)}</b>” — ${fmtNum(json.total_count)}개 중 색인에 없는 상위 ${extra.length}개`;
+    $('#liveMoreStatus').innerHTML = T('GitHub 전체 검색 “<b>{k}</b>” — {t}개 중 색인에 없는 상위 {e}개', { k: esc(key), t: fmtNum(json.total_count), e: extra.length });
     $('#liveMoreBody').innerHTML = extra.slice(0, 12).map(liveCard).join('');
   }
 
@@ -624,13 +647,13 @@
     if (created) parts.push(`created:>=${new Date(NOW - created * DAY).toISOString().slice(0, 10)}`);
     const query = parts.filter(Boolean).join(' ');
     const st = $('#liveStatus');
-    st.innerHTML = '검색 중…';
+    st.innerHTML = T('검색 중…');
     $('#liveList').innerHTML = '';
     try {
       const json = await ghSearch(query, sort, 30);
-      st.innerHTML = `GitHub에서 <b>${fmtNum(json.total_count)}</b>개 찾음 · 상위 ${json.items.length}개 표시 <small style="color:var(--faint)">— 검색식: <code>${esc(query)}</code></small>`;
+      st.innerHTML = `${T('GitHub에서 <b>{t}</b>개 찾음 · 상위 {n}개 표시', { t: fmtNum(json.total_count), n: json.items.length })} <small style="color:var(--faint)">— ${esc(T('검색식:'))} <code>${esc(query)}</code></small>`;
       $('#liveList').innerHTML = json.items.map(liveCard).join('') || '';
-      if (!json.items.length) st.innerHTML += '<br>결과가 없어요. 키워드를 영어로 바꾸거나 기간·최소 별 조건을 넓혀 보세요.';
+      if (!json.items.length) st.innerHTML += '<br>' + esc(T('결과가 없어요. 키워드를 영어로 바꾸거나 기간·최소 별 조건을 넓혀 보세요.'));
     } catch (e) { st.innerHTML = `<span class="err">${esc(e.message)}</span>`; }
   }
   function liveCard(r) {
@@ -645,38 +668,38 @@
         </div>
       </div>
       <div class="badges">
-        ${cat ? `<span class="badge cat">카탈로그 수록 · ${esc(CATS[cat.cat])}</span>` : ''}
+        ${cat ? `<span class="badge cat">${esc(T('카탈로그 수록'))} · ${esc(CATS[cat.cat])}</span>` : ''}
         ${days(r.created_at) <= 90 ? '<span class="badge new">NEW</span>' : ''}
-        <span class="badge st-${days(r.pushed_at) <= 30 ? 'active' : days(r.pushed_at) <= 180 ? 'slow' : 'stale'}">업데이트 ${ago(r.pushed_at)}</span>
+        <span class="badge st-${days(r.pushed_at) <= 30 ? 'active' : days(r.pushed_at) <= 180 ? 'slow' : 'stale'}">${esc(T('업데이트'))} ${ago(r.pushed_at)}</span>
       </div>
-      <p class="summary" ${cat ? '' : 'lang="en"'}>${cat ? esc(cat.summary) : esc(r.description || '(설명 없음)')}</p>
+      <p class="summary" ${cat ? '' : 'lang="en"'}>${cat ? esc(cat.summary) : esc(r.description || T('(설명 없음)'))}</p>
       ${r.topics?.length ? `<div class="topics">${r.topics.slice(0, 8).map(t => `<span>${esc(t)}</span>`).join('')}</div>` : ''}
       <div class="meta">
         <span class="stars">★ <b>${fmtShort(r.stargazers_count)}</b></span>
-        <span>🔥 하루 ${fmtNum(Math.round(vel))}</span>
-        <span>출시 ${fmtDate(r.created_at)}</span>
+        <span>🔥 ${esc(T('하루'))} ${fmtNum(Math.round(vel))}</span>
+        <span>${esc(T('출시'))} ${fmtDate(r.created_at)}</span>
         ${r.language ? `<span>${esc(r.language)}</span>` : ''}
-        <span>${esc(r.license?.spdx_id && r.license.spdx_id !== 'NOASSERTION' ? r.license.spdx_id : '라이선스 확인')}</span>
+        <span>${esc(r.license?.spdx_id && r.license.spdx_id !== 'NOASSERTION' ? r.license.spdx_id : T('라이선스 확인'))}</span>
       </div>
       <div class="card-actions">
-        ${cat ? `<button class="btn primary" data-open="${esc(cat.id)}">상세·설치법</button>` : `<a class="btn primary" href="${esc(r.html_url)}" target="_blank" rel="noopener" style="color:#fff">GitHub ↗</a>`}
-        <span data-wrap><button class="btn" data-readme-inline="${esc(r.full_name)}">설치 명령 찾기</button></span>
+        ${cat ? `<button class="btn primary" data-open="${esc(cat.id)}">${esc(T('상세·설치법'))}</button>` : `<a class="btn primary" href="${esc(r.html_url)}" target="_blank" rel="noopener" style="color:#fff">GitHub ↗</a>`}
+        <span data-wrap><button class="btn" data-readme-inline="${esc(r.full_name)}">${esc(T('설치 명령 찾기'))}</button></span>
       </div>
     </article>`;
   }
   async function inlineReadme(btn) {
     const id = btn.dataset.readmeInline;
-    btn.disabled = true; btn.textContent = '읽는 중…';
+    btn.disabled = true; btn.textContent = T('읽는 중…');
     try {
       const cmds = await readmeCommands(id);
       const cardEl = btn.closest('.card');
       const box = document.createElement('div');
       box.innerHTML = cmds.length
-        ? `<div style="display:flex;flex-direction:column;gap:6px">${cmds.slice(0, 4).map(c => `<div class="cmd"><code>${esc(c)}</code><button data-copy="${esc(c)}">복사</button></div>`).join('')}</div>`
-        : '<small style="color:var(--faint)">README에서 설치 명령을 찾지 못했어요.</small>';
+        ? `<div style="display:flex;flex-direction:column;gap:6px">${cmds.slice(0, 4).map(c => `<div class="cmd"><code>${esc(c)}</code><button data-copy="${esc(c)}">${esc(T('복사'))}</button></div>`).join('')}</div>`
+        : `<small style="color:var(--faint)">${esc(T('README에서 설치 명령을 찾지 못했어요.'))}</small>`;
       cardEl.insertBefore(box, cardEl.querySelector('.card-actions'));
       btn.remove();
-    } catch (e) { btn.textContent = '불러오기 실패'; toast(e.message); }
+    } catch (e) { btn.textContent = T('불러오기 실패'); toast(e.message); }
   }
 
   // ── 탭 ──
@@ -733,7 +756,7 @@
     if (t.dataset.open) { openDetail(t.dataset.open); return; }
     if (t.dataset.fav) {
       toggleFav(t.dataset.fav);
-      if (t.closest('#modalBody') && t.classList.contains('btn')) t.textContent = favs.has(t.dataset.fav) ? '★ 즐겨찾기됨' : '☆ 즐겨찾기';
+      if (t.closest('#modalBody') && t.classList.contains('btn')) t.textContent = favs.has(t.dataset.fav) ? T('★ 즐겨찾기됨') : T('☆ 즐겨찾기');
       return;
     }
     if (t.dataset.copy) { copy(t.dataset.copy); return; }
@@ -774,7 +797,7 @@
 
   // README 본문(readme.js, 수 MB)은 첫 화면을 그린 뒤에 받아서 검색 근거에 더함
   const rs = document.createElement('script');
-  rs.src = 'readme.js';
+  rs.src = '/ai-tools/readme.js';
   rs.async = true;
   rs.onload = () => {
     const R = window.PORTAL_README || {};

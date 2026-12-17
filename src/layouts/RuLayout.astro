@@ -19,6 +19,8 @@ import '../styles/ru-luxe.css';
 import ru from '../i18n/ru.json';
 import { growth } from '../i18n/growth';
 import navConfig from '../data/ru/content/nav.json';
+import LocaleNav from '../components/LocaleNav.astro';
+import { buildNavEntries } from '../data/nav-groups';
 import linkHealth from '../data/ru/link-health.json';
 import lawWatch from '../data/ru/law-watch.json';
 import { lastModifiedForPath } from '../utils/git-lastmod.mjs';
@@ -167,10 +169,8 @@ const nav = navConfig
     label: navLabels[item.key] ?? item.key,
   }));
 
-// Двухуровневое меню (2026-10-31): 6 основных пунктов крупно, остальное во втором ряду.
-const PRIMARY_KEYS = ['home', 'practice', 'govSupport', 'news', 'patients', 'blog'];
-const navPrimary = nav.filter((n) => PRIMARY_KEYS.includes(n.key));
-const navSecondary = nav.filter((n) => !PRIMARY_KEYS.includes(n.key));
+// 묶음 + 하위 항목 메뉴(2026-12-18, 한국어판과 같은 형태). 묶음 정의는 src/data/nav-groups.ts, 이름은 i18n의 navGroups.
+const navEntries = buildNavEntries(nav, (ru as any).navGroups ?? {});
 
 const isActive = (href: string) =>
   href === '/ru/' ? canonicalPath === '/ru/' : canonicalPath.startsWith(href);
@@ -394,35 +394,7 @@ const year = new Date().getFullYear();
       </div>
     </header>
 
-    <nav class="ru-nav" aria-label="Главное меню">
-      <ul class="ru-nav-primary">
-        {
-          navPrimary.map((item) => (
-            <li>
-              <a href={withBase(item.href)} aria-current={isActive(item.href) ? 'page' : undefined}>
-                {item.label}
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-      {
-        navSecondary.length > 0 && (
-          <div class="ru-nav-secondary">
-            <ul class="ru-nav-secondary-inner">
-              <li class="ru-nav-label">Данные</li>
-              {navSecondary.map((item) => (
-                <li>
-                  <a href={withBase(item.href)} aria-current={isActive(item.href) ? 'page' : undefined}>
-                    {item.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )
-      }
-    </nav>
+    <LocaleNav locale="ru" cls="ru" entries={navEntries} homeHref="/ru/" currentPath={canonicalPath} label="Главное меню" />
 
     {/* Слот для блока на всю ширину (hero главной). Страницы без него ничего не выводят */}
     <slot name="hero" />

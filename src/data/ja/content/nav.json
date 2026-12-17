@@ -108,5 +108,15 @@
     "href": "/ja/templates/",
     "key": "templates",
     "enabled": true
+  },
+  {
+    "href": "/ja/ai-tools/",
+    "key": "aiTools",
+    "enabled": true
+  },
+  {
+    "href": "/ja/proposals/",
+    "key": "proposals",
+    "enabled": true
   }
 ]

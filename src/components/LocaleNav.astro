@@ -1,0 +1,88 @@
+---
+// 외국어판 공용 상단 메뉴 — 한국어판처럼 '묶음 + 하위 항목(드롭다운)'.
+// 각 판의 기존 메뉴 스타일(.xx-nav-primary a …)이 그대로 먹도록 묶음 버튼도 <a>로 그린다.
+import { withBase } from '../utils/site';
+import type { NavEntry } from '../data/nav-groups';
+
+interface Props {
+  /** 토큰 변수 접두어: ja ru id tw en in sg ph ae ie fr (--{locale}-primary …) */
+  locale: string;
+  /** 메뉴 CSS 클래스 접두어(대부분 locale과 같고, 영어 계열 복제판은 en) */
+  cls: string;
+  entries: NavEntry[];
+  homeHref: string;
+  currentPath: string;
+  label: string;
+}
+const { locale, cls, entries, homeHref, currentPath, label } = Astro.props;
+const isActive = (href: string) => (href === homeHref ? currentPath === homeHref : currentPath.startsWith(href));
+const v = (n: string) => `var(--${locale}-${n})`;
+const style = `--gn-bg:${v('surface')};--gn-fg:${v('text')};--gn-bd:${v('border')};--gn-ac:${v('primary')};--gn-hv:${v('base')}`;
+---
+<nav class:list={[`${cls}-nav`, 'gnav']} aria-label={label} style={style}>
+  <ul class:list={[`${cls}-nav-primary`, 'gn-list']}>
+    {entries.map((e) =>
+      e.type === 'link' ? (
+        <li>
+          <a href={withBase(e.item.href)} aria-current={isActive(e.item.href) ? 'page' : undefined}>{e.item.label}</a>
+        </li>
+      ) : (
+        <li class="has-sub">
+          <a href="#" role="button" aria-haspopup="true" aria-expanded="false"
+            aria-current={e.children.some((c) => isActive(c.href)) ? 'page' : undefined}
+            data-gn-trigger>{e.label}</a>
+          <ul class="gn-sub">
+            {e.children.map((c) => (
+              <li><a href={withBase(c.href)} aria-current={isActive(c.href) ? 'page' : undefined}>{c.label}</a></li>
+            ))}
+          </ul>
+        </li>
+      )
+    )}
+  </ul>
+</nav>
+<script is:inline>
+(function(){
+  if (window.__gnavInit) return; window.__gnavInit = true;
+  function closeAll(except){ document.querySelectorAll('.gnav li.has-sub.is-open').forEach(function(li){ if(li!==except){ li.classList.remove('is-open'); var a=li.querySelector('[data-gn-trigger]'); if(a) a.setAttribute('aria-expanded','false'); } }); }
+  document.addEventListener('click', function(e){
+    var t = e.target.closest && e.target.closest('[data-gn-trigger]');
+    if (t) { e.preventDefault(); var li=t.parentElement; var open=!li.classList.contains('is-open'); closeAll(li); li.classList.toggle('is-open', open); t.setAttribute('aria-expanded', open?'true':'false'); return; }
+    if (!(e.target.closest && e.target.closest('.gnav'))) closeAll(null);
+  });
+  document.addEventListener('keydown', function(e){ if (e.key==='Escape') closeAll(null); });
+})();
+</script>
+<style is:global>
+  .gnav .gn-list { align-items: stretch; }
+  .gnav li.has-sub { position: relative; list-style: none; }
+  .gnav li.has-sub > a[data-gn-trigger]::after {
+    content: ''; display: inline-block; margin-left: .4em; border: .28em solid transparent;
+    border-top-color: currentColor; border-bottom: 0; vertical-align: .12em;
+  }
+  html[data-locale] nav.gnav ul.gn-sub {
+    display: none; position: absolute; left: 0; top: 100%; z-index: 60; min-width: 12rem; max-width: 20rem;
+    flex-direction: column; flex-wrap: nowrap; gap: 0; margin: 0; padding: .4rem;
+    background: var(--gn-bg, #fff); border: 1px solid var(--gn-bd, #ddd); border-radius: 10px;
+    box-shadow: 0 12px 32px rgba(0,0,0,.18);
+  }
+  .gnav li.has-sub.is-open > ul.gn-sub { display: flex; }
+  @media (hover: hover) {
+    .gnav li.has-sub:hover > ul.gn-sub, .gnav li.has-sub:focus-within > ul.gn-sub { display: flex; }
+  }
+  html[data-locale] nav.gnav ul.gn-sub li a,
+  html[data-locale] nav.gnav ul.gn-sub li a[aria-current='page'] {
+    display: block; padding: .55rem .8rem; border: 0; border-radius: 7px; box-shadow: none; background: none;
+    font-size: 14px; font-weight: 400; letter-spacing: 0; text-transform: none; white-space: nowrap;
+    color: var(--gn-fg, inherit);
+  }
+  html[data-locale] nav.gnav ul.gn-sub li a:hover,
+  html[data-locale] nav.gnav ul.gn-sub li a[aria-current='page'] {
+    background: var(--gn-hv, #f3f3f3); color: var(--gn-ac, inherit); box-shadow: none;
+  }
+  html[data-locale] nav.gnav ul.gn-sub li a[aria-current='page'] { font-weight: 600; }
+  @media (max-width: 40rem) {
+    .gnav li.has-sub { position: static; }
+    html[data-locale] nav.gnav ul.gn-sub { left: 0; right: 0; max-width: none; border-radius: 0; }
+  }
+</style>

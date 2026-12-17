@@ -1,0 +1,66 @@
+---
+// /{언어}/proposals/ — 신사업 기획안 안내 페이지의 11개 언어판(2026-12-18). 한국어판은 src/pages/proposals/index.astro.
+import JaLayout from '../layouts/JaLayout.astro';
+import RuLayout from '../layouts/RuLayout.astro';
+import IdLayout from '../layouts/IdLayout.astro';
+import TwLayout from '../layouts/TwLayout.astro';
+import EnLayout from '../layouts/EnLayout.astro';
+import InLayout from '../layouts/InLayout.astro';
+import SgLayout from '../layouts/SgLayout.astro';
+import PhLayout from '../layouts/PhLayout.astro';
+import AeLayout from '../layouts/AeLayout.astro';
+import IeLayout from '../layouts/IeLayout.astro';
+import FrLayout from '../layouts/FrLayout.astro';
+import ViewCounts from './ViewCounts.astro';
+import { PROPOSALS_TEXT } from '../data/proposals/pages';
+import { FILE, LANGS, SITE, proposalPath, type Lang } from '../data/proposals';
+
+interface Props { loc: Lang }
+const { loc } = Astro.props;
+const T = PROPOSALS_TEXT[loc];
+const Layout = ({ ja: JaLayout, ru: RuLayout, id: IdLayout, tw: TwLayout, en: EnLayout, in: InLayout, sg: SgLayout, ph: PhLayout, ae: AeLayout, ie: IeLayout, fr: FrLayout } as const)[loc] as any;
+
+const href = proposalPath(loc);
+const toolsHref = `/${loc}/ai-tools/`;
+const others = Object.fromEntries(LANGS.filter((l) => l !== loc).map((l) => [`${l}Path`, `/${l}/proposals/`]));
+const ld = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@graph': [
+    { '@type': 'ItemList', itemListElement: [{ '@type': 'ListItem', position: 1, name: T.itemTitle, url: SITE + href }] },
+    { '@type': 'FAQPage', mainEntity: T.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
+  ],
+});
+const v = (n: string) => `var(--${loc}-${n})`;
+const style = `--p-border:${v('border')};--p-muted:${v('text-sub')};--p-surface:${v('surface')};--p-link:${v('primary')}`;
+---
+
+<Layout title={T.title} description={T.description} crumb={T.crumb} koPath="/proposals/" {...others}>
+  <script type="application/ld+json" is:inline set:html={ld}></script>
+  <div class="proposals-foreign" style={style}>
+    <header>
+      <h1>{T.h1}</h1>
+      <p>{T.intro}</p>
+    </header>
+    <ul class="proposal-list">
+      <li>
+        <h2><a href={href}>{T.itemTitle}</a></h2>
+        <p class="date">2026-12-16 <span class="views" data-view-path={href} hidden></span></p>
+        <p>{T.summary}</p>
+        <p><a href={href}>{T.view}</a></p>
+      </li>
+    </ul>
+    <h2>{T.faqTitle}</h2>
+    {T.faq.map(([q, a]) => (<><h3>{q}</h3><p>{a}</p></>))}
+    <p>{T.toolsBefore}<a href={toolsHref}>{T.toolsLink}</a>{T.toolsAfter}</p>
+    <p class="note">{T.note}</p>
+  </div>
+  <ViewCounts loc={loc} />
+</Layout>
+
+<style is:global>
+  .proposals-foreign { max-width: 52rem; line-height: 1.75; }
+  .proposals-foreign .proposal-list { list-style: none; padding: 0; display: grid; gap: 1.25rem; margin: 1.5rem 0; }
+  .proposals-foreign .proposal-list li { border: 1px solid var(--p-border); background: var(--p-surface); border-radius: 12px; padding: 1.5rem; }
+  .proposals-foreign .proposal-list h2 { margin: 0 0 .25rem; font-size: 1.25rem; }
+  .proposals-foreign .date, .proposals-foreign .note { font-size: .9rem; color: var(--p-muted); }
+</style>

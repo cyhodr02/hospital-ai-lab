@@ -26,7 +26,7 @@ import { NOINDEX_EDITIONS } from './noindex-editions.mjs';
 export const SITEMAP_LOCALES = ['ja', 'ru', 'id', 'tw', 'en', 'in', 'sg', 'ph', 'ae', 'ie', 'fr'].filter((l) => !NOINDEX_EDITIONS.includes(l));
 
 // Astro 라우트가 아닌 정적 페이지(public/<언어>/…). 빌드 목록(pages)에 안 잡혀서 여기서 따로 넣는다.
-const STATIC_PAGES = (locale) => [`/${locale}/ai-judge/`];
+const STATIC_PAGES = (locale) => [`/${locale}/ai-judge/`, `/${locale}/burnout-recovery-proposal.html`];
 
 const esc = (s) =>
   s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -66,7 +66,7 @@ export async function writeLocaleSitemaps({ dir, pages, site, base, filter, last
 
     const entries = urls
       .map((p) => {
-        const loc = `${root}${basePath}${p.endsWith('/') ? p : `${p}/`}`;
+        const loc = `${root}${basePath}${p.endsWith('/') || p.endsWith('.html') ? p : `${p}/`}`;
         let lastmod;
         try {
           lastmod = lastmodFor(`${basePath}${p}`, base);

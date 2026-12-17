@@ -113,5 +113,15 @@
     "href": "/ru/templates/",
     "key": "templates",
     "enabled": true
+  },
+  {
+    "href": "/ru/ai-tools/",
+    "key": "aiTools",
+    "enabled": true
+  },
+  {
+    "href": "/ru/proposals/",
+    "key": "proposals",
+    "enabled": true
   }
 ]

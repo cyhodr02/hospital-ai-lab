@@ -19,6 +19,8 @@ import '../styles/id-luxe.css';
 import id from '../i18n/id.json';
 import { growth } from '../i18n/growth';
 import navConfig from '../data/id/content/nav.json';
+import LocaleNav from '../components/LocaleNav.astro';
+import { buildNavEntries } from '../data/nav-groups';
 import linkHealth from '../data/id/link-health.json';
 import lawWatch from '../data/id/law-watch.json';
 import { lastModifiedForPath } from '../utils/git-lastmod.mjs';
@@ -157,11 +159,8 @@ const nav = navConfig
     label: navLabels[item.key] ?? item.key,
   }));
 
-// Menu dua tingkat (2026-10-31): 6 butir utama ditampilkan besar, sisanya di baris kedua.
-// Urutan dan tampil/sembunyi tetap diatur nav.json; di sini hanya pembagian tingkat.
-const PRIMARY_KEYS = ['home', 'practice', 'govSupport', 'news', 'patients', 'blog'];
-const navPrimary = nav.filter((n) => PRIMARY_KEYS.includes(n.key));
-const navSecondary = nav.filter((n) => !PRIMARY_KEYS.includes(n.key));
+// 묶음 + 하위 항목 메뉴(2026-12-18, 한국어판과 같은 형태). 묶음 정의는 src/data/nav-groups.ts, 이름은 i18n의 navGroups.
+const navEntries = buildNavEntries(nav, (id as any).navGroups ?? {});
 
 const isActive = (href: string) =>
   href === '/id/' ? canonicalPath === '/id/' : canonicalPath.startsWith(href);
@@ -383,35 +382,7 @@ const year = new Date().getFullYear();
       </div>
     </header>
 
-    <nav class="id-nav" aria-label="Menu utama">
-      <ul class="id-nav-primary">
-        {
-          navPrimary.map((item) => (
-            <li>
-              <a href={withBase(item.href)} aria-current={isActive(item.href) ? 'page' : undefined}>
-                {item.label}
-              </a>
-            </li>
-          ))
-        }
-      </ul>
-      {
-        navSecondary.length > 0 && (
-          <div class="id-nav-secondary">
-            <ul class="id-nav-secondary-inner">
-              <li class="id-nav-label">Data</li>
-              {navSecondary.map((item) => (
-                <li>
-                  <a href={withBase(item.href)} aria-current={isActive(item.href) ? 'page' : undefined}>
-                    {item.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </div>
-        )
-      }
-    </nav>
+    <LocaleNav locale="id" cls="id" entries={navEntries} homeHref="/id/" currentPath={canonicalPath} label="Menu utama" />
 
     {/* Slot untuk blok selebar layar (hero beranda). Halaman yang tidak memakainya tidak menghasilkan apa pun */}
     <slot name="hero" />

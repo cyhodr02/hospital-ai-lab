@@ -23,7 +23,9 @@
     "documentsChecklist": "Records checklist",
     "dataChecklist": "Data checklist",
     "templates": "Templates",
-    "research": "Medical research"
+    "research": "Medical research",
+    "aiTools": "AI tool search",
+    "proposals": "New business proposals"
   },
   "footer": {
     "about": "About",
@@ -194,5 +196,12 @@
     "whyBody": "Data privacy expectations, security practice and the way organizations adopt AI change faster than the specialist medical press can report. Much of what general technology media discuss first reaches hospitals a few months later as a regulator's expectation or a line in a vendor contract.",
     "sourcesTitle": "Sources",
     "empty": "Nothing here yet."
+  },
+  "navGroups": {
+    "read": "Read",
+    "news": "News",
+    "learn": "Learn",
+    "practice": "Practice & policy",
+    "tools": "AI tools"
   }
 }
