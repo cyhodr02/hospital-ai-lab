@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-17T16:25:09.000Z",
-  "source": "中央社·科技新報·健康醫療網·衛生福利部·食品藥物管理署",
+  "updatedAt": "2026-12-17T22:18:56.490Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · ETtoday · iThome · Heho健康 · 中央廣播電臺",
   "items": [
+    {
+      "title": "中研院攜台大打造亞洲最大血液蛋白質體資料庫／抽血揪罹癌、失智風險 助精準醫療",
+      "link": "https://news.ltn.com.tw/news/life/paper/1782740",
+      "source": "自由時報",
+      "pubDate": "2026-12-17T21:30:00.000Z"
+    },
     {
       "title": "NeoCloud 頻傳資金風險 緯創林憲銘：AI 發展腳步過快、未來可望改善",
       "link": "https://money.udn.com/money/story/5612/9946935",
@@ -31,6 +37,12 @@
       "link": "https://www.ithome.com.tw/news/181454",
       "source": "iThome",
       "pubDate": "2026-12-17T05:12:29.000Z"
+    },
+    {
+      "title": "[財經] 精準醫療再突破 中研院拚建全球最大亞洲族群蛋白質體資料庫",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1058021",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-17T02:57:05.000Z"
     },
     {
       "title": "盼揪出罹癌、失智風險！ 中研院攜台大建亞洲最大蛋白質體庫",
