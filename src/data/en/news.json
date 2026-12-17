@@ -1,12 +1,42 @@
 {
-  "updatedAt": "2026-12-17T13:38:08.760Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · MedCity News · STAT · HIT Consultant · NEJM AI · WIRED · Radiology Business · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-17T15:21:39.115Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · TechCrunch · MedCity News · NEJM AI · Radiology Business · WIRED · The Guardian · JAMA Network",
   "items": [
+    {
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-17T15:21:16.000Z"
+    },
+    {
+      "title": "5 AI tools nurses are pushing back on",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/5-ai-tools-nurses-are-pushing-back-on/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-17T15:18:58.000Z"
+    },
+    {
+      "title": "Epic helps shape Wisconsin’s healthcare AI legislation",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/epic-helps-shape-wisconsins-healthcare-ai-legislation/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-17T15:05:15.000Z"
+    },
+    {
+      "title": "STAT+: Epic’s lobbying over AI laws in its home state",
+      "link": "https://www.statnews.com/2026/12/17/epics-lobbying-over-ai-laws-health-tech/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-17T13:59:57.000Z"
+    },
     {
       "title": "Nurses can’t be an afterthought in AI development, execs say",
       "link": "https://www.healthcaredive.com/news/nurses-cant-be-an-afterthought-in-ai-development-execs-say/876712/",
       "source": "Healthcare Dive",
       "pubDate": "2026-12-17T13:00:00.000Z"
+    },
+    {
+      "title": "A Catalyst to Transform Ambulatory Care",
+      "link": "https://medcitynews.com/2026/12/a-catalyst-to-transform-ambulatory-care/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-17T12:30:00.000Z"
     },
     {
       "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
@@ -1627,36 +1657,6 @@
       "link": "https://hitconsultant.net/2026/11/17/amazon-connect-health-expands-agentic-ai-patient-access-epic-redox/",
       "source": "HIT Consultant",
       "pubDate": "2026-11-17T16:11:00.000Z"
-    },
-    {
-      "title": "From pilot to platform: Johns Hopkins researcher on healthcare AI’s next chapter",
-      "link": "https://www.healthcaredive.com/news/from-pilot-to-platform-johns-hopkins-researcher-on-healthcare-ais-next-ch/874708/",
-      "source": "Healthcare Dive",
-      "pubDate": "2026-11-17T15:14:14.000Z"
-    },
-    {
-      "title": "Isomorphic Labs raises $5B as it looks to take drug candidates to clinical trials",
-      "link": "https://techcrunch.com/2026/11/17/isomorphic-labs-raises-5b-as-it-looks-to-take-drug-candidates-to-clinical-trials/",
-      "source": "TechCrunch",
-      "pubDate": "2026-11-17T14:50:58.000Z"
-    },
-    {
-      "title": "Your AI Vendor’s Medical Exam Score Doesn’t Mean What You Think It Does",
-      "link": "https://medcitynews.com/2026/11/your-ai-vendors-medical-exam-score-doesnt-mean-what-you-think-it-does/",
-      "source": "MedCity News",
-      "pubDate": "2026-11-17T14:48:00.000Z"
-    },
-    {
-      "title": "Mass General Brigham Spinout Aevius Raises $22M to Make Medicine Computable",
-      "link": "https://hitconsultant.net/2026/11/17/aevius-raises-22-million-insight-partners-make-medicine-computable/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-17T14:25:00.000Z"
-    },
-    {
-      "title": "Medicare Pays For the AI Eye Scan — Nobody Pays For What Comes Next",
-      "link": "https://medcitynews.com/2026/11/medicare-pays-for-the-ai-eye-scan-nobody-pays-for-what-comes-next/",
-      "source": "MedCity News",
-      "pubDate": "2026-11-17T14:18:00.000Z"
     }
   ]
 }
