@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-16T23:42:24.550Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 매일경제",
+  "updatedAt": "2026-12-17T01:07:46.837Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 디지털투데이 · 보건복지부",
   "items": [
+    {
+      "title": "강원대병원, 제7회 강원인술대상 기관부문 수상",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424382",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-17T09:59:08.000Z"
+    },
+    {
+      "title": "JW중외제약 우주 미세중력 활용 AI 신약개발 나선다",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99603",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-17T09:23:45.000Z"
+    },
+    {
+      "title": "대만, 16개 부처 손잡고 AI 행정 확대…2030년까지 스마트정부 구축",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723276",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-17T08:40:59.000Z"
+    },
     {
       "title": "동물실험 대체 어디까지…EMA, 신약개발 시험기준 손질",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424367",
@@ -31,6 +49,36 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019093",
       "source": "의학신문",
       "pubDate": "2026-12-17T05:50:00.000Z"
+    },
+    {
+      "title": "JW중외, '우주 미세중력·AI 결합' 신약개발 추진",
+      "link": "https://www.newsis.com/view/NISX20261217_0003912617",
+      "source": "뉴시스",
+      "pubDate": "2026-12-17T00:35:12.000Z"
+    },
+    {
+      "title": "JW중외제약, 우주 미세중력 환경 활용 AI 신약개발 나선다",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254328",
+      "source": "병원신문",
+      "pubDate": "2026-12-17T00:20:00.000Z"
+    },
+    {
+      "title": "“성장을 넘어 더 큰 가능성으로”‘2026 바이오헬스 미래인재 어워드 & 포럼’ 개최",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492983&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-17T00:05:00.000Z"
+    },
+    {
+      "title": "바이오헬스 미래인재 시상…첫 의사과학자상에 이정호 교수",
+      "link": "https://www.newsis.com/view/NISX20261216_0003911916",
+      "source": "뉴시스",
+      "pubDate": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "title": "\"정보보호부터 AI까지\"…서울성모, 국제표준 인증",
+      "link": "https://www.newsis.com/view/NISX20261217_0003912459",
+      "source": "뉴시스",
+      "pubDate": "2026-12-16T23:57:41.000Z"
     },
     {
       "title": "정부, 바이오데이터 통합 플랫폼 구축ㆍ거점 클러스터 최대 5곳 지정 추진 外",
@@ -154,7 +202,9 @@
       "title": "한국AI의료헬스케어연구원, 스마트의료기기 국제표준화 전략 모색",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243742",
       "source": "라포르시안",
-      "pubDate": "2026-12-16T14:45:00.000Z"
+      "pubDate": "2026-12-16T14:45:00.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "신약개발 데이터 장벽 넘어선 'K-MELLODDY'… AI모델 고도화 나서",
@@ -236,7 +286,7 @@
       "source": "청년의사",
       "pubDate": "2026-12-16T11:22:33.000Z",
       "popular": true,
-      "rank": 4
+      "rank": 3
     },
     {
       "title": "로킷헬스케어, 싱가포르·요르단 등 2개국 특허 취득",
@@ -272,7 +322,9 @@
       "title": "심평원, AI가 직접 읽고 활용할 수 있는 심사기준 데이터 공개",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243730",
       "source": "라포르시안",
-      "pubDate": "2026-12-16T10:45:00.000Z"
+      "pubDate": "2026-12-16T10:45:00.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "JW홀딩스, 신약개발 넘어 연구자동화 시장 진출",
@@ -304,7 +356,9 @@
       "title": "제약계, AI 활용 늘면서 준법경영 과제도 변화...도입 단계부터 준법원칙 반영",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243718",
       "source": "라포르시안",
-      "pubDate": "2026-12-16T10:01:02.000Z"
+      "pubDate": "2026-12-16T10:01:02.000Z",
+      "popular": true,
+      "rank": 4
     },
     {
       "title": "케이메디허브, ‘융합혁신지원단’ 참여…“의료기업 제품화 지원”",
@@ -6351,54 +6405,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=422805",
       "source": "메디파나뉴스",
       "pubDate": "2026-11-27T11:55:00.000Z"
-    },
-    {
-      "title": "\"AI, 초기 신약개발 주기 40% 단축\" 정량적 데이터 첫 공개",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422819",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-27T11:50:00.000Z"
-    },
-    {
-      "title": "환자정보 지키면서 의료 AI 개발…정부, 데이터 원격분석·생성 AI 활용기준 마련",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217840",
-      "source": "AI타임스",
-      "pubDate": "2026-11-27T11:23:06.000Z"
-    },
-    {
-      "title": "고대미래교육원, 제2기 보건의료인사전문가 20명 배출",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017532",
-      "source": "의학신문",
-      "pubDate": "2026-11-27T10:42:29.000Z"
-    },
-    {
-      "title": "아모레퍼시픽, “AI로 업무 혁신 역량 높인다”",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017531",
-      "source": "의학신문",
-      "pubDate": "2026-11-27T10:42:18.000Z"
-    },
-    {
-      "title": "'환경 에너지 지격시험' AI 부정 차단 골몰",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017526",
-      "source": "의학신문",
-      "pubDate": "2026-11-27T10:41:54.000Z"
-    },
-    {
-      "title": "케이메디허브, 의료기기산업 ‘디지털·AI 전환’ 지원",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242963",
-      "source": "라포르시안",
-      "pubDate": "2026-11-27T10:32:49.000Z"
-    },
-    {
-      "title": "KMI, AI 기반 근골격 동작분석 연구성과 공유 심포지엄 개최",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242970",
-      "source": "라포르시안",
-      "pubDate": "2026-11-27T10:05:00.000Z"
-    },
-    {
-      "title": "식약처, 의약품 부작용 예측 플랫폼 12월 4일 시범운영",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550054",
-      "source": "약사공론",
-      "pubDate": "2026-11-27T09:48:03.000Z"
     }
   ]
 }
