@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-17T01:41:04.170Z",
-  "source": "CBnews・厚生労働省・デジタル庁",
+  "updatedAt": "2026-12-17T10:26:52.016Z",
+  "source": "CBnews・厚生労働省・デジタル庁 · CBnews · デジタル庁 · 厚生労働省 · 日経クロステック",
   "items": [
+    {
+      "title": "医療データのＡＩ活用、安全管理の具体化を要望-日本医学会連合、個人情報保護委に",
+      "link": "https://www.cbnews.jp/news/entry/20261217165442",
+      "source": "CBnews",
+      "pubDate": "2026-12-17T08:20:00.000Z"
+    },
     {
       "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
       "link": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
@@ -509,12 +515,6 @@
       "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00001/12179/",
       "source": "日経クロステック",
       "pubDate": "2026-11-17T20:00:00.000Z"
-    },
-    {
-      "title": "Windows 11がClaude CodeやCodexなどの使用状況を収集してMicrosoftに送信していることが判明",
-      "link": "https://gigazine.net/news/20261117-windows-coding-agent-telemetry/",
-      "source": "GIGAZINE",
-      "pubDate": "2026-11-17T07:45:00.000Z"
     }
   ]
 }
