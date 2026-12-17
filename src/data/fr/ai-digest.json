@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:09:46.016Z",
+  "updatedAt": "2026-12-17T10:53:49.838Z",
   "source": "ZDNet France·franceinfo·DSIH·Sud Ouest·Numerama·Silicon.fr·Le Monde·France 24·Les Échos·Challenges·La Tribune·20 Minutes·Ouest-France·Libération·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
@@ -327,12 +327,6 @@
       "pubDate": "2026-12-08T15:28:22.000Z"
     },
     {
-      "title": "IA : la Méditerranée à la conquête de sa souveraineté numérique",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdjlmWVRNcWdWc2J3M3dBSTNUOHE3U2xTRmlPZmtsSW9sT296V1dLOVJhTmh3S1hzcjBqdlQydkxOWUI1OG5id0xzc0pHaER6dFpEQ2w4RnFlMmJid0NTWlRmblYySndFb0xoRG9oQ1hObFdidWVQSGFDUTJ6dGdDQkJKTFFNMEREUHh2TlpfcVljTE5ocHZDNW50Yk4tOTFHOV9WcEhxb0Q5ejkyelQ4VUtBT09ZYU53V1FjazJidXRHVDJkUk0wNFVKV3pVQTk1OVp0TTdpbGJIZw?oc=5",
-      "source": "La Tribune",
-      "pubDate": "2026-12-08T13:20:00.000Z"
-    },
-    {
       "title": "L'IA mal déployée menace les entreprises d'un « Gen Zexit »",
       "link": "https://www.zdnet.fr/actualites/lia-mal-deployee-menace-les-entreprises-dun-gen-zexit-509478.htm#xtor=RSS-1",
       "source": "ZDNet France",
@@ -348,6 +342,12 @@
       "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
       "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAyWEFWYlR2SzdVSUItSVBtR0ttOGJyX1M4MTk3LTBWMjBFTlQ0RzNZNVQ3dW90LVNRaHdseHV4MUt2NEk?oc=5",
       "source": "CNIL",
+      "pubDate": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "title": "IA : la Méditerranée à la conquête de sa souveraineté numérique",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdjlmWVRNcWdWc2J3M3dBSTNUOHE3U2xTRmlPZmtsSW9sT296V1dLOVJhTmh3S1hzcjBqdlQydkxOWUI1OG5id0xzc0pHaER6dFpEQ2w4RnFlMmJid0NTWlRmblYySndFb0xoRG9oQ1hObFdidWVQSGFDUTJ6dGdDQkJKTFFNMEREUHh2TlpfcVljTE5ocHZDNW50Yk4tOTFHOV9WcEhxb0Q5ejkyelQ4VUtBT09ZYU53V1FjazJidXRHVDJkUk0wNFVKV3pVQTk1OVp0TTdpbGJIZw?oc=5",
+      "source": "La Tribune",
       "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
@@ -819,15 +819,15 @@
       "pubDate": "2026-11-25T08:00:11.000Z"
     },
     {
-      "title": "« Nous serons remplacés par l’IA sur l’ensemble des métiers » : l’alerte d’Arthur Bataille, spécialiste de la cybersécurité",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNmpHd3lfeWc5cDNTeEhNQmlZQkQyVnJwUzFudTk5LU1jMGxYMkFjcUxiSmJCQVVoQjFoMTFtZUk2X3poM0tldzhwNFMxRmtwUjJFdU5BQUFwYVRvX2U4UktsR19GYnBvTlhqSDFKNlZhck9KRWZ4akxtWWEtaUItOC1UWVFVbGhwRnFtN3lGR3hkaTVDOTI3bEhmSnBhTEd5ZElIRkVpV0lRdWJFWkJCOXN1Y0VhVjhOVFhIRXEzTzM4bEdTbXRXQUhiZ2lnd0wxQWxkWTFwQVZGS2Z5UTBUVWtfVTBVWG1wb1FtLVlwRXNmVjhKSWxkWnhCdmlqYUZGV1liMTJkTUxlTGFL?oc=5",
-      "source": "Le Figaro",
-      "pubDate": "2026-11-25T08:00:00.000Z"
-    },
-    {
       "title": "Qu’est-ce qu’Artex, ce logiciel d’intrusion dopé à l’IA qui fait trembler le monde de la cybersécurité",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOFFGeWJXR0otZEJTZTBKRDlEZHhUQnhpWTlqNXlvMkhJdGNNYUlKR2dxaGl1d3FEX1hUZzNoekRFZjdsVU9XTkRnR1N1dWs4ZkV6amM4RFZ3QWg4TzRhUFRDNkxwVFZQVkNmUTh2UzZSdE9vWnJETS1TQV9wRzEwZ3RsaW9GRlg1TDd0akVBMEFveDRrTVJUTXM1cGJuNFpJUk9rVzVZbHVjUlc5WkowV1ozMHFNV3hyUEhjbk5TNk5JWkZHQnBJX1pFcHRLRGpZSlplZWNYV2hmT1gwUUxieDZXWTVPVjM3OUYxRXJwU2U3Q2hQd3V4V21DZXRjT3c?oc=5",
       "source": "Libération",
+      "pubDate": "2026-11-25T08:00:00.000Z"
+    },
+    {
+      "title": "« Nous serons remplacés par l’IA sur l’ensemble des métiers » : l’alerte d’Arthur Bataille, spécialiste de la cybersécurité",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNmpHd3lfeWc5cDNTeEhNQmlZQkQyVnJwUzFudTk5LU1jMGxYMkFjcUxiSmJCQVVoQjFoMTFtZUk2X3poM0tldzhwNFMxRmtwUjJFdU5BQUFwYVRvX2U4UktsR19GYnBvTlhqSDFKNlZhck9KRWZ4akxtWWEtaUItOC1UWVFVbGhwRnFtN3lGR3hkaTVDOTI3bEhmSnBhTEd5ZElIRkVpV0lRdWJFWkJCOXN1Y0VhVjhOVFhIRXEzTzM4bEdTbXRXQUhiZ2lnd0wxQWxkWTFwQVZGS2Z5UTBUVWtfVTBVWG1wb1FtLVlwRXNmVjhKSWxkWnhCdmlqYUZGV1liMTJkTUxlTGFL?oc=5",
+      "source": "Le Figaro",
       "pubDate": "2026-11-25T08:00:00.000Z"
     },
     {
@@ -1107,12 +1107,6 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "RH, compta… Ces métiers plombés par l’IA pour lesquels les offres d’emploi chutent",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzcyVWZFakFTUVRNMFFrUmR6WW5DQ28xMGdndGVRdWNsRjZVejlieHBWb0hTcUhwd3dpeGd5UUpWTi1rVmlvTktHMm4zZkFGc2t5b21NNXNmT0k5S3YtNld3RXZjdENtMlVQVFZ0Q0J2UFhfRm5scjVjY1RMNEpxUVMzZ1BKQmRlOVJGS2dUX2J5MEF0TmQxV2VxRms1SXVfMUltU1NHVC1ia0tNdlBJ?oc=5",
-      "source": "20 Minutes",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
       "source": "Les Échos",
@@ -1128,6 +1122,12 @@
       "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
       "source": "Ouest-France",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "RH, compta… Ces métiers plombés par l’IA pour lesquels les offres d’emploi chutent",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzcyVWZFakFTUVRNMFFrUmR6WW5DQ28xMGdndGVRdWNsRjZVejlieHBWb0hTcUhwd3dpeGd5UUpWTi1rVmlvTktHMm4zZkFGc2t5b21NNXNmT0k5S3YtNld3RXZjdENtMlVQVFZ0Q0J2UFhfRm5scjVjY1RMNEpxUVMzZ1BKQmRlOVJGS2dUX2J5MEF0TmQxV2VxRms1SXVfMUltU1NHVC1ia0tNdlBJ?oc=5",
+      "source": "20 Minutes",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {

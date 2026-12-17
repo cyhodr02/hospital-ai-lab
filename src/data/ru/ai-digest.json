@@ -1,7 +1,85 @@
 {
-  "updatedAt": "2026-12-17T07:07:05.730Z",
+  "updatedAt": "2026-12-17T10:51:29.394Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Muse получил новый дом: поговорить с ИИ-агентом теперь можно через смарт-очки M**a",
+      "link": "https://3dnews.ru/1152760/muse-poluchil-noviy-dom-pogovorit-s-iiagentom-teper-mogno-cherez-smartochki-meta",
+      "source": "3DNews",
+      "pubDate": "2026-12-17T10:46:00.000Z"
+    },
+    {
+      "title": "«Контур.Фокус» выпустил ИИ-сервис для работы с договорами",
+      "link": "https://www.cnews.ru/news/line/2026-12-17_konturfokus_vypustil",
+      "source": "CNews",
+      "pubDate": "2026-12-17T10:06:00.000Z"
+    },
+    {
+      "title": "Охота за удобными местами: злоумышленники начали использовать ИИ-агентов для массовой скупки транспортных билетов",
+      "link": "https://www.cnews.ru/news/line/2026-12-17_ohota_za_udobnymi_mestami",
+      "source": "CNews",
+      "pubDate": "2026-12-17T10:03:00.000Z"
+    },
+    {
+      "title": "«Солар»: 57% представителей бизнеса в РФ сообщили, что их компании разрешают использование публичного ИИ",
+      "link": "https://www.cnews.ru/news/line/2026-12-17_solar_57_predstavitelej",
+      "source": "CNews",
+      "pubDate": "2026-12-17T09:36:00.000Z"
+    },
+    {
+      "title": "Меньше, но точнее: как мы дообучили 26B-модель и обошли 744B-LLM в анализе клиентской обратной связи",
+      "link": "https://habr.com/ru/companies/alfa/articles/1120794/?utm_campaign=1120794&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-17T09:23:18.000Z"
+    },
+    {
+      "title": "OpenAI и Anthropic пожертвовали безопасностью ИИ ради гонки за лидерство — бывшие сотрудники рассказали о закулисье",
+      "link": "https://3dnews.ru/1152755/openai-i-anthropic-pogertvovali-bezopasnostyu-ii-radi-gonki-za-liderstvo-bivshie-sotrudniki-rasskazali-o-zakulise",
+      "source": "3DNews",
+      "pubDate": "2026-12-17T08:26:00.000Z"
+    },
+    {
+      "title": "«Яндекс»: Колонками и умным домом теперь можно управлять с помощью ИИ-агента",
+      "link": "https://www.cnews.ru/news/line/2026-12-17_yandeks_kolonkami_i_umnym",
+      "source": "CNews",
+      "pubDate": "2026-12-17T08:24:00.000Z"
+    },
+    {
+      "title": "Удалённый рабочий стол в 900 КБ: UDP hole punching без ретрансляции, свой STUN и доступ для ИИ-агентов через MCP",
+      "link": "https://habr.com/ru/articles/1121218/?utm_campaign=1121218&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-17T08:17:07.000Z"
+    },
+    {
+      "title": "Песочницы для ИИ-агентов в Kubernetes",
+      "link": "https://habr.com/ru/companies/ru_mts/articles/1120818/?utm_campaign=1120818&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-17T08:08:09.000Z"
+    },
+    {
+      "title": "IBS внедрила в сервис ИТ-поддержки платформу BPMSoft с ИИ-ассистентом",
+      "link": "https://www.cnews.ru/news/line/2026-12-17_ibs_vnedrila_v_servis_it-podderzhki",
+      "source": "CNews",
+      "pubDate": "2026-12-17T08:05:00.000Z"
+    },
+    {
+      "title": "Видеокарта теперь сама себе компьютер — представлена ОС для запуска ИИ-агентов прямо на GPU Nvidia",
+      "link": "https://3dnews.ru/1152751/videokarta-teper-sama-sebe-kompyuter-predstavlena-os-dlya-zapuska-iiagentov-pryamo-na-gpu-nvidia",
+      "source": "3DNews",
+      "pubDate": "2026-12-17T07:53:00.000Z"
+    },
+    {
+      "title": "Что можно отправить в ИИ из 1С: 4 способа обезопасить данные",
+      "link": "https://habr.com/ru/companies/infostart/articles/1120140/?utm_campaign=1120140&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-17T07:37:05.000Z"
+    },
+    {
+      "title": "«ДатаМайнд» выпустила MCP-сервер для работы ИИ-агентов с платформой Sigla Vision",
+      "link": "https://www.cnews.ru/news/line/2026-12-17_datamajnd_vypustila_mcp-server",
+      "source": "CNews",
+      "pubDate": "2026-12-17T07:06:00.000Z"
+    },
     {
       "title": "ELMA365 расширяет возможности автоматизации бизнеса с помощью ИИ-агентов",
       "link": "https://www.cnews.ru/news/line/2026-12-17_elma365_rasshiryaet_vozmozhnosti",
@@ -1723,84 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-03_mws_ai_nauchila_ii-agenta_cowork",
       "source": "CNews",
       "pubDate": "2026-12-03T08:55:00.000Z"
-    },
-    {
-      "title": "EFSOL разработали сервис корпоративного доступа к LLM без VPN",
-      "link": "https://www.cnews.ru/news/line/2026-12-03_efsol_razrabotali_servis_korporativnogo",
-      "source": "CNews",
-      "pubDate": "2026-12-03T08:20:00.000Z"
-    },
-    {
-      "title": "Я не разработчик, но начал писать приложения с AI. Что могло пойти не так?",
-      "link": "https://habr.com/ru/companies/ozonbank/articles/1115136/?utm_campaign=1115136&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-03T08:01:07.000Z"
-    },
-    {
-      "title": "Игровой движок в утилите для чёлки: как устроен пиксельный офис для ИИ-агентов",
-      "link": "https://habr.com/ru/articles/1115190/?utm_campaign=1115190&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-03T07:39:43.000Z"
-    },
-    {
-      "title": "Прирученные хакерами нейросети громят сайты российских компаний",
-      "link": "https://www.cnews.ru/news/top/2026-12-03_hakery_priruchili_nejroseti",
-      "source": "CNews",
-      "pubDate": "2026-12-03T07:14:00.000Z"
-    },
-    {
-      "title": "Tesla и SpaceX представили ИИ-модель Groktimus — она может играть в Diablo IV, но предназначена не для этого",
-      "link": "https://3dnews.ru/1152109/tesla-i-spacex-predstavili-iimodel-groktimus-ona-moget-igrat-v-diablo-iv-no-prednaznachena-ne-dlya-etogo",
-      "source": "3DNews",
-      "pubDate": "2026-12-02T20:29:00.000Z"
-    },
-    {
-      "title": "Российское ПО ищет технологии двойного назначения в научных работах с помощью нейросетей, разработанных в США и Китае",
-      "link": "https://www.cnews.ru/news/top/2026-12-02_rossiyane_sozdali_po_dlya_poiska",
-      "source": "CNews",
-      "pubDate": "2026-12-02T15:23:00.000Z"
-    },
-    {
-      "title": "GLM-5.4 открыта по API. Модель уже доступна в ИИ-роутере Selectel",
-      "link": "https://habr.com/ru/companies/selectel/articles/1115130/?utm_campaign=1115130&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-02T13:35:59.000Z"
-    },
-    {
-      "title": "Разбираемся, почему нейросети ссылаются на другую площадку вместо сайта компании и что с этим делать",
-      "link": "https://habr.com/ru/articles/1115052/?utm_campaign=1115052&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-02T11:18:42.000Z"
-    },
-    {
-      "title": "Все пользователи «Алисы AI» теперь могут попробовать ИИ-агента «Действуй!»",
-      "link": "https://www.cnews.ru/news/line/2026-12-02_vse_polzovateli_alisy",
-      "source": "CNews",
-      "pubDate": "2026-12-02T10:57:00.000Z"
-    },
-    {
-      "title": "МТС и ИТМО разработали способ уменьшить языковые нейросети без дообучения",
-      "link": "https://www.cnews.ru/news/line/2026-12-02_mts_i_itmo_razrabotali_sposob",
-      "source": "CNews",
-      "pubDate": "2026-12-02T10:53:00.000Z"
-    },
-    {
-      "title": "Две модели OpenAI впервые прошли сложнейший тест на автономные кибератаки — организаторы случайно им помогли",
-      "link": "https://3dnews.ru/1152077/dve-modeli-openai-vpervie-proshli-slogneyshiy-test-na-avtonomnie-kiberataki-organizatori-sluchayno-im-pomogli",
-      "source": "3DNews",
-      "pubDate": "2026-12-02T10:46:00.000Z"
-    },
-    {
-      "title": "«Алиса AI» научилась выполнять поручения за пользователя — «Яндекс» открыл для всех доступ к ИИ-агенту «Действуй!»",
-      "link": "https://3dnews.ru/1152076/alisa-ai-nauchilas-vipolnyat-porucheniya-za-polzovatelya-yandeks-otkril-dlya-vseh-dostup-k-iiagentu-deystvuy",
-      "source": "3DNews",
-      "pubDate": "2026-12-02T10:27:00.000Z"
-    },
-    {
-      "title": "OSMI IT представила решение для серверного исполнения ИИ-агентов с контролируемым доступом к локальным файлам сотрудников.",
-      "link": "https://www.cnews.ru/news/line/2026-12-02_osmi_it_predstavila_reshenie",
-      "source": "CNews",
-      "pubDate": "2026-12-02T10:24:00.000Z"
     }
   ]
 }
