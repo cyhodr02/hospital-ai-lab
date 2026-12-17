@@ -1,42 +1,40 @@
 {
-  "checkedAt": "2026-12-16T19:24:44.362Z",
-  "total": 100,
+  "checkedAt": "2026-12-17T19:28:16.307Z",
+  "total": 101,
   "ok": 92,
-  "unknown": 2,
+  "unknown": 5,
   "unknownList": [
+    {
+      "url": "https://www.fda.gov.tw/tc/siteListContent.aspx?sid=310&id=42528",
+      "status": 0
+    },
+    {
+      "url": "https://www.fda.gov.tw/tc/siteListContent.aspx?sid=310&id=49448",
+      "status": 0
+    },
+    {
+      "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638914649714556514&type=1",
+      "status": 0
+    },
     {
       "url": "https://www.nhi.gov.tw/ch/cp-5136-dd11f-2947-1.html",
       "status": 403
     },
     {
-      "url": "https://www.fda.gov.tw/tc/includes/GetFile.ashx?id=f638914649714556514&type=1",
+      "url": "https://www.fda.gov.tw/tc/newsContent.aspx?cid=4&id=31784",
       "status": 0
     }
   ],
   "dead": [
     {
-      "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/considerations-regulation-generative-ai-enabled-medical-devices-discussion-paper-and-request",
-      "status": 404,
-      "files": [
-        "src/content/blog-tw/2026-09-09-meiguo-fda-shengchengshi-ai-yiliao-qicai-taolun.md"
-      ]
-    },
-    {
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-seeks-public-feedback-inform-regulatory-approach-generative-ai-enabled-medical-devices",
-      "status": 404,
-      "files": [
-        "src/content/blog-tw/2026-09-09-meiguo-fda-shengchengshi-ai-yiliao-qicai-taolun.md"
-      ]
-    },
-    {
-      "url": "https://www.mohw.gov.tw/cp-18-88416-1.html",
+      "url": "https://www.mohw.gov.tw/cp-18-88415-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
       ]
     },
     {
-      "url": "https://www.mohw.gov.tw/cp-18-88415-1.html",
+      "url": "https://www.mohw.gov.tw/cp-18-88416-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
