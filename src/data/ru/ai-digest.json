@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-17T10:51:29.394Z",
+  "updatedAt": "2026-12-17T14:55:27.961Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Модель решений против LLM на 115 файлах с госзакупок: точнее, дешевле, но мимо порога калибровки",
+      "link": "https://habr.com/ru/articles/1121500/?utm_campaign=1121500&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-17T14:13:41.000Z"
+    },
+    {
+      "title": "Обновление поддержки Spring в OpenIDE: SQL в мапперах MyBatis и Spring MCP для AI-агентов",
+      "link": "https://habr.com/ru/companies/haulmont/articles/1120166/?utm_campaign=1120166&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-17T13:05:45.000Z"
+    },
+    {
+      "title": "Как мы превращаем знания мобильной команды в инструкции для AI-агентов",
+      "link": "https://habr.com/ru/companies/svoi_ru/articles/1121444/?utm_campaign=1121444&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-17T12:52:59.000Z"
+    },
+    {
+      "title": "Как мы дали ИИ-агенту наши автотесты — и он перестал кликать наугад",
+      "link": "https://habr.com/ru/articles/1121418/?utm_campaign=1121418&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-17T12:06:53.000Z"
+    },
+    {
+      "title": "Yandex B2B Tech расширила возможности разработки ПО с ИИ для бизнеса",
+      "link": "https://www.cnews.ru/news/line/2026-12-17_yandex_b2b_tech_rasshirila_vozmozhnosti",
+      "source": "CNews",
+      "pubDate": "2026-12-17T11:36:00.000Z"
+    },
+    {
+      "title": "В Южной Кореи запустили бесплатные ИИ‑сервисы для всех",
+      "link": "https://habr.com/ru/articles/1121380/?utm_campaign=1121380&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-17T11:10:31.000Z"
+    },
+    {
+      "title": "Timeweb Cloud: бизнес увеличил потребление ИИ на 47%, сократив расходы на 32%",
+      "link": "https://www.cnews.ru/news/line/2026-12-17_timeweb_cloud_biznes_uvelichil",
+      "source": "CNews",
+      "pubDate": "2026-12-17T11:10:00.000Z"
+    },
+    {
+      "title": "В «Алисе AI для бизнеса» появились режимы юриста, бухгалтера и маркетолога",
+      "link": "https://www.cnews.ru/news/line/2026-12-17_v_alise_ai_dlya_biznesa_poyavilis",
+      "source": "CNews",
+      "pubDate": "2026-12-17T10:55:00.000Z"
+    },
     {
       "title": "Muse получил новый дом: поговорить с ИИ-агентом теперь можно через смарт-очки M**a",
       "link": "https://3dnews.ru/1152760/muse-poluchil-noviy-dom-pogovorit-s-iiagentom-teper-mogno-cherez-smartochki-meta",
@@ -1753,54 +1801,6 @@
       "link": "https://habr.com/ru/articles/1112116/?utm_campaign=1112116&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-03T13:01:15.000Z"
-    },
-    {
-      "title": "Мой ИИ‑агент 5 часов писал калькулятор. История одного бесплатного приложения",
-      "link": "https://habr.com/ru/articles/1115460/?utm_campaign=1115460&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-03T10:26:36.000Z"
-    },
-    {
-      "title": "Распространение вредоносных ИИ-инструментов и трансформация методов хактивистов: «Лаборатория Касперского» рассказала, какие угрозы из даркнета ждут бизнес в 2027 году",
-      "link": "https://www.cnews.ru/news/line/2026-12-03_rasprostranenie_vredonosnyh",
-      "source": "CNews",
-      "pubDate": "2026-12-03T10:14:00.000Z"
-    },
-    {
-      "title": "Начались продажи «Яндекс Пина» — носимого ИИ-устройства с «Алисой AI» и агентом «Действуй!»",
-      "link": "https://www.cnews.ru/news/line/2026-12-03_nachalis_prodazhi_yandeks",
-      "source": "CNews",
-      "pubDate": "2026-12-03T10:12:00.000Z"
-    },
-    {
-      "title": "Исследование MWS: рынок ПО для ИИ в России в 2026 г. достигнет почти 100 млрд рублей",
-      "link": "https://www.cnews.ru/news/line/2026-12-03_issledovanie_mws_rynok_po",
-      "source": "CNews",
-      "pubDate": "2026-12-03T09:53:00.000Z"
-    },
-    {
-      "title": "Интернет ждет раскол: один - для людей, другой - для ИИ-агентов",
-      "link": "https://www.cnews.ru/news/top/2026-12-03_internet_zhdet_raskol_odin",
-      "source": "CNews",
-      "pubDate": "2026-12-03T09:41:00.000Z"
-    },
-    {
-      "title": "Чем выше образование и доход, тем строже россияне оценивают работу ИИ",
-      "link": "https://www.cnews.ru/news/line/2026-12-03_chem_vyshe_obrazovanie_i_dohod",
-      "source": "CNews",
-      "pubDate": "2026-12-03T09:41:00.000Z"
-    },
-    {
-      "title": "В России обозначился тренд на переход вендоров ERP к управляемым ИИ-агентам",
-      "link": "https://www.cnews.ru/news/line/2026-12-03_v_rossii_oboznachilsya_trend",
-      "source": "CNews",
-      "pubDate": "2026-12-03T09:02:00.000Z"
-    },
-    {
-      "title": "MWS AI научила ИИ-агента Cowork уточнять задачи и самостоятельно доводить многоэтапную работу до результата",
-      "link": "https://www.cnews.ru/news/line/2026-12-03_mws_ai_nauchila_ii-agenta_cowork",
-      "source": "CNews",
-      "pubDate": "2026-12-03T08:55:00.000Z"
     }
   ]
 }
