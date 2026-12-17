@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-17T03:50:36.731Z",
+  "updatedAt": "2026-12-17T04:55:45.590Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "구글, 제미나이가 10대 소녀에 가출 권유해 피소",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218544",
+      "source": "AI타임스",
+      "pubDate": "2026-12-17T12:51:22.000Z"
+    },
+    {
+      "title": "오픈AI \"AI로 공격자보다 먼저 취약점 찾아야\"…국내 보안 인재 1000명 양성",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218543",
+      "source": "AI타임스",
+      "pubDate": "2026-12-17T12:40:33.000Z"
+    },
     {
       "title": "한국보건산업진흥원, '2025 바이오헬스산업백서' 발간",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424425",
@@ -99,6 +111,12 @@
       "pubDate": "2026-12-17T10:22:11.000Z"
     },
     {
+      "title": "AI 신약개발, 기초부터 실습까지…실습형 입문서 출간",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551596",
+      "source": "약사공론",
+      "pubDate": "2026-12-17T10:21:15.000Z"
+    },
+    {
       "title": "서울성모병원, 정보보호 풀스택·AI 인증 6종 동시 획득",
       "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200616",
       "source": "의협신문",
@@ -156,7 +174,9 @@
       "title": "식약처, 개인정보 유출 공식 인정…AI 학습용 데이터 관리체계 재검토",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551564",
       "source": "약사공론",
-      "pubDate": "2026-12-17T05:53:00.000Z"
+      "pubDate": "2026-12-17T05:53:00.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "화면 밖으로 나온 AI, 의료·일상 속으로…‘CES 2027’ 디지털 헬스 판도 바꾼다",
@@ -332,7 +352,7 @@
       "source": "라포르시안",
       "pubDate": "2026-12-16T14:45:00.000Z",
       "popular": true,
-      "rank": 2
+      "rank": 1
     },
     {
       "title": "신약개발 데이터 장벽 넘어선 'K-MELLODDY'… AI모델 고도화 나서",
@@ -6379,26 +6399,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017580",
       "source": "의학신문",
       "pubDate": "2026-11-27T18:30:33.000Z"
-    },
-    {
-      "title": "서울대병원, 심박출량 추정 AI 의료기기 식약처 인증 획득",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422849",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-27T18:29:56.000Z"
-    },
-    {
-      "title": "약대생 뛰어넘은 AI…그럼에도 약학을 배워야 하는 이유",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550110",
-      "source": "약사공론",
-      "pubDate": "2026-11-27T17:42:09.000Z",
-      "popular": true,
-      "rank": 10
-    },
-    {
-      "title": "서울대병원, 심전도·맥파로 심박출량 추정 AI 의료기기 제조인증 획득",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243000",
-      "source": "라포르시안",
-      "pubDate": "2026-11-27T16:55:00.000Z"
     }
   ]
 }
