@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-17T18:10:38.268Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · WIRED · NEJM AI · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-17T19:23:39.930Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · NEJM AI · WIRED · The Guardian · JAMA Network",
   "items": [
+    {
+      "title": "Three ways clinical AI will matter in 2027",
+      "link": "https://www.beckershospitalreview.com/strategy/three-ways-clinical-ai-will-matter-in-2027/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-17T19:08:24.000Z"
+    },
+    {
+      "title": "Ellipsis Health Raises $70M to Build the AI Clinical Operating System for Continuous Care",
+      "link": "https://hitconsultant.net/2026/12/17/ellipsis-health-raises-70-million-series-b-ai-clinical-operating-system-continuous-care/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-17T18:58:29.000Z"
+    },
     {
       "title": "Transforming benefits administration and how unified data can aid AI readiness and deployment",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/transforming-benefits-administration-and-how-unified-data-can-aid-ai-readiness-and-deployment/",
