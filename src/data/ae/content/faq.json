@@ -99,5 +99,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2025/Data-Storage-and-Retention_Standard.ashx"
     ]
+  },
+  {
+    "question": "Does Abu Dhabi’s complaints standard set a deadline for patients to complain about care involving an AI tool?",
+    "answer": "The DoH Standard for Complaints Management in Healthcare Facilities (V2, August 2026) does not mention AI, but it applies to all DoH-licensed facilities. It says each facility’s policy should set a timeframe for accepting complaints within three years of the incident (3.1.2.1.2), and that complaints to DoH are made within three years of the incident (3.3.4). Complaints should be acknowledged promptly, and any delay must be told to the complainant and documented (3.2.4.1). This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Standard-for-Complaints-Managment-in-Healthcare-Facilities180826.ashx"
+    ]
   }
 ]

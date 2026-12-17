@@ -105,5 +105,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "Can a patient go straight to the Data Protection Board with a complaint about our AI tool?",
+    "answer": "Not first. Section 13(3) of the DPDP Act says the person must exhaust the hospital's own grievance route before approaching the Board, and section 13(1) gives them a right to readily available grievance redressal. So the hospital needs a working route: section 8(10) requires an effective grievance mechanism and section 8(9) requires published contact details of someone who can answer data questions. The response time will be set by rules we have not read. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]

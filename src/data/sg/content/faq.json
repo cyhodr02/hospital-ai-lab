@@ -85,5 +85,12 @@
     "sources": [
       "https://www.hsa.gov.sg/medical-devices/manufacturing-import-and-supply/dealers-licence/apply/"
     ]
+  },
+  {
+    "question": "If our AI vendor builds a bespoke tool for us, who is responsible for meeting PDPA obligations?",
+    "answer": "PDPC’s Advisory Guidelines on Use of Personal Data in AI Recommendation and Decision Systems (1 March 2024) say service providers that process personal data while building bespoke AI systems act as data intermediaries with their own PDPA duties. They are encouraged to help clients with notices and policies, but paragraph 11.8 says the organisation using the AI system bears the primary responsibility. The guidelines are advisory. This is general information, not legal advice.",
+    "sources": [
+      "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-on-the-use-of-personal-data-in-ai-recommendation-and-decision-systems.pdf"
+    ]
   }
 ]

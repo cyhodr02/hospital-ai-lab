@@ -118,5 +118,12 @@
     "sources": [
       "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
     ]
+  },
+  {
+    "question": "May parusa ba kung naitapon lang dahil sa kapabayaan ang printout ng datos ng pasyente mula sa AI pilot?",
+    "answer": "Ayon sa Section 27(a) ng Data Privacy Act, sakop ng parusa ang sinumang sadya o dahil sa kapabayaan ay nagtapon, nagwaksi o nag-iwan ng personal na impormasyon ng isang tao: anim na buwan hanggang dalawang taong pagkakulong at multang Php100,000 hanggang Php500,000. May hiwalay na talata para sa sensitibong impormasyon, kasama ang tungkol sa kalusugan, na dapat basahin ng DPO sa orihinal na teksto. Pangkalahatang impormasyon ito at hindi legal advice.",
+    "sources": [
+      "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
+    ]
   }
 ]

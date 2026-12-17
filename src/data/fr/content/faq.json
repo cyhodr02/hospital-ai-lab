@@ -96,5 +96,12 @@
     "sources": [
       "https://www.cnil.fr/fr/les-questions-reponses-de-la-cnil-sur-lutilisation-dun-systeme-dia-generative"
     ]
+  },
+  {
+    "question": "Un faible taux de désaccord avec l’outil d’IA prouve-t-il que le contrôle humain est superficiel ?",
+    "answer": "Non, selon la FAQ de la CNIL du 11 décembre 2026 sur les décisions automatisées : un faible taux de désaccord ne prouve pas un contrôle superficiel, et un taux élevé ne prouve pas un contrôle efficace. Il faut vérifier que l’agent examine réellement chaque cas, avec le temps, les informations et la faculté réelle de s’écarter du résultat. La CNIL précise qu’une simple validation formelle ne suffit jamais. Il s’agit d’une information générale, pas d’un conseil juridique : vérifiez avec votre DPO.",
+    "sources": [
+      "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles"
+    ]
   }
 ]

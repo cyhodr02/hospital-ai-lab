@@ -96,5 +96,12 @@
     "sources": [
       "https://www.dataprotection.ie/en/organisations/know-your-obligations/controller-and-processor-relationships"
     ]
+  },
+  {
+    "question": "Will the National Health Dataset Catalogue share our patients’ records?",
+    "answer": "No, according to HIQA. Its 16 December 2026 announcement says the catalogue will contain descriptions of datasets rather than individual patients’ health information, and the underlying data stays with the organisations responsible for it. The rollout is phased, and the fully operational catalogue is scheduled to become publicly available in Q4 2027. Check any role your organisation has with your Data Protection Officer. This is general information, not legal advice.",
+    "sources": [
+      "https://www.hiqa.ie/hiqa-news-updates/hiqa-begins-rollout-new-national-health-dataset-catalogue-health-data-holders"
+    ]
   }
 ]
