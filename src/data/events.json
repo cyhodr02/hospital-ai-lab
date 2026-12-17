@@ -1,6 +1,60 @@
 {
-  "updatedAt": "2026-12-17T05:17:20.386Z",
+  "updatedAt": "2026-12-17T09:22:35.764Z",
   "items": [
+    {
+      "title": "의료기기정보원, 사이버보안·개인정보 보호 성과공유회 개최",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243797",
+      "source": "라포르시안",
+      "pubDate": "2026-12-17T17:15:00.000Z"
+    },
+    {
+      "title": "ISO/IEC JTC SC 42, 의료 AI 신뢰성 평가 표준화 주도",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243791",
+      "source": "라포르시안",
+      "pubDate": "2026-12-17T16:56:25.000Z"
+    },
+    {
+      "title": "엔티엘, 베트남 의료기관과 AI 자궁경부암 검진 협력 확대",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243796",
+      "source": "라포르시안",
+      "pubDate": "2026-12-17T16:55:00.000Z"
+    },
+    {
+      "title": "동아제약, ‘소비자 ESG 혁신대상’ 서비스혁신상 수상",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019218",
+      "source": "의학신문",
+      "pubDate": "2026-12-17T16:50:17.000Z"
+    },
+    {
+      "title": "IEC TC 124, 웨어러블 국제표준 확대…“AI 스마트 안경 표준화 검토”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243787",
+      "source": "라포르시안",
+      "pubDate": "2026-12-17T16:25:15.000Z"
+    },
+    {
+      "title": "의료AI부터 의료기기까지…고대구로병원, 기업 육성 성과 공개",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045559",
+      "source": "청년의사",
+      "pubDate": "2026-12-17T15:46:06.000Z"
+    },
+    {
+      "title": "CGM 국제표준 개발 진전…“IEC·ISO 공동작업반 전환”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243785",
+      "source": "라포르시안",
+      "pubDate": "2026-12-17T15:34:05.000Z"
+    },
+    {
+      "title": "KOAIM, 스마트의료기기 국제표준 제안 성과…“표준화 로드맵 구축”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243784",
+      "source": "라포르시안",
+      "pubDate": "2026-12-17T14:50:00.000Z"
+    },
+    {
+      "title": "서울성모병원, 정보보호 풀스택 및 AI 국제표준 인증 6종 동시 획득",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=254361",
+      "source": "병원신문",
+      "pubDate": "2026-12-17T14:17:29.000Z"
+    },
     {
       "title": "中 체리, 자동차 넘어 로봇·자율주행·전기 항공까지…'기술 기업' 변신 속도",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723421",
@@ -54,6 +108,12 @@
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045537",
       "source": "청년의사",
       "pubDate": "2026-12-17T09:59:25.000Z"
+    },
+    {
+      "title": "IITP \"AI 사이버 쉴드돔 구축에 3000억 투입\"",
+      "link": "https://zdnet.co.kr/view/?no=20261217170446",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-17T08:22:52.000Z"
     },
     {
       "title": "화면 밖으로 나온 AI, 의료·일상 속으로…‘CES 2027’ 디지털 헬스 판도 바꾼다",
@@ -1836,66 +1896,6 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=242928",
       "source": "라포르시안",
       "pubDate": "2026-11-26T13:25:00.000Z"
-    },
-    {
-      "title": "국산 AI로 사이버위협 막는다…과기정통부, 해킹방어대회 개최",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718275",
-      "source": "디지털투데이",
-      "pubDate": "2026-11-26T12:00:00.000Z"
-    },
-    {
-      "title": "미즈메디병원, 제23회 QI 경진대회서 업무성과 공유",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017413",
-      "source": "의학신문",
-      "pubDate": "2026-11-26T10:26:40.000Z"
-    },
-    {
-      "title": "건강검진전문기관협의회, AI 건강검진 국회 토론회 개최",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017405",
-      "source": "의학신문",
-      "pubDate": "2026-11-26T10:26:31.000Z"
-    },
-    {
-      "title": "산전 위험인자 분석…건국대병원 양승우 교수 학술상",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422708",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-26T09:30:35.000Z"
-    },
-    {
-      "title": "고대 보건대학원 최고위과정, 제2회 총 원우의 밤 성료",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415803",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-26T09:30:31.000Z"
-    },
-    {
-      "title": "크레스콤, 북미방사선학회서 근골격계 AI 6종 공개",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422706",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-26T09:30:00.000Z"
-    },
-    {
-      "title": "건강검진전문기관협의회, 내달 1일 ‘AI 건강검진·사후관리’ 토론회 개최",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242905",
-      "source": "라포르시안",
-      "pubDate": "2026-11-26T09:20:00.000Z"
-    },
-    {
-      "title": "'AI시대' 보건의료데이터 활용 어떻게…국가생명윤리포럼 개최",
-      "link": "https://www.yna.co.kr/view/AKR20261126158000530",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-26T07:30:36.000Z"
-    },
-    {
-      "title": "강원도, AI 산업 대전환 시동…원주서 '2026 AX 페스타' 개최",
-      "link": "https://www.yna.co.kr/view/AKR20261126151400062",
-      "source": "연합뉴스",
-      "pubDate": "2026-11-26T07:01:02.000Z"
-    },
-    {
-      "title": "중부발전, AI 창업·벤처 20개사 사업화·실증 성과 공유",
-      "link": "https://zdnet.co.kr/view/?no=20261126154714",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-26T06:47:14.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 의학신문 · 라포르시안 · 메디칼업저버 · e-의료정보 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 디지털투데이 · 보건복지부 · 메디파나뉴스 · 연합뉴스"
