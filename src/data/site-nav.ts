@@ -8,19 +8,60 @@ export interface SiteNavItem {
   desc: string;
   /** 하위 메뉴(드롭다운). 상위 항목 자체도 안내 페이지로 연결된다. */
   children?: SiteNavItem[];
+  /** 안내 페이지 없이 하위 메뉴만 묶는 이름(2026-12-17). 눌러도 이동하지 않는다. */
+  group?: boolean;
 }
 
 export const siteNav: SiteNavItem[] = [
   { href: '/', label: '홈', desc: '' },
   { href: '/about/', label: '소개', desc: '연구소가 무엇을 왜 하는지, 연구 분야와 운영 원칙' },
-  { href: '/blog/', label: '블로그', desc: '논문 리뷰·AI 도구·칼럼·소식' },
-  { href: '/proposals/', label: '신사업 기획안', desc: '병원 신사업 기획안을 인포그래픽으로 공유' },
-  { href: '/ai-tools/', label: 'AI 도구 검색', desc: '하고 싶은 일을 적어 깃허브의 AI 도구 찾기' },
-  { href: '/news/', label: 'AI 뉴스', desc: '메디칼타임즈·병원신문의 의료 AI 기사 모음' },
-  { href: '/gov-support/', label: '정부 지원사업', desc: '병원이 확인할 정부 지원사업과 보도자료' },
-  { href: '/events/', label: 'AI 교육·행사', desc: '의료 AI 교육과정·행사 소식' },
+  {
+    href: '',
+    group: true,
+    label: '읽을거리',
+    desc: '',
+    children: [
+      { href: '/blog/', label: '블로그', desc: '논문 리뷰·AI 도구·칼럼·소식' },
+      { href: '/series/', label: '연재 시리즈', desc: '주제별로 이어 읽는 글 묶음' },
+      { href: '/tips/', label: '실무 팁', desc: '오늘 바로 써 보는 AI 활용 요령' },
+      { href: '/research/', label: '의료 기술·논문', desc: '한국 의료진의 최근 1년 수술 술기·신약·질환 논문과 임상시험' },
+    ],
+  },
   // 강의노트는 메뉴에서 숨김(2026-11-21, 오너 지시). 페이지(/notes/)와 홈 소식의 강의노트 항목은 그대로 둔다.
-  { href: '/youtube/', label: '추천 영상', desc: '의료 AI를 쉽게 보여 주는 강의 영상' },
+  {
+    href: '',
+    group: true,
+    label: '소식',
+    desc: '',
+    children: [
+      { href: '/news/', label: 'AI 뉴스', desc: '메디칼타임즈·병원신문의 의료 AI 기사 모음' },
+      { href: '/events/', label: 'AI 교육·행사', desc: '의료 AI 교육과정·행사 소식' },
+      { href: '/youtube/', label: '추천 영상', desc: '의료 AI를 쉽게 보여 주는 강의 영상' },
+    ],
+  },
+  {
+    href: '',
+    group: true,
+    label: '배우기',
+    desc: '',
+    children: [
+      { href: '/guide/', label: '입문 가이드', desc: '처음 시작하는 분을 위한 의료 AI 안내' },
+      { href: '/glossary/', label: '의료 AI 용어 사전', desc: '어려운 용어를 쉬운 말로 풀이' },
+      { href: '/faq/', label: '자주 묻는 질문', desc: '의료 AI 도입과 활용에 대한 질문과 답' },
+    ],
+  },
+  {
+    href: '',
+    group: true,
+    label: 'AI 도구',
+    desc: '',
+    children: [
+      { href: '/ai-tools/', label: 'AI 도구 검색', desc: '하고 싶은 일을 적어 깃허브의 AI 도구 찾기' },
+      { href: '/checklist/', label: 'AI 도입 체크리스트', desc: '제안서·도입 검토 때 쓰는 점검표' },
+      { href: '/ai-judge/', label: 'AI 프로그램 심사', desc: 'AI 프로그램을 병원 눈높이로 점검해 보기' },
+    ],
+  },
+  { href: '/proposals/', label: '신사업 기획안', desc: '병원 신사업 기획안을 인포그래픽으로 공유' },
   {
     href: '/portal/',
     label: '공공 포털',
@@ -33,17 +74,13 @@ export const siteNav: SiteNavItem[] = [
       // `portal-npay` 브랜치에 index.json 이 생기면 이 줄을 되살리고 npay.astro 의 noindex 와 astro.config 의 제외를 지운다.
       // { href: '/portal/npay/', label: '비급여 진료비', desc: '전국 병원급 이상 의료기관의 비급여 항목 가격을 지자체별로 비교' },
       { href: '/portal/benefit/', label: '선별급여·한정급여', desc: '선별급여·한정급여·평가유예 신의료기술 항목의 본인부담률과 적용 기간을 한곳에서 검색' },
+      { href: '/gov-support/', label: '정부 지원사업', desc: '병원이 확인할 정부 지원사업과 보도자료' },
     ],
   },
-  { href: '/research/', label: '의료 기술·논문', desc: '한국 의료진의 최근 1년 수술 술기·신약·질환 논문과 임상시험' },
-  { href: '/tips/', label: '실무 팁', desc: '오늘 바로 써 보는 AI 활용 요령' },
-  { href: '/guide/', label: '입문 가이드', desc: '처음 시작하는 분을 위한 의료 AI 안내' },
-  { href: '/series/', label: '연재 시리즈', desc: '주제별로 이어 읽는 글 묶음' },
-  { href: '/glossary/', label: '의료 AI 용어 사전', desc: '어려운 용어를 쉬운 말로 풀이' },
-  { href: '/faq/', label: '자주 묻는 질문', desc: '의료 AI 도입과 활용에 대한 질문과 답' },
-  { href: '/checklist/', label: 'AI 도입 체크리스트', desc: '제안서·도입 검토 때 쓰는 점검표' },
-  { href: '/ai-judge/', label: 'AI 프로그램 심사', desc: 'AI 프로그램을 병원 눈높이로 점검해 보기' },
 ];
 
 /** 상위·하위 항목을 한 줄로 편 목록(브레드크럼 이름 찾기·홈 전체 메뉴용). */
-export const siteNavFlat: SiteNavItem[] = siteNav.flatMap((i) => [i, ...(i.children ?? [])]);
+export const siteNavFlat: SiteNavItem[] = siteNav.flatMap((i) => [
+  ...(i.group ? [] : [i]),
+  ...(i.children ?? []),
+]);

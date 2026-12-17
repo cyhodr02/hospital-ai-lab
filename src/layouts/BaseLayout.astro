@@ -116,6 +116,10 @@ const footerNavAll = [
   { href: '/login/', label: '회원 로그인' },
 ];
 
+function isGroupActive(item: (typeof siteNav)[number]): boolean {
+  return (item.children ?? []).some((c) => isActive(c.href));
+}
+
 function isActive(href: string): boolean {
   if (href === '/') return currentPath === '/';
   return currentPath.startsWith(href.replace(/\/$/, ''));
@@ -447,13 +451,26 @@ const webPage = {
             {
               nav.map((item) => (
                 <li class={item.children?.length ? 'has-sub' : undefined}>
-                  <a
-                    href={withBase(item.href)}
-                    aria-current={isActive(item.href) ? 'page' : undefined}
-                    aria-haspopup={item.children?.length ? 'true' : undefined}
-                  >
-                    {item.label}
-                  </a>
+                  {item.group ? (
+                    <button
+                      type="button"
+                      tabindex="0"
+                      class:list={['nav-group', { 'is-active': isGroupActive(item) }]}
+                      aria-haspopup="true"
+                    >
+                      {item.label}
+                    </button>
+                  ) : (
+                    <a
+                      href={withBase(item.href)}
+                      aria-current={
+                        isActive(item.href) || isGroupActive(item) ? 'page' : undefined
+                      }
+                      aria-haspopup={item.children?.length ? 'true' : undefined}
+                    >
+                      {item.label}
+                    </a>
+                  )}
                   {item.children?.length ? (
                     <ul class="sub-nav" aria-label={`${item.label} 하위 메뉴`}>
                       {item.children.map((c) => (
@@ -699,6 +716,27 @@ const webPage = {
   #primary-nav li.has-sub {
     position: relative;
   }
+  #primary-nav .nav-group {
+    font: inherit;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--color-muted);
+    background: none;
+    border: 0;
+    padding: 0;
+    cursor: pointer;
+  }
+  #primary-nav .nav-group:hover {
+    color: var(--color-primary);
+  }
+  #primary-nav .nav-group.is-active {
+    color: var(--color-primary);
+    font-weight: 600;
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.55em;
+  }
+  #primary-nav li.has-sub > .nav-group::after,
   #primary-nav li.has-sub > a::after {
     content: '';
     display: inline-block;
@@ -848,6 +886,8 @@ const webPage = {
     /* 모바일: 열면 헤더 아래로 카드형 드롭다운 */
     #primary-nav.is-open {
       display: block;
+      max-height: calc(100vh - 6rem);
+      overflow-y: auto;
       position: absolute;
       right: 0;
       top: calc(100% + 0.65rem);
@@ -877,8 +917,17 @@ const webPage = {
     }
 
     /* 모바일: 하위 메뉴는 늘 펼쳐 들여쓰기로 보인다 */
+    #primary-nav.is-open li.has-sub > .nav-group::after,
     #primary-nav.is-open li.has-sub > a::after {
       display: none;
+    }
+    #primary-nav.is-open .nav-group {
+      display: block;
+      padding: 0.6rem 0.75rem 0.2rem;
+      font-weight: 700;
+      color: var(--color-heading);
+      text-decoration: none;
+      cursor: default;
     }
     #primary-nav.is-open .sub-nav {
       display: flex;

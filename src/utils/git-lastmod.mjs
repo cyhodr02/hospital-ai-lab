@@ -80,6 +80,10 @@ export function sourceFileForPath(pathname, base = '/') {
   const judge = path.match(new RegExp(`^(/(${LOCALES}))?/ai-judge$`));
   if (judge) return `public${judge[1] || ''}/ai-judge/index.html`;
 
+  // public/에 둔 정적 페이지
+  if (path === '/ai-tools') return 'public/ai-tools';
+  if (path === '/burnout-recovery-proposal.html') return 'public/burnout-recovery-proposal.html';
+
   const dynamic = DYNAMIC_ROUTE_SOURCES.find((r) => r.pattern.test(path));
   if (dynamic) return dynamic.file;
 

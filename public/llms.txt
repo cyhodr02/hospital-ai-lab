@@ -16,6 +16,8 @@
 - 한국어 전체본: [llms-full.txt](https://hospital-ai-lab.com/llms-full.txt) (FAQ·용어·체크리스트·실무 팁 본문·글 요약)
 
 - [병원 AI 마케팅 점검](https://hospital-ai-lab.com/blog/2026-11-26-hospital-ai-marketing-checklist/): 생성형 AI로 병원 홍보물을 만들기 전에 확인할 의료광고 금지·사전심의·환자정보 동의·광고 문자·AI 표시 (병원 AI, 의료 AI, AI 마케팅)
+- [AI 도구 검색](https://hospital-ai-lab.com/ai-tools/): 하고 싶은 일을 우리말로 적어 깃허브의 AI 오픈소스를 찾는 무료 검색기. 매주 월요일 갱신하는 참고용 색인이며 연구소가 검증·추천한 목록이 아닙니다. 보안·레드팀 분류는 제외
+- [신사업 기획안](https://hospital-ai-lab.com/proposals/): 병원 신사업 구상. 첫 기획안은 [번아웃 회복 검진 + 폰 없는 1일 프로그램](https://hospital-ai-lab.com/burnout-recovery-proposal.html)(제안 단계이며 운영 중인 상품이 아님)
 - [홈](https://hospital-ai-lab.com/): 사이트 소개, 최근 AI 뉴스, 사이트에 대한 문답
 - [의료 AI 용어사전](https://hospital-ai-lab.com/glossary/): 제안서·심사 자료에 나오는 용어를 병원 실무 기준으로 풀이. 항목마다 출처 링크
 - [자주 묻는 질문](https://hospital-ai-lab.com/faq/): AI 의료기기 도입 시 확인 사항, 성능 수치 읽는 법, 식약처 허가와 신의료기술평가의 차이 등
