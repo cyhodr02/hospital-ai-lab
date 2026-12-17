@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-15T10:58:59.327Z",
+  "updatedAt": "2026-12-17T10:01:49.217Z",
   "items": [
+    {
+      "title": "Medical Devices; Clinical Chemistry and Clinical Toxicology Devices; Classification of the Integrated Continuous Glucose Monitoring System With Sensor Containing Dexamethasone (or One of Its Ester Forms)",
+      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25662/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-integrated",
+      "pubDate": "2026-12-17",
+      "kind": "HHS",
+      "status": "Final rule",
+      "source": "federalregister.gov",
+      "eoNumber": "2026-25662"
+    },
+    {
+      "title": "Medical Devices; Dental Devices; Classification of the Dental Image Analyzer",
+      "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25628/medical-devices-dental-devices-classification-of-the-dental-image-analyzer",
+      "pubDate": "2026-12-17",
+      "kind": "HHS",
+      "status": "Final rule",
+      "source": "federalregister.gov",
+      "eoNumber": "2026-25628"
+    },
     {
       "title": "Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity; Correction",
       "link": "https://www.federalregister.gov/documents/2026/12/11/2026-25282/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
@@ -320,7 +338,7 @@
       "title": "Medical Devices; Cardiovascular Devices; Classification of the Mechanical Deviation Device for Esophageal Protection During Cardiac Ablation Procedures",
       "link": "https://www.federalregister.gov/documents/2026/09/10/2026-18433/medical-devices-cardiovascular-devices-classification-of-the-mechanical-deviation-device-for",
       "pubDate": "2026-09-10",
-      "kind": "HHS",
+      "kind": "FDA",
       "status": "Final rule",
       "source": "federalregister.gov",
       "eoNumber": "2026-18433"
@@ -329,7 +347,7 @@
       "title": "Medical Devices; Cardiovascular Devices; Classification of the Temperature Regulation Device for Esophageal Protection During Cardiac Ablation Procedures",
       "link": "https://www.federalregister.gov/documents/2026/09/10/2026-18432/medical-devices-cardiovascular-devices-classification-of-the-temperature-regulation-device-for",
       "pubDate": "2026-09-10",
-      "kind": "HHS",
+      "kind": "FDA",
       "status": "Final rule",
       "source": "federalregister.gov",
       "eoNumber": "2026-18432"
