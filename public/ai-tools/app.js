@@ -699,7 +699,6 @@
   $$('.seg button').forEach(b => b.addEventListener('click', () => { state.view = b.dataset.view; render(); }));
   $('#f-stars').addEventListener('input', e => { state.minStars = +e.target.value; render(); });
   $('#resetFilters').addEventListener('click', resetAll);
-  $('#brandLink').addEventListener('click', e => { e.preventDefault(); resetAll(); showTab('catalog'); });
   $('#toggleFilters').addEventListener('click', () => $('#filters').classList.toggle('open'));
   $('#refreshStars').addEventListener('click', refreshStars);
   $('#emptyToLive').addEventListener('click', () => { $('#lq').value = toEnglishQuery(state.q) || state.q; showTab('live'); liveSearch(); });
@@ -720,10 +719,6 @@
   $('#modal').addEventListener('click', e => { if (e.target.id === 'modal') e.target.close(); });
   $('#openCompare').addEventListener('click', openCompare);
   $('#clearCompare').addEventListener('click', () => { compare.length = 0; $$('[data-cmp]').forEach(c => c.checked = false); renderCompareBar(); });
-  $('#themeBtn').addEventListener('click', () => {
-    const t = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-    document.documentElement.dataset.theme = t; localStorage.setItem('arf:theme', t);
-  });
   document.addEventListener('keydown', e => {
     if (e.key === '/' && !/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)) {
       e.preventDefault(); showTab('catalog'); $('#q').focus();
@@ -771,8 +766,6 @@
   }
 
   // ── 시작 ──
-  const savedTheme = localStorage.getItem('arf:theme');
-  document.documentElement.dataset.theme = savedTheme || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
   setDateLabels(loadSnapshot());
   readHash();
   $('#q').value = state.q;
