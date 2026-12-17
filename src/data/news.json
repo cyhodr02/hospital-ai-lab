@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-17T21:48:10.851Z",
+  "updatedAt": "2026-12-17T22:43:36.662Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제 · ZDNet Korea",
   "items": [
+    {
+      "title": "대구 의료계 주도 197억 필수의료 사업 설계 결실",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019227",
+      "source": "의학신문",
+      "pubDate": "2026-12-18T06:27:15.000Z"
+    },
     {
       "title": "\"접수부터 회신까지 한 흐름으로, 국제진료 표준 플랫폼 구축\"",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019186",
@@ -242,7 +248,9 @@
       "title": "의사과학자 양성, 연구 아이디어 사업화까지 지원",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019160",
       "source": "의학신문",
-      "pubDate": "2026-12-17T11:09:44.000Z"
+      "pubDate": "2026-12-17T11:09:44.000Z",
+      "popular": true,
+      "rank": 5
     },
     {
       "title": "진바이오텍, 자사주 8만7897주 취득 완료…4억3430만원 규모",
@@ -302,7 +310,9 @@
       "title": "식약처, 개인정보 118건 유출 인정",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019144",
       "source": "의학신문",
-      "pubDate": "2026-12-17T10:22:11.000Z"
+      "pubDate": "2026-12-17T10:22:11.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "AI 신약개발, 기초부터 실습까지…실습형 입문서 출간",
@@ -343,6 +353,22 @@
       "pubDate": "2026-12-17T09:23:45.000Z"
     },
     {
+      "title": "바이오헬스 성장과 미래 한눈에",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=254325",
+      "source": "병원신문",
+      "pubDate": "2026-12-17T09:14:53.000Z",
+      "popular": true,
+      "rank": 5
+    },
+    {
+      "title": "바이오헬스 미래인재 한자리에",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=254321",
+      "source": "병원신문",
+      "pubDate": "2026-12-17T09:00:00.000Z",
+      "popular": true,
+      "rank": 7
+    },
+    {
       "title": "대만, 16개 부처 손잡고 AI 행정 확대…2030년까지 스마트정부 구축",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723276",
       "source": "디지털투데이",
@@ -376,7 +402,9 @@
       "title": "AI 에이전트, 병원 진료와 일상 속 건강관리 잇는다",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019115",
       "source": "의학신문",
-      "pubDate": "2026-12-17T05:55:00.000Z"
+      "pubDate": "2026-12-17T05:55:00.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "식약처, 개인정보 유출 공식 인정…AI 학습용 데이터 관리체계 재검토",
@@ -396,7 +424,9 @@
       "title": "서울성모병원, 정보보호 풀스택 및 AI 국제표준 인증 6종 동시 획득",
       "link": "https://www.khanews.com/news/articleView.html?idxno=254361",
       "source": "병원신문",
-      "pubDate": "2026-12-17T05:17:00.000Z"
+      "pubDate": "2026-12-17T05:17:00.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "대구디지털혁신진흥원, 의료AI 산업 생태계 확장 성과",
@@ -6363,24 +6393,6 @@
       "link": "https://www.newsis.com/view/NISX20261130_0003888033",
       "source": "뉴시스",
       "pubDate": "2026-11-29T23:44:43.000Z"
-    },
-    {
-      "title": "독거노인에 “식사하셨죠?” 은둔청년엔 “기분어때요?”…돌봄 AI 뜬다",
-      "link": "https://www.mk.co.kr/news/economy/12221243",
-      "source": "매일경제",
-      "pubDate": "2026-11-29T20:56:52.000Z"
-    },
-    {
-      "title": "반품 확인부터 유사약 검색까지…약사가 만든 AI 활용사례",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550250",
-      "source": "약사공론",
-      "pubDate": "2026-11-29T20:49:28.000Z"
-    },
-    {
-      "title": "수십 분에서 몇 초로…AI가 바꾼 대학병원 진료실 풍경",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172210",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-11-29T20:20:00.000Z"
     }
   ]
 }
