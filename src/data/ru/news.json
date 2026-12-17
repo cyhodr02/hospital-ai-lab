@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-16T10:24:06.100Z",
-  "source": "Медвестник · Vademecum · Doctor Piter · 3DNews · CNews · Ведомости · Независимая газета · Фармвестник · Коммерсантъ",
+  "updatedAt": "2026-12-17T07:37:56.165Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "Новая ИИ-модель OpenAI в два раза ускорила построение 3D-карт молекул",
@@ -829,12 +829,6 @@
       "link": "https://medvestnik.ru/content/news/zoom-investirovala-v-ekosistemu-medicinskih-ustroistv-i-ii-dlya-telemediciny.html",
       "source": "Медвестник",
       "pubDate": "2026-11-17T09:00:00.000Z"
-    },
-    {
-      "title": "Ученые ускорят создание противоопухолевых лекарств с помощью нейросети",
-      "link": "https://www.zdrav.ru/news/1107892-uchenye-uskoryat-sozdanie-protivoopuholevyh-lekarstv-s-pomoshchyu-neyroseti",
-      "source": "Zdrav.ru",
-      "pubDate": "2026-11-17T07:00:00.000Z"
     }
   ]
 }
