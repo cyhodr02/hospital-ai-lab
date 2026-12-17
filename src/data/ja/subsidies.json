@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T08:57:04.877Z",
+  "updatedAt": "2026-12-17T04:46:51.432Z",
   "items": [
     {
       "id": "a0WfQ000003l0m2UAA",
@@ -143,6 +143,18 @@
       "rate": "",
       "area": "東京都",
       "startDate": "2026-11-29T23:00:00.000Z",
+      "endDate": "2027-02-26T14:59:00.000Z"
+    },
+    {
+      "id": "a0WfQ000004SNKLUA4",
+      "title": "令和８年度医療機関診療情報サイバーセキュリティ対策支援事業（事業拡充用）",
+      "link": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004SNKLUA4",
+      "usePurpose": "新たな事業を行いたい",
+      "catchPhrase": "",
+      "maxLimit": 0,
+      "rate": "２/３",
+      "area": "東京都",
+      "startDate": "2026-12-17T03:00:00.000Z",
       "endDate": "2027-02-26T14:59:00.000Z"
     },
     {
