@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-17T02:54:16.750Z",
+  "updatedAt": "2026-12-17T03:50:36.731Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "한국보건산업진흥원, '2025 바이오헬스산업백서' 발간",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424425",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-17T11:57:09.000Z"
+    },
+    {
+      "title": "고대구로병원 개방형실험실, 2026년 성과 확산 나선다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019169",
+      "source": "의학신문",
+      "pubDate": "2026-12-17T11:50:17.000Z"
+    },
     {
       "title": "의사과학자 기술사업화 돕고 의료AI 인재 1000명 키운다",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045550",
@@ -216,7 +228,9 @@
       "title": "심평원, 급여기준 AI 심사 활용 기반 구축...진료비 청구·심사 자동화 물꼬",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019101",
       "source": "의학신문",
-      "pubDate": "2026-12-16T21:35:46.000Z"
+      "pubDate": "2026-12-16T21:35:46.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "한독 이동국 상무, ‘2026 올해의 CIO상’ 수상",
@@ -6385,20 +6399,6 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243000",
       "source": "라포르시안",
       "pubDate": "2026-11-27T16:55:00.000Z"
-    },
-    {
-      "title": "이노보테라퓨틱스, AI 넘어 임상·기술이전 성과로 승부수",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99202",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-27T16:52:41.000Z",
-      "popular": true,
-      "rank": 1
-    },
-    {
-      "title": "어니스트AI, 'NH크레딧 ON서 대안신용평가모형 개발 · 여신전략 연구 수행",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718830",
-      "source": "디지털투데이",
-      "pubDate": "2026-11-27T16:41:21.000Z"
     }
   ]
 }
