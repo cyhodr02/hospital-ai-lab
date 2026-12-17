@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T10:21:58.883Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · Radiology Business · MIT Technology Review · The Guardian · JAMA Network · WIRED",
+  "updatedAt": "2026-12-17T11:16:20.071Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · NEJM AI · WIRED · The Guardian · JAMA Network · Radiology Business",
   "items": [
     {
       "title": "These Couples Therapists Are Embracing AI to Help Resolve Relationship Conflicts",
@@ -19,6 +19,12 @@
       "link": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-12-17T09:30:00.000Z"
+    },
+    {
+      "title": "AI chatbot may help with technologist onboarding",
+      "link": "https://radiologybusiness.com/topics/artificial-intelligence/ai-chatbot-may-help-technologist-onboarding-study-finds",
+      "source": "Radiology Business",
+      "pubDate": "2026-12-17T03:26:28.000Z"
     },
     {
       "title": "Why revenue cycle AI isn’t paying off yet: McKinsey",
@@ -1645,12 +1651,6 @@
       "link": "https://medcitynews.com/2026/11/medicare-pays-for-the-ai-eye-scan-nobody-pays-for-what-comes-next/",
       "source": "MedCity News",
       "pubDate": "2026-11-17T14:18:00.000Z"
-    },
-    {
-      "title": "I'm a human doctor with human intelligence. But I sure do like my AI notetaker",
-      "link": "https://www.npr.org/2026/11/17/nx-s1-6037556/medicine-ai-doctor-notetaker-scribe",
-      "source": "NPR",
-      "pubDate": "2026-11-17T11:00:00.000Z"
     }
   ]
 }
