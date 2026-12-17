@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T07:40:45.509Z",
+  "updatedAt": "2026-12-17T09:26:09.318Z",
   "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · Radiology Business · MIT Technology Review · The Guardian · JAMA Network",
   "items": [
     {
@@ -109,6 +109,12 @@
       "link": "https://www.statnews.com/2026/12/16/epic-systems-lobbying-wisconsin-health-ai-sandbox/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-12-16T09:30:00.000Z"
+    },
+    {
+      "title": "AI and Relational Deskilling: The Impact of AI on Clinical Expertise",
+      "link": "https://ai.nejm.org/doi/full/10.1056/AIp2600954?af=R&rss=currentIssue",
+      "source": "NEJM AI",
+      "pubDate": "2026-12-16T06:00:00.000Z"
     },
     {
       "title": "Smirk Health Raises $12M to Scale Portable Mobile Health Benefits",
