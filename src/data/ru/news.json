@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-17T09:21:02.684Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-17T10:17:50.920Z",
+  "source": "Медвестник · Vademecum · 3DNews · CNews · Doctor Piter · Ведомости · Независимая газета · Фармвестник · Коммерсантъ · Росздравнадзор",
   "items": [
+    {
+      "title": "Для заявителей внесения изменений в регистрационные досье медицинских изделий",
+      "link": "http://www.roszdravnadzor.gov.ru/news/50487",
+      "source": "Росздравнадзор",
+      "pubDate": "2026-12-16T21:00:00.000Z"
+    },
     {
       "title": "Новая ИИ-модель OpenAI в два раза ускорила построение 3D-карт молекул",
       "link": "https://pharmvestnik.ru/content/news/novaya-ii-model-openai-v-dva-raza-uskorila-postroenie-3d-kart-molekul.html",
