@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T16:17:42.967Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · TechCrunch · WIRED · The Guardian · NEJM AI · JAMA Network",
+  "updatedAt": "2026-12-17T17:15:46.950Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · MedCity News · STAT · HIT Consultant · TechCrunch · Radiology Business · WIRED · NEJM AI · The Guardian · JAMA Network",
   "items": [
     {
       "title": "Texas hospital district credits Claude in $500K-plus cyberattack recovery",
@@ -61,6 +61,12 @@
       "link": "https://www.statnews.com/2026/12/17/ai-cardiology-ffrct-coronary-artery-disease-cost-benefit-analysis/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-12-17T09:30:00.000Z"
+    },
+    {
+      "title": "Why Medicare Advantage’s Biggest AI Fear Could Be Its Sharpest Advantage",
+      "link": "https://hitconsultant.net/2026/12/17/proactive-by-design-medicare-advantage-biggest-ai-fear-sharpest-advantage/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-17T07:59:00.000Z"
     },
     {
       "title": "AI chatbot may help with technologist onboarding",
@@ -1645,12 +1651,6 @@
       "link": "https://www.statnews.com/2026/11/17/cms-ai-roadmap-and-news-from-hlth-health-tech/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-11-17T17:49:24.000Z"
-    },
-    {
-      "title": "STAT+: Flagship opens biotech-creation outpost in the U.K.",
-      "link": "https://www.statnews.com/2026/11/17/biotech-news-flagship-opens-biotech-creation-uk-outpost/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-17T17:05:10.000Z"
     }
   ]
 }
