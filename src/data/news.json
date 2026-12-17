@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-17T11:49:25.100Z",
+  "updatedAt": "2026-12-17T13:00:33.656Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "AI에 투자하는 병원들, 경영성과로 이어졌나",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424485",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-17T20:56:32.000Z"
+    },
     {
       "title": "AI·암호화폐에 양자컴까지…프랭클린템플턴이 꼽은 '21세기 게임체인저'",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723405",
@@ -6371,12 +6377,6 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550222",
       "source": "약사공론",
       "pubDate": "2026-11-29T16:30:00.000Z"
-    },
-    {
-      "title": "\"조제 넘어 환자 곁으로\"…AI 시대 약사, 임상적 판단과 책임이 경쟁력",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550235",
-      "source": "약사공론",
-      "pubDate": "2026-11-29T16:03:07.000Z"
     }
   ]
 }
