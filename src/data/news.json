@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:56:10.670Z",
+  "updatedAt": "2026-12-17T10:52:35.623Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
     {
@@ -73,6 +73,12 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723502",
       "source": "디지털투데이",
       "pubDate": "2026-12-17T15:53:03.000Z"
+    },
+    {
+      "title": "JW중외제약, 우주 미세중력 활용한 인공지능 신약개발 추진",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551650",
+      "source": "약사공론",
+      "pubDate": "2026-12-17T15:51:00.000Z"
     },
     {
       "title": "장세명 코어라인소프트 이사, 디지털 헬스케어 산업 발전 유공 표창 수상",
@@ -662,7 +668,9 @@
       "title": "한독 이동국 상무 ‘올해의 CIO상’ 수상",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99577",
       "source": "e-의료정보",
-      "pubDate": "2026-12-16T10:19:12.000Z"
+      "pubDate": "2026-12-16T10:19:12.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "AI가 읽는 건강보험 심사기준…심평원, 17개 항목 첫 공개",
@@ -6371,12 +6379,6 @@
       "pubDate": "2026-11-29T13:59:01.000Z",
       "popular": true,
       "rank": 6
-    },
-    {
-      "title": "일하는 AI 시대 \"업무 지시에도 기술은 필요해\"",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550190",
-      "source": "약사공론",
-      "pubDate": "2026-11-29T13:01:15.000Z"
     }
   ]
 }
