@@ -24,3 +24,9 @@ Thumbs.db
 
 # IndexNow 제출 기록(배포 워크플로의 캐시, 2026-11-26)
 .indexnow-state/
+
+# AI 도구 검색기 수집 중간 파일
+scripts/ai-tools/data.js
+scripts/ai-tools/readme.js
+scripts/ai-tools/collect/*-raw.json
+scripts/ai-tools/collect/readme-cache.json

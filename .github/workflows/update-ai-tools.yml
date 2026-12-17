@@ -1,0 +1,60 @@
+name: Update AI Tools Index
+
+# /ai-tools/ 검색기의 색인을 주 1회 다시 모은다 (매주 월요일 05:23 KST).
+on:
+  schedule:
+    - cron: '23 20 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write # 커밋·푸시
+  actions: write # deploy.yml 수동 트리거
+
+concurrency:
+  group: update-ai-tools
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      GITHUB_TOKEN: ${{ github.token }}
+    steps:
+      - name: 저장소 체크아웃
+        uses: actions/checkout@v4
+
+      - name: Node 설치
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # 어느 단계든 실패하면 여기서 멈추고, 사이트에는 지난 자료가 그대로 남는다.
+      - name: 수집
+        run: |
+          node scripts/ai-tools/collect/fetch-github.mjs
+          node scripts/ai-tools/collect/harvest.mjs
+          node scripts/ai-tools/collect/build-data.mjs
+          node scripts/ai-tools/collect/fetch-readmes.mjs
+          node scripts/ai-tools/publish.mjs
+
+      - name: 커밋 (변경 있을 때만)
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/ai-tools/data.js public/ai-tools/readme.js
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "유지보수: AI 도구 검색 색인 주간 갱신"
+            git pull --rebase origin main
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 배포 트리거 (deploy.yml)
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml

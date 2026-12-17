@@ -215,7 +215,7 @@
       <span class="badge st-${it._status}" title="${esc(LABELS.status[it._status])}">${LABELS.statusShort[it._status]}</span>
       ${isNew(it) ? '<span class="badge new">NEW</span>' : ''}
       ${it.auto ? '<span class="badge auto" title="GitHub 토픽으로 자동 수집·분류된 저장소입니다">자동 수집</span>'
-        : `<span class="badge" title="설치 난이도">난이도 ${LABELS.diffShort[it.difficulty]}</span>`}
+        : `<span class="badge auto" title="출처와 하나하나 대조하지 않은 자동 정리 참고 정보입니다">참고 정보</span><span class="badge" title="설치 난이도">난이도 ${LABELS.diffShort[it.difficulty]}</span>`}
     </div>`;
   }
   // 설명엔 없고 README에만 근거가 있거나, 근거가 약해 '더 보기'로 펼친 결과임을 알려 줌
@@ -428,6 +428,7 @@
     else if (it._status === 'stale') warn.push('6개월 넘게 업데이트가 없어요. 최신 모델·도구와 호환되는지 확인하세요.');
     if (it.goals.includes('security')) warn.push('보안 도구입니다. 반드시 본인 소유이거나 서면 허가를 받은 대상에만 사용하세요.');
     if (/Deep-Live-Cam/.test(it.id)) warn.push('얼굴 교체 도구입니다. 당사자 동의 없는 사용은 불법이 될 수 있어요.');
+    if (!it.auto) warn.push('한국어 설명·설치법은 자동 정리한 참고 정보이며 출처와 대조하지 않았어요. README로 확인하세요.');
     if (it.auto) warn.push('GitHub 토픽으로 자동 수집·분류된 저장소예요. 분류가 정확하지 않을 수 있으니 README를 꼭 확인하세요.');
     const sims = similar(it);
     openModal(`

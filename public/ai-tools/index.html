@@ -43,7 +43,7 @@
 
 <div class="lab-bar">
   <a href="/">← 병원 AI 연구소 홈</a> <span id="views" hidden></span>
-  <p class="lab-note">깃허브에 공개된 정보를 자동으로 모은 <strong>참고용 검색기</strong>이며, 연구소가 검증하거나 추천하는 도구가 아닙니다. 설명·설치법은 틀리거나 오래됐을 수 있습니다. 병원 PC에 설치하기 전에 전산 담당자와 상의하고 라이선스를 확인하세요. <strong>환자 정보는 넣지 마세요.</strong></p>
+  <p class="lab-note">깃허브에 공개된 정보를 자동으로 모은 <strong>참고용 검색기</strong>이며, 연구소가 검증하거나 추천하는 도구가 아닙니다. 설명·설치법은 틀리거나 오래됐을 수 있습니다. 병원 PC에 설치하기 전에 전산 담당자와 상의하고 라이선스를 확인하세요. <strong>환자 정보는 넣지 마세요.</strong><br>한국어 설명은 <strong>자동 정리한 참고 정보</strong>로, 출처와 하나하나 대조하지 않았습니다. 자료는 <strong id="asOf">수집 시점</strong> 기준의 고정 값이며 매주 월요일 새로 모읍니다(한국어 설명 문장은 그대로).</p>
 </div>
 <main>
   <!-- ───────── 카탈로그 ───────── -->
@@ -221,6 +221,7 @@
 </footer>
 
 <script src="data.js"></script>
+<script>document.getElementById('asOf').textContent=new Date(window.PORTAL_DATA.generated).toLocaleDateString('ko-KR',{timeZone:'Asia/Seoul'});</script>
 <script src="search.js"></script>
 <script src="app.js"></script>
 <script data-goatcounter="https://hospital-ai-lab.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
