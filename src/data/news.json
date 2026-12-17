@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-17T22:43:36.662Z",
+  "updatedAt": "2026-12-17T23:41:35.519Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제 · ZDNet Korea",
   "items": [
+    {
+      "title": "英, 신약 발굴 '100일'에 도전…AI·규제기관까지 뭉쳤다",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424497",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-18T08:13:02.000Z"
+    },
     {
       "title": "대구 의료계 주도 197억 필수의료 사업 설계 결실",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019227",
@@ -38,7 +44,7 @@
       "source": "히트뉴스",
       "pubDate": "2026-12-17T17:38:06.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "건양대병원, ‘제1회 대한민국 미래의료 혁신대상’ 최우수상",
@@ -6387,12 +6393,6 @@
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172214",
       "source": "메디칼타임즈",
       "pubDate": "2026-11-29T23:50:40.000Z"
-    },
-    {
-      "title": "\"RSNA 출격\"…루닛, 'AI 활용' 2편 추천연구 선정",
-      "link": "https://www.newsis.com/view/NISX20261130_0003888033",
-      "source": "뉴시스",
-      "pubDate": "2026-11-29T23:44:43.000Z"
     }
   ]
 }
