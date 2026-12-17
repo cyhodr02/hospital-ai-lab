@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-17T13:00:33.656Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
+  "updatedAt": "2026-12-17T21:48:10.851Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제 · ZDNet Korea",
   "items": [
+    {
+      "title": "\"접수부터 회신까지 한 흐름으로, 국제진료 표준 플랫폼 구축\"",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019186",
+      "source": "의학신문",
+      "pubDate": "2026-12-18T05:50:00.000Z"
+    },
+    {
+      "title": "금융권 해킹發 블랙 옥토버는 시작일 뿐…\"AI 해킹 시대 기본 보안부터 지켜야\"",
+      "link": "https://www.newsis.com/view/NISX20261217_0003913438",
+      "source": "뉴시스",
+      "pubDate": "2026-12-17T21:00:00.000Z"
+    },
     {
       "title": "AI에 투자하는 병원들, 경영성과로 이어졌나",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424485",
@@ -18,7 +30,15 @@
       "title": "에이블테라퓨틱스, 인지평가 SW '스픽' 평가유예 신의료기술 선정",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81824",
       "source": "히트뉴스",
-      "pubDate": "2026-12-17T17:38:06.000Z"
+      "pubDate": "2026-12-17T17:38:06.000Z",
+      "popular": true,
+      "rank": 10
+    },
+    {
+      "title": "건양대병원, ‘제1회 대한민국 미래의료 혁신대상’ 최우수상",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019223",
+      "source": "의학신문",
+      "pubDate": "2026-12-17T17:38:03.000Z"
     },
     {
       "title": "티맥스소프트, 써로마인드와 AI옵스 넘어 AI 협력 확대",
@@ -123,10 +143,18 @@
       "pubDate": "2026-12-17T15:28:48.000Z"
     },
     {
+      "title": "AI에 대한 불안감 더 깊어진다",
+      "link": "https://zdnet.co.kr/view/?no=20261217222200",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-17T15:05:01.000Z"
+    },
+    {
       "title": "서울성모병원, 국내 최초 병원 전체 정보보호·AI 국제인증 6종 획득",
       "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541370",
       "source": "메디팜스투데이",
-      "pubDate": "2026-12-17T14:53:15.000Z"
+      "pubDate": "2026-12-17T14:53:15.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "KOAIM, 스마트의료기기 국제표준 제안 성과…“표준화 로드맵 구축”",
@@ -192,7 +220,9 @@
       "title": "의사과학자 기술사업화 돕고 의료AI 인재 1000명 키운다",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045550",
       "source": "청년의사",
-      "pubDate": "2026-12-17T11:44:29.000Z"
+      "pubDate": "2026-12-17T11:44:29.000Z",
+      "popular": true,
+      "rank": 2
     },
     {
       "title": "프로티나, AI 항체 검증 나선다…분석 역량 25배로",
@@ -204,7 +234,9 @@
       "title": "206대 5 뚫은 우주의약 컨소시엄…JW중외제약, AI 신약 맡는다",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045546",
       "source": "청년의사",
-      "pubDate": "2026-12-17T11:18:33.000Z"
+      "pubDate": "2026-12-17T11:18:33.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "의사과학자 양성, 연구 아이디어 사업화까지 지원",
@@ -282,7 +314,9 @@
       "title": "서울성모병원, 정보보호 풀스택·AI 인증 6종 동시 획득",
       "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200616",
       "source": "의협신문",
-      "pubDate": "2026-12-17T10:21:00.000Z"
+      "pubDate": "2026-12-17T10:21:00.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "서울성모병원, 정보보호·AI 국제인증 6종 동시 획득",
@@ -6347,36 +6381,6 @@
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172210",
       "source": "메디칼타임즈",
       "pubDate": "2026-11-29T20:20:00.000Z"
-    },
-    {
-      "title": "심평원, 건강정보 영상 AI 학습용 개방 등 공로로 공공저작물 최우수상 수상",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243010",
-      "source": "라포르시안",
-      "pubDate": "2026-11-29T19:20:00.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "고려대 안암병원, ‘KUM AI+Digital Bio Med Summit 2026’ 개최",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253404",
-      "source": "병원신문",
-      "pubDate": "2026-11-29T16:45:00.000Z",
-      "popular": true,
-      "rank": 1
-    },
-    {
-      "title": "같은 심부전 치료제, 누구에게 더 효과적일까?… AI로 예측",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253401",
-      "source": "병원신문",
-      "pubDate": "2026-11-29T16:39:00.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "AI 활용 부문 대상 이광재 약사 \"기술보다 중요한 건 '시도'\"",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550222",
-      "source": "약사공론",
-      "pubDate": "2026-11-29T16:30:00.000Z"
     }
   ]
 }
