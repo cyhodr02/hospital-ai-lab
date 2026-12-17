@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-17T02:54:02.361Z",
+  "updatedAt": "2026-12-17T07:07:38.365Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Nvidia tangguhkan pengiriman empat jenis chip AI ke China",
+      "link": "https://www.antaranews.com/berita/5925350/nvidia-tangguhkan-pengiriman-empat-jenis-chip-ai-ke-china",
+      "source": "ANTARA",
+      "pubDate": "2026-12-17T06:38:02.000Z"
+    },
+    {
+      "title": "Tren Belanja Pakai AI Meledak Jelang Natal, Apa Dampaknya?",
+      "link": "https://www.cnnindonesia.com/teknologi/20261217120838-192-1439963/tren-belanja-pakai-ai-meledak-jelang-natal-apa-dampaknya",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-17T06:30:55.000Z"
+    },
+    {
+      "title": "Meta hadirkan fitur pembuat gambar dan video ke AI Muse",
+      "link": "https://www.antaranews.com/berita/5925323/meta-hadirkan-fitur-pembuat-gambar-dan-video-ke-ai-muse",
+      "source": "ANTARA",
+      "pubDate": "2026-12-17T06:24:25.000Z"
+    },
+    {
+      "title": "Pakai AI, Hacker Bobol Sistem Departemen Kehakiman AS",
+      "link": "https://www.cnnindonesia.com/teknologi/20261217122750-185-1439972/pakai-ai-hacker-bobol-sistem-departemen-kehakiman-as",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-17T05:31:32.000Z"
+    },
+    {
+      "title": "Dituding Rilis Gemini Tanpa Izin Orang Tua, Google Bayar Rp18 Triliun",
+      "link": "https://www.cnnindonesia.com/teknologi/20261217112344-192-1439945/dituding-rilis-gemini-tanpa-izin-orang-tua-google-bayar-rp18-triliun",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-17T05:15:48.000Z"
+    },
+    {
+      "title": "Gemini Titanium Raih Skor 92,2%, Google Pamer Kemampuan AI Keamanan Siber",
+      "link": "https://katadata.co.id/digital/teknologi/6b2360eebb107/gemini-titanium-raih-skor-92-2-google-pamer-kemampuan-ai-keamanan-siber",
+      "source": "Katadata",
+      "pubDate": "2026-12-17T04:11:00.000Z"
+    },
+    {
+      "title": "Pakai Siri AI Sekarang Dijatah, Ini yang Baru di iOS 27.3",
+      "link": "https://uzone.id/pakai-siri-ai-sekarang-dijatah-ini-yang-baru-di-ios-273",
+      "source": "Uzone",
+      "pubDate": "2026-12-17T03:05:38.000Z"
+    },
     {
       "title": "Google Bayar Denda dan Siapkan Opsi Search Tanpa AI di Sekolah Seluruh Dunia",
       "link": "https://katadata.co.id/digital/teknologi/6b234e7bd1dc8/google-bayar-denda-dan-siapkan-opsi-search-tanpa-ai-di-sekolah-seluruh-dunia",
@@ -1759,48 +1801,6 @@
       "link": "https://www.cnnindonesia.com/teknologi/20261127140207-192-1432330/riwayat-chat-21-juta-akun-characterai-mau-dilelang-langgar-pdp",
       "source": "CNN Indonesia",
       "pubDate": "2026-11-28T02:45:39.000Z"
-    },
-    {
-      "title": "AS Perketat Ekspor, Meutya: Chip dan Server AI Tetap Bisa Masuk RI",
-      "link": "https://uzone.id/as-perketat-ekspor-meutya-chip-dan-server-ai-tetap-bisa-masuk-ri",
-      "source": "Uzone",
-      "pubDate": "2026-11-27T11:00:00.000Z"
-    },
-    {
-      "title": "Komdigi Siapkan 3 Langkah Terkait Pengetatan Ekspor Chip-Server AI dari AS",
-      "link": "https://inet.detik.com/law-and-policy/d-8772965/komdigi-siapkan-3-langkah-terkait-pengetatan-ekspor-chip-server-ai-dari-as",
-      "source": "detikINET",
-      "pubDate": "2026-11-27T10:01:08.000Z"
-    },
-    {
-      "title": "AS Perketat Ekspor Chip AI, Komdigi Pastikan Indonesia Masih Bisa Impor",
-      "link": "https://katadata.co.id/digital/teknologi/6b0950e665962/as-perketat-ekspor-chip-ai-komdigi-pastikan-indonesia-masih-bisa-impor",
-      "source": "Katadata",
-      "pubDate": "2026-11-27T09:44:00.000Z"
-    },
-    {
-      "title": "Grab Uji Coba AI untuk Bisnis, Order Ojol Antar Barang dan Makanan Melonjak",
-      "link": "https://katadata.co.id/digital/startup/6b094e9abdb1c/grab-uji-coba-ai-untuk-bisnis-order-ojol-antar-barang-dan-makanan-melonjak",
-      "source": "Katadata",
-      "pubDate": "2026-11-27T09:34:00.000Z"
-    },
-    {
-      "title": "Menkomdigi Respons Nvidia Setop Impor Server AI ke Indonesia",
-      "link": "https://www.cnnindonesia.com/teknologi/20261127160845-192-1432432/menkomdigi-respons-nvidia-setop-impor-server-ai-ke-indonesia",
-      "source": "CNN Indonesia",
-      "pubDate": "2026-11-27T09:11:36.000Z"
-    },
-    {
-      "title": "Diduga Kirim Pesan Seksual ke Anak, Chatbot Talkie Didepak Apple",
-      "link": "https://www.cnnindonesia.com/teknologi/20261127110653-192-1432215/diduga-kirim-pesan-seksual-ke-anak-chatbot-talkie-didepak-apple",
-      "source": "CNN Indonesia",
-      "pubDate": "2026-11-27T08:30:00.000Z"
-    },
-    {
-      "title": "Ingin Punya Asisten Virtual dengan AI? Yuk, Pelajari Cara Buatnya!",
-      "link": "https://inet.detik.com/cyberlife/d-8772787/ingin-punya-asisten-virtual-dengan-ai-yuk-pelajari-cara-buatnya",
-      "source": "detikINET",
-      "pubDate": "2026-11-27T08:21:30.000Z"
     }
   ]
 }

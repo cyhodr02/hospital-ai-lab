@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-16T22:43:32.552Z",
+  "updatedAt": "2026-12-17T07:07:05.730Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "ELMA365 расширяет возможности автоматизации бизнеса с помощью ИИ-агентов",
+      "link": "https://www.cnews.ru/news/line/2026-12-17_elma365_rasshiryaet_vozmozhnosti",
+      "source": "CNews",
+      "pubDate": "2026-12-17T06:57:00.000Z"
+    },
+    {
+      "title": "Будущие ИИ-агенты не такие, какие вам кажутся",
+      "link": "https://habr.com/ru/articles/1120990/?utm_campaign=1120990&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-17T04:55:52.000Z"
+    },
     {
       "title": "Как устроен OpenAI Skydive и почему будущее за рилтайм агентами",
       "link": "https://habr.com/ru/articles/1121004/?utm_campaign=1121004&utm_source=habrahabr&utm_medium=rss",
@@ -1789,18 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-02_osmi_it_predstavila_reshenie",
       "source": "CNews",
       "pubDate": "2026-12-02T10:24:00.000Z"
-    },
-    {
-      "title": "Почему LLM отказываются отвечать на законные запросы и как измерить этот отказ",
-      "link": "https://habr.com/ru/articles/1114980/?utm_campaign=1114980&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-02T10:08:49.000Z"
-    },
-    {
-      "title": "Just AI представила Just Talk: синтез речи с естественным звучанием и студию голосовых ИИ-агентов",
-      "link": "https://www.cnews.ru/news/line/2026-12-02_just_ai_predstavila_just_talk_sintez",
-      "source": "CNews",
-      "pubDate": "2026-12-02T10:08:00.000Z"
     }
   ]
 }
