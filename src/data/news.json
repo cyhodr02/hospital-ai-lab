@@ -1,12 +1,42 @@
 {
-  "updatedAt": "2026-12-17T08:09:09.329Z",
+  "updatedAt": "2026-12-17T08:59:29.681Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "에이블테라퓨틱스, 인지평가 SW '스픽' 평가유예 신의료기술 선정",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81824",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-17T17:38:06.000Z"
+    },
+    {
+      "title": "티맥스소프트, 써로마인드와 AI옵스 넘어 AI 협력 확대",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723562",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-17T17:29:01.000Z"
+    },
+    {
+      "title": "의료기기정보원, 사이버보안·개인정보 보호 성과공유회 개최",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243797",
+      "source": "라포르시안",
+      "pubDate": "2026-12-17T17:15:00.000Z"
+    },
     {
       "title": "ISO/IEC JTC SC 42, 의료 AI 신뢰성 평가 표준화 주도",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243791",
       "source": "라포르시안",
       "pubDate": "2026-12-17T16:56:25.000Z"
+    },
+    {
+      "title": "내년에 자율주행차 3천대 달린다...2028년 로보택시 상용화 추진",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243804",
+      "source": "라포르시안",
+      "pubDate": "2026-12-17T16:55:00.000Z"
+    },
+    {
+      "title": "엔티엘, 베트남 의료기관과 AI 자궁경부암 검진 협력 확대",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243796",
+      "source": "라포르시안",
+      "pubDate": "2026-12-17T16:55:00.000Z"
     },
     {
       "title": "동아제약, AI 기반 고객서비스 혁신 인정",
@@ -19,6 +49,12 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019218",
       "source": "의학신문",
       "pubDate": "2026-12-17T16:50:17.000Z"
+    },
+    {
+      "title": "카르나AI, 건강정보 분석기기 ‘헬스뷰어’ 조달청 벤처나라 등록",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243802",
+      "source": "라포르시안",
+      "pubDate": "2026-12-17T16:40:00.000Z"
     },
     {
       "title": "IEC TC 124, 웨어러블 국제표준 확대…“AI 스마트 안경 표준화 검토”",
@@ -253,6 +289,12 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723276",
       "source": "디지털투데이",
       "pubDate": "2026-12-17T08:40:59.000Z"
+    },
+    {
+      "title": "AI가 낙상위험 경고 … 부산에 뜬 '스마트 요양원'",
+      "link": "https://www.mk.co.kr/news/society/12236941",
+      "source": "매일경제",
+      "pubDate": "2026-12-17T08:30:22.000Z"
     },
     {
       "title": "동물실험 대체 어디까지…EMA, 신약개발 시험기준 손질",
@@ -6335,54 +6377,6 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550182",
       "source": "약사공론",
       "pubDate": "2026-11-29T12:22:54.000Z"
-    },
-    {
-      "title": "AI 시대 약사, 과도한 AI 의존 경계해야",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550175",
-      "source": "약사공론",
-      "pubDate": "2026-11-29T11:57:25.000Z",
-      "popular": true,
-      "rank": 6
-    },
-    {
-      "title": "약국에 들어온 AI… '2026 대한민국 약사 학술제' 개최",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422880",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-29T11:50:20.000Z"
-    },
-    {
-      "title": "AI 대전환 맞은 약사사회…위기를 직능 도약의 기회로",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550167",
-      "source": "약사공론",
-      "pubDate": "2026-11-29T11:22:59.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "AI 시대 약국 경쟁력 \"단순 업무 효율화 넘어라\"",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550169",
-      "source": "약사공론",
-      "pubDate": "2026-11-29T11:10:16.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "UAE, 국방 AI 주권 확보 나섰다…디펜스AI 출범",
-      "link": "https://zdnet.co.kr/view/?no=20261129100831",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-29T05:38:36.000Z"
-    },
-    {
-      "title": "AI에 일자리 뺏길라…직원 10명 중 3명 \"AI 도입 방해\"",
-      "link": "https://zdnet.co.kr/view/?no=20261128215748",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-29T03:30:17.000Z"
-    },
-    {
-      "title": "서울대병원, 심전도·맥파로 심박출량 추정하는 AI 의료기기 식약처 제조인증",
-      "link": "https://zdnet.co.kr/view/?no=20261129103007",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-29T03:25:06.000Z"
     }
   ]
 }
