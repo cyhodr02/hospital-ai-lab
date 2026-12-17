@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-16T22:19:09.431Z",
-  "source": "CBnews・厚生労働省・デジタル庁 · 日経クロステック · デジタル庁 · CBnews · 厚生労働省",
+  "updatedAt": "2026-12-17T01:41:04.170Z",
+  "source": "CBnews・厚生労働省・デジタル庁",
   "items": [
+    {
+      "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
+      "link": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
+      "source": "デジタル庁",
+      "pubDate": "2026-12-17T00:59:35.000Z"
+    },
     {
       "title": "病院内で使う国産の現場AI登場、機微データを海外に出さない",
       "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03855/121500003/",
