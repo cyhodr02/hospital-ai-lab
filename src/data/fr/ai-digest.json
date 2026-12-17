@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-17T14:57:46.758Z",
-  "source": "ZDNet France·franceinfo·DSIH·Sud Ouest·Numerama·Silicon.fr·Le Monde·France 24·Les Échos·Challenges·La Tribune·20 Minutes·Ouest-France·Libération·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-17T22:45:21.438Z",
+  "source": "Les Échos·ZDNet France·franceinfo·DSIH·Sud Ouest·Numerama·Silicon.fr·Le Monde·France 24·Challenges·La Tribune·20 Minutes·Ouest-France·Libération·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "IA et fausses offres d'emploi : comment un réseau russe recrutait des étrangers pour aller combattre en Ukraine",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQmctY3R6OWpWXzh4VmhReFRDNG1oRFpjSFVlN09kell2dEV3UXF3djJDSzNTbS1rbk0zeFpSNmliUnZkcUNId1U3REVUV1h3bzRsNW5ZekEtVUFiUF85TTl5RGFfNk5zc2dqMjljUDlVX2p5TFlXZkhvNzZ4bXdtV0EwdHBsUGNseGxjTW04RGdJckY0LUplbWU1dGsyRWQ5RU15YVg1RjNBLWZLRGhaSWxMUDVyR3J6SFJKYjJsWDF2TG10MFNVWDk1QldxWmdIS1AxN3NoWnpGWXZpanQ2TjloSVV1d21X?oc=5",
+      "source": "Les Échos",
+      "pubDate": "2026-12-17T18:34:03.000Z"
+    },
     {
       "title": "Google dévoile Gemini Titanium, un modèle de cybersécurité qui débusque et corrige les failles",
       "link": "https://www.zdnet.fr/actualites/google-devoile-gemini-titanium-un-modele-de-cybersecurite-qui-debusque-et-corrige-les-failles-510365.htm#xtor=RSS-1",
@@ -339,6 +345,12 @@
       "pubDate": "2026-12-08T10:40:58.000Z"
     },
     {
+      "title": "Ces chiffres qui montrent comment l'IA bouleverse déjà l'emploi des jeunes banquiers",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcU4yT2prOGlwUWlvVWNsMDZHUVEzUzM4QldFZ0ZkWFhscjZVYmpKOGdVNlU0SW53MU5YM09BUGFiaFQzRkE1MXF6Q0NNX19jS29GQVZWZ25DT1dPYTNsNTVyLUdxbE8wSk5iRVRDTnpDU1NlZEtqOFhYWHRwejc5ZDF5Nm9hLWNWWWJfZjZpWVpJNnBJVUVLemdMeFVZMExhRHNXY3duejZhMERmUUZaMFZtUVRMbjNzYnZTMTVBN1licE1ud1dldF95T2lXdUxXQVpYVUd5WmJ5WlRVTjBsN0pB?oc=5",
+      "source": "Les Échos",
+      "pubDate": "2026-12-08T08:00:00.000Z"
+    },
+    {
       "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
       "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAyWEFWYlR2SzdVSUItSVBtR0ttOGJyX1M4MTk3LTBWMjBFTlQ0RzNZNVQ3dW90LVNRaHdseHV4MUt2NEk?oc=5",
       "source": "CNIL",
@@ -349,12 +361,6 @@
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdjlmWVRNcWdWc2J3M3dBSTNUOHE3U2xTRmlPZmtsSW9sT296V1dLOVJhTmh3S1hzcjBqdlQydkxOWUI1OG5id0xzc0pHaER6dFpEQ2w4RnFlMmJid0NTWlRmblYySndFb0xoRG9oQ1hObFdidWVQSGFDUTJ6dGdDQkJKTFFNMEREUHh2TlpfcVljTE5ocHZDNW50Yk4tOTFHOV9WcEhxb0Q5ejkyelQ4VUtBT09ZYU53V1FjazJidXRHVDJkUk0wNFVKV3pVQTk1OVp0TTdpbGJIZw?oc=5",
       "source": "La Tribune",
       "pubDate": "2026-12-08T08:00:00.000Z"
-    },
-    {
-      "title": "Ces chiffres qui montrent comment l'IA bouleverse déjà l'emploi des jeunes banquiers",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcU4yT2prOGlwUWlvVWNsMDZHUVEzUzM4QldFZ0ZkWFhscjZVYmpKOGdVNlU0SW53MU5YM09BUGFiaFQzRkE1MXF6Q0NNX19jS29GQVZWZ25DT1dPYTNsNTVyLUdxbE8wSk5iRVRDTnpDU1NlZEtqOFhYWHRwejc5ZDF5Nm9hLWNWWWJfZjZpWVpJNnBJVUVLemdMeFVZMExhRHNXY3duejZhMERmUUZaMFZtUVRMbjNzYnZTMTVBN1licE1ud1dldF95T2lXdUxXQVpYVUd5WmJ5WlRVTjBsN0pB?oc=5",
-      "source": "Les Échos",
-      "pubDate": "2026-12-08T05:30:08.000Z"
     },
     {
       "title": "L'IA vient de faire un bond en avant en matière de télétravail, mais pas de panique (pour l'instant)",
@@ -402,7 +408,7 @@
       "title": "\"Une estimation très prudente\" : l'IA menace plus de 40 % des emplois, selon l'ex-patron de Google en Chine",
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNejZaay05a1FuVllvWFBaRDFsV1ZZeC1TMGR0N3BubWpwQlpNRS1iLXFkQzRKWlhLTjNZcUtXQ09RQldkd1hvalptQ0lTMFI2MEJlZE0yTDdmODYwRVhDNzc0T3RzUXJIUU95ejRjb3VtUDhydUJCLUtlY29lMjBBMnVjTks1NnV3amgtMkktV1ZIZEpTX2JreFVWclJWSG9YaGtSdUhxVjhDMXJRdS1maXFiT3RHMkxyZVpwel8xcU1ta0hmdUJnTXMwdHQwcDV6NXlEdktpZ01oNlpXdS1BQVcxcjFNU3BzOHZEYjBBQy1WRlIxVnJBb19rQThxUQ?oc=5",
       "source": "Les Numériques",
-      "pubDate": "2026-12-07T06:30:00.000Z"
+      "pubDate": "2026-12-07T08:00:00.000Z"
     },
     {
       "title": "L'intelligence artificielle g&#xE8;re d&#xE9;sormais les cyberattaques quasiment en autonomie, \"avec un pirate qui la regarde travailler\"",

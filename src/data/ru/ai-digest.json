@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-17T14:55:27.961Z",
+  "updatedAt": "2026-12-17T22:42:50.576Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Почти миллион строк и десять ИИ‑агентов. Что я им показал, прежде чем они начали хорошо строить",
+      "link": "https://habr.com/ru/articles/1121656/?utm_campaign=1121656&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-17T19:49:41.000Z"
+    },
+    {
+      "title": "Токены и доступы AI-агентов: как выдать агенту права сотрудника и не потерять контроль",
+      "link": "https://habr.com/ru/articles/1121624/?utm_campaign=1121624&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-17T18:07:20.000Z"
+    },
+    {
+      "title": "Разработчик встроил компактную LLM для исправления ошибок печати прямо в механическую клавиатуру Keychron",
+      "link": "https://habr.com/ru/articles/1121574/?utm_campaign=1121574&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-17T16:23:13.000Z"
+    },
+    {
+      "title": "Копилот, но не автопилот: ошибки AI-трансформации бизнеса",
+      "link": "https://habr.com/ru/articles/1121560/?utm_campaign=1121560&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-17T15:50:30.000Z"
+    },
+    {
+      "title": "Опрос RDN Group: 11,1% участников сообщили о системном применении ИИ в бизнес-процессах",
+      "link": "https://www.cnews.ru/news/line/2026-12-17_opros_rdn_group_111_uchastnikov",
+      "source": "CNews",
+      "pubDate": "2026-12-17T14:47:00.000Z"
+    },
     {
       "title": "Модель решений против LLM на 115 файлах с госзакупок: точнее, дешевле, но мимо порога калибровки",
       "link": "https://habr.com/ru/articles/1121500/?utm_campaign=1121500&utm_source=habrahabr&utm_medium=rss",
@@ -1771,36 +1801,6 @@
       "link": "https://3dnews.ru/1152144/razvitie-previshe-vsego-kitay-otverg-prizivi-anthropic-i-openai-pritormozit-razrabotku-peredovogo-ii",
       "source": "3DNews",
       "pubDate": "2026-12-03T15:05:00.000Z"
-    },
-    {
-      "title": "Что должен помнить ИИ‑агент: когда хватает истории чатов, а когда нужна внешняя память",
-      "link": "https://habr.com/ru/articles/1115632/?utm_campaign=1115632&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-03T14:42:46.000Z"
-    },
-    {
-      "title": "От ML‑модели до AI‑агента: что нужно знать специалисту по искусственному интеллекту?",
-      "link": "https://habr.com/ru/companies/otus/articles/1115350/?utm_campaign=1115350&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-03T13:52:35.000Z"
-    },
-    {
-      "title": "Morphism AI, часть вторая: контрольный розыгрыш – 978 проверок на BI-отчет и один дефект, который видит только человек",
-      "link": "https://habr.com/ru/companies/glowbyte/articles/1115592/?utm_campaign=1115592&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-03T13:33:38.000Z"
-    },
-    {
-      "title": "LLM для всех, даром: мощи RTX 3080 хватит на 1,5T-модель — и чем это грозит ИИ-гигантам",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1115494/?utm_campaign=1115494&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-03T13:01:32.000Z"
-    },
-    {
-      "title": "Как выбрать ИИ-задачу для пилота в среднем и крупном бизнесе",
-      "link": "https://habr.com/ru/articles/1112116/?utm_campaign=1112116&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-03T13:01:15.000Z"
     }
   ]
 }
