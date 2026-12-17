@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-16T19:27:23.705Z",
-  "total": 133,
-  "ok": 111,
+  "checkedAt": "2026-12-17T19:31:23.336Z",
+  "total": 134,
+  "ok": 112,
   "unknown": 22,
   "unknownList": [
     {
@@ -9,11 +9,11 @@
       "status": 0
     },
     {
-      "url": "https://www.vademec.ru/news/2026/08/24/spk-razrabotal-proekt-trudovoy-funktsii-medrabotnikov-po-ispolzovaniyu-ii/",
+      "url": "https://www.vademec.ru/news/2026/05/23/ii-v-zdravookhranenii-daydzhest-vademecum-za-17-23-maya-2026-goda/",
       "status": 0
     },
     {
-      "url": "https://www.vademec.ru/news/2026/05/23/ii-v-zdravookhranenii-daydzhest-vademecum-za-17-23-maya-2026-goda/",
+      "url": "https://www.vademec.ru/news/2026/08/24/spk-razrabotal-proekt-trudovoy-funktsii-medrabotnikov-po-ispolzovaniyu-ii/",
       "status": 0
     },
     {
@@ -37,12 +37,12 @@
       "status": 0
     },
     {
-      "url": "https://habr.com/ru/articles/1099004/",
-      "status": 403
-    },
-    {
       "url": "https://www.vademec.ru/news/2026/10/15/uchenye-predlozhili-fiksirovat-raskhozhdeniya-mezhdu-vrachom-i-ii-dlya-povysheniya-prozrachnosti-i-o/",
       "status": 0
+    },
+    {
+      "url": "https://habr.com/ru/articles/1099004/",
+      "status": 403
     },
     {
       "url": "https://www.vademec.ru/news/2026/10/26/meta-analiz-kontrol-vracha-za-klinicheskim-ii-ne-garantiruet-bezopasnost/",
