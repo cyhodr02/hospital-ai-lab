@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-17T15:21:39.115Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · TechCrunch · MedCity News · NEJM AI · Radiology Business · WIRED · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-17T16:17:42.967Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · TechCrunch · WIRED · The Guardian · NEJM AI · JAMA Network",
   "items": [
+    {
+      "title": "Texas hospital district credits Claude in $500K-plus cyberattack recovery",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/texas-hospital-district-credits-claude-in-500k-plus-cyberattack-recovery/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-17T15:43:43.000Z"
+    },
     {
       "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
       "link": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
@@ -1645,18 +1651,6 @@
       "link": "https://www.statnews.com/2026/11/17/biotech-news-flagship-opens-biotech-creation-uk-outpost/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-11-17T17:05:10.000Z"
-    },
-    {
-      "title": "Mayo Clinic taps AI, strategy leader as CEO",
-      "link": "https://www.healthcaredive.com/news/mayo-clinic-taps-ai-strategy-leader-as-ceo/874909/",
-      "source": "Healthcare Dive",
-      "pubDate": "2026-11-17T16:13:18.000Z"
-    },
-    {
-      "title": "AWS Expands Amazon Connect Health with Agentic AI for 24/7 Patient Access and Redox Interoperability",
-      "link": "https://hitconsultant.net/2026/11/17/amazon-connect-health-expands-agentic-ai-patient-access-epic-redox/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-17T16:11:00.000Z"
     }
   ]
 }
