@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-17T01:58:59.849Z",
+  "updatedAt": "2026-12-17T02:54:16.750Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 라포르시안 · 의학신문 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "의사과학자 기술사업화 돕고 의료AI 인재 1000명 키운다",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045550",
+      "source": "청년의사",
+      "pubDate": "2026-12-17T11:44:29.000Z"
+    },
+    {
+      "title": "프로티나, AI 항체 검증 나선다…분석 역량 25배로",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424402",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-17T11:40:06.000Z"
+    },
+    {
+      "title": "206대 5 뚫은 우주의약 컨소시엄…JW중외제약, AI 신약 맡는다",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045546",
+      "source": "청년의사",
+      "pubDate": "2026-12-17T11:18:33.000Z"
+    },
+    {
+      "title": "의사과학자 양성, 연구 아이디어 사업화까지 지원",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019160",
+      "source": "의학신문",
+      "pubDate": "2026-12-17T11:09:44.000Z"
+    },
+    {
+      "title": "진바이오텍, 자사주 8만7897주 취득 완료…4억3430만원 규모",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723376",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-17T11:02:02.000Z"
+    },
+    {
+      "title": "분당차병원, 경영개선위원회 성과발표회…AI TF 신설",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424411",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-17T11:00:44.000Z"
+    },
+    {
+      "title": "서울성모병원, 정보보호 풀스택·AI 경영시스템 국제인증 동시 획득",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243771",
+      "source": "라포르시안",
+      "pubDate": "2026-12-17T10:50:00.000Z"
+    },
     {
       "title": "AI로 갈아탄 비트코인 채굴업체들, 다시 채굴장으로?…2028년 판도 바뀐다",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723363",
@@ -9,10 +51,34 @@
       "pubDate": "2026-12-17T10:46:43.000Z"
     },
     {
+      "title": "코어라인소프트, NIPA 디지털헬스케어 산업 발전 유공 표창",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416497",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-17T10:46:40.000Z"
+    },
+    {
+      "title": "JW중외제약, 우주 미세중력 환경 활용 AI 신약개발 추진",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416495",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-17T10:46:36.000Z"
+    },
+    {
+      "title": "분당차병원, 디지털 전환 기반 경영혁신 본격화",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019150",
+      "source": "의학신문",
+      "pubDate": "2026-12-17T10:46:33.000Z"
+    },
+    {
       "title": "한국인 100만명 바이오데이터…AI 신약개발의 자산으로",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424408",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-17T10:35:42.000Z"
+    },
+    {
+      "title": "서울성모병원, 정보보호·AI 통합 관리체계 구축…국제표준 인증 6종 획득",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019146",
+      "source": "의학신문",
+      "pubDate": "2026-12-17T10:22:50.000Z"
     },
     {
       "title": "식약처, 개인정보 118건 유출 인정",
@@ -166,7 +232,7 @@
       "source": "AI타임스",
       "pubDate": "2026-12-16T17:34:40.000Z",
       "popular": true,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "\"IPTV 무기는 유·무선 데이터…AI 시대 새 먹거리 모색해야\"",
@@ -252,7 +318,7 @@
       "source": "라포르시안",
       "pubDate": "2026-12-16T14:45:00.000Z",
       "popular": true,
-      "rank": 3
+      "rank": 2
     },
     {
       "title": "신약개발 데이터 장벽 넘어선 'K-MELLODDY'… AI모델 고도화 나서",
@@ -388,7 +454,7 @@
       "source": "e-의료정보",
       "pubDate": "2026-12-16T10:22:16.000Z",
       "popular": true,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "한독 이동국 상무 ‘올해의 CIO상’ 수상",
@@ -6333,78 +6399,6 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718830",
       "source": "디지털투데이",
       "pubDate": "2026-11-27T16:41:21.000Z"
-    },
-    {
-      "title": "서울의료원 류승민 과장, 의료 AI 연구로 복지부 장관 표창",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3044986",
-      "source": "청년의사",
-      "pubDate": "2026-11-27T15:45:55.000Z"
-    },
-    {
-      "title": "이노보테라퓨틱스, 상장 자금 80% R&D에…2028년 기술이전 시동",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81175",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-27T15:43:06.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "케이메디허브, 의료기기 AI 전환 가속...460억원 규모 R&D 수행",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017556",
-      "source": "의학신문",
-      "pubDate": "2026-11-27T15:31:08.000Z"
-    },
-    {
-      "title": "히츠, AI 연구원 ‘하이퍼랩 바이오 코사이언티스트’ 정식 출시",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017567",
-      "source": "의학신문",
-      "pubDate": "2026-11-27T15:23:24.000Z"
-    },
-    {
-      "title": "뉴로핏, 日 도쿄 법인 설립…전국 유통망 연계해 알츠하이머 AI 시장 정조준",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017566",
-      "source": "의학신문",
-      "pubDate": "2026-11-27T15:18:29.000Z"
-    },
-    {
-      "title": "AI 기반 해킹 확산에 올해 개인정보유출 신고 전년 2배 훌쩍",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217882",
-      "source": "AI타임스",
-      "pubDate": "2026-11-27T15:17:09.000Z"
-    },
-    {
-      "title": "AI 부정행위 여파…레지던트 시험장에 '앞치마' 등장",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200292",
-      "source": "의협신문",
-      "pubDate": "2026-11-27T14:58:00.000Z",
-      "popular": true,
-      "rank": 10
-    },
-    {
-      "title": "경희대 약대, 심포지엄서 첨단치료제 규제과학 혁신기술 논의",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81172",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-27T14:51:54.000Z"
-    },
-    {
-      "title": "케이메디허브, 자체감사연합과 업무협약…“감사 역량 강화”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242993",
-      "source": "라포르시안",
-      "pubDate": "2026-11-27T14:41:12.000Z"
-    },
-    {
-      "title": "미·중 바이오 규제의 충돌…K바이오에 새로운 기회 열리나",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422835",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-27T14:11:40.000Z"
-    },
-    {
-      "title": "AI 시대 약학교육, 무엇을 바꿔야 하나…교수법·시험평가 재점검",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550091",
-      "source": "약사공론",
-      "pubDate": "2026-11-27T14:02:52.000Z",
-      "popular": true,
-      "rank": 7
     }
   ]
 }
