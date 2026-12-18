@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:15:38.124Z",
+  "updatedAt": "2026-12-18T09:19:23.467Z",
   "source": "Медвестник·Vademecum",
   "items": [
     {
@@ -805,18 +805,6 @@
       "link": "https://tass.ru/ekonomika/28331063",
       "source": "ТАСС",
       "pubDate": "2026-11-18T12:26:12.000Z"
-    },
-    {
-      "title": "OpenAI представила компьютерных агентов для автоматизации клинических и административных процессов в здравоохранении",
-      "link": "https://www.vademec.ru/news/2026/11/18/openai-predstavila-kompyuternykh-agentov-dlya-avtomatizatsii-klinicheskikh-i-administrativnykh-prots/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-18T09:00:00.000Z"
-    },
-    {
-      "title": "ИИ по данным рутинных анализов предсказывает органные осложнения у онкопациентов за месяцы до их обнаружения",
-      "link": "https://www.vademec.ru/news/2026/11/18/ii-po-dannym-rutinnykh-analizov-predskazyvaet-organnye-oslozhneniya-u-onkopatsientov-za-mesyatsy-do-/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-18T09:00:00.000Z"
     }
   ]
 }
