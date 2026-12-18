@@ -1,7 +1,121 @@
 {
-  "updatedAt": "2026-12-17T22:42:50.576Z",
+  "updatedAt": "2026-12-18T10:51:28.396Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "«Информзащита»: ИИ лишает бизнес времени на устранение уязвимостей",
+      "link": "https://www.cnews.ru/news/line/2026-12-18_informzashchita_ii_lishaet",
+      "source": "CNews",
+      "pubDate": "2026-12-18T10:25:00.000Z"
+    },
+    {
+      "title": "Отечественные микрофоны «Октава ДМ» помогают ИИ-сервису оформлять протоколы приёма в московских поликлиниках",
+      "link": "https://www.cnews.ru/news/line/2026-12-18_otechestvennye_mikrofony",
+      "source": "CNews",
+      "pubDate": "2026-12-18T10:16:00.000Z"
+    },
+    {
+      "title": "M**a научила ИИ не молчать, пока он думает — голосовая модель Muse Realtime Voice делегирует сложные задачи другим моделям",
+      "link": "https://3dnews.ru/1152810/meta-nauchila-ii-ne-molchat-poka-on-dumaet-golosovaya-model-muse-realtime-voice-delegiruet-slognie-zadachi-drugim-modelyam",
+      "source": "3DNews",
+      "pubDate": "2026-12-18T10:16:00.000Z"
+    },
+    {
+      "title": "94% опрошенных специалистов готовы делегировать рабочие задачи ИИ-агентам",
+      "link": "https://www.cnews.ru/news/line/2026-12-18_94_oproshennyh_spetsialistov",
+      "source": "CNews",
+      "pubDate": "2026-12-18T09:54:00.000Z"
+    },
+    {
+      "title": "Какую LLM отправить к инопланетянам и при чем здесь субагенты?",
+      "link": "https://habr.com/ru/articles/1121866/?utm_campaign=1121866&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-18T09:53:08.000Z"
+    },
+    {
+      "title": "«Группа Астра» предложила увеличить лимит субсидий на разработку российских ИИ‑чипов",
+      "link": "https://habr.com/ru/articles/1121870/?utm_campaign=1121870&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-18T09:52:02.000Z"
+    },
+    {
+      "title": "Mistral представила Nano и Flash 5 — конкурентов китайским открытым ИИ-моделям",
+      "link": "https://3dnews.ru/1152808/mistral-predstavila-nano-i-flash-5-konkurentov-kitayskim-otkritim-iimodelyam",
+      "source": "3DNews",
+      "pubDate": "2026-12-18T09:14:00.000Z"
+    },
+    {
+      "title": "Paradox предупредила сотрудников о последствиях отказа от использования ИИ",
+      "link": "https://habr.com/ru/articles/1121834/?utm_campaign=1121834&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-18T09:07:49.000Z"
+    },
+    {
+      "title": "LLM в SOC: возможности и ограничения локальных моделей",
+      "link": "https://habr.com/ru/companies/rvision/articles/1121832/?utm_campaign=1121832&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-18T09:06:28.000Z"
+    },
+    {
+      "title": "Как избавиться от ручной рутины в таск-менеджере: сравниваю API, MCP и ИИ в восьми российских сервисах",
+      "link": "https://habr.com/ru/companies/habr_weeek/articles/1121828/?utm_campaign=1121828&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-18T09:05:58.000Z"
+    },
+    {
+      "title": "ChatGPT и Claude не забывают данные, даже когда соглашаются: что показал бенчмарк MemCtrl",
+      "link": "https://habr.com/ru/companies/syntx_ai/articles/1121662/?utm_campaign=1121662&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-18T09:03:35.000Z"
+    },
+    {
+      "title": "От ИИ больше вреда, чем пользы? Как искусственный интеллект влияет на ИТ-рынок труда",
+      "link": "https://habr.com/ru/companies/edgecenter/articles/1121812/?utm_campaign=1121812&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-18T08:43:26.000Z"
+    },
+    {
+      "title": "Токены, аренда GPU или свое железо? Считаем расходы на ИИ в четырех бизнес-сценариях",
+      "link": "https://habr.com/ru/companies/runity/articles/1121802/?utm_campaign=1121802&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-18T08:32:51.000Z"
+    },
+    {
+      "title": "Российские разработчики могут получить гранты до 100 миллионов на внедрение ИИ",
+      "link": "https://www.cnews.ru/news/top/2026-12-18_granty_na_vnedrenie_ii_do",
+      "source": "CNews",
+      "pubDate": "2026-12-18T08:21:00.000Z"
+    },
+    {
+      "title": "Ученый НИУ ВШЭ — Санкт-Петербург предложил новый подход к ИИ-грамотности персонала",
+      "link": "https://www.cnews.ru/news/line/2026-12-18_uchenyj_niu_vshe_sankt-peterburg",
+      "source": "CNews",
+      "pubDate": "2026-12-18T08:03:00.000Z"
+    },
+    {
+      "title": "Исследование «Корус Консалтинг»: две трети финансовых директоров уже используют ИИ, но важные решения принимают, опираясь на опыт",
+      "link": "https://www.cnews.ru/news/line/2026-12-18_issledovanie_korus_konsalting",
+      "source": "CNews",
+      "pubDate": "2026-12-18T07:59:00.000Z"
+    },
+    {
+      "title": "Никаких секретов: GPT-6.3 Astra научилась читать по губам и восстанавливать уничтоженные документы — но не всегда точно",
+      "link": "https://3dnews.ru/1152801/nikakih-sekretov-gpt63-astra-nauchilas-chitat-po-gubam-i-vosstanavlivat-unichtogennie-dokumenti-no-ne-vsegda-tochno",
+      "source": "3DNews",
+      "pubDate": "2026-12-18T07:57:00.000Z"
+    },
+    {
+      "title": "Как реестр ИИ‑инструментов помогает ускорить разработку",
+      "link": "https://habr.com/ru/specials/1121740/?utm_campaign=1121740&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-18T07:44:47.000Z"
+    },
+    {
+      "title": "«РТ-Техприемка» представила ИИ-агентов для специалистов по качеству",
+      "link": "https://www.cnews.ru/news/line/2026-12-18_rt-tehpriemka_predstavila",
+      "source": "CNews",
+      "pubDate": "2026-12-18T07:33:00.000Z"
+    },
     {
       "title": "Почти миллион строк и десять ИИ‑агентов. Что я им показал, прежде чем они начали хорошо строить",
       "link": "https://habr.com/ru/articles/1121656/?utm_campaign=1121656&utm_source=habrahabr&utm_medium=rss",
@@ -1687,120 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-04_gptunnel_razrabotala_ii-agenta",
       "source": "CNews",
       "pubDate": "2026-12-04T07:16:00.000Z"
-    },
-    {
-      "title": "Компания SmartDev открыла доступ к ИИ-сервису оценки разработки ПО",
-      "link": "https://www.cnews.ru/news/line/2026-12-04_kompaniya_smartdev_otkryla_dostup",
-      "source": "CNews",
-      "pubDate": "2026-12-04T07:05:00.000Z"
-    },
-    {
-      "title": "Как мы ещё раз переписали платформу агентов Алисы AI и сократили время ожидания с секунды до 250 мс",
-      "link": "https://habr.com/ru/companies/yandex/articles/1115528/?utm_campaign=1115528&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-04T07:03:15.000Z"
-    },
-    {
-      "title": "Yandex B2B Tech представила ИИ-пентестера для непрерывного поиска уязвимостей в приложениях и инфраструктуре компаний",
-      "link": "https://www.cnews.ru/news/line/2026-12-04_yandex_b2b_tech_predstavila_ii-pentestera",
-      "source": "CNews",
-      "pubDate": "2026-12-04T06:56:00.000Z"
-    },
-    {
-      "title": "«Корус Консалтинг» объединил возможности платформ Koncrit и Korus AI для повышения операционной эффективности логистики",
-      "link": "https://www.cnews.ru/news/line/2026-12-04_korus_konsalting_obedinil",
-      "source": "CNews",
-      "pubDate": "2026-12-04T06:50:00.000Z"
-    },
-    {
-      "title": "Совет по генеративной разработке ПО подвел итоги первого года работы",
-      "link": "https://www.cnews.ru/news/line/2026-12-04_sovet_po_generativnoj_razrabotke",
-      "source": "CNews",
-      "pubDate": "2026-12-04T06:36:00.000Z"
-    },
-    {
-      "title": "Как я использую нейросети, часть 3: два медиапроекта, учебная платформа, турнир и подкаст",
-      "link": "https://habr.com/ru/companies/aenix/articles/1115730/?utm_campaign=1115730&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-04T02:45:38.000Z"
-    },
-    {
-      "title": "Приватность покинула чат: новые ИИ-помощники в Apple Watch незаметно записывают разговоры окружающих",
-      "link": "https://3dnews.ru/1152171/privatnost-pokinula-chat-novie-iipomoshchniki-v-apple-watch-nezametno-zapisivayut-razgovori-okrugayushchih",
-      "source": "3DNews",
-      "pubDate": "2026-12-03T22:01:00.000Z"
-    },
-    {
-      "title": "Ни строчки кода без правила, или Как держать ИИ-агентов в рамках спецификации",
-      "link": "https://habr.com/ru/articles/1115708/?utm_campaign=1115708&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-03T21:38:35.000Z"
-    },
-    {
-      "title": "Запустил Claude Code, GigaCode и ещё кучу ИИ‑агентов 1337 раз. Почти через раз мои пароли улетали в облако без спроса",
-      "link": "https://habr.com/ru/articles/1115700/?utm_campaign=1115700&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-03T20:57:03.000Z"
-    },
-    {
-      "title": "DeepSeek готова закрывать доступ к самым мощным ИИ-моделям — безопасность важнее открытости",
-      "link": "https://3dnews.ru/1152164/deepseek-gotova-zakrivat-dostup-k-samim-moshchnim-otkritim-iimodelyam-bezopasnost-vagnee",
-      "source": "3DNews",
-      "pubDate": "2026-12-03T19:59:00.000Z"
-    },
-    {
-      "title": "Слухи: разработчик неофициального порта GTA VI для ПК попал под арест, потому что задолжал Anthropic более полумиллиона долларов",
-      "link": "https://3dnews.ru/1152167/sluhi-razrabotchik-neofitsialnogo-porta-gta-vi-dlya-pk-popal-pod-arest-potomu-chto-zadolgal-anthropic-bolee-polumilliona-dollarov",
-      "source": "3DNews",
-      "pubDate": "2026-12-03T19:54:00.000Z"
-    },
-    {
-      "title": "Платная аудитория ChatGPT превысила 100 млн — а OpenAI сделала персонального ИИ-агента Dots доступнее",
-      "link": "https://3dnews.ru/1152160/platnaya-auditoriya-chatgpt-previsila-100-mln-a-openai-sdelala-personalnogo-iiagenta-dots-dostupnee",
-      "source": "3DNews",
-      "pubDate": "2026-12-03T19:05:00.000Z"
-    },
-    {
-      "title": "В Китае вышла гигантская ИИ-модель MiniMax M4, которая обходится без Nvidia и умеет создавать игры",
-      "link": "https://3dnews.ru/1152156/v-kitae-vishla-gigantskaya-iimodel-minimax-m4-kotoraya-obhoditsya-bez-nvidia-i-umeet-sozdavat-igri",
-      "source": "3DNews",
-      "pubDate": "2026-12-03T19:01:00.000Z"
-    },
-    {
-      "title": "OpenAI и Anthropic пресекли дистилляцию своих моделей — теперь китайцы набросились на Google Gemini",
-      "link": "https://3dnews.ru/1152155/openai-i-anthropic-presekli-distillyatsiyu-svoih-modeley-teper-kitaytsi-nabrosilis-na-google",
-      "source": "3DNews",
-      "pubDate": "2026-12-03T17:46:00.000Z"
-    },
-    {
-      "title": "От 12 дней разработки с ИИ до четырёх месяцев отладки: как я пытался связать Desktop и Android без собственного сервера",
-      "link": "https://habr.com/ru/articles/1115670/?utm_campaign=1115670&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-03T16:56:17.000Z"
-    },
-    {
-      "title": "«Моей компанией управляют 30 AI агентов» или самая бесполезная фраза 2026 года",
-      "link": "https://habr.com/ru/articles/1114704/?utm_campaign=1114704&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-03T16:18:06.000Z"
-    },
-    {
-      "title": "«Битрикс24» представил новый сервис HR AI для найма, оформления и адаптации сотрудников",
-      "link": "https://www.cnews.ru/news/line/2026-12-03_bitriks24_predstavil_novyj",
-      "source": "CNews",
-      "pubDate": "2026-12-03T15:37:00.000Z"
-    },
-    {
-      "title": "Claude ворвался туда, где правят открытые модели: Anthropic договорилась с Amazon о локальном запуске закрытого ИИ",
-      "link": "https://3dnews.ru/1152146/claude-vorvalsya-tuda-gde-pravyat-otkritie-modeli-anthropic-dogovorilas-s-amazon-o-lokalnom-zapuske-zakritogo-ii",
-      "source": "3DNews",
-      "pubDate": "2026-12-03T15:07:00.000Z"
-    },
-    {
-      "title": "«Развитие превыше всего»: Китай отверг призывы Anthropic и OpenAI притормозить разработку передового ИИ",
-      "link": "https://3dnews.ru/1152144/razvitie-previshe-vsego-kitay-otverg-prizivi-anthropic-i-openai-pritormozit-razrabotku-peredovogo-ii",
-      "source": "3DNews",
-      "pubDate": "2026-12-03T15:05:00.000Z"
     }
   ]
 }

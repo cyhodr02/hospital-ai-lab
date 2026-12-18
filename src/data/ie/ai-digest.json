@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T07:10:21.541Z",
+  "updatedAt": "2026-12-18T10:53:30.852Z",
   "source": "Irish Independent·The Irish Times·Silicon Republic·Irish Tech News·Irish Legal News·RTÉ·Irish Examiner·Business Post·Irish Medical Times·TheJournal.ie",
   "items": [
     {
@@ -219,15 +219,15 @@
       "pubDate": "2026-12-01T08:35:00.000Z"
     },
     {
-      "title": "Dublin AI Lab plans 20 startups, 100 jobs in 2027",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFJvbVhJZzdQN1FabERxb0ZOdlRweGN4OVVxRFBiVGVDMjQ1T3hHU3doX0dKRndyU2RXQVg3azVLZ3FlU1FjRUNhakNnU0VqdG9OZzR2RUxTd1RUb1B5NmhtRGpWTXRyYmxTd2ZDUjJsTzhLVFFXUDJ3Y2xHM3dlWVdXRk9iNUtGZ0hwNHVXQlJxZDVybDhCRVFhT2drSHdEYkE?oc=5",
-      "source": "RTÉ",
-      "pubDate": "2026-12-01T08:00:00.000Z"
-    },
-    {
       "title": "State cybersecurity agency warns of 'elevated cyber risk' after advanced AI attacks",
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIWmFiR2Q0Y1lWZndZaUprSXI2Rm4zVG03MFgxMlR1THdwSnJqZmFvbG9mUG5BZjh4Qjh6YkJkLWtoQUNFWUQ5aXBmMHVvUTBiQVNhRzFjMHc3MVdyMkx6Nnh5QQ?oc=5",
       "source": "Irish Examiner",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "Dublin AI Lab plans 20 startups, 100 jobs in 2027",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFJvbVhJZzdQN1FabERxb0ZOdlRweGN4OVVxRFBiVGVDMjQ1T3hHU3doX0dKRndyU2RXQVg3azVLZ3FlU1FjRUNhakNnU0VqdG9OZzR2RUxTd1RUb1B5NmhtRGpWTXRyYmxTd2ZDUjJsTzhLVFFXUDJ3Y2xHM3dlWVdXRk9iNUtGZ0hwNHVXQlJxZDVybDhCRVFhT2drSHdEYkE?oc=5",
+      "source": "RTÉ",
       "pubDate": "2026-12-01T08:00:00.000Z"
     },
     {
@@ -321,15 +321,15 @@
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
-      "title": "Ekco announces 25 new cybersecurity and AI grad jobs",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDhGRVF2aGV0ZWJBOXhjYVVOa1p6ZlhUUWtlSndLa3ZDc2ZnLWtWWWZyV0RIQkNXTWRVQldUMTFRZEQ5azRsTXprM1ozUXQ4cTJGdzRBMXFya21xaHlSZ3NvRkVMTWtMc1hCNjVWVjA0RzdvU1E0OHp3bmduellnWXZRT2hPcE5LbEM3THhhRmZjeGtGbkJBNGx5azZRYXJXbThJOGRobGFDWXA2MXMzYk4xZUY2NWY0d05lWQ?oc=5",
-      "source": "Irish Independent",
-      "pubDate": "2026-11-19T08:00:00.000Z"
-    },
-    {
       "title": "Expansion of Ekco’s cyber and AI grad programme to create 25 new Irish jobs",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakFHTnAxUjQ1ZFB1amkzNFM1MnZHUmlQazNUdDRsZE1kRmZZY3E0OWZRX0VxRFRQZnlFaUthMWhqTy1ORnk0VWkxVEdFWE9ja0N4b0V0amhQemhLek9ySWJ2MlBsV3pzTk1JeENfZV9FSTJoNHppa2VobElzSnhrRzE4dWllWHNuZDIxMmhPMzJwbnpVeTVPa1JnZ204Mi1S?oc=5",
       "source": "Silicon Republic",
+      "pubDate": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "Ekco announces 25 new cybersecurity and AI grad jobs",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDhGRVF2aGV0ZWJBOXhjYVVOa1p6ZlhUUWtlSndLa3ZDc2ZnLWtWWWZyV0RIQkNXTWRVQldUMTFRZEQ5azRsTXprM1ozUXQ4cTJGdzRBMXFya21xaHlSZ3NvRkVMTWtMc1hCNjVWVjA0RzdvU1E0OHp3bmduellnWXZRT2hPcE5LbEM3THhhRmZjeGtGbkJBNGx5azZRYXJXbThJOGRobGFDWXA2MXMzYk4xZUY2NWY0d05lWQ?oc=5",
+      "source": "Irish Independent",
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
@@ -577,6 +577,12 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQN3RrbUtrRElUWEp0blQwVVF0bWZmaU9lUU45QmRLM1hIMmoxcVlhRWVsRlRzcS10aDZHR0l2b2VFRHV1MXdpZkQxS3BXR3YwQmJiUmdfdkJwZjFpSkozSE4xYjU2aVphckxzSDJ3NUcwOG5xU1YwbHlSaFlkYXJ3TFd0RzVmSWhxaHJ1YWVoNUk3V1NHRkJQTE83ZVlXSUVndkQzWWp4M2tFb0xrTmVVNUx30gGyAUFVX3lxTFA3dGttS2tESVRYSnRuVDBVUXRtZmZpT2VRTjlCZEszWEgyajFxWWFFZWxGVHNxLXRoNkdHSXZvZUVEdXUxd2lmRDFLcFdHdjBCYmJSZ192QnBmMWlKSjNITjFiNTZpWmFyTHNIMnc1RzA4bnFTVjBseVJoWWRhcndMV3RHNWZJaHFocnVhZWg1STdXU0dGQlBMTzdlWVdJRWd2RDNZangza0VvTGtOZVU1THc?oc=5",
       "source": "Irish Tech News",
       "pubDate": "2026-10-22T15:00:47.000Z"
+    },
+    {
+      "title": "Ibec research suggests AI won’t negatively impact headcounts in 2027",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmd6S3JzSUxveC1ldWh6cGlsV0ZhRU95MVlDMzVKa2lvWDFrcmViS3laVlMwQVo5NEZkRGRuNkk1S2RHVS1veWJfTHh4RE42NWFnenBfSEFWU3ZlQmNfbW1UbXkyYlJ3SFZJQnIzeGdmQ0h0QnFMcWpGVTFwR1FRTDJzaFNxemRnZmRiZVI2Ni1sbGgwRUZFVDFYMjdLWWVINWc?oc=5",
+      "source": "Silicon Republic",
+      "pubDate": "2026-10-22T07:00:00.000Z"
     },
     {
       "title": "Websites go dark as AI exposes critical security flaws",

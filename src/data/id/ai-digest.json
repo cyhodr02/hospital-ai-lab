@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-18T07:08:57.089Z",
+  "updatedAt": "2026-12-18T10:52:13.225Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "AWS cetak 725 praktisi AI tersertifikasi dan raih dua rekor dunia",
+      "link": "https://www.antaranews.com/berita/5927570/aws-cetak-725-praktisi-ai-tersertifikasi-dan-raih-dua-rekor-dunia",
+      "source": "ANTARA",
+      "pubDate": "2026-12-18T10:42:06.000Z"
+    },
+    {
+      "title": "Anthropic ungkap 270 kandidat riset biologi berbasis AI",
+      "link": "https://www.antaranews.com/berita/5927531/anthropic-ungkap-270-kandidat-riset-biologi-berbasis-ai",
+      "source": "ANTARA",
+      "pubDate": "2026-12-18T10:29:02.000Z"
+    },
+    {
+      "title": "Mobil F1 Bisa Didesain Pakai GPU dan AI",
+      "link": "https://inet.detik.com/cyberlife/d-8803717/mobil-f1-bisa-didesain-pakai-gpu-dan-ai",
+      "source": "detikINET",
+      "pubDate": "2026-12-18T08:30:08.000Z"
+    },
+    {
+      "title": "Bagaimana AI Membantu Hacker Mencuri Rahasia Terdalam Anda",
+      "link": "https://mediaindonesia.com/teknologi/968879/bagaimana-ai-membantu-hacker-mencuri-rahasia-terdalam-anda",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-18T07:51:00.000Z"
+    },
+    {
+      "title": "Cara Melindungi Data Pribadi dari Peretas dan Ancaman AI",
+      "link": "https://mediaindonesia.com/teknologi/968874/cara-melindungi-data-pribadi-dari-peretas-dan-ancaman-ai",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-18T07:47:00.000Z"
+    },
+    {
+      "title": "Dampak AI bagi UMKM Indonesia: Efisiensi Waktu dan Ekspansi Global",
+      "link": "https://mediaindonesia.com/ekonomi/968875/dampak-ai-bagi-umkm-indonesia-efisiensi-waktu-dan-ekspansi-global",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-18T07:45:00.000Z"
+    },
+    {
+      "title": "Ngeri, Model ChatGPT Terbaru Bisa Tebak PIN HP dengan Tepat",
+      "link": "https://www.cnnindonesia.com/teknologi/20261218131837-192-1440444/ngeri-model-chatgpt-terbaru-bisa-tebak-pin-hp-dengan-tepat",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-18T07:30:30.000Z"
+    },
     {
       "title": "ChatGPT Astra Diklaim Bisa Susun Dokumen Hancur, Tebak PIN, Baca Gerak Bibir",
       "link": "https://katadata.co.id/digital/teknologi/6b24cfdb6b2d7/chatgpt-astra-diklaim-bisa-susun-dokumen-hancur-tebak-pin-baca-gerak-bibir",
@@ -67,6 +109,12 @@
       "link": "https://katadata.co.id/finansial/bursa/6b2475f8de063/wall-street-reli-nasdaq-100-melonjak-4-4-berkat-saham-ai",
       "source": "Katadata",
       "pubDate": "2026-12-17T23:53:00.000Z"
+    },
+    {
+      "title": "Jangan Kasih Akses ChatGPT ke Komputer, Ini Bahaya yang Mengintai",
+      "link": "https://www.liputan6.com/tekno/read/8355753/jangan-kasih-akses-chatgpt-ke-komputer-ini-bahaya-yang-mengintai",
+      "source": "Liputan6",
+      "pubDate": "2026-12-17T16:54:11.000Z"
     },
     {
       "title": "Pekerja AI Borong Senjata dan Alat Medis Hadapi Kiamat Black Sky",
@@ -1753,54 +1801,6 @@
       "link": "https://inet.detik.com/business/d-8777618/nvidia-siapkan-3-posisi-baru-untuk-jadi-satpam-ekspor-chip-ai",
       "source": "detikINET",
       "pubDate": "2026-12-01T03:12:15.000Z"
-    },
-    {
-      "title": "AS Tutup Celah Chip Nvidia di Asia Tenggara, AI China Terancam",
-      "link": "https://inet.detik.com/business/d-8777559/as-tutup-celah-chip-nvidia-di-asia-tenggara-ai-china-terancam",
-      "source": "detikINET",
-      "pubDate": "2026-12-01T02:44:03.000Z"
-    },
-    {
-      "title": "Genjot Pasar AI Indonesia, Salesforce Perkuat Ekosistem Bisnis Digital",
-      "link": "https://inet.detik.com/business/d-8777517/genjot-pasar-ai-indonesia-salesforce-perkuat-ekosistem-bisnis-digital",
-      "source": "detikINET",
-      "pubDate": "2026-12-01T01:50:11.000Z"
-    },
-    {
-      "title": "Cerita Penjual Mie Aceh dan Sate Solo di Grab Belajar Pakai ChatGPT",
-      "link": "https://inet.detik.com/business/d-8777330/cerita-penjual-mie-aceh-dan-sate-solo-di-grab-belajar-pakai-chatgpt",
-      "source": "detikINET",
-      "pubDate": "2026-11-30T15:23:59.000Z"
-    },
-    {
-      "title": "Grab Latih Merchant Pakai AI, Dapat Gratis ChatGPT Plus selama 3 Bulan",
-      "link": "https://inet.detik.com/business/d-8777237/grab-latih-merchant-pakai-ai-dapat-gratis-chatgpt-plus-selama-3-bulan",
-      "source": "detikINET",
-      "pubDate": "2026-11-30T13:56:54.000Z"
-    },
-    {
-      "title": "Huawei Bawa Teknologi AI untuk Permudah Pekerjaan dan Keputusan Bisnis",
-      "link": "https://inet.detik.com/business/d-8777230/huawei-bawa-teknologi-ai-untuk-permudah-pekerjaan-dan-keputusan-bisnis",
-      "source": "detikINET",
-      "pubDate": "2026-11-30T13:49:17.000Z"
-    },
-    {
-      "title": "GrabAcademy Gandeng OpenAI Dorong Merchant Gunakan Kecerdasan Buatan",
-      "link": "https://katadata.co.id/digital/teknologi/6b0d7134e67ff/grabacademy-gandeng-openai-dorong-merchant-gunakan-kecerdasan-buatan",
-      "source": "Katadata",
-      "pubDate": "2026-11-30T12:51:00.000Z"
-    },
-    {
-      "title": "Skor Bahasa Inggris Indonesia Tertinggal, AI Jadi Senjata Baru Perusahaan Latih SDM",
-      "link": "https://www.liputan6.com/tekno/read/8345045/skor-bahasa-inggris-indonesia-tertinggal-ai-jadi-senjata-baru-perusahaan-latih-sdm",
-      "source": "Liputan6",
-      "pubDate": "2026-11-30T07:03:18.000Z"
-    },
-    {
-      "title": "Bangun Tim Kerja Virtual AI dengan Berbagai Peran, Begini Cara Memulainya!",
-      "link": "https://inet.detik.com/cyberlife/d-8776367/bangun-tim-kerja-virtual-ai-dengan-berbagai-peran-begini-cara-memulainya",
-      "source": "detikINET",
-      "pubDate": "2026-11-30T06:30:46.000Z"
     }
   ]
 }
