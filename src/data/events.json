@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-17T09:22:35.764Z",
+  "updatedAt": "2026-12-18T01:34:27.298Z",
   "items": [
+    {
+      "title": "아이비스, 국방로봇학회서 온디바이스 AI 영상 개선 기술 선봬",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723695",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-18T10:13:54.000Z"
+    },
+    {
+      "title": "[행사] 고대 구로 개방형실험실, 2026 성과교류회 개최",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416544",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-18T09:38:18.000Z"
+    },
+    {
+      "title": "대구 의료계 주도 197억 필수의료 사업 설계 결실",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019227",
+      "source": "의학신문",
+      "pubDate": "2026-12-18T06:27:15.000Z"
+    },
+    {
+      "title": "대구 필수의료 공백 해소에 197억원 규모 사업안…내년 4월 시행",
+      "link": "https://www.newsis.com/view/NISX20261218_0003914650",
+      "source": "뉴시스",
+      "pubDate": "2026-12-18T01:32:45.000Z"
+    },
+    {
+      "title": "건양대병원, ‘제1회 대한민국 미래의료 혁신대상’ 최우수상",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019223",
+      "source": "의학신문",
+      "pubDate": "2026-12-17T17:38:03.000Z"
+    },
     {
       "title": "의료기기정보원, 사이버보안·개인정보 보호 성과공유회 개최",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243797",
@@ -11,7 +41,9 @@
       "title": "ISO/IEC JTC SC 42, 의료 AI 신뢰성 평가 표준화 주도",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243791",
       "source": "라포르시안",
-      "pubDate": "2026-12-17T16:56:25.000Z"
+      "pubDate": "2026-12-17T16:56:25.000Z",
+      "popular": true,
+      "rank": 8
     },
     {
       "title": "엔티엘, 베트남 의료기관과 AI 자궁경부암 검진 협력 확대",
@@ -30,6 +62,12 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243787",
       "source": "라포르시안",
       "pubDate": "2026-12-17T16:25:15.000Z"
+    },
+    {
+      "title": "장세명 코어라인소프트 이사, 디지털 헬스케어 산업 발전 유공 표창 수상",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243805",
+      "source": "라포르시안",
+      "pubDate": "2026-12-17T15:50:00.000Z"
     },
     {
       "title": "의료AI부터 의료기기까지…고대구로병원, 기업 육성 성과 공개",
@@ -53,7 +91,9 @@
       "title": "서울성모병원, 정보보호 풀스택 및 AI 국제표준 인증 6종 동시 획득",
       "link": "http://www.khanews.com/news/articleView.html?idxno=254361",
       "source": "병원신문",
-      "pubDate": "2026-12-17T14:17:29.000Z"
+      "pubDate": "2026-12-17T14:17:29.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "中 체리, 자동차 넘어 로봇·자율주행·전기 항공까지…'기술 기업' 변신 속도",
@@ -89,13 +129,17 @@
       "title": "의사과학자 기술사업화 돕고 의료AI 인재 1000명 키운다",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045550",
       "source": "청년의사",
-      "pubDate": "2026-12-17T11:44:29.000Z"
+      "pubDate": "2026-12-17T11:44:29.000Z",
+      "popular": true,
+      "rank": 2
     },
     {
       "title": "의사과학자 양성, 연구 아이디어 사업화까지 지원",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019160",
       "source": "의학신문",
-      "pubDate": "2026-12-17T11:09:44.000Z"
+      "pubDate": "2026-12-17T11:09:44.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "분당차병원, 디지털 전환 기반 경영혁신 본격화",
@@ -108,6 +152,14 @@
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045537",
       "source": "청년의사",
       "pubDate": "2026-12-17T09:59:25.000Z"
+    },
+    {
+      "title": "바이오헬스 미래인재 한자리에",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=254321",
+      "source": "병원신문",
+      "pubDate": "2026-12-17T09:00:00.000Z",
+      "popular": true,
+      "rank": 5
     },
     {
       "title": "IITP \"AI 사이버 쉴드돔 구축에 3000억 투입\"",
@@ -1848,54 +1900,6 @@
       "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492690&act=view",
       "source": "보건복지부",
       "pubDate": "2026-11-27T04:14:00.000Z"
-    },
-    {
-      "title": "우길수 아톤 대표 \"AI 해킹·양자 위협 대응하려면 방어도 '검증' 주력해야\"",
-      "link": "https://www.newsis.com/view/NISX20261127_0003885633",
-      "source": "뉴시스",
-      "pubDate": "2026-11-27T00:20:34.000Z"
-    },
-    {
-      "title": "딥노이드, RSNA 2026서 의료영상 AI 연구 8편 채택",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242947",
-      "source": "라포르시안",
-      "pubDate": "2026-11-26T17:14:42.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "가천대 길병원, 닥터헬기 15년…응급환자 1797명 이송",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422761",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-26T17:02:04.000Z"
-    },
-    {
-      "title": "건강검진전문기관협의회, ‘AI로 여는 평생 건강관리’ 국회 토론회 개최",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253282",
-      "source": "병원신문",
-      "pubDate": "2026-11-26T16:18:10.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "미래 신경과 진료, 조기진단·정밀치료·안전관리로",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99171",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-26T14:10:00.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "국가 바이오빅데이터 활용 본격화…1만5386개 품질 점검 기준 마련",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017448",
-      "source": "의학신문",
-      "pubDate": "2026-11-26T14:08:11.000Z"
-    },
-    {
-      "title": "포낙, AI 실무 교육 개최…“전문센터 디지털 마케팅 역량 강화”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242928",
-      "source": "라포르시안",
-      "pubDate": "2026-11-26T13:25:00.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 의학신문 · 라포르시안 · 메디칼업저버 · e-의료정보 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 디지털투데이 · 보건복지부 · 메디파나뉴스 · 연합뉴스"
