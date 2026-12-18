@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-18T18:07:28.260Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · TechCrunch · NEJM AI · Radiology Business · WIRED · NPR · The Guardian · JAMA Network · KFF Health News",
+  "updatedAt": "2026-12-18T19:24:11.263Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · KFF Health News · HIT Consultant · TechCrunch · Radiology Business · NEJM AI · WIRED · NPR · The Guardian · JAMA Network",
   "items": [
+    {
+      "title": "Johns Hopkins wants AI to catch missed strokes. First, it needs the videos",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/johns-hopkins-wants-ai-to-catch-missed-strokes-first-it-needs-the-videos/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-18T18:58:14.000Z"
+    },
     {
       "title": "Bipartisan Senate bill would bar AI from making insurance denials",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/bipartisan-senate-bill-would-bar-ai-from-making-insurance-denials/",
@@ -1723,12 +1729,6 @@
       "link": "https://www.statnews.com/2026/11/18/ai-scribe-market-emerging-winners-losers-ai-prognosis/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-11-18T19:25:59.000Z"
-    },
-    {
-      "title": "Abridge Announcements during HLTH Emphasize Growing Healthcare Trend",
-      "link": "https://medcitynews.com/2026/11/abridge-announcements-during-hlth-emphasize-growing-healthcare-trend/",
-      "source": "MedCity News",
-      "pubDate": "2026-11-18T18:12:07.000Z"
     }
   ]
 }
