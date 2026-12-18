@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-18T08:13:57.110Z",
+  "updatedAt": "2026-12-18T08:59:12.778Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "AI바이오ㆍ메디시티대구협의회, 보건의료분야 위원회 합동 성과보고회 개최 外",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=260023",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-18T17:31:56.000Z"
+    },
+    {
+      "title": "로킷헬스케어, UAE 챕터3와 AI 신장 재생 플랫폼 중동 진출 협력",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243854",
+      "source": "라포르시안",
+      "pubDate": "2026-12-18T17:17:54.000Z"
+    },
+    {
+      "title": "제약바이오협, 이화여대와 AI 신약개발·전문인력 양성 협력",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243855",
+      "source": "라포르시안",
+      "pubDate": "2026-12-18T17:05:00.000Z"
+    },
     {
       "title": "제약바이오협회-이화여대, AI 신약개발 산학협력 확대",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99642",
@@ -6367,26 +6385,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=422974",
       "source": "메디파나뉴스",
       "pubDate": "2026-11-30T16:56:38.000Z"
-    },
-    {
-      "title": "보산진, 한국인공지능·소프트웨어산업협회와 업무협약 체결",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422972",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-30T16:52:54.000Z"
-    },
-    {
-      "title": "삼성, AI 영상진단 기술로 글로벌 시장 공략",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99237",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-30T16:51:08.000Z"
-    },
-    {
-      "title": "암환자 수도권 집중 악순환 끊으려면…지역암센터 역할부터 바꿔야",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99235",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-30T16:38:08.000Z",
-      "popular": true,
-      "rank": 5
     }
   ]
 }
