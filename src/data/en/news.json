@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-18T15:20:30.428Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · KFF Health News · MedCity News · TechCrunch · NEJM AI · WIRED · NPR · The Guardian · Radiology Business · JAMA Network",
+  "updatedAt": "2026-12-18T16:15:06.513Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · KFF Health News · HIT Consultant · Radiology Business · TechCrunch · WIRED · NEJM AI · NPR · The Guardian · JAMA Network",
   "items": [
+    {
+      "title": "STAT+: Claude ‘conjectures’ some very weird biology",
+      "link": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-18T15:58:05.000Z"
+    },
+    {
+      "title": "4 states sue OpenAI, Anthropic over AI risks to healthcare, utilities",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/4-states-sue-openai-anthropic-over-ai-risks-to-healthcare-utilities/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-18T15:53:38.000Z"
+    },
+    {
+      "title": "Hospitals get 2 new playbooks to fight AI-powered cyberattacks",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/hospitals-get-2-new-playbooks-to-fight-ai-powered-cyberattacks/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-18T15:47:34.000Z"
+    },
     {
       "title": "Endeavor Health CIO’s 5-question test for AI worth scaling",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/endeavor-health-cios-5-question-test-for-ai-worth-scaling/",
@@ -1705,12 +1723,6 @@
       "link": "https://medcitynews.com/2026/11/abridge-announcements-during-hlth-emphasize-growing-healthcare-trend/",
       "source": "MedCity News",
       "pubDate": "2026-11-18T18:12:07.000Z"
-    },
-    {
-      "title": "AI is coming for primary care",
-      "link": "https://www.healthcaredive.com/news/ai-is-coming-for-primary-care/874966/",
-      "source": "Healthcare Dive",
-      "pubDate": "2026-11-18T15:45:29.000Z"
     }
   ]
 }
