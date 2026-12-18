@@ -109,5 +109,12 @@
     "sources": [
       "https://www.kff.org/health-costs/about-six-in-ten-surveyed-hospitals-used-ai-for-billing-or-claims-purposes-in-2025/"
     ]
+  },
+  {
+    "question": "Can a home eye imaging device replace a patient's office visit?",
+    "answer": "No. FDA's December 9, 2026 order classifying home monitoring ophthalmic imaging devices as class II describes measurements for physician monitoring between regularly scheduled assessments, and requires labeling that warns the device should not be used to replace or delay in-office assessment. Ask your vendor to show that warning and agree who tells patients when to call. This is general information, not medical or legal advice.",
+    "sources": [
+      "https://www.federalregister.gov/documents/2026/12/09/2026-24981/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device"
+    ]
   }
 ]

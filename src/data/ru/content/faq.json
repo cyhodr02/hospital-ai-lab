@@ -76,5 +76,10 @@
       "https://www.vademec.ru/news/2026/12/15/minzdrav-vyrabatyvaet-mekhanizm-snizheniya-klassa-potentsialnogo-riska-primeneniya-u-medizdeliy-s-ii/",
       "https://medvestnik.ru/content/news/regulyator-planiruet-ponizit-klassa-riska-dlya-medizdelii-s-ii.html"
     ]
+  },
+  {
+    "question": "Можно ли верить цифрам о том, что ИИ записывает приём точнее врача?",
+    "answer": "Осторожно. Цифры о 86% точности фактов у ИИ против 56% у врачей «Коммерсантъ» 15 декабря 2026 года привёл как данные компании «МедРокет», разработчика платформы; научная публикация и методика в статье не названы. Сама компания допускает, что часть сведений врач мог взять из карты. Проверьте сервис на своих обезличенных приёмах и решите, кто сверяет протокол до подписи.",
+    "sources": ["https://www.kommersant.ru/doc/9185801"]
   }
 ]
