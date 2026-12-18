@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-18T01:41:19.776Z",
+  "updatedAt": "2026-12-18T07:47:17.289Z",
   "source": "CBnews・厚生労働省・デジタル庁",
   "items": [
+    {
+      "title": "介護サービス情報公表システム及び電子請求受付システムへの不正アクセス事案について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78152.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-12-18T00:00:00.000Z"
+    },
     {
       "title": "国が23兆円の官民投資見込む現場AI、汎用AIと異なる3つの強み",
       "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03855/121600004/",
@@ -19,6 +25,18 @@
       "link": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
       "source": "デジタル庁",
       "pubDate": "2026-12-17T00:59:35.000Z"
+    },
+    {
+      "title": "「第16回 医療機器基本計画改定案策定タスクフォース」を開催します",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78155.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-12-17T00:00:00.000Z"
+    },
+    {
+      "title": "委託事業に係る不正アクセスによる個人情報の漏えいについて",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78151.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-12-17T00:00:00.000Z"
     },
     {
       "title": "病院内で使う国産の現場AI登場、機微データを海外に出さない",
