@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-18T05:16:55.266Z",
+  "updatedAt": "2026-12-18T09:19:46.294Z",
   "items": [
+    {
+      "title": "제약바이오협회·이화여대, AI 신약개발 인력 양성 협약",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81870",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-18T18:02:31.000Z"
+    },
+    {
+      "title": "AI바이오ㆍ메디시티대구협의회, 보건의료분야 위원회 합동 성과보고회 개최 外",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=260023",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-18T17:31:56.000Z"
+    },
+    {
+      "title": "AI 신약개발 인재 함께 키운다…제약바이오협회·이화여대 협약",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045611",
+      "source": "청년의사",
+      "pubDate": "2026-12-18T16:56:22.000Z"
+    },
+    {
+      "title": "광명성애병원, AI 기반 스마트병동 오픈 기념식 개최… 스마트병원 전환 가속화",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243853",
+      "source": "라포르시안",
+      "pubDate": "2026-12-18T16:31:26.000Z"
+    },
     {
       "title": "CES 2027 관전 포인트…AI로봇·반도체·차세대TV",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723768",
@@ -24,6 +48,12 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416544",
       "source": "메디칼업저버",
       "pubDate": "2026-12-18T09:38:18.000Z"
+    },
+    {
+      "title": "피클 \"AI 에이전트 활용 역량이 국가 경쟁력\"",
+      "link": "https://zdnet.co.kr/view/?no=20261218145022",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-18T07:03:46.000Z"
     },
     {
       "title": "대구 의료계 주도 197억 필수의료 사업 설계 결실",
@@ -113,7 +143,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-17T14:17:29.000Z",
       "popular": true,
-      "rank": 7
+      "rank": 4
     },
     {
       "title": "中 체리, 자동차 넘어 로봇·자율주행·전기 항공까지…'기술 기업' 변신 속도",
@@ -1872,37 +1902,7 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=242970",
       "source": "라포르시안",
       "pubDate": "2026-11-27T10:05:00.000Z"
-    },
-    {
-      "title": "KMI, 12월 8일 'AI 기반 근골격 동작분석 연구' 심포지엄",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017517",
-      "source": "의학신문",
-      "pubDate": "2026-11-27T09:32:03.000Z"
-    },
-    {
-      "title": "창업·벤처 규제 전담기구 출범…부처 간 이견 조정·개선 권고",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81158",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-27T08:52:14.000Z"
-    },
-    {
-      "title": "[in-터뷰] “보건의료기술 평가 ‘학술·정책 플랫폼’ 역할 확대”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242954",
-      "source": "라포르시안",
-      "pubDate": "2026-11-27T08:45:00.000Z"
-    },
-    {
-      "title": "로봇·피지컬 AI 입법 속도 내는데…안전·책임 기준 '제각각'",
-      "link": "https://zdnet.co.kr/view/?no=20261127164348",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-27T07:45:20.000Z"
-    },
-    {
-      "title": "맹장 수술 등 7개 질병군 포괄수가 개정으로 환자 의료비 부담 완화",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492696&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-11-27T07:27:00.000Z"
     }
   ],
-  "source": "청년의사 · 의협신문 · 의학신문 · 라포르시안 · 메디칼업저버 · e-의료정보 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 디지털투데이 · 보건복지부 · 메디파나뉴스 · 연합뉴스"
+  "source": "청년의사 · 의협신문 · 의학신문 · 라포르시안 · 메디칼업저버 · e-의료정보 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 디지털투데이 · 보건복지부 · 메디파나뉴스 · 연합뉴스 · 히트뉴스"
 }
