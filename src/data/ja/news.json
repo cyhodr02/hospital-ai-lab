@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-18T07:47:17.289Z",
+  "updatedAt": "2026-12-18T10:26:11.223Z",
   "source": "CBnews・厚生労働省・デジタル庁",
   "items": [
+    {
+      "title": "委託事業に係る不正アクセスによる個人情報の漏えいについて",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78151.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-12-18T00:00:00.000Z"
+    },
     {
       "title": "介護サービス情報公表システム及び電子請求受付システムへの不正アクセス事案について",
       "link": "https://www.mhlw.go.jp/stf/newpage_78152.html",
@@ -29,12 +35,6 @@
     {
       "title": "「第16回 医療機器基本計画改定案策定タスクフォース」を開催します",
       "link": "https://www.mhlw.go.jp/stf/newpage_78155.html",
-      "source": "厚生労働省",
-      "pubDate": "2026-12-17T00:00:00.000Z"
-    },
-    {
-      "title": "委託事業に係る不正アクセスによる個人情報の漏えいについて",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78151.html",
       "source": "厚生労働省",
       "pubDate": "2026-12-17T00:00:00.000Z"
     },
