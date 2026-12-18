@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-18T08:59:12.778Z",
+  "updatedAt": "2026-12-18T09:55:33.574Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "바이오빅데이터 구축 공로…김한구 교수 복지부 장관 표창",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424561",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-18T18:30:31.000Z"
+    },
+    {
+      "title": "의료 데이터 4억8000만건 표준화…서울아산병원 품질대상",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424559",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-18T18:28:15.000Z"
+    },
+    {
+      "title": "제약바이오협회·이화여대, AI 신약개발 인력 양성 협약",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81870",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-18T18:02:31.000Z"
+    },
+    {
+      "title": "김한구 교수, 의료데이터 활성화 공로 복지부장관 표창",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045619",
+      "source": "청년의사",
+      "pubDate": "2026-12-18T17:54:11.000Z"
+    },
     {
       "title": "AI바이오ㆍ메디시티대구협의회, 보건의료분야 위원회 합동 성과보고회 개최 外",
       "link": "http://www.newsmp.com/news/articleView.html?idxno=260023",
@@ -205,6 +229,12 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723636",
       "source": "디지털투데이",
       "pubDate": "2026-12-18T08:53:56.000Z"
+    },
+    {
+      "title": "직장인 10명 중 7명 \"새해엔 AI 활용법 배우겠다\"",
+      "link": "https://zdnet.co.kr/view/?no=20261218174953",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-18T08:49:53.000Z"
     },
     {
       "title": "엔젠바이오, 큐로셀과 맞손…정밀진단 기반 신약개발 지원 확대",
@@ -6353,38 +6383,6 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=217947",
       "source": "AI타임스",
       "pubDate": "2026-11-30T17:39:49.000Z"
-    },
-    {
-      "title": "메디카 2026, AI·스마트병원 등 미래 의료 트렌드 제시",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243068",
-      "source": "라포르시안",
-      "pubDate": "2026-11-30T17:25:08.000Z",
-      "popular": true,
-      "rank": 10
-    },
-    {
-      "title": "대한간호학회, 창립 첫 학술대회 개최… 미래 간호 학술·정책 과제 모색",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243070",
-      "source": "라포르시안",
-      "pubDate": "2026-11-30T17:10:00.000Z"
-    },
-    {
-      "title": "한전KPS, 광양 발전소에 AI 정비로봇 실증 추진한다",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217918",
-      "source": "AI타임스",
-      "pubDate": "2026-11-30T16:58:37.000Z"
-    },
-    {
-      "title": "지역암센터장 부원장급 격상 추진...수도권 병원과 AI 협진체계도 구축",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017713",
-      "source": "의학신문",
-      "pubDate": "2026-11-30T16:56:47.000Z"
-    },
-    {
-      "title": "연세의대 유승찬 교수, '비트의료정보학술상' 수상",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422974",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-30T16:56:38.000Z"
     }
   ]
 }
