@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-18T10:53:30.852Z",
-  "source": "Irish Independent·The Irish Times·Silicon Republic·Irish Tech News·Irish Legal News·RTÉ·Irish Examiner·Business Post·Irish Medical Times·TheJournal.ie",
+  "updatedAt": "2026-12-18T14:56:20.125Z",
+  "source": "Irish Examiner·Irish Independent·The Irish Times·Silicon Republic·Irish Tech News·Irish Legal News·RTÉ·Business Post·Irish Medical Times·TheJournal.ie",
   "items": [
+    {
+      "title": "Survey contradicts theory that grad jobs are being lost to AI",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Lcm1CdzdOQkFMTWh6c2VqU2tPU3pGWWlCNUN0VWhnU2liV2E3TXVzek9HX1pvbm5pYUNnT1hxLWF4QmRLVUViMEloc3RmbVJfbG5JT09wTGpSTzBBMklZV2k4WXJBRkJyWWdxTlA1UGF4eWNrX3c?oc=5",
+      "source": "Irish Examiner",
+      "pubDate": "2026-12-18T11:54:00.000Z"
+    },
     {
       "title": "Burnham’s comments on AI are ‘alarmist’, says Irish cyber security chief, but warns that digital services could be hit by attacks",
       "link": "https://www.independent.ie/irish-news/politics/burnhams-comments-on-ai-are-alarmist-says-irish-cyber-security-chief-but-warns-that-digital-services-could-be-hit-by-attacks/a/166395081.html",
@@ -321,15 +327,15 @@
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
-      "title": "Expansion of Ekco’s cyber and AI grad programme to create 25 new Irish jobs",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakFHTnAxUjQ1ZFB1amkzNFM1MnZHUmlQazNUdDRsZE1kRmZZY3E0OWZRX0VxRFRQZnlFaUthMWhqTy1ORnk0VWkxVEdFWE9ja0N4b0V0amhQemhLek9ySWJ2MlBsV3pzTk1JeENfZV9FSTJoNHppa2VobElzSnhrRzE4dWllWHNuZDIxMmhPMzJwbnpVeTVPa1JnZ204Mi1S?oc=5",
-      "source": "Silicon Republic",
-      "pubDate": "2026-11-19T08:00:00.000Z"
-    },
-    {
       "title": "Ekco announces 25 new cybersecurity and AI grad jobs",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDhGRVF2aGV0ZWJBOXhjYVVOa1p6ZlhUUWtlSndLa3ZDc2ZnLWtWWWZyV0RIQkNXTWRVQldUMTFRZEQ5azRsTXprM1ozUXQ4cTJGdzRBMXFya21xaHlSZ3NvRkVMTWtMc1hCNjVWVjA0RzdvU1E0OHp3bmduellnWXZRT2hPcE5LbEM3THhhRmZjeGtGbkJBNGx5azZRYXJXbThJOGRobGFDWXA2MXMzYk4xZUY2NWY0d05lWQ?oc=5",
       "source": "Irish Independent",
+      "pubDate": "2026-11-19T08:00:00.000Z"
+    },
+    {
+      "title": "Expansion of Ekco’s cyber and AI grad programme to create 25 new Irish jobs",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNakFHTnAxUjQ1ZFB1amkzNFM1MnZHUmlQazNUdDRsZE1kRmZZY3E0OWZRX0VxRFRQZnlFaUthMWhqTy1ORnk0VWkxVEdFWE9ja0N4b0V0amhQemhLek9ySWJ2MlBsV3pzTk1JeENfZV9FSTJoNHppa2VobElzSnhrRzE4dWllWHNuZDIxMmhPMzJwbnpVeTVPa1JnZ204Mi1S?oc=5",
+      "source": "Silicon Republic",
       "pubDate": "2026-11-19T08:00:00.000Z"
     },
     {
@@ -579,15 +585,15 @@
       "pubDate": "2026-10-22T15:00:47.000Z"
     },
     {
-      "title": "Ibec research suggests AI won’t negatively impact headcounts in 2027",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmd6S3JzSUxveC1ldWh6cGlsV0ZhRU95MVlDMzVKa2lvWDFrcmViS3laVlMwQVo5NEZkRGRuNkk1S2RHVS1veWJfTHh4RE42NWFnenBfSEFWU3ZlQmNfbW1UbXkyYlJ3SFZJQnIzeGdmQ0h0QnFMcWpGVTFwR1FRTDJzaFNxemRnZmRiZVI2Ni1sbGgwRUZFVDFYMjdLWWVINWc?oc=5",
-      "source": "Silicon Republic",
-      "pubDate": "2026-10-22T07:00:00.000Z"
-    },
-    {
       "title": "Websites go dark as AI exposes critical security flaws",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15YUZma1Q0QnZncHZyVzFXcVJLck02REpIVHFoSlZuWW5wMmphaGZlM003LU9hZThZdzlXZ0VsQldZWnJ4OE1vLWhvZjBRZGthS3BPdWhIbEFvbXZtZmx1NnoxRDdXRFVkZGNWSjJmeUI0cjQ?oc=5",
       "source": "RTÉ",
+      "pubDate": "2026-10-22T07:00:00.000Z"
+    },
+    {
+      "title": "Ibec research suggests AI won’t negatively impact headcounts in 2027",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZmd6S3JzSUxveC1ldWh6cGlsV0ZhRU95MVlDMzVKa2lvWDFrcmViS3laVlMwQVo5NEZkRGRuNkk1S2RHVS1veWJfTHh4RE42NWFnenBfSEFWU3ZlQmNfbW1UbXkyYlJ3SFZJQnIzeGdmQ0h0QnFMcWpGVTFwR1FRTDJzaFNxemRnZmRiZVI2Ni1sbGgwRUZFVDFYMjdLWWVINWc?oc=5",
+      "source": "Silicon Republic",
       "pubDate": "2026-10-22T07:00:00.000Z"
     },
     {

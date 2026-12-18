@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T10:54:11.328Z",
-  "source": "Le Monde·Numerama·Les Échos·ZDNet France·franceinfo·DSIH·Sud Ouest·Silicon.fr·France 24·Challenges·La Tribune·20 Minutes·Ouest-France·Libération·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-18T14:56:58.335Z",
+  "source": "Le Monde·Numerama·Sud Ouest·ZDNet France·Les Échos·franceinfo·DSIH·Silicon.fr·France 24·Challenges·La Tribune·20 Minutes·Ouest-France·Libération·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
       "title": "« Les exigences de preuve s’appliquent à tous les produits de santé, et il n’y a aucune raison d’en dispenser l’IA et les outils numériques destinés aux soins »",
@@ -13,6 +13,18 @@
       "link": "https://www.numerama.com/sciences/2403985-on-narrive-meme-plus-a-dormir-claude-a-identifie-23-millions-de-pistes-de-recherche-en-biologie-et-anthropic-propose-jusqua-100-millions-de-dollars-pour-les-verifier.html",
       "source": "Numerama",
       "pubDate": "2026-12-18T10:15:59.000Z"
+    },
+    {
+      "title": "Cybersécurité : un chercheur chinois se dit « sincèrement inquiet » après avoir cassé un chiffrement avec une simple intelligence artificielle grand public",
+      "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQdS1SVVcxZUV1ZDhWM3dSTmw1TlRWWFd6MXd0Qk9RVHl5eW9VVkR6dmFKdGI4UjNLdWNPT3Z2SzNxRzlMaGkyUHoxQUR1THpCWEhTZ05uRUdfX2lJWF94bHZCZjVFUkpWRzNfZlBZX2tMY2lJNXJQTjBBSnFXc09wWDdqRkFkdURJNlVxZHROOXR0Wl9vOS1pZE96dUg4SVhnV3FFcndpN2RGVm5xYWdtblpnSXpNUXhkalkyeUxPeHEyWUJ1MzRzNXRWOUxaakRLaWVSRTRETHNhX0k0bENRMUZjQUpHRzhsdTBMNG45U2dscGl3VVoxVUpvT1Y0cGpLSzBsUXNLdTNHWS1kOXZaNllUbUtGS29Jb2h4SXo5akstcUlZUVk2djMtbEpuWURSbVlYN3J6R2Y3RHpCdXA5eEdEUzZlbDRkTjRzNFlLNzVvZG9keHpr?oc=5",
+      "source": "Sud Ouest",
+      "pubDate": "2026-12-18T08:07:23.000Z"
+    },
+    {
+      "title": "IA dans l'espace : pourquoi le vrai défi n'est pas le calcul, mais le transfert de données",
+      "link": "https://www.zdnet.fr/actualites/ia-dans-lespace-pourquoi-le-vrai-defi-nest-pas-le-calcul-mais-le-transfert-de-donnees-510524.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-18T01:12:10.000Z"
     },
     {
       "title": "IA et fausses offres d'emploi : comment un réseau russe recrutait des étrangers pour aller combattre en Ukraine",
@@ -243,12 +255,6 @@
       "pubDate": "2026-12-10T15:57:35.000Z"
     },
     {
-      "title": "Jouets équipés d’IA : la haute-commissaire à l’Enfance va saisir la Commission européenne et la Cnil",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQemlSTWpTeWR2S29TUTBac1J6d2pFOWRkRDhMa0xlYkt0MUhzVzIyM09NVTVTc05WNXF4UzVUNng3TVU0bE1fUlFtZWY3WVVLTnBpcnVCNG5jdC1kNG0wUGN0UDM2ZEd2TzNHMHNRbXZSVS1TY1BUSmZBOHlVVUFrLVdTSXpjV3dPQmZOZ05MbTlHUi1QZjd6QlFfc3FHeXhwbWc1YWlwLVl0VnpxRTV0WWFBRDhhMUtTOWdfN2ZtMW1sSWpOWnQ5azVGZ09pUHgzTWotU2QtOHM4ZDhtQ25ad0hHbUxqWUM2YWVPbDc3QjB0S21hZjBoal9KR3J2ajlCMHRCVFlCLXphVndaa1J1U0hsT1pRY0pWUGV3?oc=5",
-      "source": "Libération",
-      "pubDate": "2026-12-10T15:40:00.000Z"
-    },
-    {
       "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
       "link": "https://www.zdnet.fr/actualites/securite-de-lia-microsoft-veut-appliquer-les-regles-bancaires-kyc-au-cloud-et-larchitecture-zero-trust-aux-agents-509806.htm#xtor=RSS-1",
       "source": "ZDNet France",
@@ -265,6 +271,12 @@
       "link": "https://www.zdnet.fr/actualites/zdnet-morning-10-12-2026-secteur-public-10-des-depenses-it-dans-la-cyber-jensen-huang-paye-1-les-jeunes-se-tournent-vers-lia-pour-investir-509798.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-10T10:12:19.000Z"
+    },
+    {
+      "title": "Jouets équipés d’IA : la haute-commissaire à l’Enfance va saisir la Commission européenne et la Cnil",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQemlSTWpTeWR2S29TUTBac1J6d2pFOWRkRDhMa0xlYkt0MUhzVzIyM09NVTVTc05WNXF4UzVUNng3TVU0bE1fUlFtZWY3WVVLTnBpcnVCNG5jdC1kNG0wUGN0UDM2ZEd2TzNHMHNRbXZSVS1TY1BUSmZBOHlVVUFrLVdTSXpjV3dPQmZOZ05MbTlHUi1QZjd6QlFfc3FHeXhwbWc1YWlwLVl0VnpxRTV0WWFBRDhhMUtTOWdfN2ZtMW1sSWpOWnQ5azVGZ09pUHgzTWotU2QtOHM4ZDhtQ25ad0hHbUxqWUM2YWVPbDc3QjB0S21hZjBoal9KR3J2ajlCMHRCVFlCLXphVndaa1J1U0hsT1pRY0pWUGV3?oc=5",
+      "source": "Libération",
+      "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
       "title": "L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",

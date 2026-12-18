@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-18T10:52:13.225Z",
+  "updatedAt": "2026-12-18T14:54:53.550Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Newsweek Gugat OpenAI atas Pelanggaran Hak Cipta Pelatihan AI",
+      "link": "https://mediaindonesia.com/internasional/969098/newsweek-gugat-openai-atas-pelanggaran-hak-cipta-pelatihan-ai",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-18T14:23:00.000Z"
+    },
+    {
+      "title": "Serangan Siber Kian Canggih, Bos FLOQ Perketat Benteng AI",
+      "link": "https://www.liputan6.com/tekno/read/8356711/serangan-siber-kian-canggih-bos-floq-perketat-benteng-ai",
+      "source": "Liputan6",
+      "pubDate": "2026-12-18T13:17:24.000Z"
+    },
+    {
+      "title": "Ini Pekerjaan Paling Terancam dan Paling Aman di Era AI",
+      "link": "https://inet.detik.com/cyberlife/d-8804204/ini-pekerjaan-paling-terancam-dan-paling-aman-di-era-ai",
+      "source": "detikINET",
+      "pubDate": "2026-12-18T11:39:26.000Z"
+    },
+    {
+      "title": "Rusia Pakai AI untuk Rekrut Warga Asing Ikut Perang Lawan Ukraina",
+      "link": "https://www.cnnindonesia.com/teknologi/20261218165041-192-1440588/rusia-pakai-ai-untuk-rekrut-warga-asing-ikut-perang-lawan-ukraina",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-18T11:30:17.000Z"
+    },
     {
       "title": "AWS cetak 725 praktisi AI tersertifikasi dan raih dua rekor dunia",
       "link": "https://www.antaranews.com/berita/5927570/aws-cetak-725-praktisi-ai-tersertifikasi-dan-raih-dua-rekor-dunia",
@@ -1777,30 +1801,6 @@
       "link": "https://www.liputan6.com/tekno/read/8345178/sering-kena-ghosting-pria-ini-gunakan-ai-untuk-analisis-percakapan-saat-kencan",
       "source": "Liputan6",
       "pubDate": "2026-12-01T05:19:25.000Z"
-    },
-    {
-      "title": "Elon Musk Sebut AI Bisa Bobol RSA-2048, Ini Bahayanya Bagi Bank hingga Email",
-      "link": "https://katadata.co.id/digital/teknologi/6b0e55800210f/elon-musk-sebut-ai-bisa-bobol-rsa-2048-ini-bahayanya-bagi-bank-hingga-email",
-      "source": "Katadata",
-      "pubDate": "2026-12-01T05:05:00.000Z"
-    },
-    {
-      "title": "Hacker Diduga Pakai AI ARTEX Retas CIA, Intelijen AS hingga Sistem Ujian SAT",
-      "link": "https://katadata.co.id/digital/teknologi/6b0e462f89814/hacker-diduga-pakai-ai-artex-retas-cia-intelijen-as-hingga-sistem-ujian-sat",
-      "source": "Katadata",
-      "pubDate": "2026-12-01T03:59:00.000Z"
-    },
-    {
-      "title": "Dunia Dikuasai AI, Bill Gates Ramal Manusia Hidup Seperti Kaum Amish",
-      "link": "https://inet.detik.com/cyberlife/d-8777669/dunia-dikuasai-ai-bill-gates-ramal-manusia-hidup-seperti-kaum-amish",
-      "source": "detikINET",
-      "pubDate": "2026-12-01T03:45:15.000Z"
-    },
-    {
-      "title": "Nvidia Siapkan 3 Posisi Baru untuk Jadi 'Satpam' Ekspor Chip AI",
-      "link": "https://inet.detik.com/business/d-8777618/nvidia-siapkan-3-posisi-baru-untuk-jadi-satpam-ekspor-chip-ai",
-      "source": "detikINET",
-      "pubDate": "2026-12-01T03:12:15.000Z"
     }
   ]
 }

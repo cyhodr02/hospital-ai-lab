@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T10:52:59.393Z",
+  "updatedAt": "2026-12-18T14:55:39.219Z",
   "source": "Arab News·Khaleej Times·Gulf News·Fast Company Middle East·Zawya·Tahawul Tech·Gulf Business·The National·Tbreak UAE·Arabian Business·WAM·Emirates 24|7·Gulf Today",
   "items": [
     {
@@ -621,12 +621,6 @@
       "pubDate": "2026-12-08T13:54:00.000Z"
     },
     {
-      "title": "Dubai Police showcase 11 AI and smart security innovations at GITEX Global 2026",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTmliSTNncjU3Um1SWkFxNG9aelJ5eGZibFRyTk5EMWpmMFQyVW1Dcm5OaDJZZHVIeXRsX3NYMWtUUzRnamJZYWhZTGhfSmtGRHpZc2VGMWhFakNnOGNoa3YyTFJoaE1oYVhua05ZdGNMY1BJV0VKUFR6V19TcjJkcHhpY3R5RzFObTRJYnF5N1JEV3huTkdXZFM3WGpMZnRuYlJpU1J4UEt1WUZpTXoyWDZhMlpyNVHSAdIBQVVfeXFMTk4xeW16TWc0VkNCSHhVM3RfVXJUQjM5ZER6bVZEaWhTVXZ0WUJ1UGNXWDRJeFBhU3RfWERfQUM5cGpZY1JISm5QblNVbGM4bDA0bmVzUWpqSF9iejBfS09TcUloaFZ0ZmJwMW11Zjh0RVF0YjVlTzNJM05SMzBqQWtyNTdOWUJGNEVmMXh1LXIydDBfYndLVVJhdWl2NHM2YUNBNHlZZnE0VzJBUVR0MG45cUJpYWlabDlKS3JxZ3dWUTdKaHRtZVhsNmV0aTAxYWtn?oc=5",
-      "source": "Emirates 24|7",
-      "pubDate": "2026-12-08T12:10:00.000Z"
-    },
-    {
       "title": "KUEC appoints Ali Nimer as CEO of Ankabut to advance sovereign AI for UAE education and research",
       "link": "https://www.tahawultech.com/enterprise/kuec-appoints-ali-nimer-as-ceo-of-ankabut-to-advance-sovereign-ai-for-uae-education-and-research/",
       "source": "Tahawul Tech",
@@ -684,6 +678,12 @@
       "title": "Dubai judges turn to AI to draft rental dispute rulings using 10 years of court decisions",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTFsczJaOHRnUlZ4NEQwSHB5WFU0NnA1R2VMTlc5c29INjBKSU41R3pobldIWElJNS1uWG1neENIc2gxM2NnR29zZTVaTWZ3T1RrUjB0S2hqN2VRQzN5aEc1b1RfaGZnLVZOdzRVQkVlMlh0bXplLWJ5STdIc3d4c0lqdDQtVFFxX1kwUW13U2t4aVp6OEtPMXpIcHZyYnZzRi1RNjZmRERka2Nf0gG0AUFVX3lxTE1WMlVFb1cyclF6eHNjTWlzS0pueXVHX0lBUFctbXBSSkJrVnhoMXEzcVBsMlg3VWxiSy04YkxMcTJWSmlJdXdYVnZMZV9oc0lSVGxmY0RGY3FCUFlnZVM4Tm5GSHp6UnprdHR4ZkUxSGJJZUdPTExNMVVpTjlJRUJQYndkTXE0d2IzOEJzMThwbGNXeFB6ZzJVbEZfU0FjaTA2ckVkN2FIWkM3M3A0TF9SeC1EcQ?oc=5",
       "source": "Khaleej Times",
+      "pubDate": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "title": "Dubai Police showcase 11 AI and smart security innovations at GITEX Global 2026",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTmliSTNncjU3Um1SWkFxNG9aelJ5eGZibFRyTk5EMWpmMFQyVW1Dcm5OaDJZZHVIeXRsX3NYMWtUUzRnamJZYWhZTGhfSmtGRHpZc2VGMWhFakNnOGNoa3YyTFJoaE1oYVhua05ZdGNMY1BJV0VKUFR6V19TcjJkcHhpY3R5RzFObTRJYnF5N1JEV3huTkdXZFM3WGpMZnRuYlJpU1J4UEt1WUZpTXoyWDZhMlpyNVHSAdIBQVVfeXFMTk4xeW16TWc0VkNCSHhVM3RfVXJUQjM5ZER6bVZEaWhTVXZ0WUJ1UGNXWDRJeFBhU3RfWERfQUM5cGpZY1JISm5QblNVbGM4bDA0bmVzUWpqSF9iejBfS09TcUloaFZ0ZmJwMW11Zjh0RVF0YjVlTzNJM05SMzBqQWtyNTdOWUJGNEVmMXh1LXIydDBfYndLVVJhdWl2NHM2YUNBNHlZZnE0VzJBUVR0MG45cUJpYWlabDlKS3JxZ3dWUTdKaHRtZVhsNmV0aTAxYWtn?oc=5",
+      "source": "Emirates 24|7",
       "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
@@ -822,7 +822,7 @@
       "title": "UAE jobs: AI literacy to dominate skills by 2032 as employers plan bigger workforces, says WEF",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYzNfazBhTmhYQUplX3VicWp3VDdBZ2phWTNsUmo1NDVvVll4cnlLVjlnX3l1MWRJeHd6S3lpWHBHSlVMaVJGQkx0V3BzZ2hueXZzZ3RpT1ZEMldPbkVWNHg3MzRCWFc4aDBaQmo4TzB5SmR4VG1yTzZGVVlzYkx0bDBXakJaNFI3UEVFakxXVnh3cnkzZXlBRHozVDM2OUxzWS0xOG9xUGhaZVpRRGpfZzlaZG1oUC1yVTNmZ2l4WFBtMmpJd1NuUWNB0gHSAUFVX3lxTE1VcHhUZW5Qd0k1eFpnczZzMGFfN3otOFcwem83eWt5TkZLNnBJcE96NXJrQmk0MlRiQW1CNDRXamRfZ2EtT0hkS1QwQkFtaGNPeE1lbUM3Yk9zbnBISFRFTFI5d2dLQ0NueWs2bE1sT3daQ0tGdF84QnZmNmlNdlZJemNDZUxSR1hXenhLX3Y2QlJWX0pVZmhBSk9FMm5lWGZaWkVLMG44RWNqVHFSM0xfUVFzcHZVY0ZCenl6T25LQVZ1NGNOUnhIZFJQT1JJY1ZVQQ?oc=5",
       "source": "Khaleej Times",
-      "pubDate": "2026-12-06T09:16:09.000Z"
+      "pubDate": "2026-12-06T08:00:00.000Z"
     },
     {
       "title": "UAE jobs: AI vacancies surge 86% as overall job advertisements fall 10%",
