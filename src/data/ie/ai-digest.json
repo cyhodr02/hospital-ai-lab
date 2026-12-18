@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-17T22:44:40.035Z",
-  "source": "The Irish Times·Silicon Republic·Irish Tech News·Irish Legal News·Irish Independent·RTÉ·Irish Examiner·Business Post·Irish Medical Times·TheJournal.ie",
+  "updatedAt": "2026-12-18T07:10:21.541Z",
+  "source": "Irish Independent·The Irish Times·Silicon Republic·Irish Tech News·Irish Legal News·RTÉ·Irish Examiner·Business Post·Irish Medical Times·TheJournal.ie",
   "items": [
+    {
+      "title": "Burnham’s comments on AI are ‘alarmist’, says Irish cyber security chief, but warns that digital services could be hit by attacks",
+      "link": "https://www.independent.ie/irish-news/politics/burnhams-comments-on-ai-are-alarmist-says-irish-cyber-security-chief-but-warns-that-digital-services-could-be-hit-by-attacks/a/166395081.html",
+      "source": "Irish Independent",
+      "pubDate": "2026-12-18T05:30:00.000Z"
+    },
     {
       "title": "Automated AI ‘behind cyber attacks on Irish retailers’, security expert says",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbFVvYk9TLXl0ZXhfRnl6TE5CVkFVZUR6TEdsejQ3RzQ4QnUxUzhpeDkwWXdxX2ZXMS1nOGRONkFNbVpVNG1GOEI2MF9mS3RkYWdkV1FaTUtldUcyY0lVbnlrRF8tbTM2WHg3R29PS2tCcVVDQzBCS3I3c0VfX29TUWZRcHd2U0ZTNDEwRmo4bVJ6OFI0dEgzanBQWmU3Z0M3eUVJYXc0QnViSjZ0UGF6YWNNd285c0ZnQTVMdWxB?oc=5",
@@ -141,16 +147,16 @@
       "pubDate": "2026-12-09T14:19:00.000Z"
     },
     {
+      "title": "‘Act now’: UK Government warns British business community as it launches new plan to battle AI-fuelled global hackers",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbTVSalFxTDRHSzlBejhuRmFHUWZxTGdLY21rTE1fUGpEMjVmQkIzUGRXUUJiNUpCRmdibVVpNGc0ejcyTWdqRlBrcDlMUjc4ZUl6bmVkTWJ1eXZVU0NxS0VxN3ZYc2dXWmdVN3V3NlZ5OHplb0JDNmlOaG1hSXJTVWlvS0hoQkJVZGV4dHNLdGE3Y2pIY0U1eVRoLXRJMWFwdHFJZUJrMVdzZUcxSjBwSG03VHE0RUpSZEREZnZXektFQ0JQenIxakk5ZUp2R1lsazlDMjAtY1VvdFh2T1lweE92US1EYWJQczB5aUZ5RDVzNWpuTTFQLXBPTGprdw?oc=5",
+      "source": "Irish Independent",
+      "pubDate": "2026-12-09T08:00:00.000Z"
+    },
+    {
       "title": "What we know as Australia becomes latest victim in global wave of AI cyberattacks",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOclVkeVNIYUFhOFFQRlV3Z3ZaTjVuaXdSYTZvMVA3b2hTQ3VEbllOeF9RM1VZZTMwRkZJYU5sZjIySVhfUW94LTF6TFFzazZVMkdLc0RDQkVlYk1tMUs2N0tJbHBVSG53dnNzQklickRDM1gxd0FCZktBLXBVdndueDJ2T0dXMThCTUZDVzRDSFdsYUMyUFFWLTZMS0hINDAzOVRoZlJISVhvcHkxa2k3bGNjMmxYd1hMUFRrbXExZ21GREpGOEV1TFJUOXFPLXNOWVE?oc=5",
       "source": "Irish Independent",
       "pubDate": "2026-12-09T07:30:00.000Z"
-    },
-    {
-      "title": "‘Act now’: UK Government warns British business community as it launches new plan to battle AI-fuelled global hackers",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNbTVSalFxTDRHSzlBejhuRmFHUWZxTGdLY21rTE1fUGpEMjVmQkIzUGRXUUJiNUpCRmdibVVpNGc0ejcyTWdqRlBrcDlMUjc4ZUl6bmVkTWJ1eXZVU0NxS0VxN3ZYc2dXWmdVN3V3NlZ5OHplb0JDNmlOaG1hSXJTVWlvS0hoQkJVZGV4dHNLdGE3Y2pIY0U1eVRoLXRJMWFwdHFJZUJrMVdzZUcxSjBwSG03VHE0RUpSZEREZnZXektFQ0JQenIxakk5ZUp2R1lsazlDMjAtY1VvdFh2T1lweE92US1EYWJQczB5aUZ5RDVzNWpuTTFQLXBPTGprdw?oc=5",
-      "source": "Irish Independent",
-      "pubDate": "2026-12-09T07:00:00.000Z"
     },
     {
       "title": "Limerick to become European hub for €31m AI research programme",
@@ -213,15 +219,15 @@
       "pubDate": "2026-12-01T08:35:00.000Z"
     },
     {
-      "title": "State cybersecurity agency warns of 'elevated cyber risk' after advanced AI attacks",
-      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIWmFiR2Q0Y1lWZndZaUprSXI2Rm4zVG03MFgxMlR1THdwSnJqZmFvbG9mUG5BZjh4Qjh6YkJkLWtoQUNFWUQ5aXBmMHVvUTBiQVNhRzFjMHc3MVdyMkx6Nnh5QQ?oc=5",
-      "source": "Irish Examiner",
-      "pubDate": "2026-12-01T08:00:00.000Z"
-    },
-    {
       "title": "Dublin AI Lab plans 20 startups, 100 jobs in 2027",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUFJvbVhJZzdQN1FabERxb0ZOdlRweGN4OVVxRFBiVGVDMjQ1T3hHU3doX0dKRndyU2RXQVg3azVLZ3FlU1FjRUNhakNnU0VqdG9OZzR2RUxTd1RUb1B5NmhtRGpWTXRyYmxTd2ZDUjJsTzhLVFFXUDJ3Y2xHM3dlWVdXRk9iNUtGZ0hwNHVXQlJxZDVybDhCRVFhT2drSHdEYkE?oc=5",
       "source": "RTÉ",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "State cybersecurity agency warns of 'elevated cyber risk' after advanced AI attacks",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBIWmFiR2Q0Y1lWZndZaUprSXI2Rm4zVG03MFgxMlR1THdwSnJqZmFvbG9mUG5BZjh4Qjh6YkJkLWtoQUNFWUQ5aXBmMHVvUTBiQVNhRzFjMHc3MVdyMkx6Nnh5QQ?oc=5",
+      "source": "Irish Examiner",
       "pubDate": "2026-12-01T08:00:00.000Z"
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:56:48.390Z",
+  "updatedAt": "2026-12-18T07:11:19.952Z",
   "source": "Les Échos·ZDNet France·franceinfo·DSIH·Sud Ouest·Numerama·Silicon.fr·Le Monde·France 24·Challenges·La Tribune·20 Minutes·Ouest-France·Libération·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
@@ -13,6 +13,12 @@
       "link": "https://www.zdnet.fr/actualites/google-devoile-gemini-titanium-un-modele-de-cybersecurite-qui-debusque-et-corrige-les-failles-510365.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-17T08:12:13.000Z"
+    },
+    {
+      "title": "Travailler avec l'IA - Impact sur votre emploi, votre travail et comment maîtriser les outils de demain.",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLXJuV2tOOXcxbS1ZLUJScThXNzBLZ0tGSmtRTXlKejhlYkl1a1l2RURVbzl2UXpWY1hhSTFVOTkyYUYxd3JBZnd6QWJOallaU1dvWjJibjh4dmZvOVdqRWw5UDhoU1BaX3ZYbndGNHpaRjk4TFdUUGN4dEVOamwzODl6RElIVkQwY1ZR?oc=5",
+      "source": "Les Échos",
+      "pubDate": "2026-12-16T12:48:11.000Z"
     },
     {
       "title": "L'utilisation de l'intelligence artificielle dans le processus de recrutement des salari&#xE9;s prend de l'ampleur",
@@ -447,12 +453,6 @@
       "pubDate": "2026-12-05T08:00:00.000Z"
     },
     {
-      "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXFuM1NmWTl3WDktVmFnSnQ5Wi12dVNoS0VIeWc2UnJfM3c4OGxaUGl6T0JVTnhRbHJPRkRucHRnb0huVEJfdW5fWkRkdlVaV0tOX05rWWQ1YXRSQ0wxNGR5eWJOa1JmUVVyZHdpLW5yVHY4YjdGTEg0T0dheGVjMWFmd1JBTG9hUGFLbVdVUFVMU1hfT1kxekttdldDN0RmWEtuTm5qZVlvWjY30gGyAUFVX3lxTE9ocVhtc3NCSXlVRWRiQnBObjlGODlPZzdPMTBIVW1SZTAtUUtkdUs0Y3A1MmtaX3A3aGlnaGFlcmxpSmxZV2NuYkhBZXNBYmJIaEh4NGxiRUdGNUpiamVmOF95OU4zeGtGSXh0azJWLTNWLXhIMFNma3l1RjBWWDdTTjBETkN1ZlF0Rk1ESERNd192bmxkaFlEbG51TzNXbEk0VGxRUDJTODFOai1yN2tUWHc?oc=5",
-      "source": "Silicon.fr",
-      "pubDate": "2026-12-04T15:45:21.000Z"
-    },
-    {
       "title": "La planète finance bousculée par les cyberattaques dopées à l’IA : « C’est une course contre la montre entre les banques et leurs attaquants »",
       "link": "https://www.lemonde.fr/economie/article/2026/12/04/la-planete-finance-bousculee-par-les-cyberattaques-dopees-a-l-ia-c-est-une-course-contre-la-montre-entre-les-banques-et-leurs-attaquants_6818252_3234.html",
       "source": "Le Monde",
@@ -474,6 +474,12 @@
       "title": "La cybersécurité en danger face à l'IA",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUNhQ3E2S3QtaEQtUF9UV3FFSGswNzF6Q0FBSVJ1dDRlRFA0eDNqaHRKQU5PNlRKZkpaVkF5YVpmbS1lUGFiR3U4RGE3Q1JrYzg5OElGUGdFWWU5TnRMY3owRkF2YVNqZWhFU0dSakZFQVFyVzBFSUswZ09peVI0dzhQS1BtQ2h2X1ZMRXNFNmljREY4ZWlfNTdZVUpfMWxHem44aUpoZmdrLTVSbC12bHJn?oc=5",
       "source": "franceinfo",
+      "pubDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXFuM1NmWTl3WDktVmFnSnQ5Wi12dVNoS0VIeWc2UnJfM3c4OGxaUGl6T0JVTnhRbHJPRkRucHRnb0huVEJfdW5fWkRkdlVaV0tOX05rWWQ1YXRSQ0wxNGR5eWJOa1JmUVVyZHdpLW5yVHY4YjdGTEg0T0dheGVjMWFmd1JBTG9hUGFLbVdVUFVMU1hfT1kxekttdldDN0RmWEtuTm5qZVlvWjY30gGyAUFVX3lxTE9ocVhtc3NCSXlVRWRiQnBObjlGODlPZzdPMTBIVW1SZTAtUUtkdUs0Y3A1MmtaX3A3aGlnaGFlcmxpSmxZV2NuYkhBZXNBYmJIaEh4NGxiRUdGNUpiamVmOF95OU4zeGtGSXh0azJWLTNWLXhIMFNma3l1RjBWWDdTTjBETkN1ZlF0Rk1ESERNd192bmxkaFlEbG51TzNXbEk0VGxRUDJTODFOai1yN2tUWHc?oc=5",
+      "source": "Silicon.fr",
       "pubDate": "2026-12-04T08:00:00.000Z"
     },
     {
@@ -615,12 +621,6 @@
       "pubDate": "2026-12-02T05:12:06.000Z"
     },
     {
-      "title": "IA et cybersécurité : combler l’écart entre risque et remédiation",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNE1KWlBEbmhDLV9nb0tCbzhTZzdQY3pIaFN6bTJWdGJ0TXZidnJuTldqZ2dVNkFSZlFaV3Fqbk9YNVViNEpRSUJDcEhZMThJNXBMVEpPNVEzc2RkWm9BN25XbVlaQTJhSXN0YWRmNVlGOW9tS1R2SlhSYlFULVJKbEgyb2lKM2oyQ0dnYnA2RDZaRi00QWZweFBKSnlrZmdjdFVKdm1mY3Z2aFZmbVB6Wk1pWWppVElNYWRwVWp0VnU1Zw?oc=5",
-      "source": "Les Échos",
-      "pubDate": "2026-12-01T18:07:02.000Z"
-    },
-    {
       "title": "Pau : IA et monde du travail, l’homme augmenté ou l’homme remplacé ?",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZExXV1czMnZWcTBlbk5BZUZScWo2dnoxOUxTdm9CbTlyQUp3YzRPeGZCc0p3b3V4Wll1QjB3aFVfWGZVZkp4TkE0alNTbExXVXljU1B6alU2UWRpTnhDc0dhSWdKTVN5N1BYLTlOeUQ3YnR3M0x1S19hNDh0Rk1aOTY0Q2xjRGV0Q3pkNU85T0U2SXVIWnJhTWVJZGZiM3pfVEFGMklSdXJvZmRfdVhKNF90NDBaRVU5RVZSc0I4MWZCcWc?oc=5",
       "source": "Sud Ouest",
@@ -643,6 +643,12 @@
       "link": "https://www.zdnet.fr/actualites/anthropic-teste-les-normes-du-nist-avec-claude-aucun-risque-pour-vos-donnees-508970.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-01T08:12:02.000Z"
+    },
+    {
+      "title": "IA et cybersécurité : combler l’écart entre risque et remédiation",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNE1KWlBEbmhDLV9nb0tCbzhTZzdQY3pIaFN6bTJWdGJ0TXZidnJuTldqZ2dVNkFSZlFaV3Fqbk9YNVViNEpRSUJDcEhZMThJNXBMVEpPNVEzc2RkWm9BN25XbVlaQTJhSXN0YWRmNVlGOW9tS1R2SlhSYlFULVJKbEgyb2lKM2oyQ0dnYnA2RDZaRi00QWZweFBKSnlrZmdjdFVKdm1mY3Z2aFZmbVB6Wk1pWWppVElNYWRwVWp0VnU1Zw?oc=5",
+      "source": "Les Échos",
+      "pubDate": "2026-12-01T08:00:00.000Z"
     },
     {
       "title": "Cyberattaque menée avec l'aide de l'IA au Canada : certaines données «compromises», selon Mark Carney",
