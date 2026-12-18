@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-18T04:31:14.803Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 自由時報 · iThome · 醫療新聞網 · Heho健康 · 新頭殼",
+  "updatedAt": "2026-12-18T07:48:46.189Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · ETtoday · iThome · 醫療新聞網 · 新頭殼",
   "items": [
+    {
+      "title": "調查：遇心理困擾逾6成台灣人問AI 信任度僅3成",
+      "link": "https://www.cna.com.tw/news/ahel/202612180119.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-18T05:04:10.000Z"
+    },
+    {
+      "title": "展望會調查最脆弱兒少3年增118％ 1200人擔心醫藥費不敢就醫",
+      "link": "https://news.ltn.com.tw/news/life/breakingnews/5676736",
+      "source": "自由時報",
+      "pubDate": "2026-12-18T04:37:01.000Z"
+    },
     {
       "title": "盧特尼克聽證會火藥味十足！揭黃仁勳400億美元簡訊、點名2高官",
       "link": "https://newtalk.tw/news/view/2026-12-18/1077658",
@@ -1489,18 +1501,6 @@
       "link": "https://www.ithome.com.tw/news/180564",
       "source": "iThome",
       "pubDate": "2026-11-18T08:11:00.000Z"
-    },
-    {
-      "title": "挾醫療 AI 與電漿耗材雙引擎！施吉生技 11/23 以每股 80 元登錄興櫃",
-      "link": "https://finance.technews.tw/2026/11/18/medical-ai-subscription/",
-      "source": "科技新報",
-      "pubDate": "2026-11-18T07:28:34.000Z"
-    },
-    {
-      "title": "公告「114年度臺灣智慧醫療學校培訓計畫」第二階段實務訓練甄選之審查結果",
-      "link": "https://www.mohw.gov.tw/cp-18-88517-1.html",
-      "source": "衛生福利部",
-      "pubDate": "2026-11-18T05:40:00.000Z"
     }
   ]
 }
