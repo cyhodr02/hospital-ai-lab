@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T07:44:29.511Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · WIRED · NEJM AI · The Guardian · Radiology Business · JAMA Network · Healthcare Business Today",
+  "updatedAt": "2026-12-18T09:24:43.953Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · NEJM AI · WIRED · JAMA Network · Healthcare Business Today",
   "items": [
     {
       "title": "Healthcare’s next AI challenge: Turning adoption into measurable value",
@@ -1693,12 +1693,6 @@
       "link": "https://www.nytimes.com/2026/11/18/science/ai-virtual-human-cells.html",
       "source": "The New York Times",
       "pubDate": "2026-11-18T10:02:15.000Z"
-    },
-    {
-      "title": "Four Questions to Ask When Evaluating Healthcare AI Vendors: Balancing Native EHR Infrastructure with Specialized Decision Intelligence",
-      "link": "https://hitconsultant.net/2026/11/18/four-questions-to-ask-when-evaluating-healthcare-ai-vendors-xsolis/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-18T07:46:00.000Z"
     }
   ]
 }
