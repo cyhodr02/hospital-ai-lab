@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-18T22:08:42.008Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · KFF Health News · HIT Consultant · NEJM AI · Radiology Business · WIRED · The Guardian · TechCrunch · NPR · JAMA Network",
+  "updatedAt": "2026-12-18T23:08:08.515Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · KFF Health News · HIT Consultant · Radiology Business · TechCrunch · WIRED · NEJM AI · NPR · The Guardian · JAMA Network",
   "items": [
+    {
+      "title": "PwC’s 2027 Health Services Deals Outlook Says the Next Winners Will Be Portfolio Editors Amid a 9% Medical Cost Trend",
+      "link": "https://hitconsultant.net/2026/12/18/pwc-health-services-us-deals-2027-outlook-portfolio-editors/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-18T22:45:18.000Z"
+    },
     {
       "title": "Ambient AI is buying back clinician time — Does it work where surgeons lose theirs?",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/ambient-ai-is-buying-back-clinician-time-does-it-work-where-surgeons-lose-theirs/",
@@ -1705,12 +1711,6 @@
       "link": "https://hitconsultant.net/2026/11/18/vivo-care-onpoint-healthcare-partners-combine-unify-office-visit-remote-care/",
       "source": "HIT Consultant",
       "pubDate": "2026-11-19T00:00:24.000Z"
-    },
-    {
-      "title": "STAT+: Epic Systems defends competitive practices, promises to let AI access its records",
-      "link": "https://www.statnews.com/2026/11/18/epic-defends-competitive-practices-promises-ai-access-to-records/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-18T23:07:55.000Z"
     }
   ]
 }
