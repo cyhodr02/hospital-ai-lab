@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T19:28:48.255Z",
+  "checkedAt": "2026-12-18T19:29:33.767Z",
   "readOk": 1,
   "total": 1,
   "laws": [
@@ -9,10 +9,10 @@
       "url": "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf",
       "baseline": "Fri, 27 Nov 2026 08:18:48 GMT | 1291089 | \"13b351-6613db5a7132b\"",
       "baselinePending": false,
-      "current": "Fri, 27 Nov 2026 08:18:48 GMT | 1291089 | \"13b351-6613db5a7132b\"",
+      "current": "Fri, 18 Dec 2026 13:17:21 GMT | 1305911 | \"13ed37-662e853f8fe31\"",
       "pending": false,
-      "changed": false,
-      "lastRead": "2026-12-17T19:28:48.255Z",
+      "changed": true,
+      "lastRead": "2026-12-18T19:29:33.767Z",
       "error": null
     }
   ]
