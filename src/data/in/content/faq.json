@@ -112,5 +112,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "Can the government stop our AI vendor from sending patient data to another country?",
+    "answer": "It has the power to. Section 16(1) of the DPDP Act says the Central Government may, by notification, restrict the transfer of personal data for processing to a notified country or territory, and section 16(2) keeps any other Indian law that gives stronger protection or restricts transfers. We have not checked the Gazette for notifications, so ask your compliance lead what applies now, and ask each vendor in writing where data is stored and processed. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]

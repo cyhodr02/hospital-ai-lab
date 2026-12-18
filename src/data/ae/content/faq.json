@@ -106,5 +106,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Standard-for-Complaints-Managment-in-Healthcare-Facilities180826.ashx"
     ]
+  },
+  {
+    "question": "In Dubai, does a major upgrade of an AI tool need to be covered by certification?",
+    "answer": "The Dubai Health Authority AI policy (DHA/HISHD/PP-09) lists it among the minimum requirements for AI tools: comply with all required certification of the AI software and its major upgraded versions from recognised international or local agencies (4.6.10). The policy does not define a major upgrade, so ask the vendor how they decide and request the document for the new version. Abu Dhabi has its own DoH documents. This is general information, not legal advice.",
+    "sources": [
+      "https://www.dha.gov.ae/uploads/082022/Artificial%20Intelligence%20Policy20228457.pdf"
+    ]
   }
 ]

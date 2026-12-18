@@ -103,5 +103,12 @@
     "sources": [
       "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles"
     ]
+  },
+  {
+    "question": "Faut-il un circuit de signalement pour une IA qui n’est pas un dispositif médical ?",
+    "answer": "Oui, selon le guide HAS-CNIL « IA en contexte de soins » de novembre 2026 (partie 10.2) : pour ces outils, un circuit de signalement des incidents est mis en place, et il peut s’intégrer au circuit général de l’établissement. Le guide prévoit notamment un formulaire adapté, la sensibilisation des professionnels, la désactivation rapide en cas d’incident grave et un mode dégradé. Il s’agit d’une information générale, pas d’un conseil juridique.",
+    "sources": [
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
+    ]
   }
 ]

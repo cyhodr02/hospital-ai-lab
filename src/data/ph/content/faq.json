@@ -125,5 +125,12 @@
     "sources": [
       "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
     ]
+  },
+  {
+    "question": "Sa isang ahensya ng gobyerno, sino ang responsable sa seguridad ng sensitibong datos ng pasyente?",
+    "answer": "Ayon sa Section 22 ng Data Privacy Act, ang pinuno ng bawat ahensya o instrumentality ng gobyerno ang responsable sa pagsunod sa mga kinakailangang seguridad para sa sensitive personal information, at ang National Privacy Commission ang nagmomonitor nito. Magtanong sa data privacy officer kung paano ito nalalapat sa inyong ospital. Pangkalahatang impormasyon ito at hindi legal advice.",
+    "sources": [
+      "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
+    ]
   }
 ]

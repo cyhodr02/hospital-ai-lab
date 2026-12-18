@@ -92,5 +92,12 @@
     "sources": [
       "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/advisory-guidelines/advisory-guidelines-on-the-use-of-personal-data-in-ai-recommendation-and-decision-systems.pdf"
     ]
+  },
+  {
+    "question": "How can we tell whether an AI rollout is working in the first month?",
+    "answer": "AIHGle 2.0 says organisations may consider monitoring the AI adoption rate, the utilisation rate (such as session duration, frequency and features used) and user satisfaction (section 6.4.2). Write down the workflow step you expect to change before launch and ask users what takes longer. These counts show use, not whether outputs are correct or care is better, so check those separately. This is general information, not legal advice.",
+    "sources": [
+      "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
+    ]
   }
 ]

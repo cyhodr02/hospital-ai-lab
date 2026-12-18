@@ -103,5 +103,12 @@
     "sources": [
       "https://www.hiqa.ie/hiqa-news-updates/hiqa-begins-rollout-new-national-health-dataset-catalogue-health-data-holders"
     ]
+  },
+  {
+    "question": "We have fewer than 250 staff. Do we still need to record an AI tool in our record of processing?",
+    "answer": "Very likely. The Data Protection Commission’s April 2023 guidance says the small-organisation exemption in Article 30(5) GDPR does not apply to processing likely to result in a risk to people’s rights and freedoms, giving the use of artificial intelligence as an example, nor to processing that includes special categories of data, such as health data. Ask your Data Protection Officer to check the entry for each tool. This is general information, not legal advice.",
+    "sources": [
+      "https://www.dataprotection.ie/sites/default/files/uploads/2023-04/Records%20of%20Processing%20Activities%20%28RoPA%29%20under%20Article%2030%20GDPR.pdf"
+    ]
   }
 ]
