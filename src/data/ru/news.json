@@ -1,12 +1,24 @@
 {
-  "updatedAt": "2026-12-18T17:08:33.623Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-18T21:07:49.294Z",
+  "source": "Медвестник · Vademecum · CNews · iXBT · Doctor Piter · Ведомости · Фармвестник · Росздравнадзор",
   "items": [
+    {
+      "title": "Google выпустила EmbeddingGemma Biomed — открытую биомедицинскую ИИ-модель, которая работает без интернета",
+      "link": "https://www.ixbt.com/news/2026/12/18/google-vypustila-embeddinggemma-biomed-otkrytuiu-biomedicinskuiu-ii-model-kotoraia-rabotaet-bez-interneta.html",
+      "source": "iXBT",
+      "pubDate": "2026-12-18T20:37:00.000Z"
+    },
     {
       "title": "Отечественные микрофоны «Октава ДМ» помогают ИИ-сервису оформлять протоколы приёма в московских поликлиниках",
       "link": "https://www.cnews.ru/news/line/2026-12-18_otechestvennye_mikrofony",
       "source": "CNews",
       "pubDate": "2026-12-18T10:16:00.000Z"
+    },
+    {
+      "title": "Путин призвал адаптировать экономику РФ к технологической революции",
+      "link": "http://www.roszdravnadzor.gov.ru/news/50516",
+      "source": "Росздравнадзор",
+      "pubDate": "2026-12-17T21:00:00.000Z"
     },
     {
       "title": "Нижегородские ученые рассказали о передовых разработках в области ИИ",
@@ -793,12 +805,6 @@
       "link": "https://www.cnews.ru/news/line/2026-11-19_niu_vshe_sankt-peterburg",
       "source": "CNews",
       "pubDate": "2026-11-19T05:28:00.000Z"
-    },
-    {
-      "title": "ИИ советует. Врач отвечает",
-      "link": "https://habr.com/ru/articles/1109602/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1109602",
-      "source": "Хабр",
-      "pubDate": "2026-11-18T19:28:48.000Z"
     }
   ]
 }
