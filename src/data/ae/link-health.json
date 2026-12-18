@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T19:52:01.588Z",
+  "checkedAt": "2026-12-18T19:56:43.167Z",
   "total": 21,
   "ok": 7,
   "unknown": 14,
@@ -9,11 +9,11 @@
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/-/media/E9C1470A575146B18015DEBE57E47F8D.ashx",
+      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx",
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx",
+      "url": "https://www.doh.gov.ae/-/media/E9C1470A575146B18015DEBE57E47F8D.ashx",
       "status": 0
     },
     {
@@ -21,7 +21,7 @@
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/11126_Data_Access_Standard.ashx",
+      "url": "https://www.doh.gov.ae/-/media/A78104416DF2440E89AC90FB75F11055.ashx",
       "status": 0
     },
     {
@@ -29,11 +29,7 @@
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/-/media/A78104416DF2440E89AC90FB75F11055.ashx",
-      "status": 0
-    },
-    {
-      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2025/Data-Storage-and-Retention_Standard.ashx",
+      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/11126_Data_Access_Standard.ashx",
       "status": 0
     },
     {
@@ -41,15 +37,19 @@
       "status": 0
     },
     {
+      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2025/Data-Storage-and-Retention_Standard.ashx",
+      "status": 0
+    },
+    {
       "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Standard-for-Complaints-Managment-in-Healthcare-Facilities180826.ashx",
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/en/resources/standards-rss-feed",
+      "url": "https://www.doh.gov.ae/en/resources/standards",
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/en/resources/standards",
+      "url": "https://www.doh.gov.ae/en/resources/standards-rss-feed",
       "status": 0
     },
     {
