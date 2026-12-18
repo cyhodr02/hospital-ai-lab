@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-18T21:12:31.654Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · NEJM AI · TechCrunch · WIRED · NPR · Radiology Business · The Guardian · JAMA Network · KFF Health News",
+  "updatedAt": "2026-12-18T22:08:42.008Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · KFF Health News · HIT Consultant · NEJM AI · Radiology Business · WIRED · The Guardian · TechCrunch · NPR · JAMA Network",
   "items": [
+    {
+      "title": "Ambient AI is buying back clinician time — Does it work where surgeons lose theirs?",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/ambient-ai-is-buying-back-clinician-time-does-it-work-where-surgeons-lose-theirs/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-18T21:19:45.000Z"
+    },
     {
       "title": "Johns Hopkins wants AI to catch missed strokes. First, it needs the videos",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/johns-hopkins-wants-ai-to-catch-missed-strokes-first-it-needs-the-videos/",
@@ -1705,24 +1711,6 @@
       "link": "https://www.statnews.com/2026/11/18/epic-defends-competitive-practices-promises-ai-access-to-records/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-11-18T23:07:55.000Z"
-    },
-    {
-      "title": "Health systems race to patch AI-found Java flaw after CISA alert",
-      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/health-systems-race-to-patch-ai-found-java-flaw-after-cisa-alert/",
-      "source": "Becker's Hospital Review",
-      "pubDate": "2026-11-18T21:47:38.000Z"
-    },
-    {
-      "title": "UChicago gets $3.1M grant to build pediatric imaging database",
-      "link": "https://www.beckershospitalreview.com/radiology/uchicago-gets-3-1m-grant-to-build-pediatric-imaging-database/",
-      "source": "Becker's Hospital Review",
-      "pubDate": "2026-11-18T21:39:36.000Z"
-    },
-    {
-      "title": "How point-of-care AI can protect case mix index (CMI): 5 takeaways",
-      "link": "https://www.beckershospitalreview.com/hr/how-point-of-care-ai-can-protect-case-mix-index-cmi-5-takeaways/",
-      "source": "Becker's Hospital Review",
-      "pubDate": "2026-11-18T21:38:41.000Z"
     }
   ]
 }
