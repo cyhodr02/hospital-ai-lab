@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T23:06:22.662Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · TechCrunch · WIRED · NEJM AI · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-18T00:02:07.955Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · TechCrunch · NEJM AI · Radiology Business · WIRED · The Guardian · JAMA Network",
   "items": [
     {
       "title": "SuperDial Raises $38.5M to Scale Its AI Platform for Healthcare Revenue Cycle Teams",
@@ -1693,18 +1693,6 @@
       "link": "https://radiologybusiness.com/topics/artificial-intelligence/ultrasound-ai-predicts-preterm-birth-risk-using-routine-prenatal-scans",
       "source": "Radiology Business",
       "pubDate": "2026-11-18T01:40:20.000Z"
-    },
-    {
-      "title": "Viz.ai Partners with Wolters Kluwer Health to Add UpToDate Resource to its Platform",
-      "link": "https://medcitynews.com/2026/11/viz-ai-partners-with-wolters-kluwer-health-to-add-uptodate-resource-to-its-platform/",
-      "source": "MedCity News",
-      "pubDate": "2026-11-17T23:50:29.000Z"
-    },
-    {
-      "title": "CB Insights’ 2026 Digital Health 50 Reveals How Agentic AI Is Becoming the Clinical Provider and Medication Access Engine",
-      "link": "https://hitconsultant.net/2026/11/17/cb-insights-digital-health-50-most-promising-startups-2026/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-17T23:44:47.000Z"
     }
   ]
 }
