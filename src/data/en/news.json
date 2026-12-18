@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-18T14:26:11.542Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · NEJM AI · WIRED · NPR · The Guardian · Radiology Business · JAMA Network · KFF Health News",
+  "updatedAt": "2026-12-18T15:20:30.428Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · KFF Health News · MedCity News · TechCrunch · NEJM AI · WIRED · NPR · The Guardian · Radiology Business · JAMA Network",
   "items": [
+    {
+      "title": "Endeavor Health CIO’s 5-question test for AI worth scaling",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/endeavor-health-cios-5-question-test-for-ai-worth-scaling/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-18T15:06:56.000Z"
+    },
+    {
+      "title": "FTC, DOJ put AI talent and tech deals on notice: 7 things to know",
+      "link": "https://www.beckershospitalreview.com/legal-regulatory-issues/ftc-doj-put-ai-talent-and-tech-deals-on-notice-7-things-to-know/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-18T15:06:27.000Z"
+    },
+    {
+      "title": "The Epic investments CIOs are rethinking for 2027",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/the-epic-investments-cios-are-rethinking-for-2027/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-18T14:56:01.000Z"
+    },
     {
       "title": "Doctors fear AI could hurt patients, but they’re still training it",
       "link": "https://www.theguardian.com/technology/2026/dec/18/doctors-training-ai",
