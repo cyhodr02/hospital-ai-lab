@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T04:55:47.196Z",
+  "updatedAt": "2026-12-18T05:51:42.487Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
     {
@@ -157,6 +157,12 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019186",
       "source": "의학신문",
       "pubDate": "2026-12-18T05:50:00.000Z"
+    },
+    {
+      "title": "\"AI로 대출 심사·채용 땐 알려야\"…정부, AI 기본법 개정 추진",
+      "link": "https://www.newsis.com/view/NISX20261218_0003914799",
+      "source": "뉴시스",
+      "pubDate": "2026-12-18T05:00:00.000Z"
     },
     {
       "title": "\"아프면 AI가 챙기고, 가게 상권도 분석\"… '모두의 AI', 생활 밀착형 공공 AI 30종 쓴다",
@@ -626,7 +632,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-17T05:17:00.000Z",
       "popular": true,
-      "rank": 7
+      "rank": 4
     },
     {
       "title": "대구디지털혁신진흥원, 의료AI 산업 생태계 확장 성과",
@@ -6385,12 +6391,6 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=415916",
       "source": "메디칼업저버",
       "pubDate": "2026-11-30T11:09:26.000Z"
-    },
-    {
-      "title": "삼성, RSNA 2026에서 AI 기반 고정밀 영상진단 솔루션 공개",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415923",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-30T11:08:59.000Z"
     }
   ]
 }
