@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-18T13:40:05.237Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 公視新聞網 · 醫療新聞網 · 自由時報",
+  "updatedAt": "2026-12-18T16:22:55.365Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 自由時報 · 醫療新聞網 · 經濟日報",
   "items": [
+    {
+      "title": "十款 AI 皮膚癌檢測 App 實測，沒有一款能同時通過準確度門檻",
+      "link": "https://technews.tw/2026/12/19/stop-trusting-ai-dermatology-apps/",
+      "source": "科技新報",
+      "pubDate": "2026-12-18T16:00:59.000Z"
+    },
+    {
+      "title": "投信連13買！它迎Edge AI爆發潮，在手訂單25億美元，記憶體降價有望助攻獲利",
+      "link": "https://money.udn.com/money/story/5607/9949037",
+      "source": "經濟日報",
+      "pubDate": "2026-12-18T15:21:11.000Z"
+    },
+    {
+      "title": "AI 浪潮席捲2026金融科技展 國泰「金融生活便利店」開張",
+      "link": "https://money.udn.com/money/story/5613/9949467",
+      "source": "經濟日報",
+      "pubDate": "2026-12-18T15:00:08.000Z"
+    },
     {
       "title": "鴻海攜手樂天醫藥 鎖定AI癌症精準醫療市場",
       "link": "https://ec.ltn.com.tw/article/breakingnews/5677227",
@@ -1495,12 +1513,6 @@
       "link": "https://finance.ettoday.net/news/3274855",
       "source": "ETtoday",
       "pubDate": "2026-11-19T04:48:00.000Z"
-    },
-    {
-      "title": "台灣新創育成年會登場 聚焦AI商業化與產業共創",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5645596",
-      "source": "自由時報",
-      "pubDate": "2026-11-18T13:43:07.000Z"
     }
   ]
 }
