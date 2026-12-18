@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-11-15T09:46:14.695Z",
+  "updatedAt": "2026-12-18T06:15:52.486Z",
   "items": [
+    {
+      "title": "Pediatric Intensive Care Unit (PICU) Standard",
+      "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Pediatric-Intensive-Care-Unit-PICU-Standard_effective-date-edit.ashx",
+      "pubDate": "2026-12-13",
+      "kind": "Other DoH standard",
+      "status": "DoH/ST/HQS/PICUS/V1/2026"
+    },
+    {
+      "title": "Premarital Screening Standard",
+      "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/PMS-standard-updated-23-11-2026.ashx",
+      "pubDate": "2026-12-09",
+      "kind": "Other DoH standard",
+      "status": "DOH/ST/CHS/PSS/V4/26/0000003183"
+    },
+    {
+      "title": "Patient Experience Standard for Oncology Care",
+      "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Patient-experience-Standard-for-Oncology-Care.ashx",
+      "pubDate": "2026-11-26",
+      "kind": "Other DoH standard",
+      "status": "DOH/ST/CER/PESOC/V1/26/0000003225"
+    },
+    {
+      "title": "Standard for the Provision of the Periodic Comprehensive Screening Program for Adults - IFHAS",
+      "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/241126IFHAS-StandardsPD-edits.ashx",
+      "pubDate": "2026-11-26",
+      "kind": "Other DoH standard",
+      "status": "DoH/IFHAS/SR/10"
+    },
+    {
+      "title": "Standard for the Identification and Management of Perimenopause and Menopause",
+      "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/MenopauseStandardtolegal1061126.ashx",
+      "pubDate": "2026-11-25",
+      "kind": "Other DoH standard",
+      "status": "DOH/ST/HQS/MS/V1/26/0000003138"
+    },
     {
       "title": "Medical Device Cybersecurity in Healthcare facilities Guideline",
       "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx",
