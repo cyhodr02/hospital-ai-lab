@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-18T09:24:43.953Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · NEJM AI · WIRED · JAMA Network · Healthcare Business Today",
+  "updatedAt": "2026-12-18T10:20:59.605Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · NEJM AI · WIRED · NPR · Healthcare Business Today · JAMA Network · KFF Health News",
   "items": [
+    {
+      "title": "Measles, AI and robots, unspent HIV money: Our top global health stories of 2026",
+      "link": "https://www.npr.org/2026/12/18/g-s1-156474/global-health-ai-ebola-foreign-aid-afghanistan-2026",
+      "source": "NPR",
+      "pubDate": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "title": "Inside Deloitte’s ‘Wizard of Oz’ Playbook To Deploy AI in Tennessee Medicaid",
+      "link": "https://kffhealthnews.org/medicaid/ai-artificial-intelligence-medicaid-deloitte-run-eligibility-systems-wizard-of-oz-tennessee/",
+      "source": "KFF Health News",
+      "pubDate": "2026-12-18T10:00:00.000Z"
+    },
+    {
+      "title": "Opinion: I’m a radiologist. Before you upload your MRI to an AI chatbot, read this",
+      "link": "https://www.statnews.com/2026/12/18/imaging-results-ai-chatbots-xrays-mris-radiologists-urge-caution/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-18T09:30:00.000Z"
+    },
+    {
+      "title": "STAT+: Experiments show AI agents currently lack the ability to reason about science",
+      "link": "https://www.statnews.com/2026/12/18/neurips-conference-news-researchers-find-gaps-ai-scientific-reasoning/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-18T09:30:00.000Z"
+    },
     {
       "title": "Healthcare’s next AI challenge: Turning adoption into measurable value",
       "link": "https://www.healthcarebusinesstoday.com/healthcare-ai-adoption-measurable-value/",
@@ -1687,12 +1711,6 @@
       "link": "https://www.nytimes.com/2026/11/18/business/hospitals-java-artificial-intelligence.html",
       "source": "The New York Times",
       "pubDate": "2026-11-18T13:42:44.000Z"
-    },
-    {
-      "title": "How Virtual Cells Could Transform Medicine",
-      "link": "https://www.nytimes.com/2026/11/18/science/ai-virtual-human-cells.html",
-      "source": "The New York Times",
-      "pubDate": "2026-11-18T10:02:15.000Z"
     }
   ]
 }
