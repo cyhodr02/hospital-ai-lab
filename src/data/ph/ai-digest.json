@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:25:00.588Z",
+  "updatedAt": "2026-12-18T18:17:48.288Z",
   "source": "Rappler · PBS · MLQ.ai · actionnetwork.org · Gulf News · BitPinas · Dugout Philippines · BusinessWorld · The Manila Times · Inquirer.net · Bilyonaryo Business · Yahoo",
   "items": [
     {
@@ -369,6 +369,12 @@
       "pubDate": "2026-11-20T08:41:42.000Z"
     },
     {
+      "title": "Filipinos rank fifth worldwide in AI use, Digital 2027 finds",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQ2lzSXdnaXpmTUxXVE9sUjNfQjlla3pNTkV1dHo0TXJLYnRZNGk1V2hWaTdDR2ladjVmUGQ1VUFlQlJGc0hjcVJpZXJscVBpUEt3RXZOX1J3ZXN2T0ZMZFNwQW9jWTZMOHNsMWVwVkxUWHlVTDdxRG9iQnZROGxWUGxqUTM1bWxIYjlJaU9zWUdCaUxWQjdkeVFja3djdw?oc=5",
+      "source": "Daily Guardian",
+      "pubDate": "2026-11-20T08:00:00.000Z"
+    },
+    {
       "title": "Executive Order No. 131 or the adoption of the Philippine AI Governance Framework explained",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYldmQ3BGM2daYmJGLUtJbWo2ZjNzcVQ4TzFqUFVuWUIyTjZvYVRTUXlCUUxTOGNiQTdRa2NyVEtfdlN4RE9UdVRqbjdBRFliQ2stQnhoRXBvVmM2SUtyT1FNajgxZWtBNVZScy0xcUY4QmQyQ1dXQ2hWbXB6anAyNW9TUzNHaHh4TGs5djUxZ1FMYWdaTlREeWlVbDEzZnRUTW9HR01EODVnWU1GTnN5YlB6R0RLVzBxS1pUX193dDkyLUhoZ0ZMM2JzYWp4ZFd3MlJnWTBEY3VIWk1US2c?oc=5",
       "source": "BusinessWorld",
@@ -597,15 +603,15 @@
       "pubDate": "2026-11-15T08:00:00.000Z"
     },
     {
-      "title": "President Marcos signs executive order setting direction for AI governance in PH",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMUVHTFlwVnBMX3QwVTBPR2l6cW0xRVdUQl9SdWh4NFRQTlpuZmdoNHdhQ2l2TGF4WWhlSU1CMG0xRWFzdTBndnRONElLeXFvTGd4dHZrMk11SnB5NXVhWEpkQlh2N2plM2Z2ZjBHMUUyZEtZV1YwU1pmbmlGck9qNWpqM1Vab21YNVVsaHI0OXBDbVoyMEJ4NVhZUEVZcUQzTTVKRF9NanFLTmdRaUtoag?oc=5",
-      "source": "YugaTech",
-      "pubDate": "2026-11-15T08:00:00.000Z"
-    },
-    {
       "title": "Marcos signs EO for AI Governance Framework",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPejNxeFpnTHdBSGsxajdHcWtUZ0FEOUlqeDR5TVBRakk3VEZYUFVqbUpXQVlSNGNBV1hLejR4dzZ3dWNCVUY2R1JQSVl0YmpGa2NwWWdnWHpEVGhEMjFHSWtuLUMwZDZLNTQwa0V1RFA3UEV5R3d2blZJcU1xclBWTDJuWdIBkAFBVV95cUxOb094cWRfMUM1ei14cmpOSkttSmtUcEMtdjNsblpjeEhtUzkxcU9oR21RMi1LclR5SDlRR1NFTC1yQ1V5MzZHaGdPSzltNXM0emlCdzdZRi1LZkV3dDZ1ZWVKbUU4WGszUGlXRDhxdjZwRW1zOXREMmI0SkZzbzZzRUpzTlE1R3c3RmdmdWo4TkU?oc=5",
       "source": "SunStar Publishing Inc.",
+      "pubDate": "2026-11-15T08:00:00.000Z"
+    },
+    {
+      "title": "President Marcos signs executive order setting direction for AI governance in PH",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMUVHTFlwVnBMX3QwVTBPR2l6cW0xRVdUQl9SdWh4NFRQTlpuZmdoNHdhQ2l2TGF4WWhlSU1CMG0xRWFzdTBndnRONElLeXFvTGd4dHZrMk11SnB5NXVhWEpkQlh2N2plM2Z2ZjBHMUUyZEtZV1YwU1pmbmlGck9qNWpqM1Vab21YNVVsaHI0OXBDbVoyMEJ4NVhZUEVZcUQzTTVKRF9NanFLTmdRaUtoag?oc=5",
+      "source": "YugaTech",
       "pubDate": "2026-11-15T08:00:00.000Z"
     },
     {
@@ -1795,12 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOallVeHR2ODd2bjNIb0NPTGk2UmYtTkxGZW1YbTd1YUNNUFAwUmYxQ3k5bG1kRmk4Mk1sU2pZWm1fOWpWSkhfNnN4cDFLcHlPdi1fdS0taVJqVTJXUjBabjNESkx5NTVEYm5KSWphMzFxSVg1OFl2Q2ZIUkp1U09OSmdMOA?oc=5",
       "source": "Manila Bulletin",
       "pubDate": "2026-06-09T07:00:00.000Z"
-    },
-    {
-      "title": "American AI firms targeting Philippines’ BPO sector",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNdnh3VEp6X0dscVFzTkpGX2pwcy1PbmtNYmtNY2NTeVJvUThsWWt2X2J1NE9SbFFoQjNtbDMwa1diWXhSOXp4cWZZaDRvVHZqajRFclo5azhBVUR0dlNLU0lZSUp6RmxQX0psd2FwcWp2eER0dmp2NGpVQzlmY1RyVVNCR2pPZw?oc=5",
-      "source": "Manila Bulletin",
-      "pubDate": "2026-06-08T07:00:00.000Z"
     }
   ]
 }
