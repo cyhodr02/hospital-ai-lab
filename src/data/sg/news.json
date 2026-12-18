@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-17T09:28:18.934Z",
+  "updatedAt": "2026-12-18T01:38:49.615Z",
   "source": "The Straits Times · CNA",
   "items": [
+    {
+      "title": "Making AI work takes more than technology",
+      "link": "https://www.channelnewsasia.com/brand-studio/making-ai-work-takes-more-technology-6719911",
+      "source": "CNA",
+      "pubDate": "2026-12-18T01:27:41.000Z"
+    },
     {
       "title": "Shared AI cuts duplicate hospital technology costs",
       "link": "https://healthcareasiamagazine.com/videos/shared-ai-cuts-duplicate-hospital-technology-costs",
@@ -205,12 +211,6 @@
       "link": "https://healthcareasiamagazine.com/healthcare/news/ai-narrows-ear-diagnostic-gap-between-junior-residents-and-specialists",
       "source": "Healthcare Asia",
       "pubDate": "2026-11-18T01:44:15.000Z"
-    },
-    {
-      "title": "AI helps find major security bug in Java, a software platform vital to the internet",
-      "link": "https://www.straitstimes.com/world/united-states/ai-helps-find-major-security-bug-in-java-a-software-platform-vital-to-the-internet",
-      "source": "The Straits Times",
-      "pubDate": "2026-11-18T00:33:14.000Z"
     }
   ]
 }
