@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-18T01:37:50.496Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · TechCrunch · NEJM AI · Radiology Business · WIRED · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-18T03:21:40.003Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · WIRED · NEJM AI · The Guardian · Radiology Business · JAMA Network · Healthcare Business Today",
   "items": [
+    {
+      "title": "Beyond the AI Pilot: Building the Infrastructure for Secure, Reliable Healthcare AI",
+      "link": "https://www.healthcarebusinesstoday.com/healthcare-ai-infrastructure/",
+      "source": "Healthcare Business Today",
+      "pubDate": "2026-12-18T03:06:55.000Z"
+    },
     {
       "title": "SuperDial Raises $38.5M to Scale Its AI Platform for Healthcare Revenue Cycle Teams",
       "link": "https://www.beckershospitalreview.com/finance/revenue-cycle-management/superdial-raises-38-5m-to-scale-its-ai-platform-for-healthcare-revenue-cycle-teams/",
@@ -1687,12 +1693,6 @@
       "link": "https://hitconsultant.net/2026/11/18/four-questions-to-ask-when-evaluating-healthcare-ai-vendors-xsolis/",
       "source": "HIT Consultant",
       "pubDate": "2026-11-18T07:46:00.000Z"
-    },
-    {
-      "title": "Ultrasound AI predicts preterm birth risk using routine prenatal scans",
-      "link": "https://radiologybusiness.com/topics/artificial-intelligence/ultrasound-ai-predicts-preterm-birth-risk-using-routine-prenatal-scans",
-      "source": "Radiology Business",
-      "pubDate": "2026-11-18T01:40:20.000Z"
     }
   ]
 }
