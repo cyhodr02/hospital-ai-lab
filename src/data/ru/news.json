@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-17T11:14:35.808Z",
-  "source": "Медвестник · Vademecum · 3DNews · CNews · Doctor Piter · Ведомости · Независимая газета · Фармвестник · Коммерсантъ · Росздравнадзор · Российская газета",
+  "updatedAt": "2026-12-18T02:15:38.124Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "Нижегородские ученые рассказали о передовых разработках в области ИИ",
@@ -817,12 +817,6 @@
       "link": "https://www.vademec.ru/news/2026/11/18/ii-po-dannym-rutinnykh-analizov-predskazyvaet-organnye-oslozhneniya-u-onkopatsientov-za-mesyatsy-do-/",
       "source": "Vademecum",
       "pubDate": "2026-11-18T09:00:00.000Z"
-    },
-    {
-      "title": "Эксперт Исайкин предостерег от диагностики болезней животных через ИИ",
-      "link": "https://tass.ru/obschestvo/28328503",
-      "source": "ТАСС",
-      "pubDate": "2026-11-18T02:09:13.000Z"
     }
   ]
 }
