@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T19:24:11.263Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · KFF Health News · HIT Consultant · TechCrunch · Radiology Business · NEJM AI · WIRED · NPR · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-18T20:14:56.652Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · NEJM AI · TechCrunch · WIRED · NPR · Radiology Business · The Guardian · JAMA Network · KFF Health News",
   "items": [
     {
       "title": "Johns Hopkins wants AI to catch missed strokes. First, it needs the videos",
@@ -1723,12 +1723,6 @@
       "link": "https://www.beckershospitalreview.com/hr/how-point-of-care-ai-can-protect-case-mix-index-cmi-5-takeaways/",
       "source": "Becker's Hospital Review",
       "pubDate": "2026-11-18T21:38:41.000Z"
-    },
-    {
-      "title": "STAT+: The emerging winners and losers in the AI scribe market",
-      "link": "https://www.statnews.com/2026/11/18/ai-scribe-market-emerging-winners-losers-ai-prognosis/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-18T19:25:59.000Z"
     }
   ]
 }
