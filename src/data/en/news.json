@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T13:32:58.167Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · NEJM AI · WIRED · NPR · Healthcare Business Today · JAMA Network · KFF Health News · The Guardian",
+  "updatedAt": "2026-12-18T14:26:11.542Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · NEJM AI · WIRED · NPR · The Guardian · Radiology Business · JAMA Network · KFF Health News",
   "items": [
     {
       "title": "Doctors fear AI could hurt patients, but they’re still training it",
@@ -1693,36 +1693,6 @@
       "link": "https://www.healthcaredive.com/news/ai-is-coming-for-primary-care/874966/",
       "source": "Healthcare Dive",
       "pubDate": "2026-11-18T15:45:29.000Z"
-    },
-    {
-      "title": "I’ve Practiced Medicine for 40 Years — AI Gave Me Back My Evenings",
-      "link": "https://medcitynews.com/2026/11/ive-practiced-medicine-for-40-years-ai-gave-me-back-my-evenings/",
-      "source": "MedCity News",
-      "pubDate": "2026-11-18T14:20:00.000Z"
-    },
-    {
-      "title": "Suki debuts agentic operating system",
-      "link": "https://www.healthcaredive.com/news/suki-debuts-agentic-operating-system/874848/",
-      "source": "Healthcare Dive",
-      "pubDate": "2026-11-18T14:13:13.000Z"
-    },
-    {
-      "title": "Aimbient AI Automates OR Documentation Across Specialties With Human-Level Accuracy: Stanford Health Care Study Published in JAMA Surgery",
-      "link": "https://hitconsultant.net/2026/11/18/aimbient-ai-automates-or-documentation-human-accuracy-stanford-jama-surgery/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-18T14:06:00.000Z"
-    },
-    {
-      "title": "Ambient AI for rural and urban providers alike: Inside CommonSpirit’s equal-access rollout",
-      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ambient-ai-for-rural-and-urban-providers-alike-inside-commonspirits-equal-access-rollout/",
-      "source": "Becker's Hospital Review",
-      "pubDate": "2026-11-18T13:56:38.000Z"
-    },
-    {
-      "title": "Hospitals Rush to Patch Java Vulnerabilities",
-      "link": "https://www.nytimes.com/2026/11/18/business/hospitals-java-artificial-intelligence.html",
-      "source": "The New York Times",
-      "pubDate": "2026-11-18T13:42:44.000Z"
     }
   ]
 }
