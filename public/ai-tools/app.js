@@ -487,7 +487,7 @@
         <li><b>${esc(T('설치'))}</b>${cmdBlock(it.install || T('README 참고'))}</li>
         <li><b>${esc(T('사용법 확인'))}</b> — ${esc(T('실행 전 README에서 최신 설치·설정 방법을 확인하세요.')).replace('README', `<a href="https://github.com/${esc(it.id)}#readme" target="_blank" rel="noopener">README</a>`)}
           <div id="readmeCmds" style="margin-top:8px"><button class="btn" data-readme="${esc(it.id)}">${esc(T('README에서 다른 설치 명령 찾기'))}</button></div></li>
-      </ol></div>`}
+      </ol>${it.install && isCmd(it.install) ? installGuide(it.id, [copyable(it.install)]) : ''}</div>`}
       ${sims.length ? `<div class="d-sec"><h4>${esc(T('비슷한 도구 · 대안'))}</h4><div class="similar">${sims.map(o =>
         `<button class="sim" data-open="${esc(o.id)}"><b>${esc(o.name)} <span style="color:var(--star);font-weight:600;font-size:12px">★ ${fmtShort(o.stars)}</span></b><small>${esc(o.summary)}</small></button>`).join('')}</div></div>` : ''}
       <div class="d-links">
@@ -527,14 +527,117 @@
     }
     return found;
   }
+  // ── 초보자용 설치 순서 안내 ──
+  // 명령 종류만 보고 일반적인 순서를 보여 줍니다. 근거: Claude Code 문서(code.claude.com), skills CLI README(vercel-labs/skills).
+  function cmdKind(c) {
+    if (/^\/plugin\b/i.test(c)) return 'claude';
+    if (/^npx\s+(-y\s+)?skills\b/i.test(c)) return 'skills';
+    if (/^(curl|wget|irm)\b/i.test(c)) return 'script';
+    if (/^(npm|npx|pnpm|yarn|bun|bunx)\b/i.test(c)) return 'node';
+    if (/^(pip3?|pipx|uv|uvx|python3?)\b/i.test(c)) return 'python';
+    if (/^git\s+clone\b/i.test(c)) return 'git';
+    if (/^docker(-compose)?\b/i.test(c)) return 'docker';
+    return 'other';
+  }
+  function installGuide(id, cmds) {
+    if (!cmds.length) return '';
+    const cmdRow = c => `<div class="cmd"><code>${esc(c)}</code><button data-copy="${esc(c)}">${esc(T('복사'))}</button></div>`;
+    const p = s => `<p>${esc(s)}</p>`;
+    const link = (href, label) => `<p><a href="${href}" target="_blank" rel="noopener">${esc(label)}</a></p>`;
+    const os = (label, list) => `<p class="os">${label}</p>${list.map(cmdRow).join('')}`;
+    const check = c => p(T('설치됐는지 확인: 터미널에 아래를 입력해 버전 번호가 나오면 준비 끝이에요.')) + cmdRow(c);
+    const KIND = {
+      claude: {
+        title: T('Claude Code 플러그인으로 설치'),
+        need: p(T('Claude Code가 필요해요. 없으면 터미널에서 아래 명령으로 설치합니다.')) + os('Windows (PowerShell)', ['irm https://claude.ai/install.ps1 | iex']) + os('Mac', ['curl -fsSL https://claude.ai/install.sh | bash']) + p(T('설치가 끝나면 터미널을 닫고 새로 열어 주세요.')) + check('claude --version') + link('https://code.claude.com/docs/en/quickstart', T('Claude Code 공식 설치 안내')),
+        run: p(T('만든 폴더에서 claude 를 입력하고 Enter를 누릅니다. 처음이면 로그인 안내가 나와요(계정 필요).')) + cmdRow('claude') + p(T('Claude Code 입력창이 열리면, 아래 명령을 위에서부터 한 줄씩 붙여 넣고 Enter를 누릅니다. PowerShell 창이 아니라 Claude Code 입력창이에요.')),
+        after: p(T('설치 범위를 묻는 화면이 나오면, 혼자 쓸 때는 Install for you(사용자 범위)를 고릅니다.')) + p(T('새로 고치라는 안내가 나오면 /reload-plugins 를 입력합니다.')),
+        verify: p(T('Claude Code에서 / 를 입력해 설치한 플러그인 이름의 명령이 보이면 성공이에요.')),
+        remove: p(T('지울 때는 Claude Code에서 /plugin uninstall 을 입력하고 목록에서 고릅니다.'))
+      },
+      skills: {
+        title: T('스킬 설치 도구(npx skills)로 설치'),
+        need: p(T('Node.js 22.20 이상이 필요해요. 아래 사이트에서 LTS 버전을 내려받아 설치합니다.')) + link('https://nodejs.org/', 'nodejs.org') + p(T('설치가 끝나면 터미널을 닫고 새로 열어 주세요.')) + check('node --version') + p(T('Windows에서 이 시스템에서 스크립트를 실행할 수 없다는 오류가 나오면, 명령의 npx 는 npx.cmd 로, npm 은 npm.cmd 로 바꿔 입력하세요.')),
+        run: p(T('아래 여러 줄 중 내가 쓰는 도구에 맞는 한 줄만 골라 붙여 넣고 Enter를 누릅니다.')),
+        after: p(T('--agent 뒤의 이름은 설치할 AI 도구예요(예: codex, cursor, claude-code). --global 이 붙으면 내 컴퓨터의 모든 프로젝트에, 없으면 지금 폴더에만 설치됩니다.')) + p(T('화면에 질문이 나오면 안내를 읽고 고른 뒤 Enter를 누릅니다.')),
+        verify: p(T('설치된 목록을 확인합니다.')) + cmdRow('npx skills list'),
+        remove: p(T('지울 때는 아래를 입력합니다.')) + cmdRow('npx skills remove')
+      },
+      node: {
+        title: T('Node.js 도구로 설치 (npm · npx)'),
+        need: p(T('Node.js가 필요해요. 아래 사이트에서 LTS 버전을 내려받아 설치합니다.')) + link('https://nodejs.org/', 'nodejs.org') + p(T('설치가 끝나면 터미널을 닫고 새로 열어 주세요.')) + check('node --version') + p(T('Windows에서 이 시스템에서 스크립트를 실행할 수 없다는 오류가 나오면, 명령의 npx 는 npx.cmd 로, npm 은 npm.cmd 로 바꿔 입력하세요.')),
+        run: p(T('필요한 명령을 골라 한 줄씩 붙여 넣고 Enter를 누릅니다. 순서는 README를 따르세요.')),
+        after: p(T('-g 가 붙은 명령은 내 컴퓨터 전체에 설치합니다.'))
+      },
+      python: {
+        title: T('Python 도구로 설치 (pip · uv)'),
+        need: p(T('Python이 필요해요. Windows에서는 설치 첫 화면의 Add python.exe to PATH 를 체크하세요.')) + link('https://www.python.org/downloads/', 'python.org') + check('python --version') + p(T('명령이 uv 로 시작하면 uv도 설치해야 해요.')) + link('https://docs.astral.sh/uv/', 'docs.astral.sh/uv'),
+        run: p(T('필요한 명령을 골라 한 줄씩 붙여 넣고 Enter를 누릅니다. 순서는 README를 따르세요.'))
+      },
+      git: {
+        title: T('소스 코드를 내려받기 (git clone)'),
+        need: p(T('Git이 필요해요.')) + link('https://git-scm.com/downloads', 'git-scm.com') + check('git --version'),
+        run: p(T('아래 명령을 붙여 넣으면 지금 폴더 안에 새 폴더가 생깁니다.')),
+        after: p(T('그다음 cd 폴더이름 으로 새 폴더에 들어간 뒤, README의 다음 순서를 따릅니다.'))
+      },
+      docker: {
+        title: T('Docker로 실행'),
+        need: p(T('Docker Desktop을 설치하고 실행해 둔 상태여야 해요.')) + link('https://www.docker.com/products/docker-desktop/', 'docker.com') + check('docker --version'),
+        run: p(T('필요한 명령을 골라 한 줄씩 붙여 넣고 Enter를 누릅니다. 순서는 README를 따르세요.'))
+      },
+      script: {
+        title: T('설치 스크립트 실행'),
+        need: `<p class="warn">${esc(T('인터넷에서 받은 스크립트를 바로 실행하는 명령이에요. 내용을 잘 모르면 실행하지 말고 전산 담당자에게 먼저 확인받으세요.'))}</p>`,
+        run: p(T('명령에 bash 나 sh 가 있으면 Mac·Linux용이에요. irm 으로 시작하면 Windows PowerShell용입니다.'))
+      },
+      other: {
+        title: T('그 밖의 방법'),
+        need: p(T('명령 맨 앞 단어의 프로그램이 먼저 설치되어 있어야 해요(예: brew는 Mac용 설치 도구). 모르겠으면 README의 준비물을 확인하세요.')),
+        run: p(T('필요한 명령을 골라 한 줄씩 붙여 넣고 Enter를 누릅니다. 순서는 README를 따르세요.'))
+      }
+    };
+    const groups = [];
+    for (const c of cmds) {
+      const k = cmdKind(c);
+      let g = groups.find(x => x.k === k);
+      if (!g) groups.push(g = { k, list: [] });
+      g.list.push(c);
+    }
+    const step = (title, body) => `<li><b>${esc(title)}</b>${body}</li>`;
+    const methods = groups.map((g, i) => {
+      const K = KIND[g.k];
+      const terminal = p(T('Windows: 시작 버튼을 누르고 PowerShell 을 입력해 Windows PowerShell을 엽니다.')) + p(T('Mac: Command + 스페이스바를 누르고 터미널(Terminal)을 입력해 엽니다.'));
+      const folder = p(T('중요한 자료가 없는 연습용 새 폴더에서 해 보세요. 아래를 한 줄씩 입력합니다.'))
+        + os('Windows', ['mkdir $HOME\\ai-test', 'cd $HOME\\ai-test'])
+        + os('Mac', ['mkdir -p ~/ai-test', 'cd ~/ai-test'])
+        + p(T('폴더가 이미 있다는 오류가 나오면 무시하고 cd 줄만 실행하면 됩니다.'));
+      const run = K.run + g.list.flatMap(c => c.split(/\s+&&\s+/)).map(cmdRow).join('') + (K.after || '') + p(T('붙여넣기는 Ctrl + V(Mac은 Command + V)이고, PowerShell에서는 마우스 오른쪽 클릭도 돼요.'));
+      const verify = K.verify || p(T('오류 없이 끝나면 README의 사용법대로 실행해 보세요. 빨간 글씨의 오류가 나오면 그 내용을 복사해 전산 담당자에게 보여 주세요.'));
+      return `<details class="guide-m"${i === 0 ? ' open' : ''}><summary>${esc(K.title)}</summary><ol class="guide-steps">`
+        + step(T('준비물 확인'), K.need)
+        + step(T('터미널 열기'), terminal)
+        + step(T('작업할 폴더 만들고 들어가기'), folder)
+        + step(T('설치 명령 실행'), run)
+        + step(T('설치 확인'), verify)
+        + (K.remove ? step(T('지우는 방법'), K.remove) : '')
+        + `</ol></details>`;
+    }).join('');
+    return `<div class="guide"><h5>${esc(T('처음 쓰는 분을 위한 설치 순서'))}</h5>`
+      + `<p class="warn">${esc(T('병원 PC에서는 먼저 전산 담당자의 허락을 받으세요. 환자 정보는 절대 넣지 마세요.'))}</p>`
+      + (groups.length > 1 ? p(T('설치 방법이 여러 가지예요. 내가 쓰는 도구에 맞는 것 하나만 따라 하세요.')) : '')
+      + methods
+      + `<p class="note">${esc(T('명령 종류를 보고 만든 일반적인 순서예요. 저장소마다 다를 수 있으니 README를 함께 확인하세요.'))} <a href="https://github.com/${esc(id)}#readme" target="_blank" rel="noopener">README</a></p></div>`;
+  }
+
   async function showReadmeCommands(btn) {
     const id = btn.dataset.readme, box = btn.parentElement;
     btn.disabled = true; btn.textContent = T('README 읽는 중…');
     try {
       const cmds = await readmeCommands(id);
+      if (cmds.length) box.closest('.d-sec')?.querySelector(':scope > .guide')?.remove();
       box.innerHTML = cmds.length
         ? `<small style="color:var(--faint)">${esc(T('README의 코드 블록에서 찾은 명령 (자동 추출 — 실행 전 맥락을 확인하세요)'))}</small>
-           <div style="display:flex;flex-direction:column;gap:6px;margin-top:6px">${cmds.map(c => `<div class="cmd"><code>${esc(c)}</code><button data-copy="${esc(c)}">${esc(T('복사'))}</button></div>`).join('')}</div>`
+           <div style="display:flex;flex-direction:column;gap:6px;margin-top:6px">${cmds.map(c => `<div class="cmd"><code>${esc(c)}</code><button data-copy="${esc(c)}">${esc(T('복사'))}</button></div>`).join('')}</div>${installGuide(id, cmds)}`
         : `<small style="color:var(--faint)">${esc(T('README에서 설치 명령을 찾지 못했어요. GitHub에서 직접 확인해 주세요.'))}</small>`;
     } catch (e) { box.innerHTML = `<small style="color:var(--bad)">${esc(e.message)}</small>`; }
   }

@@ -495,3 +495,19 @@
   #aitools .search-wrap input { padding: 17px 44px 17px 50px; font-size: 16px; }
   #aitools .search-icon { left: 16px; font-size: 24px; }
 }
+
+/* 초보자용 설치 순서 (2026-12-19) */
+#aitools .cmd code { font-variant-ligatures: none; }
+#aitools .guide { margin-top: 18px; line-height: 1.7; }
+#aitools .guide h5 { margin: 0 0 8px; font-size: 1.05rem; }
+#aitools .guide p { margin: 6px 0; }
+#aitools .guide .warn { padding: 9px 12px; border-left: 4px solid var(--warn); background: var(--color-surface); border-radius: 6px; }
+#aitools .guide .note { font-size: .85rem; color: var(--muted); }
+#aitools .guide-m { border: 1px solid var(--border); border-radius: 10px; margin: 10px 0; padding: 0 14px; }
+#aitools .guide-m summary { cursor: pointer; padding: 12px 0; font-weight: 700; color: var(--color-primary); }
+#aitools .guide-m[open] summary { border-bottom: 1px solid var(--border); }
+#aitools .guide-steps { margin: 12px 0; padding-left: 1.4rem; }
+#aitools .guide-steps > li { margin-bottom: 16px; }
+#aitools .guide-steps > li > b { display: block; font-size: 1rem; }
+#aitools .guide-steps .cmd { margin: 6px 0; }
+#aitools .guide-steps .os { margin: 10px 0 2px; font-weight: 600; font-size: .85rem; color: var(--muted); }
