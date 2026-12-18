@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:55:33.574Z",
+  "updatedAt": "2026-12-18T13:59:22.235Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
     {
@@ -15,10 +15,22 @@
       "pubDate": "2026-12-18T18:28:15.000Z"
     },
     {
+      "title": "의료기기안전정보원, 국정원 평가 선제 대응 나서",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019323",
+      "source": "의학신문",
+      "pubDate": "2026-12-18T18:04:56.000Z"
+    },
+    {
       "title": "제약바이오협회·이화여대, AI 신약개발 인력 양성 협약",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81870",
       "source": "히트뉴스",
       "pubDate": "2026-12-18T18:02:31.000Z"
+    },
+    {
+      "title": "셀바스AI, 56억 규모 해경 AI 조난신고 시스템 구축 박차",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019321",
+      "source": "의학신문",
+      "pubDate": "2026-12-18T17:57:08.000Z"
     },
     {
       "title": "김한구 교수, 의료데이터 활성화 공로 복지부장관 표창",
@@ -6371,18 +6383,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=422985",
       "source": "메디파나뉴스",
       "pubDate": "2026-11-30T19:40:55.000Z"
-    },
-    {
-      "title": "CDM·AI로 의료데이터 연구…유승찬 교수, 비트의료정보학술상",
-      "link": "http://www.docdocdoc.co.kr/news/articleView.html?idxno=3045033",
-      "source": "청년의사",
-      "pubDate": "2026-11-30T19:30:48.000Z"
-    },
-    {
-      "title": "리퀴드 AI, 11일 만에 의사결정 모델 업데이트…가격 유지·성능 개선",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217947",
-      "source": "AI타임스",
-      "pubDate": "2026-11-30T17:39:49.000Z"
     }
   ]
 }
