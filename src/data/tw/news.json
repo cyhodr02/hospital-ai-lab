@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-18T07:48:46.189Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · ETtoday · iThome · 醫療新聞網 · 新頭殼",
+  "updatedAt": "2026-12-18T10:28:03.456Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 公視新聞網 · 醫療新聞網",
   "items": [
+    {
+      "title": "瞄準模型合併與效能退化診斷，Appier 三篇論文獲學術會議 ICLR 肯定",
+      "link": "https://technews.tw/2026/12/18/three-appier-papers-accepted-to-iclr/",
+      "source": "科技新報",
+      "pubDate": "2026-12-18T10:24:20.000Z"
+    },
+    {
+      "title": "逾6成民眾曾向AI求助心理困擾 諮商師：僅適合提供初步支持",
+      "link": "https://news.pts.org.tw/article/840562",
+      "source": "公視新聞網",
+      "pubDate": "2026-12-18T08:58:29.000Z"
+    },
+    {
+      "title": "2026台北金融科技展 台新新光金攜子公司展現AI創新成果",
+      "link": "https://finance.ettoday.net/news/3291107",
+      "source": "ETtoday",
+      "pubDate": "2026-12-18T07:03:00.000Z"
+    },
     {
       "title": "調查：遇心理困擾逾6成台灣人問AI 信任度僅3成",
       "link": "https://www.cna.com.tw/news/ahel/202612180119.aspx",
@@ -1477,30 +1495,6 @@
       "link": "https://ec.ltn.com.tw/article/breakingnews/5645596",
       "source": "自由時報",
       "pubDate": "2026-11-18T13:43:07.000Z"
-    },
-    {
-      "title": "施吉生技23日登錄興櫃 電漿醫療、AI醫療雙引擎搶攻亞洲商機",
-      "link": "https://finance.ettoday.net/news/3274511",
-      "source": "ETtoday",
-      "pubDate": "2026-11-18T10:26:00.000Z"
-    },
-    {
-      "title": "3大國立圖書館推「館館有AI」 高階運算資源免費用",
-      "link": "https://www.cna.com.tw/news/ahel/202611180229.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-18T08:31:41.000Z"
-    },
-    {
-      "title": "教師自提AI等4領域教學創新計畫 最高補助12萬元",
-      "link": "https://www.cna.com.tw/news/ahel/202611180227.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-18T08:21:36.000Z"
-    },
-    {
-      "title": "AI加速嵌入式設備漏洞挖掘，研究人員90小時找出66項TCP/IP協定堆疊新漏洞",
-      "link": "https://www.ithome.com.tw/news/180564",
-      "source": "iThome",
-      "pubDate": "2026-11-18T08:11:00.000Z"
     }
   ]
 }
