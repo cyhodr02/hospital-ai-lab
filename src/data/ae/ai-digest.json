@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:44:03.242Z",
+  "updatedAt": "2026-12-18T02:55:30.484Z",
   "source": "Arab News·Khaleej Times·Gulf News·Fast Company Middle East·Zawya·Tahawul Tech·Gulf Business·The National·Tbreak UAE·Arabian Business·WAM·Emirates 24|7·Gulf Today",
   "items": [
     {
@@ -279,12 +279,6 @@
       "pubDate": "2026-12-11T15:40:48.000Z"
     },
     {
-      "title": "DFSA advances AI-enabled regulation with deployment of Agentic AI across regulatory functions",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPYVVobThHV0FtQVZaU05vTTZzSWxUbWtGc0xPOTZNS2poaWU1d1NLcUs4Y1FxcXAwR1dMcVVjSTlZSmtoYU1DUUM0eVd0cjVFR1pPdFZ2N0huUk03UW1sakgwX0dvaGZuVllNOGNWYWFCZmo0VFdUSC1TOHZ2M3gta0dWb3M?oc=5",
-      "source": "WAM",
-      "pubDate": "2026-12-11T14:02:39.000Z"
-    },
-    {
       "title": "CPX champions security by design to strengthen AI resilience and trust",
       "link": "https://www.tahawultech.com/video/cpx-champions-security-by-design-to-strengthen-ai-resilience-and-trust/",
       "source": "Tahawul Tech",
@@ -331,6 +325,12 @@
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNLTJnYm9hdWFBSlR2SGQxVmhJbjZhS016YUo0MVRHc2NHckszN1dmc09LQnJzX2ZfX0JaYk9TRmlHOVlfT01JdXQteXpzdjVDWF9USHpGZzFlZkZyWUs4SUhnWDE2QUt3QzZSM1k0UXhrdjVKYkctOUhEbk42OHQ4NFpRYnM1RERPZUlxYW0zaWFfYnVma3BTOGZFQmswMUFmbjlWYjhiWG4wR2Q3QXg2YkVrRm92ZktkWnZodWtyM09OQWUzcDljQnRn?oc=5",
       "source": "Emirates 24|7",
       "pubDate": "2026-12-11T08:30:00.000Z"
+    },
+    {
+      "title": "DFSA advances AI-enabled regulation with deployment of Agentic AI across regulatory functions",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNWtsbHQxYXEtVUhpeERVQ0twYWhvOFBXU2Q2V1loc0NaZ2htODNDWU9PNW5qRE4wVnIyMHFMb2Z5UGF1YUs4RGpyZnVYdHlYX1lsdWZmMTNEaElwMFF3dDFNOUk5TGpjRElKeGREREo3cXAwWmQtajhQS1ZGWHUwcTNYaDQzSUt5bEdjb0thaHB3SE5YRFppczBVTlEyT0pkOUxidEpwX2pacElPQ050T01fRFc4Z3QyR3B4QnNFc3lQSzEwUm1xYnVGZEU2UndvdEJlZ1JKTEJRRlMtRUlHcG5FUTVpMUM5T3ZFcg?oc=5",
+      "source": "Zawya",
+      "pubDate": "2026-12-11T08:16:00.000Z"
     },
     {
       "title": "AI could surpass the best human minds by late 2028, Anthropic researchers predict",
@@ -435,16 +435,16 @@
       "pubDate": "2026-12-10T08:23:10.000Z"
     },
     {
+      "title": "UAE introduces new AI law: What federal entities can and cannot do under the rules",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTGI1MmpkdF9KWHpnUkc5N3FULVVlSlBqbHY3LWJaYmlWaXVGcmdnWF9ZRUJPR1ZNZkZwR2RMUF9tcUJOUFhEd05lQkd5WENXd0cxNnNvd0QxLWdrd3NRRGVCczBNMkhleGtEam91cDlPaHU2dDl2UUFqY2RmQ2xUUkRRR0R5aTJ0T2dTUW5uOGNaem5ESVN1SmV0MGozTm8wV3hJbDlnUUlYSTN6ZWdjdWZueTN5c2c?oc=5",
+      "source": "Gulf Business",
+      "pubDate": "2026-12-10T08:22:57.000Z"
+    },
+    {
       "title": "DIB advances AI adoption across its banking operations through strategic collaboration with Microsoft, HCLTech",
       "link": "https://www.khaleejtimes.com/business/dib-advances-ai-adoption-across-its-banking-operations-through-strategic-collaboration-with-microsoft-hcltech",
       "source": "Khaleej Times",
       "pubDate": "2026-12-10T08:03:22.000Z"
-    },
-    {
-      "title": "UAE introduces new AI law: What federal entities can and cannot do under the rules",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTGI1MmpkdF9KWHpnUkc5N3FULVVlSlBqbHY3LWJaYmlWaXVGcmdnWF9ZRUJPR1ZNZkZwR2RMUF9tcUJOUFhEd05lQkd5WENXd0cxNnNvd0QxLWdrd3NRRGVCczBNMkhleGtEam91cDlPaHU2dDl2UUFqY2RmQ2xUUkRRR0R5aTJ0T2dTUW5uOGNaem5ESVN1SmV0MGozTm8wV3hJbDlnUUlYSTN6ZWdjdWZueTN5c2c?oc=5",
-      "source": "Gulf Business",
-      "pubDate": "2026-12-10T05:33:13.000Z"
     },
     {
       "title": "UAE residents to get free AI training for jobs, studies and running businesses",
@@ -495,12 +495,6 @@
       "pubDate": "2026-12-09T13:19:57.000Z"
     },
     {
-      "title": "Dubai uses AI to detect unusual health insurance claims in pilot project",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlB3RzRnTzVGUTg1UGtDYzB2b18wUFZxbHhBdl9sdDhCYlExRGVSZ2E5NjBVLWZPVlEwRENJZjJ4d01WdVFRZlNGSDU3S051alpwVnJxSTNhOEhBeHpwRHJUYW9UaXQwT213a1JBanBtcHpjaWp6X2VSLVpOUzdZemNjMC1ycXNwMGxsNktTOXlJaVN4NkdvbGFET0pYWFFsVFFiVTVqcnB0c2d3aHNKc2F4X1h1MVnSAcoBQVVfeXFMTm5Jd3FncFFmenBSQVhZVUwwdTRLaVlvWC1fNnVDWjl4TnhheUJtSUtxZ2YzVzVoTE8wZzBTUnI5eHpzTHFGdVdIUl9vWXV0dUZEZC04UVZUVTdDVzktU2ZqU3lIWDQ2S1RSRUQ4RmRja1F5R0d2bDdEcGgzMDRsUGkzTjJmeHpDeWdUenNsQWZrdXVzd19Hc0N1ODdleUc5UkNmVkIwYkNuYWZ2Vm4tTnk3U2YwTlRYSU15aFlGTGM0dnQycDQ5eHlIdw?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-12-09T13:04:11.000Z"
-    },
-    {
       "title": "Cyberattacks, spying and an AI shield: Why Iran is at the centre of Britain’s security concerns",
       "link": "https://gulfnews.com/world/mena/cyberattacks-spying-and-an-ai-shield-why-iran-is-at-the-centre-of-britain-s-security-concerns-1.500777220",
       "source": "Gulf News",
@@ -541,6 +535,12 @@
       "link": "https://www.tahawultech.com/enterprise/reolink-to-bring-privacy-first-ai-cameras-to-gitex-2026/",
       "source": "Tahawul Tech",
       "pubDate": "2026-12-09T08:14:46.000Z"
+    },
+    {
+      "title": "Dubai uses AI to detect unusual health insurance claims in pilot project",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlB3RzRnTzVGUTg1UGtDYzB2b18wUFZxbHhBdl9sdDhCYlExRGVSZ2E5NjBVLWZPVlEwRENJZjJ4d01WdVFRZlNGSDU3S051alpwVnJxSTNhOEhBeHpwRHJUYW9UaXQwT213a1JBanBtcHpjaWp6X2VSLVpOUzdZemNjMC1ycXNwMGxsNktTOXlJaVN4NkdvbGFET0pYWFFsVFFiVTVqcnB0c2d3aHNKc2F4X1h1MVnSAcoBQVVfeXFMTm5Jd3FncFFmenBSQVhZVUwwdTRLaVlvWC1fNnVDWjl4TnhheUJtSUtxZ2YzVzVoTE8wZzBTUnI5eHpzTHFGdVdIUl9vWXV0dUZEZC04UVZUVTdDVzktU2ZqU3lIWDQ2S1RSRUQ4RmRja1F5R0d2bDdEcGgzMDRsUGkzTjJmeHpDeWdUenNsQWZrdXVzd19Hc0N1ODdleUc5UkNmVkIwYkNuYWZ2Vm4tTnk3U2YwTlRYSU15aFlGTGM0dnQycDQ5eHlIdw?oc=5",
+      "source": "Gulf News",
+      "pubDate": "2026-12-09T08:00:00.000Z"
     },
     {
       "title": "Abu Dhabi’s Tamm Global attracts demand from foreign governments for AI-powered services",
@@ -633,6 +633,12 @@
       "pubDate": "2026-12-08T12:10:00.000Z"
     },
     {
+      "title": "UAE issues federal decree-law regulating use of AI in government entities",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNNUg0X1pIVzVnaVRVcjNmSmktS1U1ZWd6XzlsRjRmZjdvVC1OS0dVckdDT0lrU1BwSDR2dGJfNjhGbjlkYzhVMVZmZGgwU3BOa0prWFN1NlpMTTdrYndyREN6VkhZZEJFSi1wV0NGSTRaNGlUY0ZpTTdxUFlnYXBtLWxQQklka2lwNHlReFY5bHVXdTFlbzdRR1g5N1Y2TEEzUEtNM0ZZUFEyVkw3anc00gHKAUFVX3lxTE1SazRTU29hVVV5MzJNSFVKRVE1RjZ6SUxkekd2Um9ack5yRkladWFJN19xbmpkUGhLRUE2UUdORHJMdFMtTnFzbnJIdHBxRmdYZEIxdEJmZWwwQmktVWNnYjF5amZibF90Wl8teVpaOGxRaVlyYXp2N3Ftb2xtNnlrSkVMVnhfZ2dVWl9fVVRVYm9VMW9PTWJzX3lETHZEaWlUaG9HclJ6V3hmUTVHQnVFdXlvemh6RlJORURQSktqODVIS1JXVjl2SFE?oc=5",
+      "source": "Emirates 24|7",
+      "pubDate": "2026-12-08T11:19:00.000Z"
+    },
+    {
       "title": "KUEC appoints Ali Nimer as CEO of Ankabut to advance sovereign AI for UAE education and research",
       "link": "https://www.tahawultech.com/enterprise/kuec-appoints-ali-nimer-as-ceo-of-ankabut-to-advance-sovereign-ai-for-uae-education-and-research/",
       "source": "Tahawul Tech",
@@ -643,12 +649,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWZvSmZYNUh1ZmF3Qm00TGhvMGlYYjVKYTRTcm1OR3haMzZ2UnNtNTZGa2xFbHUybWQyV2l6bWcyR0NjVHdIbFpjUjFHUXlkVkdsUHk4QWt6YmZ3TlUxSzAtam9pMm1QWVFCUFFzQjNPeXBiYXEtWGgzNUNmLWtzd1paVnk3X2ZCYnQ2UUlMRDFUUVo3YjJYZC1lcmduOEtPa3hEdkFiQUtyUlA0bldUeVMyOGFSSE5LdTBqbzBNc0Yzcml6dmlybGhYRjVJSUR3cnp1VQ?oc=5",
       "source": "Zawya",
       "pubDate": "2026-12-08T08:42:00.000Z"
-    },
-    {
-      "title": "UAE issues federal decree-law regulating use of AI in government entities",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHl1N1hPVXlWb0liUlBtVllMcFM5cXJPWWJoZEpLX1hCeVRrZ2sxRnZPWm5HY25qQ3VoYzFEdmFPT1N5Y0FMMkVxN2FrWXpXWVRVR2U3LWc1N3dIX3BlVVlENXd4SXIxVnhrSFZ5R1VqVHg0NkJBd1BMY0xpcUZIU0hSSk9sT1ZnRXNrQkVvVGkyX0hheTBsZmo2UnlCUVhqMGF2ejN3R25YNFJCMlBoMEdtYTZ5d1pPOU1LbVdB0gHQAUFVX3lxTE9YaTNGLTlrVW5TQU9GUXZCcVN0WFBJR1Q5d1lQMFZYTWNpWGpra1NlN2pZMVJLTWRid1NkYmVNZzhhdjRjM2JsQ3VReVBuenZoSl9qcEZJQXprb2Uwc0VWc3JVNTAxV2FHU2J5eUJqNDc5eWlnLWdSdGZ2U2c0MXk0Q1JNcE1ZNzU3eTg2ODNHeGE2SE4xODVjWmUyaGpxNzZIUmY3ckZBcE03STd6Z2xXMG5aMnlQdHM4T2RucmpfaG9UNlZESjBxeXcxS2JFNTc?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
       "title": "UAE issues new AI law",
