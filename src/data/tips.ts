@@ -1941,4 +1941,94 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 30,
+    title: '답의 모양이 제각각이면 "첫 줄"을 써 주고 이어 쓰게 하세요',
+    hook: '같은 안내문 개요를 부탁해도 AI는 그때그때 다른 모양으로 답할 수 있습니다',
+    fullTitle: '원하는 양식의 시작 부분을 적어 주고 AI가 이어 쓰게 하는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '매번 다른 모양의 개요를 다시 고치고 있다면',
+        paragraphs: [
+          '원내 교육 안내문 개요를 부탁했더니 어떤 날은 번호 목록으로, 어떤 날은 긴 문단으로 나옵니다. 내용보다 모양을 고치는 데 시간이 들 때가 있습니다.',
+          'Google의 Gemini API 프롬프트 작성 안내서는 원하는 개요의 시작 부분을 함께 적어 주면, AI가 그 모양을 따라 나머지를 이어 쓰게 할 수 있다고 설명합니다. 안내서의 예시에서도 형식을 정하지 않으면 AI가 스스로 형식을 골랐습니다.',
+        ],
+      },
+      {
+        heading: '해법: 양식의 첫머리를 써 두고 이어 달라고 하세요',
+        paragraphs: [
+          '괄호 안만 바꿔 쓰세요.',
+        ],
+        copy: '(원내 손 위생 교육) 안내문 개요를 만들어 주세요. 아래에 적은 시작 부분의 모양을 그대로 따라 이어서 써 주세요.\n\n1. 대상\n- (참여 대상을 적어 주세요)\n2. 일시와 장소\n-',
+      },
+      {
+        heading: '하나만 더: 모르는 값은 비워 두게 하세요',
+        paragraphs: [
+          '양식에 칸이 있으면 AI가 빈칸을 그럴듯한 내용으로 채울 수 있습니다. "자료에 없는 날짜와 장소는 [ ]로 비워 두세요"라는 한 줄을 덧붙여 보세요. 이 문장은 안내서의 예시가 아니라 앞선 방법에 더한 응용입니다.',
+        ],
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '안내서는 원하는 답이 꾸준히 나오기까지 몇 번 고쳐 써야 할 수 있다고 밝힙니다. 이 안내서는 Gemini API를 쓰는 개발자를 위한 문서라, 대화창이나 다른 AI에서는 결과가 다를 수 있습니다. 모양이 맞아도 내용이 맞는 것은 아니니 날짜·숫자·담당 부서는 직접 확인하세요.',
+          '환자나 직원의 이름 등 개인정보는 AI 서비스에 넣지 말고, 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Google, \'Prompt design strategies\'(Gemini API 공식 문서)', url: 'https://ai.google.dev/gemini-api/docs/prompting-strategies' },
+    ],
+    checked: '2026-12-19',
+    webtoon: [
+      {
+        caption: '교육 안내문 개요를 부탁하던 날',
+        lines: [{ who: 'staff', text: '손 위생 교육 안내문 개요 부탁해.' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'typing' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '네! 긴 문단으로 써 봤어요.' },
+          { who: 'staff', text: '어? 우리 양식은 번호 목록인데!' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'prose' },
+      },
+      {
+        caption: '꾸며 낸 상황입니다. 형식을 정해 주지 않으면 AI가 스스로 형식을 고를 수 있습니다.',
+        lines: [{ who: 'staff', text: '매번 모양부터 고치고 있네.' }],
+        scene: { staff: 'think', bot: 'unsure', prop: 'mismatch' },
+      },
+      {
+        caption: 'Google의 Gemini API 안내서는 개요의 시작 부분을 적어 주면 AI가 그 모양을 따라 이어 쓰게 할 수 있다고 설명합니다.',
+        lines: [{ who: 'bot', text: '첫 줄을 보여 주시면 이어 갈게요.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'idea' },
+      },
+      {
+        caption: '괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '이 모양 그대로 이어 줘!' }],
+        scene: { staff: 'firm', bot: 'ready', prop: 'steps' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: '1. 대상 2. 일시와 장소 3. 교육 내용 순서로 채웠어요.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'example' },
+      },
+      {
+        caption: '응용: 모르는 날짜와 장소는 비워 두게 하세요.',
+        lines: [{ who: 'staff', text: '모르면 [ ]로 남겨 줘.' }],
+        scene: { staff: 'ask', bot: 'honest', prop: 'notfound' },
+      },
+      {
+        caption: '꼭 알아 둘 점: 모양이 맞아도 내용이 맞는 것은 아닙니다.',
+        lines: [{ who: 'staff', text: '날짜와 숫자는 직접 확인!' }],
+        scene: { staff: 'firm', prop: 'checklist' },
+      },
+      {
+        caption: '환자나 직원의 이름 등 개인정보는 AI 서비스에 넣지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];

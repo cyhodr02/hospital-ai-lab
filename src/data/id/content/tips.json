@@ -7,6 +7,41 @@
   },
   "sections": [
     {
+      "heading": "TIP 30 — Bentuk jawaban selalu berubah? Tulis bagian awalnya, lalu minta AI melanjutkan",
+      "body": "Permintaan kerangka pengumuman yang sama bisa dijawab AI dengan bentuk yang berbeda-beda.",
+      "items": []
+    },
+    {
+      "heading": "Kalau Anda terus merapikan bentuk kerangka",
+      "body": "Anda meminta kerangka pengumuman pelatihan internal. Suatu hari hasilnya daftar bernomor, hari lain paragraf panjang. Waktu habis untuk merapikan bentuk, bukan isi. Panduan Google untuk menyusun prompt Gemini API menjelaskan bahwa jika Anda menyertakan bagian awal kerangka yang diinginkan, AI dapat melanjutkan sisanya mengikuti pola itu. Dalam contoh di panduan, ketika format tidak ditentukan, AI memilih format sendiri.",
+      "items": []
+    },
+    {
+      "heading": "Caranya: tulis awal formatnya, lalu minta dilanjutkan",
+      "body": "Ganti teks dalam tanda kutip sesuai kebutuhan Anda.",
+      "items": [
+        "Buatkan kerangka pengumuman 'pelatihan kebersihan tangan'. Lanjutkan dengan bentuk yang sama persis seperti awal berikut: '1. Peserta - siapa yang ikut. 2. Waktu dan tempat - '"
+      ]
+    },
+    {
+      "heading": "Satu lagi: biarkan yang tidak diketahui tetap kosong",
+      "body": "Jika format punya kolom, AI bisa mengisinya dengan isian yang tampak masuk akal tetapi tidak ada dasarnya. Tambahkan kalimat: 'Tanggal dan tempat yang tidak ada di bahan, biarkan sebagai [ ]'. Ini bukan contoh dari panduan, melainkan penerapan tambahan dari cara di atas.",
+      "items": []
+    },
+    {
+      "heading": "Yang perlu Anda ketahui",
+      "body": "Panduan menyebutkan bahwa prompt kadang perlu diperbaiki beberapa kali sampai hasilnya konsisten. Dokumen ini ditujukan bagi pengembang yang memakai Gemini API, sehingga di aplikasi obrolan atau AI lain hasilnya bisa berbeda. Bentuk yang benar belum tentu isinya benar, jadi periksa sendiri tanggal, angka, dan unit yang bertanggung jawab. Jangan masukkan nama pasien, nama staf, atau data pribadi lain ke layanan AI; periksa dulu aturan perlindungan informasi di rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Google, 'Prompt design strategies' (dokumentasi resmi Gemini API) https://ai.google.dev/gemini-api/docs/prompting-strategies",
+        "Tanggal pengecekan sumber: 19 Desember 2026"
+      ]
+    },
+    {
       "heading": "TIP 29 — Sudah menempel dokumen? Minta AI menjawab hanya dari dokumen itu",
       "body": "Walaupun Anda sudah menempelkan peraturan atau surat edaran, AI bisa mencampurkan pengetahuan umumnya ke dalam jawaban.",
       "items": []
