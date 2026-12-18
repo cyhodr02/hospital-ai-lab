@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-17T22:18:56.490Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · ETtoday · iThome · Heho健康 · 中央廣播電臺",
+  "updatedAt": "2026-12-18T01:42:41.770Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 自由時報 · iThome · 醫療新聞網 · Heho健康",
   "items": [
+    {
+      "title": "谷歌與美FTC和解 允親師可幫兒童關搜尋AI功能",
+      "link": "https://www.mdnkids.com/content.asp?Link_String_=24CI00000LQHHBU&utm_source=RSS&utm_campaign=RSS",
+      "source": "醫療新聞網",
+      "pubDate": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "title": "新北教師AI助手徵件 作品大減備課時間",
+      "link": "https://www.mdnkids.com/content.asp?Link_String_=24CI00000FOLGWA&utm_source=RSS&utm_campaign=RSS",
+      "source": "醫療新聞網",
+      "pubDate": "2026-12-18T00:00:00.000Z"
+    },
     {
       "title": "中研院攜台大打造亞洲最大血液蛋白質體資料庫／抽血揪罹癌、失智風險 助精準醫療",
       "link": "https://news.ltn.com.tw/news/life/paper/1782740",
@@ -1477,18 +1489,6 @@
       "link": "https://www.mohw.gov.tw/cp-18-88517-1.html",
       "source": "衛生福利部",
       "pubDate": "2026-11-18T05:40:00.000Z"
-    },
-    {
-      "title": "美國商務部宣布 擴大AI晶片出口管制",
-      "link": "https://www.mdnkids.com/content.asp?Link_String_=24BI00000MRJJCV&utm_source=RSS&utm_campaign=RSS",
-      "source": "醫療新聞網",
-      "pubDate": "2026-11-18T00:00:00.000Z"
-    },
-    {
-      "title": "臺師大特展 當AI遇見HI 探索科技時代人類價值",
-      "link": "https://www.mdnkids.com/content.asp?Link_String_=24BI00000CPXTLC&utm_source=RSS&utm_campaign=RSS",
-      "source": "醫療新聞網",
-      "pubDate": "2026-11-18T00:00:00.000Z"
     }
   ]
 }
