@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-18T17:14:18.458Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · KFF Health News · HIT Consultant · Radiology Business · TechCrunch · WIRED · NEJM AI · NPR · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-18T18:07:28.260Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · TechCrunch · NEJM AI · Radiology Business · WIRED · NPR · The Guardian · JAMA Network · KFF Health News",
   "items": [
+    {
+      "title": "Bipartisan Senate bill would bar AI from making insurance denials",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/bipartisan-senate-bill-would-bar-ai-from-making-insurance-denials/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-18T17:52:37.000Z"
+    },
     {
       "title": "STAT+: Claude ‘conjectures’ some very weird biology",
       "link": "https://www.statnews.com/2026/12/18/biotech-news-claude-conjectures-some-very-weird-biology/?utm_campaign=rss",
