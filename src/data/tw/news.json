@@ -1,12 +1,48 @@
 {
-  "updatedAt": "2026-12-19T07:35:27.684Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · ETtoday · 經濟日報 · 醫療新聞網 · 新頭殼",
+  "updatedAt": "2026-12-19T10:17:18.422Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · ETtoday · iThome · 經濟日報 · 醫療新聞網 · 中央廣播電臺 · 新頭殼",
   "items": [
+    {
+      "title": "AI搶飯碗言過其實！十年前被宣判出局的「這個職業」如今年薪57萬美元",
+      "link": "https://money.udn.com/money/story/5599/9950536",
+      "source": "經濟日報",
+      "pubDate": "2026-12-19T09:31:52.000Z"
+    },
+    {
+      "title": "台灣19家智慧醫院入榜全球第五 賴清德：拚年底全國醫學中心病歷互通",
+      "link": "https://newtalk.tw/news/view/2026-12-19/1077844",
+      "source": "新頭殼",
+      "pubDate": "2026-12-19T08:41:05.000Z"
+    },
+    {
+      "title": "[生活] 賴總統：推AI新十大建設 智慧醫院提升智慧國力",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1058522",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-19T08:16:44.000Z"
+    },
+    {
+      "title": "打造智慧醫療國家隊 賴清德：台灣要有醫療AI大語言模型",
+      "link": "https://news.ltn.com.tw/news/life/breakingnews/5677927",
+      "source": "自由時報",
+      "pubDate": "2026-12-19T08:11:14.000Z"
+    },
+    {
+      "title": "AI算力帶動散熱需求 北科大與產業共探智慧冷卻",
+      "link": "https://www.cna.com.tw/news/ahel/202612190118.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-19T07:50:04.000Z"
+    },
     {
       "title": "台大首創醫學教育、生醫倫理雙核心博士班 預計117學年招生每年招5人",
       "link": "https://newtalk.tw/news/view/2026-12-19/1077826",
       "source": "新頭殼",
       "pubDate": "2026-12-19T06:56:42.000Z"
+    },
+    {
+      "title": "賴總統：推AI新十大建設 智慧醫院提升智慧國力",
+      "link": "https://www.cna.com.tw/news/aipl/202612190122.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-19T04:00:00.000Z"
     },
     {
       "title": "亞大第三家附屬醫院啟用 融合醫療AI與機器人培育新世代人才",
@@ -1513,24 +1549,6 @@
       "link": "https://ec.ltn.com.tw/article/breakingnews/5646793",
       "source": "自由時報",
       "pubDate": "2026-11-19T10:49:49.000Z"
-    },
-    {
-      "title": "資拓宏宇人工智慧四大領域布局 持續 AI 創新",
-      "link": "https://money.udn.com/money/story/5612/9889594",
-      "source": "經濟日報",
-      "pubDate": "2026-11-19T10:02:07.000Z"
-    },
-    {
-      "title": "中華電信5G加速器攜手6新創 布局AI、雲端新應用",
-      "link": "https://www.cna.com.tw/news/afe/202611190306.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-19T09:52:01.000Z"
-    },
-    {
-      "title": "（涉己新聞）文化＋發表「島嶼文化事」 持續書寫台灣藝文故事",
-      "link": "https://www.cna.com.tw/news/acul/202611190302.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-19T09:45:53.000Z"
     }
   ]
 }
