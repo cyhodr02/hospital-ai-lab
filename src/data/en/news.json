@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T01:36:32.375Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · KFF Health News · WIRED · NEJM AI · NPR · The Guardian · Radiology Business · JAMA Network",
+  "updatedAt": "2026-12-19T02:21:41.945Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · TechCrunch · WIRED · Radiology Business · NPR · NEJM AI · The Guardian · JAMA Network",
   "items": [
     {
       "title": "PwC’s 2027 Health Services Deals Outlook Says the Next Winners Will Be Portfolio Editors Amid a 9% Medical Cost Trend",
@@ -1687,18 +1687,6 @@
       "link": "https://ai.nejm.org/doi/full/10.1056/AIx2601439?af=R&rss=currentIssue",
       "source": "NEJM AI",
       "pubDate": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "title": "FDA clears GE HealthCare's imaging-AI feeding tube detection software",
-      "link": "https://radiologybusiness.com/topics/healthcare-management/healthcare-policy/fda-clears-ge-healthcares-imaging-ai-feeding-tube-detection-software",
-      "source": "Radiology Business",
-      "pubDate": "2026-11-19T01:43:35.000Z"
-    },
-    {
-      "title": "Philips seeks FDA clearance for new 'helium-free' 3T MRI scanner",
-      "link": "https://radiologybusiness.com/topics/medical-imaging/magnetic-resonance-imaging-mri/philips-seeks-fda-clearance-new-helium-free-3t-mri-scanner",
-      "source": "Radiology Business",
-      "pubDate": "2026-11-19T01:38:51.000Z"
     }
   ]
 }
