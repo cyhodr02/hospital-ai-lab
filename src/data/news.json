@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-19T08:48:54.528Z",
+  "updatedAt": "2026-12-19T09:46:11.555Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "구글, 대화 5번으로 AI 미세조정하는 에이전트 공개...평균 90분도 안 걸려",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218632",
+      "source": "AI타임스",
+      "pubDate": "2026-12-19T17:51:30.000Z"
+    },
     {
       "title": "오픈AI \"연구진도 AI가 내린 핵심 결정 절반밖에 파악 못 해\"",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218630",
@@ -6384,12 +6390,6 @@
       "title": "45개 의료기관·AI 기업 한자리에…협력 방안 논의",
       "link": "https://www.newsis.com/view/NISX20261130_0003889533",
       "source": "뉴시스",
-      "pubDate": "2026-12-01T00:30:00.000Z"
-    },
-    {
-      "title": "의료데이터 중심병원 성과교류회…의료AI 활용 활성화 방안 논의",
-      "link": "https://www.yna.co.kr/view/AKR20261130162200530",
-      "source": "연합뉴스",
       "pubDate": "2026-12-01T00:30:00.000Z"
     }
   ]
