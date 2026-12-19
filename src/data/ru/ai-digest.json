@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-19T06:56:45.917Z",
+  "updatedAt": "2026-12-19T10:41:03.714Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "M**a выпустила ИИ-модель, которая поместилась на одной GeForce RTX 4090 и обошла в тестах триллионные нейросети",
+      "link": "https://3dnews.ru/1152854/meta-vipustila-iimodel-kotoraya-pomestilas-na-odnoy-geforce-rtx-4090-i-oboshla-v-testah-trillionnie-neyroseti",
+      "source": "3DNews",
+      "pubDate": "2026-12-19T07:34:00.000Z"
+    },
+    {
+      "title": "Как Gemini Titanium изменит рынок информационной безопасности",
+      "link": "https://habr.com/ru/companies/selectel/articles/1122002/?utm_campaign=1122002&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-19T07:01:27.000Z"
+    },
     {
       "title": "ИИ-агент OpenAI Skydive для управления ПК «со скоростью мысли» добрался до Windows",
       "link": "https://3dnews.ru/1152851/iiagent-openai-skydive-dlya-upravleniya-pk-so-skorostyu-misli-dobralsya-do-windows",
@@ -1789,18 +1801,6 @@
       "link": "https://habr.com/ru/articles/1116210/?utm_campaign=1116210&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-05T07:13:36.000Z"
-    },
-    {
-      "title": "Почему агенту важнее хороший проверяющий, чем сильная модель: математика разработки с ИИ",
-      "link": "https://habr.com/ru/articles/1116198/?utm_campaign=1116198&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-05T05:44:29.000Z"
-    },
-    {
-      "title": "Как ИИ‑агенты хоронят приватность",
-      "link": "https://habr.com/ru/companies/bothub/articles/1116060/?utm_campaign=1116060&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-04T16:35:20.000Z"
     }
   ]
 }
