@@ -1,12 +1,24 @@
 {
-  "updatedAt": "2026-12-19T04:24:49.621Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 自由時報 · 醫療新聞網 · 經濟日報",
+  "updatedAt": "2026-12-19T07:35:27.684Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · ETtoday · 經濟日報 · 醫療新聞網 · 新頭殼",
   "items": [
+    {
+      "title": "台大首創醫學教育、生醫倫理雙核心博士班 預計117學年招生每年招5人",
+      "link": "https://newtalk.tw/news/view/2026-12-19/1077826",
+      "source": "新頭殼",
+      "pubDate": "2026-12-19T06:56:42.000Z"
+    },
     {
       "title": "亞大第三家附屬醫院啟用 融合醫療AI與機器人培育新世代人才",
       "link": "https://health.ltn.com.tw/article/breakingnews/5677678",
       "source": "自由時報",
       "pubDate": "2026-12-19T03:51:55.000Z"
+    },
+    {
+      "title": "台大5年投入5億拚AI 估需85張高階算力晶片",
+      "link": "https://www.cna.com.tw/news/ahel/202612190045.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-19T03:28:24.000Z"
     },
     {
       "title": "遇心理困擾逾六成問AI 僅三成會信任",
@@ -1519,12 +1531,6 @@
       "link": "https://www.cna.com.tw/news/acul/202611190302.aspx",
       "source": "中央社",
       "pubDate": "2026-11-19T09:45:53.000Z"
-    },
-    {
-      "title": "AI多頭踩煞車！ 科技股配置創20年最大降幅",
-      "link": "https://finance.ettoday.net/news/3274855",
-      "source": "ETtoday",
-      "pubDate": "2026-11-19T04:48:00.000Z"
     }
   ]
 }
