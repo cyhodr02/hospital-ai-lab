@@ -282,6 +282,22 @@ export const dict: Record<string, string> = {
   k279: "Ada beberapa cara pemasangan. Ikuti satu saja yang sesuai dengan alat yang Anda pakai.",
   k280: "Ini urutan umum berdasarkan jenis perintah. Bisa berbeda tiap repositori, jadi periksa juga README.",
   k281: "Di Windows, jika muncul galat bahwa menjalankan skrip dinonaktifkan di sistem ini, ketik npx.cmd sebagai ganti npx, dan npm.cmd sebagai ganti npm.",
+  k282: "Fitur",
+  k283: "Cara pakai",
+  k284: "Fitur, instalasi & cara pakai",
+  k285: "Fitur selengkapnya",
+  k286: "Pengantar dari README",
+  k287: "Dikutip apa adanya dari README repositori (umumnya berbahasa Inggris). Kalimat yang sulit dapat ditempel ke alat penerjemah.",
+  k288: "Diambil dari README bahasa Indonesia yang disediakan repositori ini. Pembaruannya bisa lebih lambat daripada versi asli berbahasa Inggris.",
+  k289: "Hanya sebagian yang ditampilkan; selengkapnya ada di sumber asli.",
+  k290: "Lihat di sumber asli ↗",
+  k291: "Bagian yang menjelaskan fitur tidak ditemukan di README. Silakan periksa sumber aslinya.",
+  k292: "Bagian “cara pakai” tidak ditemukan di README. Kami tidak mengarang isinya; silakan buka tautan sumber asli.",
+  k293: "Tautan dokumentasi yang tercantum di README",
+  k294: "README asli ↗",
+  k295: "Repositori ini baru saja ditemukan dari pencarian di seluruh GitHub. Lab belum memeriksanya, jadi baca README-nya.",
+  k296: "Lihat bagian “Cara pakai” di bawah.",
+  k297: "Tersalin",
 };
 
 export const page = {

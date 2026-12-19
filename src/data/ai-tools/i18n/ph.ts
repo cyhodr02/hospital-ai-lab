@@ -282,6 +282,22 @@ export const dict: Record<string, string> = {
   k279: "May ilang paraan ng pag-install. Sundin lang ang isang tugma sa tool mo.",
   k280: "Pangkalahatang pagkakasunod ito batay sa uri ng command. Maaaring magkaiba sa bawat repository, kaya tingnan din ang README.",
   k281: "Sa Windows, kung lumabas ang error na naka-disable ang pagpapatakbo ng script sa system na ito, i-type ang npx.cmd sa halip na npx, at npm.cmd sa halip na npm.",
+  k282: "Mga feature",
+  k283: "Paano gamitin",
+  k284: "Feature, install at paggamit",
+  k285: "Detalyadong feature",
+  k286: "Panimula mula sa README",
+  k287: "Sinipi nang walang pagbabago mula sa README ng repository (kadalasan ay Ingles). Maaaring i-paste sa translator ang mahihirap na pangungusap.",
+  k288: "Kinuha sa hiwalay na Filipino README ng repository na ito. Maaaring mas huli itong na-update kaysa sa orihinal na Ingles.",
+  k289: "Bahagi lamang ang ipinapakita; nasa orihinal ang iba pa.",
+  k290: "Tingnan sa orihinal ↗",
+  k291: "Walang nakitang bahagi sa README na naglalarawan ng mga feature. Pakitingnan ang orihinal.",
+  k292: "Walang nakitang bahagi tungkol sa paggamit sa README. Hindi kami nag-iimbento; narito ang mga link sa orihinal.",
+  k293: "Mga link sa dokumentasyon na nasa README",
+  k294: "Orihinal na README ↗",
+  k295: "Kahahanap lang ng repository na ito sa buong GitHub. Hindi pa ito nasusuri ng lab, kaya basahin ang README.",
+  k296: "Tingnan ang “Paano gamitin” sa ibaba.",
+  k297: "Nakopya",
 };
 
 export const page = {

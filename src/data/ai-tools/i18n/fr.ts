@@ -283,6 +283,22 @@ export const dict: Record<string, string> = {
   k279: "Il existe plusieurs façons d’installer. Suivez seulement celle qui correspond à votre outil.",
   k280: "Ceci est un ordre général selon le type de commande. Il peut varier selon le dépôt : consultez aussi le README.",
   k281: "Sous Windows, si une erreur indique que l’exécution de scripts est désactivée sur ce système, saisissez npx.cmd au lieu de npx, et npm.cmd au lieu de npm.",
+  k282: "Fonctionnalités",
+  k283: "Utilisation",
+  k284: "Fonctions, installation, usage",
+  k285: "Fonctionnalités en détail",
+  k286: "Présentation tirée du README",
+  k287: "Extrait tel quel du README du dépôt (le plus souvent en anglais). Vous pouvez coller les phrases difficiles dans un traducteur.",
+  k288: "Tiré du README en français fourni à part par ce dépôt. Il peut être mis à jour après la version originale en anglais.",
+  k289: "Seule une partie est affichée ; le reste figure dans l’original.",
+  k290: "Voir l’original ↗",
+  k291: "Aucune section décrivant les fonctionnalités n’a été trouvée dans le README. Veuillez consulter l’original.",
+  k292: "Aucune section sur l’utilisation n’a été trouvée dans le README. Nous n’inventons rien : voici les liens vers l’original.",
+  k293: "Liens de documentation indiqués dans le README",
+  k294: "README original ↗",
+  k295: "Ce dépôt vient d’être trouvé en cherchant dans tout GitHub. Le laboratoire ne l’a pas vérifié : lisez impérativement le README.",
+  k296: "Voir la rubrique « Utilisation » ci-dessous.",
+  k297: "Copié",
 };
 
 export const page = {

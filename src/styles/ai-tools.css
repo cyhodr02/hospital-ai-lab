@@ -511,3 +511,27 @@
 #aitools .guide-steps > li > b { display: block; font-size: 1rem; }
 #aitools .guide-steps .cmd { margin: 6px 0; }
 #aitools .guide-steps .os { margin: 10px 0 2px; font-weight: 600; font-size: .85rem; color: var(--muted); }
+
+/* 상세창의 기능·사용방법 (README에서 옮긴 글) */
+#aitools .card-actions { flex-wrap: wrap; }
+#aitools .d-nav { position: sticky; top: 0; z-index: 1; display: flex; flex-wrap: wrap; gap: 6px; padding: 10px 0; background: var(--color-bg); border-bottom: 1px solid var(--border); }
+#aitools #secFeatures, #aitools #secInstall, #aitools #secUsage { scroll-margin-top: 64px; }
+#aitools .d-sec h4 { font-size: 1.05rem; color: var(--color-heading); text-transform: none; letter-spacing: 0; border-bottom: 2px solid var(--border); padding-bottom: 4px; }
+#aitools .rm-label { margin: 14px 0 4px; font-weight: 700; font-size: .95rem; }
+#aitools .rm-note, #aitools .rm-src { margin: 6px 0; font-size: .82rem; color: var(--muted); }
+#aitools .rm-warn { margin: 6px 0; padding: 9px 12px; border-left: 4px solid var(--warn); background: var(--color-surface); border-radius: 6px; }
+#aitools .rm-none { margin: 6px 0; padding: 10px 12px; border: 1px dashed var(--border); border-radius: 8px; }
+#aitools .rm-body { line-height: 1.75; overflow-wrap: anywhere; border-left: 3px solid var(--border); padding-left: 12px; }
+#aitools .rm-body p { margin: 6px 0; }
+#aitools .rm-body h6 { margin: 12px 0 4px; font-size: .92rem; font-weight: 700; color: var(--color-heading); }
+#aitools .rm-body ul, #aitools .rm-body ol { margin: 6px 0; padding-left: 1.3rem; }
+#aitools .rm-body blockquote { margin: 8px 0; padding: 6px 10px; border: 0; background: var(--color-surface); border-radius: 6px; font-style: normal; }
+#aitools .rm-body code { font-family: var(--mono); font-size: .92em; }
+#aitools .rm-body p code, #aitools .rm-body li code, #aitools .rm-body td code { background: var(--color-surface-2); border-radius: 4px; padding: 0 4px; }
+#aitools .rm-code { display: flex; align-items: flex-start; margin: 8px 0; background: #0f172a; color: #e2e8f0; border-radius: 10px; }
+#aitools .rm-code pre { flex: 1; min-width: 0; margin: 0; padding: 10px 12px; background: none; color: inherit; border: 0; overflow-x: auto; font-size: 13px; line-height: 1.55; }
+#aitools .rm-code pre code { background: none; color: inherit; padding: 0; white-space: pre; overflow-wrap: normal; font-variant-ligatures: none; font-size: inherit; }
+#aitools .rm-code button { flex: none; margin: 6px; border: 0; border-radius: 6px; background: #1e293b; color: #e2e8f0; padding: 4px 10px; cursor: pointer; font-size: 12px; }
+#aitools .rm-table { overflow-x: auto; margin: 8px 0; }
+#aitools .rm-table table { border-collapse: collapse; font-size: .85rem; }
+#aitools .rm-table th, #aitools .rm-table td { border: 1px solid var(--border); padding: 5px 8px; text-align: left; vertical-align: top; min-width: 7rem; overflow-wrap: normal; }

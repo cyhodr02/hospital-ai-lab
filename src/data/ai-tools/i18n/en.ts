@@ -282,6 +282,22 @@ export const dict: Record<string, string> = {
   k279: "There are several ways to install. Follow only the one that matches the tool you use.",
   k280: "This is a general order based on the type of command. It can differ by repository, so check the README as well.",
   k281: "On Windows, if you see an error saying running scripts is disabled on this system, type npx.cmd instead of npx, and npm.cmd instead of npm.",
+  k282: "Features",
+  k283: "How to use",
+  k284: "Features, install & usage",
+  k285: "Features in detail",
+  k286: "Introduction from the README",
+  k287: "Quoted as-is from the repository README.",
+  k288: "Taken from the separate English README this repository provides. It may be updated later than the original.",
+  k289: "Only part of it is shown; the rest is in the original.",
+  k290: "View in the original ↗",
+  k291: "No section describing features was found in the README. Please check the original.",
+  k292: "No “usage” section was found in the README. We do not make one up; please see the original links.",
+  k293: "Documentation links listed in the README",
+  k294: "Original README ↗",
+  k295: "This repository was just found by searching all of GitHub. The lab has not checked it, so be sure to read the README.",
+  k296: "See “How to use” below.",
+  k297: "Copied",
 };
 
 export const page = {

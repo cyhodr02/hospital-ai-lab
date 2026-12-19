@@ -1,6 +1,6 @@
 ---
 // AI 도구 검색 화면 — 12개 언어판이 이 컴포넌트 하나를 쓴다(2026-12-18).
-// 검색 로직은 public/ai-tools/{app,search,data}.js(정적 파일, 한국어 문구를 키로 한 사전으로 번역),
+// 검색 로직은 public/ai-tools/{app,search,readme-guide,data}.js(정적 파일, 한국어 문구를 키로 한 사전으로 번역),
 // 화면 틀(markup-ko.html)은 한국어 원본을 만들 때 그 판 언어로 바꿔 끼운다.
 // 번역은 src/data/ai-tools/i18n/*.ts. 한 키라도 빠지면 빌드가 멈춘다(한국어가 섞여 나가지 않게).
 import BaseLayout from '../layouts/BaseLayout.astro';
@@ -128,6 +128,7 @@ const foreignStyle = isKo ? undefined :
   <script is:inline src="/ai-tools/data.js"></script>
   <script is:inline>document.getElementById('asOf').textContent=new Date(window.PORTAL_DATA.generated).toLocaleDateString(window.AIT.locale,{timeZone:'Asia/Seoul'});</script>
   <script is:inline src="/ai-tools/search.js"></script>
+  <script is:inline src="/ai-tools/readme-guide.js"></script>
   <script is:inline src="/ai-tools/app.js"></script>
   <script is:inline>
     // 예시 링크를 누르면 검색창에 넣고 위로 올라간다

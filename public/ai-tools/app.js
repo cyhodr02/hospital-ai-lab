@@ -78,10 +78,10 @@
     const t = $('#toast'); t.textContent = msg; t.classList.add('show');
     clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 2200);
   }
-  async function copy(text) {
+  async function copy(text, msg) {
     try { await navigator.clipboard.writeText(text); }
     catch { const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); }
-    toast(T('복사했어요 — 터미널에 붙여넣으세요'));
+    toast(msg || T('복사했어요 — 터미널에 붙여넣으세요'));
   }
 
   // ── 검색 인덱스 ──
@@ -232,10 +232,10 @@
   // ── 카드 ──
   function badges(it) {
     return `<div class="badges">
-      <span class="badge cat">${esc(CATS[it.cat])}</span>
+      <span class="badge cat">${esc(it.live ? T('GitHub 실시간 검색') : CATS[it.cat])}</span>
       <span class="badge st-${it._status}" title="${esc(LABELS.status[it._status])}">${LABELS.statusShort[it._status]}</span>
       ${isNew(it) ? '<span class="badge new">NEW</span>' : ''}
-      ${it.auto ? `<span class="badge auto" title="${esc(T('GitHub 토픽으로 자동 수집·분류된 저장소입니다'))}">${esc(T('자동 수집'))}</span>`
+      ${it.live ? '' : it.auto ? `<span class="badge auto" title="${esc(T('GitHub 토픽으로 자동 수집·분류된 저장소입니다'))}">${esc(T('자동 수집'))}</span>`
         : `<span class="badge auto" title="${esc(T('출처와 하나하나 대조하지 않은 자동 정리 참고 정보입니다'))}">${esc(T('참고 정보'))}</span><span class="badge" title="${esc(T('설치 난이도'))}">${esc(T('난이도 {d}', { d: LABELS.diffShort[it.difficulty] }))}</span>`}
     </div>`;
   }
@@ -274,7 +274,7 @@
         <span>${esc(it.license && it.license !== 'NOASSERTION' ? it.license : T('라이선스 확인'))}</span>
       </div>
       <div class="card-actions">
-        <button class="btn primary" data-open="${esc(it.id)}">${esc(T('상세·설치법'))}</button>
+        <button class="btn primary" data-open="${esc(it.id)}">${esc(T('기능·설치·사용법'))}</button>
         ${isCmd(it.install) ? `<button class="btn" data-copy="${esc(copyable(it.install))}" title="${esc(copyable(it.install))}">⧉ ${esc(T('설치 명령'))}</button>`
           : it.auto ? `<button class="btn" data-readme-inline="${esc(it.id)}">${esc(T('설치 명령 찾기'))}</button>` : ''}
         <label class="cmp-check"><input type="checkbox" data-cmp="${esc(it.id)}" ${inCmp ? 'checked' : ''}>${esc(T('비교'))}</label>
@@ -444,7 +444,7 @@
       : `<div class="cmd plain"><code>${esc(text)}</code></div>`;
   }
   function openDetail(id) {
-    const it = BY_ID.get(id.toLowerCase());
+    const it = BY_ID.get(id.toLowerCase()) || LIVE.get(id.toLowerCase());
     if (!it) return;
     const warn = [];
     if (it._status === 'archived') warn.push(T('이 저장소는 보관(archived) 상태라 더 이상 개발되지 않아요. 아래 “비슷한 도구”의 대안을 함께 살펴보세요.'));
@@ -452,8 +452,9 @@
     if (it.goals.includes('security')) warn.push(T('보안 도구입니다. 반드시 본인 소유이거나 서면 허가를 받은 대상에만 사용하세요.'));
     if (/Deep-Live-Cam/.test(it.id)) warn.push(T('얼굴 교체 도구입니다. 당사자 동의 없는 사용은 불법이 될 수 있어요.'));
     if (!it.auto) warn.push(T('한국어 설명·설치법은 자동 정리한 참고 정보이며 출처와 대조하지 않았어요. README로 확인하세요.'));
-    if (it.auto) warn.push(T('GitHub 토픽으로 자동 수집·분류된 저장소예요. 분류가 정확하지 않을 수 있으니 README를 꼭 확인하세요.'));
-    const sims = similar(it);
+    if (it.live) warn.push(T('GitHub 전체에서 방금 찾은 저장소예요. 연구소가 확인하지 않았으니 README를 꼭 확인하세요.'));
+    else if (it.auto) warn.push(T('GitHub 토픽으로 자동 수집·분류된 저장소예요. 분류가 정확하지 않을 수 있으니 README를 꼭 확인하세요.'));
+    const sims = it.live ? [] : similar(it);
     openModal(`
       <div class="d-head">
         <img class="avatar" src="${esc(avatar(it.id, 120))}" alt="">
@@ -472,22 +473,27 @@
         <div class="stat"><small>${esc(T('언어'))}</small><b>${esc(it.language || '-')}</b></div>
         <div class="stat"><small>${esc(T('라이선스'))}</small><b>${esc(it.license || '-')}</b></div>
       </div>
-      ${it.features.length ? `<div class="d-sec"><h4>${esc(T('주요 기능'))}</h4><ul>${it.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul></div>` : ''}
+      <nav class="d-nav">${[['secFeatures', T('기능')], ['secInstall', T('설치')], ['secUsage', T('사용방법')]].map(([k, l]) => `<button type="button" class="btn" data-jump="${k}">${esc(l)} ↓</button>`).join('')}</nav>
+      <div class="d-sec" id="secFeatures"><h4>${esc(T('기능 자세히'))}</h4>
+        ${it.features.length ? `<p class="rm-label">${esc(T('주요 기능'))}</p><ul>${it.features.map(f => `<li>${esc(f)}</li>`).join('')}</ul>` : ''}
+        <div id="rmFeatures"><p class="rm-note">${esc(T('README 읽는 중…'))}</p></div></div>
       ${it.topics.length && it.auto ? `<div class="d-sec"><h4>${esc(T('GitHub 토픽'))}</h4><div class="topics">${it.topics.map(t => `<span>${esc(t)}</span>`).join('')}</div></div>` : ''}
       ${it.goals.length || it.audience.length ? `<div class="d-sec"><h4>${esc(T('이럴 때 추천'))}</h4><div class="badges">
         ${it.goals.map(g => `<span class="badge cat">${esc(GOALS[g])}</span>`).join('')}
         ${it.audience.map(a => `<span class="badge">${esc(LABELS.audience[a])}</span>`).join('')}
       </div></div>` : ''}
       ${it.platforms.length ? `<div class="d-sec"><h4>${esc(T('함께 쓰는 도구'))}</h4><div class="compat">${it.platforms.map(p => `<span>${esc(p)}</span>`).join('')}</div></div>` : ''}
-      ${it.auto ? `<div class="d-sec"><h4>${esc(T('설치·사용'))}</h4>
+      ${it.auto ? `<div class="d-sec" id="secInstall"><h4>${esc(T('설치'))}</h4>
         <p style="margin:0 0 8px;color:var(--muted)">${esc(T('README의 코드 블록에서 설치 명령을 찾아 보여드려요. 실행 전에 README에서 맥락을 확인하세요.')).replace('README', `<a href="https://github.com/${esc(it.id)}#readme" target="_blank" rel="noopener">README</a>`)}</p>
         <div id="readmeCmds"><button class="btn" data-readme="${esc(it.id)}" data-autoload>${esc(T('README 읽는 중…'))}</button></div></div>`
-      : `<div class="d-sec"><h4>${esc(T('빠른 시작'))}</h4><ol class="steps">
+      : `<div class="d-sec" id="secInstall"><h4>${esc(T('빠른 시작'))}</h4><ol class="steps">
         <li><b>${esc(T('준비물'))}</b> — ${esc(it.requires.join(', ') || T('특별히 없음'))} <small style="color:var(--faint)">(${esc(T('난이도:'))} ${LABELS.difficulty[it.difficulty]})</small></li>
         <li><b>${esc(T('설치'))}</b>${cmdBlock(it.install || T('README 참고'))}</li>
-        <li><b>${esc(T('사용법 확인'))}</b> — ${esc(T('실행 전 README에서 최신 설치·설정 방법을 확인하세요.')).replace('README', `<a href="https://github.com/${esc(it.id)}#readme" target="_blank" rel="noopener">README</a>`)}
+        <li><b>${esc(T('사용법 확인'))}</b> — ${esc(T('아래 ‘사용방법’에서 확인하세요.'))}
           <div id="readmeCmds" style="margin-top:8px"><button class="btn" data-readme="${esc(it.id)}">${esc(T('README에서 다른 설치 명령 찾기'))}</button></div></li>
       </ol>${it.install && isCmd(it.install) ? installGuide(it.id, [copyable(it.install)]) : ''}</div>`}
+      <div class="d-sec" id="secUsage"><h4>${esc(T('사용방법'))}</h4>
+        <div id="rmUsage"><p class="rm-note">${esc(T('README 읽는 중…'))}</p></div></div>
       ${sims.length ? `<div class="d-sec"><h4>${esc(T('비슷한 도구 · 대안'))}</h4><div class="similar">${sims.map(o =>
         `<button class="sim" data-open="${esc(o.id)}"><b>${esc(o.name)} <span style="color:var(--star);font-weight:600;font-size:12px">★ ${fmtShort(o.stars)}</span></b><small>${esc(o.summary)}</small></button>`).join('')}</div></div>` : ''}
       <div class="d-links">
@@ -495,8 +501,9 @@
         ${it.homepage ? `<a class="btn" href="${esc(it.homepage)}" target="_blank" rel="noopener">${esc(T('공식 사이트 ↗'))}</a>` : ''}
         <a class="btn" href="https://github.com/${esc(it.id)}/issues" target="_blank" rel="noopener">${esc(T('이슈 ({n})', { n: fmtNum(it.issues) }))}</a>
         <a class="btn" href="https://github.com/${esc(it.id)}/releases" target="_blank" rel="noopener">${esc(T('릴리스'))}</a>
-        <button class="btn" data-fav="${esc(it.id)}">${esc(favs.has(it.id) ? T('★ 즐겨찾기됨') : T('☆ 즐겨찾기'))}</button>
+        ${it.live ? '' : `<button class="btn" data-fav="${esc(it.id)}">${esc(favs.has(it.id) ? T('★ 즐겨찾기됨') : T('☆ 즐겨찾기'))}</button>`}
       </div>`);
+    showReadmeGuide(it);
     const auto = $('#modalBody [data-autoload]');
     if (auto) showReadmeCommands(auto);
   }
@@ -509,10 +516,84 @@
 
   // ── README에서 설치 명령 추출 ──
   const INSTALL_RE = /^\s*(?:\$\s*)?((?:npm|npx|pnpm|yarn|bun|bunx|pip3?|pipx|uv|uvx|brew|curl|wget|docker|docker-compose|go install|cargo install|git clone|claude (?:mcp|plugin)|\/plugin|irm|winget|ollama)\b.*)$/i;
+  const README_NAMES = ['README.md', 'readme.md', 'Readme.md', 'README.MD', 'README.markdown'];
+  const readmeCache = new Map(); // 같은 파일은 한 번만 받음
+  function fetchRaw(id, path) {
+    const key = `${id}/${path}`;
+    if (!readmeCache.has(key)) {
+      const p = fetch(`https://raw.githubusercontent.com/${id}/HEAD/${path.split('/').map(encodeURIComponent).join('/')}`)
+        .then(async res => ({ status: res.status, text: res.ok ? await res.text() : null }));
+      p.then(r => { if (r.status !== 200 && r.status !== 404) readmeCache.delete(key); }, () => readmeCache.delete(key));
+      readmeCache.set(key, p);
+    }
+    return readmeCache.get(key);
+  }
+  async function loadReadme(id) {
+    let status = 404;
+    for (const name of README_NAMES) {
+      const r = await fetchRaw(id, name);
+      if (r.text != null) return { name, text: r.text };
+      status = r.status;
+      if (status !== 404) break;
+    }
+    throw new Error(T('README를 불러오지 못했어요 ({s})', { s: status }));
+  }
+
+  // ── 기능·사용방법 (README 원문에서 고름) ──
+  const RG = window.ReadmeGuide;
+  async function guideData(id) {
+    const main = await loadReadme(id);
+    const opt = path => ({ id, dir: path.includes('/') ? path.slice(0, path.lastIndexOf('/') + 1) : '', copyLabel: T('복사') });
+    const tag = (r, path, own) => {
+      const url = `https://github.com/${id}/blob/HEAD/${path}`;
+      for (const x of [...r.features, ...r.usage]) Object.assign(x, { url: x.anchor ? `${url}#${x.anchor}` : url, own });
+      return r;
+    };
+    const res = tag(RG.extract(main.text, opt(main.name)), main.name, false);
+    // 저장소가 따로 만든 우리 판 언어 README가 있으면 먼저, 없는데 원문이 한자·가나·한글 위주면 영어판
+    let path = LANG === 'en' ? '' : RG.localizedPath(main.text, id, LANG), own = !!path;
+    if (!path && RG.cjkShare(main.text) > 0.15) { path = RG.localizedPath(main.text, id, 'en'); own = LANG === 'en' && !!path; }
+    if (path) {
+      try {
+        const other = await fetchRaw(id, path);
+        if (other.text != null) {
+          const alt = tag(RG.extract(other.text, opt(path)), path, own);
+          if (alt.usage.length) res.usage = alt.usage;
+          if (alt.features.length && (alt.features[0].title || !res.features[0]?.title)) res.features = alt.features;
+          if (alt.docs.length) res.docs = alt.docs;
+        }
+      } catch { /* 번역본을 못 받으면 원문을 씀 */ }
+    }
+    return res;
+  }
+  const outLink = (url, label) => `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`;
+  function guideBlock(list) {
+    const own = list.some(x => x.own);
+    const note = own ? T('이 저장소가 한국어로 따로 만든 README에서 가져왔어요. 영어 원문보다 늦게 고쳐졌을 수 있어요.')
+      : T('README 원문을 그대로 옮긴 것이에요(대부분 영어). 어려운 문장은 번역기에 붙여 넣어 읽어 보세요.');
+    return `<p class="rm-note">${esc(note)}</p>` + list.map(x => `<div class="rm-sec">
+      <p class="rm-label">${esc(x.title || T('README의 소개 글'))}</p>
+      <div class="rm-body"${!x.own && LANG !== 'en' && RG.cjkShare(x.html) < 0.05 ? ' lang="en"' : ''}>${x.html}</div>
+      <p class="rm-src">${x.cut ? `${esc(T('일부만 보여 드려요. 나머지는 원문에서 볼 수 있어요.'))} ` : ''}${outLink(x.url, T('원문에서 보기 ↗'))}</p></div>`).join('');
+  }
+  async function showReadmeGuide(it) {
+    const fBox = $('#rmFeatures'), uBox = $('#rmUsage');
+    const readme = `https://github.com/${it.id}#readme`;
+    const fallback = [outLink(readme, T('README 원문 ↗')), it.homepage ? outLink(it.homepage, T('공식 사이트 ↗')) : ''].filter(Boolean).join(' · ');
+    const none = msg => `<p class="rm-none">${esc(msg)}</p><p>${fallback}</p>`;
+    let g;
+    try { g = await guideData(it.id); }
+    catch (e) { fBox.innerHTML = uBox.innerHTML = none(e.message); return; }
+    fBox.innerHTML = g.features.length ? guideBlock(g.features)
+      : it.features.length ? `<p>${fallback}</p>` : none(T('README에서 기능을 설명한 부분을 찾지 못했어요. 원문에서 확인해 주세요.'));
+    const docs = g.docs.length ? `<p class="rm-label">${esc(T('README에 적힌 문서 링크'))}</p><ul>${g.docs.map(d => `<li>${outLink(d.url, d.label)}</li>`).join('')}</ul>` : '';
+    uBox.innerHTML = `<p class="rm-warn">${esc(T('병원 PC에서는 먼저 전산 담당자의 허락을 받으세요. 환자 정보는 절대 넣지 마세요.'))}</p>`
+      + (g.usage.length ? guideBlock(g.usage) + docs
+        : `<p class="rm-none">${esc(T('README에서 ‘사용방법’ 부분을 찾지 못했어요. 지어내서 적지 않고 원문 링크를 안내해 드려요.'))}</p>${docs}<p>${fallback}</p>`);
+  }
+
   async function readmeCommands(id) {
-    const res = await fetch(`https://raw.githubusercontent.com/${id}/HEAD/README.md`);
-    if (!res.ok) throw new Error(T('README를 불러오지 못했어요 ({s})', { s: res.status }));
-    const text = await res.text();
+    const { text } = await loadReadme(id);
     const found = [];
     let inCode = false;
     for (const line of text.split(/\r?\n/)) {
@@ -759,8 +840,20 @@
       if (!json.items.length) st.innerHTML += '<br>' + esc(T('결과가 없어요. 키워드를 영어로 바꾸거나 기간·최소 별 조건을 넓혀 보세요.'));
     } catch (e) { st.innerHTML = `<span class="err">${esc(e.message)}</span>`; }
   }
+  const LIVE = new Map(); // 색인에 없는 실시간 결과 (상세창용)
+  function keepLive(r) {
+    const it = {
+      id: r.full_name, name: r.name, cat: 'other', summary: r.description || T('(설명 없음)'), features: [], tags: [], platforms: [],
+      install: null, difficulty: 0, requires: [], goals: [], audience: [], description: '', stars: r.stargazers_count, forks: r.forks_count,
+      created: r.created_at, pushed: r.pushed_at, license: r.license?.spdx_id ?? null, language: r.language, topics: r.topics || [],
+      homepage: /^https?:\/\//i.test(r.homepage || '') ? r.homepage : '', archived: !!r.archived, issues: r.open_issues_count, auto: true, live: true,
+    };
+    it._status = statusOf(it);
+    LIVE.set(it.id.toLowerCase(), it);
+  }
   function liveCard(r) {
     const cat = BY_ID.get(r.full_name.toLowerCase());
+    if (!cat) keepLive(r);
     const vel = r.stargazers_count / Math.max(1, days(r.created_at));
     return `<article class="card">
       <div class="card-head">
@@ -785,7 +878,8 @@
         <span>${esc(r.license?.spdx_id && r.license.spdx_id !== 'NOASSERTION' ? r.license.spdx_id : T('라이선스 확인'))}</span>
       </div>
       <div class="card-actions">
-        ${cat ? `<button class="btn primary" data-open="${esc(cat.id)}">${esc(T('상세·설치법'))}</button>` : `<a class="btn primary" href="${esc(r.html_url)}" target="_blank" rel="noopener" style="color:#fff">GitHub ↗</a>`}
+        <button class="btn primary" data-open="${esc(cat ? cat.id : r.full_name)}">${esc(T('기능·설치·사용법'))}</button>
+        ${cat ? '' : `<a class="btn" href="${esc(r.html_url)}" target="_blank" rel="noopener">GitHub ↗</a>`}
         <span data-wrap><button class="btn" data-readme-inline="${esc(r.full_name)}">${esc(T('설치 명령 찾기'))}</button></span>
       </div>
     </article>`;
@@ -853,7 +947,7 @@
 
   // 위임 클릭
   document.addEventListener('click', e => {
-    const t = e.target.closest('[data-open],[data-fav],[data-copy],[data-goal],[data-uncmp],.af,[data-sort],[data-readme],[data-readme-inline],[data-example]');
+    const t = e.target.closest('[data-open],[data-fav],[data-copy],[data-goal],[data-uncmp],.af,[data-sort],[data-readme],[data-readme-inline],[data-example],[data-jump]');
     if (!t) return;
     if (t.dataset.example) { state.q = t.dataset.example; $('#q').value = state.q; render(); return; }
     if (t.dataset.open) { openDetail(t.dataset.open); return; }
@@ -862,7 +956,8 @@
       if (t.closest('#modalBody') && t.classList.contains('btn')) t.textContent = favs.has(t.dataset.fav) ? T('★ 즐겨찾기됨') : T('☆ 즐겨찾기');
       return;
     }
-    if (t.dataset.copy) { copy(t.dataset.copy); return; }
+    if (t.dataset.copy) { copy(t.dataset.copy, t.closest('.rm-code') ? T('복사했어요') : ''); return; }
+    if (t.dataset.jump) { $(`#${t.dataset.jump}`)?.scrollIntoView({ behavior: 'smooth', block: 'start' }); return; }
     if (t.dataset.goal) { const g = t.dataset.goal; state.goals.has(g) ? state.goals.delete(g) : state.goals.add(g); render(); return; }
     if (t.dataset.uncmp) { toggleCompare(t.dataset.uncmp, false); return; }
     if (t.dataset.readme) { showReadmeCommands(t); return; }
