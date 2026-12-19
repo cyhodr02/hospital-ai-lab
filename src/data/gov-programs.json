@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-18T06:58:45.012Z",
+  "updatedAt": "2026-12-19T00:57:12.260Z",
   "items": [
+    {
+      "title": "조기발견부터 돌봄까지, 2027년 장애아동·가족 지원 사업 성과 공유",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493000&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-18T01:35:00.000Z",
+      "summary": ""
+    },
     {
       "title": "의료용 마약류 안전사용을 위한 정보의 공고 안내",
       "link": "https://www.kha.or.kr/kha_home/notice_list.do?mode=view&articleNo=47890",
@@ -274,5 +281,6 @@
       "pubDate": "2026-11-19T02:47:00.000Z",
       "summary": ""
     }
-  ]
+  ],
+  "source": "보건복지부"
 }
