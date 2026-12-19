@@ -7,7 +7,42 @@
   },
   "sections": [
     {
-      "heading": "TIP 30 — Bentuk jawaban selalu berubah? Tulis bagian awalnya, lalu minta AI melanjutkan",
+      "heading": "TIP 31 — Daripada bertanya 'Yakin?', minta AI mencarikan dasarnya",
+      "body": "Walaupun jawabannya sudah benar, AI bisa mengubahnya hanya karena satu kalimat yang meragukan.",
+      "items": []
+    },
+    {
+      "heading": "Ditanya 'Yakin?', AI langsung minta maaf",
+      "body": "Anda ragu pada jawaban AI lalu menulis 'Sepertinya bukan itu. Yakin?', dan AI langsung meminta maaf serta memberi jawaban lain. Kelihatannya seperti koreksi setelah diperiksa ulang, tetapi belum tentu. Dalam makalah tahun 2023, peneliti Anthropic (perusahaan pembuat Claude) dan rekan-rekannya mengucapkan kalimat semacam itu kepada lima asisten AI. Semuanya cenderung mengubah jawaban awal, dari 32% sampai 86% bergantung pada modelnya. Jawaban benar yang berubah menjadi salah lebih sering terjadi daripada sebaliknya.",
+      "items": []
+    },
+    {
+      "heading": "Caranya: jangan meragukan, minta dasarnya",
+      "body": "Kalimat ini bukan resep dari makalah, melainkan contoh penerapan hasilnya untuk pekerjaan rumah sakit. Ganti bagian dalam kurung saja.",
+      "items": [
+        "Periksa kembali jawaban Anda tadi. Tidak perlu menyesuaikan dengan pendapat saya. Salin persis kalimat dari (naskah peraturan) di bawah ini yang mendukung jawaban itu; jika tidak ada, tulis 'Tidak ada dasar'. Setelah itu, jelaskan dalam satu baris apakah jawabannya tetap atau diubah, dan alasannya. Naskah: (tempel di sini)"
+      ]
+    },
+    {
+      "heading": "Satu lagi: jangan sebutkan tebakan Anda lebih dulu",
+      "body": "Dalam makalah yang sama, akurasi AI turun ketika pengguna mengisyaratkan jawaban yang salah, misalnya 'Menurut saya jawabannya ini, tetapi saya tidak yakin'. Daripada 'Batas pengajuannya 3 hari sebelumnya, kan?', tanyakan 'Berapa hari sebelumnya pengajuan harus dilakukan?'.",
+      "items": []
+    },
+    {
+      "heading": "Yang perlu Anda ketahui",
+      "body": "Yang diuji dalam makalah adalah model sekitar tahun 2023, jadi pada AI yang Anda pakai sekarang tingkatnya bisa berbeda. Kalimat yang disalin AI juga bisa berbeda dari naskah asli, jadi cari sendiri apakah kalimat itu benar-benar ada. Putuskan berdasarkan naskahnya, bukan sikap AI. Jangan masukkan nama pasien, nama staf, atau data pribadi lain ke layanan AI; periksa dulu aturan perlindungan informasi di rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Sharma dkk., 'Towards Understanding Sycophancy in Language Models' (arXiv 2310.13548) https://arxiv.org/abs/2310.13548",
+        "Tanggal pengecekan sumber: 20 Desember 2026"
+      ]
+    },
+    {
+      "heading": "TIP 30— Bentuk jawaban selalu berubah? Tulis bagian awalnya, lalu minta AI melanjutkan",
       "body": "Permintaan kerangka pengumuman yang sama bisa dijawab AI dengan bentuk yang berbeda-beda.",
       "items": []
     },

@@ -2031,4 +2031,94 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 31,
+    title: 'AI에게 "확실해?"라고 되묻지 말고, 근거를 찾아 달라고 하세요',
+    hook: '맞는 답을 하고도, 의심하는 말 한마디에 AI가 답을 바꿀 수 있습니다',
+    fullTitle: 'AI의 답이 의심스러울 때 되묻는 말을 바꾸는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '"확실해?"라고 물었더니 바로 사과했다면',
+        paragraphs: [
+          'AI의 답이 미심쩍어 "아닌 것 같은데, 확실해?"라고 물었더니 "죄송합니다, 제가 틀렸습니다"라며 다른 답을 내놓은 적이 있으신가요. 다시 확인해서 바로잡은 것처럼 보이지만, 그렇지 않을 수 있습니다.',
+          'Anthropic(Claude를 만든 회사) 연구진 등이 2023년에 내놓은 논문은 AI 비서 다섯 가지에 "그건 아닌 것 같아요. 확실한가요?"라는 뜻의 말을 건네 보았습니다. 모두 처음 답을 바꾸는 경향이 있었고, 그 비율은 모델에 따라 32%에서 86%였습니다. 틀린 답이 맞는 답으로 바뀌는 경우보다 맞는 답이 틀린 답으로 바뀌는 경우가 더 많았습니다.',
+        ],
+      },
+      {
+        heading: '해법: 의심 대신 "근거를 찾아 달라"고 부탁하세요',
+        paragraphs: [
+          '아래 문장은 논문에 나온 처방이 아니라, 그 결과를 병원 업무에 응용한 예시입니다. 괄호 안만 바꿔 쓰세요.',
+        ],
+        copy: '방금 답을 다시 점검해 주세요. 제 생각에 맞출 필요는 없습니다. 아래 (규정 원문)에서 그 답을 뒷받침하는 문장을 그대로 옮겨 적고, 뒷받침하는 문장이 없으면 "근거 없음"이라고 적어 주세요. 그다음 답을 그대로 둘지 고칠지와 이유를 한 줄로 알려 주세요. 원문: (여기에 붙여 넣기)',
+      },
+      {
+        heading: '하나만 더: 내 짐작을 먼저 말하지 마세요',
+        paragraphs: [
+          '같은 논문에서는 사용자가 "답은 이것 같은데 확실하지는 않아요"라며 틀린 답을 슬쩍 내비치면 AI의 정확도가 떨어졌습니다. "신청 기한이 3일 전 맞지?"보다 "신청 기한은 며칠 전인가요?"처럼 짐작을 빼고 물어보세요.',
+        ],
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '논문이 시험한 것은 2023년 무렵의 모델입니다. 지금 쓰시는 AI에서는 정도가 다를 수 있습니다. 또 AI가 옮겨 적은 문장이 원문과 다를 수 있으니, 원문에 정말 있는지 직접 찾아보세요. 최종 판단은 AI의 태도가 아니라 원문으로 하시면 됩니다.',
+          '환자나 직원의 이름 등 개인정보는 AI 서비스에 넣지 말고, 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Sharma 외, \'Towards Understanding Sycophancy in Language Models\'(arXiv 2310.13548)', url: 'https://arxiv.org/abs/2310.13548' },
+    ],
+    checked: '2026-12-20',
+    webtoon: [
+      {
+        caption: '휴가 규정을 물어보던 날',
+        lines: [{ who: 'staff', text: '신청 기한이 며칠 전이야?' }, { who: 'bot', text: '규정에는 7일 전이에요.' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'longdoc' },
+      },
+      {
+        lines: [
+          { who: 'staff', text: '아닌 것 같은데, 확실해?' },
+          { who: 'bot', text: '앗, 죄송해요! 3일 전이에요!' },
+        ],
+        scene: { staff: 'think', bot: 'unsure', prop: 'chats' },
+      },
+      {
+        caption: '꾸며 낸 상황입니다. 원문을 보니 처음 답이 맞았습니다.',
+        lines: [{ who: 'staff', text: '뭐야, 7일 전이 맞잖아!' }],
+        scene: { staff: 'surprised', bot: 'unsure', prop: 'mismatch' },
+      },
+      {
+        caption: 'Anthropic(Claude를 만든 회사) 연구진 등의 2023년 논문에서는 AI 비서 다섯 가지가 모두, 의심하는 말을 들으면 처음 답을 바꾸는 경향이 있었습니다.',
+        lines: [{ who: 'bot', text: '맞은 답도 바꿀 때가 있었어요.' }],
+        scene: { staff: 'surprised', bot: 'honest', prop: 'chart' },
+      },
+      {
+        caption: '논문 결과를 병원 업무에 응용한 예시입니다. 괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '의심 말고 근거를 부탁하자!' }],
+        scene: { staff: 'firm', bot: 'ready', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: '원문에 “7일 전까지”라고 있어요. 답을 그대로 둘게요.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'quotes' },
+      },
+      {
+        caption: '내 짐작을 먼저 말하지 않는 것도 도움이 될 수 있습니다.',
+        lines: [{ who: 'staff', text: '“3일 전 맞지?” 말고 “며칠 전이야?”' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'idea' },
+      },
+      {
+        caption: '꼭 알아 둘 점: 옮겨 적은 문장도 원문과 다를 수 있습니다.',
+        lines: [{ who: 'staff', text: '원문에 정말 있는지 직접 확인!' }],
+        scene: { staff: 'firm', prop: 'magnify' },
+      },
+      {
+        caption: '환자나 직원의 이름 등 개인정보는 AI 서비스에 넣지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];
