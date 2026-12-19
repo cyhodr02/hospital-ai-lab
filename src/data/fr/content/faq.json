@@ -110,5 +110,12 @@
     "sources": [
       "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
     ]
+  },
+  {
+    "question": "Une certification RGPD du fournisseur réduit-elle la responsabilité de l’hôpital ?",
+    "answer": "Non. L’article 42, paragraphe 4, du RGPD précise qu’une certification ne diminue pas la responsabilité du responsable du traitement ni du sous-traitant. Une certification approuvée peut servir d’élément pour démontrer les garanties d’un sous-traitant (article 28, paragraphe 5). Vérifiez son périmètre et sa durée de validité, de trois ans au maximum. Il s’agit d’une information générale, pas d’un conseil juridique.",
+    "sources": [
+      "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4"
+    ]
   }
 ]

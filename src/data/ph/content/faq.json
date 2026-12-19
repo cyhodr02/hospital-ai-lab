@@ -132,5 +132,12 @@
     "sources": [
       "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
     ]
+  },
+  {
+    "question": "May parusa ba kapag itinago ang data breach na may datos ng kalusugan ng pasyente?",
+    "answer": "Oo. Ayon sa Section 30 ng Data Privacy Act, may parusa sa taong alam ang security breach at ang tungkuling ipaalam ito sa National Privacy Commission ayon sa Section 20(f), pero sinadya o dahil sa pagkukulang ay itinago ito: pagkakakulong na isang taon at anim na buwan hanggang limang taon, at multang PHP 500,000 hanggang PHP 1,000,000. Pangkalahatang impormasyon ito at hindi legal advice.",
+    "sources": [
+      "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
+    ]
   }
 ]

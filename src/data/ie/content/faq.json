@@ -110,5 +110,12 @@
     "sources": [
       "https://www.dataprotection.ie/sites/default/files/uploads/2023-04/Records%20of%20Processing%20Activities%20%28RoPA%29%20under%20Article%2030%20GDPR.pdf"
     ]
+  },
+  {
+    "question": "Do hospitals have to record the unique device identifier of every device?",
+    "answer": "Not for every device, according to HPRA’s guide of 28 October 2026. Hospitals are required to keep the UDI information for Class III implantable devices they have been supplied with, preferably electronically. HPRA encourages capturing it for all classes and says hospitals should be able to track and trace devices in use. UDI requirements do not apply to legacy devices. The guide is not a legal interpretation.",
+    "sources": [
+      "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/sur-g0054-guide-to-verifying-device-compliance-information-v1.pdf"
+    ]
   }
 ]

@@ -99,5 +99,12 @@
     "sources": [
       "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
     ]
+  },
+  {
+    "question": "What should staff still be able to do if the AI tool is unavailable?",
+    "answer": "AIHGle 2.0 says healthcare professionals must maintain proficiency in contingency and containment measures, especially where AI is relied on as standard practice. That includes understanding fail-safe mechanisms and keeping the skills for workflows without AI, so care can continue (section 7.2.4). A short written manual version and an occasional drill are practical steps we suggest. This is general information, not legal advice.",
+    "sources": [
+      "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
+    ]
   }
 ]

@@ -113,5 +113,12 @@
     "sources": [
       "https://www.dha.gov.ae/uploads/082022/Artificial%20Intelligence%20Policy20228457.pdf"
     ]
+  },
+  {
+    "question": "What should our connected device inventory record in Abu Dhabi?",
+    "answer": "The DoH medical device cybersecurity guideline (DOH/GL/0000002397/24), effective January 2027, asks for a comprehensive inventory of all medical devices used in the facility, including software and firmware versions, operating system, IP and MAC addresses and network configuration, updated regularly (section 3.4.1). Naming one owner for the list is a practical step we suggest. This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx"
+    ]
   }
 ]

@@ -119,5 +119,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "After an AI pilot, must we erase data that another law requires us to keep?",
+    "answer": "Not on that ground. Section 8(7) of the DPDP Act requires a data fiduciary to erase personal data, and to have its processor erase it, unless retention is necessary for compliance with a law in force. Section 17 also sets out exemptions. List what you keep, name the law behind each item and set a review date. Check which provisions are in force with your compliance lead. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]
