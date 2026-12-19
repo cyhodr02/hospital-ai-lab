@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-19T10:41:57.327Z",
+  "updatedAt": "2026-12-19T11:41:44.768Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "의료데이터 활용의 문 넓힌다…디지털 헬스케어법 제정 추진",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424596",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-19T20:25:19.000Z"
+    },
     {
       "title": "신약개발 현장에 'AI 과학자'…릴리의 새로운 실험",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424591",
@@ -6385,12 +6391,6 @@
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172250",
       "source": "메디칼타임즈",
       "pubDate": "2026-12-01T01:02:28.000Z"
-    },
-    {
-      "title": "미래 의료환경 대비, 의료 AI·의료데이터 활용 성과 공유 및 활성화 위한 협력 방안 논의",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492736&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-12-01T00:35:00.000Z"
     }
   ]
 }
