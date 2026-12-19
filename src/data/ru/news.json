@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-18T21:07:49.294Z",
-  "source": "Медвестник · Vademecum · CNews · iXBT · Doctor Piter · Ведомости · Фармвестник · Росздравнадзор",
+  "updatedAt": "2026-12-19T06:04:25.104Z",
+  "source": "Медвестник · Vademecum · Doctor Piter · CNews · iXBT · Ведомости · Фармвестник · Росздравнадзор",
   "items": [
+    {
+      "title": "ИИ в здравоохранении. Дайджест Vademecum за 14–19 декабря 2026 года",
+      "link": "https://vademec.ru/news/2026/12/19/ii-v-zdravookhranenii-daydzhest-vademecum-za-14-19-dekabrya-2026-goda/",
+      "source": "Vademecum",
+      "pubDate": "2026-12-19T05:00:00.000Z"
+    },
     {
       "title": "Google выпустила EmbeddingGemma Biomed — открытую биомедицинскую ИИ-модель, которая работает без интернета",
       "link": "https://www.ixbt.com/news/2026/12/18/google-vypustila-embeddinggemma-biomed-otkrytuiu-biomedicinskuiu-ii-model-kotoraia-rabotaet-bez-interneta.html",
@@ -799,12 +805,6 @@
       "link": "https://medvestnik.ru/content/news/ekspert-nazvala-shest-scenariev-razvitiya-zdravoohraneniya-s-ii.html",
       "source": "Медвестник",
       "pubDate": "2026-11-19T09:00:00.000Z"
-    },
-    {
-      "title": "НИУ ВШЭ — Санкт-Петербург проведет промышленные испытания собственной ИИ-системы для диагностики двигателей",
-      "link": "https://www.cnews.ru/news/line/2026-11-19_niu_vshe_sankt-peterburg",
-      "source": "CNews",
-      "pubDate": "2026-11-19T05:28:00.000Z"
     }
   ]
 }
