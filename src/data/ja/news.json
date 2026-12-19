@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T04:22:30.925Z",
+  "updatedAt": "2026-12-19T07:33:27.808Z",
   "source": "CBnews・厚生労働省・デジタル庁",
   "items": [
     {
@@ -507,13 +507,6 @@
       "link": "https://www.mhlw.go.jp/stf/newpage_77540.html",
       "source": "厚生労働省",
       "pubDate": "2026-11-19T07:58:00.000Z"
-    },
-    {
-      "title": "医薬品供給情報システムに不正アクセス 厚労省-企業担当者の情報漏えいの可能性",
-      "link": "https://www.cbnews.jp/news/entry/20261119130806",
-      "source": "CBnews",
-      "pubDate": "2026-11-19T04:45:00.000Z",
-      "tier": "B"
     }
   ]
 }
