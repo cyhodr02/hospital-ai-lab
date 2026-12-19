@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T05:11:40.673Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · TechCrunch · WIRED · Radiology Business · NPR · NEJM AI · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-19T06:09:22.236Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · TechCrunch · NEJM AI · Radiology Business · WIRED · NPR · The Guardian · JAMA Network",
   "items": [
     {
       "title": "PwC’s 2027 Health Services Deals Outlook Says the Next Winners Will Be Portfolio Editors Amid a 9% Medical Cost Trend",
@@ -1681,12 +1681,6 @@
       "link": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/ai-enabled-radiology-practice-raises-100m-growth-capital",
       "source": "Radiology Business",
       "pubDate": "2026-11-19T08:56:56.000Z"
-    },
-    {
-      "title": "FDA-Authorized AI/ML Tool for Sepsis Prediction: Development and Validation",
-      "link": "https://ai.nejm.org/doi/full/10.1056/AIx2601439?af=R&rss=currentIssue",
-      "source": "NEJM AI",
-      "pubDate": "2026-11-19T06:00:00.000Z"
     }
   ]
 }
