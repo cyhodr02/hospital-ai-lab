@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T06:16:52.178Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · ZDNet France · 20 Minutes · Le Parisien · Hospimedia · Egora · France 24 · Sud Ouest · Ouest-France · Libération · franceinfo · Les Échos",
+  "updatedAt": "2026-12-19T07:33:13.938Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · Hospimedia · Egora · 20 Minutes · Le Parisien · Les Échos · France 24 · Sud Ouest · Ouest-France · Libération · franceinfo",
   "items": [
     {
       "title": "Aux urgences, la période des fêtes de fin d’année va être « très difficile » selon le syndicat Samu-Urgences de France",
@@ -680,12 +680,6 @@
       "link": "https://www.zdnet.fr/actualites/zd-tech-lia-z-atlas-la-solution-choc-dibm-pour-moderniser-ses-mainframes-507403.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-11-19T08:11:54.000Z"
-    },
-    {
-      "title": "Améliorer la qualité des datas en santé exige un effort collectif",
-      "link": "http://www.infirmiers.com/services/cadre-de-sante/ameliorer-la-qualite-des-datas-en-sante-exige-un-effort-collectif",
-      "source": "Infirmiers.com",
-      "pubDate": "2026-11-19T07:12:05.000Z"
     }
   ]
 }
