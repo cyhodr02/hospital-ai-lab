@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-18T19:31:30.648Z",
-  "total": 134,
-  "ok": 111,
+  "checkedAt": "2026-12-19T19:25:53.118Z",
+  "total": 137,
+  "ok": 114,
   "unknown": 23,
   "unknownList": [
     {
@@ -37,10 +37,6 @@
       "status": 503
     },
     {
-      "url": "https://habr.com/ru/articles/1099004/",
-      "status": 403
-    },
-    {
       "url": "https://www.vademec.ru/news/2026/10/01/molodye-lyudi-zadayushchie-ii-voprosy-o-zdorove-chashche-pokazyvayut-priznaki-trevogi-i-depressii/",
       "status": 0
     },
@@ -49,11 +45,15 @@
       "status": 0
     },
     {
-      "url": "https://www.vademec.ru/news/2026/10/26/meta-analiz-kontrol-vracha-za-klinicheskim-ii-ne-garantiruet-bezopasnost/",
-      "status": 0
+      "url": "https://habr.com/ru/articles/1099004/",
+      "status": 403
     },
     {
       "url": "https://www.vademec.ru/news/2026/10/28/issledovanie-75-meditsinskikh-ii-otvetov-soderzhat-farm-brend/",
+      "status": 0
+    },
+    {
+      "url": "https://www.vademec.ru/news/2026/10/26/meta-analiz-kontrol-vracha-za-klinicheskim-ii-ne-garantiruet-bezopasnost/",
       "status": 0
     },
     {
@@ -69,11 +69,11 @@
       "status": 0
     },
     {
-      "url": "https://vademec.ru/news/2026/11/11/tsniioiz-predstavil-metodicheskie-rekomendatsii-po-vnedreniyu-medizdeliy-s-ii/",
+      "url": "https://vademec.ru/news/2026/11/14/ii-v-zdravookhranenii-daydzhest-vademecum-za-9-14-noyabrya-2026-goda/",
       "status": 0
     },
     {
-      "url": "https://vademec.ru/news/2026/11/14/ii-v-zdravookhranenii-daydzhest-vademecum-za-9-14-noyabrya-2026-goda/",
+      "url": "https://vademec.ru/news/2026/11/11/tsniioiz-predstavil-metodicheskie-rekomendatsii-po-vnedreniyu-medizdeliy-s-ii/",
       "status": 0
     },
     {
@@ -85,11 +85,11 @@
       "status": 0
     },
     {
-      "url": "https://www.vademec.ru/news/2026/11/20/uchenye-predlozhili-novuyu-model-otsenki-tsifrovoy-zrelosti-medorganizatsiy/",
+      "url": "https://vademec.ru/news/2026/11/21/ii-v-zdravookhranenii-daydzhest-vademecum-za-16-21-noyabrya-2026-goda/",
       "status": 0
     },
     {
-      "url": "https://vademec.ru/news/2026/11/21/ii-v-zdravookhranenii-daydzhest-vademecum-za-16-21-noyabrya-2026-goda/",
+      "url": "https://www.vademec.ru/news/2026/11/20/uchenye-predlozhili-novuyu-model-otsenki-tsifrovoy-zrelosti-medorganizatsiy/",
       "status": 0
     },
     {
