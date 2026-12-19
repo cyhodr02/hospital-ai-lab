@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-18T22:42:13.903Z",
+  "updatedAt": "2026-12-19T06:56:45.917Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "ИИ-агент OpenAI Skydive для управления ПК «со скоростью мысли» добрался до Windows",
+      "link": "https://3dnews.ru/1152851/iiagent-openai-skydive-dlya-upravleniya-pk-so-skorostyu-misli-dobralsya-do-windows",
+      "source": "3DNews",
+      "pubDate": "2026-12-19T06:35:00.000Z"
+    },
     {
       "title": "ChatGPT научился видеть и слышать одновременно — OpenAI представила голосовую модель GPT-Live-1.2",
       "link": "https://3dnews.ru/1152841/chatgpt-nauchilsya-videt-i-slishat-odnovremenno-openai-predstavila-golosovuyu-model-gptlive12",
@@ -1795,12 +1801,6 @@
       "link": "https://habr.com/ru/companies/bothub/articles/1116060/?utm_campaign=1116060&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-04T16:35:20.000Z"
-    },
-    {
-      "title": "Скачать локальный ИИ: Ollama, LM Studio, Jan или llama.cpp. Что выбрать компании в 2027 году для внедрения ИИ",
-      "link": "https://habr.com/ru/companies/speshu_ai/articles/1116074/?utm_campaign=1116074&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-04T15:44:06.000Z"
     }
   ]
 }
