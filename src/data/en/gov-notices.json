@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-17T10:01:49.217Z",
+  "updatedAt": "2026-12-19T09:51:54.783Z",
   "items": [
+    {
+      "title": "Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System",
+      "link": "https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and",
+      "pubDate": "2026-12-21",
+      "kind": "HHS",
+      "status": "Final rule",
+      "source": "federalregister.gov",
+      "eoNumber": "2026-25943"
+    },
     {
       "title": "Medical Devices; Clinical Chemistry and Clinical Toxicology Devices; Classification of the Integrated Continuous Glucose Monitoring System With Sensor Containing Dexamethasone (or One of Its Ester Forms)",
       "link": "https://www.federalregister.gov/documents/2026/12/17/2026-25662/medical-devices-clinical-chemistry-and-clinical-toxicology-devices-classification-of-the-integrated",
@@ -320,7 +329,7 @@
       "title": "Medical Devices; Exemption From Premarket Notification: Radiology Computer-Aided Detection and/or Diagnosis Devices and Computer-Aided Triage and Notification Devices",
       "link": "https://www.federalregister.gov/documents/2026/09/17/2026-19074/medical-devices-exemption-from-premarket-notification-radiology-computer-aided-detection-andor",
       "pubDate": "2026-09-17",
-      "kind": "HHS",
+      "kind": "FDA",
       "status": "Final rule",
       "source": "federalregister.gov",
       "eoNumber": "2026-19074"
@@ -329,7 +338,7 @@
       "title": "Medical Devices; Cardiovascular Devices; Classification of the Cardiovascular Machine Learning-Based Notification Software",
       "link": "https://www.federalregister.gov/documents/2026/09/11/2026-18612/medical-devices-cardiovascular-devices-classification-of-the-cardiovascular-machine-learning-based",
       "pubDate": "2026-09-11",
-      "kind": "HHS",
+      "kind": "FDA",
       "status": "Final rule",
       "source": "federalregister.gov",
       "eoNumber": "2026-18612"
