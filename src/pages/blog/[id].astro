@@ -177,6 +177,16 @@ const blogPosting = {
         <Content />
       </div>
 
+      <img
+        class="post-cover"
+        src={withBase(ogImagePath)}
+        alt={post.data.title}
+        width="1200"
+        height="630"
+        loading="lazy"
+        style="display:block;width:100%;max-width:480px;height:auto;margin:2rem 0;border-radius:12px"
+      />
+
       <footer class="post-foot">
         <a href={withBase('/blog/')}>← 블로그 목록으로</a>
       </footer>

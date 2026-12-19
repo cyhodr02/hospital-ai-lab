@@ -23,7 +23,7 @@ for (const it of items) {
 }
 const count = (kind: string) => items.filter((i) => i.kind === kind).length;
 
-const title = 'Updates: AI news, new federal documents, videos and articles';
+const title = 'Healthcare AI updates: AI news and new federal documents';
 const description = `AI news, new federal documents from the Federal Register, videos and articles added in the last ${DAYS} days, by date. Collected automatically and checked daily.`;
 const latest = items.length ? new Date(items[0].date) : undefined;
 const siteRoot = Astro.site ? Astro.site.href.replace(/\/$/, '') : 'https://hospital-ai-lab.com';
