@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-18T03:15:26.954Z",
+  "updatedAt": "2026-12-19T03:10:46.486Z",
   "items": [
+    {
+      "title": "Revoir le webinaire - La procédure de sanction simplifiée",
+      "link": "https://www.cnil.fr/fr/webinaire-sanction-simplifiee",
+      "pubDate": "2026-12-18",
+      "kind": "Actualité CNIL",
+      "status": "CNIL"
+    },
+    {
+      "title": "Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL",
+      "link": "https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales",
+      "pubDate": "2026-12-18",
+      "kind": "Actualité CNIL",
+      "status": "CNIL"
+    },
     {
       "title": "Ordre du jour de la séance plénière du 17 décembre 2026",
       "link": "https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-17-decembre-2026",
