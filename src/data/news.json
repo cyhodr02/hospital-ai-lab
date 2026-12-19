@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:41:44.768Z",
+  "updatedAt": "2026-12-19T12:55:20.539Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
     {
@@ -110,7 +110,9 @@
       "title": "로킷헬스케어, UAE 챕터3와 AI 신장 재생 플랫폼 중동 진출 협력",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243854",
       "source": "라포르시안",
-      "pubDate": "2026-12-18T17:17:54.000Z"
+      "pubDate": "2026-12-18T17:17:54.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "제약바이오협, 이화여대와 AI 신약개발·전문인력 양성 협력",
@@ -204,7 +206,9 @@
       "title": "에이블테라퓨틱스, 인지 기능장애 선별 ‘스픽’ 상용화 단계 진입",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243840",
       "source": "라포르시안",
-      "pubDate": "2026-12-18T11:52:37.000Z"
+      "pubDate": "2026-12-18T11:52:37.000Z",
+      "popular": true,
+      "rank": 2
     },
     {
       "title": "김재승 고대구로병원 연구교수, 서울시의회 의장 표창 수상",
@@ -216,7 +220,9 @@
       "title": "메디컬에이아이, 스마트워치 심전도 기반 심부전 AI 연구 JACC 게재",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243828",
       "source": "라포르시안",
-      "pubDate": "2026-12-18T11:15:00.000Z"
+      "pubDate": "2026-12-18T11:15:00.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "김한구 중앙대병원 교수, 복지부장관 표창 수상",
@@ -298,7 +304,9 @@
       "title": "엔티엘헬스케어, AI 자궁경부암 검진 기술 美 특허 등록",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243818",
       "source": "라포르시안",
-      "pubDate": "2026-12-18T09:33:39.000Z"
+      "pubDate": "2026-12-18T09:33:39.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "명지병원-액티메디, AI 기반 진료기록 자동화·임상데이터 활용 협력",
