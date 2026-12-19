@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T08:23:37.142Z",
+  "updatedAt": "2026-12-19T09:19:11.055Z",
   "source": "The Star · MLex · The Straits Times · Rappler · PBS · MLQ.ai · actionnetwork.org · Gulf News · BitPinas · Dugout Philippines · BusinessWorld · The Manila Times",
   "items": [
     {
@@ -519,6 +519,12 @@
       "pubDate": "2026-11-17T00:32:00.000Z"
     },
     {
+      "title": "Regulating AI will be a top priority for congressional Democrats in the new year",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTTBVZDJ4ZEZTT3MyalZsY3kxdDdnRGhka2ctS1pmMzFBV2xWV0M1aHQ5NVZpdUdQUHZhUVVyRjBmNmhNbXVMYU16NkpyQ0NjdDhuQ2hIX2N3ZnJ2cFJocVAxV21iSlF3ZjFGNmxMVjd4c3dLYzNTTjcwNGlXbFVmaTREY0tmSFZSOTZ2clNPN1poTHVLY29IbmJFM2NHWGdQRFZEUmpsTXlBNzdMZWZZY0ktb3o2STMyWGVzVFUzVU1MeGNBYnhr?oc=5",
+      "source": "NPR",
+      "pubDate": "2026-11-16T08:00:00.000Z"
+    },
+    {
       "title": "Marcos Signs Executive Order 131 Establishing National AI Council, Governance Framework",
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpRjdkSF8zQXJqUjI4eDZKeS1pUjJzLUVWZkVBZmlHYm4taDBVam9rQUNwdXkyMGxEWF9nZXVEOW5yVzRranFIXzJkNnRvaXIzUDZBUA?oc=5",
       "source": "BitPinas",
@@ -546,12 +552,6 @@
       "title": "PH businesses behind the curve on AI maturity – report",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOR2RIeTVLZF9wb1B2YndpQjJqblUtOEJ6TjZsYkIyM3lGRm9hVHRXV1NpcEl1ZkotMFlrYUd2S3I0MmlkOXRPSS1nYTJrVDJ6a0w2MTBDZGdod013VG05Qy1iTFhvNHZSLWRQVU5falc2WV8zbzNCTDQ1ek0xRzJLV2pXcmY?oc=5",
       "source": "Rappler",
-      "pubDate": "2026-11-16T08:00:00.000Z"
-    },
-    {
-      "title": "Regulating AI will be a top priority for congressional Democrats in the new year",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTTBVZDJ4ZEZTT3MyalZsY3kxdDdnRGhka2ctS1pmMzFBV2xWV0M1aHQ5NVZpdUdQUHZhUVVyRjBmNmhNbXVMYU16NkpyQ0NjdDhuQ2hIX2N3ZnJ2cFJocVAxV21iSlF3ZjFGNmxMVjd4c3dLYzNTTjcwNGlXbFVmaTREY0tmSFZSOTZ2clNPN1poTHVLY29IbmJFM2NHWGdQRFZEUmpsTXlBNzdMZWZZY0ktb3o2STMyWGVzVFUzVU1MeGNBYnhr?oc=5",
-      "source": "NPR",
       "pubDate": "2026-11-16T08:00:00.000Z"
     },
     {
@@ -645,15 +645,15 @@
       "pubDate": "2026-11-15T08:00:00.000Z"
     },
     {
-      "title": "President Marcos Establishes National AI Council via New Executive Order",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkh2YTFoZkZiNHVhY0VmcC1hb0ctQ19xbWZBcEVSb3dHTlg3dWFYc3A0am1RU0pvU0tOeEVPcVhqRkxvY2M0OGdnNDU0bkFWTHgtNFRGN2ttVjJTcThIQzUxWk5XaHMxTURxWldiRXIySGJYbHhUM1lzSXVjRjM0QkVkQ2lEOWxoYWNtTDU1aHdkSGJaR3FmSWhoQ0dfTUE?oc=5",
-      "source": "ManilaShaker",
-      "pubDate": "2026-11-15T08:00:00.000Z"
-    },
-    {
       "title": "President Marcos creates national AI council",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQlVEa2pkWWFCN1lHV0VfNWdGU1dqZEI3aHlRSWVWc1g2NlZkV0wxc1lqY0p2dHB6cGFTelpGS1M3aExyMFM5bEdjNnVlelBzZzRhLUFHcnIzZk5rR2Y1R2VLcUdyaWwtUnlKdl8yTVh0S0VDMEVFZFZ3T0poOVBjSU9mNWFHWDRSM21HWg?oc=5",
       "source": "Technobaboy",
+      "pubDate": "2026-11-15T08:00:00.000Z"
+    },
+    {
+      "title": "President Marcos Establishes National AI Council via New Executive Order",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSkh2YTFoZkZiNHVhY0VmcC1hb0ctQ19xbWZBcEVSb3dHTlg3dWFYc3A0am1RU0pvU0tOeEVPcVhqRkxvY2M0OGdnNDU0bkFWTHgtNFRGN2ttVjJTcThIQzUxWk5XaHMxTURxWldiRXIySGJYbHhUM1lzSXVjRjM0QkVkQ2lEOWxoYWNtTDU1aHdkSGJaR3FmSWhoQ0dfTUE?oc=5",
+      "source": "ManilaShaker",
       "pubDate": "2026-11-15T08:00:00.000Z"
     },
     {
