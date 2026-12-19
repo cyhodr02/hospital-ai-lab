@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-19T10:41:03.714Z",
+  "updatedAt": "2026-12-19T14:42:01.689Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Как превратить книгу в ИИ-агента, который применяет её идеи к вашим задачам",
+      "link": "https://habr.com/ru/articles/1122382/?utm_campaign=1122382&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-19T13:58:26.000Z"
+    },
+    {
+      "title": "[Перевод] Как внедрить ИИ-агентов в инфраструктуру и не сломать продакшен",
+      "link": "https://habr.com/ru/companies/otus/articles/1116068/?utm_campaign=1116068&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-19T13:12:14.000Z"
+    },
+    {
+      "title": "Может ли мой продукт развиваться без моего участия? Как AI-агенты меняют архитектуру SaaS",
+      "link": "https://habr.com/ru/articles/1122154/?utm_campaign=1122154&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-19T13:06:34.000Z"
+    },
+    {
+      "title": "Число взломов с помощью ИИ выросло в 91 раз — бизнес запасается консервами и возвращается к бумаге",
+      "link": "https://3dnews.ru/1152860/chislo-vzlomov-s-pomoshchyu-ii-viroslo-v-91-raz-biznes-zapasaetsya-konservami-i-vozvrashchaetsya-k-bumage",
+      "source": "3DNews",
+      "pubDate": "2026-12-19T11:59:00.000Z"
+    },
+    {
+      "title": "Anthropic запретит Claude помогать в создании новых ИИ-моделей — но для себя сделает исключение",
+      "link": "https://3dnews.ru/1152858/anthropic-zapretit-claude-pomogat-v-sozdanii-novih-iimodeley-no-dlya-sebya-sdelaet-isklyuchenie",
+      "source": "3DNews",
+      "pubDate": "2026-12-19T10:59:00.000Z"
+    },
     {
       "title": "M**a выпустила ИИ-модель, которая поместилась на одной GeForce RTX 4090 и обошла в тестах триллионные нейросети",
       "link": "https://3dnews.ru/1152854/meta-vipustila-iimodel-kotoraya-pomestilas-na-odnoy-geforce-rtx-4090-i-oboshla-v-testah-trillionnie-neyroseti",
@@ -1771,36 +1801,6 @@
       "link": "https://habr.com/ru/companies/otus/articles/1115682/?utm_campaign=1115682&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-05T13:02:57.000Z"
-    },
-    {
-      "title": "Китайские хакеры могут похитить новейшие ИИ-модели Anthropic и OpenAI, уверены эксперты",
-      "link": "https://3dnews.ru/1152234/kitayskie-hakeri-mogut-pohitit-noveyshie-iimodeli-anthropic-i-openai-uvereni-eksperti",
-      "source": "3DNews",
-      "pubDate": "2026-12-05T10:59:00.000Z"
-    },
-    {
-      "title": "Знаменитый закон Мёрфи применительно к ИИ",
-      "link": "https://habr.com/ru/articles/1116248/?utm_campaign=1116248&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-05T10:20:27.000Z"
-    },
-    {
-      "title": "AI ускорил разработку в 4 раза. Куда переехало узкое место",
-      "link": "https://habr.com/ru/articles/1116246/?utm_campaign=1116246&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-05T10:10:56.000Z"
-    },
-    {
-      "title": "Как мой AI-агент вывалил три шкафа логов и получил локальную память за 38 мс и «интуицию» за 0 токенов",
-      "link": "https://habr.com/ru/articles/1116180/?utm_campaign=1116180&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-05T07:36:30.000Z"
-    },
-    {
-      "title": "Что, если LLM-агент уже поддался Prompt Injection? Проверяем шесть конфигураций защиты",
-      "link": "https://habr.com/ru/articles/1116210/?utm_campaign=1116210&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-05T07:13:36.000Z"
     }
   ]
 }

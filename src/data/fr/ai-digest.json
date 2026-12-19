@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T10:43:35.387Z",
+  "updatedAt": "2026-12-19T14:45:18.486Z",
   "source": "Ouest-France·Le Monde·Numerama·Sud Ouest·ZDNet France·Les Échos·franceinfo·DSIH·Silicon.fr·France 24·Challenges·La Tribune·20 Minutes·Libération·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
@@ -207,12 +207,6 @@
       "pubDate": "2026-12-11T16:16:41.000Z"
     },
     {
-      "title": "Il fait un AVC, ChatGPT le détecte et lui conseille d’aller à l’hôpital",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWFRKaWRDX2ZaeEZCbzJVbjZUa1ZDNDlOYlNmNDhtbWpETF83b3B6UHVVMERGRnVvZGdTd0dTM191STlGc0wxQXJEZFhUOTZpcFFFZUZxcGhCVnVCM3AxYTFVYk5lNWI5bGhiLU9GTkVmcVdBNzlxLU9qdUQwUDJjNVhuSXQxMTR1STdLcnU3Rmszd1p3T0wyUkNSbjA0bzNYSFZhRXYtZHBidF9VSlF3dGdKOXp3RUVVYU1SQmhSTzU0Y0dVZjdsVlRFaFlBZw?oc=5",
-      "source": "20 Minutes",
-      "pubDate": "2026-12-11T13:02:00.000Z"
-    },
-    {
       "title": "L’utilisation de l’intelligence artificielle au travail peine à décoller, selon l’OCDE",
       "link": "https://www.lemonde.fr/economie/article/2026/12/11/l-utilisation-de-l-intelligence-artificielle-au-travail-peine-a-decoller-selon-l-ocde_6820699_3234.html",
       "source": "Le Monde",
@@ -223,6 +217,12 @@
       "link": "https://www.zdnet.fr/actualites/openai-veut-accelerer-la-recherche-en-sciences-de-la-vie-avec-une-ia-qui-analyse-des-molecules-509965.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-11T09:12:16.000Z"
+    },
+    {
+      "title": "Il fait un AVC, ChatGPT le détecte et lui conseille d’aller à l’hôpital",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWFRKaWRDX2ZaeEZCbzJVbjZUa1ZDNDlOYlNmNDhtbWpETF83b3B6UHVVMERGRnVvZGdTd0dTM191STlGc0wxQXJEZFhUOTZpcFFFZUZxcGhCVnVCM3AxYTFVYk5lNWI5bGhiLU9GTkVmcVdBNzlxLU9qdUQwUDJjNVhuSXQxMTR1STdLcnU3Rmszd1p3T0wyUkNSbjA0bzNYSFZhRXYtZHBidF9VSlF3dGdKOXp3RUVVYU1SQmhSTzU0Y0dVZjdsVlRFaFlBZw?oc=5",
+      "source": "20 Minutes",
+      "pubDate": "2026-12-11T08:00:00.000Z"
     },
     {
       "title": "Renouveler ses PC professionnels : quels modèles choisir pour l’IA, la sécurité et la gestion du parc ?",
@@ -279,15 +279,15 @@
       "pubDate": "2026-12-10T10:12:19.000Z"
     },
     {
-      "title": "Jouets équipés d’IA : la haute-commissaire à l’Enfance va saisir la Commission européenne et la Cnil",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQemlSTWpTeWR2S29TUTBac1J6d2pFOWRkRDhMa0xlYkt0MUhzVzIyM09NVTVTc05WNXF4UzVUNng3TVU0bE1fUlFtZWY3WVVLTnBpcnVCNG5jdC1kNG0wUGN0UDM2ZEd2TzNHMHNRbXZSVS1TY1BUSmZBOHlVVUFrLVdTSXpjV3dPQmZOZ05MbTlHUi1QZjd6QlFfc3FHeXhwbWc1YWlwLVl0VnpxRTV0WWFBRDhhMUtTOWdfN2ZtMW1sSWpOWnQ5azVGZ09pUHgzTWotU2QtOHM4ZDhtQ25ad0hHbUxqWUM2YWVPbDc3QjB0S21hZjBoal9KR3J2ajlCMHRCVFlCLXphVndaa1J1U0hsT1pRY0pWUGV3?oc=5",
-      "source": "Libération",
-      "pubDate": "2026-12-10T08:00:00.000Z"
-    },
-    {
       "title": "L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaFBqdXB5aVFObTRHc25LTUQxd3ZycUVCQ3FudUo2UlRUclA4ZUhmQUhkSlFDajZmemR6bWxMM3E5d0pYRnhXd0c1c3pCQ2lpU05DaEJpY2hrWVJVdm5FOXZwMmZnaHNoeXBWcTFQbzRKTnRuYzBSVEY1ZU9KcndVM25nSVdyWEExZnV3cmdwWXR5aWJPWGw5VXJJb1JnY2tLNUtGbHJnMWJwTzVlbktnRVFwUmY5RHRlM0plVEp6VGJ4bU1wN253eTE2cDh5Z2F1YVRGRXJMdHFaSmlMLXp2aXc5TjZQZmlsNVNXRldwQ0U5b3lTRmFYblpZRm9tanhVV3NZZkVyYmI5Vkk?oc=5",
       "source": "franceinfo",
+      "pubDate": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "title": "Jouets équipés d’IA : la haute-commissaire à l’Enfance va saisir la Commission européenne et la Cnil",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQemlSTWpTeWR2S29TUTBac1J6d2pFOWRkRDhMa0xlYkt0MUhzVzIyM09NVTVTc05WNXF4UzVUNng3TVU0bE1fUlFtZWY3WVVLTnBpcnVCNG5jdC1kNG0wUGN0UDM2ZEd2TzNHMHNRbXZSVS1TY1BUSmZBOHlVVUFrLVdTSXpjV3dPQmZOZ05MbTlHUi1QZjd6QlFfc3FHeXhwbWc1YWlwLVl0VnpxRTV0WWFBRDhhMUtTOWdfN2ZtMW1sSWpOWnQ5azVGZ09pUHgzTWotU2QtOHM4ZDhtQ25ad0hHbUxqWUM2YWVPbDc3QjB0S21hZjBoal9KR3J2ajlCMHRCVFlCLXphVndaa1J1U0hsT1pRY0pWUGV3?oc=5",
+      "source": "Libération",
       "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
@@ -501,15 +501,15 @@
       "pubDate": "2026-12-04T09:50:09.000Z"
     },
     {
-      "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXFuM1NmWTl3WDktVmFnSnQ5Wi12dVNoS0VIeWc2UnJfM3c4OGxaUGl6T0JVTnhRbHJPRkRucHRnb0huVEJfdW5fWkRkdlVaV0tOX05rWWQ1YXRSQ0wxNGR5eWJOa1JmUVVyZHdpLW5yVHY4YjdGTEg0T0dheGVjMWFmd1JBTG9hUGFLbVdVUFVMU1hfT1kxekttdldDN0RmWEtuTm5qZVlvWjY30gGyAUFVX3lxTE9ocVhtc3NCSXlVRWRiQnBObjlGODlPZzdPMTBIVW1SZTAtUUtkdUs0Y3A1MmtaX3A3aGlnaGFlcmxpSmxZV2NuYkhBZXNBYmJIaEh4NGxiRUdGNUpiamVmOF95OU4zeGtGSXh0azJWLTNWLXhIMFNma3l1RjBWWDdTTjBETkN1ZlF0Rk1ESERNd192bmxkaFlEbG51TzNXbEk0VGxRUDJTODFOai1yN2tUWHc?oc=5",
-      "source": "Silicon.fr",
-      "pubDate": "2026-12-04T08:00:00.000Z"
-    },
-    {
       "title": "La cybersécurité en danger face à l'IA",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUNhQ3E2S3QtaEQtUF9UV3FFSGswNzF6Q0FBSVJ1dDRlRFA0eDNqaHRKQU5PNlRKZkpaVkF5YVpmbS1lUGFiR3U4RGE3Q1JrYzg5OElGUGdFWWU5TnRMY3owRkF2YVNqZWhFU0dSakZFQVFyVzBFSUswZ09peVI0dzhQS1BtQ2h2X1ZMRXNFNmljREY4ZWlfNTdZVUpfMWxHem44aUpoZmdrLTVSbC12bHJn?oc=5",
       "source": "franceinfo",
+      "pubDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXFuM1NmWTl3WDktVmFnSnQ5Wi12dVNoS0VIeWc2UnJfM3c4OGxaUGl6T0JVTnhRbHJPRkRucHRnb0huVEJfdW5fWkRkdlVaV0tOX05rWWQ1YXRSQ0wxNGR5eWJOa1JmUVVyZHdpLW5yVHY4YjdGTEg0T0dheGVjMWFmd1JBTG9hUGFLbVdVUFVMU1hfT1kxekttdldDN0RmWEtuTm5qZVlvWjY30gGyAUFVX3lxTE9ocVhtc3NCSXlVRWRiQnBObjlGODlPZzdPMTBIVW1SZTAtUUtkdUs0Y3A1MmtaX3A3aGlnaGFlcmxpSmxZV2NuYkhBZXNBYmJIaEh4NGxiRUdGNUpiamVmOF95OU4zeGtGSXh0azJWLTNWLXhIMFNma3l1RjBWWDdTTjBETkN1ZlF0Rk1ESERNd192bmxkaFlEbG51TzNXbEk0VGxRUDJTODFOai1yN2tUWHc?oc=5",
+      "source": "Silicon.fr",
       "pubDate": "2026-12-04T08:00:00.000Z"
     },
     {
@@ -1152,6 +1152,12 @@
       "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
       "source": "La Croix",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Recrutement, secrétariat, comptabilité : l'impact réel de l'IA sur l'emploi en France",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcElIZUp4eHNnR0JJZnd3RkhrNm9DOTBwZVhaRk1zVG0xdDVzenBMYzF2WUFhT3ZjUHVuWmRkMTFtNGNZT21hNVpCem1nR1FLcXBISEFjRk5LZWktelN0ZWRReWhqRmtFdmJTeEdDUXNaRVN4eTRrdFZBSWVuQy1XZjVSYjNnaFlXeUlKT2dHcnloa3RxZmJDNEhQRy1SN3NndWpMc2RKR3RSSEpLeHVHcjdzUWtTTFhEUXpoRXdFTWRWZFdZVW5NRXEzM3lHZw?oc=5",
+      "source": "La Tribune",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
