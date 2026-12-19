@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-18T23:08:08.515Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · KFF Health News · HIT Consultant · Radiology Business · TechCrunch · WIRED · NEJM AI · NPR · The Guardian · JAMA Network",
+  "updatedAt": "2026-12-19T00:05:15.134Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · TechCrunch · Radiology Business · NEJM AI · WIRED · The Guardian · NPR · JAMA Network",
   "items": [
     {
       "title": "PwC’s 2027 Health Services Deals Outlook Says the Next Winners Will Be Portfolio Editors Amid a 9% Medical Cost Trend",
@@ -1705,12 +1705,6 @@
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/what-agentic-ai-actually-means-for-healthcare-operations/",
       "source": "Becker's Hospital Review",
       "pubDate": "2026-11-19T00:07:42.000Z"
-    },
-    {
-      "title": "M&A: Vivo Care and Onpoint Healthcare Partners Merge: Connecting 2,000+ Providers with 120,000+ Remote Care Patients Under One Continuum",
-      "link": "https://hitconsultant.net/2026/11/18/vivo-care-onpoint-healthcare-partners-combine-unify-office-visit-remote-care/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-19T00:00:24.000Z"
     }
   ]
 }
