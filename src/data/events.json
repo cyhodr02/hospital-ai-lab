@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T09:19:46.294Z",
+  "updatedAt": "2026-12-19T01:33:16.714Z",
   "items": [
     {
       "title": "제약바이오협회·이화여대, AI 신약개발 인력 양성 협약",
@@ -48,6 +48,12 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416544",
       "source": "메디칼업저버",
       "pubDate": "2026-12-18T09:38:18.000Z"
+    },
+    {
+      "title": "씨이랩, 한전기술지주 ‘직류 전력 기반 AI 데이터센터 협의체’ 참여…\"GPU 공급\"",
+      "link": "https://zdnet.co.kr/view/?no=20261218181443",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-18T09:14:43.000Z"
     },
     {
       "title": "피클 \"AI 에이전트 활용 역량이 국가 경쟁력\"",
@@ -1896,12 +1902,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017526",
       "source": "의학신문",
       "pubDate": "2026-11-27T10:41:54.000Z"
-    },
-    {
-      "title": "KMI, AI 기반 근골격 동작분석 연구성과 공유 심포지엄 개최",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242970",
-      "source": "라포르시안",
-      "pubDate": "2026-11-27T10:05:00.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 의학신문 · 라포르시안 · 메디칼업저버 · e-의료정보 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 디지털투데이 · 보건복지부 · 메디파나뉴스 · 연합뉴스 · 히트뉴스"
