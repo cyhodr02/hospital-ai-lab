@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T14:43:58.915Z",
+  "updatedAt": "2026-12-19T22:41:36.439Z",
   "source": "Emirates 24|7·Arabian Business·Gulf News·Gulf Business·Arab News·Khaleej Times·Fast Company Middle East·Zawya·Tahawul Tech·The National·Tbreak UAE·WAM·Gulf Today",
   "items": [
     {
@@ -387,12 +387,6 @@
       "pubDate": "2026-12-10T18:00:11.000Z"
     },
     {
-      "title": "Dubai Police, HPE join forces to boost AI and cybersecurity",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2E3NV9jUThSTkJ3bXA4cmNCdnVYQk9JRzV4V3NaMGNUc2tjRjJYdzFqeU5XcnE5dlo3WVdhQmVaUHlKWGEwMlVvamtTbFZzc0ctQnU5VTVYUEJneTc3YkdxY29jdDZ5NU1RbTBWcDUwOTJkX1N2dUhzRGRzUGxOV3pVMWhFZ2JJRXdqZVVsSHRsd3p2VXI1bmthUGhFaHBEVGdv0gG2AUFVX3lxTFBuczNCeFNZS3FYN2l3UVRwVzdGZHd6UFZNcVNTdFlGM1U2MGlMTWhGbFFORFdUR25yU0N5aldCQnJQSlBjRnlRS2JsWHJLV0xKaFQyUXl6TUVhMnVHLTZYWDRjZWlyUlRqeHFOUnp2TDVnRG5uVFl2dEt5UW5hcHprMm5xeWVJQUY5RGtzV1ZXMWs5Ymd4eVNfYjlodkJ3VXo1YnFSZWUycVA1WGJPYjdVZFo4UWF3?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-12-10T17:40:58.000Z"
-    },
-    {
       "title": "GDRFA Dubai, Dell join forces to boost AI and cybersecurity",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWWtEMFpHUjdqN1dzRjRHQ3J1ajJXSHM4ZWludTZHWlpaSkdMWTJZRVZhemFSc3VaWXBPM3h5eDFGQ3NsTVlXbHJXVGJYV3BKdjdXd0cyUmxGYl9Wb2Y4MU1aeGJldDZReUNqLXhFYzZmN3F0WjcxNS12YjRBVzR0bER1Nm51TWRjU2JBTVlrQl9fNzQ2b3h4MWREeXU1YWZPN0Ew0gG2AUFVX3lxTFB3V1g4SkdIc1ZIdWExOWNITEUxVS1KaEtpX0R5OGp1OHluVTJGMWtJVnp3bHYxZTVkVHZrbHFhclJSQ2VaTlBtU3hvYTVLbnBlVVAzS2VCV0hyT1ZpOW5ZSnJrTVVieHlPbVFaUTY4N19kd1dHUjJRX0JtWkpnUUVzMUhIVnRHTHpVdjZFcHhKMzByeVdoX2I5ZDc4S0JtM0N2bVdnTFZXV0s0RDNDX0l2MDdFQTBR?oc=5",
       "source": "Gulf News",
@@ -463,6 +457,12 @@
       "link": "https://www.khaleejtimes.com/business/dib-advances-ai-adoption-across-its-banking-operations-through-strategic-collaboration-with-microsoft-hcltech",
       "source": "Khaleej Times",
       "pubDate": "2026-12-10T08:03:22.000Z"
+    },
+    {
+      "title": "Dubai Police, HPE join forces to boost AI and cybersecurity",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2E3NV9jUThSTkJ3bXA4cmNCdnVYQk9JRzV4V3NaMGNUc2tjRjJYdzFqeU5XcnE5dlo3WVdhQmVaUHlKWGEwMlVvamtTbFZzc0ctQnU5VTVYUEJneTc3YkdxY29jdDZ5NU1RbTBWcDUwOTJkX1N2dUhzRGRzUGxOV3pVMWhFZ2JJRXdqZVVsSHRsd3p2VXI1bmthUGhFaHBEVGdv0gG2AUFVX3lxTFBuczNCeFNZS3FYN2l3UVRwVzdGZHd6UFZNcVNTdFlGM1U2MGlMTWhGbFFORFdUR25yU0N5aldCQnJQSlBjRnlRS2JsWHJLV0xKaFQyUXl6TUVhMnVHLTZYWDRjZWlyUlRqeHFOUnp2TDVnRG5uVFl2dEt5UW5hcHprMm5xeWVJQUY5RGtzV1ZXMWs5Ymd4eVNfYjlodkJ3VXo1YnFSZWUycVA1WGJPYjdVZFo4UWF3?oc=5",
+      "source": "Gulf News",
+      "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
       "title": "UAE residents to get free AI training for jobs, studies and running businesses",
@@ -843,15 +843,15 @@
       "pubDate": "2026-12-06T08:00:00.000Z"
     },
     {
-      "title": "Will AI replace IT jobs? Infosys founder Narayana Murthy has advice for firms",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlY3d3lkRkc3T3hpZFFPM3pnSjI5UndRUlRrS3YyNU5MNXJZS2FzV2NLYTUyNy1xdzVUb2phdTFHaVhlNWxnYldxY3hkNzFHQmdlM2F3WjdZOF9ydVJaYlI5QjRwOG1kZXg5NGVfZTNmUmFGYjRuaUIxWmp5SVNseDA5VzNrV2tmLS1ZSDZkeThzNi02X0Nkak5Td1JIbkxUMmRxSTJqRDlfbmxWelJlUDBpZURuUmxkRnhkNtIBzAFBVV95cUxPOFQ5MTZDbmpPSnlDNGtCZ2JaWDRkSkNfZTFHaWFROWhRNjlCdUNOS2NESE1NVVpGX092YVFHQm5FZFBGSjUwRWhOTjRDNnMwUFFRSnJlQmRZdnVtNnRwT1hoYnNZTFV3dVNQbGVzV2prZktzTjhEclY0dFJBcWZuc0hMRmZNRGRNSXl5dUljemFmbm5vdmtaN3JyQVA4aVlfeHlHNUVuZU1xeHBCS1NIWmR4T2Fsa1Y1SHFPa3dSWlE3VVFBcEZOMzMzZFg?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-12-06T08:00:00.000Z"
-    },
-    {
       "title": "UAE jobs: AI vacancies surge 86% as overall job advertisements fall 10%",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2xZU29MM0phSnhiUWxzYUtfb0k2TVVuUThudWhDcWxTdzRzNEVWSlg1VWkyR2tyQ1ZmRzF6U2NFOFdraUdNbWhGdTg1ZEJCNU13MVdzcXBTQlYya1ZuOHVmU1FESm1abTBUT3pQdjNIWFhEVmlFTkN5aDdWdHoxbHJKY1otQ3Q3LVJmUkkzZ3NIY3JMSDVpaDFKLVZEbDBJZGY2b0xKamwzTHl1RXc?oc=5",
       "source": "Arabian Business",
+      "pubDate": "2026-12-06T08:00:00.000Z"
+    },
+    {
+      "title": "Will AI replace IT jobs? Infosys founder Narayana Murthy has advice for firms",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlY3d3lkRkc3T3hpZFFPM3pnSjI5UndRUlRrS3YyNU5MNXJZS2FzV2NLYTUyNy1xdzVUb2phdTFHaVhlNWxnYldxY3hkNzFHQmdlM2F3WjdZOF9ydVJaYlI5QjRwOG1kZXg5NGVfZTNmUmFGYjRuaUIxWmp5SVNseDA5VzNrV2tmLS1ZSDZkeThzNi02X0Nkak5Td1JIbkxUMmRxSTJqRDlfbmxWelJlUDBpZURuUmxkRnhkNtIBzAFBVV95cUxPOFQ5MTZDbmpPSnlDNGtCZ2JaWDRkSkNfZTFHaWFROWhRNjlCdUNOS2NESE1NVVpGX092YVFHQm5FZFBGSjUwRWhOTjRDNnMwUFFRSnJlQmRZdnVtNnRwT1hoYnNZTFV3dVNQbGVzV2prZktzTjhEclY0dFJBcWZuc0hMRmZNRGRNSXl5dUljemFmbm5vdmtaN3JyQVA4aVlfeHlHNUVuZU1xeHBCS1NIWmR4T2Fsa1Y1SHFPa3dSWlE3VVFBcEZOMzMzZFg?oc=5",
+      "source": "Gulf News",
       "pubDate": "2026-12-06T08:00:00.000Z"
     },
     {
@@ -1269,15 +1269,15 @@
       "pubDate": "2026-11-23T08:00:00.000Z"
     },
     {
-      "title": "Sheikh Mohammed says UAE government’s new AI assistant mira will eliminate need for multiple platforms",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3BhZlpaaWYtYmxncTdXUC1ES0kyd2NNWWRQTTR4b180SVVXQXMwcmpGamx6WEp6Sl9wN2JRQktJclpyMTRHbU5Wa3FMQkY2WlA4TWtmYnhMQWRweGdnWTUwLVJ3cHg0SUx0QjRYUm5LdlhYZGZwa1hmRGdzZ1kwVlcxNFIzNTk2OU9EeXY5VUVhdlBZTDdEclJCVlNDUWRhVEFwN2tIZWFDOF9iWnRpaVlrNXFyRFVHaU81bzNmaWpDVXpCR0JMMmZhaFYwTnBrZHd2NNIB5AFBVV95cUxNUjRYbnNlYmlGNzdDNk9lUklVSlVsNGVQZ0hKT0hjSXBTNUl0ODVUNERqUUxpb2hHRGFGdHhwbGFPY0g0RGx5clJwRVdnWHhqSXZtX2N2T0w1RTFlTHVoY2lFTzVQRXVuZmY5dEI2TW1kMUN0UTg3dzhKV3JsaU9tX3hob1cxc1BwY3J6T3JXdlUxdW1qRkszRFRjelVhNEZnMUNvNUFBNEQ1YktmVEd0YVhCTV90Rkc0N0dVMGd0QWJHREJpYXdWb1BSdGdINDVIcDFOX0ZBU3lSOWNCcUJNQ2hBNy0?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-11-23T08:00:00.000Z"
-    },
-    {
       "title": "UAE unveils Mira AI assistant to handle government services",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdHBZOWUzVk9HQWVLVnhBSjRKN0c3UXI2MVQ4RTR6X1ZWeWFMSmIxRDc4bG9mUzRsOXhkT2daelUzdXAzV3JNUzNNQ2lWM0EzZUxhNmgtRVg0bjg1NFdUU3RRWkoxcFRnRVVBNmVRZ1VkaUIyR3NpNXF4aHBJVHJIaEk5QXJPc1RpR3ZJVm5mV29WN29uX3lQdk1tNVB3SHozRHREa0NTWQ?oc=5",
       "source": "Arab News",
+      "pubDate": "2026-11-23T08:00:00.000Z"
+    },
+    {
+      "title": "Sheikh Mohammed says UAE government’s new AI assistant mira will eliminate need for multiple platforms",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3BhZlpaaWYtYmxncTdXUC1ES0kyd2NNWWRQTTR4b180SVVXQXMwcmpGamx6WEp6Sl9wN2JRQktJclpyMTRHbU5Wa3FMQkY2WlA4TWtmYnhMQWRweGdnWTUwLVJ3cHg0SUx0QjRYUm5LdlhYZGZwa1hmRGdzZ1kwVlcxNFIzNTk2OU9EeXY5VUVhdlBZTDdEclJCVlNDUWRhVEFwN2tIZWFDOF9iWnRpaVlrNXFyRFVHaU81bzNmaWpDVXpCR0JMMmZhaFYwTnBrZHd2NNIB5AFBVV95cUxNUjRYbnNlYmlGNzdDNk9lUklVSlVsNGVQZ0hKT0hjSXBTNUl0ODVUNERqUUxpb2hHRGFGdHhwbGFPY0g0RGx5clJwRVdnWHhqSXZtX2N2T0w1RTFlTHVoY2lFTzVQRXVuZmY5dEI2TW1kMUN0UTg3dzhKV3JsaU9tX3hob1cxc1BwY3J6T3JXdlUxdW1qRkszRFRjelVhNEZnMUNvNUFBNEQ1YktmVEd0YVhCTV90Rkc0N0dVMGd0QWJHREJpYXdWb1BSdGdINDVIcDFOX0ZBU3lSOWNCcUJNQ2hBNy0?oc=5",
+      "source": "Gulf News",
       "pubDate": "2026-11-23T08:00:00.000Z"
     },
     {

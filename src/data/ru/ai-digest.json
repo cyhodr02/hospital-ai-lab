@@ -1,9 +1,21 @@
 {
-  "updatedAt": "2026-12-19T14:42:01.689Z",
+  "updatedAt": "2026-12-19T22:39:52.726Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
     {
-      "title": "Как превратить книгу в ИИ-агента, который применяет её идеи к вашим задачам",
+      "title": "Пара миллионов токенов в обмен на отозванный EV-сертификат: разбираем адварь с помощью ИИ-агента",
+      "link": "https://habr.com/ru/articles/1122478/?utm_campaign=1122478&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-19T19:18:13.000Z"
+    },
+    {
+      "title": "Paradox Interactive принуждает сотрудников использовать ИИ в разработке, угрожая «последствиями» за отказ",
+      "link": "https://3dnews.ru/1152865/paradox-interactive-prinugdaet-sotrudnikov-ispolzovat-iivrazrabotke-ugrogaya-posledstviyami-zaotkaz",
+      "source": "3DNews",
+      "pubDate": "2026-12-19T17:31:00.000Z"
+    },
+    {
+      "title": "Как превратить книгу в ИИ‑агента, который применяет её идеи к вашим задачам",
       "link": "https://habr.com/ru/articles/1122382/?utm_campaign=1122382&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-19T13:58:26.000Z"
@@ -1789,18 +1801,6 @@
       "link": "https://habr.com/ru/companies/bothub/articles/1116350/?utm_campaign=1116350&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-05T16:33:51.000Z"
-    },
-    {
-      "title": "Ассистент, а не агент: как спроектировать предсказуемую LLM‑систему",
-      "link": "https://habr.com/ru/articles/1116310/?utm_campaign=1116310&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-05T13:15:56.000Z"
-    },
-    {
-      "title": "[Перевод] Как ИИ меняет нашу работу в 2026 году: что выяснила Anthropic, изучив опыт 58 компаний",
-      "link": "https://habr.com/ru/companies/otus/articles/1115682/?utm_campaign=1115682&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-05T13:02:57.000Z"
     }
   ]
 }
