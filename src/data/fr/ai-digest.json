@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T02:51:46.145Z",
+  "updatedAt": "2026-12-20T07:01:48.811Z",
   "source": "Ouest-France·Le Monde·Numerama·Sud Ouest·ZDNet France·Les Échos·franceinfo·DSIH·Silicon.fr·France 24·Challenges·La Tribune·20 Minutes·Libération·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
@@ -201,12 +201,6 @@
       "pubDate": "2026-12-12T03:16:38.000Z"
     },
     {
-      "title": "L'usage de l'intelligence artificielle dans le monde du travail reste encore limité et superficiel",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV0RWMTZWUWFvelBRZENBNHJQMmVVel93OWE1N2k4aDJRZjVYdVFTeUU4OUJES05aazdYUE5vTjhsUFVzR0xXeHdhQ2hqbldSd1dhN2R6WlRHRm5TajdZbnNxRlZJS29RTlBRUDlDVWd6bl9Qdm1WMnl0cEdNZXlkZzVLV1hFSGtKT0VzUjdUZEthM284TGJrUmxwS3ZUT1ZRYkJ6OWktZjNQZ01pbUJlZDRUajJOUWsxU2YtSFFMbXZrMHpsQ0wyWkVuTTYtdEl3blZvM1VJSnNabTcwNXFIbnlORmkzR21DOVIxTw?oc=5",
-      "source": "Les Échos",
-      "pubDate": "2026-12-11T16:16:41.000Z"
-    },
-    {
       "title": "L’utilisation de l’intelligence artificielle au travail peine à décoller, selon l’OCDE",
       "link": "https://www.lemonde.fr/economie/article/2026/12/11/l-utilisation-de-l-intelligence-artificielle-au-travail-peine-a-decoller-selon-l-ocde_6820699_3234.html",
       "source": "Le Monde",
@@ -217,6 +211,12 @@
       "link": "https://www.zdnet.fr/actualites/openai-veut-accelerer-la-recherche-en-sciences-de-la-vie-avec-une-ia-qui-analyse-des-molecules-509965.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-11T09:12:16.000Z"
+    },
+    {
+      "title": "L'usage de l'intelligence artificielle dans le monde du travail reste encore limité et superficiel",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV0RWMTZWUWFvelBRZENBNHJQMmVVel93OWE1N2k4aDJRZjVYdVFTeUU4OUJES05aazdYUE5vTjhsUFVzR0xXeHdhQ2hqbldSd1dhN2R6WlRHRm5TajdZbnNxRlZJS29RTlBRUDlDVWd6bl9Qdm1WMnl0cEdNZXlkZzVLV1hFSGtKT0VzUjdUZEthM284TGJrUmxwS3ZUT1ZRYkJ6OWktZjNQZ01pbUJlZDRUajJOUWsxU2YtSFFMbXZrMHpsQ0wyWkVuTTYtdEl3blZvM1VJSnNabTcwNXFIbnlORmkzR21DOVIxTw?oc=5",
+      "source": "Les Échos",
+      "pubDate": "2026-12-11T08:00:00.000Z"
     },
     {
       "title": "Il fait un AVC, ChatGPT le détecte et lui conseille d’aller à l’hôpital",
@@ -501,15 +501,15 @@
       "pubDate": "2026-12-04T09:50:09.000Z"
     },
     {
-      "title": "La cybersécurité en danger face à l'IA",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUNhQ3E2S3QtaEQtUF9UV3FFSGswNzF6Q0FBSVJ1dDRlRFA0eDNqaHRKQU5PNlRKZkpaVkF5YVpmbS1lUGFiR3U4RGE3Q1JrYzg5OElGUGdFWWU5TnRMY3owRkF2YVNqZWhFU0dSakZFQVFyVzBFSUswZ09peVI0dzhQS1BtQ2h2X1ZMRXNFNmljREY4ZWlfNTdZVUpfMWxHem44aUpoZmdrLTVSbC12bHJn?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-12-04T08:00:00.000Z"
-    },
-    {
       "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXFuM1NmWTl3WDktVmFnSnQ5Wi12dVNoS0VIeWc2UnJfM3c4OGxaUGl6T0JVTnhRbHJPRkRucHRnb0huVEJfdW5fWkRkdlVaV0tOX05rWWQ1YXRSQ0wxNGR5eWJOa1JmUVVyZHdpLW5yVHY4YjdGTEg0T0dheGVjMWFmd1JBTG9hUGFLbVdVUFVMU1hfT1kxekttdldDN0RmWEtuTm5qZVlvWjY30gGyAUFVX3lxTE9ocVhtc3NCSXlVRWRiQnBObjlGODlPZzdPMTBIVW1SZTAtUUtkdUs0Y3A1MmtaX3A3aGlnaGFlcmxpSmxZV2NuYkhBZXNBYmJIaEh4NGxiRUdGNUpiamVmOF95OU4zeGtGSXh0azJWLTNWLXhIMFNma3l1RjBWWDdTTjBETkN1ZlF0Rk1ESERNd192bmxkaFlEbG51TzNXbEk0VGxRUDJTODFOai1yN2tUWHc?oc=5",
       "source": "Silicon.fr",
+      "pubDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "title": "La cybersécurité en danger face à l'IA",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUNhQ3E2S3QtaEQtUF9UV3FFSGswNzF6Q0FBSVJ1dDRlRFA0eDNqaHRKQU5PNlRKZkpaVkF5YVpmbS1lUGFiR3U4RGE3Q1JrYzg5OElGUGdFWWU5TnRMY3owRkF2YVNqZWhFU0dSakZFQVFyVzBFSUswZ09peVI0dzhQS1BtQ2h2X1ZMRXNFNmljREY4ZWlfNTdZVUpfMWxHem44aUpoZmdrLTVSbC12bHJn?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-12-04T08:00:00.000Z"
     },
     {

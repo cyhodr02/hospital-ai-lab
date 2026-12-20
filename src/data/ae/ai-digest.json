@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-19T22:41:36.439Z",
-  "source": "Emirates 24|7·Arabian Business·Gulf News·Gulf Business·Arab News·Khaleej Times·Fast Company Middle East·Zawya·Tahawul Tech·The National·Tbreak UAE·WAM·Gulf Today",
+  "updatedAt": "2026-12-20T07:00:07.014Z",
+  "source": "The National·Khaleej Times·Emirates 24|7·Arabian Business·Gulf News·Gulf Business·Arab News·Fast Company Middle East·Zawya·Tahawul Tech·Tbreak UAE·WAM·Gulf Today",
   "items": [
+    {
+      "title": "Google researcher latest to quit on AI fears warning of 'Chernobyl' moment",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/20/google-researcher-latest-to-quit-on-ai-fears-warning-of-chernobyl-moment/",
+      "source": "The National",
+      "pubDate": "2026-12-20T06:49:51.000Z"
+    },
+    {
+      "title": "UAE law: Can you sue someone for sharing AI-generated fake images or videos of you?",
+      "link": "https://www.khaleejtimes.com/uae/legal/penalties-ai-generated-images-videos",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-20T05:38:57.000Z"
+    },
     {
       "title": "Dubai Police honour students for research into AI voice cloning, virtual crime scenes and DNA",
       "link": "https://www.emirates247.com/uae/dubai-police-honour-students-for-research-into-ai-voice-cloning-virtual-crime-scenes-and-dna/8983",
@@ -1035,12 +1047,6 @@
       "pubDate": "2026-11-27T11:18:59.000Z"
     },
     {
-      "title": "Emirates Drug Establishment explores AI applications in drug discovery, regulatory assessment",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWRseDNfSXh5aVRmbmdiNHhISUhNaDFaT2JlTVRhRk9rclNuNUxGWnVKMUxmb3kyU3YwUm9HaGNNcDBDSmN6WF9JcDFDUTZiVTA1bjlFU1RFR1h4QjV3dUZQWHAyNXEwZi1rZjRfRUhJaVZCVU5faU1GZzBEWmVEQ1VvdlIzVTVtQzJWdU84bXA?oc=5",
-      "source": "WAM",
-      "pubDate": "2026-11-27T10:56:50.000Z"
-    },
-    {
       "title": "72% of UAE jobs requiring AI skills still carry traditional titles, study finds",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRW9HamtTSHBEU0ctUnRLUjVDbmJHN0FsRkdqdjVOOGhocDR5VjlDQzBZU0RrSk1oNTlfa21yT3JkTnJnWW5MQ3B2M0ZRbllJbnJneU43Q2FVc0h4R1pXejhZWnpZQ1dTbzJZUUkyZWRSRmRlcXlUa05ObldnajJEdFVTR1ZsODBMVHJuWjJZcHBWbzIxR2F3SXpUcjE5M3Q3aDNsdllDOElnU1ZXY2hSSHNxRjLSAbwBQVVfeXFMT0stb2NUZVFoaXR6R3VRcEdmTEloRWxXSFF5a0JvWjBVWkxFUENYbHIwdkJQUFd3NktkOXFFS0xQNFVUeWN5YmhuZUNYY1lObVo3VWxqUjRFSXpDWlJjSXIwN2lPZzVRMjhlWnFaZ3lRVzQ0al9mR0RBQkNoX1JyNFhJUjVWSXZmb0pmQmdXOERveWp2ZmliNmRra0RUUnRpbkpzdnh5WC1nWVo1YkZCZFB3dXltajZPYjlaNWU?oc=5",
       "source": "Khaleej Times",
@@ -1057,6 +1063,12 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS1Z6R1ZJT1FQZ1dJdkd2RVBNNVFLQmxYMVJXMTREbWxuOER5bV9OQlk5dUJBTDJRam9HdW1jRHBUZHJIVjc3ejEzT2h3eU9vaDdXLUlzVzR0cDNvdVItMmxmM1RmNnQ4WWNpalU3MFhaOENGLWJBYzFxb3dKUWtJUDNEVDJkejI5NnpxZDVRSVJ0a01LY0lRd2lNNGFfU19NenF5VkYxR05fUWc5TTVlQ3BlMFBROFFpUExBbHpxVXo4Nko0cm1vcmFHN0w?oc=5",
       "source": "The National",
       "pubDate": "2026-11-27T09:16:28.000Z"
+    },
+    {
+      "title": "Emirates Drug Establishment explores AI applications in drug discovery, regulatory assessment",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWRseDNfSXh5aVRmbmdiNHhISUhNaDFaT2JlTVRhRk9rclNuNUxGWnVKMUxmb3kyU3YwUm9HaGNNcDBDSmN6WF9JcDFDUTZiVTA1bjlFU1RFR1h4QjV3dUZQWHAyNXEwZi1rZjRfRUhJaVZCVU5faU1GZzBEWmVEQ1VvdlIzVTVtQzJWdU84bXA?oc=5",
+      "source": "WAM",
+      "pubDate": "2026-11-27T08:00:00.000Z"
     },
     {
       "title": "UAE enlists 17 AI partners in push to transform 50% of government operations",
@@ -1233,12 +1245,6 @@
       "pubDate": "2026-11-23T13:19:00.000Z"
     },
     {
-      "title": "Risk Outlook 2027: Geopolitics, extreme weather and AI threats raise the stakes for workforce protection",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOElTSjM2ZWFMdXNLZVJQRGpRU3pPa0dCX1d3Vk80WXJGcUd5T2tsbV93b0NITFJnekkwM0FLOU9pMWxpYkx2VzJZNExDcEVfNWp2RGk4cUdjRXBOLV9tek4tLU1kcV9jODdOTE5BMjhGZGV1YjJhbjZSeDdweXgtNjY0VjlUT0ZkR09JWHMyY242Y3E2SW9sdkwyTkdyS2RVRjZVS2Y5RUZYa29CdENpS2FtU29ncWJRZkp3MjA0YXdublhwbDBEemlWSi01dXpzalRQejg0RjZIMDFQd21XODhVRHFVZXNHZVRMS3FtVXBMNi16MFln?oc=5",
-      "source": "Zawya",
-      "pubDate": "2026-11-23T11:56:00.000Z"
-    },
-    {
       "title": "Mohammed bin Rashid unveils ‘Mira’, UAE’s AI assistant for government services",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPY2wzcjZZU0NOVmdTQV80bXI3T3Fjd2xadkplc2FRb3VtVXVibzRzRmc2Ml8tcTJkeTVSZTRkaGg1eWUwNk14d0Q3Z0czbzlnZDdSWXlsbVJLLVhSM1E4ZDdxQlhvYXlRZlQzTWUxc2M4UkRzV2xVMEF2TzU1MTNLUEtkRjZ3T2RZM2Y4SUZIMnkwTUN5eTNrUkZCbWRxeFM1SGRad1pOTGpPQzdLUnhMZ9IBywFBVV95cUxNTXp4RVlzQmE5eV9acGdVVmlQZHRzdHVpSUx5SlBJVFU1LWxoSE5QZUdtVzRZYUtYTzVkREJ0emhOZXRjNEVKZnh3bFlJRVRIcEJ3ZDNDX1dvR3JNYklSWEpWOUJvQzZ4WUNhT09iWThSX2toaDZXSFBMc1FiT01zWFBNN1YwcHJGbHNUMEM3ZHpQZFFYb2hWLWZwOGkzamZkSml3WEZhSHpKck5oTTZuWDR0dXNma3pCNFNSVnh4dk9jbjNHd3RNQzEtdw?oc=5",
       "source": "Emirates 24|7",
@@ -1261,6 +1267,12 @@
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZjdwX1hBTF9sRnFHWUpzOGFsTTJsbjY5U2NGaDlRQVI0OGItSGFUY0V5U19lVG1HLXBESTFGWHM5ZnhuZHZzLU5uODI1UXhNbzBXQzY1V09zMWJZS2hvbWtTWFJvV0d3S0xfSExfV2RQUHBXQVZxeGE3MmJSb0U3aVlPMzZxck1ILXRtazkwcHBpVGMwaXY0dWFZeXZ1WUZfRjdTLTlPN0pvcFJTOUxvMtIBsAFBVV95cUxOZjdwX1hBTF9sRnFHWUpzOGFsTTJsbjY5U2NGaDlRQVI0OGItSGFUY0V5U19lVG1HLXBESTFGWHM5ZnhuZHZzLU5uODI1UXhNbzBXQzY1V09zMWJZS2hvbWtTWFJvV0d3S0xfSExfV2RQUHBXQVZxeGE3MmJSb0U3aVlPMzZxck1ILXRtazkwcHBpVGMwaXY0dWFZeXZ1WUZfRjdTLTlPN0pvcFJTOUxvMg?oc=5",
       "source": "Gulf News",
       "pubDate": "2026-11-23T08:26:47.000Z"
+    },
+    {
+      "title": "Risk Outlook 2027: Geopolitics, extreme weather and AI threats raise the stakes for workforce protection",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOElTSjM2ZWFMdXNLZVJQRGpRU3pPa0dCX1d3Vk80WXJGcUd5T2tsbV93b0NITFJnekkwM0FLOU9pMWxpYkx2VzJZNExDcEVfNWp2RGk4cUdjRXBOLV9tek4tLU1kcV9jODdOTE5BMjhGZGV1YjJhbjZSeDdweXgtNjY0VjlUT0ZkR09JWHMyY242Y3E2SW9sdkwyTkdyS2RVRjZVS2Y5RUZYa29CdENpS2FtU29ncWJRZkp3MjA0YXdublhwbDBEemlWSi01dXpzalRQejg0RjZIMDFQd21XODhVRHFVZXNHZVRMS3FtVXBMNi16MFln?oc=5",
+      "source": "Zawya",
+      "pubDate": "2026-11-23T08:00:00.000Z"
     },
     {
       "title": "University of Dubai, AIJRF announce guide to agentic AI governance | Emirates News Agency",
@@ -1788,18 +1800,6 @@
       "title": "UAE engineer develops AI that detects cyberattacks 31 times faster",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSVR3ZXBsRHd2UTJYZC1IY05RLVdYOXZPNUczQjZYZGp0Z1VpNUhrWFdNNFlpX1I2ZVlwNTdOQVdhTVhLcHFjNWtNUnBmdDdzUzlncnNRWXdJaGg4a2VSelpyazdkMkJBZDFnQ3h6NWp0MnpnOWp5eUpaX1d6YXFPRzNadWRVbWVhMzVGMFRvZ2x3b1B3MkI5YzF1UWxsX0xXMVkySXctSngyby1lVTkxcVRhd9IBxgFBVV95cUxPcDFORENSMGd1a0R3ZmFTTE0zTUJibE9qYzlkZ3NkQWVFeUd2c0JHZmpTN21FODV1endlYUpyYk5zRmFNLUJUaXh6ckJ1RGRpM0FPWDBseFYtWVR6SnVpVFJpUlc5V2dieTdUU3dudE16M2dkd0NhMnJMOFBMUDNsbHFrdTVhX0RITU53aDVYaFAtVnFjZ1huOHQzSTdFQmZMSDhVZGdtcFMxYnpTdGQ2S0JaeC02YThfZ3lLM3FhbG9iQlUwd1E?oc=5",
       "source": "Gulf News",
-      "pubDate": "2026-10-29T07:00:00.000Z"
-    },
-    {
-      "title": "Dubai’s Foreseeing Government Audit Future Conference explores AI and emerging technologies under ‘Smart Audit’ theme",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPb1FwVWx0UnlDUno3Znl1OG1udjZKZEVGSFhYVnBnNnN4NDZUdTZnWGRjbjRlaFkzSFFqVlk3dUJQeHNVMDBCWlRPUHBqdjlYNGRmT29xTWpQTzJheE9zWENHajRaWHg1NDQwTWptNXZSM3FKOXU2SVlLT0JVUlVqUmhKaEJfSTY0NnhmcjRxRW9fekN6ZFRxa2dVLThvaE5ZbG1nbmV4RGNGODRsWTFoRU11U1VxOS1QaWw2eV9ienV1NE9qSE9lTFdhajlZdnhyNEVxNnBmRUpBYUFYSUxTeml1aEZQZ9IBgAJBVV95cUxQTjlxQnhJWEJOS2dBbmp2ZFpkeHdWbnVPWnQwMnhGQnFULWxkTkc2U2NROW00VEZ1UV9CMlJ6ZmdDQXRWMHRLLVhZT2R3MXI0dlV1b09sVHdlTEdaZlJIUURJQ1JpOFpCUVcwdzRaVzE2aUNzQ1RDcGxOY1hwZjdVWE40a1NpeUtSNWRsam5Sam9Ib3JITWhfTlp3eGNyeUtNa1JDT09vb09UMHdQM3M1UldoSkFYWEcxQThFVkJPMTJjZWt3VTFZYk5mSmEwMVpUZHY4dEZiaUtWRGFlUGZZNElmWU94b1BFUXUxMTVVMW1tS1ItVURSd3p0eHZ4bEJS?oc=5",
-      "source": "Emirates 24|7",
-      "pubDate": "2026-10-29T07:00:00.000Z"
-    },
-    {
-      "title": "Dubai opens AI Sandbox for companies to test new technology with regulators",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdkY2RnJ1Z211N040cldWWmlldjVkVzVhVWdFbFBQZVRxeXJTbnJVY0ZHbW5IS1BKbkV5dl8xUE1VekVqRUxFQlR5RV92Rk01LXdGam5vcXJrYmJYTmpMdUVDc0ZOWExrbGRVY05NVnltZ2dEci14MmlhZTM5NnE1UWNkSkNLYy1VTjBaSE8yb2d3RVFJcFl6Q1JZNEtwWTJ3dWs1VG1QV2NRYng5d0twcFloaFpsbmRMOGRfRnp2VUlFbnVuMEE?oc=5",
-      "source": "Arabian Business",
       "pubDate": "2026-10-29T07:00:00.000Z"
     }
   ]
