@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T01:32:56.716Z",
+  "updatedAt": "2026-12-20T07:37:02.555Z",
   "source": "CBnews・厚生労働省・デジタル庁",
   "items": [
     {
@@ -483,12 +483,6 @@
       "link": "https://xtech.nikkei.com/atcl/nxt/column/18/03688/111000019/",
       "source": "日経クロステック",
       "pubDate": "2026-11-23T20:00:00.000Z"
-    },
-    {
-      "title": "自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）に係る自治体・自治体システムベンダー向けの情報の「PIAひな形」を更新しました",
-      "link": "https://www.digital.go.jp/policies/health/public-medical-hub",
-      "source": "デジタル庁",
-      "pubDate": "2026-11-20T06:00:00.000Z"
     }
   ]
 }
