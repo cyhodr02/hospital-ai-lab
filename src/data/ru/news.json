@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-20T15:13:53.776Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-20T18:13:49.314Z",
+  "source": "Медвестник · Vademecum · Хабр · CNews · Ведомости · Фармвестник · Росздравнадзор",
   "items": [
+    {
+      "title": "STM32 + ESP32 + AI. Как я изобретал имитатор автомобильного ЭБУ со встроенным модулем диагностики на базе ИИ",
+      "link": "https://habr.com/ru/articles/1122718/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122718",
+      "source": "Хабр",
+      "pubDate": "2026-12-20T17:29:57.000Z"
+    },
     {
       "title": "Как я с помощью ИИ технику отремонтировал",
       "link": "https://habr.com/ru/companies/timeweb/articles/1122572/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122572",
