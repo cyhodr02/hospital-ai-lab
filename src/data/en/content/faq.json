@@ -124,5 +124,12 @@
       "https://www.ecfr.gov/current/title-45/section-164.306",
       "https://www.ecfr.gov/current/title-45/section-164.308"
     ]
+  },
+  {
+    "question": "Why ask an AI tool to sort patient comments as a multiple-choice question?",
+    "answer": "Google's official prompt design guide for Gemini suggests that when a model does not follow instructions well, you can switch to an analogous task that reaches the same result. In its example, a category question framed as a multiple choice problem got back just one of the listed options instead of a long sentence. The guide also says a prompt can state constraints, such as not creating categories outside the list. Results still need a spot-check by staff, and personal details should be removed first under your organization's privacy policy.",
+    "sources": [
+      "https://aistudio.google.com/docs/prompting-strategies"
+    ]
   }
 ]

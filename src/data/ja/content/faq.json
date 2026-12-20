@@ -148,5 +148,14 @@
     "sources": [
       "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79"
     ]
+  },
+  {
+    "question": "改正個人情報保護法の「統計作成等の特例」は、もう病院に適用されていますか。",
+    "answer": "まだ施行されていません。個人情報保護委員会によると、2026年7月17日に公布された改正法は、一部を除き公布日から2年以内で政令で定める日に施行され、2026年12月21日時点で施行日は示されていません。政令・規則の具体的な内容は委員会で検討が続いており、日本医学会連合は12月15日、特例の適正な運用に向けて要望書を提出しました。AI開発のためのデータ提供を相談された場合は、現行のルールに沿って、院内の個人情報保護の責任者と確認してください。",
+    "sources": [
+      "https://www.ppc.go.jp/news/press/2026/260717/",
+      "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/",
+      "https://www.jmsf.or.jp/initiatives/page_415"
+    ]
   }
 ]

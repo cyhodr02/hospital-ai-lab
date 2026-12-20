@@ -124,5 +124,13 @@
     "sources": [
       "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020121"
     ]
+  },
+  {
+    "id": "ai-huli-jiaoban-xinwen-queshao-zixun",
+    "question": "新聞說AI幾秒就能整理護理交班，評估時還要補問哪些資訊？",
+    "answer": "中央社2026年12月20日報導臺北榮總以AI協助護理交班與紀錄，並以「3秒淬鍊8小時」形容，但報導沒有說明導入前花多少時間、AI產生的內容由誰確認、正確率，以及使用的病房範圍。評估類似工具時，可以請廠商或資訊部門說明資料來源與最後確認者、錯誤如何標示與回報，以及系統停擺時的交班方式。別家醫院的成果不能直接套用，最好用自己病房的試用紀錄判斷。",
+    "sources": [
+      "https://www.cna.com.tw/news/ahel/202612200026.aspx"
+    ]
   }
 ]

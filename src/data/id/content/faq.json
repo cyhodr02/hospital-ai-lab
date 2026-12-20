@@ -124,5 +124,13 @@
     "sources": [
       "https://satusehat.kemkes.go.id/platform/docs/id/interoperability/klaim-bpjs/"
     ]
+  },
+  {
+    "id": "ai-rekap-keluhan-jangan-buat-kelompok-baru",
+    "question": "Bagaimana agar AI tidak membuat kelompok baru saat merekap masukan pasien?",
+    "answer": "Panduan resmi Google untuk prompt Gemini menyarankan mengganti tugas yang kurang diikuti model dengan tugas serupa; dalam contohnya, pertanyaan yang disebut jelas sebagai soal pilihan ganda dijawab dengan satu pilihan saja. Panduan itu juga menjelaskan bahwa prompt dapat memuat batasan tentang apa yang tidak boleh dilakukan model. Jadi, sebutkan daftar kelompok yang tetap, tambahkan pilihan 'lainnya', dan tulis 'jangan membuat kelompok yang tidak ada di pilihan'. Hasilnya tetap perlu dicek sebagian secara manual, dan data pribadi pasien dihapus sebelum dimasukkan.",
+    "sources": [
+      "https://aistudio.google.com/docs/prompting-strategies"
+    ]
   }
 ]
