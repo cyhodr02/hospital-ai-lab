@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-19T11:59:29.781Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-20T06:04:05.315Z",
+  "source": "Медвестник · Vademecum · Doctor Piter · Хабр · CNews · Ведомости · Фармвестник · Росздравнадзор",
   "items": [
+    {
+      "title": "Вышел проект FreePartition 0.2.1.0 для Windows для управления разделами диска, восстановления файлов и диагностики",
+      "link": "https://habr.com/ru/articles/1122450/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122450",
+      "source": "Хабр",
+      "pubDate": "2026-12-20T05:55:02.000Z"
+    },
     {
       "title": "ИИ в здравоохранении. Дайджест Vademecum за 14–19 декабря 2026 года",
       "link": "https://vademec.ru/news/2026/12/19/ii-v-zdravookhranenii-daydzhest-vademecum-za-14-19-dekabrya-2026-goda/",
