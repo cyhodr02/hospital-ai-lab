@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-20T21:54:41.235Z",
+  "updatedAt": "2026-12-20T22:54:24.923Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제 · 한국경제",
   "items": [
+    {
+      "title": "로킷헬스케어, 삼성서울병원과 췌장암 예측 AI 개발",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424648",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T07:49:03.000Z"
+    },
+    {
+      "title": "유방암인 줄 알았는데 폐암…AI가 찾아낸 진단 오류",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424646",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T07:41:08.000Z"
+    },
+    {
+      "title": "AI가 설계한 항암제…CDK4/6 억제제 내성에 도전",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424644",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T07:20:44.000Z"
+    },
+    {
+      "title": "의사 10명 중 6명 AI 활용…개원가는 '긴축 경영' 움직임",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424643",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T07:07:47.000Z"
+    },
     {
       "title": "빅파마, AI 신약에 수조원씩 베팅… 국내는 기술접목·공동연구",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81862",
@@ -6373,34 +6397,6 @@
       "link": "https://www.newsis.com/view/NISX20261201_0003890951",
       "source": "뉴시스",
       "pubDate": "2026-12-01T06:41:21.000Z"
-    },
-    {
-      "title": "지역완결형 암 진료, 권역암센터 공동책임 강화...평가·보상체계 개편 필요",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017734",
-      "source": "의학신문",
-      "pubDate": "2026-12-01T06:35:00.000Z",
-      "popular": true,
-      "rank": 1
-    },
-    {
-      "title": "\"신기술 40여개 공개\"…GE헬스케어, RSNA 참가",
-      "link": "https://www.newsis.com/view/NISX20261201_0003890864",
-      "source": "뉴시스",
-      "pubDate": "2026-12-01T06:18:55.000Z"
-    },
-    {
-      "title": "[숏폼] 파마리서치·대웅·동아·태극, 올리브영서 '더마 시장' 공략",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81226",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-01T06:02:00.000Z"
-    },
-    {
-      "title": "의료 AI 정식등재 앞둔 심평원, 독립형 AI 보상·기존 행위 퇴출까지 검토",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017718",
-      "source": "의학신문",
-      "pubDate": "2026-12-01T06:00:00.000Z",
-      "popular": true,
-      "rank": 10
     }
   ]
 }
