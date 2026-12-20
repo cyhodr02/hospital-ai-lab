@@ -7,7 +7,42 @@
   },
   "sections": [
     {
-      "heading": "TIP 31 — Daripada bertanya 'Yakin?', minta AI mencarikan dasarnya",
+      "heading": "TIP 32 — Saat meminta AI mengelompokkan, ubah jadi 'soal pilihan ganda'",
+      "body": "Beri pilihan dan minta AI memilih satu saja, maka jawabannya pendek dan mudah direkap.",
+      "items": []
+    },
+    {
+      "heading": "Hanya minta dikelompokkan, malah dapat penjelasan panjang",
+      "body": "Pernahkah Anda meminta AI mengelompokkan masukan atau catatan pertanyaan yang masuk ke unit Anda ke dalam 'fasilitas, waktu tunggu, pelayanan staf, biaya'? Jika setiap masukan dijawab dengan penjelasan panjang, atau AI membuat kelompok baru yang tidak ada di daftar, Anda harus merapikannya lagi sebelum merekap ke tabel.",
+      "items": []
+    },
+    {
+      "heading": "Caranya: ubah menjadi 'soal pilihan ganda' yang hasilnya sama",
+      "body": "Panduan resmi Google untuk menyusun prompt Gemini menyarankan: jika model kurang mengikuti instruksi, ganti dengan tugas serupa yang menghasilkan hal yang sama. Dalam contoh panduan itu, model ditanya sebuah buku termasuk kategori apa beserta pilihannya, dan model menjawab dengan kalimat panjang yang melampaui pilihan. Saat pertanyaan yang sama disebut jelas sebagai 'soal pilihan ganda', model hanya menjawab satu pilihan dengan singkat. Kalimat di bawah adalah contoh penerapan cara itu untuk pekerjaan rumah sakit. Ganti pilihan dan teks dalam kurung saja.",
+      "items": [
+        "Ini soal pilihan ganda. Untuk setiap teks di bawah, pilih tepat satu dari pilihan (fasilitas, waktu tunggu, pelayanan staf, biaya, lainnya). Jangan membuat kelompok yang tidak ada di pilihan. Jawab satu baris per teks dengan bentuk 'nomor: kelompok'. Teks: (tempel di sini)"
+      ]
+    },
+    {
+      "heading": "Satu lagi: tulis juga satu baris tentang yang tidak boleh dilakukan",
+      "body": "Panduan yang sama menjelaskan bahwa Anda dapat menuliskan batasan dalam prompt, yaitu apa yang harus dan tidak boleh dilakukan model. Pada kalimat di atas, batasannya adalah 'Jangan membuat kelompok yang tidak ada di pilihan'. Jika Anda menambahkan pilihan 'lainnya' untuk teks yang tidak cocok ke mana pun, AI juga lebih jarang memaksakannya ke kelompok yang salah.",
+      "items": []
+    },
+    {
+      "heading": "Yang perlu Anda ketahui",
+      "body": "Contoh dalam panduan itu dibuat untuk model Gemini, jadi hasil pada AI lain bisa berbeda. Jawaban yang pendek belum tentu benar, jadi sebelum merekap, cocokkan sendiri beberapa masukan dengan teks aslinya. Jika ada nama atau nomor telepon pasien maupun staf di dalam masukan, hapus dulu sebelum dimasukkan, dan periksa aturan perlindungan informasi di rumah sakit Anda sebelum memakai layanan AI.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Google, 'Prompt design strategies' (dokumentasi resmi Gemini, bagian Prompt iteration strategies dan Constraints) https://aistudio.google.com/docs/prompting-strategies",
+        "Tanggal pengecekan sumber: 21 Desember 2026"
+      ]
+    },
+    {
+      "heading": "TIP 31 —Daripada bertanya 'Yakin?', minta AI mencarikan dasarnya",
       "body": "Walaupun jawabannya sudah benar, AI bisa mengubahnya hanya karena satu kalimat yang meragukan.",
       "items": []
     },

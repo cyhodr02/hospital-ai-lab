@@ -2121,4 +2121,94 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 32,
+    title: 'AI에게 분류를 맡길 때는 "객관식 문제"로 바꿔 물어보세요',
+    hook: '보기를 주고 하나만 고르게 하면, 집계하기 쉬운 짧은 답이 돌아옵니다',
+    fullTitle: '건의·문의 글 분류를 AI에게 맡길 때 답을 짧고 고르게 받는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '분류만 해 달랬는데 설명문이 돌아왔다면',
+        paragraphs: [
+          '부서에 들어온 건의 글이나 문의 메모를 "시설, 대기 시간, 직원 응대, 비용" 가운데 어디에 속하는지 나눠 달라고 AI에게 부탁해 본 적이 있으신가요. 그런데 답이 건마다 긴 설명으로 오거나, 목록에 없던 새 분류를 AI가 스스로 만들어 붙이면 표로 집계하기 전에 다시 손을 봐야 합니다.',
+        ],
+      },
+      {
+        heading: '해법: 같은 결과를 내는 "객관식 문제"로 바꾸세요',
+        paragraphs: [
+          'Google의 Gemini 공식 프롬프트 안내서는 AI가 지시를 잘 따르지 않으면 같은 결과에 이르는 비슷한 다른 과제로 바꿔 보라고 권합니다. 안내서의 예에서는 책 한 권이 어느 분류에 속하는지 보기와 함께 물었더니 보기를 넘어서는 긴 문장으로 답했지만, 같은 질문을 "객관식 문제"라고 밝혀 다시 묻자 보기 가운데 하나만 짧게 답했습니다.',
+          '아래 문장은 안내서의 예를 병원 업무에 응용한 것입니다. 괄호 안의 보기와 글만 바꿔 쓰세요.',
+        ],
+        copy: '객관식 문제입니다. 아래 글 각각이 (시설, 대기 시간, 직원 응대, 비용, 기타) 가운데 어디에 해당하는지 보기에서 하나만 골라 주세요. 보기에 없는 분류는 만들지 마세요. 답은 "번호: 분류" 모양으로 한 줄씩만 적어 주세요. 글: (여기에 붙여 넣기)',
+      },
+      {
+        heading: '하나만 더: 하지 말 것도 한 줄 적어 두세요',
+        paragraphs: [
+          '같은 안내서는 프롬프트에 AI가 해야 할 일과 하지 말아야 할 일을 제약으로 적을 수 있다고 설명합니다. 위 문장의 "보기에 없는 분류는 만들지 마세요"가 그런 줄입니다. 어느 보기에도 맞지 않는 글을 위해 "기타"를 보기에 넣어 두면, AI가 억지로 맞추는 일도 줄일 수 있습니다.',
+        ],
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '안내서의 예는 Gemini 모델을 기준으로 한 것이라, 다른 AI에서는 결과가 다를 수 있습니다. 답이 짧아졌다고 분류가 맞다는 뜻은 아니니, 집계하기 전에 몇 건은 원래 글과 직접 대조해 보세요.',
+          '건의 글에 환자나 직원의 이름, 연락처가 들어 있으면 지우고 넣으세요. AI 서비스를 쓰기 전에 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Google, Gemini 프롬프트 설계 전략(공식 문서) \'Prompt iteration strategies\'·\'Constraints\'', url: 'https://aistudio.google.com/docs/prompting-strategies' },
+    ],
+    checked: '2026-12-21',
+    webtoon: [
+      {
+        caption: '건의 글을 정리하던 날',
+        lines: [{ who: 'staff', text: '이 글들, 분류 좀 해 줘.' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'board' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '1번은 대기 시간과 응대가 얽힌 복합적인 사안으로 보이며…' },
+          { who: 'staff', text: '표에 넣을 한 단어만 필요한데!' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'longdoc' },
+      },
+      {
+        caption: '꾸며 낸 상황입니다. 목록에 없던 새 분류까지 생겼습니다.',
+        lines: [{ who: 'staff', text: '“기타 복합 민원”은 내가 준 보기에 없는데…' }],
+        scene: { staff: 'think', bot: 'unsure', prop: 'tags' },
+      },
+      {
+        caption: 'Google의 Gemini 공식 프롬프트 안내서는 지시를 잘 따르지 않으면 같은 결과를 내는 비슷한 다른 과제로 바꿔 보라고 권합니다. 안내서의 예에서는 “객관식 문제”로 묻자 보기 하나만 답했습니다.',
+        lines: [{ who: 'bot', text: '객관식이면 하나만 고를게요.' }],
+        scene: { staff: 'surprised', bot: 'honest', prop: 'exam' },
+      },
+      {
+        caption: '안내서의 예를 병원 업무에 응용한 문장입니다. 괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '객관식 문제로 바꿔 묻자!' }],
+        scene: { staff: 'firm', bot: 'ready', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: '1: 대기 시간 / 2: 시설 / 3: 기타' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'table' },
+      },
+      {
+        caption: '하지 말 것도 한 줄 적어 두세요. 맞지 않는 글을 위해 “기타”를 보기에 넣어 두면 억지로 맞추는 일도 줄일 수 있습니다.',
+        lines: [{ who: 'staff', text: '“보기에 없는 분류는 만들지 마세요.”' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'checklist' },
+      },
+      {
+        caption: '꼭 알아 둘 점: 답이 짧아졌다고 분류가 맞다는 뜻은 아닙니다.',
+        lines: [{ who: 'staff', text: '몇 건은 원래 글과 직접 대조!' }],
+        scene: { staff: 'firm', prop: 'magnify' },
+      },
+      {
+        caption: '건의 글 속 환자나 직원의 이름, 연락처는 지우고 넣으세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];
