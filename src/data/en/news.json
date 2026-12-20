@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-20T13:26:15.672Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · TechCrunch · WIRED · NEJM AI · NPR · Radiology Business · The Guardian · JAMA Network · Healthcare Business Today",
+  "updatedAt": "2026-12-20T14:28:33.344Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · KFF Health News · HIT Consultant · Radiology Business · TechCrunch · WIRED · NEJM AI · The Guardian · JAMA Network · NPR · Healthcare Business Today",
   "items": [
+    {
+      "title": "Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease",
+      "link": "https://medcitynews.com/2026/12/elucid-raises-80m-as-ge-healthcare-and-iag-increase-investments/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-20T14:08:00.000Z"
+    },
     {
       "title": "Left on Read: Gen Z’s Mental Health Access Problem",
       "link": "https://www.healthcarebusinesstoday.com/gen-z-mental-health-access/",
@@ -1627,12 +1633,6 @@
       "link": "https://hitconsultant.net/2026/11/20/ge-healthcare-introduces-imaging-360-ai-assistant-protocoling-rsna-2026/",
       "source": "HIT Consultant",
       "pubDate": "2026-11-20T16:11:00.000Z"
-    },
-    {
-      "title": "STAT+: Pharmalittle: We’re reading about Sanofi eyeing Insmed, AI speeding drug development, and more",
-      "link": "https://www.statnews.com/pharmalot/2026/11/20/sanofi-eyeing-insmed-ai-speeding-drug-development/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-20T14:16:35.000Z"
     }
   ]
 }
