@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T22:42:42.102Z",
+  "updatedAt": "2026-12-20T02:51:46.145Z",
   "source": "Ouest-France·Le Monde·Numerama·Sud Ouest·ZDNet France·Les Échos·franceinfo·DSIH·Silicon.fr·France 24·Challenges·La Tribune·20 Minutes·Libération·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
@@ -255,12 +255,6 @@
       "pubDate": "2026-12-10T16:57:41.000Z"
     },
     {
-      "title": "« C’est la galère » : entre conjoncture dégradée et impact de l’IA, l’insertion sur le marché du travail se complique pour les jeunes",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOTDRiUjZvRkJEb0JEd1JQNEV5UTBRN1JHVjlLU05DQ2NObVFQMERtUnE4RVpUVFFwbzR4bnJNYWg1STdsQlJkRkYwaGpFWDJ4NWM4QUxCMXNIZVhuZ0NNZ0h4anY5cU9FQkxidGNRdEVpenpRRy1Gb2p4clhBZDhHRXgtOENXcVF5MUE4cVhNZy11QkxxUFlRR3NaS1N6OHFON1dkZUVQMVUxOEVYa3dfcFREVFZsWkd4NjV2ZldXS1FLRUI3eE9TbnlHLXNfcmJVRTVGMl92bDJ2X25XUnJVLTVEcjFvWEd6TkZjS0VuYnQ2ZUp6SGFDbFdUMzVLTURnZW5BWWJNSEl2bEJEZ0xYNzNuMTVQLXVSTzhMSlJKd0dDbjhkbjJ1Y0l1WnY?oc=5",
-      "source": "Ouest-France",
-      "pubDate": "2026-12-10T15:57:35.000Z"
-    },
-    {
       "title": "Sécurité de l’IA : Microsoft veut appliquer les règles bancaires KYC au cloud et l’architecture Zero Trust aux agents",
       "link": "https://www.zdnet.fr/actualites/securite-de-lia-microsoft-veut-appliquer-les-regles-bancaires-kyc-au-cloud-et-larchitecture-zero-trust-aux-agents-509806.htm#xtor=RSS-1",
       "source": "ZDNet France",
@@ -277,6 +271,12 @@
       "link": "https://www.zdnet.fr/actualites/zdnet-morning-10-12-2026-secteur-public-10-des-depenses-it-dans-la-cyber-jensen-huang-paye-1-les-jeunes-se-tournent-vers-lia-pour-investir-509798.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-10T10:12:19.000Z"
+    },
+    {
+      "title": "« C’est la galère » : entre conjoncture dégradée et impact de l’IA, l’insertion sur le marché du travail se complique pour les jeunes",
+      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOTDRiUjZvRkJEb0JEd1JQNEV5UTBRN1JHVjlLU05DQ2NObVFQMERtUnE4RVpUVFFwbzR4bnJNYWg1STdsQlJkRkYwaGpFWDJ4NWM4QUxCMXNIZVhuZ0NNZ0h4anY5cU9FQkxidGNRdEVpenpRRy1Gb2p4clhBZDhHRXgtOENXcVF5MUE4cVhNZy11QkxxUFlRR3NaS1N6OHFON1dkZUVQMVUxOEVYa3dfcFREVFZsWkd4NjV2ZldXS1FLRUI3eE9TbnlHLXNfcmJVRTVGMl92bDJ2X25XUnJVLTVEcjFvWEd6TkZjS0VuYnQ2ZUp6SGFDbFdUMzVLTURnZW5BWWJNSEl2bEJEZ0xYNzNuMTVQLXVSTzhMSlJKd0dDbjhkbjJ1Y0l1WnY?oc=5",
+      "source": "Ouest-France",
+      "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
       "title": "L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
@@ -501,15 +501,15 @@
       "pubDate": "2026-12-04T09:50:09.000Z"
     },
     {
-      "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXFuM1NmWTl3WDktVmFnSnQ5Wi12dVNoS0VIeWc2UnJfM3c4OGxaUGl6T0JVTnhRbHJPRkRucHRnb0huVEJfdW5fWkRkdlVaV0tOX05rWWQ1YXRSQ0wxNGR5eWJOa1JmUVVyZHdpLW5yVHY4YjdGTEg0T0dheGVjMWFmd1JBTG9hUGFLbVdVUFVMU1hfT1kxekttdldDN0RmWEtuTm5qZVlvWjY30gGyAUFVX3lxTE9ocVhtc3NCSXlVRWRiQnBObjlGODlPZzdPMTBIVW1SZTAtUUtkdUs0Y3A1MmtaX3A3aGlnaGFlcmxpSmxZV2NuYkhBZXNBYmJIaEh4NGxiRUdGNUpiamVmOF95OU4zeGtGSXh0azJWLTNWLXhIMFNma3l1RjBWWDdTTjBETkN1ZlF0Rk1ESERNd192bmxkaFlEbG51TzNXbEk0VGxRUDJTODFOai1yN2tUWHc?oc=5",
-      "source": "Silicon.fr",
-      "pubDate": "2026-12-04T08:00:00.000Z"
-    },
-    {
       "title": "La cybersécurité en danger face à l'IA",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUNhQ3E2S3QtaEQtUF9UV3FFSGswNzF6Q0FBSVJ1dDRlRFA0eDNqaHRKQU5PNlRKZkpaVkF5YVpmbS1lUGFiR3U4RGE3Q1JrYzg5OElGUGdFWWU5TnRMY3owRkF2YVNqZWhFU0dSakZFQVFyVzBFSUswZ09peVI0dzhQS1BtQ2h2X1ZMRXNFNmljREY4ZWlfNTdZVUpfMWxHem44aUpoZmdrLTVSbC12bHJn?oc=5",
       "source": "franceinfo",
+      "pubDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXFuM1NmWTl3WDktVmFnSnQ5Wi12dVNoS0VIeWc2UnJfM3c4OGxaUGl6T0JVTnhRbHJPRkRucHRnb0huVEJfdW5fWkRkdlVaV0tOX05rWWQ1YXRSQ0wxNGR5eWJOa1JmUVVyZHdpLW5yVHY4YjdGTEg0T0dheGVjMWFmd1JBTG9hUGFLbVdVUFVMU1hfT1kxekttdldDN0RmWEtuTm5qZVlvWjY30gGyAUFVX3lxTE9ocVhtc3NCSXlVRWRiQnBObjlGODlPZzdPMTBIVW1SZTAtUUtkdUs0Y3A1MmtaX3A3aGlnaGFlcmxpSmxZV2NuYkhBZXNBYmJIaEh4NGxiRUdGNUpiamVmOF95OU4zeGtGSXh0azJWLTNWLXhIMFNma3l1RjBWWDdTTjBETkN1ZlF0Rk1ESERNd192bmxkaFlEbG51TzNXbEk0VGxRUDJTODFOai1yN2tUWHc?oc=5",
+      "source": "Silicon.fr",
       "pubDate": "2026-12-04T08:00:00.000Z"
     },
     {
