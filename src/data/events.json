@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:08:28.675Z",
+  "updatedAt": "2026-12-20T01:27:40.601Z",
   "items": [
     {
       "title": "개보위, 스마트 글래스 개인정보 보호 안내서 발간",
@@ -41,7 +41,9 @@
       "title": "메디컬에이아이, 스마트워치 심전도 기반 심부전 AI 연구 JACC 게재",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243828",
       "source": "라포르시안",
-      "pubDate": "2026-12-18T11:15:00.000Z"
+      "pubDate": "2026-12-18T11:15:00.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "아이비스, 국방로봇학회서 온디바이스 AI 영상 개선 기술 선봬",
