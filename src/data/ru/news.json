@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-20T06:04:05.315Z",
-  "source": "Медвестник · Vademecum · Doctor Piter · Хабр · CNews · Ведомости · Фармвестник · Росздравнадзор",
+  "updatedAt": "2026-12-20T09:11:09.483Z",
+  "source": "Медвестник · Vademecum · Хабр · CNews · Ведомости · Фармвестник · Росздравнадзор · Doctor Piter",
   "items": [
+    {
+      "title": "Как я с помощью ИИ технику отремонтировал",
+      "link": "https://habr.com/ru/companies/timeweb/articles/1122572/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122572",
+      "source": "Хабр",
+      "pubDate": "2026-12-20T08:40:54.000Z"
+    },
     {
       "title": "Вышел проект FreePartition 0.2.1.0 для Windows для управления разделами диска, восстановления файлов и диагностики",
       "link": "https://habr.com/ru/articles/1122450/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122450",
@@ -781,12 +787,6 @@
       "link": "https://www.cnews.ru/news/line/2026-11-20_rtu_mirea_zapuskaet_kurs",
       "source": "CNews",
       "pubDate": "2026-11-20T10:51:00.000Z"
-    },
-    {
-      "title": "Ученые предложили новую модель оценки цифровой зрелости медорганизаций",
-      "link": "https://www.vademec.ru/news/2026/11/20/uchenye-predlozhili-novuyu-model-otsenki-tsifrovoy-zrelosti-medorganizatsiy/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-20T09:00:00.000Z"
     }
   ]
 }
