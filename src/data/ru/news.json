@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T09:11:09.483Z",
-  "source": "Медвестник · Vademecum · Хабр · CNews · Ведомости · Фармвестник · Росздравнадзор · Doctor Piter",
+  "updatedAt": "2026-12-20T10:59:56.327Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "Как я с помощью ИИ технику отремонтировал",
@@ -781,12 +781,6 @@
       "link": "https://www.zdrav.ru/news/1107943-poyavilas-neyra-mika-ii-pomoshchnik-dlya-ekonomistov-lpu-prodakt",
       "source": "Zdrav.ru",
       "pubDate": "2026-11-20T15:00:00.000Z"
-    },
-    {
-      "title": "РТУ МИРЭА запускает курс по облачным технологиям для медицинских ИИ-агентов",
-      "link": "https://www.cnews.ru/news/line/2026-11-20_rtu_mirea_zapuskaet_kurs",
-      "source": "CNews",
-      "pubDate": "2026-11-20T10:51:00.000Z"
     }
   ]
 }
