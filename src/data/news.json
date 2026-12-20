@@ -1,12 +1,18 @@
 {
-  "updatedAt": "2026-12-20T06:59:38.024Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
+  "updatedAt": "2026-12-20T09:44:24.158Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제 · 한국경제",
   "items": [
     {
       "title": "구글, 스마트폰서 의료 영상·진료 기록 검색하는 '임베딩젬마' 출시",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218655",
       "source": "AI타임스",
       "pubDate": "2026-12-20T10:37:52.000Z"
+    },
+    {
+      "title": "\"AI로 신약 개발 기간 단축…글로벌사도 임상 대행 의뢰\"",
+      "link": "https://www.hankyung.com/article/2026122012571",
+      "source": "한국경제",
+      "pubDate": "2026-12-20T08:58:48.000Z"
     },
     {
       "title": "백신개발 100일 도전…프랑스, CDMO까지 역량 결집",
@@ -6395,12 +6401,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=422981",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-01T06:00:00.000Z"
-    },
-    {
-      "title": "\"한국심초음파 기본기부터 AI 최신 지견까지 한자리에\"",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415894",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-01T05:59:02.000Z"
     }
   ]
 }
