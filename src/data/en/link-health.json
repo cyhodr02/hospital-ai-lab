@@ -1,12 +1,20 @@
 {
-  "checkedAt": "2026-12-19T19:23:29.833Z",
-  "total": 56,
-  "ok": 49,
-  "unknown": 2,
+  "checkedAt": "2026-12-20T19:27:01.731Z",
+  "total": 59,
+  "ok": 50,
+  "unknown": 4,
   "unknownList": [
     {
-      "url": "https://www.pewresearch.org/short-reads/2026/08/25/americans-want-transparency-when-ai-is-used-in-their-healthcare/",
-      "status": 403
+      "url": "https://www.federalregister.gov/documents/full_text/text/2026/10/30/2026-22180.txt",
+      "status": 429
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/05/2026-22590.txt",
+      "status": 429
+    },
+    {
+      "url": "https://www.federalregister.gov/documents/full_text/text/2026/09/11/2026-18612.txt",
+      "status": 429
     },
     {
       "url": "https://www.healthcaredive.com/news/healthcare-struggles-to-scale-ai-past-pilot-stage-google-report/874609/",
