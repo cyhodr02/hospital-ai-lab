@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T19:22:23.876Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · KFF Health News · NEJM AI · Radiology Business · WIRED · NPR · The Guardian · JAMA Network · Healthcare Business Today",
+  "updatedAt": "2026-12-20T20:13:31.128Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · Radiology Business · NEJM AI · WIRED · The Guardian · NPR · JAMA Network · Healthcare Business Today",
   "items": [
     {
       "title": "Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease",
@@ -1609,12 +1609,6 @@
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/why-kaiser-permanentes-ai-strategy-starts-with-trust/",
       "source": "Becker's Hospital Review",
       "pubDate": "2026-11-20T21:25:03.000Z"
-    },
-    {
-      "title": "Northwestern Medicine names chief AI, data executive",
-      "link": "https://www.beckershospitalreview.com/hospital-executive-moves/northwestern-medicine-names-chief-ai-data-executive/",
-      "source": "Becker's Hospital Review",
-      "pubDate": "2026-11-20T20:03:46.000Z"
     }
   ]
 }
