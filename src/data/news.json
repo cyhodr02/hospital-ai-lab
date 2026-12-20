@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-20T21:01:15.818Z",
+  "updatedAt": "2026-12-20T21:54:41.235Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제 · 한국경제",
   "items": [
+    {
+      "title": "빅파마, AI 신약에 수조원씩 베팅… 국내는 기술접목·공동연구",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81862",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-21T06:03:00.000Z"
+    },
+    {
+      "title": "리더의 34가지 강점 - 수집",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019333",
+      "source": "의학신문",
+      "pubDate": "2026-12-21T06:00:00.000Z",
+      "popular": true,
+      "rank": 5
+    },
     {
       "title": "기존 검사서 놓친 위험 신호…AI는 얼굴 보고 알아챘다",
       "link": "https://zdnet.co.kr/view/?no=20261220225039",
@@ -6387,20 +6401,6 @@
       "pubDate": "2026-12-01T06:00:00.000Z",
       "popular": true,
       "rank": 10
-    },
-    {
-      "title": "범용 의료AI 시대, 신의료기술평가도 바뀌어야...NECA ‘생애주기 평가’ 제안",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017701",
-      "source": "의학신문",
-      "pubDate": "2026-12-01T06:00:00.000Z"
-    },
-    {
-      "title": "의료AI 수가 내년 중반 윤곽 전망...‘기본 정액+성과 가산’ 모델 제시",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017696",
-      "source": "의학신문",
-      "pubDate": "2026-12-01T06:00:00.000Z",
-      "popular": true,
-      "rank": 7
     }
   ]
 }
