@@ -116,5 +116,13 @@
     "sources": [
       "https://www.antaranews.com/berita/5926454/praktisi-perlu-aturan-khusus-tangani-sengketa-platform-telemedisin"
     ]
+  },
+  {
+    "id": "encounter-id-satusehat-sebelum-klaim",
+    "question": "Mengapa Encounter ID SATUSEHAT perlu dicek sebelum klaim BPJS dikirim?",
+    "answer": "Encounter adalah data kunjungan pasien yang dicatat di SATUSEHAT. Dokumentasi resmi SATUSEHAT menyebut validasi RME akan digunakan untuk memastikan pengajuan klaim, dan validasinya memakai Encounter ID. Pada halaman yang kami buka 20 Desember 2026, modul klaim BPJS itu masih dalam pengembangan dan hanya tersedia di lingkungan Sandbox. Sebagai persiapan, minta tim IT atau vendor RME menghitung kunjungan yang belum mendapat Encounter ID beserta penyebabnya. Untuk ketentuan klaim yang berlaku sekarang, ikuti informasi resmi BPJS Kesehatan dan Kemenkes.",
+    "sources": [
+      "https://satusehat.kemkes.go.id/platform/docs/id/interoperability/klaim-bpjs/"
+    ]
   }
 ]

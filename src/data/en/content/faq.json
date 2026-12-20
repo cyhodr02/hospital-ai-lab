@@ -116,5 +116,13 @@
     "sources": [
       "https://www.federalregister.gov/documents/2026/12/09/2026-24981/medical-devices-ophthalmic-devices-classification-of-the-home-monitoring-ophthalmic-imaging-device"
     ]
+  },
+  {
+    "question": "Testing our downtime plan is labeled addressable under HIPAA. Does that mean we can skip it?",
+    "answer": "No. In the HIPAA Security Rule, addressable is not the same as optional. Under 45 CFR 164.306(d), an organization assesses whether the step is reasonable and appropriate in its environment. If it is, the organization implements it; if not, it documents why and uses an equivalent alternative where that is reasonable and appropriate. In the contingency plan standard, testing and revision are addressable, while the data backup, disaster recovery and emergency mode operation plans are required. This is general information, not legal advice, so confirm your approach with compliance.",
+    "sources": [
+      "https://www.ecfr.gov/current/title-45/section-164.306",
+      "https://www.ecfr.gov/current/title-45/section-164.308"
+    ]
   }
 ]
