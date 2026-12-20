@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-20T14:56:30.554Z",
-  "source": "Gulf News·The National·Khaleej Times·Emirates 24|7·Arabian Business·Gulf Business·Arab News·Fast Company Middle East·Zawya·Tahawul Tech·Tbreak UAE·WAM·Gulf Today",
+  "updatedAt": "2026-12-20T22:55:19.728Z",
+  "source": "Khaleej Times·Gulf News·The National·Emirates 24|7·Arabian Business·Gulf Business·Arab News·Fast Company Middle East·Zawya·Tahawul Tech·Tbreak UAE·WAM·Gulf Today",
   "items": [
+    {
+      "title": "Ex-Google researcher Neel Nanda warns of 'AI Chernobyl', calls for slowing of development",
+      "link": "https://www.khaleejtimes.com/business/tech/google-researcher-neel-nanda-ai-chernobyl-risks-regulation-pacing",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-20T17:01:16.000Z"
+    },
     {
       "title": "Oman ratifies global AI agreement, seeks greater role in shaping international policy",
       "link": "https://gulfnews.com/world/gulf/oman/oman-ratifies-global-ai-agreement-seeks-greater-role-in-shaping-international-policy-1.500790299",
@@ -28,7 +34,7 @@
     },
     {
       "title": "Dubai Police honour students for research into AI voice cloning, virtual crime scenes and DNA",
-      "link": "https://www.emirates247.com/uae/dubai-police-honour-students-for-research-into-ai-voice-cloning-virtual-crime-scenes-and-dna/8983",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSy0ySGRfenMyV0xEMTVBU1F6R1lzNTlTZjBGZ1lLZUloOFhxbTJMaU9LRGZTNmZRY2dfYTZENl9DczBKRTF4a21DVTdxQmcwaGZHMzN4N1ZBYzFMbmdQdEM4R0hJQW56MnlUS2tnVGxfRzRPNzQxM1JoMU10b2kxNmVwWHNQdkJ2WlJvUUt4OV9DX2ZHbDlqelNBZHJEbThoRzdVV2RpQXQtUWtPOVhVRXVENmF6R2tWY1lXVWZhcnZ2TWVBbXJzTNIB4wFBVV95cUxNTE1oeUJYeEsza3Y0Z3RZWDdYQkdHMGd4U29nU2RFZWdpYXJWcmxTVGNJbTVPNEUyV0NqTW9XWVZobV9YQ1dNOWRqSW9XdFNEMmNOYW8yOUJ2TGdvbUdEV3ltXzdSTmhpZTFRSkZFTmt0TGVKOGU2MkZTaXIzTnBPWDBxVlYxQ0hGdXJhMC1mN2ZaSVpQX2x6QmJ4Wml4ZlQyeU5HY0E4b2UxTE9wOVlLZE8xMUV6bDd2NDJDZG92S01xR2VfYUFtdWFlY1dqWDd6ZDUtSTE1Z2p0ZmRlVnc1OUR5aw?oc=5",
       "source": "Emirates 24|7",
       "pubDate": "2026-12-19T09:47:00.000Z"
     },
@@ -306,7 +312,7 @@
       "title": "UAE Cybersecurity Council, Proofpoint announce strategic collaboration to strengthen AI security",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVW15RTBvMjh4QTJSOFdGQ25Mcm5CcVpqZzlJY2dBY0RBV2RxcGtKQTd1V3gzeEtMeHR0LWVLNDlHMnJzSXVmSEZ3MGRzWGVMWUNwNzUzUXdveTI0eXFMVnZRcWxkcUNySmxyLVloanhkaExnNTlITXdnd1dWYTZISG9Dbms4TWJTYXg1eTRjRWRKdTc3Y3JNUXdoQi1FVGV0SFlxbG8zM2d5bXA1TmxWLUtwVnA5emZRYzBDNlRxSVFpSVhYUHBGalMwcGTSAecBQVVfeXFMUGRSd0FPdUJqVF9nbU40a1lzRDVQU1hEaE1sVmdkZmZ6cGF3RXRyZ3pjX3dObVZFQUFxT0ZpcTJ3ODcyZkp5TGM1RmdWbUFIX0RMTzdpSjUtaHpSVjgzeEVDVV9Ba1BKbUtJUDN6VXk3eXRWYlpZV0ptZ0REeVJqcTZBWDZHaXRFXzhsNnRDazRkNk1zUkRuV3VHWWI0bVpaYVp2aEtLWXhZVzE4R1JiN0N0ZnUwNGFkZGVRWWFIc2hHczRsWHhtbngya245MWJkcXhtbTlrWlVFakdudnVxRXZlZHROZEU0?oc=5",
       "source": "Emirates 24|7",
-      "pubDate": "2026-12-12T13:14:00.000Z"
+      "pubDate": "2026-12-12T08:00:00.000Z"
     },
     {
       "title": "Pressure to approve AI is outpacing security, firm warns",
@@ -411,12 +417,6 @@
       "pubDate": "2026-12-10T18:00:11.000Z"
     },
     {
-      "title": "GDRFA Dubai, Dell join forces to boost AI and cybersecurity",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWWtEMFpHUjdqN1dzRjRHQ3J1ajJXSHM4ZWludTZHWlpaSkdMWTJZRVZhemFSc3VaWXBPM3h5eDFGQ3NsTVlXbHJXVGJYV3BKdjdXd0cyUmxGYl9Wb2Y4MU1aeGJldDZReUNqLXhFYzZmN3F0WjcxNS12YjRBVzR0bER1Nm51TWRjU2JBTVlrQl9fNzQ2b3h4MWREeXU1YWZPN0Ew0gG2AUFVX3lxTFB3V1g4SkdIc1ZIdWExOWNITEUxVS1KaEtpX0R5OGp1OHluVTJGMWtJVnp3bHYxZTVkVHZrbHFhclJSQ2VaTlBtU3hvYTVLbnBlVVAzS2VCV0hyT1ZpOW5ZSnJrTVVieHlPbVFaUTY4N19kd1dHUjJRX0JtWkpnUUVzMUhIVnRHTHpVdjZFcHhKMzByeVdoX2I5ZDc4S0JtM0N2bVdnTFZXV0s0RDNDX0l2MDdFQTBR?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-12-10T17:38:48.000Z"
-    },
-    {
       "title": "Greece tightens cybersecurity after major AI-assisted attack, concerns raised ahead of election year",
       "link": "https://www.arabnews.com/world/greece-tightens-cybersecurity-after-major-ai-assisted-attack-concerns-raised-ahead-of-election-year-3015992",
       "source": "Arab News",
@@ -481,6 +481,12 @@
       "link": "https://www.khaleejtimes.com/business/dib-advances-ai-adoption-across-its-banking-operations-through-strategic-collaboration-with-microsoft-hcltech",
       "source": "Khaleej Times",
       "pubDate": "2026-12-10T08:03:22.000Z"
+    },
+    {
+      "title": "GDRFA Dubai, Dell join forces to boost AI and cybersecurity",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWWtEMFpHUjdqN1dzRjRHQ3J1ajJXSHM4ZWludTZHWlpaSkdMWTJZRVZhemFSc3VaWXBPM3h5eDFGQ3NsTVlXbHJXVGJYV3BKdjdXd0cyUmxGYl9Wb2Y4MU1aeGJldDZReUNqLXhFYzZmN3F0WjcxNS12YjRBVzR0bER1Nm51TWRjU2JBTVlrQl9fNzQ2b3h4MWREeXU1YWZPN0Ew0gG2AUFVX3lxTFB3V1g4SkdIc1ZIdWExOWNITEUxVS1KaEtpX0R5OGp1OHluVTJGMWtJVnp3bHYxZTVkVHZrbHFhclJSQ2VaTlBtU3hvYTVLbnBlVVAzS2VCV0hyT1ZpOW5ZSnJrTVVieHlPbVFaUTY4N19kd1dHUjJRX0JtWkpnUUVzMUhIVnRHTHpVdjZFcHhKMzByeVdoX2I5ZDc4S0JtM0N2bVdnTFZXV0s0RDNDX0l2MDdFQTBR?oc=5",
+      "source": "Gulf News",
+      "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
       "title": "Dubai Police, HPE join forces to boost AI and cybersecurity",
@@ -1059,12 +1065,6 @@
       "pubDate": "2026-11-27T11:18:59.000Z"
     },
     {
-      "title": "Emirates Drug Establishment explores AI applications in drug discovery, regulatory assessment",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWRseDNfSXh5aVRmbmdiNHhISUhNaDFaT2JlTVRhRk9rclNuNUxGWnVKMUxmb3kyU3YwUm9HaGNNcDBDSmN6WF9JcDFDUTZiVTA1bjlFU1RFR1h4QjV3dUZQWHAyNXEwZi1rZjRfRUhJaVZCVU5faU1GZzBEWmVEQ1VvdlIzVTVtQzJWdU84bXA?oc=5",
-      "source": "WAM",
-      "pubDate": "2026-11-27T10:56:50.000Z"
-    },
-    {
       "title": "72% of UAE jobs requiring AI skills still carry traditional titles, study finds",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRW9HamtTSHBEU0ctUnRLUjVDbmJHN0FsRkdqdjVOOGhocDR5VjlDQzBZU0RrSk1oNTlfa21yT3JkTnJnWW5MQ3B2M0ZRbllJbnJneU43Q2FVc0h4R1pXejhZWnpZQ1dTbzJZUUkyZWRSRmRlcXlUa05ObldnajJEdFVTR1ZsODBMVHJuWjJZcHBWbzIxR2F3SXpUcjE5M3Q3aDNsdllDOElnU1ZXY2hSSHNxRjLSAbwBQVVfeXFMT0stb2NUZVFoaXR6R3VRcEdmTEloRWxXSFF5a0JvWjBVWkxFUENYbHIwdkJQUFd3NktkOXFFS0xQNFVUeWN5YmhuZUNYY1lObVo3VWxqUjRFSXpDWlJjSXIwN2lPZzVRMjhlWnFaZ3lRVzQ0al9mR0RBQkNoX1JyNFhJUjVWSXZmb0pmQmdXOERveWp2ZmliNmRra0RUUnRpbkpzdnh5WC1nWVo1YkZCZFB3dXltajZPYjlaNWU?oc=5",
       "source": "Khaleej Times",
@@ -1081,6 +1081,12 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQS1Z6R1ZJT1FQZ1dJdkd2RVBNNVFLQmxYMVJXMTREbWxuOER5bV9OQlk5dUJBTDJRam9HdW1jRHBUZHJIVjc3ejEzT2h3eU9vaDdXLUlzVzR0cDNvdVItMmxmM1RmNnQ4WWNpalU3MFhaOENGLWJBYzFxb3dKUWtJUDNEVDJkejI5NnpxZDVRSVJ0a01LY0lRd2lNNGFfU19NenF5VkYxR05fUWc5TTVlQ3BlMFBROFFpUExBbHpxVXo4Nko0cm1vcmFHN0w?oc=5",
       "source": "The National",
       "pubDate": "2026-11-27T09:16:28.000Z"
+    },
+    {
+      "title": "Emirates Drug Establishment explores AI applications in drug discovery, regulatory assessment",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMWRseDNfSXh5aVRmbmdiNHhISUhNaDFaT2JlTVRhRk9rclNuNUxGWnVKMUxmb3kyU3YwUm9HaGNNcDBDSmN6WF9JcDFDUTZiVTA1bjlFU1RFR1h4QjV3dUZQWHAyNXEwZi1rZjRfRUhJaVZCVU5faU1GZzBEWmVEQ1VvdlIzVTVtQzJWdU84bXA?oc=5",
+      "source": "WAM",
+      "pubDate": "2026-11-27T08:00:00.000Z"
     },
     {
       "title": "UAE enlists 17 AI partners in push to transform 50% of government operations",
@@ -1795,12 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcXhJNkJnZi15ck1FakVoU3RReXFLVHlzeEJRTFZJUzEtbllxLTJweDladW1Cd21nMXZuNER3QXZhX0pfTWlYV0IxT0c1cW1tRkwtNzNvREwzWW1jcHF4V25LWXpCNTNYLVlSVURFa2dfUl9ZSnloLTNPdTctYWxCa1ZocDZFbFV1XzFVQS1UNTBycFN1TVVGOHlCWDdIQnlmTlFUa2ZkR251V2FSM0NiekFR0gHMAUFVX3lxTE5iRU00SzNra0dULW5XVzc4UXRxVVJRSnFtLVQ0dktCS0k3aXNseTFVU2pHWng1SE9pV3QwTFdxcXcyRUVFOVd4VklWYjc3R1pRNWd3WkljOXBuSWF4Zm5kM0pqUGRMd2JxRkZtamZDYjk3QzE4RWgzX19BTEhHajdDOS1uZVlRRnFsRzJBREJRQzV0V0pMUmVuamJpSHNJVjFDV3NIUVV2QTllMzBqeWxjN01Hc3dEZk5IX2oyZFd4djl1ZFJEZDhDWDJkYg?oc=5",
       "source": "Emirates 24|7",
       "pubDate": "2026-10-30T07:00:00.000Z"
-    },
-    {
-      "title": "Sharjah's child safety body warns of AI-generated fake sexual images targeting children",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNam43dVZCcld6bF9xX1FMZ0lwMnlXY29JdGRpUFZmbTJubzVBcWNYU3hfZmtEY3hRbFdYMDhfT0tUd3p1VTgwYnJtcmlvbzVQZjNra1pyV2huZFk0ZUxBN05TcnlaQ2YzaHNRd0JGekJyTXFJSngwSXk2eTQ4ZlFBTmJiUHZoOXNpVC1KODlGaUhEVWZTSWNNSGpubmVHeVk2RTFmZGZUMUdnam1iTXlkMDAzR09XU1J5RGZsdXpRa1c2aGZabUhSd2RUOGpNSU3SAeIBQVVfeXFMTkJ5NVdJQnJEbXZpQUMxZnNjRmRJTUZwa3dYU01ITWxnbWxyWmZjUmFDRk53ZGY0c3R6RGVRUGF3czgwVEh5dVBjc2NLSzJPc2p3Yi04X1BhWksxVGt2dmtvOEpHa0VzSWhpb0ZHYnNuR0pjVDM3X2hLaFBydC1vekd1NVNMNm1LaS1HM3YyQnU1ZEJJRmNqdUFXVm1weWRMZDVVNGJzaFYtY1RQTDFLZzJIYnRIeXVwM1lvZGNxX2RuUjVRdVRlSTZ2RnpUSDRubWN4TnJ2VlFnUjdqVlBJNGQwUQ?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-10-29T07:00:00.000Z"
     }
   ]
 }

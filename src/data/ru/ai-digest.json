@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-20T14:54:49.546Z",
+  "updatedAt": "2026-12-20T22:53:35.359Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?",
+      "link": "https://habr.com/ru/articles/1122756/?utm_campaign=1122756&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-20T20:00:05.000Z"
+    },
+    {
+      "title": "Как пустить ИИ-агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5",
+      "link": "https://habr.com/ru/articles/1122736/?utm_campaign=1122736&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-20T18:34:41.000Z"
+    },
+    {
+      "title": "Google Antigravity на своих моделях: локальный прокси вместо Cloud Code, перевод Gemini API и маршрутизация субагентов",
+      "link": "https://habr.com/ru/articles/1122732/?utm_campaign=1122732&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-20T18:18:25.000Z"
+    },
+    {
+      "title": "Использование AI при проектировании хардвера требует формальной верификации. Это создает возможность для разработчиков",
+      "link": "https://habr.com/ru/articles/1122698/?utm_campaign=1122698&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-20T16:29:51.000Z"
+    },
+    {
+      "title": "От Agile до ИИ. Сколько профессий теперь входит в зарплату разработчика?",
+      "link": "https://habr.com/ru/articles/1122670/?utm_campaign=1122670&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-20T14:54:05.000Z"
+    },
     {
       "title": "Как не объяснять ИИ-агенту задачу заново",
       "link": "https://habr.com/ru/articles/1122616/?utm_campaign=1122616&utm_source=habrahabr&utm_medium=rss",
@@ -19,6 +49,12 @@
       "link": "https://habr.com/ru/articles/1122478/?utm_campaign=1122478&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-19T19:18:13.000Z"
+    },
+    {
+      "title": "Доска задач вместо файлов памяти: как не терять контекст при работе с недорогими LLM‑агентами",
+      "link": "https://habr.com/ru/articles/1122452/?utm_campaign=1122452&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-19T17:50:54.000Z"
     },
     {
       "title": "Paradox Interactive принуждает сотрудников использовать ИИ в разработке, угрожая «последствиями» за отказ",
@@ -1765,42 +1801,6 @@
       "link": "https://habr.com/ru/articles/1116770/?utm_campaign=1116770&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-07T08:21:17.000Z"
-    },
-    {
-      "title": "GreenData подтвердила совместимость ИИ-платформы с СУБД FTData",
-      "link": "https://www.cnews.ru/news/line/2026-12-07_greendata_podtverdila_sovmestimost",
-      "source": "CNews",
-      "pubDate": "2026-12-07T08:03:00.000Z"
-    },
-    {
-      "title": "Минпросвещения представит специализированную модель ИИ для школ в сентябре 2027 года",
-      "link": "https://habr.com/ru/articles/1116754/?utm_campaign=1116754&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-07T07:59:14.000Z"
-    },
-    {
-      "title": "[Перевод] Как ИИ-агенты копируют уязвимости из существующего кода",
-      "link": "https://habr.com/ru/articles/1116670/?utm_campaign=1116670&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-07T07:27:15.000Z"
-    },
-    {
-      "title": "Дефицит кадров и ИИ-вызовы: «Лаборатория Касперского» назвала пять ключевых трендов в сфере кибербезопасности бизнеса в 2027 году",
-      "link": "https://www.cnews.ru/news/line/2026-12-07_defitsit_kadrov_i_ii-vyzovy",
-      "source": "CNews",
-      "pubDate": "2026-12-07T07:17:00.000Z"
-    },
-    {
-      "title": "Язык, который можно увидеть: Сбербанк, «Футурусс» и «Ангел Надежды» создадут ИИ-платформу для изучения русского жестового языка",
-      "link": "https://www.cnews.ru/news/line/2026-12-07_yazykkotoryj_mozhno_uvidet",
-      "source": "CNews",
-      "pubDate": "2026-12-07T05:47:00.000Z"
-    },
-    {
-      "title": "Apple готовит отдельный App Store для ИИ-агентов — Siri сможет поручать им работу",
-      "link": "https://3dnews.ru/1152267/apple-gotovit-otdelniy-app-store-dlya-iiagentov-siri-smoget-poruchat-im-rabotu",
-      "source": "3DNews",
-      "pubDate": "2026-12-06T20:24:00.000Z"
     }
   ]
 }
