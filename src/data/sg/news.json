@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-19T14:09:45.121Z",
-  "source": "The Straits Times · CNA",
+  "updatedAt": "2026-12-20T01:30:05.364Z",
+  "source": "The Straits Times · CNA · e27",
   "items": [
+    {
+      "title": "S’pore, China teams test AI to detect signs of underdiagnosed heart condition in routine scans",
+      "link": "https://www.straitstimes.com/singapore/health/spore-china-heart-teams-unleash-ai-on-routine-heart-scans-to-tackle-a-silent-underdiagnosed-killer",
+      "source": "The Straits Times",
+      "pubDate": "2026-12-20T00:00:00.000Z"
+    },
     {
       "title": "Singapore's Communicable Diseases Agency using AI to forecast COVID-19, flu activity up to 4 weeks ahead",
       "link": "https://www.channelnewsasia.com/singapore/communicable-diseases-agency-artificial-intelligence-forecast-covid-19-flu-6725431",
@@ -199,12 +205,6 @@
       "link": "https://e27.co/the-quiet-identity-crisis-behind-ai-productivity-gains-20261116/",
       "source": "e27",
       "pubDate": "2026-11-20T04:00:23.000Z"
-    },
-    {
-      "title": "The pharmaceutical firm accelerated regional growth whilst transforming healthcare professional engagement across 13 markets through digital and AI transformation.",
-      "link": "https://sbr.com.sg/co-written-partner/event-news/menarini-asia-pacific-holdings-pte-ltd-wins-singapore-business-review-management-excellence-awards-2026",
-      "source": "Singapore Business Review",
-      "pubDate": "2026-11-20T01:21:23.000Z"
     }
   ]
 }
