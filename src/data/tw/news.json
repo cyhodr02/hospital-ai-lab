@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-19T22:14:02.196Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · ETtoday · iThome · 經濟日報 · 醫療新聞網 · 新頭殼 · 中央廣播電臺",
+  "updatedAt": "2026-12-20T01:34:44.002Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 自由時報 · 新頭殼",
   "items": [
+    {
+      "title": "早安世界》賴總統：推AI新十大建設 智慧醫院提升智慧國力",
+      "link": "https://www.cna.com.tw/news/ahel/202612205001.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-20T04:00:00.000Z"
+    },
+    {
+      "title": "升息循環高利率成新常態 明年聚焦AI龍頭3投資主軸",
+      "link": "https://finance.ettoday.net/news/3291712",
+      "source": "ETtoday",
+      "pubDate": "2026-12-19T22:05:00.000Z"
+    },
     {
       "title": "現代農夫數位化放牧 AI 智慧項圈幫大忙",
       "link": "https://money.udn.com/money/story/5599/9950742",
@@ -1549,12 +1561,6 @@
       "link": "https://www.cna.com.tw/news/acul/202611200160.aspx",
       "source": "中央社",
       "pubDate": "2026-11-20T07:16:26.000Z"
-    },
-    {
-      "title": "南市菁寮國中組家庭隊 AI素養爭霸賽奪金抱銅",
-      "link": "https://www.mdnkids.com/content.asp?Link_String_=24BK00000GMMUWX&utm_source=RSS&utm_campaign=RSS",
-      "source": "醫療新聞網",
-      "pubDate": "2026-11-20T00:00:00.000Z"
     }
   ]
 }
