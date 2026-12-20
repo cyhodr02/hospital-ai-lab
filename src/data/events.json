@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-20T01:27:40.601Z",
+  "updatedAt": "2026-12-20T05:10:22.669Z",
   "items": [
+    {
+      "title": "[ZD브리핑] 'AI 해커' 막는 에이전틱 AI 공개...한국 플랫폼 규제 국제 지수 첫 발표",
+      "link": "https://zdnet.co.kr/view/?no=20261220122833",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-20T03:38:34.000Z"
+    },
     {
       "title": "개보위, 스마트 글래스 개인정보 보호 안내서 발간",
       "link": "https://zdnet.co.kr/view/?no=20261219144744",
@@ -1898,12 +1904,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017532",
       "source": "의학신문",
       "pubDate": "2026-11-27T10:42:29.000Z"
-    },
-    {
-      "title": "아모레퍼시픽, “AI로 업무 혁신 역량 높인다”",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017531",
-      "source": "의학신문",
-      "pubDate": "2026-11-27T10:42:18.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 의학신문 · 라포르시안 · 메디칼업저버 · e-의료정보 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 디지털투데이 · 보건복지부 · 메디파나뉴스 · 연합뉴스 · 히트뉴스"
