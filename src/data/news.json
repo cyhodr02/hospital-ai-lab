@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T04:49:35.914Z",
+  "updatedAt": "2026-12-20T06:59:38.024Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
     {
@@ -19,6 +19,12 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=424609",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-20T07:42:05.000Z"
+    },
+    {
+      "title": "“말 못 하는 아픔 읽는다”…AI로 반려동물 이상신호 포착",
+      "link": "https://www.mk.co.kr/news/business/12238590",
+      "source": "매일경제",
+      "pubDate": "2026-12-20T06:21:28.000Z"
     },
     {
       "title": "[ZD브리핑] 'AI 해커' 막는 에이전틱 AI 공개...한국 플랫폼 규제 국제 지수 첫 발표",
@@ -1093,6 +1099,12 @@
       "pubDate": "2026-12-16T14:45:00.000Z",
       "popular": true,
       "rank": 1
+    },
+    {
+      "title": "인공지능(AI)과 의사 수 추계",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200605",
+      "source": "의협신문",
+      "pubDate": "2026-12-16T14:28:00.000Z"
     },
     {
       "title": "신약개발 데이터 장벽 넘어선 'K-MELLODDY'… AI모델 고도화 나서",
@@ -6389,18 +6401,6 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=415894",
       "source": "메디칼업저버",
       "pubDate": "2026-12-01T05:59:02.000Z"
-    },
-    {
-      "title": "청주 오송 'AI 바이오 영재학교' 설립 시동…2029년 개교 목표",
-      "link": "https://www.yna.co.kr/view/AKR20261201122100064",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-01T05:24:45.000Z"
-    },
-    {
-      "title": "로킷헬스케어, AI 기반 뇌 건강 관리 솔루션 출시",
-      "link": "https://www.hankyung.com/article/202612011690i",
-      "source": "한국경제",
-      "pubDate": "2026-12-01T04:33:52.000Z"
     }
   ]
 }
