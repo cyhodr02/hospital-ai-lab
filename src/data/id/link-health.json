@@ -1,84 +1,12 @@
 {
-  "checkedAt": "2026-12-19T19:26:27.618Z",
-  "total": 87,
-  "ok": 68,
-  "unknown": 19,
+  "checkedAt": "2026-12-20T19:26:38.008Z",
+  "total": 89,
+  "ok": 88,
+  "unknown": 1,
   "unknownList": [
     {
-      "url": "https://www.kemkes.go.id/id/kemenkes-tekankan-pemanfaatan-ai-kesehatan-harus-diiringi-tata-kelola-ketat-dan-etika-yang-kuat",
-      "status": 522
-    },
-    {
-      "url": "https://www.kemkes.go.id/id/kemenkes-luncurkan-satusehat-rme-rekam-medis-pasien-terintegrasi-secara-nasional",
-      "status": 522
-    },
-    {
-      "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2023uu017.pdf",
-      "status": 522
-    },
-    {
-      "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2024pp028.pdf",
-      "status": 522
-    },
-    {
-      "url": "https://jdih.kemkes.go.id/documents/keputusan-menteri-kesehatan-nomor-hk0107menkes9512026",
-      "status": 522
-    },
-    {
-      "url": "https://kemkes.go.id/id/kemenkes-tekankan-pemanfaatan-ai-kesehatan-harus-diiringi-tata-kelola-ketat-dan-etika-yang-kuat",
-      "status": 522
-    },
-    {
-      "url": "https://keslan.kemkes.go.id/read/3798/kemenkes-dorong-pengembangan-ekosistem-ai-kesehatan-yang-aman-adil-dan-bertanggung-jawab",
-      "status": 522
-    },
-    {
-      "url": "https://kemkes.go.id/eng/penggunaan-ai-harus-prioritaskan-keselamatan-pasien",
-      "status": 522
-    },
-    {
-      "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2022permenkes024.pdf",
-      "status": 522
-    },
-    {
-      "url": "https://www.kemkes.go.id/eng/kemenkes-ri-raih-penghargaan-nasional-dan-global-sekaligus-untuk-satusehat",
-      "status": 522
-    },
-    {
-      "url": "https://jdih.kemkes.go.id/storage/documents/pdfs/2026kepmenkes951.pdf",
-      "status": 522
-    },
-    {
-      "url": "https://regalkes.kemkes.go.id/",
+      "url": "https://medicalxpress.com/news/2026-10-chatbot-doctors-struggling-ai-health.html",
       "status": 0
-    },
-    {
-      "url": "https://jdih.kemkes.go.id/documents/peraturan-menteri-kesehatan-nomor-1787menkesperxii2010",
-      "status": 522
-    },
-    {
-      "url": "https://jdih.kemkes.go.id/documents",
-      "status": 522
-    },
-    {
-      "url": "https://sibk.kemkes.go.id/",
-      "status": 0
-    },
-    {
-      "url": "https://jdih.kemkes.go.id/documents/peraturan-menteri-kesehatan-nomor-24-tahun-2022",
-      "status": 522
-    },
-    {
-      "url": "https://kemkes.go.id/id/pengumuman-all",
-      "status": 522
-    },
-    {
-      "url": "https://jdih.kemkes.go.id/documents/undang-undang-nomor-17-tahun-2023",
-      "status": 522
-    },
-    {
-      "url": "https://jdih.kemkes.go.id/documents/peraturan-pemerintah-nomor-28-tahun-2024",
-      "status": 522
     }
   ],
   "dead": []
