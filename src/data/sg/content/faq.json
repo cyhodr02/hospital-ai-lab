@@ -106,5 +106,14 @@
     "sources": [
       "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
     ]
+  },
+  {
+    "question": "Can administrative staff in a Singapore hospital use NEHR to prepare an insurance report?",
+    "answer": "No, according to the government’s Health Information Act site: administrative and corporate staff should not have NEHR access, and access for employment or insurance purposes is not permitted. MOH’s directive of 12 November 2026 makes an exception for the statutory medical examinations listed in the Act’s Third Schedule, carried out by users. NEHR access provisions take effect from 4 January 2027. This is general information, not legal advice.",
+    "sources": [
+      "https://www.healthinfo.gov.sg/nehr/",
+      "https://www.healthinfo.gov.sg/implementation-support/",
+      "https://isomer-user-content.by.gov.sg/377/2a76f372-bbb3-4580-b283-9b961766dec7/Directive%20on%20Appropriate%20Access%20and%20Use%20of%20the%20NEHR%202026.pdf"
+    ]
   }
 ]

@@ -120,5 +120,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx"
     ]
+  },
+  {
+    "question": "Does an AI vendor in Abu Dhabi need identifiable patient data for a test?",
+    "answer": "Ask for the reason first. The DoH Data Sharing, Integration and Interoperability Standard says personal data must be anonymised by default, except when identifiable data is essential for the specific purpose of sharing. If it is essential, safeguards such as encryption, access restrictions and defined retention policies must be in place (section 2.1). Sharing data classified as Sensitive with third parties also needs DoH authorisation. This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Data-Sharing-Integration-and-Interoperability-Standard.ashx"
+    ]
   }
 ]

@@ -117,5 +117,12 @@
     "sources": [
       "https://www.cnil.fr/fr/reglement-europeen-protection-donnees/chapitre4"
     ]
+  },
+  {
+    "question": "Que se passe-t-il après une mise en demeure de la CNIL\u00a0?",
+    "answer": "L’organisme dispose d’un délai pour se mettre en conformité. Dans la mise en demeure de la DGFiP annoncée le 10 décembre 2026, ce délai est de six mois. La CNIL vérifie ensuite\u00a0: si l’organisme s’est conformé, la procédure est close sans autre suite\u00a0; sinon, la présidence de la CNIL peut saisir la formation restreinte, qui peut prononcer une sanction. Pour un hôpital, l’utile est de nommer un responsable et une date pour chaque point à corriger. Il s’agit d’une information générale, pas d’un conseil juridique.",
+    "sources": [
+      "https://www.cnil.fr/fr/mise-en-demeure-dgfip"
+    ]
   }
 ]

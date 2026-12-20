@@ -117,5 +117,13 @@
     "sources": [
       "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/sur-g0054-guide-to-verifying-device-compliance-information-v1.pdf"
     ]
+  },
+  {
+    "question": "Who should look after data quality when our hospital uses AI tools?",
+    "answer": "HIQA’s draft national guidance on data quality (December 2026) says organisations should identify an individual or team whose role includes oversight of assessing and enhancing data quality, and that appropriate corporate and clinical governance should be in place for AI. It also says everyone has a part in ensuring data quality. This is a draft, open for comment until 5pm on 26 January 2027, so the final text may differ. This is general information, not legal advice.",
+    "sources": [
+      "https://www.hiqa.ie/sites/default/files/2026-12/Draft-National-Guidance-for-Data-Quality.pdf",
+      "https://www.hiqa.ie/hiqa-news-updates/hiqa-launches-public-consultation-draft-national-guidance-enhancing-data-quality"
+    ]
   }
 ]

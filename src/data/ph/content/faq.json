@@ -139,5 +139,12 @@
     "sources": [
       "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
     ]
+  },
+  {
+    "question": "Buhay pa ang pasyente pero hindi na makapagpasya: sino ang puwedeng gumamit ng karapatan niya sa datos?",
+    "answer": "Ayon sa Section 17 ng Data Privacy Act, puwedeng gamitin ng mga lawful heirs at assigns ang mga karapatan ng data subject, hindi lang pagkamatay niya kundi pati kapag wala na siyang kakayahang gamitin ang mga ito. Hindi sinasabi ng seksyon kung anong dokumento ang hihingin, kaya ipaubaya ang pagsusuri ng patunay sa data protection officer at legal team. Pangkalahatang impormasyon ito at hindi legal advice.",
+    "sources": [
+      "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
+    ]
   }
 ]

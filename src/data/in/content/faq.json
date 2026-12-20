@@ -126,5 +126,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "Must we stop using a patient’s data until we send a new notice for an old consent?",
+    "answer": "Not under the wording of section 5(2) of the DPDP Act. For consent given before the Act commenced, the data fiduciary must give a notice as soon as it is reasonably practicable, and may continue processing until and unless the person withdraws consent. If an AI tool would use the data for a different purpose, check that use separately, because section 6(1) ties consent to a specified purpose. Ask your compliance lead which provisions are in force. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]
