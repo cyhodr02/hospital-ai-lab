@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-21T19:26:19.198Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · NEJM AI · Radiology Business · WIRED · NPR · The Guardian · JAMA Network · Healthcare Business Today",
+  "updatedAt": "2026-12-21T20:16:44.805Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · HIT Consultant · STAT · KFF Health News · MIT Technology Review · MedCity News · WIRED · NEJM AI · NPR · The Guardian · JAMA Network · Healthcare Business Today · Radiology Business",
   "items": [
+    {
+      "title": "‘It could go two directions’: When hospitals’ AI meets payers’ AI",
+      "link": "https://www.beckershospitalreview.com/finance/it-could-go-two-directions-when-hospitals-ai-meets-payers-ai/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-21T19:58:21.000Z"
+    },
+    {
+      "title": "Why biologists sense an AI reckoning ahead",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Technology Review",
+      "pubDate": "2026-12-21T19:26:41.000Z"
+    },
     {
       "title": "Hospitals use AI – but not always on what matters: JP Morgan",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/hospitals-use-ai-but-not-always-on-what-matters-jp-morgan/",
