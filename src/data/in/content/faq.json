@@ -133,5 +133,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "Can a parent use the DPDP Act rights of a 17-year-old patient?",
+    "answer": "Under section 2(f) of the DPDP Act, a child is an individual who has not completed eighteen years, and under section 2(j) the Data Principal of a child includes the parents or lawful guardian. So a parent comes in through this definition. An adult patient is different: section 14 lets the patient nominate someone to exercise their rights after death or incapacity, in a manner set by rules. Ask your compliance lead how your hospital verifies who is asking. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]

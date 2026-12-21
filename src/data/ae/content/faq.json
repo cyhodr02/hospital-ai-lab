@@ -127,5 +127,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Data-Sharing-Integration-and-Interoperability-Standard.ashx"
     ]
+  },
+  {
+    "question": "When should a vendor’s remote access to our devices be removed in Abu Dhabi?",
+    "answer": "The DoH Medical Device Cybersecurity in Healthcare Facilities Guideline asks facilities to review user access rights regularly and to revoke access immediately for users who no longer need it, including after a role change or termination (section 3.4.8.2.3). It also asks for multi-factor authentication for remote access and role-based access control. The guideline lists January 2027 as its effective date. This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx"
+    ]
   }
 ]

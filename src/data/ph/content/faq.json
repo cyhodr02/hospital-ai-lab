@@ -146,5 +146,12 @@
     "sources": [
       "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
     ]
+  },
+  {
+    "question": "Mas mabigat ba ang parusa kapag datos ng kalusugan ang naproseso nang walang batayan?",
+    "answer": "Oo, ayon sa Data Privacy Act. Kasama sa sensitive personal information sa Section 3(l) ang impormasyon tungkol sa kalusugan ng isang tao. Sa Section 25(b), ang pagproseso ng sensitive personal information nang walang pahintulot o awtorisasyon ay may pagkakakulong na tatlo hanggang anim na taon at multang PHP 500,000 hanggang PHP 4,000,000, mas mabigat kaysa sa Section 25(a) para sa ordinaryong personal information. Pangkalahatang impormasyon ito at hindi legal advice.",
+    "sources": [
+      "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
+    ]
   }
 ]

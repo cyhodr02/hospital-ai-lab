@@ -125,5 +125,12 @@
       "https://www.hiqa.ie/sites/default/files/2026-12/Draft-National-Guidance-for-Data-Quality.pdf",
       "https://www.hiqa.ie/hiqa-news-updates/hiqa-launches-public-consultation-draft-national-guidance-enhancing-data-quality"
     ]
+  },
+  {
+    "question": "Can a patient have a diagnosis they disagree with removed from their record?",
+    "answer": "Usually not, according to the Data Protection Commission. Its guidance says the GDPR right to rectification (Article 16) covers inaccurate or incomplete data, but a past diagnosis or opinion is generally not inaccurate because it records the professional view at that time. A supplementary statement can be added where data is incomplete. Erasure (Article 17) applies only in certain circumstances, and health providers often rely on exceptions in Article 17(3). This is general information, not legal advice.",
+    "sources": [
+      "https://www.dataprotection.ie/en/can-i-use-gdpr-have-my-medical-records-amended-or-erased"
+    ]
   }
 ]

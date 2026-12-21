@@ -115,5 +115,12 @@
       "https://www.healthinfo.gov.sg/implementation-support/",
       "https://isomer-user-content.by.gov.sg/377/2a76f372-bbb3-4580-b283-9b961766dec7/Directive%20on%20Appropriate%20Access%20and%20Use%20of%20the%20NEHR%202026.pdf"
     ]
+  },
+  {
+    "question": "Is a chatbot that tells patients to see a doctor a medical device in Singapore?",
+    "answer": "HSA’s GL-07 guidelines list survey or chat-based triaging software that only refers users to seek a healthcare professional’s advice, based on the symptoms they enter, as an example of decision support software not regulated as a medical device. Software that analyses vital signs to triage or risk-stratify emergency patients is a different case: GL-07 classifies its example of this as Class C. What decides is the intended use, so ask the vendor for it in writing. This is general information, not legal advice.",
+    "sources": [
+      "https://isomer-user-content.by.gov.sg/409/ae814059-a3ff-4ce3-8192-4534a43ddc6f/gl-07-r2-guidelines-risk-classification-samd-cdss-(2025-jul)-pub.pdf"
+    ]
   }
 ]

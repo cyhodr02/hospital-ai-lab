@@ -124,5 +124,12 @@
     "sources": [
       "https://www.cnil.fr/fr/mise-en-demeure-dgfip"
     ]
+  },
+  {
+    "question": "Faut-il un accord écrit du patient pour une IA qui transcrit la consultation\u00a0?",
+    "answer": "Pas nécessairement écrit. Selon le guide HAS-CNIL de novembre 2026, le professionnel qui utilise un outil de retranscription informe la personne, recueille son accord et en assure la traçabilité\u00a0; une mention dans les documents remis au patient peut suffire. Les enregistrements bruts ne sont conservés que le temps de la retranscription et de sa validation. Toute réutilisation de l’audio, par exemple pour entraîner un outil, relève d’autres règles. Il s’agit d’une information générale, pas d’un conseil juridique.",
+    "sources": [
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
+    ]
   }
 ]
