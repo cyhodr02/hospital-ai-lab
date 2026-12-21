@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-20T05:10:22.669Z",
+  "updatedAt": "2026-12-21T01:58:55.300Z",
   "items": [
+    {
+      "title": "씨어스, 부산지사 개소…'씽크' 운영 지원 강화",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424678",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T10:36:14.000Z"
+    },
+    {
+      "title": "KT·연세의료원, 의료 AI 플랫폼 구축…에이전트 시범 적용 추진",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724046",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-21T10:09:44.000Z"
+    },
+    {
+      "title": "연세의료원, 개방형 의료 AI 생태계 조성 나서",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416596",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-21T10:07:33.000Z",
+      "popular": true,
+      "rank": 5
+    },
+    {
+      "title": "한국에자이, 초고령사회 치매 관리 해법 찾는다",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99652",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-21T09:26:34.000Z",
+      "popular": true,
+      "rank": 7
+    },
+    {
+      "title": "NECA, ‘범용 AI 시대 의료기술’ 원탁회의 개최…가치평가·임상 적용 논의",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243876",
+      "source": "라포르시안",
+      "pubDate": "2026-12-21T09:13:43.000Z"
+    },
+    {
+      "title": "유방암인 줄 알았는데 폐암…AI가 찾아낸 진단 오류",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424646",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T07:41:08.000Z"
+    },
     {
       "title": "[ZD브리핑] 'AI 해커' 막는 에이전틱 AI 공개...한국 플랫폼 규제 국제 지수 첫 발표",
       "link": "https://zdnet.co.kr/view/?no=20261220122833",
@@ -1866,44 +1906,6 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718830",
       "source": "디지털투데이",
       "pubDate": "2026-11-27T16:41:21.000Z"
-    },
-    {
-      "title": "경희대 약대, 심포지엄서 첨단치료제 규제과학 혁신기술 논의",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81172",
-      "source": "히트뉴스",
-      "pubDate": "2026-11-27T14:51:54.000Z"
-    },
-    {
-      "title": "AI 시대 약학교육, 무엇을 바꿔야 하나…교수법·시험평가 재점검",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550091",
-      "source": "약사공론",
-      "pubDate": "2026-11-27T14:02:52.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "히츠, AI 연구원 ‘하이퍼랩 바이오 코사이언티스트’ 출시",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=242976",
-      "source": "라포르시안",
-      "pubDate": "2026-11-27T11:57:30.000Z"
-    },
-    {
-      "title": "[동정] 고대 안암 김재우·최혁순 교수, 우수구연상 수상",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=415864",
-      "source": "메디칼업저버",
-      "pubDate": "2026-11-27T11:55:20.000Z"
-    },
-    {
-      "title": "\"AI, 초기 신약개발 주기 40% 단축\" 정량적 데이터 첫 공개",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422819",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-27T11:50:00.000Z"
-    },
-    {
-      "title": "고대미래교육원, 제2기 보건의료인사전문가 20명 배출",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017532",
-      "source": "의학신문",
-      "pubDate": "2026-11-27T10:42:29.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 의학신문 · 라포르시안 · 메디칼업저버 · e-의료정보 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 디지털투데이 · 보건복지부 · 메디파나뉴스 · 연합뉴스 · 히트뉴스"
