@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-21T15:00:00.790Z",
+  "updatedAt": "2026-12-21T22:48:53.044Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Kongres AS Sahkan UU Kontrol Ekspor Chip AI untuk Cegah Penyelundupan ke Tiongkok",
+      "link": "https://mediaindonesia.com/internasional/970027/kongres-as-sahkan-uu-kontrol-ekspor-chip-ai-untuk-cegah-penyelundupan-ke-tiongkok",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-21T22:22:00.000Z"
+    },
+    {
+      "title": "Eksperimen OpenAI Dihentikan Usai Agen AI Bikin \"Pernikahan Virtual\" dan Undang Karyawan",
+      "link": "https://mediaindonesia.com/teknologi/970013/eksperimen-openai-dihentikan-usai-agen-ai-bikin-pernikahan-virtual-dan-undang-karyawan",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-21T20:48:00.000Z"
+    },
+    {
+      "title": "Tiongkok Ancam Ambil Tindakan Tegas usai Skandal Nvidia Picu Aturan Ketat Chip AI AS",
+      "link": "https://mediaindonesia.com/internasional/970012/tiongkok-ancam-ambil-tindakan-tegas-usai-skandal-nvidia-picu-aturan-ketat-chip-ai-as",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-21T20:30:00.000Z"
+    },
+    {
+      "title": "Nvidia Mau Sewakan GPU AI, Per Jam Cuma Rp 90 Ribuan",
+      "link": "https://inet.detik.com/business/d-8808128/nvidia-mau-sewakan-gpu-ai-per-jam-cuma-rp-90-ribuan",
+      "source": "detikINET",
+      "pubDate": "2026-12-21T15:42:29.000Z"
+    },
     {
       "title": "Insinyur Google Mundur, Peringatkan AI Mulai Sulit Dikendalikan",
       "link": "https://inet.detik.com/cyberlife/d-8806879/insinyur-google-mundur-peringatkan-ai-mulai-sulit-dikendalikan",
@@ -1777,30 +1801,6 @@
       "link": "https://www.cnnindonesia.com/teknologi/20261204103040-192-1434882/model-ai-china-bantu-temukan-puluhan-celah-enkripsi",
       "source": "CNN Indonesia",
       "pubDate": "2026-12-04T05:35:04.000Z"
-    },
-    {
-      "title": "Gak Perlu Pro, Dots Kini Bisa Dipakai Pengguna ChatGPT Plus",
-      "link": "https://uzone.id/gak-perlu-pro-dots-kini-bisa-dipakai-pengguna-chatgpt-plus",
-      "source": "Uzone",
-      "pubDate": "2026-12-04T05:30:00.000Z"
-    },
-    {
-      "title": "Cisco dan OpenAI Hadirkan Perisai Serangan Siber Berbasis AI, Bagaimana Cara Kerjanya?",
-      "link": "https://www.liputan6.com/tekno/read/8348069/cisco-dan-openai-hadirkan-perisai-serangan-siber-berbasis-ai-bagaimana-cara-kerjanya",
-      "source": "Liputan6",
-      "pubDate": "2026-12-04T05:21:34.000Z"
-    },
-    {
-      "title": "Luhut Sebut RI Bisa Hemat Rp 1.472 Triliun Berkat AI",
-      "link": "https://finance.detik.com/berita-ekonomi-bisnis/d-8782798/luhut-sebut-ri-bisa-hemat-rp-1-472-triliun-berkat-ai",
-      "source": "detikFinance",
-      "pubDate": "2026-12-04T04:55:05.000Z"
-    },
-    {
-      "title": "Instagram Perketat Aturan, Konten AI Wajib Diberi Label",
-      "link": "https://www.cnnindonesia.com/teknologi/20261204094027-185-1434844/instagram-perketat-aturan-konten-ai-wajib-diberi-label",
-      "source": "CNN Indonesia",
-      "pubDate": "2026-12-04T04:35:28.000Z"
     }
   ]
 }

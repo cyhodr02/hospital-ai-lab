@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T15:00:46.245Z",
+  "updatedAt": "2026-12-21T22:49:36.223Z",
   "source": "Khaleej Times·Arab News·Gulf News·The National·Emirates 24|7·Arabian Business·Gulf Business·Fast Company Middle East·Zawya·Tahawul Tech·Tbreak UAE·WAM·Gulf Today",
   "items": [
     {
@@ -46,7 +46,7 @@
     },
     {
       "title": "UAE law: Can you sue someone for sharing AI-generated fake images or videos of you?",
-      "link": "https://www.khaleejtimes.com/uae/legal/penalties-ai-generated-images-videos",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV3NkSDdsUjkwSGE2RUtwM0JsdUduSnBycUYwOGpyR1JxZ0I4OFgzUDZiUXZleS12S0gwRHhkTVU3RDZ4eTBhSHNCc2xuLXhzUDRDRGFpWHBpU0hXcnZYRFFveXFpbEFDZ3F1MVdNRjh1QkR5a1V3S1MtVnRXbzVXNNIBiAFBVV95cUxNdXFoOHQ3dHI2Nm1rRFZQaWpNN0kybXNRUGhYVlI2OXpxM3lZbm1jRlg5Zk9Kb0xDVzUtczBqVTNxZzVfa0ZySGp2el82SGRoRTgwOTM5MUpuZVZEU0pRSlJyS3VHaEpKSlk4cUltUjZKaV9NNHhTREdpWlYyZC12YVNkZkltVHBH?oc=5",
       "source": "Khaleej Times",
       "pubDate": "2026-12-20T05:38:57.000Z"
     },
@@ -477,12 +477,6 @@
       "pubDate": "2026-12-10T09:54:00.000Z"
     },
     {
-      "title": "Capital Market Authority showcases AI and digital initiatives to advance capital market regulation at GITEX 2026",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNemFFNy1RRldCOXV4eWE1NG4yRkFMcWpPQ0JfVG93VUdiZjdEUkVpWXpYTkdWOEtmazhrSEFmaHRvVzJnMEVsQUdjdENqd210MmtKdDl3T3pSREpnMlZFQ2I3cnpabDdwUW5CQWFYTlhKR1VSbzBHd29nRnpEdWlYNFhuUXlMNUNwMDN6NVFlY0FFVDJwcWdmVzlPdDdYaVJuSUV0S05rZ0FjVk5wcDRnLXJ6ek9aSGppTEhUWFNMaDNLamxQcXJhMmI4NExoZW1TQlgzbXpBTVpwNnNIN1JjZnBNN0ppYU10NXNzdi0teFJEcDlGS3NXZlJWaXViNE9pRlA5a1pn?oc=5",
-      "source": "Zawya",
-      "pubDate": "2026-12-10T08:25:00.000Z"
-    },
-    {
       "title": "UAE’s new AI law must ensure authorities still control the decisions",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWjZ6Zk9MVXUxUVdfajEyME9vOHE0enZOTTF3NW5ISnRpMjdZcUJNVkI4THdvVzczZldSZG1hRzZnenpxdUpEa21rZU91M21CY3RXb3I2NjNTX1J6dGZjUlh2V0p6VnMwRmVpNTAwVUVTR2w4ZFpmX3NraVFFMEhXNHYya21qcUJ2LS1yUHdCNEdFTGpuTjZOWXl6VG5QNGJHVlJ2UVpBa1hsNWdUX3IybnQtd0ZzZW5LSHc?oc=5",
       "source": "Arabian Business",
@@ -499,6 +493,12 @@
       "link": "https://www.khaleejtimes.com/business/dib-advances-ai-adoption-across-its-banking-operations-through-strategic-collaboration-with-microsoft-hcltech",
       "source": "Khaleej Times",
       "pubDate": "2026-12-10T08:03:22.000Z"
+    },
+    {
+      "title": "Capital Market Authority showcases AI and digital initiatives to advance capital market regulation at GITEX 2026",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNemFFNy1RRldCOXV4eWE1NG4yRkFMcWpPQ0JfVG93VUdiZjdEUkVpWXpYTkdWOEtmazhrSEFmaHRvVzJnMEVsQUdjdENqd210MmtKdDl3T3pSREpnMlZFQ2I3cnpabDdwUW5CQWFYTlhKR1VSbzBHd29nRnpEdWlYNFhuUXlMNUNwMDN6NVFlY0FFVDJwcWdmVzlPdDdYaVJuSUV0S05rZ0FjVk5wcDRnLXJ6ek9aSGppTEhUWFNMaDNLamxQcXJhMmI4NExoZW1TQlgzbXpBTVpwNnNIN1JjZnBNN0ppYU10NXNzdi0teFJEcDlGS3NXZlJWaXViNE9pRlA5a1pn?oc=5",
+      "source": "Zawya",
+      "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
       "title": "GDRFA Dubai, Dell join forces to boost AI and cybersecurity",
@@ -717,15 +717,15 @@
       "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
-      "title": "Fujairah establishes new authority to regulate AI, technology and data centres",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbVo4Q0gtN2tCUHAycHdHQ1BGUHR0T0N2X0ZUVk53UF9TaHR5aE9GWVRQSE5ZRnNVSGtUY0JxQ0N0X1NuaW9NZkJRRldFRjE5ZHZSd0ktMHJOWm9oVDRibFNoZndOZ3RSaGcwTjJVQWxTUzdTN0Z3SV8zQ1JoSzZQYzB4X2hjSkhkeXpGNUx5bFl1azctSEVfMjVDUWREakVJdjBiT1liWDBEVDd2MUZsTndkLTM2c0ZBM1hsTXdiNkkyS3PSAdYBQVVfeXFMTVl5VVFXNDFOSlNzZk9GTXNsQmFLcWVJLWhWSzBxS3NpVDBEVHlONVVwbWZMei1jcEpIdDNSZjRmclplbC1UelVua09WZW1oTXdkSzFwS01peFJQYjNXZjREWUpnSXRyMnAySUJubGZFU1FBOHYwVGFSQWlTM3Z0Uzg1d0U2bWRZd1FvdUJkV1VlNFRvaW5RbU04RXVPbG1TaWpYcTBiQnpOdXBoc1p0RTI1OWlrYllDY0VvcTJzWEwybE01V3hTSE1Ia3dTa2U4WjV4b01RQQ?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-12-08T08:00:00.000Z"
-    },
-    {
       "title": "UAE issues law regulating use of AI systems in government entities",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQR2ZlYWZuX01GRHpPWVMydmRnVkxxSVRsbG9XcHhSTVppallGcVBET0ZhRFJ4MzJvZ2U4Wmp4TnJZSnFGdUt1N0VEVmVKOVktQmxwX3FtY2dKNmFJT2k0MC1VVHdoYjFQX1RjWDlrTXV3bFNhWnJYWmh0bXo5a3hLd0Y0aE9zS2xuSmJJeGU3ZlBkTVNpUjRSSDhuamIwYUtm0gGoAUFVX3lxTE85a3luTDZYMUxSOXhPWFBJTWRaaUczZ1Jhem4tNW5MWjJCbEp2TTZaSGxXVHV4UVQ3aUxDa3BEektDY1JvOGhqS2U4RWsweE9WQnZfWEJBLUp5WTJiS0hsLW5XRTNpazR2YllXa1Q1T3lVMmYtXzNNdHRpYXhLVFJOVkptWVlVOVlybXdxLTRhUVhBWE1QYld5WV94T3hwUVJzLUJ4QUt1MA?oc=5",
       "source": "Khaleej Times",
+      "pubDate": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "title": "Fujairah establishes new authority to regulate AI, technology and data centres",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbVo4Q0gtN2tCUHAycHdHQ1BGUHR0T0N2X0ZUVk53UF9TaHR5aE9GWVRQSE5ZRnNVSGtUY0JxQ0N0X1NuaW9NZkJRRldFRjE5ZHZSd0ktMHJOWm9oVDRibFNoZndOZ3RSaGcwTjJVQWxTUzdTN0Z3SV8zQ1JoSzZQYzB4X2hjSkhkeXpGNUx5bFl1azctSEVfMjVDUWREakVJdjBiT1liWDBEVDd2MUZsTndkLTM2c0ZBM1hsTXdiNkkyS3PSAdYBQVVfeXFMTVl5VVFXNDFOSlNzZk9GTXNsQmFLcWVJLWhWSzBxS3NpVDBEVHlONVVwbWZMei1jcEpIdDNSZjRmclplbC1UelVua09WZW1oTXdkSzFwS01peFJQYjNXZjREWUpnSXRyMnAySUJubGZFU1FBOHYwVGFSQWlTM3Z0Uzg1d0U2bWRZd1FvdUJkV1VlNFRvaW5RbU04RXVPbG1TaWpYcTBiQnpOdXBoc1p0RTI1OWlrYllDY0VvcTJzWEwybE01V3hTSE1Ia3dTa2U4WjV4b01RQQ?oc=5",
+      "source": "Gulf News",
       "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {

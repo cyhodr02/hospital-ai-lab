@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-21T14:59:33.464Z",
+  "updatedAt": "2026-12-21T22:48:26.097Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "[Перевод] Если большую часть кода пишут ИИ‑агенты, чем теперь занимаются разработчики?",
+      "link": "https://habr.com/ru/companies/otus/articles/1121466/?utm_campaign=1121466&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-21T19:45:17.000Z"
+    },
+    {
+      "title": "Урфин Джюс и его ИИ‑агенты",
+      "link": "https://habr.com/ru/articles/1123260/?utm_campaign=1123260&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-21T18:17:50.000Z"
+    },
+    {
+      "title": "OpenAI показали новую модель GPT-Ada",
+      "link": "https://habr.com/ru/companies/bothub/articles/1123232/?utm_campaign=1123232&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-21T16:53:34.000Z"
+    },
+    {
+      "title": "Траты на кибербезопасность станут «постоянным налогом» для бизнеса из-за ИИ, предупредил глава Microsoft",
+      "link": "https://3dnews.ru/1152915/trati-na-kiberbezopasnost-stanut-postoyannim-nalogom-dlya-biznesa-izza-ii-predupredil-glava-microsoft",
+      "source": "3DNews",
+      "pubDate": "2026-12-21T15:56:00.000Z"
+    },
+    {
+      "title": "Как я собрал новостной сервис на LLM менее чем за $5 в месяц",
+      "link": "https://habr.com/ru/articles/1123188/?utm_campaign=1123188&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-21T15:55:03.000Z"
+    },
+    {
+      "title": "Инженер Google DeepMind по прозрачности работы ИИ покинул компанию",
+      "link": "https://habr.com/ru/articles/1123144/?utm_campaign=1123144&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-21T15:17:57.000Z"
+    },
+    {
+      "title": "OpenAI запустила Voyager — программу платного доступа к ещё не выпущенным ИИ-моделям для избранных",
+      "link": "https://3dnews.ru/1152914/openai-nachnyot-prodavat-dostup-k-budushchim-iimodelyam-na-stadii-razrabotki-poka-tolko-izbrannim",
+      "source": "3DNews",
+      "pubDate": "2026-12-21T15:11:00.000Z"
+    },
+    {
+      "title": "Поговорить с умным человеком: локальный Hex для ИИ-агента, слепой тест моделей на акценте и тренажер английского",
+      "link": "https://habr.com/ru/articles/1123154/?utm_campaign=1123154&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-21T15:05:12.000Z"
+    },
+    {
+      "title": "Россияне готовятся продать в Китай нейроморфный ИИ собственной разработки. Идут переговоры",
+      "link": "https://www.cnews.ru/news/top/2026-12-21_rossijskaya_kompaniya_vedet",
+      "source": "CNews",
+      "pubDate": "2026-12-21T14:54:00.000Z"
+    },
+    {
+      "title": "Merlion будет проверять все, что сотрудники отправят во внешние нейросети",
+      "link": "https://www.cnews.ru/news/top/2026-12-21_merlion_budet_proveryat_vse",
+      "source": "CNews",
+      "pubDate": "2026-12-21T14:25:00.000Z"
+    },
     {
       "title": "В Иннополисе запустили первый в России городской ИИ-агент",
       "link": "https://www.cnews.ru/news/line/2026-12-21_v_innopolise_zapustili_pervyj",
@@ -63,7 +123,7 @@
       "pubDate": "2026-12-21T12:29:44.000Z"
     },
     {
-      "title": "Не ускорять старую организацию, а построить новую: опыт AI-native трансформации бизнес-юнита",
+      "title": "Не ускорять старую организацию, а построить новую: опыт AI‑native трансформации бизнес‑юнита",
       "link": "https://habr.com/ru/companies/oleg-bunin/articles/1121234/?utm_campaign=1121234&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-21T12:20:43.000Z"
@@ -1741,66 +1801,6 @@
       "link": "https://habr.com/ru/specials/1117434/?utm_campaign=1117434&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-08T14:27:23.000Z"
-    },
-    {
-      "title": "Пароли, passkeys, дипфейки и ИИ-агенты: глобальное состояние аутентификации в 2026 году",
-      "link": "https://habr.com/ru/articles/1116532/?utm_campaign=1116532&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-08T14:17:15.000Z"
-    },
-    {
-      "title": "Вебинар MWS AI: как организовать разметку конфиденциальных данных в своем контуре",
-      "link": "https://habr.com/ru/companies/ru_mts/articles/1117512/?utm_campaign=1117512&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-08T13:45:36.000Z"
-    },
-    {
-      "title": "«Пикодата» стала технологическим партнером платформы промышленного ИИ «АтомМайнд»",
-      "link": "https://www.cnews.ru/news/line/2026-12-08_pikodata_stala_tehnologicheskim",
-      "source": "CNews",
-      "pubDate": "2026-12-08T13:14:00.000Z"
-    },
-    {
-      "title": "ФБР призвало организации автоматизировать системы защиты из‑за ИИ‑кибератак",
-      "link": "https://habr.com/ru/articles/1117414/?utm_campaign=1117414&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-08T11:57:03.000Z"
-    },
-    {
-      "title": "Как ИИ помог нам контролировать качество журналов и не утонуть в данных",
-      "link": "https://habr.com/ru/companies/sberbank/articles/1116926/?utm_campaign=1116926&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-08T11:29:33.000Z"
-    },
-    {
-      "title": "Один CTO и триста ИИ-агентов. Победа meat proxy?",
-      "link": "https://habr.com/ru/articles/1117364/?utm_campaign=1117364&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-08T10:30:24.000Z"
-    },
-    {
-      "title": "79% опрошенных ИТ-директоров финансовых организаций назвали архитектуру под агентный ИИ приоритетом на 2027 год",
-      "link": "https://www.cnews.ru/news/line/2026-12-08_79_oproshennyh_it-direktorov",
-      "source": "CNews",
-      "pubDate": "2026-12-08T10:27:00.000Z"
-    },
-    {
-      "title": "MWS Octapi обеспечит контролируемый доступ ИИ-агентов к корпоративным данным и API",
-      "link": "https://www.cnews.ru/news/line/2026-12-08_mws_octapi_obespechit_kontroliruemyj",
-      "source": "CNews",
-      "pubDate": "2026-12-08T09:22:00.000Z"
-    },
-    {
-      "title": "ИИ-агент на веб-CTF: четыре типа задач и разбор его решений",
-      "link": "https://habr.com/ru/companies/cloud4y/articles/1117280/?utm_campaign=1117280&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-08T09:00:36.000Z"
-    },
-    {
-      "title": "«Ростелеком» и Группа Rubytech упростят внедрение ИИ для компаний с высокими требованиями к защите данных",
-      "link": "https://www.cnews.ru/news/line/2026-12-08_rostelekom_i_gruppa_rubytech",
-      "source": "CNews",
-      "pubDate": "2026-12-08T08:57:00.000Z"
     }
   ]
 }
