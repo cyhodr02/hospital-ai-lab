@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-21T15:30:34.544Z",
-  "source": "Traders Union · The Manila Times · MLex · The Straits Times · Reuters · Rappler · PBS · MLQ.ai · actionnetwork.org · Gulf News · BitPinas · Dugout Philippines",
+  "updatedAt": "2026-12-21T16:29:18.590Z",
+  "source": "Manila Bulletin · Bloomberg Law News · Traders Union · The Manila Times · The Star · MLex · The Straits Times · Rappler · PBS · MLQ.ai · actionnetwork.org · Gulf News",
   "items": [
+    {
+      "title": "AI: Are we using it, or is it using us?",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdjZzZXp0WW9jR0l6bGpaMTZYQXk4dzBsVnZ0TmRSN2Vsdy0xMDJ0Ylpwdkw5cDRzUUZ3QTB4S0Y0dklndV9vQVViNDU3Y2RsLTlvbzIwbkZfRS0yRjlLWG9LN2pWdklKanBTRHZqS042Qy1UQnRfSG14SHpfVVM2VDZLWEduaTE4bGdwS0hUMlUySHQ2TGlwbWk5TQ?oc=5",
+      "source": "Manila Bulletin",
+      "pubDate": "2026-12-21T16:11:11.000Z"
+    },
+    {
+      "title": "AI Chip Export Controls Pass US Senate in Measure Aimed at China",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOWNpem5peU54YzB6N2hyaW5RLU0tQ0E2dHBBWExZVi1xb1Y2dXJtOG1UckpwMkhpWmlKUzFlVERuVy0xZXRkYjdNUDJQT3F0N3IxVTA5cmRFOXVoVElnc19KNjhnbzRFUVRLQWVzR2VHTHNlV1VfUUduU1NqUjc5bnFfOU13V2JEaEpJX3B3MkRCLVRlazNiZEdVODQ?oc=5",
+      "source": "Bloomberg Law News",
+      "pubDate": "2026-12-20T17:26:00.000Z"
+    },
     {
       "title": "Senate Democrats back joint committee to write AI laws",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdzVabng2OERHQU53U2xzUHEtSi1JRy0tclhSSkhRdUV3cXBSRU1YUnA0X2JDUnN5ZVlDRFNGaEpqamMxUElmT0xfMHB3bnhUdkpDRVdLQkhOQm1jSk9TbkhZdl9Fd1VnNFVoaG82ZVFQLU9QcTNHS1ZzcnpKVjdzdWUwUlJsakdNUnRJODlQenE3ZGc?oc=5",
@@ -15,6 +27,12 @@
       "pubDate": "2026-12-19T16:05:00.000Z"
     },
     {
+      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTnJ1V1I4eXJJUWZMcTd3bE1Vd2t0eVI3TGJ3N2NXbXp3N2tUTGZuNXFzZ2lLMUJ6MmNqaU56a2xhbGJLOTh6U3ZES0k3Z2p6YTdBZnlRZHB3VkRNZFVuZDI0VkpRMTNSNWkxaXJZcHJEU2JxRFpGS2E2OG9vMlJZYjVDR3pUcmRpTkVNblVkNFNKWUlmTGQxd1JPbnhpcGpDVjEwNnAxLTdxNzByN29YSDI4cTlhZTA2RXlVdGFHekN6UTZQSEVXbkVOSzNFcEN4?oc=5",
+      "source": "The Star",
+      "pubDate": "2026-12-18T23:27:00.000Z"
+    },
+    {
       "title": "AI guardrails an early priority for Democratic Congress, US Sen. Schumer says",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQenJMY0cxek9EcWxMMnhWRUdVaUVrZUZXTWR3d3pHVlBuOFJFcGc2MzVjcmlVSFdsQTV4b2hfbktjX3BKXy10LWo1Yk8tVklCbTJ3OUhQMkFQWU1tQlhZWHVjdVU4Uzg1MElJN0FZLXAxZUd0aVlBWEpEUFVNSFFRLVNRWkp5TkFsSU5sZFNhekdNQk9NbGRPZFNWZDh6WDNSUjRlb3VfdkZSeENQZXBwb2NId2JITk1aQW5Z0gFaQVVfeXFMUGpLdDdGYWNLaXlaYlBINWYtM1FCRVc1c3oyNUdycEZMUlVpVjViZ2M0SnFNTUIxMUVwYmVmWFlVUUh5UjF3N2Z4NWd3QnlOV1NRV0NYZmRvNW1R?oc=5",
       "source": "MLex",
@@ -25,12 +43,6 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQSl9GUHUxYTJXNkhFQ19MREl2WDRaUm1QbFRrM3c1aWVoUXdxeVlERW5tYzNBT1dUeVJpS05NQ0tvUEt4WEpuSURmTGRCSWhyWVRfcW9oLXZCdU5SeEhoUVJFYkxlYmx3WWR2ZEtEelpNdldHaW5BRkZ6dnRfZURGcUtVdnVmM2hQSnhteUdKSk1yYVJ4MHdzNldYbVBnX3d0em01bEo1UFd3REE2N3Y1bnBqbElEN0lyR25LeUw0S3BXcUdIZXhj?oc=5",
       "source": "The Straits Times",
       "pubDate": "2026-12-18T19:25:00.000Z"
-    },
-    {
-      "title": "Schumer says putting guardrails on AI will top Democrats' agenda in new Congress",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMFBQRFpmRnhkUm1pcWJZLUlPTWxnUW1nQ1pyT0dnVHJNcUhIS0JFcGpwV0s5Q0ZMbWktYnVIbkFnMVhLYVhhS1o5QTdyZ0xGc3pqUlliM1FzVktPdExhUGEwcXFudVYwa0xsWi1ZWHdJS21vY0w4bWJXVkpyM3AwYkx5RmFod1JYVlFibUU1bkNaLVVna1NwcE9YZVM3ZlhsSDl6REpoYjhOblppZHRrTEQ0Wi1Zdw?oc=5",
-      "source": "Reuters",
-      "pubDate": "2026-12-18T19:10:09.000Z"
     },
     {
       "title": "[Market Rider] Is the Philippines upskilling workers properly amid AI use?",
@@ -561,15 +573,15 @@
       "pubDate": "2026-11-16T08:00:00.000Z"
     },
     {
-      "title": "Philippine News Agency. . The Southern Philippines Medical Center in Davao City is set to become the first government hospital in Mindanao to adopt the UpToDate Expert AI clinical tool through a partnership with Wolters Kluwer, finalized through an agreement signing on Monday (Nov. 16, 2026). The artificial intelligence-powered platform will provide clinicians with evidence-based medical information, with responses linked to expert-reviewed sources for verification. SPMC is the largest Department of Health-retained public hospital in the Philippines, with an authorized capacity of 1,500 beds. | PNA video by Robinson Niñal Jr.",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcV9WNkw4OVlEMUVLVVkwMGU1M1JiOENsSXFTcGJuTFdoZnhFX1pQcTMzRm9xWThKWVVSUlMzSUVuREVmSEFZekxtTnlmRzBzY3B0dUhaWlg4YmxGdXVXTEpzM1lFc1o5RkNqN0Fac0Q2WVJLVlQzempXOGVoS3F5ZkplZUJaZ0plb0N1STd2eE80MmpsMHZjUTRldTFZeVVjekRYSGFJQ2QtUHJQcVR5dlA3NFhtZHpZZ0NOdVkzdnZOb2JZaHNFN19GaTBLdW1BdG93QkZn?oc=5",
-      "source": "Facebook",
-      "pubDate": "2026-11-16T08:00:00.000Z"
-    },
-    {
       "title": "US, Allies Sign AI Pact In SF as Tens of Thousands Protest Proposed Tech Hub In Philippines",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS2dMekI4S1pXeVRWNVR1MDFmTVk4d2tuUnl6VnRTUEFZaVVDWkFvVTl1VDVWV0FYYWR4RUhVVGJxT1dXT1RGdjk3RkhubGNVTWUxNVRxWHNxMWlfZXUwWUZHTWR0MzBONjFua1JnUGFFZGlJb2pWYVNxNENGaTVYeWgzcmdVSnBRNFF2Q2hGY2ZrUnRtdWo4RmxnWDFYSVAtdzRrXzQ5VHFjdHoyb081a3k4SU4?oc=5",
       "source": "SFist",
+      "pubDate": "2026-11-16T08:00:00.000Z"
+    },
+    {
+      "title": "Philippine News Agency. . The Southern Philippines Medical Center in Davao City is set to become the first government hospital in Mindanao to adopt the UpToDate Expert AI clinical tool through a partnership with Wolters Kluwer, finalized through an agreement signing on Monday (Nov. 16, 2026). The artificial intelligence-powered platform will provide clinicians with evidence-based medical information, with responses linked to expert-reviewed sources for verification. SPMC is the largest Department of Health-retained public hospital in the Philippines, with an authorized capacity of 1,500 beds. | PNA video by Robinson Niñal Jr.",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcV9WNkw4OVlEMUVLVVkwMGU1M1JiOENsSXFTcGJuTFdoZnhFX1pQcTMzRm9xWThKWVVSUlMzSUVuREVmSEFZekxtTnlmRzBzY3B0dUhaWlg4YmxGdXVXTEpzM1lFc1o5RkNqN0Fac0Q2WVJLVlQzempXOGVoS3F5ZkplZUJaZ0plb0N1STd2eE80MmpsMHZjUTRldTFZeVVjekRYSGFJQ2QtUHJQcVR5dlA3NFhtZHpZZ0NOdVkzdnZOb2JZaHNFN19GaTBLdW1BdG93QkZn?oc=5",
+      "source": "Facebook",
       "pubDate": "2026-11-16T08:00:00.000Z"
     },
     {
@@ -996,12 +1008,6 @@
       "title": "Philippines lags ASEAN neighbors in AI data center investment — industry player",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQUHNKZUhENXpYaktRbF8zSnVYR0NfX2NMYlJGdlJyTWNCeDg1S09PUmttWTlBTHZSNXNzemwyR1o1YTM1VmFjblZTajBOcU9tUGJQUFYza1NSWW1yNER5NmR1eEUzZzBBaWFkTHk5M05TZzEzcTdFWTFBR2RRcWN2ZjNZVnNnYTRBSDhWSGNkQ1liNGtaT3pwRlFXSFZuS0xDWHNsVG5URXFXbHJOZ2tYVW5yM2liNF9sX0d4WFNiZ3lmQXVqX1N0X1VBUW5fZw?oc=5",
       "source": "ABS-CBN",
-      "pubDate": "2026-10-22T07:00:00.000Z"
-    },
-    {
-      "title": "AI: Are we using it, or is it using us?",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9NTTZNajBMdlBwRHNKMS1uaGotdGNhYUtQbW5Fck1HRVdaZWNUMFZfODVMWEE2MS1jQlNDcUlHQU01VXVucGpHVm5oNXVrTTJzdFBWQWFlQUNFbVBkMy1UTGhpVW9qSVBDZnFFdGJDelJUaHc?oc=5",
-      "source": "Manila Bulletin",
       "pubDate": "2026-10-22T07:00:00.000Z"
     },
     {
@@ -1795,12 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNUXZuS0N4MDRGNTYwYVRhcFBoWFdBeWRBNktmVzZ1UWNCRl9wU2p0ZDFDN2s0VXlZeXdlRl9MUW5LU3pULUctLXE2M0lTbXM2RkpOOGNILVdKeW03UTBDVWV0bEdtaklNaGNIT054SjRCLVc1YjNnQy1NV21hMFgxMnk3VnoxZnlDaTg5Z2NDYnR0UQ?oc=5",
       "source": "Manila Bulletin",
       "pubDate": "2026-07-23T07:00:00.000Z"
-    },
-    {
-      "title": "The Philippines: Advancing AI Adoption Among Women-Led MSMEs",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMEhSSUZBdWtaMVZibFhVZl8xWFJ1LVFIU2xhZjF6NUpMMDAxaXhucWI0STd1NVV4SzJ2NDZjdEdUTUNoSEphcC1seV9XWnVIVE9DVWltWGFRaXBhYWRoSTlSMlZQdXExdjRHWDVsVTJPeTJvMURCaGdVQldZclJIOFo3XzlWRURDQ2E1Rw?oc=5",
-      "source": "OpenGov Asia",
-      "pubDate": "2026-07-21T07:00:00.000Z"
     }
   ]
 }
