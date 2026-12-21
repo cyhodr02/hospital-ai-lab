@@ -7,6 +7,13 @@ import { withBase } from '../../utils/site';
 // 새 기획안을 올리면 아래 목록에 한 항목을 더하고, astro.config.mjs의 customPages에도 주소를 넣는다.
 const proposals = [
   {
+    href: '/ward-equipment-matching-proposal.html',
+    title: '병동 의료장비 위치·차용 매칭 서비스',
+    date: '2026-12-21',
+    summary:
+      '병동 모니터링 플랫폼에 장비 위치 확인과 부서 간 차용 자동 매칭을 더해, 간호 현장에서 장비 찾는 시간을 줄이자는 신사업 기획안입니다.',
+  },
+  {
     href: '/burnout-recovery-proposal.html',
     title: '번아웃 회복 검진 + 폰 없는 1일 프로그램',
     date: '2026-12-16',
@@ -51,8 +58,8 @@ const ld = JSON.stringify({
 ---
 
 <BaseLayout
-  title="병원 신사업 기획안: 번아웃 회복 검진·디지털 디톡스"
-  description="검진센터에서 검토할 신사업 기획안. 번아웃 회복 검진, 휴대폰 없는 1일 프로그램, 검진 후 오프라인 라운지를 인포그래픽으로 정리했습니다."
+  title="병원 신사업 기획안: 의료장비 매칭·번아웃 회복 검진"
+  description="병원에서 검토할 신사업 기획안. 병동 의료장비 위치·차용 매칭, 번아웃 회복 검진과 휴대폰 없는 1일 프로그램을 인포그래픽으로 정리했습니다."
   alternates={Object.fromEntries(['ja', 'ru', 'id', 'tw', 'en', 'in', 'sg', 'ph', 'ae', 'ie', 'fr'].map((l) => [l, `/${l}/proposals/`]))}
 >
   <script type="application/ld+json" is:inline set:html={ld}></script>
