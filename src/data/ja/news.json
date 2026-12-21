@@ -1,12 +1,30 @@
 {
-  "updatedAt": "2026-12-21T02:04:15.839Z",
-  "source": "CBnews・厚生労働省・デジタル庁",
+  "updatedAt": "2026-12-21T08:04:43.263Z",
+  "source": "CBnews・厚生労働省・デジタル庁 · 日経クロステック · デジタル庁 · CBnews · 厚生労働省",
   "items": [
+    {
+      "title": "医行為をAIで補助、推進策の検討に年度内着手-規制改革会議が意見書",
+      "link": "https://www.cbnews.jp/news/entry/20261221134314",
+      "source": "CBnews",
+      "pubDate": "2026-12-21T06:15:00.000Z"
+    },
+    {
+      "title": "ガバメントAI 源内に関する「【開発記録】国会答弁作成支援AI ①前例なき挑戦の始まり」の動画を掲載しました",
+      "link": "https://www.digital.go.jp/policies/genai/c989adea-bfbb-4765-b3ea-7e7273d2f278",
+      "source": "デジタル庁",
+      "pubDate": "2026-12-21T06:00:00.000Z"
+    },
     {
       "title": "AI・デジタル改革推進専門調査会（第1回・第2回）の議事録を掲載しました",
       "link": "https://www.digital.go.jp/councils/ai-digital-expert",
       "source": "デジタル庁",
       "pubDate": "2026-12-21T00:57:28.000Z"
+    },
+    {
+      "title": "日本ゲノム医療推進機構（GeMJ）においてデータ利活用サービス（プレ検索（簡易版・詳細版））を開始しました",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78150.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-12-21T00:00:00.000Z"
     },
     {
       "title": "委託事業に係る不正アクセスによる個人情報の漏えいについて",
