@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-21T20:51:54.980Z",
-  "source": "메디칼타임즈·병원신문",
+  "updatedAt": "2026-12-21T21:50:59.404Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 뉴시스 · 연합뉴스",
   "items": [
+    {
+      "title": "팬데믹 오면 100일 내 국산 백신…정부, 감염병 R&D 전략 확정",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045673",
+      "source": "청년의사",
+      "pubDate": "2026-12-22T06:28:35.000Z"
+    },
+    {
+      "title": "릴리 AI 빌려 시행착오 줄인다… K바이오 6곳 합류",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81908",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-22T06:05:00.000Z"
+    },
+    {
+      "title": "AI 에이전트 문의 쇄도… 약국 현장 혼선 커져",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81902",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-22T06:02:00.000Z"
+    },
+    {
+      "title": "황제펭귄 신입사원 '대워니'…대원제약과 대중 잇는다",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424759",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-22T06:01:00.000Z"
+    },
+    {
+      "title": "대한약사회 \"AI 비서 전화? 복약상담은 환자와 직접”",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=260071",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-22T06:00:00.000Z"
+    },
+    {
+      "title": "AI 비서 전화에 약국도 몸살…약사회, 응대 기준 권고",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424742",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-22T06:00:00.000Z"
+    },
+    {
+      "title": "신약개발 전반 파고든 AI···'모델 신뢰성 확보' 과제로",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416576",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-22T05:58:35.000Z"
+    },
+    {
+      "title": "약국에 걸려온 AI 비서 전화…재고는 OK, 복약상담은 NO",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551808",
+      "source": "약사공론",
+      "pubDate": "2026-12-22T05:54:00.000Z"
+    },
+    {
+      "title": "美 FDA, 치과 AI 양대 510(k) 축 완성…K-덴탈 수출 전략 새 국면",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019363",
+      "source": "의학신문",
+      "pubDate": "2026-12-22T05:50:00.000Z"
+    },
+    {
+      "title": "팬데믹 시 최대 200일 내 국산 백신 확보…AI로 개발 앞당긴다",
+      "link": "https://www.newsis.com/view/NISX20261221_0003917974",
+      "source": "뉴시스",
+      "pubDate": "2026-12-21T21:00:00.000Z"
+    },
     {
       "title": "가정에서 수술실까지…CES 2027 무대 넓히는 K헬스케어",
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172650",
@@ -24,7 +84,9 @@
       "title": "[주식] 일양약품 25%↑... 항궤양제 '놀텍' 적응증 확대 가능성",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81912",
       "source": "히트뉴스",
-      "pubDate": "2026-12-21T17:38:26.000Z"
+      "pubDate": "2026-12-21T17:38:26.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "심전도·흉부 X선 AI 통합 분석해 고령 환자 '노쇠' 가늠한다",
@@ -86,7 +148,7 @@
       "source": "히트뉴스",
       "pubDate": "2026-12-21T16:15:00.000Z",
       "popular": true,
-      "rank": 8
+      "rank": 5
     },
     {
       "title": "전남 서남권 응급의료기관 11곳, AI 원격협진 추진…24시간 정밀진단 체계 도입",
@@ -142,7 +204,7 @@
       "source": "청년의사",
       "pubDate": "2026-12-21T13:37:10.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 6
     },
     {
       "title": "왜 AI가 인간 창의성의 변혁적 힘을 대체할 수 없나?",
@@ -6327,72 +6389,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017905",
       "source": "의학신문",
       "pubDate": "2026-12-02T11:22:34.000Z"
-    },
-    {
-      "title": "동아ST, 메쥬·딥카디오와 AI 심전도 사업 확대",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423162",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-02T11:04:07.000Z"
-    },
-    {
-      "title": "동아에스티, 메쥬·딥카디오와 디지털헬스케어 협력체계 가동",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541213",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-12-02T11:01:55.000Z",
-      "popular": true,
-      "rank": 5
-    },
-    {
-      "title": "[동정] 대구가톨릭대의료원 빅데이터인공지능센터장에 설기호 교수",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416031",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-02T11:01:29.000Z"
-    },
-    {
-      "title": "휴이노 “인접 심박 맥락 활용 AI 보정 기술로 부정맥 검출 성능 개선”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243156",
-      "source": "라포르시안",
-      "pubDate": "2026-12-02T10:41:25.000Z"
-    },
-    {
-      "title": "의료정보 빗장 풀리나…디지털헬스케어법 국회 첫 관문 통과",
-      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045088",
-      "source": "청년의사",
-      "pubDate": "2026-12-02T10:40:40.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "\"건강검진, 질병 발견 넘어 사후관리까지…AI 활용해 진료 연계 강화해야\"",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243153",
-      "source": "라포르시안",
-      "pubDate": "2026-12-02T10:38:00.000Z"
-    },
-    {
-      "title": "뉴로핏 “RSNA서 글로벌 파트너십 강화·신규 고객사 확보”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243151",
-      "source": "라포르시안",
-      "pubDate": "2026-12-02T10:28:50.000Z"
-    },
-    {
-      "title": "휴이노, 전후 심박 맥락 읽는 AI 보정 기술 '부정맥 검출 정밀도' 향상",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017886",
-      "source": "의학신문",
-      "pubDate": "2026-12-02T10:28:27.000Z",
-      "popular": true,
-      "rank": 10
-    },
-    {
-      "title": "의료기기산업협회, 엔트리연구원과 의료 AI 시험 평가 MOU",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416025",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-02T09:54:21.000Z"
-    },
-    {
-      "title": "식약처, 의약품 AI 심사 보조시스템 ‘심비’ 첫 가동",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253533",
-      "source": "병원신문",
-      "pubDate": "2026-12-02T09:53:47.000Z"
     }
   ]
 }
