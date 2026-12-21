@@ -1,7 +1,53 @@
 {
-  "updatedAt": "2026-12-21T01:36:58.998Z",
+  "updatedAt": "2026-12-21T02:59:51.645Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · ZDNet Korea · 한국경제 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 매일경제 · 보건복지부",
   "items": [
+    {
+      "title": "연세의료원-KT, 개방형 의료 AI 생태계 구축",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019352",
+      "source": "의학신문",
+      "pubDate": "2026-12-21T11:04:03.000Z"
+    },
+    {
+      "title": "메디아나, 차세대 환자감시장치 ‘M312’ 출시…통합 모니터링 경쟁력 강화",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019372",
+      "source": "의학신문",
+      "pubDate": "2026-12-21T10:51:59.000Z",
+      "popular": true,
+      "rank": 10
+    },
+    {
+      "title": "바이오 투자, 후기로 무게 이동…시리즈 A·B 비중 축소",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424673",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T10:46:11.000Z"
+    },
+    {
+      "title": "씨어스, 부산지사 개소…'씽크' 운영 지원 강화",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424678",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T10:36:14.000Z"
+    },
+    {
+      "title": "AI로 심장·폐 기본검사 통해 노쇠까지 파악할 수 있어",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416592",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-21T10:35:40.000Z",
+      "popular": true,
+      "rank": 8
+    },
+    {
+      "title": "연세의료원·KT, ‘개방형 의료 AI 생태계’ 구축사업 공동 출범",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243886",
+      "source": "라포르시안",
+      "pubDate": "2026-12-21T10:30:00.000Z"
+    },
+    {
+      "title": "로킷헬스케어, 삼성서울병원과 췌장암 발생·재발 예측 AI 개발 공동 연구",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243895",
+      "source": "라포르시안",
+      "pubDate": "2026-12-21T10:20:00.000Z"
+    },
     {
       "title": "힐링페이퍼, ‘언니가이드’ 2호점 개소…“K-뷰티 서비스 확대”",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243882",
@@ -54,7 +100,7 @@
       "source": "e-의료정보",
       "pubDate": "2026-12-21T09:26:34.000Z",
       "popular": true,
-      "rank": 8
+      "rank": 6
     },
     {
       "title": "심전도·흉부 X선으로 노쇠 위험 예측하는 AI 모델 나왔다",
@@ -70,7 +116,7 @@
       "source": "라포르시안",
       "pubDate": "2026-12-21T09:18:53.000Z",
       "popular": true,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "NECA, ‘범용 AI 시대 의료기술’ 원탁회의 개최…가치평가·임상 적용 논의",
@@ -6353,52 +6399,6 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550386",
       "source": "약사공론",
       "pubDate": "2026-12-01T14:34:15.000Z"
-    },
-    {
-      "title": "앤트로픽, 신약 개발 데이터 확보에 난항...바이오 기업들 제공 거부",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217981",
-      "source": "AI타임스",
-      "pubDate": "2026-12-01T14:00:58.000Z"
-    },
-    {
-      "title": "환경문제 인공지능 해법 찾는다",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017727",
-      "source": "의학신문",
-      "pubDate": "2026-12-01T14:00:00.000Z"
-    },
-    {
-      "title": "로소타, 외과의 수술 동작 기록·분석 기술 특허 2건 출원",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243118",
-      "source": "라포르시안",
-      "pubDate": "2026-12-01T13:45:47.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "전북대병원, 현대자동자와 업무협약 체결",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017788",
-      "source": "의학신문",
-      "pubDate": "2026-12-01T13:32:15.000Z"
-    },
-    {
-      "title": "직접 만든 AI로 보험심사 업무시간 97% 단축",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253480",
-      "source": "병원신문",
-      "pubDate": "2026-12-01T13:23:49.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "케어닥, 30억 규모 스케일업 팁스 선정…“통합돌봄 플랫폼 개발 추진”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243117",
-      "source": "라포르시안",
-      "pubDate": "2026-12-01T13:12:54.000Z"
-    },
-    {
-      "title": "현대차·전북대병원, 약품 배송로봇 도입 검토…병원 엘리베이터 혼잡이 변수",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217974",
-      "source": "AI타임스",
-      "pubDate": "2026-12-01T12:50:27.000Z"
     }
   ]
 }
