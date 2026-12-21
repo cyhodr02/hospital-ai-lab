@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-21T12:18:23.204Z",
-  "source": "Медвестник · Vademecum · CNews · Ведомости · Фармвестник · Московский комсомолец · Росздравнадзор · iXBT · Российская газета",
+  "updatedAt": "2026-12-21T15:19:43.544Z",
+  "source": "Медвестник · Vademecum · РБК · CNews · iXBT · Ведомости · Росздравнадзор",
   "items": [
+    {
+      "title": "В Москве благодаря ИИ оптимизировали условия работы участковых врачей",
+      "link": "https://www.rbc.ru/rbcfreenews/6b2934634d51c4d79c1a8a7a",
+      "source": "РБК",
+      "pubDate": "2026-12-21T14:18:50.000Z"
+    },
+    {
+      "title": "«Антиплагиат»: доля проверок работ по клинической медицине с признаками ИИ выросла вчетверо",
+      "link": "https://www.cnews.ru/news/line/2026-12-21_antiplagiat_dolya_proverok",
+      "source": "CNews",
+      "pubDate": "2026-12-21T13:54:00.000Z"
+    },
     {
       "title": "В Москве для участковых врачей создали два новых ИИ-помощника",
       "link": "https://rg.ru/2026/12/21/v-moskve-dlia-uchastkovyh-vrachej-sozdali-dva-novyh-ii-pomoshchnika.html",
@@ -19,6 +31,12 @@
       "link": "https://www.cnews.ru/news/line/2026-12-21_mar_consult_polovina_rossiyan",
       "source": "CNews",
       "pubDate": "2026-12-21T09:41:00.000Z"
+    },
+    {
+      "title": "Больше половины опрошенных россиян опасаются незамеченной врачом ошибки ИИ",
+      "link": "https://medvestnik.ru/content/news/bolshe-poloviny-oproshennyh-rossiyan-opasautsya-ne-zamechennoi-vrachom-oshibki-ii.html",
+      "source": "Медвестник",
+      "pubDate": "2026-12-21T09:00:00.000Z"
     },
     {
       "title": "Вологодские медики провели более 260 тысяч исследований с помощью искусственного интеллекта",
