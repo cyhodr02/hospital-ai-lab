@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T19:30:09.569Z",
-  "source": "Manila Bulletin · Awani International · Bloomberg Law News · Traders Union · The Manila Times · The Star · MLex · The Straits Times · Rappler · PBS · MLQ.ai · actionnetwork.org",
+  "updatedAt": "2026-12-21T20:22:43.029Z",
+  "source": "Manila Bulletin · International Business Times Australia · Awani International · StratNews Global · Bloomberg Law News · Traders Union · The Manila Times · The Star · MLex · The Straits Times · Rappler · PBS",
   "items": [
     {
       "title": "AI: Are we using it, or is it using us?",
@@ -9,10 +9,22 @@
       "pubDate": "2026-12-21T16:11:11.000Z"
     },
     {
+      "title": "Nvidia Stock Rises Nearly 2% as Senate Passes Tougher AI Chip Export Curbs and House Prepares Fast Vote",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOOVYwaVVTT3ZOMVB5SEVYM0c5Sk8zRXZFRjFqd0ZzRnhzWW9meWFEVjR0LTljaHgtWFlQbDMzaGltN3FkRUJXTkUzTUVnX05fZFNHMS0zTC1uUEJWdzJFdEVLTmZXcXhmVWFoOEJOYWJpaDJzWGhGSHlsQURFdlJmU1dOZkdLdkhs?oc=5",
+      "source": "International Business Times Australia",
+      "pubDate": "2026-12-21T15:59:56.000Z"
+    },
+    {
       "title": "U.S. Senate moves to tighten export controls on advanced AI chips",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeUdQSkN0VGFja3FibFBRaVFJd0g0RGFjeFRRMXBwUVliczNPczBNR3JMQlZ6akVtT3lVTjh6UGdJSHByTFpQMkhMdzRGakNCUnhsSm8wRVVPb3N6elhQYjl0OHdHT3pXenhLcDBlY2RHNWlCT252WGwtRmxWTklpckNmVkUwdkZ1S3NQZGtQQlc3VUF0eXZZYk5fQ3VqRzE4ZmN1VkVQSklzYnJhUGI0b00xV21iNnl6a0dv?oc=5",
       "source": "Awani International",
       "pubDate": "2026-12-21T14:00:00.000Z"
+    },
+    {
+      "title": "US Senate Passes Bill to Tighten Restrictions on China’s Access to Advanced AI Chips",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYkRNTnBhbER3dFh6M2ZzRkVRNjRvU2xPeklQNXFOMFRSRHhXRnJaVW1kWE5WaFc5T2ZFUUFEblB5dzQybThpQVlZcTVYakpKeDNBR0JuVlFLd0xwVTN5aW9ocWkxcmJNOUZaU2U1OHdkTTlpVExVcDdJdlEzV19QVjF3Mi1fc1B0SDhmZjF5RGhyTmkxcU5j?oc=5",
+      "source": "StratNews Global",
+      "pubDate": "2026-12-21T13:59:33.000Z"
     },
     {
       "title": "AI Chip Export Controls Pass US Senate in Measure Aimed at China",
@@ -159,15 +171,15 @@
       "pubDate": "2026-12-09T08:00:00.000Z"
     },
     {
-      "title": "Can Philippine firms turn AI into a competitive edge?",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tVG4tX2F1cXNFMk5mUnlEaWdzUWRUQW52NzZrY2Z6N201SEtQanZUZVhUczRtSmxDanNQTEhsUUtTY2R4UlRjQ2FGaDBfNW90WGJsTWliWG5tNW5Zb0VabmFNR09jWUMwcjRWcUNXWVVvUmg5NVFBSVhtdFB1SzA?oc=5",
-      "source": "CoinGeek",
-      "pubDate": "2026-12-09T08:00:00.000Z"
-    },
-    {
       "title": "US Senate, House defense bills include major AI chip export control priorities",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZDlCdlRzTkl2WlJwUjhWck1CT0RTSDF4ZHJHMFpZeXdObWxOQXF5NUR2Z3R4QzB5YzI1UlIwM3Rja1ZLSnRPRmxnWXFWVWd5R1ZIMlFPWEZ0QUk1THp0Ymk1SG5UNEhOUXlORTZBZng3NU5abWpzOHI1ejlndGR3YVlOVlFQbHJQZXE1Ry1LbzNpdU5kZ0hMRVBjRXJIVFdPTUhRSWQ1T2V2MjFKYlZZM3p5WXBXdUYxWnRjLdIBWkFVX3lxTE1PbDUwSlJrVkJWdnhxRG81VWI4NHBGeUhxeU1WN2xsckRKNmNxZjY5bnI2UUFoZEpwMlFzVUVfN1J6ektZUXprMHFiTlJqakVLVklZa2VWd3VDQQ?oc=5",
       "source": "MLex",
+      "pubDate": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "title": "Can Philippine firms turn AI into a competitive edge?",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tVG4tX2F1cXNFMk5mUnlEaWdzUWRUQW52NzZrY2Z6N201SEtQanZUZVhUczRtSmxDanNQTEhsUUtTY2R4UlRjQ2FGaDBfNW90WGJsTWliWG5tNW5Zb0VabmFNR09jWUMwcjRWcUNXWVVvUmg5NVFBSVhtdFB1SzA?oc=5",
+      "source": "CoinGeek",
       "pubDate": "2026-12-09T08:00:00.000Z"
     },
     {
@@ -579,15 +591,15 @@
       "pubDate": "2026-11-16T08:00:00.000Z"
     },
     {
-      "title": "US, Allies Sign AI Pact In SF as Tens of Thousands Protest Proposed Tech Hub In Philippines",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS2dMekI4S1pXeVRWNVR1MDFmTVk4d2tuUnl6VnRTUEFZaVVDWkFvVTl1VDVWV0FYYWR4RUhVVGJxT1dXT1RGdjk3RkhubGNVTWUxNVRxWHNxMWlfZXUwWUZHTWR0MzBONjFua1JnUGFFZGlJb2pWYVNxNENGaTVYeWgzcmdVSnBRNFF2Q2hGY2ZrUnRtdWo4RmxnWDFYSVAtdzRrXzQ5VHFjdHoyb081a3k4SU4?oc=5",
-      "source": "SFist",
-      "pubDate": "2026-11-16T08:00:00.000Z"
-    },
-    {
       "title": "Philippine News Agency. . The Southern Philippines Medical Center in Davao City is set to become the first government hospital in Mindanao to adopt the UpToDate Expert AI clinical tool through a partnership with Wolters Kluwer, finalized through an agreement signing on Monday (Nov. 16, 2026). The artificial intelligence-powered platform will provide clinicians with evidence-based medical information, with responses linked to expert-reviewed sources for verification. SPMC is the largest Department of Health-retained public hospital in the Philippines, with an authorized capacity of 1,500 beds. | PNA video by Robinson Niñal Jr.",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcV9WNkw4OVlEMUVLVVkwMGU1M1JiOENsSXFTcGJuTFdoZnhFX1pQcTMzRm9xWThKWVVSUlMzSUVuREVmSEFZekxtTnlmRzBzY3B0dUhaWlg4YmxGdXVXTEpzM1lFc1o5RkNqN0Fac0Q2WVJLVlQzempXOGVoS3F5ZkplZUJaZ0plb0N1STd2eE80MmpsMHZjUTRldTFZeVVjekRYSGFJQ2QtUHJQcVR5dlA3NFhtZHpZZ0NOdVkzdnZOb2JZaHNFN19GaTBLdW1BdG93QkZn?oc=5",
       "source": "Facebook",
+      "pubDate": "2026-11-16T08:00:00.000Z"
+    },
+    {
+      "title": "US, Allies Sign AI Pact In SF as Tens of Thousands Protest Proposed Tech Hub In Philippines",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS2dMekI4S1pXeVRWNVR1MDFmTVk4d2tuUnl6VnRTUEFZaVVDWkFvVTl1VDVWV0FYYWR4RUhVVGJxT1dXT1RGdjk3RkhubGNVTWUxNVRxWHNxMWlfZXUwWUZHTWR0MzBONjFua1JnUGFFZGlJb2pWYVNxNENGaTVYeWgzcmdVSnBRNFF2Q2hGY2ZrUnRtdWo4RmxnWDFYSVAtdzRrXzQ5VHFjdHoyb081a3k4SU4?oc=5",
+      "source": "SFist",
       "pubDate": "2026-11-16T08:00:00.000Z"
     },
     {
@@ -777,15 +789,15 @@
       "pubDate": "2026-11-14T08:00:00.000Z"
     },
     {
-      "title": "Marcos signs EO adopting AI governance framework, creating nat’l council",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTTlraENkRUhsWnpBU2lXOUlJUllWejhCMU5RZHd0YVR5Y1hIT1pVQ09XVFhJYzExaE1xWEs5VERROHRwQU1yR0kzX2k1N0psOTB5cXphV3Z4aW43X251UFU3RFhfZXdlVWtvZ3o0MjNXNDdSNnlIZlVEdGxPd3R0TGM1aEk0MnFjR3lyMlNvYjJDVG1oU0R1eXRVLXJBSlZLaXE1Q3lYTlRCZmF50gGyAUFVX3lxTE42b19OdVg1WXdWVGRjZDVkbWlBdzhZdWZFUTZ2ZXpZNE11blpqOFB4WUNvMnI4X3B3b096YnM2SzFpd3NRQmdsdEpCTzIwYWMtTkdHWVZnZU9VeVAyTmdJVDVVdzRwVFNPTEkxN3ljRFZCWjItOE9DUWlJY0prU1hKSWw0U0hBZTY5TWVFelUwT2JrSlBoYWlqdEduRC13UHM3Y3d2VDB2WGViNUpCSkZwU2c?oc=5",
-      "source": "Inquirer.net",
-      "pubDate": "2026-11-14T08:00:00.000Z"
-    },
-    {
       "title": "Marcos creates National AI Council to ensure ‘responsible, safe, ethical’ tech use in PH — Palace",
       "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNUVOQ1FMLWN6VmlTV1lBekVnUV9sY1RaZEZSOVlCUGQ5aklLRjlhMk92dVFTaFlqZjJZWE5jYkFtZi1QT2xFZWdYY29WTzhhOVdIb1Z5SFVZNzRTNTJqSEhRaTk4ajA1RzN0Sy10dk12NFl5U1VlZ0FHMjVqVVVPYVAyTV9DQ2hwZUVBbHFzdzRhWVRzZ2RNZjZkaGtKcDFxcmNiSWsxZmd4cHFxbHlsYXo4NXctU2RFYUdfUDZpWXRpQnlyM3Z4ZzJiMDY5VEtBOXFDNnBjc0UyTjY4TnhkOQ?oc=5",
       "source": "ABS-CBN",
+      "pubDate": "2026-11-14T08:00:00.000Z"
+    },
+    {
+      "title": "Marcos signs EO adopting AI governance framework, creating nat’l council",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTTlraENkRUhsWnpBU2lXOUlJUllWejhCMU5RZHd0YVR5Y1hIT1pVQ09XVFhJYzExaE1xWEs5VERROHRwQU1yR0kzX2k1N0psOTB5cXphV3Z4aW43X251UFU3RFhfZXdlVWtvZ3o0MjNXNDdSNnlIZlVEdGxPd3R0TGM1aEk0MnFjR3lyMlNvYjJDVG1oU0R1eXRVLXJBSlZLaXE1Q3lYTlRCZmF50gGyAUFVX3lxTE42b19OdVg1WXdWVGRjZDVkbWlBdzhZdWZFUTZ2ZXpZNE11blpqOFB4WUNvMnI4X3B3b096YnM2SzFpd3NRQmdsdEpCTzIwYWMtTkdHWVZnZU9VeVAyTmdJVDVVdzRwVFNPTEkxN3ljRFZCWjItOE9DUWlJY0prU1hKSWw0U0hBZTY5TWVFelUwT2JrSlBoYWlqdEduRC13UHM3Y3d2VDB2WGViNUpCSkZwU2c?oc=5",
+      "source": "Inquirer.net",
       "pubDate": "2026-11-14T08:00:00.000Z"
     },
     {
@@ -1101,15 +1113,15 @@
       "pubDate": "2026-10-15T07:00:00.000Z"
     },
     {
-      "title": "Securing Philippine health care in the age of AI",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0piU2pYbTNPdlgxM1l3b2dONFN2WXM4bGttdi1ZNHllU0NHMFctVU9zMFhpUW9KN1ZfbTVMWk9kT1Mwa1RxYWswMU5CeTlva01RMWpyMjZHVkpuOFFxcS1IOG9aNFZ1eTM4MV9qajlrd0xMM0U4WlQyM0xmb3VLZmhpVlBOalFSUjFlakFEVQ?oc=5",
-      "source": "Daily Guardian",
-      "pubDate": "2026-10-14T07:00:00.000Z"
-    },
-    {
       "title": "PH businesses’ AI adoption up in 2026",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56Zy1xbXFOSW1GQ1lYWk8xXzhBSlBYREFMVldJaUNJTDJlY0xOQjhBTkdnYVNnaExac0dLV1REYnNCZkFkQTREOVUwMm5jOFJtT2FlN2kydHlpbGRmdXl4Z2FzeXBFMC1PbXdzRWFlVi1QdlFFZ2c?oc=5",
       "source": "Philippine News Agency",
+      "pubDate": "2026-10-14T07:00:00.000Z"
+    },
+    {
+      "title": "Securing Philippine health care in the age of AI",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0piU2pYbTNPdlgxM1l3b2dONFN2WXM4bGttdi1ZNHllU0NHMFctVU9zMFhpUW9KN1ZfbTVMWk9kT1Mwa1RxYWswMU5CeTlva01RMWpyMjZHVkpuOFFxcS1IOG9aNFZ1eTM4MV9qajlrd0xMM0U4WlQyM0xmb3VLZmhpVlBOalFSUjFlakFEVQ?oc=5",
+      "source": "Daily Guardian",
       "pubDate": "2026-10-14T07:00:00.000Z"
     },
     {
@@ -1789,18 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPeEpPMXJoRnA0aHJJT1JteDNKYnFjcjNsWkpFSE1uU0U5ZGU2UkxtMWE4ZGpXbGwycXNORm9tUlc3LUE2ZUV3TER3VmNjVFNpcFZhYWpBRGFoblVFX1VtTlYtenFCVkloaXgyeEQ4M2RYX2NRQ0VuUUNycXdjNVBKb09kY0EwV0x6UmlGMndUanRxRTBOU25Eb2IzelBmU2g2LUVGOWZuZi1RYTd5QWhxN3ZmNFNITTFGX0NJWUY1OGxjV0EzZUIyWlVLSGw5allabzdacUt6MTFQNnVkZS1MUC1vRUN2LTdreW5ZLUhDbmhUQjJx?oc=5",
       "source": "People Matters Global",
       "pubDate": "2026-07-24T07:00:00.000Z"
-    },
-    {
-      "title": "White House proposes AI safety measures following OpenAI ‘rogue’ event",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUU5hZDdQR1RMQlJxMXc3ZnVlaXg0M3Jka1NXTDdZVnFnNEh2bFJHSGJkWWRyalgyZXlXR3Y4T2VQVWIzcFY4cHY2bF9JdlV1Qm5xLVA5RDh2S2h2S3dZYkhVV096TUI5Tk8yYnZuYnpad2ZtU0dVWmQzaVBRc1JjZGNQZGhCa2pIX1BPMTBPS0J5UUdXRm9sa1p5a1g3MFlqMEtyLXVFc05OQ0dJb0E?oc=5",
-      "source": "Philippine Canadian Inquirer",
-      "pubDate": "2026-07-24T07:00:00.000Z"
-    },
-    {
-      "title": "Philippines warns companies remain liable for personal data in third-party AI",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWXhBUVp0MFNBTlNNNVFUOWRZZWJBMV9jMHhOb2tQMU1TS3BqUWVtTmtiNkh5T1hXdkM0OW9JR2hDdE9LT1MzUlZ1R05WbG1NMjhSNDI3YzZoMjVkT190REh1RFI1bjZ6RlBlV05JbWxabWJfLVNCbmlVaTg3NWxBMjk0MGJjbF95Ry01a1RRVUQ0M3lZLWxURGZsSVd4SGJsdHVRNDV5M0ZXRjQ3bVJFV1M5QUN2cTM1OHc2dtIBWkFVX3lxTFBJbndKWEN5VGVDaWRxS0NqVVl1a2szaVRKbWJwTnowZ05mVFdna3RISjhIdXhLX2t5Qjg4eWtoMFhSeS1WVk1NUmFJMWNFLWlrVUwtckVMWklzZw?oc=5",
-      "source": "MLex",
-      "pubDate": "2026-07-23T07:00:00.000Z"
     }
   ]
 }
