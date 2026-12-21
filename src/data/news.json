@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-21T10:59:56.044Z",
+  "updatedAt": "2026-12-21T11:54:15.863Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · 메디파나뉴스 · 매일경제 · AI타임스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 뉴시스 · ZDNet Korea",
   "items": [
+    {
+      "title": "한국에자이, AI 기반 치매 조기선별·관리 기술 공유",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424752",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T19:59:29.000Z"
+    },
     {
       "title": "[숏폼] 로킷헬스케어, 4조원 췌장암 예측 AI 모델 시장 공략",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81911",
@@ -19,6 +25,12 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=424733",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-21T17:33:35.000Z"
+    },
+    {
+      "title": "심전도·흉부 X선 검사로 노인 ‘노쇠’ 위험까지 판별한다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019441",
+      "source": "의학신문",
+      "pubDate": "2026-12-21T17:28:20.000Z"
     },
     {
       "title": "서울아산병원 10대 뉴스…중입자치료센터 착공 '1위'",
@@ -6381,20 +6393,6 @@
       "pubDate": "2026-12-02T08:41:04.000Z",
       "popular": true,
       "rank": 9
-    },
-    {
-      "title": "“아듀 2026년…AI 사례 공유 통해 상생의 미래 준비하자”",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253596",
-      "source": "병원신문",
-      "pubDate": "2026-12-02T07:31:00.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "\"오산에 AI모니터링 병실 생겼어요\"…'씽크' 확장",
-      "link": "https://www.newsis.com/view/NISX20261202_0003892834",
-      "source": "뉴시스",
-      "pubDate": "2026-12-02T07:20:17.000Z"
     }
   ]
 }
