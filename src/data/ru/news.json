@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-21T15:19:43.544Z",
-  "source": "Медвестник · Vademecum · РБК · CNews · iXBT · Ведомости · Росздравнадзор",
+  "updatedAt": "2026-12-21T17:16:36.788Z",
+  "source": "Медвестник · Vademecum · РБК · CNews · iXBT · Ведомости · Росздравнадзор · Хабр",
   "items": [
+    {
+      "title": "Кто пустил робота на прод? Разбираем ARTEX, ИИ-пентестер из сводки ФБР",
+      "link": "https://habr.com/ru/articles/1123228/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123228",
+      "source": "Хабр",
+      "pubDate": "2026-12-21T16:48:51.000Z"
+    },
     {
       "title": "В Москве благодаря ИИ оптимизировали условия работы участковых врачей",
       "link": "https://www.rbc.ru/rbcfreenews/6b2934634d51c4d79c1a8a7a",
