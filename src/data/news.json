@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-21T06:06:34.060Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · ZDNet Korea · 한국경제 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 매일경제 · 보건복지부",
+  "updatedAt": "2026-12-21T07:33:54.409Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · 메디파나뉴스 · 매일경제 · AI타임스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 뉴시스",
   "items": [
+    {
+      "title": "셀바스헬스케어, 다주파수 체성분 분석기 신제품 2종 출시",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019418",
+      "source": "의학신문",
+      "pubDate": "2026-12-21T15:55:05.000Z"
+    },
+    {
+      "title": "GC메디아이 ‘의사랑 AI’, 출시 3개월…가입 의료기관 2000처 돌파",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019417",
+      "source": "의학신문",
+      "pubDate": "2026-12-21T15:52:40.000Z"
+    },
+    {
+      "title": "GC메디아이, '의사랑 AI' 출시 3개월 2000곳 돌파",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424704",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T15:35:03.000Z"
+    },
     {
       "title": "美 전 SEC 위원장, AI 거품 붕괴 경고…\"AI 공장 연매출 4000조원 필요\"",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724193",
@@ -13,6 +31,12 @@
       "link": "http://www.newsmp.com/news/articleView.html?idxno=260058",
       "source": "의약뉴스",
       "pubDate": "2026-12-21T14:41:58.000Z"
+    },
+    {
+      "title": "KT·연세의료원, 의료 데이터 표준화로 '개방형 의료 AI 생태계' 구축",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218698",
+      "source": "AI타임스",
+      "pubDate": "2026-12-21T14:22:31.000Z"
     },
     {
       "title": "유니온바이오메트릭스, 물리·정보보안 통합 솔루션 오피스가드 1월 상용화",
@@ -100,7 +124,9 @@
       "title": "로킷헬스케어, 삼성서울병원과 췌장암 발생·재발 예측 AI 개발 공동 연구",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243895",
       "source": "라포르시안",
-      "pubDate": "2026-12-21T10:20:00.000Z"
+      "pubDate": "2026-12-21T10:20:00.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "힐링페이퍼, ‘언니가이드’ 2호점 개소…“K-뷰티 서비스 확대”",
@@ -134,7 +160,7 @@
       "source": "라포르시안",
       "pubDate": "2026-12-21T10:05:00.000Z",
       "popular": true,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "AI, 이미 의료 속으로…의사 63% \"활용 경험\"",
@@ -209,6 +235,12 @@
       "pubDate": "2026-12-21T07:41:08.000Z"
     },
     {
+      "title": "AI로 병원진단서 조작한 중·고등학생 730명?…전원 결석 처리",
+      "link": "https://www.mk.co.kr/news/society/12239392",
+      "source": "매일경제",
+      "pubDate": "2026-12-21T07:22:03.000Z"
+    },
+    {
       "title": "AI가 설계한 항암제…CDK4/6 억제제 내성에 도전",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424644",
       "source": "메디파나뉴스",
@@ -219,6 +251,18 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=424643",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-21T07:07:47.000Z"
+    },
+    {
+      "title": "‘범용 AI 시대 의료기술’ 주제 제3차 원탁회의 성료",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254463",
+      "source": "병원신문",
+      "pubDate": "2026-12-21T07:02:00.000Z"
+    },
+    {
+      "title": "연세의료원·KT, 개방형 의료 AI 생태계 조성",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254459",
+      "source": "병원신문",
+      "pubDate": "2026-12-21T06:45:00.000Z"
     },
     {
       "title": "빅파마, AI 신약에 수조원씩 베팅… 국내는 기술접목·공동연구",
@@ -239,6 +283,12 @@
       "link": "https://www.newsis.com/view/NISX20261221_0003917703",
       "source": "뉴시스",
       "pubDate": "2026-12-21T05:58:54.000Z"
+    },
+    {
+      "title": "AI 헬스케어주 강세에 HEM파마 20% 급등…장중 상한가 터치",
+      "link": "https://www.hankyung.com/article/202612212970i",
+      "source": "한국경제",
+      "pubDate": "2026-12-21T05:48:59.000Z"
     },
     {
       "title": "유니온바이오메트릭스, 융합보안 ‘오피스가드’ 내년 1월 상용화",
@@ -6349,56 +6399,6 @@
       "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492761&act=view",
       "source": "보건복지부",
       "pubDate": "2026-12-02T04:23:00.000Z"
-    },
-    {
-      "title": "뉴로핏 치매약 부작용 판독 보조…임상 결과 공개",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172274",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-02T03:05:00.000Z"
-    },
-    {
-      "title": "휴이노 전후 심박 함께 분석해 기외수축 검출 개선",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172278",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-02T00:52:50.000Z"
-    },
-    {
-      "title": "의약품 허가·심사에 AI 투입…식약처, '심비' 가동",
-      "link": "https://www.newsis.com/view/NISX20261202_0003891711",
-      "source": "뉴시스",
-      "pubDate": "2026-12-02T00:19:05.000Z"
-    },
-    {
-      "title": "식약처, 의약품 AI 심사시스템 가동…검토서 초안 작성 지원",
-      "link": "https://www.yna.co.kr/view/AKR20261202029600017",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-01T23:41:33.000Z"
-    },
-    {
-      "title": "AI 국가검진 관리 시대 활짝...보상·책임 기준 마련 숙제",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172270",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-01T20:30:00.000Z"
-    },
-    {
-      "title": "아주대 의과대학, 대만ㆍ하버드의대와 AI 기반 정밀의료 국제 공동연구 추진 外",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259640",
-      "source": "의약뉴스",
-      "pubDate": "2026-12-01T19:30:12.000Z"
-    },
-    {
-      "title": "포항시약, 생성형 AI 약국 실무 활용 특강 개최",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550422",
-      "source": "약사공론",
-      "pubDate": "2026-12-01T18:17:41.000Z"
-    },
-    {
-      "title": "[12월 1일 병원·의료소식] 해운대백병원, 강남세브란스병원, 고려대, 이대뇌혈관병원, 가천대 길병원, 고대구로병원",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99272",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-01T17:55:08.000Z",
-      "popular": true,
-      "rank": 1
     }
   ]
 }
