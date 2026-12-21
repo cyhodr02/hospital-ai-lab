@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-21T21:50:59.404Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 뉴시스 · 연합뉴스",
+  "updatedAt": "2026-12-21T23:44:29.740Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 뉴시스 · 연합뉴스 · 한국경제 · 보건복지부",
   "items": [
+    {
+      "title": "노을, 멕시코 공공의료 시장 공략…ODA 연계 사업 모색",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424772",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-22T08:30:00.000Z"
+    },
+    {
+      "title": "백신·치료제 국산화에서 신속개발·상용화로 정책 전환",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81920",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-22T08:28:41.000Z"
+    },
+    {
+      "title": "아이빔테크놀로지·KBSI, AI 신약 생체 내 검증 플랫폼 개발",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424770",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-22T08:19:53.000Z"
+    },
+    {
+      "title": "대구 의료계 '보건·의료 공공기관 대구로 일괄 이전' 촉구",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019437",
+      "source": "의학신문",
+      "pubDate": "2026-12-22T07:19:36.000Z"
+    },
     {
       "title": "팬데믹 오면 100일 내 국산 백신…정부, 감염병 R&D 전략 확정",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045673",
@@ -12,7 +36,9 @@
       "title": "릴리 AI 빌려 시행착오 줄인다… K바이오 6곳 합류",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81908",
       "source": "히트뉴스",
-      "pubDate": "2026-12-22T06:05:00.000Z"
+      "pubDate": "2026-12-22T06:05:00.000Z",
+      "popular": true,
+      "rank": 8
     },
     {
       "title": "AI 에이전트 문의 쇄도… 약국 현장 혼선 커져",
@@ -86,7 +112,7 @@
       "source": "히트뉴스",
       "pubDate": "2026-12-21T17:38:26.000Z",
       "popular": true,
-      "rank": 6
+      "rank": 3
     },
     {
       "title": "심전도·흉부 X선 AI 통합 분석해 고령 환자 '노쇠' 가늠한다",
@@ -282,7 +308,7 @@
       "source": "라포르시안",
       "pubDate": "2026-12-21T10:20:00.000Z",
       "popular": true,
-      "rank": 9
+      "rank": 6
     },
     {
       "title": "힐링페이퍼, ‘언니가이드’ 2호점 개소…“K-뷰티 서비스 확대”",
@@ -316,7 +342,7 @@
       "source": "라포르시안",
       "pubDate": "2026-12-21T10:05:00.000Z",
       "popular": true,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "AI, 이미 의료 속으로…의사 63% \"활용 경험\"",
@@ -6363,32 +6389,6 @@
       "pubDate": "2026-12-02T13:45:05.000Z",
       "popular": true,
       "rank": 7
-    },
-    {
-      "title": "의약품 허가·심사에 AI 들어왔다…‘심비’가 바꿀 규제 현장",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550484",
-      "source": "약사공론",
-      "pubDate": "2026-12-02T12:00:00.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "동아ST, 메쥬·딥카디오와 디지털 헬스케어 협력 MOU",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81301",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-02T11:42:53.000Z"
-    },
-    {
-      "title": "[동정] 서울대 김정수 교수, 김용철 학술상 수상",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416036",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-02T11:32:17.000Z"
-    },
-    {
-      "title": "동아ST, 메쥬·딥카디오와 3자 업무협약 체결",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017905",
-      "source": "의학신문",
-      "pubDate": "2026-12-02T11:22:34.000Z"
     }
   ]
 }
