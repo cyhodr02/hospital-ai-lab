@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-20T19:27:59.593Z",
-  "readOk": 10,
+  "checkedAt": "2026-12-21T19:33:15.469Z",
+  "readOk": 1,
   "total": 10,
   "laws": [
     {
@@ -13,7 +13,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-12-20T19:27:46.861Z",
-      "error": null
+      "error": "Client network socket disconnected before secure TLS connection was established"
     },
     {
       "id": "dha-ai",
@@ -24,7 +24,7 @@
       "current": "Mon, 09 Sep 2024 08:09:45 GMT | 276863 | W/\"4397f-191d5d4e528\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-20T19:27:48.207Z",
+      "lastRead": "2026-12-21T19:31:49.514Z",
       "error": null
     },
     {
@@ -37,7 +37,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-12-20T19:27:49.478Z",
-      "error": null
+      "error": "Client network socket disconnected before secure TLS connection was established"
     },
     {
       "id": "doh-data-access",
@@ -49,7 +49,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-12-20T19:27:50.873Z",
-      "error": null
+      "error": "Client network socket disconnected before secure TLS connection was established"
     },
     {
       "id": "doh-dsii",
@@ -61,7 +61,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-12-20T19:27:52.262Z",
-      "error": null
+      "error": "Client network socket disconnected before secure TLS connection was established"
     },
     {
       "id": "doh-retention",
@@ -73,7 +73,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-12-20T19:27:53.637Z",
-      "error": null
+      "error": "Client network socket disconnected before secure TLS connection was established"
     },
     {
       "id": "doh-analytics",
@@ -85,7 +85,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-12-20T19:27:55.491Z",
-      "error": null
+      "error": "Client network socket disconnected before secure TLS connection was established"
     },
     {
       "id": "doh-mdr",
@@ -97,7 +97,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-12-20T19:27:56.835Z",
-      "error": null
+      "error": "Client network socket disconnected before secure TLS connection was established"
     },
     {
       "id": "doh-cyber",
@@ -109,7 +109,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-12-20T19:27:58.251Z",
-      "error": null
+      "error": "Client network socket disconnected before secure TLS connection was established"
     },
     {
       "id": "doh-hie",
@@ -121,7 +121,7 @@
       "pending": false,
       "changed": false,
       "lastRead": "2026-12-20T19:27:59.593Z",
-      "error": null
+      "error": "Client network socket disconnected before secure TLS connection was established"
     }
   ]
 }
