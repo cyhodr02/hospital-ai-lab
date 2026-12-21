@@ -1,11 +1,39 @@
 {
-  "checkedAt": "2026-12-20T19:10:45.869Z",
-  "total": 167,
-  "ok": 164,
-  "unknown": 3,
+  "checkedAt": "2026-12-21T19:16:14.202Z",
+  "total": 169,
+  "ok": 159,
+  "unknown": 10,
   "unknownList": [
     {
+      "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/ai",
+      "status": 403
+    },
+    {
+      "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/ai.html",
+      "status": 403
+    },
+    {
+      "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/h_gaiyou/cybersecurity.html",
+      "status": 403
+    },
+    {
+      "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/h_gaiyou/digital_dounyu.html",
+      "status": 403
+    },
+    {
+      "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/h_gaiyou/dx_zinzai",
+      "status": 403
+    },
+    {
       "url": "https://shirobon.net/doubt/r06/007-q023-00-00-i/",
+      "status": 403
+    },
+    {
+      "url": "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/gyoumukouritsuka",
+      "status": 403
+    },
+    {
+      "url": "https://janis.mhlw.go.jp/",
       "status": 403
     },
     {
