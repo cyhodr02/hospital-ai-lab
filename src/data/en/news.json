@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-21T22:17:08.037Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · Radiology Business · WIRED · MIT Technology Review · NEJM AI · NPR · The Guardian · JAMA Network · Healthcare Business Today · KFF Health News",
+  "updatedAt": "2026-12-21T23:13:32.890Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · WIRED · Radiology Business · NEJM AI · MIT Technology Review · NPR · The Guardian · JAMA Network · Healthcare Business Today",
   "items": [
+    {
+      "title": "Wearable and Biosensing Patent Filings Surge as AI Reshapes the Healthtech Landscape",
+      "link": "https://medcitynews.com/2026/12/wearable-and-biosensing-patent-filings-surge-as-ai-reshapes-the-healthtech-landscape/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-21T23:02:14.000Z"
+    },
+    {
+      "title": "10 revenue cycle AI and automation leaders to know",
+      "link": "https://www.beckershospitalreview.com/finance/10-revenue-cycle-ai-and-automation-leaders-to-know/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-21T22:30:39.000Z"
+    },
+    {
+      "title": "Emory Healthcare cuts patient falls nearly 28% with AI room sensors",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/emory-healthcare-cuts-patient-falls-nearly-28-with-ai-room-sensors/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-21T22:20:35.000Z"
+    },
     {
       "title": "Anthropic’s new Claude constitution drops nursing, ICU examples",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/anthropics-new-claude-constitution-drops-nursing-icu-examples/",
