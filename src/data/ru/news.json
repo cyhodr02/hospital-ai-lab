@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-20T18:13:49.314Z",
-  "source": "Медвестник · Vademecum · Хабр · CNews · Ведомости · Фармвестник · Росздравнадзор",
+  "updatedAt": "2026-12-21T05:31:09.024Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "STM32 + ESP32 + AI. Как я изобретал имитатор автомобильного ЭБУ со встроенным модулем диагностики на базе ИИ",
@@ -775,12 +775,6 @@
       "link": "https://habr.com/ru/articles/1110578/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110578",
       "source": "Хабр",
       "pubDate": "2026-11-21T06:51:03.000Z"
-    },
-    {
-      "title": "ИИ в здравоохранении. Дайджест Vademecum за 16–21 ноября 2026 года",
-      "link": "https://vademec.ru/news/2026/11/21/ii-v-zdravookhranenii-daydzhest-vademecum-za-16-21-noyabrya-2026-goda/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-21T05:00:00.000Z"
     }
   ]
 }
