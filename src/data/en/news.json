@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-21T13:41:09.589Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · NEJM AI · WIRED · Radiology Business · NPR · The Guardian · Healthcare Business Today · JAMA Network",
+  "updatedAt": "2026-12-21T15:25:27.806Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · NEJM AI · WIRED · NPR · The Guardian · Radiology Business · JAMA Network · Healthcare Business Today",
   "items": [
+    {
+      "title": "What health system CIOs won’t buy in 2027",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/digital-health/what-health-system-cios-wont-buy-in-2027/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-21T14:59:29.000Z"
+    },
+    {
+      "title": "AI Was Supposed to Shrink the Clinician Inbox — It Turned Writing Into Reviewing",
+      "link": "https://medcitynews.com/2026/12/ai-was-supposed-to-shrink-the-clinician-inbox-it-turned-writing-into-reviewing/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-21T14:09:00.000Z"
+    },
     {
       "title": "STAT+: Will clinical AI inflate costs or make care affordable? This researcher is hot on the trail",
       "link": "https://www.statnews.com/2026/12/21/ai-health-care-costs-analysis-hannah-neprash-q-and-a/?utm_campaign=rss",
