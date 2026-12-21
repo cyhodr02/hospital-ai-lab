@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-21T01:58:55.300Z",
+  "updatedAt": "2026-12-21T05:31:43.958Z",
   "items": [
+    {
+      "title": "엔키화이트햇, 국립한국해양대와 지역 정보보호 인재 양성 협력",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724187",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-21T14:23:45.000Z"
+    },
+    {
+      "title": "내년 공공부문 SW·ICT 장비 수요 7조2931억원…전년比 22.1%↑",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724095",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-21T14:00:00.000Z"
+    },
+    {
+      "title": "연세의료원, KT와 의료 AI 개발·검증 플랫폼 구축",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045646",
+      "source": "청년의사",
+      "pubDate": "2026-12-21T13:37:10.000Z"
+    },
+    {
+      "title": "왜 AI가 인간 창의성의 변혁적 힘을 대체할 수 없나?",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81757",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-21T12:05:00.000Z"
+    },
+    {
+      "title": "개인정보 유출신고 지난해 3.4배…개인정보위, 부처 정책협의회 개최",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724030",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-21T12:00:00.000Z"
+    },
+    {
+      "title": "연세의료원-KT, 개방형 의료 AI 생태계 구축",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019352",
+      "source": "의학신문",
+      "pubDate": "2026-12-21T11:04:03.000Z"
+    },
     {
       "title": "씨어스, 부산지사 개소…'씽크' 운영 지원 강화",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424678",
@@ -40,6 +76,12 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=424646",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-21T07:41:08.000Z"
+    },
+    {
+      "title": "2027년도 디지털헬스케어 리더십 아카데미(DLK) 모집 안내",
+      "link": "https://www.kha.or.kr/kha_home/notice_list.do?mode=view&articleNo=47900",
+      "source": "대한병원협회",
+      "pubDate": "2026-12-20T15:00:00.000Z"
     },
     {
       "title": "[ZD브리핑] 'AI 해커' 막는 에이전틱 AI 공개...한국 플랫폼 규제 국제 지수 첫 발표",
@@ -1858,55 +1900,7 @@
       "pubDate": "2026-11-28T18:43:34.000Z",
       "popular": true,
       "rank": 1
-    },
-    {
-      "title": "45주년 병원약사회, 필수의료 강화의 중심에 서다",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550140",
-      "source": "약사공론",
-      "pubDate": "2026-11-28T13:19:45.000Z",
-      "popular": true,
-      "rank": 1
-    },
-    {
-      "title": "우길수 아톤 대표 \"AI 해킹·양자 위협 시대, 금융보안 해법은 검증\"",
-      "link": "https://zdnet.co.kr/view/?no=20261128210217",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-11-28T12:02:17.000Z"
-    },
-    {
-      "title": "고대안암병원 김재우 교수팀, 의료기술혁신학회 우수구연상 수상",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017580",
-      "source": "의학신문",
-      "pubDate": "2026-11-27T18:30:33.000Z"
-    },
-    {
-      "title": "약대생 뛰어넘은 AI…그럼에도 약학을 배워야 하는 이유",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550110",
-      "source": "약사공론",
-      "pubDate": "2026-11-27T17:42:09.000Z",
-      "popular": true,
-      "rank": 10
-    },
-    {
-      "title": "이노보테라퓨틱스, AI 넘어 임상·기술이전 성과로 승부수",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99202",
-      "source": "e-의료정보",
-      "pubDate": "2026-11-27T16:52:41.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "우길수 아톤 대표 \"AI 해킹 시대, 금융보안 무게 중심 탐지서 검증으로 전환해야\"",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718837",
-      "source": "디지털투데이",
-      "pubDate": "2026-11-27T16:50:43.000Z"
-    },
-    {
-      "title": "어니스트AI, 'NH크레딧 ON서 대안신용평가모형 개발 · 여신전략 연구 수행",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718830",
-      "source": "디지털투데이",
-      "pubDate": "2026-11-27T16:41:21.000Z"
     }
   ],
-  "source": "청년의사 · 의협신문 · 의학신문 · 라포르시안 · 메디칼업저버 · e-의료정보 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 디지털투데이 · 보건복지부 · 메디파나뉴스 · 연합뉴스 · 히트뉴스"
+  "source": "청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · 디지털투데이 · 보건복지부"
 }
