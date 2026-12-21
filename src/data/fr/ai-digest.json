@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-21T11:02:17.140Z",
-  "source": "ZDNet France·Numerama·Ouest-France·Le Monde·Sud Ouest·Les Échos·franceinfo·DSIH·Silicon.fr·France 24·Challenges·La Tribune·20 Minutes·Libération·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-21T15:02:19.849Z",
+  "source": "La Tribune·Numerama·ZDNet France·Ouest-France·Le Monde·Sud Ouest·Les Échos·franceinfo·DSIH·Silicon.fr·France 24·Challenges·20 Minutes·Libération·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Formation en entreprise et IA : pourquoi apprendre à arbitrer remplace l'exécution",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNR2ZZTVR1a1lTTlkxMDNCbXhWd3VuUGV4enBscHJSUVIyTUE1T2dZT01rTXVoY2ZpZl90MmVFbnY3TWF1dHozNmVCVFdGOW9fVmRDLVU5R1cxem5Wclp2WHVHM08wdFZDalAxOXQ5SDV5OWs1MUt3UW9pRkFQemhvQmdoQTZQNFNBRjJaOXlmXzNaZUtqMkdMcWNBNTJzdVMzbjhEWnR2V05uU3Y3TmlxelZGTU1zQ05zQ3dFRWhmY3NtX0U2RlY2cG1FX2dZTkV3OWNENEJsYzhjcGJnR0Rod3JBQlAzejA?oc=5",
+      "source": "La Tribune",
+      "pubDate": "2026-12-21T13:17:40.000Z"
+    },
+    {
+      "title": "« Le feu brûle déjà » : le patron de Microsoft admet que l IA a offert un boulevard aux hackers et réclame une cyberdéfense au prix coûtant",
+      "link": "https://www.numerama.com/cyberguerre/2405301-le-feu-brule-deja-le-patron-de-microsoft-admet-que-lia-a-offert-un-boulevard-aux-hackers-et-reclame-une-cyberdefense-au-prix-coutant.html",
+      "source": "Numerama",
+      "pubDate": "2026-12-21T12:15:00.000Z"
+    },
     {
       "title": "Quand l’IA fait travailler d’autres IA… La guerre des agents est déclarée entre Google, OpenAI et Anthropic",
       "link": "https://www.zdnet.fr/actualites/quand-lia-fait-travailler-dautres-ia-la-guerre-des-agents-est-declaree-entre-google-openai-et-anthropic-510628.htm#xtor=RSS-1",
@@ -19,6 +31,12 @@
       "link": "https://www.zdnet.fr/actualites/satya-nadella-microsoft-lia-brise-lequilibre-de-la-cybersecurite-la-defense-doit-etre-repensee-510619.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-21T08:12:54.000Z"
+    },
+    {
+      "title": "Google DeepMind tempère l'inquiétude sur l'auto-amélioration récursive de l'IA : « Les humains gardent l'idée et le contrôle »",
+      "link": "https://www.zdnet.fr/actualites/google-deepmind-tempere-linquietude-sur-lauto-amelioration-recursive-de-lia-les-humains-gardent-lidee-et-le-controle-510675.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-21T04:12:15.000Z"
     },
     {
       "title": "« J’ai exercé l’un des plus beaux métiers du monde » : Pascal, médecin pendant 37 ans dans cette commune de Maine-et-Loire, va s’arrêter",
@@ -807,6 +825,12 @@
       "pubDate": "2026-11-27T15:43:40.000Z"
     },
     {
+      "title": "« Je sais très bien qu’elle pourra me remplacer » : quand l’IA pousse les salariés à changer de métier",
+      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQaWoyejJnR2p4eVJPMkowVDhrRzI2aENDU3dvOXYwRFFlWmdWNjRFUXQwSVRjYXBsQnZwNW5JTmJzUHFtc01FUWtTMHRmTEMwVkJJR2w2d25ta0lFeWtKWUFKUHVZWmZrbU1VOElISVo5Zm5ROHk4NGhJV2prMEhhd2xvLVhFVFlFaEs0RTRPdk5lQ2NaYWtyM1lNa2VsWUtUZ1JwNDlYVHNUY3FOVVM0ZXhwekFVRmJ6YWZmOTA3eWZfNEhFNVlkMkhCNVIwQVJqOUpnS0lHaURSR1h2REJJZWx0UWV1bV9NT3I3c25UaUlJN2xBOXFycnIwekMzTVZRQW5ITDJ5UkY3azhjeFFXTA?oc=5",
+      "source": "Sud Ouest",
+      "pubDate": "2026-11-27T08:00:00.000Z"
+    },
+    {
       "title": "La moitié des jeunes redoutent que leur futur emploi ne disparaisse » : l'angoisse des diplômés face à la tornade de l'IA",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOcjM1cEQ5ZHhyUGRCV2dTUEEzcGpFN0Z6ZjZhcUdRU0U3OUZUZjljVXFmM083X3Y4N3pqVkFjRmhPZy15Z01ic0hMa1VpSW1sN0liZG04ZXhmYjVyZ0VoSks4cS0zY1pZUmhEbHBsOUNsVl9EOExqQ3FQeE9rYkkzYUJOVGtsSUF5MXM2enoyQ1Y5SXFOdFQ3VGJlemFsSHBQZ01XN1VjcjN5S3MtV29Cc1hYTXJfTVVONV8xTUFmcWdWdXBoaDZNNGVYVnMzYjY1aUZwZlBzbFlCYkdOZDI2ZmlYMW4wMGlKQ3FYRGZITkw2RFhWUkpoUHBOR1BYV3ZPWGtzZk13?oc=5",
       "source": "Les Échos",
@@ -879,15 +903,15 @@
       "pubDate": "2026-11-25T08:00:11.000Z"
     },
     {
-      "title": "« Nous serons remplacés par l’IA sur l’ensemble des métiers » : l’alerte d’Arthur Bataille, spécialiste de la cybersécurité",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNmpHd3lfeWc5cDNTeEhNQmlZQkQyVnJwUzFudTk5LU1jMGxYMkFjcUxiSmJCQVVoQjFoMTFtZUk2X3poM0tldzhwNFMxRmtwUjJFdU5BQUFwYVRvX2U4UktsR19GYnBvTlhqSDFKNlZhck9KRWZ4akxtWWEtaUItOC1UWVFVbGhwRnFtN3lGR3hkaTVDOTI3bEhmSnBhTEd5ZElIRkVpV0lRdWJFWkJCOXN1Y0VhVjhOVFhIRXEzTzM4bEdTbXRXQUhiZ2lnd0wxQWxkWTFwQVZGS2Z5UTBUVWtfVTBVWG1wb1FtLVlwRXNmVjhKSWxkWnhCdmlqYUZGV1liMTJkTUxlTGFL?oc=5",
-      "source": "Le Figaro",
-      "pubDate": "2026-11-25T08:00:00.000Z"
-    },
-    {
       "title": "Qu’est-ce qu’Artex, ce logiciel d’intrusion dopé à l’IA qui fait trembler le monde de la cybersécurité",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPOFFGeWJXR0otZEJTZTBKRDlEZHhUQnhpWTlqNXlvMkhJdGNNYUlKR2dxaGl1d3FEX1hUZzNoekRFZjdsVU9XTkRnR1N1dWs4ZkV6amM4RFZ3QWg4TzRhUFRDNkxwVFZQVkNmUTh2UzZSdE9vWnJETS1TQV9wRzEwZ3RsaW9GRlg1TDd0akVBMEFveDRrTVJUTXM1cGJuNFpJUk9rVzVZbHVjUlc5WkowV1ozMHFNV3hyUEhjbk5TNk5JWkZHQnBJX1pFcHRLRGpZSlplZWNYV2hmT1gwUUxieDZXWTVPVjM3OUYxRXJwU2U3Q2hQd3V4V21DZXRjT3c?oc=5",
       "source": "Libération",
+      "pubDate": "2026-11-25T08:00:00.000Z"
+    },
+    {
+      "title": "« Nous serons remplacés par l’IA sur l’ensemble des métiers » : l’alerte d’Arthur Bataille, spécialiste de la cybersécurité",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNNmpHd3lfeWc5cDNTeEhNQmlZQkQyVnJwUzFudTk5LU1jMGxYMkFjcUxiSmJCQVVoQjFoMTFtZUk2X3poM0tldzhwNFMxRmtwUjJFdU5BQUFwYVRvX2U4UktsR19GYnBvTlhqSDFKNlZhck9KRWZ4akxtWWEtaUItOC1UWVFVbGhwRnFtN3lGR3hkaTVDOTI3bEhmSnBhTEd5ZElIRkVpV0lRdWJFWkJCOXN1Y0VhVjhOVFhIRXEzTzM4bEdTbXRXQUhiZ2lnd0wxQWxkWTFwQVZGS2Z5UTBUVWtfVTBVWG1wb1FtLVlwRXNmVjhKSWxkWnhCdmlqYUZGV1liMTJkTUxlTGFL?oc=5",
+      "source": "Le Figaro",
       "pubDate": "2026-11-25T08:00:00.000Z"
     },
     {

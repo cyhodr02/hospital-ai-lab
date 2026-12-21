@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-21T11:00:41.512Z",
-  "source": "Arab News·Khaleej Times·Gulf News·The National·Emirates 24|7·Arabian Business·Gulf Business·Fast Company Middle East·Zawya·Tahawul Tech·Tbreak UAE·WAM·Gulf Today",
+  "updatedAt": "2026-12-21T15:00:46.245Z",
+  "source": "Khaleej Times·Arab News·Gulf News·The National·Emirates 24|7·Arabian Business·Gulf Business·Fast Company Middle East·Zawya·Tahawul Tech·Tbreak UAE·WAM·Gulf Today",
   "items": [
+    {
+      "title": "Enterprise AI: Building the foundations for business impact",
+      "link": "https://www.khaleejtimes.com/business/tech/enterprise-ai-building-the-foundations-for-business-impact",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-21T12:50:14.000Z"
+    },
     {
       "title": "Partex.AI acquires Altibbi to expand AI-driven Arabic healthcare",
       "link": "https://www.arabnews.com/business/partexai-acquires-altibbi-to-expand-ai-driven-arabic-healthcare-3016959",
@@ -321,16 +327,16 @@
       "pubDate": "2026-12-12T15:15:53.000Z"
     },
     {
+      "title": "Pressure to approve AI is outpacing security, firm warns",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNanRfNEhlUzJEeEZva0lTbHdCSUZmbElCWHNmczBrR1dKVnhlZ21NcWVJYmltNlNaMWNWYTMxWDRLaEYza2dEVnZJR0xuaDZ4clJJSzRNTkZ6cGRkYk9Ld2w3d0d4WmNHOTFnM0NOd1BwQndOeDl5Rko4Q3lrT1JVSDRFLUx6UzNoWWJLTHk2TW14cTZLWGxpYlRvSmJlM1BwVFRobWI2Q1FjNnpxRFJLLVZSOFPSAccBQVVfeXFMTXQwdlpmSE9tY3c4Qnh3M2ZVQ3VMY3N3ZzNqUENBb0JaTDVXMzdvMzlVNWZ5a0h1LWpDblVJeUktakhiekFpU0o5ckxEUzhob0Raem9PVUF4MHJQWFk5STV1R1h1Yll6N1dhNm9seXRBMlBBeUV1eGlQeVhKX1F3dW5uaU5lRWtuUDR6anYwXzF0T0k4OWRfODJLZTN5V28yZkhZNDM0UWZlS2lPZV9BbjNkdTM5VkZka3g5dTV3Wk9OZGpFMUM2Zw?oc=5",
+      "source": "Gulf News",
+      "pubDate": "2026-12-12T08:00:00.000Z"
+    },
+    {
       "title": "UAE Cybersecurity Council, Proofpoint announce strategic collaboration to strengthen AI security",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVW15RTBvMjh4QTJSOFdGQ25Mcm5CcVpqZzlJY2dBY0RBV2RxcGtKQTd1V3gzeEtMeHR0LWVLNDlHMnJzSXVmSEZ3MGRzWGVMWUNwNzUzUXdveTI0eXFMVnZRcWxkcUNySmxyLVloanhkaExnNTlITXdnd1dWYTZISG9Dbms4TWJTYXg1eTRjRWRKdTc3Y3JNUXdoQi1FVGV0SFlxbG8zM2d5bXA1TmxWLUtwVnA5emZRYzBDNlRxSVFpSVhYUHBGalMwcGTSAecBQVVfeXFMUGRSd0FPdUJqVF9nbU40a1lzRDVQU1hEaE1sVmdkZmZ6cGF3RXRyZ3pjX3dObVZFQUFxT0ZpcTJ3ODcyZkp5TGM1RmdWbUFIX0RMTzdpSjUtaHpSVjgzeEVDVV9Ba1BKbUtJUDN6VXk3eXRWYlpZV0ptZ0REeVJqcTZBWDZHaXRFXzhsNnRDazRkNk1zUkRuV3VHWWI0bVpaYVp2aEtLWXhZVzE4R1JiN0N0ZnUwNGFkZGVRWWFIc2hHczRsWHhtbngya245MWJkcXhtbTlrWlVFakdudnVxRXZlZHROZEU0?oc=5",
       "source": "Emirates 24|7",
       "pubDate": "2026-12-12T08:00:00.000Z"
-    },
-    {
-      "title": "Pressure to approve AI is outpacing security, firm warns",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNanRfNEhlUzJEeEZva0lTbHdCSUZmbElCWHNmczBrR1dKVnhlZ21NcWVJYmltNlNaMWNWYTMxWDRLaEYza2dEVnZJR0xuaDZ4clJJSzRNTkZ6cGRkYk9Ld2w3d0d4WmNHOTFnM0NOd1BwQndOeDl5Rko4Q3lrT1JVSDRFLUx6UzNoWWJLTHk2TW14cTZLWGxpYlRvSmJlM1BwVFRobWI2Q1FjNnpxRFJLLVZSOFPSAccBQVVfeXFMTXQwdlpmSE9tY3c4Qnh3M2ZVQ3VMY3N3ZzNqUENBb0JaTDVXMzdvMzlVNWZ5a0h1LWpDblVJeUktakhiekFpU0o5ckxEUzhob0Raem9PVUF4MHJQWFk5STV1R1h1Yll6N1dhNm9seXRBMlBBeUV1eGlQeVhKX1F3dW5uaU5lRWtuUDR6anYwXzF0T0k4OWRfODJLZTN5V28yZkhZNDM0UWZlS2lPZV9BbjNkdTM5VkZka3g5dTV3Wk9OZGpFMUM2Zw?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-12-12T06:15:22.000Z"
     },
     {
       "title": "Could AI put your job at risk? 10 skills employers want workers to learn in 2027",
@@ -639,12 +645,6 @@
       "pubDate": "2026-12-08T20:22:30.000Z"
     },
     {
-      "title": "UAE issues new rules for AI use in federal government",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLXZaeV9CY2xnaUw2VEZqdWM4LWJPSzdseEhFMm92U2Vxek1YQ3lqUUhpemZNNUhYY1JrSnYyb1phelV4YmxiaDllY1A1VEtuYWdMYzBybzNXTmJfLVNuS28xVVFlV1EtNjFhRUZhTXFLVjhXMDd5NlJDX3BzbkZ1bzlQNU1vaGhFa2UtRnkyekxSRE4xdzBrZHBKVWMyRXZrWkN6TW8xWmpFQQ?oc=5",
-      "source": "The National",
-      "pubDate": "2026-12-08T17:29:18.000Z"
-    },
-    {
       "title": "Dubai RTA unveils AI-powered smart licensing services: mobile vehicle inspection, medical booth and phone eye test",
       "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOT0RtcnpUbGhzYW1GYk1uaWptYmN3VDlMX0FjX240ZDJPYnljVEZ0TDBaMzBteS1UZGRtNWRTWnBJQ200dDZzR01HWUl4VkV6dTN2ZU1ENGdCQmtQTXUwTGhPeV9NVVVmaGlTcU9WU2NqdUpCNl9DYWVSQmtMYU94eXFpWE9FZFpxcTlBZjZrMk92ZlZXdVJsTE0wcUVkdmUzb2pUeVVhYXJ1cC1ObE43MGxpamhmX3lNVmFIbE8xcGl0eWVGaXZaWmZKZnBsdVNKUzdEZERJNmJpS1BONTk3b3VESdIB_gFBVV95cUxOMHFuYUdUbDZJWXc1T3drMmVNcjFJUGQwUG5WNmZfMzluOVNKS2pwTVhlMnJzSkl0MzVmTHpsTDJ1R3E0dmtYaGVfRGcwekdBS01Uejh2akZ1WVpmQm1FSjNOZ01PZTQtTXhSbmZpemduMXQ3UnQ5NHBKUDlNWkc4dVNMX1FVMWNGWTkxU2ZjcFV1cDE5ODdUakQ5U29VWmxJOGpmWU9mUUx2c1VEck1oOGlxbFRMMDBTWmZQQk4tVGxGaGFEaVZFZm5Xc0wzUzBsaDlRbjg2SVR3cW5NUHRVN2ZBdHVZU3B5b1dYbzdUdl9uby1pSW04NTdfMXl5QQ?oc=5",
       "source": "Emirates 24|7",
@@ -691,6 +691,12 @@
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdWZvSmZYNUh1ZmF3Qm00TGhvMGlYYjVKYTRTcm1OR3haMzZ2UnNtNTZGa2xFbHUybWQyV2l6bWcyR0NjVHdIbFpjUjFHUXlkVkdsUHk4QWt6YmZ3TlUxSzAtam9pMm1QWVFCUFFzQjNPeXBiYXEtWGgzNUNmLWtzd1paVnk3X2ZCYnQ2UUlMRDFUUVo3YjJYZC1lcmduOEtPa3hEdkFiQUtyUlA0bldUeVMyOGFSSE5LdTBqbzBNc0Yzcml6dmlybGhYRjVJSUR3cnp1VQ?oc=5",
       "source": "Zawya",
       "pubDate": "2026-12-08T08:42:00.000Z"
+    },
+    {
+      "title": "UAE issues new rules for AI use in federal government",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLXZaeV9CY2xnaUw2VEZqdWM4LWJPSzdseEhFMm92U2Vxek1YQ3lqUUhpemZNNUhYY1JrSnYyb1phelV4YmxiaDllY1A1VEtuYWdMYzBybzNXTmJfLVNuS28xVVFlV1EtNjFhRUZhTXFLVjhXMDd5NlJDX3BzbkZ1bzlQNU1vaGhFa2UtRnkyekxSRE4xdzBrZHBKVWMyRXZrWkN6TW8xWmpFQQ?oc=5",
+      "source": "The National",
+      "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
       "title": "UAE issues federal decree-law regulating use of AI in government entities",
@@ -999,12 +1005,6 @@
       "pubDate": "2026-12-01T12:03:00.000Z"
     },
     {
-      "title": "Beyond the AI spending spree: Qatar bets on skills, smarter regulation and technology to unlock digital returns",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOHJMN1JfR29BTFl2QUpRNGxueWlTQTBlN2VUNFlPWHlvZzFKVXItaTlac05CZ0UxM3VJZEEyVVczRTRiU1JYQVVPUjJjTlJYd05XUE5NcUoxYUZDVzZzNG5zd1QtRmlJYzNaMVhLR2xpSmgxSjA4X0RHM01LWW9vLTh4MnlsWS1IdTBxQmtoXzhaQlhkZE53dXpaQ292eFpDeXh2dHJqZ0dwMW8tYm9XeXJ3YTJ1SEktcWZSOFdyR2pmM2VQR0l4R1FFcFlnN1ppR1Y2MUcxN0daaDZhdVk0a2xEWU9sa3FRN2VBb2hSRFhiS2FaTW9jN05zaw?oc=5",
-      "source": "Gulf Business",
-      "pubDate": "2026-11-30T13:18:15.000Z"
-    },
-    {
       "title": "UAE’s AI-powered government assistant ‘Mira’: Priority services to be available in March 2027",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOclFYdVVicUExQmpFTG9yYWxFUWVJYUxNMTJpZlpWajNyMGdDMjBsRnExQlJnX0I2TnhDSnFLTEdLeV9VZUtMbVNIQXNRVXF6WVVtMmwzNkdmN3FyU1FFMGNycEtYM08xbmFtSjFBWXlrZW1RdWlpc2UtcFBhRDdOVi12V2FqS05nSklnLTlWcVd2RFNQN2psa3Vvc0QyMFlBWGFYS0hvTlFHSWZKMS1JM2hPLWVmMDdZb2UyNmZraUNhb1pE0gHfAUFVX3lxTE1LRzJpeDhfV09hRllWTjU2V2U0aTA2MTlNSWVGTXEtdzdwOHZfdlNJcW1MV2dXTHl1Y2l6Y3ppVUpnQTlnZlVXellVUzhGb3AxNWw1Z0VfNmpfTEptdktLczhIQXRWbmNuZGNfZHJINk5acnpZaHE0b2FlY3ZhNTZVbWZaQVRISzR5ajFheW9RSXZWUFhxMGExNm5zWV8wRjk2UnA0M1h2WWFMbVVybVJiMG5BbkFWalptaXNodC1hWjNieGFrQVJlNlVvSTlTS0hoZTZMcmZRWWY0Nl90ZWc?oc=5",
       "source": "Emirates 24|7",
@@ -1021,6 +1021,12 @@
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOeEEzTWt1YkhSM3B4MVIwTjd2QTBUSkd1UEhXZGhhVjhNSjc1SkdMQUc3YzEtQTVuOThXZUJ3UW1fWHR3SEEzckl1WmlNSmtncGdHMTlXV011cUM1ekNkTF9KOVRpMW02UUdSOHRXZGxnczFGOEJjX21oVURMbEdtWHd0XzFmRkx4SFNlWWRtNFZSQW5hSmhnaktRN2o3R0NCY09jdE16TDFUOGMxQzB6WHRVQ2RPQzBzTFZKOTdlVGUtVG9FNTBvcmZseTJSTlNKaXBZ0gHjAUFVX3lxTE5DeXMwMkpLYk1ZUHplQlZWaERwWktESkdwZlF0RURWSnhfVW5FcHBETGpWWm1XeGRVWS1UcUtOenRWVVBmZV9zMHluVklCNUhzMndZU1RkbjBNTm9RRUNMSmd2SzE3UERzck84TldoZ05qZ3lCaXQzeWtiR0NTLVdWOUo2Y2JrUDFZVXZnNklmVENKaG5WR0VOT1FNQzRrQXowajkxRWpOYWQzbXdHTGtpYVRIczJGX0FQck1FNWpzdmU2eG00Ym53b2JLZUgzakVRb0h5OGRYLU9FZUJ3QTdaZTlJ?oc=5",
       "source": "Gulf News",
       "pubDate": "2026-11-30T09:08:53.000Z"
+    },
+    {
+      "title": "Beyond the AI spending spree: Qatar bets on skills, smarter regulation and technology to unlock digital returns",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOHJMN1JfR29BTFl2QUpRNGxueWlTQTBlN2VUNFlPWHlvZzFKVXItaTlac05CZ0UxM3VJZEEyVVczRTRiU1JYQVVPUjJjTlJYd05XUE5NcUoxYUZDVzZzNG5zd1QtRmlJYzNaMVhLR2xpSmgxSjA4X0RHM01LWW9vLTh4MnlsWS1IdTBxQmtoXzhaQlhkZE53dXpaQ292eFpDeXh2dHJqZ0dwMW8tYm9XeXJ3YTJ1SEktcWZSOFdyR2pmM2VQR0l4R1FFcFlnN1ppR1Y2MUcxN0daaDZhdVk0a2xEWU9sa3FRN2VBb2hSRFhiS2FaTW9jN05zaw?oc=5",
+      "source": "Gulf Business",
+      "pubDate": "2026-11-30T08:00:00.000Z"
     },
     {
       "title": "Techie Tonic: Data privacy is knocking on every boardroom door as AI accelerates across the UAE",
@@ -1143,6 +1149,12 @@
       "pubDate": "2026-11-26T08:00:00.000Z"
     },
     {
+      "title": "Sensofusion’s Mikko Hyppönen on AI, cybersecurity and the future of smart cities",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdm5sVnZ4dzRSREhLQlhTT0NUTkJBM0NqS1I2eHNFVmkwWlNDMkRZOE0zNjA3dkFQbWVWRVR0cXhCZmhUWEp4UE9yMEdDNmJQc1IwTXdJVXpVWlAzOC1XT3NTeHRGTzYyZVlQbUREazFMeG44blVvM1FoclJyNlYzbHoyMWl3SmFpa3JuYWc2R0l3bUR6U1pKVTIyS1FOa1JmbFJzeXo4d1NaWkczbGFDVnlUd2VzREhLWXlpenVXX0hyQ09xM01qejZ3?oc=5",
+      "source": "Arabian Business",
+      "pubDate": "2026-11-26T08:00:00.000Z"
+    },
+    {
       "title": "Cisco and OpenAI launch Shirudo to combat AI-driven cyberattacks, block Java4shell exploits",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ1NyRURMdkVkQ3ZRRGtKX05BTXlPRTRHaDAyN1Q0WUM2QzRNYjRkemthS2liZ3I5T0lCMFNieW13Tm5leXlfUkVJYndSdkl0b1BaSTRhdEtvTF8xRF9WcGVYaFY3b2phdDRsWmY4S2ZOQ3lMLTAzS3E0dWRJWUhpZ0p1a19CWXJ1N0hFMngxVFkxMTN0SEsxSXhoVU5fMlhfeVR0MHl1b2licVBibVhhWjVmWnRiM2k5ZV9NYlFmakc4WEhnZExObVp1bEdHbGMwc3FRdw?oc=5",
       "source": "Gulf Business",
@@ -1153,12 +1165,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTFFkRU02SG1LYnFIZDlRMHV4eWlBUFlabTBJalhFcDNpVU9vcWQ4RWFTc0lCSDU3UnJjS04wUG1jSzVueURYdlZwVzhzSmplbFZFY19mdThXUzFEbGZIRVpoUnctUDFJSFFHVC16aTBTeUdQenBUdVNVVW00VVFPSFlnN3JzMUpBRW4yMXVfNlVRVTh0Y3FjTkQ3dlJmX1Nielo2TVIya2ctRTDSAbMBQVVfeXFMUFhiZ0VhcmMtUHhiY1AxLVVFbEl2ZkZyRi1rLVBvR0xJVmtpN3Zqa1Q1d3UyZ2FiNVQza0RVS1FyaF9hbl90S2x3azFxdEUyZFRGNG1aU1EyMlJJcDNma2w1Yk1UWXR4b0hrdGdRV0RCMDd4WmZmd3c1THJ5ZGdadkRzVC1icHVZamRCZm1yYVNldmJDZ092SWd4WmpST2R5dHZWMC1yWDhXTWNYT1FvOTE2emM?oc=5",
       "source": "Khaleej Times",
       "pubDate": "2026-11-26T08:00:00.000Z"
-    },
-    {
-      "title": "Sensofusion’s Mikko Hyppönen on AI, cybersecurity and the future of smart cities",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdm5sVnZ4dzRSREhLQlhTT0NUTkJBM0NqS1I2eHNFVmkwWlNDMkRZOE0zNjA3dkFQbWVWRVR0cXhCZmhUWEp4UE9yMEdDNmJQc1IwTXdJVXpVWlAzOC1XT3NTeHRGTzYyZVlQbUREazFMeG44blVvM1FoclJyNlYzbHoyMWl3SmFpa3JuYWc2R0l3bUR6U1pKVTIyS1FOa1JmbFJzeXo4d1NaWkczbGFDVnlUd2VzREhLWXlpenVXX0hyQ09xM01qejZ3?oc=5",
-      "source": "Arabian Business",
-      "pubDate": "2026-11-26T05:11:23.000Z"
     },
     {
       "title": "Data entry, translation, customer service: Which jobs AI is changing most in the UAE",
@@ -1795,12 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUzBjNURYM09xRjRLS2xDSUNmRjNkTHpKVkVraFVxdUlDTXRKMzVveFV3bUdQRTRNNGhFNXVqMjlMYk1ZMGU3azRCaVE0NkhJcklZZUpkYkpMUEpvR0VhYVZuWjRzcHM2TTZ3WVgxNGZVVWNnN3BMeTMyUU5iamhPRXgtZW52cVZMT29sRWE0LUpYS1VoMWh3dl9KVTVQSnZhLUtqTXozYWkyTVFDQVFUUVFuOGRGMFREWEM2ZDRuemVhVTNiUlV3UTluUVZYRy13M0tOODM3YWFvb2hrTDQwNkZCY1Rib2hiSUdxVWtMbw?oc=5",
       "source": "Arabian Business",
       "pubDate": "2026-10-31T07:00:00.000Z"
-    },
-    {
-      "title": "OpenAI’s Emmanuel Marill on UAE’s AI ambitions, enterprise adoption and the future of work",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSEY1Q1ZhcmlCdXhXWnJJU01iN3N2M0pTeXNtVkg5d0ZpelV5MWVjaThmWVlaaGwtMzd6X3RIRDc5M1YwSVlVa1d1dm8tS0FDdTFuMGYyN3RDQVVSX3Y5eG9qNUlYRk1MR0x2UGZPTnQxQjNwT1hNLXNVLTJ4eHhJTlVPeVdUdW9aV3p5U3oxalBkdFRmd2NSNWRZbE9kc1lkUDVxNTlGVXpSYlpHV3UxTHVKckFzNEw1SVZuaVRUOWRlOXRtNkxYZnhmVVA?oc=5",
-      "source": "Gulf Business",
-      "pubDate": "2026-10-30T07:00:00.000Z"
     }
   ]
 }
