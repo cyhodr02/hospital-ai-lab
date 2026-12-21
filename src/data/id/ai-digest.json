@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-21T07:31:58.719Z",
+  "updatedAt": "2026-12-21T10:59:48.983Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Senat AS dukung pengetatan ekspor chip AI canggih ke luar negeri",
+      "link": "https://www.antaranews.com/berita/5931119/senat-as-dukung-pengetatan-ekspor-chip-ai-canggih-ke-luar-negeri",
+      "source": "ANTARA",
+      "pubDate": "2026-12-21T10:43:18.000Z"
+    },
+    {
+      "title": "Di Singapura, dampak AI terhadap ketenagakerjaan kian tampak",
+      "link": "https://www.antaranews.com/berita/5931116/di-singapura-dampak-ai-terhadap-ketenagakerjaan-kian-tampak",
+      "source": "ANTARA",
+      "pubDate": "2026-12-21T10:43:05.000Z"
+    },
+    {
+      "title": "‎Tak Hanya Mengaji, Santri Kini Didorong Kuasai AI hingga Robotika ‎",
+      "link": "https://mediaindonesia.com/humaniora/969851/tak-hanya-mengaji-santri-kini-didorong-kuasai-ai-hingga-robotika-",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-21T10:40:00.000Z"
+    },
+    {
+      "title": "Dari Jambi, Ricky Membangun AI Creator Labs untuk Membuka Akses Pemanfaatan AI",
+      "link": "https://mediaindonesia.com/teknologi/969831/dari-jambi-ricky-membangun-ai-creator-labs-untuk-membuka-akses-pemanfaatan-ai",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-21T10:06:00.000Z"
+    },
+    {
+      "title": "Agen AI ChatGPT Hadir di Apple Watch, Apa Fungsinya?",
+      "link": "https://www.cnnindonesia.com/teknologi/20261221161554-192-1441488/agen-ai-chatgpt-hadir-di-apple-watch-apa-fungsinya",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-21T09:23:47.000Z"
+    },
+    {
+      "title": "Google Rilis AI Gemini Helium, Diklaim 2 Kali Lebih Cepat dan Hemat Biaya",
+      "link": "https://www.liputan6.com/tekno/read/8357791/google-rilis-ai-gemini-helium-diklaim-2-kali-lebih-cepat-dan-hemat-biaya",
+      "source": "Liputan6",
+      "pubDate": "2026-12-21T09:13:34.000Z"
+    },
+    {
+      "title": "Peneliti Utama Google DeepMind Mundur, Peringatkan Bahaya Tersembunyi AI",
+      "link": "https://mediaindonesia.com/teknologi/969807/peneliti-utama-google-deepmind-mundur-peringatkan-bahaya-tersembunyi-ai",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-21T09:05:00.000Z"
+    },
+    {
+      "title": "OPPO Watch 5 Resmi Rilis di Indonesia: Fitur UltraBurn Mode dan AI Personal Trainer",
+      "link": "https://mediaindonesia.com/teknologi/969781/oppo-watch-5-resmi-rilis-di-indonesia-fitur-ultraburn-mode-dan-ai-personal-trainer",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-21T08:09:00.000Z"
+    },
+    {
+      "title": "Google akan Izinkan Ortu dan Sekolah Blokir AI di Mesin Pencarian",
+      "link": "https://www.cnnindonesia.com/teknologi/20261221115455-192-1441297/google-akan-izinkan-ortu-dan-sekolah-blokir-ai-di-mesin-pencarian",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-21T08:05:00.000Z"
+    },
     {
       "title": "Agen Bertindak di Luar Kendali, OpenAI Stop Eksperimen",
       "link": "https://www.cnnindonesia.com/teknologi/20261221103009-192-1441258/agen-bertindak-di-luar-kendali-openai-stop-eksperimen",
@@ -625,12 +679,6 @@
       "link": "https://inet.detik.com/cyberlife/d-8800532/meta-beli-dan-hancurkan-jutaan-buku-demi-latih-ai",
       "source": "detikINET",
       "pubDate": "2026-12-16T07:00:38.000Z"
-    },
-    {
-      "title": "Dari Jambi, Ricky Membangun AI Creator Labs untuk Membuka Akses Pemanfaatan AI",
-      "link": "https://www.antaranews.com/berita/5923493/dari-jambi-ricky-membangun-ai-creator-labs-untuk-membuka-akses-pemanfaatan-ai",
-      "source": "ANTARA",
-      "pubDate": "2026-12-16T05:59:04.000Z"
     },
     {
       "title": "India serukan langkah nyata wujudkan AI aman bagi anak-anak",
@@ -1753,54 +1801,6 @@
       "link": "https://katadata.co.id/digital/e-commerce/6b123c476ab9e/survei-hanya-11-1-konsumen-pilih-layanan-ai-saat-berbelanja",
       "source": "Katadata",
       "pubDate": "2026-12-04T04:10:00.000Z"
-    },
-    {
-      "title": "Luhut Usul Pasar Modal RI Diawasi AI",
-      "link": "https://finance.detik.com/bursa-dan-valas/d-8782719/luhut-usul-pasar-modal-ri-diawasi-ai",
-      "source": "detikFinance",
-      "pubDate": "2026-12-04T04:07:50.000Z"
-    },
-    {
-      "title": "Potret Jensen Huang Dicecar Senat AS soal Hubungan Pribadi-Keamanan Chip AI",
-      "link": "https://inet.detik.com/fotoinet/d-8782528/potret-jensen-huang-dicecar-senat-as-soal-hubungan-pribadi-keamanan-chip-ai",
-      "source": "detikINET",
-      "pubDate": "2026-12-04T02:15:07.000Z"
-    },
-    {
-      "title": "AI Buka Jutaan Lowongan Kerja, Tapi Ada Kabar Buruk bagi Pekerja",
-      "link": "https://inet.detik.com/business/d-8782493/ai-buka-jutaan-lowongan-kerja-tapi-ada-kabar-buruk-bagi-pekerja",
-      "source": "detikINET",
-      "pubDate": "2026-12-04T01:44:29.000Z"
-    },
-    {
-      "title": "Nvidia bakal Kirim GPU AI ke Luar Angkasa Bersama SpaceX, Kapan Meluncur?",
-      "link": "https://www.liputan6.com/tekno/read/8346624/nvidia-bakal-kirim-gpu-ai-ke-luar-angkasa-bersama-spacex-kapan-meluncur",
-      "source": "Liputan6",
-      "pubDate": "2026-12-03T16:26:23.000Z"
-    },
-    {
-      "title": "Nvidia Bikin Kyber Galaxy: Superkomputer AI untuk Luar Angkasa",
-      "link": "https://inet.detik.com/cyberlife/d-8782143/nvidia-bikin-kyber-galaxy-superkomputer-ai-untuk-luar-angkasa",
-      "source": "detikINET",
-      "pubDate": "2026-12-03T15:00:34.000Z"
-    },
-    {
-      "title": "Telkomsel Genjot UKM Pakai AI Biar Lebih Cuan",
-      "link": "https://inet.detik.com/telecommunication/d-8782142/telkomsel-genjot-ukm-pakai-ai-biar-lebih-cuan",
-      "source": "detikINET",
-      "pubDate": "2026-12-03T14:00:39.000Z"
-    },
-    {
-      "title": "Momentum AI Dorong Perusahaan Ubah Data Percakapan Jadi Nilai Bisnis",
-      "link": "https://katadata.co.id/digital/teknologi/6b1164a13ac9b/momentum-ai-dorong-perusahaan-ubah-data-percakapan-jadi-nilai-bisnis",
-      "source": "Katadata",
-      "pubDate": "2026-12-03T12:46:00.000Z"
-    },
-    {
-      "title": "ChatGPT Perluas Akses Dots, Tak Lagi Eksklusif untuk Pengguna Pro",
-      "link": "https://www.cnnindonesia.com/teknologi/20261203162247-192-1434669/chatgpt-perluas-akses-dots-tak-lagi-eksklusif-untuk-pengguna-pro",
-      "source": "CNN Indonesia",
-      "pubDate": "2026-12-03T12:00:47.000Z"
     }
   ]
 }

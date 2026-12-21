@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-21T07:31:32.056Z",
+  "updatedAt": "2026-12-21T10:59:22.196Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Axenix: переход к модели AI-Native может увеличить EBITDA крупного бизнеса на 20-40%",
+      "link": "https://www.cnews.ru/news/line/2026-12-21_axenix_perehod_k_modeli_ai-native",
+      "source": "CNews",
+      "pubDate": "2026-12-21T10:50:00.000Z"
+    },
+    {
+      "title": "Внутренние модели OpenAI поженились и завели «дочку»",
+      "link": "https://habr.com/ru/companies/bothub/articles/1122998/?utm_campaign=1122998&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-21T10:46:01.000Z"
+    },
+    {
+      "title": "coMind разработала для JITL единую архитектуру AI‑Native",
+      "link": "https://www.cnews.ru/news/line/2026-12-21_comind_razrabotala_dlya_jitl_edinuyu",
+      "source": "CNews",
+      "pubDate": "2026-12-21T10:11:00.000Z"
+    },
+    {
+      "title": "Эксперт Positive Technologies помог устранить опасную уязвимость в платформе для работы с ИИ MLflow",
+      "link": "https://www.cnews.ru/news/line/2026-12-21_ekspert_positive_technologies_pomog",
+      "source": "CNews",
+      "pubDate": "2026-12-21T10:04:00.000Z"
+    },
+    {
+      "title": "Mar Consult: Половина россиян боятся, что ИИ ошибется, анализируя медкарту, и врач не заметит ошибку",
+      "link": "https://www.cnews.ru/news/line/2026-12-21_mar_consult_polovina_rossiyan",
+      "source": "CNews",
+      "pubDate": "2026-12-21T09:41:00.000Z"
+    },
+    {
+      "title": "Ваш ИИ-агент — мошенник",
+      "link": "https://habr.com/ru/companies/ruvds/articles/1121716/?utm_campaign=1121716&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-21T09:01:28.000Z"
+    },
+    {
+      "title": "ИИ-агенты ChatGPT вместо работы над чипом сыграли виртуальную свадьбу и создали «дочь»",
+      "link": "https://www.cnews.ru/news/top/2026-12-21_ii-agenty_chatgpt_vmesto_raboty",
+      "source": "CNews",
+      "pubDate": "2026-12-21T08:51:00.000Z"
+    },
     {
       "title": "Разработка моделей и регулирование ИИ: опыт банковских моделей и мысли о настоящем",
       "link": "https://habr.com/ru/articles/1122738/?utm_campaign=1122738&utm_source=habrahabr&utm_medium=rss",
@@ -285,15 +327,15 @@
       "pubDate": "2026-12-18T10:25:00.000Z"
     },
     {
-      "title": "Отечественные микрофоны «Октава ДМ» помогают ИИ-сервису оформлять протоколы приёма в московских поликлиниках",
-      "link": "https://www.cnews.ru/news/line/2026-12-18_otechestvennye_mikrofony",
-      "source": "CNews",
-      "pubDate": "2026-12-18T10:16:00.000Z"
-    },
-    {
       "title": "M**a научила ИИ не молчать, пока он думает — голосовая модель Muse Realtime Voice делегирует сложные задачи другим моделям",
       "link": "https://3dnews.ru/1152810/meta-nauchila-ii-ne-molchat-poka-on-dumaet-golosovaya-model-muse-realtime-voice-delegiruet-slognie-zadachi-drugim-modelyam",
       "source": "3DNews",
+      "pubDate": "2026-12-18T10:16:00.000Z"
+    },
+    {
+      "title": "Отечественные микрофоны «Октава ДМ» помогают ИИ-сервису оформлять протоколы приёма в московских поликлиниках",
+      "link": "https://www.cnews.ru/news/line/2026-12-18_otechestvennye_mikrofony",
+      "source": "CNews",
       "pubDate": "2026-12-18T10:16:00.000Z"
     },
     {
@@ -1759,48 +1801,6 @@
       "link": "https://habr.com/ru/companies/cloud_ru/articles/1115538/?utm_campaign=1115538&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-07T15:54:30.000Z"
-    },
-    {
-      "title": "Как работает протокол A2A в контексте ИИ-агентов",
-      "link": "https://habr.com/ru/companies/bothub/articles/1117054/?utm_campaign=1117054&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-07T15:35:01.000Z"
-    },
-    {
-      "title": "В ИИ-сервисе «Проверка договоров» от «КонсультантПлюс» появился новый функционал",
-      "link": "https://www.cnews.ru/news/line/2026-12-07_v_ii-servise_proverka_dogovorov",
-      "source": "CNews",
-      "pubDate": "2026-12-07T14:47:00.000Z"
-    },
-    {
-      "title": "Мы не строили агента: ИИ-ревью кода 1С как обычная CI-джоба",
-      "link": "https://habr.com/ru/companies/ru_mts/articles/1115944/?utm_campaign=1115944&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-07T13:08:30.000Z"
-    },
-    {
-      "title": "ИИ для решения задач бизнеса: что реально умеют системы управления проектами",
-      "link": "https://habr.com/ru/companies/shtab/articles/1116940/?utm_campaign=1116940&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-07T12:31:00.000Z"
-    },
-    {
-      "title": "Сам себе разработчик: как аналитику собрать полезный инструмент с помощью ИИ",
-      "link": "https://habr.com/ru/companies/avito/articles/1115956/?utm_campaign=1115956&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-07T11:56:55.000Z"
-    },
-    {
-      "title": "Онлайн-платформа WEYRO запускает собственный MCP-сервер для корпоративных ИИ-агентов",
-      "link": "https://www.cnews.ru/news/top/2026-12-07_poyavilas_rossjiskaya_platforma",
-      "source": "CNews",
-      "pubDate": "2026-12-07T10:41:00.000Z"
-    },
-    {
-      "title": "«ТендерПро»: спрос на разработку ИИ-ассистентов для бизнеса вырос на 180%",
-      "link": "https://www.cnews.ru/news/line/2026-12-07_tenderpro_spros_na_razrabotku",
-      "source": "CNews",
-      "pubDate": "2026-12-07T09:38:00.000Z"
     }
   ]
 }

@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-21T07:33:14.179Z",
-  "source": "Business Post·Irish Examiner·Irish Independent·The Irish Times·Silicon Republic·Irish Tech News·Irish Legal News·RTÉ·Irish Medical Times·TheJournal.ie",
+  "updatedAt": "2026-12-21T11:01:29.523Z",
+  "source": "Irish Tech News·Business Post·Irish Examiner·Irish Independent·The Irish Times·Silicon Republic·Irish Legal News·RTÉ·Irish Medical Times·TheJournal.ie",
   "items": [
+    {
+      "title": "WEF Global Cybersecurity Outlook 2027 Treats AI Agents as Insiders",
+      "link": "https://irishtechnews.ie/wef-global-cybersecurity-2027-ai-agents-insiders/",
+      "source": "Irish Tech News",
+      "pubDate": "2026-12-21T10:30:22.000Z"
+    },
+    {
+      "title": "TCS study finds 86% of manufacturers using AI in production see margin gains",
+      "link": "https://irishtechnews.ie/manufacturers-using-ai-see-gains-tcs-study/",
+      "source": "Irish Tech News",
+      "pubDate": "2026-12-21T09:00:57.000Z"
+    },
     {
       "title": "Bloodbath: AI kills 30,000 white-collar jobs in Ireland",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQW1MN0ZId1hsY3dXLVhvY2tqOS1mZmNGV2ZkWkp4ZmZqUWs2UFFQRjFiM2FJYUFsZ2FSSnRzdnMwTzczc0xvRVJOYlFoLUUwNmRKTFVRejA4U2VDMlZpdUJicThGTkx1aWZVWlZ2NG1NWG94U29NcHpoSlFBem01NjNOcU5QSW5YbzNlZHgzNjM?oc=5",
@@ -129,16 +141,16 @@
       "pubDate": "2026-12-10T13:00:51.000Z"
     },
     {
-      "title": "FIT and Okta to team up on AI and cybersecurity skills provision",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEw2OTJIRk5DcWp1enowbmkwRHNKMmpEMEpRdVVSeTVEa3FTQktkRFlmalR4c0tsalVLU0w5T0std1JFaDFqUGdoSHlubk9vMEdfM0tfemc2UnpSYXlwVFo5ZHI3MUxPLU0xVGJadUtZeUF2eU9NYkYtY2dkVG9zaEw2V3lyU3pZWEtKeUhSSG5hX3poRjdQVzVuV3BLNFVJQVVOWEZFTQ?oc=5",
-      "source": "Silicon Republic",
-      "pubDate": "2026-12-10T09:18:24.000Z"
-    },
-    {
       "title": "The Industrialisation of Cybercrime: What AI Means for Irish Organisations",
       "link": "https://irishtechnews.ie/cybercrime-what-ai-means-for-irish-organisations/",
       "source": "Irish Tech News",
       "pubDate": "2026-12-10T09:00:44.000Z"
+    },
+    {
+      "title": "FIT and Okta to team up on AI and cybersecurity skills provision",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSEw2OTJIRk5DcWp1enowbmkwRHNKMmpEMEpRdVVSeTVEa3FTQktkRFlmalR4c0tsalVLU0w5T0std1JFaDFqUGdoSHlubk9vMEdfM0tfemc2UnpSYXlwVFo5ZHI3MUxPLU0xVGJadUtZeUF2eU9NYkYtY2dkVG9zaEw2V3lyU3pZWEtKeUhSSG5hX3poRjdQVzVuV3BLNFVJQVVOWEZFTQ?oc=5",
+      "source": "Silicon Republic",
+      "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
       "title": "Expleo reveals Irish business leaders swap anxiety for excitement as AI job fears ease",
