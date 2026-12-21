@@ -7,6 +7,41 @@
   },
   "sections": [
     {
+      "heading": "TIP 33 — Selalu menulis perkenalan yang sama? Tulis sekali saja di instruksi akun",
+      "body": "Instruksi yang berlaku untuk semua percakapan membuat Anda tidak perlu mengulang penjelasan yang sama di setiap obrolan baru.",
+      "items": []
+    },
+    {
+      "heading": "Menulis ulang penjelasan yang sama setiap membuka percakapan baru?",
+      "body": "'Saya staf administrasi rumah sakit. Jawab dengan bahasa sopan dan jelaskan istilah sulit dengan kata sederhana.' Apakah Anda selalu menulis pembuka seperti ini setiap kali meminta bantuan AI? Di percakapan baru, permintaan sebelumnya sering tidak terbawa, sehingga pada hari Anda lupa menuliskannya, jawaban yang datang terasa asing nada dan panjangnya.",
+      "items": []
+    },
+    {
+      "heading": "Solusi: tulis sekali di instruksi akun yang berlaku untuk semua percakapan",
+      "body": "Artikel bantuan Anthropic (perusahaan pembuat Claude) menjelaskan pengaturan untuk seluruh akun bernama 'Instructions for Claude'. Menurut artikel itu, instruksi yang ditulis di sana diterapkan pada semua percakapan Anda dengan Claude. Sebagai contoh isinya, artikel menyebut cara kerja yang Anda sukai, istilah yang sering Anda pakai, situasi yang biasa Anda hadapi, dan gaya komunikasi secara umum. Kalimat di bawah adalah contoh keempat hal itu yang disesuaikan dengan pekerjaan rumah sakit. Ganti bagian dalam kurung, lalu masukkan ke kolom instruksi.",
+      "items": [
+        "Saya staf rumah sakit di bagian (administrasi/keperawatan). Tulis jawaban dengan bahasa yang sopan dan lugas, dan jelaskan istilah teknis dengan kata sederhana. Istilah yang sering dipakai di unit kami adalah (misalnya: pendaftaran pasien, serah terima jaga). Saya biasanya meminta bantuan untuk pekerjaan seperti (pengumuman internal, merapikan notulen rapat)."
+      ]
+    },
+    {
+      "heading": "Satu lagi: aturan untuk satu pekerjaan saja, simpan di 'proyek'",
+      "body": "Artikel yang sama juga menjelaskan instruksi proyek. Instruksi proyek hanya berlaku untuk percakapan di dalam proyek tersebut. Jadi aturan yang hanya diperlukan untuk satu pekerjaan, misalnya 'notulen dimulai dari keputusan', sebaiknya ditulis di proyek khusus pekerjaan itu, bukan di instruksi akun, agar tidak tercampur ke percakapan lain. Menurut artikel itu, pengguna gratis dapat membuat paling banyak lima proyek.",
+      "items": []
+    },
+    {
+      "heading": "Yang perlu Anda ketahui",
+      "body": "Nama pengaturan dan letak menunya bisa berubah; artikel bantuan itu sendiri juga mencantumkan nama lama di tampilan sebelumnya. Di layanan AI lain, fitur serupa mungkin bernama lain atau tidak ada. Karena instruksi akun berlaku untuk semua percakapan, instruksi itu juga memengaruhi percakapan yang tidak terkait pekerjaan. Jangan menulis data pribadi seperti nama atau kontak pasien dan staf di kolom instruksi, dan periksa dulu aturan perlindungan informasi di rumah sakit Anda sebelum memakai layanan AI.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Anthropic, 'Use Claude's personalization features' (Pusat Bantuan Claude) https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features",
+        "Tanggal pemeriksaan sumber: 22 Desember 2026"
+      ]
+    },
+    {
       "heading": "TIP 32 — Saat meminta AI mengelompokkan, ubah jadi 'soal pilihan ganda'",
       "body": "Beri pilihan dan minta AI memilih satu saja, maka jawabannya pendek dan mudah direkap.",
       "items": []

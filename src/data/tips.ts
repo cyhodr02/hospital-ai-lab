@@ -2211,4 +2211,94 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 33,
+    title: '매번 같은 자기소개를 붙인다면, "계정 지침"에 한 번만 적어 두세요',
+    hook: '모든 대화에 적용되는 지침 칸에 적어 두면, 대화마다 같은 설명을 되풀이하지 않아도 됩니다',
+    fullTitle: '대화를 새로 열 때마다 반복하는 소개와 말투 부탁을 줄이는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '새 대화마다 같은 설명을 다시 쓰고 있다면',
+        paragraphs: [
+          '"저는 병원 행정팀 직원이고, 답은 존댓말로, 어려운 말은 풀어서 써 주세요." AI에게 일을 맡길 때마다 이런 소개부터 붙이고 계신가요. 새 대화를 열면 앞의 부탁이 이어지지 않는 경우가 많아서, 깜빡 빼먹은 날에는 말투도 분량도 낯선 답이 돌아옵니다.',
+        ],
+      },
+      {
+        heading: '해법: 모든 대화에 적용되는 "계정 지침"에 한 번만 적으세요',
+        paragraphs: [
+          'Anthropic(Claude를 만든 회사)의 도움말은 「Instructions for Claude」라는 계정 전체 설정을 안내합니다. 여기에 적은 지침은 Claude와 나누는 모든 대화에 적용된다고 설명합니다. 적을 거리로는 선호하는 방식, 자주 쓰는 용어, 자주 겪는 상황, 일반적인 소통 방식을 듭니다.',
+          '아래 문장은 그 네 가지를 병원 업무에 맞춰 적어 본 예입니다. 괄호 안만 바꿔 지침 칸에 넣어 보세요.',
+        ],
+        copy: '저는 병원 (행정팀/간호부) 직원입니다. 답은 담백한 존댓말로 쓰고, 전문 용어는 쉬운 말로 풀어 주세요. 우리 부서에서 자주 쓰는 말은 (예: 원무, 인수인계)입니다. 주로 (공지문, 회의록 정리) 같은 일을 부탁합니다.',
+      },
+      {
+        heading: '하나만 더: 특정 업무에만 필요한 지침은 "프로젝트"에',
+        paragraphs: [
+          '같은 도움말은 프로젝트 지침도 안내합니다. 프로젝트 지침은 그 프로젝트 안의 대화에만 적용됩니다. 그래서 "회의록은 결정 사항부터 적기"처럼 한 가지 업무에만 필요한 규칙은 계정 지침이 아니라 그 업무용 프로젝트에 따로 적어 두면, 다른 대화에 섞이지 않습니다. 도움말에 따르면 무료 사용자는 프로젝트를 최대 다섯 개까지 만들 수 있습니다.',
+        ],
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '설정 이름과 메뉴 위치는 바뀔 수 있습니다. 실제로 도움말에도 예전 화면의 이름이 함께 적혀 있습니다. 다른 AI 서비스에서는 비슷한 기능이 다른 이름으로 있거나 없을 수 있습니다. 계정 지침은 모든 대화에 적용되므로, 업무와 상관없는 대화에도 영향을 준다는 점을 기억하세요.',
+          '지침 칸에는 환자나 직원의 이름, 연락처 같은 개인정보를 적지 마세요. AI 서비스를 쓰기 전에 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Anthropic 고객지원, Claude의 개인화 기능 사용 안내(Use Claude\'s personalization features)', url: 'https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features' },
+    ],
+    checked: '2026-12-22',
+    webtoon: [
+      {
+        caption: '오늘도 새 대화를 연 토리 주임',
+        lines: [{ who: 'staff', text: '저는 행정팀이고, 존댓말로, 쉬운 말로… 또 쓰네.' }],
+        scene: { staff: 'think', bot: 'ready', prop: 'newchat' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '요청하신 문서입니다. 전문 용어를 그대로 살렸습니다!' },
+          { who: 'staff', text: '앗, 오늘은 소개를 깜빡했다!' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'longdoc' },
+      },
+      {
+        caption: '꾸며 낸 상황입니다. 새 대화에는 앞의 부탁이 이어지지 않는 경우가 많습니다.',
+        lines: [{ who: 'staff', text: '매번 같은 말을 붙이는 게 일이네…' }],
+        scene: { staff: 'think', bot: 'unsure', prop: 'chats' },
+      },
+      {
+        caption: 'Anthropic(Claude를 만든 회사)의 도움말은 「Instructions for Claude」라는 계정 전체 설정을 안내합니다. 여기에 적은 지침은 모든 대화에 적용된다고 설명합니다.',
+        lines: [{ who: 'bot', text: '한 번 적어 두시면 대화마다 참고할게요.' }],
+        scene: { staff: 'surprised', bot: 'honest', prop: 'role' },
+      },
+      {
+        caption: '선호하는 방식, 자주 쓰는 용어, 자주 겪는 상황, 소통 방식을 병원 업무에 맞춰 적은 예입니다. 괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '이렇게 한 번만 적어 두자!' }],
+        scene: { staff: 'firm', bot: 'ready', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: '공지문 초안입니다. 쉬운 말로, 존댓말로 썼습니다.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'prose' },
+      },
+      {
+        caption: '한 가지 업무에만 필요한 규칙은 프로젝트 지침에 따로 적으세요. 프로젝트 지침은 그 프로젝트 안의 대화에만 적용됩니다.',
+        lines: [{ who: 'staff', text: '회의록 규칙은 회의록 프로젝트에!' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'tags' },
+      },
+      {
+        caption: '꼭 알아 둘 점: 설정 이름과 메뉴 위치는 바뀔 수 있고, 계정 지침은 모든 대화에 적용됩니다.',
+        lines: [{ who: 'staff', text: '내 화면에서 이름을 직접 확인!' }],
+        scene: { staff: 'firm', prop: 'magnify' },
+      },
+      {
+        caption: '지침 칸에 환자나 직원의 이름, 연락처 같은 개인정보는 적지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];
