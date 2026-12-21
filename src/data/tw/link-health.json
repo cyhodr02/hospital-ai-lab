@@ -1,37 +1,15 @@
 {
-  "checkedAt": "2026-12-20T19:26:07.831Z",
-  "total": 106,
-  "ok": 97,
-  "unknown": 3,
+  "checkedAt": "2026-12-21T19:29:13.665Z",
+  "total": 107,
+  "ok": 102,
+  "unknown": 1,
   "unknownList": [
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020121&flno=5",
-      "status": 0
-    },
     {
       "url": "https://www.nhi.gov.tw/ch/cp-5136-dd11f-2947-1.html",
       "status": 403
-    },
-    {
-      "url": "https://www.mohw.gov.tw/cp-5016-59558-1.html",
-      "status": 0
     }
   ],
   "dead": [
-    {
-      "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence/considerations-regulation-generative-ai-enabled-medical-devices-discussion-paper-and-request",
-      "status": 404,
-      "files": [
-        "src/content/blog-tw/2026-09-09-meiguo-fda-shengchengshi-ai-yiliao-qicai-taolun.md"
-      ]
-    },
-    {
-      "url": "https://www.fda.gov/news-events/press-announcements/fda-seeks-public-feedback-inform-regulatory-approach-generative-ai-enabled-medical-devices",
-      "status": 404,
-      "files": [
-        "src/content/blog-tw/2026-09-09-meiguo-fda-shengchengshi-ai-yiliao-qicai-taolun.md"
-      ]
-    },
     {
       "url": "https://www.mohw.gov.tw/cp-18-88415-1.html",
       "status": 404,
@@ -40,14 +18,14 @@
       ]
     },
     {
-      "url": "https://www.mohw.gov.tw/cp-18-88417-1.html",
+      "url": "https://www.mohw.gov.tw/cp-18-88416-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
       ]
     },
     {
-      "url": "https://www.mohw.gov.tw/cp-18-88416-1.html",
+      "url": "https://www.mohw.gov.tw/cp-18-88417-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
