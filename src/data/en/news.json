@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-21T21:17:10.464Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · HIT Consultant · STAT · KFF Health News · MIT Technology Review · MedCity News · WIRED · NEJM AI · NPR · The Guardian · JAMA Network · Healthcare Business Today · Radiology Business",
+  "updatedAt": "2026-12-21T22:17:08.037Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · Radiology Business · WIRED · MIT Technology Review · NEJM AI · NPR · The Guardian · JAMA Network · Healthcare Business Today · KFF Health News",
   "items": [
+    {
+      "title": "Anthropic’s new Claude constitution drops nursing, ICU examples",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/anthropics-new-claude-constitution-drops-nursing-icu-examples/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-21T21:49:04.000Z"
+    },
     {
       "title": "‘It could go two directions’: When hospitals’ AI meets payers’ AI",
       "link": "https://www.beckershospitalreview.com/finance/it-could-go-two-directions-when-hospitals-ai-meets-payers-ai/",
@@ -13,6 +19,12 @@
       "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
       "source": "MIT Technology Review",
       "pubDate": "2026-12-21T19:26:41.000Z"
+    },
+    {
+      "title": "Elucid secures additional $80M to advance AI tools for cardiovascular CT analysis",
+      "link": "https://radiologybusiness.com/topics/healthcare-management/healthcare-economics/elucid-secures-additional-80-million-advance-ai-tools-cardiovascular-ct-analysis",
+      "source": "Radiology Business",
+      "pubDate": "2026-12-21T17:26:19.000Z"
     },
     {
       "title": "Hospitals use AI – but not always on what matters: JP Morgan",
