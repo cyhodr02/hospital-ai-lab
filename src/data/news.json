@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-21T02:59:51.645Z",
+  "updatedAt": "2026-12-21T04:01:43.802Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · ZDNet Korea · 한국경제 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 매일경제 · 보건복지부",
   "items": [
+    {
+      "title": "왜 AI가 인간 창의성의 변혁적 힘을 대체할 수 없나?",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81757",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-21T12:05:00.000Z"
+    },
+    {
+      "title": "[2026년 결산] 올 주요 제약사 AI 신약발굴 ‘성과 가시화’",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018980",
+      "source": "의학신문",
+      "pubDate": "2026-12-21T12:00:00.000Z"
+    },
+    {
+      "title": "[2026년 결산] 의료 AI 확산세 속 ‘병목 현상’",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018839",
+      "source": "의학신문",
+      "pubDate": "2026-12-21T12:00:00.000Z"
+    },
+    {
+      "title": "주 1회로 A형 혈우병 출혈 예방…'알투비오' 급여는 언제쯤",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424639",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T11:57:00.000Z"
+    },
     {
       "title": "연세의료원-KT, 개방형 의료 AI 생태계 구축",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019352",
@@ -34,7 +58,7 @@
       "source": "메디칼업저버",
       "pubDate": "2026-12-21T10:35:40.000Z",
       "popular": true,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "연세의료원·KT, ‘개방형 의료 AI 생태계’ 구축사업 공동 출범",
@@ -78,7 +102,9 @@
       "title": "서울아산병원, 올해 10대 뉴스 선정…중입자치료센터 착공·임상 성과 주목",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243881",
       "source": "라포르시안",
-      "pubDate": "2026-12-21T10:05:00.000Z"
+      "pubDate": "2026-12-21T10:05:00.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "AI, 이미 의료 속으로…의사 63% \"활용 경험\"",
@@ -177,6 +203,18 @@
       "pubDate": "2026-12-21T06:00:00.000Z",
       "popular": true,
       "rank": 4
+    },
+    {
+      "title": "유니온바이오메트릭스, 융합보안 ‘오피스가드’ 내년 1월 상용화",
+      "link": "https://www.mk.co.kr/news/stock/12239147",
+      "source": "매일경제",
+      "pubDate": "2026-12-21T03:45:15.000Z"
+    },
+    {
+      "title": "에버스핀, 대학 이어 전국 병원·제약사에 웹 보안 무상 PoC 지원",
+      "link": "https://zdnet.co.kr/view/?no=20261221114519",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-21T02:45:19.000Z"
     },
     {
       "title": "아이엠바이오로직스, 일라이릴리 AI 신약개발 플랫폼 공식 참여",
@@ -6363,42 +6401,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423087",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-01T17:03:31.000Z"
-    },
-    {
-      "title": "HK이노엔, 연속혈당측정기 ‘덱스콤 G7’ 국내 공급 전담",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200365",
-      "source": "의협신문",
-      "pubDate": "2026-12-01T16:47:00.000Z"
-    },
-    {
-      "title": "의료기기협회, 엔트리연구원과 AI·소프트웨어 시험평가 협력",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243132",
-      "source": "라포르시안",
-      "pubDate": "2026-12-01T16:36:18.000Z"
-    },
-    {
-      "title": "고대구로병원, ‘2026 R&D FAIR’ 개최",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017787",
-      "source": "의학신문",
-      "pubDate": "2026-12-01T16:32:43.000Z"
-    },
-    {
-      "title": "한국사회약학회, AI·GLP-1 의약품 정책 과제 논의",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423064",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-01T15:34:04.000Z"
-    },
-    {
-      "title": "GE 헬스케어, RSNA 2026서 정밀의료 신기술 대거 공개",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243125",
-      "source": "라포르시안",
-      "pubDate": "2026-12-01T14:50:00.000Z"
-    },
-    {
-      "title": "식약처, 건기식 부당광고 판단기준 제시…AI 전문가 추천 광고도 포함",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550386",
-      "source": "약사공론",
-      "pubDate": "2026-12-01T14:34:15.000Z"
     }
   ]
 }
