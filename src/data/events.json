@@ -1,6 +1,18 @@
 {
-  "updatedAt": "2026-12-21T05:31:43.958Z",
+  "updatedAt": "2026-12-21T09:33:49.137Z",
   "items": [
+    {
+      "title": "의료 AI 기술 종속성 해소…연세의료원·KT, 개방형 플랫폼 구축",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424725",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T17:20:46.000Z"
+    },
+    {
+      "title": "보라매병원, 퇴원환자 지역사회 통합돌봄 강화 모색",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019434",
+      "source": "의학신문",
+      "pubDate": "2026-12-21T17:11:44.000Z"
+    },
     {
       "title": "엔키화이트햇, 국립한국해양대와 지역 정보보호 인재 양성 협력",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724187",
@@ -76,6 +88,12 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=424646",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-21T07:41:08.000Z"
+    },
+    {
+      "title": "새해 공공 AI 사업 2배 넘게 늘어난다…SW·장비 투자 동반 확대",
+      "link": "https://zdnet.co.kr/view/?no=20261221161658",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-21T07:21:09.000Z"
     },
     {
       "title": "2027년도 디지털헬스케어 리더십 아카데미(DLK) 모집 안내",
@@ -1878,29 +1896,7 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=422880",
       "source": "메디파나뉴스",
       "pubDate": "2026-11-29T11:50:20.000Z"
-    },
-    {
-      "title": "AI 대전환 맞은 약사사회…위기를 직능 도약의 기회로",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550167",
-      "source": "약사공론",
-      "pubDate": "2026-11-29T11:22:59.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "AI 시대 소프트웨어 산업 대도약 모색…30일부터 'SW 주간' 개최",
-      "link": "https://www.newsis.com/view/NISX20261128_0003887154",
-      "source": "뉴시스",
-      "pubDate": "2026-11-29T03:00:00.000Z"
-    },
-    {
-      "title": "이석현 교수, 디지털 PET-CT AI 임상 활용 방향 제시",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253358",
-      "source": "병원신문",
-      "pubDate": "2026-11-28T18:43:34.000Z",
-      "popular": true,
-      "rank": 1
     }
   ],
-  "source": "청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · 디지털투데이 · 보건복지부"
+  "source": "청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · 디지털투데이 · 보건복지부 · ZDNet Korea"
 }
