@@ -1,7 +1,81 @@
 {
-  "updatedAt": "2026-12-21T07:33:54.409Z",
+  "updatedAt": "2026-12-21T09:10:17.908Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · 메디파나뉴스 · 매일경제 · AI타임스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 뉴시스",
   "items": [
+    {
+      "title": "[숏폼] 로킷헬스케어, 4조원 췌장암 예측 AI 모델 시장 공략",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81911",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-21T17:50:04.000Z"
+    },
+    {
+      "title": "[주식] 일양약품 25%↑... 항궤양제 '놀텍' 적응증 확대 가능성",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81912",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-21T17:38:26.000Z"
+    },
+    {
+      "title": "심전도·흉부 X선 AI 통합 분석해 고령 환자 '노쇠' 가늠한다",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424733",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T17:33:35.000Z"
+    },
+    {
+      "title": "서울아산병원 10대 뉴스…중입자치료센터 착공 '1위'",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424728",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T17:23:55.000Z"
+    },
+    {
+      "title": "GC메디아이 '의사랑 AI', 출시 3개월 만에 2000개 의료기관 도입",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99658",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-21T17:21:04.000Z"
+    },
+    {
+      "title": "의료 AI 기술 종속성 해소…연세의료원·KT, 개방형 플랫폼 구축",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424725",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T17:20:46.000Z"
+    },
+    {
+      "title": "고려의대 유임주 교수, 'AI 시대 의료 본질 성찰' 논문 발표",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424720",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T17:13:05.000Z"
+    },
+    {
+      "title": "보라매병원, 퇴원환자 지역사회 통합돌봄 강화 모색",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019434",
+      "source": "의학신문",
+      "pubDate": "2026-12-21T17:11:44.000Z"
+    },
+    {
+      "title": "유임주 고대의대 교수, 클림트 ‘의학’에서 AI 시대 성찰",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243924",
+      "source": "라포르시안",
+      "pubDate": "2026-12-21T17:10:00.000Z"
+    },
+    {
+      "title": "문장 생성 대신 선택지 판단…의사결정 AI '제브' 주목",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724223",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-21T16:35:25.000Z"
+    },
+    {
+      "title": "AI 시대, 진짜 기획은 무엇이 다를까?",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81889",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-21T16:15:00.000Z",
+      "popular": true,
+      "rank": 9
+    },
+    {
+      "title": "전남 서남권 응급의료기관 11곳, AI 원격협진 추진…24시간 정밀진단 체계 도입",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218689",
+      "source": "AI타임스",
+      "pubDate": "2026-12-21T16:00:00.000Z"
+    },
     {
       "title": "셀바스헬스케어, 다주파수 체성분 분석기 신제품 2종 출시",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019418",
@@ -213,6 +287,12 @@
       "pubDate": "2026-12-21T09:01:24.000Z",
       "popular": true,
       "rank": 9
+    },
+    {
+      "title": "\"약 복용해요\" 술술 분 내 AI 비서…상대 유도 질문에 사생활 줄줄 샜다",
+      "link": "https://www.newsis.com/view/NISX20261221_0003917681",
+      "source": "뉴시스",
+      "pubDate": "2026-12-21T09:00:00.000Z"
     },
     {
       "title": "로킷헬스케어, 삼성서울병원과 췌장암 예측 AI 공동연구",
@@ -6315,90 +6395,6 @@
       "link": "https://www.yna.co.kr/view/AKR20261202143000017",
       "source": "연합뉴스",
       "pubDate": "2026-12-02T07:00:00.000Z"
-    },
-    {
-      "title": "식약처도 '마약과 전면전' 선언…\"AI 투입해 감시\"",
-      "link": "https://www.newsis.com/view/NISX20261202_0003892816",
-      "source": "뉴시스",
-      "pubDate": "2026-12-02T07:00:00.000Z"
-    },
-    {
-      "title": "강원대병원 ARPA-H 사업단, 의료 AI 공동연구 나서",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253594",
-      "source": "병원신문",
-      "pubDate": "2026-12-02T06:44:00.000Z"
-    },
-    {
-      "title": "AI 커닝 잡으려면 교실당 1억?…전파 차단도 '첩첩산중'",
-      "link": "https://www.newsis.com/view/NISX20261202_0003892783",
-      "source": "뉴시스",
-      "pubDate": "2026-12-02T06:43:48.000Z"
-    },
-    {
-      "title": "의대까지 번진 ‘AI 커닝’ 예비 의사 시험 공정성 흔들",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017847",
-      "source": "의학신문",
-      "pubDate": "2026-12-02T06:13:38.000Z",
-      "popular": true,
-      "rank": 5
-    },
-    {
-      "title": "복지부, 화장품 수출·규제 대응 지원 AI 플랫폼 '코스뷰AI' 가동",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017831",
-      "source": "의학신문",
-      "pubDate": "2026-12-02T06:02:08.000Z",
-      "popular": true,
-      "rank": 6
-    },
-    {
-      "title": "\"도입 넘어 운영·워크플로우 장악으로\" K-의료 AI, 'RSNA 2026'서 글로벌 진화 입증",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017842",
-      "source": "의학신문",
-      "pubDate": "2026-12-02T05:50:00.000Z",
-      "popular": true,
-      "rank": 5
-    },
-    {
-      "title": "바이오 인재 양성에 속도…인천은 '과기원', 오송은 '영재학교'",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550431",
-      "source": "약사공론",
-      "pubDate": "2026-12-02T05:50:00.000Z"
-    },
-    {
-      "title": "'의료 AI와 인간 공존 모색'…복지부·서울대병원 ELSI 포럼",
-      "link": "https://www.newsis.com/view/NISX20261202_0003892502",
-      "source": "뉴시스",
-      "pubDate": "2026-12-02T05:47:20.000Z"
-    },
-    {
-      "title": "의료 AI와 인간의 공존하려면…\"윤리적 검증·규제 필요\"",
-      "link": "https://www.yna.co.kr/view/AKR20261202122300530",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-02T05:39:56.000Z"
-    },
-    {
-      "title": "AI 해킹 시대에 엑셀 전수조사?…\"정부, IT 자산관리부터 바꿔야\" 쓴 소리",
-      "link": "https://www.newsis.com/view/NISX20261202_0003892305",
-      "source": "뉴시스",
-      "pubDate": "2026-12-02T05:16:16.000Z"
-    },
-    {
-      "title": "\"앞뒤 심박까지 살펴\"…휴이노, 부정맥 AI 고도화",
-      "link": "https://www.newsis.com/view/NISX20261202_0003892532",
-      "source": "뉴시스",
-      "pubDate": "2026-12-02T05:11:10.000Z"
-    },
-    {
-      "title": "산업안전보건공단 등 안전 공공기관, 감사혁신 공동협약",
-      "link": "https://www.yna.co.kr/view/AKR20261202084100530",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-02T05:00:03.000Z"
-    },
-    {
-      "title": "‘의료 AI와 인간, 공존의 조건을 묻다’ 2026 ELSI 포럼 개최",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492761&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-12-02T04:23:00.000Z"
     }
   ]
 }
