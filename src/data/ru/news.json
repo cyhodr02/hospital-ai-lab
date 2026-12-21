@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-21T05:31:09.024Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-21T07:55:38.736Z",
+  "source": "Медвестник · Vademecum · CNews · Ведомости · Фармвестник · Московский комсомолец · Росздравнадзор",
   "items": [
+    {
+      "title": "Вологодские медики провели более 260 тысяч исследований с помощью искусственного интеллекта",
+      "link": "https://vologda.mk.ru/science/2026/12/21/vologodskie-mediki-proveli-bolee-260-tysyach-issledovaniy-s-pomoshhyu-iskusstvennogo-intellekta.html",
+      "source": "Московский комсомолец",
+      "pubDate": "2026-12-21T07:24:50.000Z"
+    },
     {
       "title": "STM32 + ESP32 + AI. Как я изобретал имитатор автомобильного ЭБУ со встроенным модулем диагностики на базе ИИ",
       "link": "https://habr.com/ru/articles/1122718/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122718",
@@ -769,12 +775,6 @@
       "link": "https://tass.ru/nauka/28343387",
       "source": "ТАСС",
       "pubDate": "2026-11-22T06:37:10.000Z"
-    },
-    {
-      "title": "Когда ИИ ошибается убедительно: инженерия здравого смысла",
-      "link": "https://habr.com/ru/articles/1110578/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110578",
-      "source": "Хабр",
-      "pubDate": "2026-11-21T06:51:03.000Z"
     }
   ]
 }
