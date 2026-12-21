@@ -1,67 +1,13 @@
 {
-  "checkedAt": "2026-12-20T19:27:01.731Z",
-  "total": 59,
-  "ok": 50,
-  "unknown": 4,
+  "checkedAt": "2026-12-21T19:30:33.455Z",
+  "total": 60,
+  "ok": 59,
+  "unknown": 1,
   "unknownList": [
-    {
-      "url": "https://www.federalregister.gov/documents/full_text/text/2026/10/30/2026-22180.txt",
-      "status": 429
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/full_text/text/2026/11/05/2026-22590.txt",
-      "status": 429
-    },
-    {
-      "url": "https://www.federalregister.gov/documents/full_text/text/2026/09/11/2026-18612.txt",
-      "status": 429
-    },
     {
       "url": "https://www.healthcaredive.com/news/healthcare-struggles-to-scale-ai-past-pilot-stage-google-report/874609/",
       "status": 403
     }
   ],
-  "dead": [
-    {
-      "url": "https://www.fda.gov/regulatory-information/search-fda-guidance-documents/clinical-decision-support-software",
-      "status": 404,
-      "files": [
-        "src/content/blog-en/2026-11-06-fda-cds-guidance-vendor-questions.md",
-        "src/data/en/content/faq.json",
-        "src/data/en/content/glossary.json",
-        "src/data/en/guides/milestones.ts"
-      ]
-    },
-    {
-      "url": "https://www.fda.gov/medical-devices/premarket-submissions-selecting-and-preparing-correct-submission/predetermined-change-control-plans",
-      "status": 404,
-      "files": [
-        "src/content/blog-en/2026-11-06-fda-pccp-ai-device-changes.md",
-        "src/data/en/content/glossary.json",
-        "src/data/en/guides/milestones.ts"
-      ]
-    },
-    {
-      "url": "https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/list-artificial-intelligence-enabled-medical-devices",
-      "status": 404,
-      "files": [
-        "src/data/en/content/glossary.json",
-        "src/data/en/guides/milestones.ts"
-      ]
-    },
-    {
-      "url": "https://www.fda.gov/medical-devices/digital-health-center-excellence",
-      "status": 404,
-      "files": [
-        "src/data/en/content/gov-support.json"
-      ]
-    },
-    {
-      "url": "https://www.ftc.gov/legal-library/browse/rules/health-breach-notification-rule",
-      "status": 404,
-      "files": [
-        "src/data/en/content/gov-support.json"
-      ]
-    }
-  ]
+  "dead": []
 }
