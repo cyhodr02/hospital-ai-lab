@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-21T15:25:27.806Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · NEJM AI · WIRED · NPR · The Guardian · Radiology Business · JAMA Network · Healthcare Business Today",
+  "updatedAt": "2026-12-21T16:24:28.479Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · NEJM AI · Radiology Business · WIRED · NPR · The Guardian · JAMA Network · Healthcare Business Today",
   "items": [
+    {
+      "title": "Hospitals use AI – but not always on what matters: JP Morgan",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/hospitals-use-ai-but-not-always-on-what-matters-jp-morgan/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-21T15:37:02.000Z"
+    },
+    {
+      "title": "CHAI releases playbooks to help healthcare tackle AI-enabled cyberattacks",
+      "link": "https://www.healthcaredive.com/news/chai-releases-playbooks-to-help-healthcare-tackle-ai-enabled-cyberattacks/886426/",
+      "source": "Healthcare Dive",
+      "pubDate": "2026-12-21T15:29:11.000Z"
+    },
+    {
+      "title": "25,000 Kaiser nurses begin strike over AI: 6 things to know",
+      "link": "https://www.beckershospitalreview.com/hr/25000-kaiser-nurses-begin-strike-over-ai-6-things-to-know/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-21T15:27:13.000Z"
+    },
     {
       "title": "What health system CIOs won’t buy in 2027",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/digital-health/what-health-system-cios-wont-buy-in-2027/",
