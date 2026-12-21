@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-21T05:07:25.396Z",
+  "updatedAt": "2026-12-21T06:06:34.060Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · ZDNet Korea · 한국경제 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 매일경제 · 보건복지부",
   "items": [
+    {
+      "title": "美 전 SEC 위원장, AI 거품 붕괴 경고…\"AI 공장 연매출 4000조원 필요\"",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724193",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-21T14:42:29.000Z"
+    },
+    {
+      "title": "릴리, 에디슨 사이언티픽과 AI 신약 발굴 협력",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=260058",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-21T14:41:58.000Z"
+    },
     {
       "title": "유니온바이오메트릭스, 물리·정보보안 통합 솔루션 오피스가드 1월 상용화",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724173",
@@ -36,6 +48,12 @@
       "title": "주 1회로 A형 혈우병 출혈 예방…'알투비오' 급여는 언제쯤",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424639",
       "source": "메디파나뉴스",
+      "pubDate": "2026-12-21T11:57:00.000Z"
+    },
+    {
+      "title": "제약바이오협-이화여대, AI 신약개발 및 전문인력 양성 협력 강화",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551793",
+      "source": "약사공론",
       "pubDate": "2026-12-21T11:57:00.000Z"
     },
     {
@@ -116,7 +134,7 @@
       "source": "라포르시안",
       "pubDate": "2026-12-21T10:05:00.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "AI, 이미 의료 속으로…의사 63% \"활용 경험\"",
@@ -215,6 +233,12 @@
       "pubDate": "2026-12-21T06:00:00.000Z",
       "popular": true,
       "rank": 4
+    },
+    {
+      "title": "디토닉, 국방 AI 시장 공략…국내외 군·방산·빅테크와 후속 협의",
+      "link": "https://www.newsis.com/view/NISX20261221_0003917703",
+      "source": "뉴시스",
+      "pubDate": "2026-12-21T05:58:54.000Z"
     },
     {
       "title": "유니온바이오메트릭스, 융합보안 ‘오피스가드’ 내년 1월 상용화",
@@ -6375,30 +6399,6 @@
       "pubDate": "2026-12-01T17:55:08.000Z",
       "popular": true,
       "rank": 1
-    },
-    {
-      "title": "해외 의사 454명 참가…세계로 뻗는 한국 성형외과 60년",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423104",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-01T17:24:59.000Z"
-    },
-    {
-      "title": "의료기기산업협회, 엔트리연구원과 AI·소프트웨어 시험평가 협력",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99270",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-01T17:15:11.000Z"
-    },
-    {
-      "title": "현대약품, 첫 연매출 2000억원 돌파",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99269",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-01T17:12:39.000Z"
-    },
-    {
-      "title": "고려대 연구팀, '진료회신서 초안' 작성하는 의료 AI 개발",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423094",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-01T17:11:06.000Z"
     }
   ]
 }
