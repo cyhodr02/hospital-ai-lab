@@ -1,13 +1,9 @@
 {
-  "checkedAt": "2026-12-20T19:28:24.070Z",
-  "total": 139,
-  "ok": 124,
-  "unknown": 14,
+  "checkedAt": "2026-12-21T19:31:59.749Z",
+  "total": 140,
+  "ok": 127,
+  "unknown": 13,
   "unknownList": [
-    {
-      "url": "https://www.tatar-inform.ru/news/roszdravnadzor-oficialno-zaregistriroval-57-medicinskix-izdelii-s-ii-6031707",
-      "status": 0
-    },
     {
       "url": "https://minzdrav.gov.ru/poleznye-resursy/natsionalnye-proekty-rossii-prodolzhitelnaya-i-aktivnaya-zhizn-novye-tehnologii-sberezheniya-zdorovya",
       "status": 0
@@ -29,14 +25,6 @@
       "status": 0
     },
     {
-      "url": "https://www.pomph.ru/jour/article/view/244",
-      "status": 0
-    },
-    {
-      "url": "https://medvestnik.ru/content/news/amerikanskie-vrachi-predlojili-perelojit-otvetstvennost-za-oshibki-ii-na-razrabotchikov.html",
-      "status": 0
-    },
-    {
       "url": "https://medvestnik.ru/content/news/google-zapustila-ii-agenta-dlya-klinik-i-strahovyh-kompanii.html",
       "status": 0
     },
@@ -49,6 +37,10 @@
       "status": 0
     },
     {
+      "url": "https://habr.com/ru/articles/1122756/",
+      "status": 403
+    },
+    {
       "url": "https://medvestnik.ru/content/news/bolshe-chetverti-polzovatelei-ii-stalkivalis-s-rashojdeniem-otvetov-neiroseti-i-mneniya-vracha.html",
       "status": 0
     },
@@ -57,18 +49,13 @@
       "status": 0
     },
     {
+      "url": "http://www.roszdravnadzor.gov.ru/news/50487",
+      "status": 0
+    },
+    {
       "url": "https://minzdrav.gov.ru/",
       "status": 0
     }
   ],
-  "dead": [
-    {
-      "url": "http://www.roszdravnadzor.gov.ru/news/50487",
-      "status": 404,
-      "files": [
-        "src/content/blog-ru/2026-12-20-importnoe-medizdelie-ii-predstavitel-proizvoditelya.md",
-        "src/data/ru/content/faq.json"
-      ]
-    }
-  ]
+  "dead": []
 }
