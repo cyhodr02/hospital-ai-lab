@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-21T08:07:11.202Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 經濟日報",
+  "updatedAt": "2026-12-21T10:38:46.042Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 自由時報",
   "items": [
+    {
+      "title": "鴻海成立 52 年首度進軍 CES，秀 AI、機器人、數位健康與電動車",
+      "link": "https://technews.tw/2026/12/21/honhai-go-to-ces-2027/",
+      "source": "科技新報",
+      "pubDate": "2026-12-21T09:30:52.000Z"
+    },
+    {
+      "title": "用AI幫失聯移工「假生病、逃收容」 桃檢起訴台越犯罪集團15人",
+      "link": "https://news.ltn.com.tw/news/Taoyuan/breakingnews/5679466",
+      "source": "自由時報",
+      "pubDate": "2026-12-21T08:19:03.000Z"
+    },
+    {
+      "title": "鴻海成立52年首進軍CES 秀AI、機器人、數位健康與電動車",
+      "link": "https://www.cna.com.tw/news/afe/202612210175.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-21T07:58:24.000Z"
+    },
     {
       "title": "健保攜手北北基宜金連公所推動數位化 服務品質再升級",
       "link": "https://www.mohw.gov.tw/cp-16-88859-1.html",
@@ -39,10 +57,22 @@
       "pubDate": "2026-12-21T06:11:39.000Z"
     },
     {
+      "title": "不只挑便宜的AI模型，五倍學院創辦人揭3大AI省錢術",
+      "link": "https://www.ithome.com.tw/news/181533",
+      "source": "iThome",
+      "pubDate": "2026-12-21T05:12:53.000Z"
+    },
+    {
       "title": "緯謙算力平台搶攻金融醫療 攜手數發部打造主權AI生態系",
       "link": "https://www.cna.com.tw/news/afe/202612210088.aspx",
       "source": "中央社",
       "pubDate": "2026-12-21T04:36:16.000Z"
+    },
+    {
+      "title": "北市聯醫導入智慧醫療 心肌梗塞搶救多爭取14分鐘",
+      "link": "https://www.cna.com.tw/news/ahel/202612210224.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-21T04:00:00.000Z"
     },
     {
       "title": "鐵道局人力缺額達14% 局長：從AI技術應用等3方面留才",
@@ -1609,12 +1639,6 @@
       "link": "https://www.mdnkids.com/content.asp?Link_String_=24BM00000LJDNIE&utm_source=RSS&utm_campaign=RSS",
       "source": "醫療新聞網",
       "pubDate": "2026-11-22T00:00:00.000Z"
-    },
-    {
-      "title": "安塔利亞人工智慧承諾 彭啓明盼結合供應鏈優勢推減碳",
-      "link": "https://www.cna.com.tw/news/ahel/202611210135.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-21T08:28:49.000Z"
     }
   ]
 }
