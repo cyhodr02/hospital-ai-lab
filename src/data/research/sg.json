@@ -1,18 +1,68 @@
 {
-  "updatedAt": "2026-12-14T05:11:00.932Z",
+  "updatedAt": "2026-12-21T04:16:53.745Z",
   "country": "Singapore",
   "window": {
-    "from": "2025-12-14",
-    "to": "2026-12-14"
+    "from": "2025-12-21",
+    "to": "2026-12-21"
   },
   "totals": {
-    "surgery": 465,
-    "drug": 136,
-    "disease": 1456,
-    "trials": 64
+    "surgery": 467,
+    "drug": 140,
+    "disease": 1465,
+    "trials": 63
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43211955",
+        "title": "Bupleurum chinense DC. polysaccharides ameliorate DSS-induced ulcerative colitis by regulating gut microbiota and tryptophan metabolism-AhR/NF-κB axis",
+        "source": "Int J Biol Macromol",
+        "date": "2026-12-18",
+        "authors": "Lv L, Zhang Y, Shi YP et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43211955/",
+        "doi": "10.1016/j.ijbiomac.2026.155717"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43211192",
+        "title": "Digital horizons in telehepatology: Innovations in post-liver transplant care",
+        "source": "Liver Transpl",
+        "date": "2026-12-17",
+        "authors": "Thakkar RR, Ho CK, Asrani SK et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43211192/",
+        "doi": "10.1097/LVT.0000000000001072"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43119034",
+        "title": "Diagnosis, Management, and Long-term Outcomes of Hirschsprung Disease: A Systematic Review and Guideline from the European Pediatric Surgeons' Association Evidence and Guidelines Committee",
+        "source": "Eur J Pediatr Surg",
+        "date": "2026-12-16",
+        "authors": "Söderström L, Lauriti G, Morini F et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43119034/",
+        "doi": "10.1055/a-3013-1374"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43193637",
+        "title": "Emerging Trends in the Demand and Frequency of Facial Aesthetic Procedures in Adult Men from 2018 to 2023: A Multicenter Retrospective Cohort Study",
+        "source": "Aesthetic Plast Surg",
+        "date": "2026-12-15",
+        "authors": "Colucci L, García PE, Alghoul MS et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193637/",
+        "doi": "10.1007/s00266-026-06469-9"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43124324",
+        "title": "Immune Reprogramming of 3D Tumor Models via Optoporation-Mediated Targeted Gene Delivery to Macrophages",
+        "source": "ACS Nano",
+        "date": "2026-12-15",
+        "authors": "Poljak I, Hussein IN, Wang Y et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43124324/",
+        "doi": "10.1021/acsnano.6c08294"
+      },
       {
         "kind": "paper",
         "id": "PMID 43158435",
@@ -75,16 +125,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43119034",
-        "title": "Diagnosis, Management and Long-term Outcomes of Hirschsprung Disease: A Systematic Review and Guideline from the European Pediatric Surgeons' Association Evidence and Guidelines Committee",
-        "source": "Eur J Pediatr Surg",
-        "date": "2026-12-01",
-        "authors": "Söderström L, Lauriti G, Morini F et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43119034/",
-        "doi": "10.1055/a-3013-1374"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42976436",
         "title": "Relocating the defect: A technical refinement to reduce boost-field exposure and extend reach in chest wall perforator flap reconstruction",
         "source": "Eur J Surg Oncol",
@@ -92,49 +132,29 @@
         "authors": "Meybodi F, Cui R, Leong WQ et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42976436/",
         "doi": "10.1016/j.ejso.2026.112340"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42951099",
-        "title": "3D corneal and retinal bioprinting: Tissue engineering strategies, translational challenges, and clinical opportunities",
-        "source": "Prog Retin Eye Res",
-        "date": "2026-10-29",
-        "authors": "Shah J, Pathuri S, Sharma R et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42951099/",
-        "doi": "10.1016/j.preteyeres.2026.101538"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42950133",
-        "title": "Incidence and Risk Factors of Hepatic Artery Thrombosis and Stenosis After Pediatric Liver Transplantation: Results From the HEPATIC Registry",
-        "source": "Transplantation",
-        "date": "2026-10-28",
-        "authors": "Li W, Hartog H, Minetto J et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42950133/",
-        "doi": "10.1097/TP.0000000000005920"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42901316",
-        "title": "Mastering the eye: Clinical paradigm shifts from optical restoration to genomic correction",
-        "source": "Prog Retin Eye Res",
-        "date": "2026-10-20",
-        "authors": "Zhang X, Li F, Huang D et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42901316/",
-        "doi": "10.1016/j.preteyeres.2026.101537"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42892091",
-        "title": "Robotic Simulation Training in Reducing the Learning Gap Between Expert Surgeons and Novice Trainees: A Prospective Single-Blinded Study",
-        "source": "J Surg Educ",
-        "date": "2026-10-17",
-        "authors": "Tang MH, Ting ANJ, Kien JYW et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42892091/",
-        "doi": "10.1016/j.jsurg.2026.104206"
       }
     ],
     "drug": [
+      {
+        "kind": "paper",
+        "id": "PMID 42706896",
+        "title": "Efficacy of vericiguat by background guideline-directed medical therapy in the VICTOR trial",
+        "source": "Eur J Heart Fail",
+        "date": "2026-12-18",
+        "authors": "Ezekowitz JA, Butler J, Cyr D et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42706896/",
+        "doi": "10.1093/ejhf/xuag294"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43198042",
+        "title": "Sevabertinib and Acquired Resistance in HER2-Mutant Non-Small-Cell Lung Cancer",
+        "source": "N Engl J Med",
+        "date": "2026-12-17",
+        "authors": "Le X, Wu L, Daniele G et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43198042/",
+        "doi": "10.1056/NEJMoa2612603"
+      },
       {
         "kind": "paper",
         "id": "PMID 43150900",
@@ -167,6 +187,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43110262",
+        "title": "High-dose vs. standard-dose influenza vaccine in older adults and time-of-day for vaccination: A prespecified secondary analysis of the DANFLU-2 randomized trial",
+        "source": "J Infect",
+        "date": "2026-11-30",
+        "authors": "Christensen J, Johansen ND, Modin D et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43110262/",
+        "doi": "10.1016/j.jinf.2026.106906"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43044485",
         "title": "Effects of pharmacotherapy on quantitative electroencephalogram measures of sleepiness in obstructive sleep apnea",
         "source": "Sleep Med",
@@ -177,16 +207,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42624650",
-        "title": "Safety, Biodistribution, and Dosimetry of FAP and Integrin α(v)β(3) Dual-Targeting Radioligand (177)Lu-DOTA-FAPI-RGD: Preclinical Validation and First-in-Human Study in Patients with Advanced Adenocarcinomas",
-        "source": "J Nucl Med",
-        "date": "2026-11-02",
-        "authors": "Xiang J, Wen X, Wang R et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42624650/",
-        "doi": "10.2967/jnumed.126.272007"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42562590",
         "title": "A phase 2a, double-blind, randomised, placebo-controlled trial of the myeloperoxidase inhibitor, mitiperstat, in participants with COPD",
         "source": "Eur Respir J",
@@ -194,16 +214,6 @@
         "authors": "Saralaya D, Mustapa MN, Ferreira J et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42562590/",
         "doi": "10.1183/13993003.02567-2025"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42690647",
-        "title": "Bicistronic CD19/CD22 CAR T-Cell Therapy in Pediatric B-Cell Acute Lymphoblastic Leukemia: A Nonrandomized Clinical Trial",
-        "source": "JAMA Oncol",
-        "date": "2026-11-01",
-        "authors": "Wan X, Tang Y, Cai J et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42690647/",
-        "doi": "10.1001/jamaoncol.2026.3460"
       },
       {
         "kind": "paper",
@@ -244,141 +254,142 @@
         "authors": "Rizk DV, Barratt J, Suzuki Y et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42911185/",
         "doi": "10.1056/NEJMoa2609127"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42833236",
-        "title": "Combined amivantamab, lazertinib, and bevacizumab in patients with EGFR-mutant advanced non-small-cell lung cancer with acquired resistance to a third-generation EGFR tyrosine-kinase inhibitor (ETOP 18-21 AMAZE-lung): a prospective, international, multicentre, single-arm, phase 2 trial",
-        "source": "Lancet Respir Med",
-        "date": "2026-10-05",
-        "authors": "Soo RA, Popat S, Dafni U et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42833236/",
-        "doi": "10.1016/S2213-2600(26)00203-1"
       }
     ],
     "disease": [
       {
         "kind": "paper",
-        "id": "PMID 43173520",
-        "title": "Salivary microbiota and prediabetes prevalence in U.S. adults: The National Health and Nutrition Examination Survey",
-        "source": "J Periodontol",
-        "date": "2026-12-11",
-        "authors": "Adam HS, Johnson AJ, Sedaghat S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43173520/",
-        "doi": "10.1002/jper.70230"
+        "id": "PMID 43211985",
+        "title": "Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02)",
+        "source": "Ann Oncol",
+        "date": "2026-12-18",
+        "authors": "Passaro A, Yu HA, Lim SM et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43211985/",
+        "doi": "10.1016/j.annonc.2026.12.005"
       },
       {
         "kind": "paper",
-        "id": "PMID 43153555",
-        "title": "Thematic Framing, Geographic Location, and Temporal Patterns in Depression-Related Discourse on a Chinese Lifestyle Platform Using Latent Dirichlet Allocation and Sentiment Analysis: Computational Content Analysis",
-        "source": "JMIR Form Res",
-        "date": "2026-12-08",
-        "authors": "Kong J, Lou C, Wang W",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43153555/",
-        "doi": "10.2196/94706"
+        "id": "PMID 43211842",
+        "title": "International consensuses on myopia epidemiology, risk factors and prevention by the Academy of Asia-Pacific Professors of Ophthalmology (AAPPO) and the Asia-Pacific Myopia Society (APMS)",
+        "source": "Asia Pac J Ophthalmol (Phila)",
+        "date": "2026-12-18",
+        "authors": "Morgan IG, Leung HYE, Liu S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43211842/",
+        "doi": "10.1016/j.apjo.2026.100410"
       },
       {
         "kind": "paper",
-        "id": "PMID 43148590",
-        "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023",
-        "source": "Lancet Rheumatol",
-        "date": "2026-12-07",
-        "authors": "GBD 2023 Low Back Pain Collaborators",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43148590/",
-        "doi": "10.1016/S2665-9913(26)00281-X"
+        "id": "PMID 43211840",
+        "title": "A retrospective natural history study of geographic atrophy in East Asian patients",
+        "source": "Ophthalmol Retina",
+        "date": "2026-12-18",
+        "authors": "Teo KYC, Kim JH, Lai CC et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43211840/",
+        "doi": "10.1016/j.oret.2026.12.014"
       },
       {
         "kind": "paper",
-        "id": "PMID 43147532",
-        "title": "Domain-specific recovery trajectories following surgery for adult degenerative lumbar scoliosis: a prospective two-year cohort study",
-        "source": "Spine Deform",
-        "date": "2026-12-07",
-        "authors": "Tan AKS, Lim JTE, Heng CHY et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43147532/",
-        "doi": "10.1007/s43390-026-01607-4"
+        "id": "PMID 42107004",
+        "title": "Prevalence and predictors of high inflammatory risk in heart failure subtypes: findings from the global POSEIDON study",
+        "source": "Eur J Heart Fail",
+        "date": "2026-12-18",
+        "authors": "Lam CSP, Contreras J, Darwesh R et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42107004/",
+        "doi": "10.1093/ejhf/xuag155"
       },
       {
         "kind": "paper",
-        "id": "PMID 43169582",
-        "title": "Serotonin reuptake inhibitors before liver resection: Is treatment interruption justified?",
-        "source": "World J Gastrointest Pharmacol Ther",
-        "date": "2026-12-05",
-        "authors": "Dai A, Shelat VG",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43169582/",
-        "doi": "10.4292/wjgpt.127387"
+        "id": "PMID 43198171",
+        "title": "Effect of Wing Number on the Flight Performance of Winged Fruits Using Origami Models",
+        "source": "Bioinspir Biomim",
+        "date": "2026-12-16",
+        "authors": "Hsu YC, Huang MJ, Lum SKY et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43198171/",
+        "doi": "10.1088/1748-3190/aecfca"
       },
       {
         "kind": "paper",
-        "id": "PMID 43174524",
-        "title": "Association of Choroidal Thickness with Geographic Atrophy Phenotype and Progression",
-        "source": "Diagnostics (Basel)",
-        "date": "2026-12-04",
-        "authors": "Teo KYC, George LM, Forouhari A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43174524/",
-        "doi": "10.3390/diagnostics16234129"
+        "id": "PMID 43192772",
+        "title": "Demand for childhood myopia management in Japan: Based on national 2023-2024 school surveys and myopia report",
+        "source": "Asia Pac J Ophthalmol (Phila)",
+        "date": "2026-12-16",
+        "authors": "Matsumura S, Fuseya K, Matsumoto T et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43192772/",
+        "doi": "10.1016/j.apjo.2026.100407"
       },
       {
         "kind": "paper",
-        "id": "PMID 43139726",
-        "title": "Towards long-acting PrEP in Taiwan: a nationwide survey of PrEP preferences among men who have sex with men",
-        "source": "J Formos Med Assoc",
-        "date": "2026-12-04",
-        "authors": "Lim YY, Wu HJ, Wu DB et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43139726/",
-        "doi": "10.1016/j.jfma.2026.12.002"
+        "id": "PMID 43193316",
+        "title": "Nut intake, human gut microbiome, plasma metabolome and cardiometabolic disease risk in free-living individuals",
+        "source": "Gut",
+        "date": "2026-12-15",
+        "authors": "Jigeer G, Wang X, Hu Y et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193316/",
+        "doi": "10.1136/gutjnl-2026-339515"
       },
       {
         "kind": "paper",
-        "id": "PMID 43138923",
-        "title": "Reciprocal kinase gene fusions in non-small cell lung cancer: Insights from large-scale circulating tumor DNA profiling",
-        "source": "Transl Oncol",
-        "date": "2026-12-04",
-        "authors": "Roisman LC, Kian W, Anoze A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43138923/",
-        "doi": "10.1016/j.tranon.2026.103140"
+        "id": "PMID 43193107",
+        "title": "Defining and describing a cohort of people experiencing homelessness using electronic healthcare records: a population-based observational study in England",
+        "source": "Br J Gen Pract",
+        "date": "2026-12-15",
+        "authors": "Taxiarchi VP, Trevor M, Timmins KA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193107/",
+        "doi": "10.3399/BJGP.2026.0432"
       },
       {
         "kind": "paper",
-        "id": "PMID 43169339",
-        "title": "Reciprocal Radiative Routing and Port-Selective Excitation of Quasi-BIC-Fano Modes via Liquid-Crystal-Induced Inversion-Symmetry Breaking",
-        "source": "Nanophotonics",
+        "id": "PMID 43192594",
+        "title": "Global, regional, and national disease burden attributable to dietary risks in adults aged 25 years and older, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023",
+        "source": "Lancet Public Health",
+        "date": "2026-12-15",
+        "authors": "GBD 2023 Diet Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43192594/",
+        "doi": "10.1016/S2468-2667(26)00254-9"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43186825",
+        "title": "Psychological flexibility predicts 6-month psychological distress in Chinese adolescents: Overall and dimension-specific associations with symptom severity, onset, and remission",
+        "source": "J Affect Disord",
+        "date": "2026-12-15",
+        "authors": "Lu Y, Xu Y, Wang J et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43186825/",
+        "doi": "10.1016/j.jad.2026.122875"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43160028",
+        "title": "Trends in community-acquired respiratory infections in hospitalized children in Singapore post COVID-19 pandemic",
+        "source": "J Infect Public Health",
+        "date": "2026-12-02",
+        "authors": "Kam KQ, Chong SL, Chong CY et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43160028/",
+        "doi": "10.1016/j.jiph.2026.103447"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43214000",
+        "title": "Sleep disturbance, intrinsic capacity, plasma p-tau217, and IL-6 in community-dwelling older adults: A cross-sectional study",
+        "source": "Alzheimers Dement (Amst)",
         "date": "2026-12-01",
-        "authors": "Zhang S, Cao Y, Su L et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43169339/",
-        "doi": "10.1002/nap2.70398"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43057279",
-        "title": "Spontaneous coronary artery dissection: implications for women's health, clinical care, and future research",
-        "source": "Lancet",
-        "date": "2026-11-19",
-        "authors": "Bay B, Magnussen C, Adlam D et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43057279/",
-        "doi": "10.1016/S0140-6736(26)01485-6"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43008757",
-        "title": "Incidence and predictors of suboptimal functional outcomes despite successful reperfusion in paediatric stroke: a cohort study from the Save ChildS Pro registry",
-        "source": "Lancet Child Adolesc Health",
-        "date": "2026-11-10",
-        "authors": "Dmytriw AA, Kiani I, Bhatia K et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43008757/",
-        "doi": "10.1016/S2352-4642(26)00240-3"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43025118",
-        "title": "Intersectional inequalities in human insecurity under protracted crisis: a MAIHDA analysis of distress and migration intent among Myanmar youth",
-        "source": "Soc Sci Med",
-        "date": "2026-11-06",
-        "authors": "Thu H, Htoo AT, Tin KK et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43025118/",
-        "doi": "10.1016/j.socscimed.2026.120023"
+        "authors": "Merchant RA, Azhar IE, Eirutharajan D et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43214000/",
+        "doi": "10.1002/dad2.70564"
       }
     ],
     "trials": [
+      {
+        "kind": "trial",
+        "id": "NCT07976410",
+        "title": "An Interventional Study to Evaluate the Safety and Efficacy of Osimertinib in Combination With Anti-cancer Agents in Participants With Metastatic EGFR-mutated NSCLC Whose Disease Has Progressed on Prior Osimertinib in Combination With Chemotherapy",
+        "source": "AstraZeneca",
+        "date": "2026-12-18",
+        "phase": "Phase 2",
+        "conditions": "Non-small Cell Lung Cancer",
+        "intervention": "Osimertinib, Dato-DXd",
+        "url": "https://clinicaltrials.gov/study/NCT07976410"
+      },
       {
         "kind": "trial",
         "id": "NCT07909590",
@@ -414,17 +425,6 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07915245",
-        "title": "A Study of LY4247147 in Participants With Obesity or Overweight Who Are Otherwise Healthy",
-        "source": "Eli Lilly and Company",
-        "date": "2026-11-06",
-        "phase": "Phase 1",
-        "conditions": "Obesity, Overweight",
-        "intervention": "LY4247147, LY4247147",
-        "url": "https://clinicaltrials.gov/study/NCT07915245"
-      },
-      {
-        "kind": "trial",
         "id": "NCT07941609",
         "title": "A Study to Investigate the Efficacy and Safety of Dato-DXd-based Combinations in Participants With TROP2 NMR+ NSCLC",
         "source": "AstraZeneca",
@@ -433,6 +433,17 @@
         "conditions": "Non-small Cell Lung Cancer (NSCLC)",
         "intervention": "Dato-DXd, Durvalumab",
         "url": "https://clinicaltrials.gov/study/NCT07941609"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07915245",
+        "title": "A Study of LY4247147 in Participants With Obesity or Overweight Who Are Otherwise Healthy",
+        "source": "Eli Lilly and Company",
+        "date": "2026-11-06",
+        "phase": "Phase 1",
+        "conditions": "Obesity, Overweight",
+        "intervention": "LY4247147, LY4247147",
+        "url": "https://clinicaltrials.gov/study/NCT07915245"
       },
       {
         "kind": "trial",
@@ -458,28 +469,6 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07931859",
-        "title": "A Retrospective Study to Assess Patient-Reported Treatment Experience With Over-the-Counter Analgesic Products",
-        "source": "HALEON",
-        "date": "2026-11-01",
-        "phase": "",
-        "conditions": "Pain",
-        "intervention": "Paracetamol",
-        "url": "https://clinicaltrials.gov/study/NCT07931859"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07935304",
-        "title": "A Study Assessing Eloralintide (LY3841136) in Healthy Participants",
-        "source": "Eli Lilly and Company",
-        "date": "2026-11-01",
-        "phase": "Phase 1",
-        "conditions": "Healthy",
-        "intervention": "Eloralintide, Eloralintide",
-        "url": "https://clinicaltrials.gov/study/NCT07935304"
-      },
-      {
-        "kind": "trial",
         "id": "NCT07521670",
         "title": "Sacituzumab Tirumotecan in Recurrent/Metastatic Adenoid Cystic Carcinoma and Papillary Thyroid Carcinoma (STRAP)",
         "source": "National Cancer Centre, Singapore",
@@ -488,6 +477,17 @@
         "conditions": "Recurrent Adenoid Cystic Carcinoma, Adenoid Cystic Carcinoma Metastatic, Papillary Thyroid Carcinoma",
         "intervention": "Sacituzumab Tirumotecan",
         "url": "https://clinicaltrials.gov/study/NCT07521670"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07931859",
+        "title": "A Retrospective Study to Assess Patient-Reported Treatment Experience With Over-the-Counter Analgesic Products",
+        "source": "HALEON",
+        "date": "2026-11-01",
+        "phase": "",
+        "conditions": "Pain",
+        "intervention": "Paracetamol",
+        "url": "https://clinicaltrials.gov/study/NCT07931859"
       },
       {
         "kind": "trial",

@@ -1,18 +1,58 @@
 {
-  "updatedAt": "2026-12-14T05:11:00.932Z",
+  "updatedAt": "2026-12-21T04:16:53.745Z",
   "country": "Russia",
   "window": {
-    "from": "2025-12-14",
-    "to": "2026-12-14"
+    "from": "2025-12-21",
+    "to": "2026-12-21"
   },
   "totals": {
-    "surgery": 389,
-    "drug": 92,
-    "disease": 845,
+    "surgery": 399,
+    "drug": 95,
+    "disease": 864,
     "trials": 7
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43214326",
+        "title": "Exploratory circulating miRNA profile associated with cardiac allograft antibody-mediated rejection: A pilot single-center study",
+        "source": "World J Transplant",
+        "date": "2026-12-18",
+        "authors": "Kilina D, Zaikova E, Korneva L et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43214326/",
+        "doi": "10.5500/wjt.126281"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43216979",
+        "title": "Gut microbiome modulation of immune checkpoint inhibitor response in urothelial and renal cell carcinoma",
+        "source": "Curr Opin Urol",
+        "date": "2026-12-17",
+        "authors": "Lübbersmeyer F, Miszczyk M, Bret D et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43216979/",
+        "doi": "10.1097/MOU.0000000000001466"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43200805",
+        "title": "Fluorescence-Aided Visualization in Restorative Dentistry: Principles, Clinical Applications, and Current Limitations",
+        "source": "J Esthet Restor Dent",
+        "date": "2026-12-17",
+        "authors": "Tsuchiya K, Atsumi K, Sauro S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43200805/",
+        "doi": "10.1111/jerd.70312"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43193792",
+        "title": "Robotic-assisted rehabilitation: integrating wearable sensors and AI-enhanced strategies for personalized treatments in Parkinson's and Alzheimer's disease",
+        "source": "Ir J Med Sci",
+        "date": "2026-12-16",
+        "authors": "Taherkhani S, Ezzati M, Nami N et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193792/",
+        "doi": "10.1007/s11845-026-04711-6"
+      },
       {
         "kind": "paper",
         "id": "PMID 43170997",
@@ -85,46 +125,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43176277",
-        "title": "The Diagnostic Potential of MicroRNAs in Type 1 Diabetes: A Meta-Analysis of Studies",
-        "source": "Int J Mol Sci",
-        "date": "2026-11-30",
-        "authors": "Marakhovskaya T, Bolbat A, Glushkova O et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43176277/",
-        "doi": "10.3390/ijms272310838"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43106407",
-        "title": "Single port versus conventional multiport robotic adrenalectomy: a systematic review and meta-analysis of perioperative outcomes",
-        "source": "J Robot Surg",
-        "date": "2026-11-28",
-        "authors": "Sadek MNR, Mohammed MR, Khazali MH et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43106407/",
-        "doi": "10.1007/s11701-026-04234-3"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43077690",
-        "title": "Mismatched unrelated with PTCy versus matched unrelated donors with antithymocyte globulin in AML",
-        "source": "Blood Adv",
-        "date": "2026-11-24",
-        "authors": "Battipaglia G, Ferhat AT, Galimard JE et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43077690/",
-        "doi": "10.1182/bloodadvances.2026021022"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43076941",
-        "title": "Sonodynamic therapy for malignant brain tumors: a systematic review​ of preclinical and early clinical evidence",
-        "source": "J Neurooncol",
-        "date": "2026-11-24",
-        "authors": "Shahabinejad E, Pourfridoni M, Shakoeizadeh A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43076941/",
-        "doi": "10.1007/s11060-026-05848-1"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 43057549",
         "title": "Photobiomodulation for oral mucositis prevention in hematopoietic stem cell transplantation: Limited clinical evidence and unresolved supportive-care outcomes",
         "source": "Photodiagnosis Photodyn Ther",
@@ -167,6 +167,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43037191",
+        "title": "Prospective genotype-guided drug selection and dosing in alcohol withdrawal syndrome complicated by seizures: a randomized clinical trial",
+        "source": "Drug Metab Pers Ther",
+        "date": "2026-11-17",
+        "authors": "Skryabin VY, Sokolova SI, Ivanchenko VA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43037191/",
+        "doi": "10.1515/dmpt-2026-0060"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43168396",
         "title": "[Personalized interval normobaric hypoxic-hyperoxic training with biofeedback in the treatment of chronic prostatitis: focus on prostate-specific antigen dynamics and autonomic status]",
         "source": "Urologiia",
@@ -197,6 +207,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 42842696",
+        "title": "Navitoclax monotherapy or in combination with ruxolitinib in patients with JAK2 inhibitor-treated myelofibrosis: results from the phase 2 REFINE and phase 3 TRANSFORM-2 studies",
+        "source": "Leuk Lymphoma",
+        "date": "2026-10-07",
+        "authors": "Rampal RK, Harrison CN, Mesa R et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42842696/",
+        "doi": "10.1080/10428194.2026.2739358"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42440370",
         "title": "A Randomized, Nivolumab-Controlled, Phase II Biomarker Study of Lomvastomig and Tobemstomig in Advanced or Metastatic Squamous Cell Carcinoma of the Esophagus",
         "source": "Clin Cancer Res",
@@ -204,6 +224,16 @@
         "authors": "Wyrwicz L, Dechaphunkul A, Lee JS et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42440370/",
         "doi": "10.1158/1078-0432.CCR-26-0851"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42810586",
+        "title": "Final results and predictive biomarkers of response and long-term outcomes with first-line pembrolizumab monotherapy in advanced renal cell carcinoma in the phase II KEYNOTE-427 study",
+        "source": "Ann Oncol",
+        "date": "2026-09-29",
+        "authors": "McDermott DF, Signoretti S, Lee JL et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42810586/",
+        "doi": "10.1016/j.annonc.2026.09.011"
       },
       {
         "kind": "paper",
@@ -224,158 +254,128 @@
         "authors": "Klein E, Velina D, Mutallibzoda S et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42884584/",
         "doi": "10.3390/nu18193134"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42776270",
-        "title": "A phase 2 pharmacokinetic and pharmacodynamic dose-finding study of oral NEPA for chemotherapy-induced nausea and vomiting in pediatric patients with cancer",
-        "source": "Support Care Cancer",
-        "date": "2026-09-23",
-        "authors": "Patel P, Arakaev O, Melnikov M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42776270/",
-        "doi": "10.1007/s00520-026-11238-0"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42783438",
-        "title": "Comparative Efficacy of Rebamipide, Pantoprazole, and Their Combination for Gastroprotection in Patients with Atrial Fibrillation Receiving Direct Oral Anticoagulants: The Randomized REGATA Study",
-        "source": "Med Sci (Basel)",
-        "date": "2026-09-12",
-        "authors": "Vorobyeva NM, Malaya IP, Zakiev VD et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42783438/",
-        "doi": "10.3390/medsci14050565"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42705254",
-        "title": "Chemotherapy with or without pembrolizumab followed by maintenance pembrolizumab with or without olaparib as first-line treatment of patients with advanced BRCA non-mutated epithelial ovarian cancer (ENGOT-OV43/GOG-3036/KEYLYNK-001): a randomised, double-blind, placebo-controlled, phase 3 trial",
-        "source": "Lancet Oncol",
-        "date": "2026-09-07",
-        "authors": "Vergote I, Cibula D, Powell M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42705254/",
-        "doi": "10.1016/S1470-2045(26)00223-8"
       }
     ],
     "disease": [
       {
         "kind": "paper",
-        "id": "PMID 43166926",
-        "title": "The risk factors and long-term burden of lower respiratory infections, an observational multinational community-cohort study in 25 high-, middle- and low-income countries: The Prospective Urban Rural Epidemiology (PURE) study",
-        "source": "Eur Respir J",
-        "date": "2026-12-10",
-        "authors": "Duong M, Islam S, Rangarajan S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43166926/",
-        "doi": "10.1183/13993003.00701-2025"
+        "id": "PMID 43210817",
+        "title": "Functional impairment during multiparameter exercise stress echocardiography in patients with prediabetes",
+        "source": "Acta Cardiol",
+        "date": "2026-12-18",
+        "authors": "Zagatina A, Hanjykova O, Kalinina E et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43210817/",
+        "doi": "10.1080/00015385.2026.2779923"
       },
       {
         "kind": "paper",
-        "id": "PMID 43160544",
-        "title": "Advanced Calcium Modification Strategies in Coronary Chronic Total Occlusions Percutaneous Coronary Interventions: Analysis from the PROGRESS-CTO registry",
-        "source": "Am J Cardiol",
-        "date": "2026-12-09",
-        "authors": "Carvalho PEP, Konstantinos S, Strepkos D et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43160544/",
-        "doi": "10.1016/j.amjcard.2026.11.047"
+        "id": "PMID 43202952",
+        "title": "Global landscape of Staphylococcus aureus prophages",
+        "source": "mSystems",
+        "date": "2026-12-17",
+        "authors": "Kornienko M, Bespiatykh D, Kiselev S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43202952/",
+        "doi": "10.1128/msystems.01433-26"
       },
       {
         "kind": "paper",
-        "id": "PMID 43160540",
-        "title": "Comparison of Post-Dilation Strategies Following Provisional Coronary Bifurcation Stenting: Insights From the PROGRESS-BIFURCATION Registry",
-        "source": "Am J Cardiol",
-        "date": "2026-12-09",
-        "authors": "Vichos T, Tsourous M, Akyel A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43160540/",
-        "doi": "10.1016/j.amjcard.2026.12.010"
+        "id": "PMID 43197976",
+        "title": "Burden of Multiple Sclerosis Across the United States, 1990-2021: A Systematic Analysis for the Global Burden of Disease Study 2021",
+        "source": "Neurology",
+        "date": "2026-12-16",
+        "authors": "Jung Y, Kim YS, Yon DK et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43197976/",
+        "doi": "10.1212/WNL.0000000000218772"
       },
       {
         "kind": "paper",
-        "id": "PMID 43155340",
-        "title": "Bat-associated chigger mites (Acariformes: Trombiculidae) in Russia and Central Asia: species composition, multiparasitism and DNA barcoding",
-        "source": "Exp Appl Acarol",
-        "date": "2026-12-08",
-        "authors": "Kazakov DV, Stekolnikov AA, Sheykin SD et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43155340/",
-        "doi": "10.1007/s10493-026-01216-w"
+        "id": "PMID 43199181",
+        "title": "Understanding stigma in rare genetic diseases as a pathway to patient empowerment: lessons from Fabry disease",
+        "source": "J Med Genet",
+        "date": "2026-12-16",
+        "authors": "Laney D, Germain DP, Pavlou M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43199181/",
+        "doi": "10.1136/jmg-2026-111920"
       },
       {
         "kind": "paper",
-        "id": "PMID 43177327",
-        "title": "Calibration-Aware Task-Sufficient Sensing for Robust Control of a Nonlinear Reactor with Actuator Uncertainty",
-        "source": "Sensors (Basel)",
-        "date": "2026-12-07",
-        "authors": "Wang S, Javed M",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43177327/",
-        "doi": "10.3390/s26237745"
+        "id": "PMID 43192594",
+        "title": "Global, regional, and national disease burden attributable to dietary risks in adults aged 25 years and older, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023",
+        "source": "Lancet Public Health",
+        "date": "2026-12-15",
+        "authors": "GBD 2023 Diet Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43192594/",
+        "doi": "10.1016/S2468-2667(26)00254-9"
       },
       {
         "kind": "paper",
-        "id": "PMID 43149775",
-        "title": "The prevalence of mirror-image building blocks in glycobiology",
-        "source": "Nat Rev Chem",
-        "date": "2026-12-07",
-        "authors": "Derda R, Lowary TL, Molinaro A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43149775/",
-        "doi": "10.1038/s41570-026-00896-7"
+        "id": "PMID 42954219",
+        "title": "[The characteristics of the system of target training of medical personnel in the Siberian and the Far Eastern Federal Okrugs]",
+        "source": "Probl Sotsialnoi Gig Zdravookhranenniiai Istor Med",
+        "date": "2026-12-15",
+        "authors": "Efimikova YO, Evstafeva YV, Khodakova OV",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42954219/",
+        "doi": "10.32687/0869-866X-2026-34-5-1349-1354"
       },
       {
         "kind": "paper",
-        "id": "PMID 43148590",
-        "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023",
-        "source": "Lancet Rheumatol",
-        "date": "2026-12-07",
-        "authors": "GBD 2023 Low Back Pain Collaborators",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43148590/",
-        "doi": "10.1016/S2665-9913(26)00281-X"
+        "id": "PMID 42954211",
+        "title": "[The role of auxiliary reproductive technologies in overcoming infertility at modern stage]",
+        "source": "Probl Sotsialnoi Gig Zdravookhranenniiai Istor Med",
+        "date": "2026-12-15",
+        "authors": "Stupak VS, Mirgorodskaya OV, Lokhmacheva EA",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42954211/",
+        "doi": "10.32687/0869-866X-2026-34-5-1284-1289"
       },
       {
         "kind": "paper",
-        "id": "PMID 43176377",
-        "title": "Beyond Proliferation: GLP-1 Receptor Agonists and Biliary Epithelial Regeneration",
-        "source": "Int J Mol Sci",
-        "date": "2026-12-03",
-        "authors": "Lee AA, Khotina VA, Kashirskikh DA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43176377/",
-        "doi": "10.3390/ijms272310939"
+        "id": "PMID 42954208",
+        "title": "[The regional characteristics of prevalence of behavioral risk factors of diseases of blood circulation system in adult population of Russia]",
+        "source": "Probl Sotsialnoi Gig Zdravookhranenniiai Istor Med",
+        "date": "2026-12-15",
+        "authors": "Karpova OB, Blinkova LN",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42954208/",
+        "doi": "10.32687/0869-866X-2026-34-5-1253-1260"
       },
       {
         "kind": "paper",
-        "id": "PMID 43132220",
-        "title": "Development and Internal Validation of a Machine-Learning Model for Technical Success in Chronic Total Occlusion Percutaneous Coronary Intervention",
-        "source": "Hellenic J Cardiol",
-        "date": "2026-12-03",
-        "authors": "Tsourous M, Vichos T, Carvalho PEP et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43132220/",
-        "doi": "10.1016/j.hjc.2026.11.005"
+        "id": "PMID 42904725",
+        "title": "[Psychological and ethical determinants of professional burnout in healthcare workers: a systematic review]",
+        "source": "Probl Sotsialnoi Gig Zdravookhranenniiai Istor Med",
+        "date": "2026-12-15",
+        "authors": "Shvets YY",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42904725/",
+        "doi": "10.32687/0869-866X-2026-34-s2-1151-1156"
       },
       {
         "kind": "paper",
-        "id": "PMID 43131184",
-        "title": "Real-world evaluation of radiologic AI: 5-year outcomes",
-        "source": "PLOS Digit Health",
-        "date": "2026-12-01",
-        "authors": "Vasilev YA, Vladzymyrskyy AV, Tyrov IA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43131184/",
-        "doi": "10.1371/journal.pdig.0001810"
+        "id": "PMID 42904723",
+        "title": "[Gender and age characteristics of cases of disability during the pandemic of coronavirus infection in Moscow]",
+        "source": "Probl Sotsialnoi Gig Zdravookhranenniiai Istor Med",
+        "date": "2026-12-15",
+        "authors": "Timoshevskii AA, Baranova TV",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42904723/",
+        "doi": "10.32687/0869-866X-2026-34-s2-1139-1143"
       },
       {
         "kind": "paper",
-        "id": "PMID 43118987",
-        "title": "Global, regional, and national dengue burden, 1990-2023: a systematic analysis from the Global Burden of Disease Study 2023",
-        "source": "Lancet Infect Dis",
-        "date": "2026-12-01",
-        "authors": "GBD 2023 Dengue Collaborators",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43118987/",
-        "doi": "10.1016/S1473-3099(26)00528-1"
+        "id": "PMID 42904707",
+        "title": "[Diabetes prevalence in federal districts and Moscow: gaussian modeling, new trends, and regional variations (2026 vs 2017)]",
+        "source": "Probl Sotsialnoi Gig Zdravookhranenniiai Istor Med",
+        "date": "2026-12-15",
+        "authors": "Andreev DA",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42904707/",
+        "doi": "10.32687/0869-866X-2026-34-s2-1037-1042"
       },
       {
         "kind": "paper",
-        "id": "PMID 43135551",
-        "title": "The role of the clinical pharmacist in contrast media safety assessment",
-        "source": "Explor Res Clin Soc Pharm",
-        "date": "2026-11-26",
-        "authors": "Kovačević T, Stijaković J, Barišić V et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43135551/",
-        "doi": "10.1016/j.rcsop.2026.100880"
+        "id": "PMID 42850863",
+        "title": "[IMPLEMENTATION OF A DYNAMIC SURVEILLANCE PROGRAM FOR EARLY CANCER DETECTION IN HEALTHY INDIVIDUALS CARRYING PATHOGENIC VARIANTS]",
+        "source": "Probl Sotsialnoi Gig Zdravookhranenniiai Istor Med",
+        "date": "2026-12-15",
+        "authors": "Bodunova NA, Naigovzina NB, Khatkov IE et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42850863/",
+        "doi": "10.32687/0869-866X-2026-34-4-911-916"
       }
     ],
     "trials": [

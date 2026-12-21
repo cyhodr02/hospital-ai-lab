@@ -1,18 +1,28 @@
 {
-  "updatedAt": "2026-12-14T05:11:00.932Z",
+  "updatedAt": "2026-12-21T04:16:53.745Z",
   "country": "France",
   "window": {
-    "from": "2025-12-14",
-    "to": "2026-12-14"
+    "from": "2025-12-21",
+    "to": "2026-12-21"
   },
   "totals": {
-    "surgery": 2459,
-    "drug": 768,
-    "disease": 5590,
-    "trials": 575
+    "surgery": 2489,
+    "drug": 791,
+    "disease": 5648,
+    "trials": 574
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43158648",
+        "title": "International Society for Heart and Lung Transplantation Consensus Statement on Recommendations for Processing Explanted Native and Allograft Hearts",
+        "source": "J Heart Lung Transplant",
+        "date": "2026-12-09",
+        "authors": "Angelini A, Amdani S, Azeka E et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43158648/",
+        "doi": "10.1016/j.healun.2026.08.022"
+      },
       {
         "kind": "paper",
         "id": "PMID 43170101",
@@ -32,6 +42,16 @@
         "authors": "Brustia R, Assalino M, Blanc T et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43150996/",
         "doi": "10.1016/j.lanepe.2026.101949"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43217425",
+        "title": "Determinants of health-related quality of life after lung transplantation: A prospective study of patient-reported outcomes",
+        "source": "JHLT Open",
+        "date": "2026-11-26",
+        "authors": "Sarfati C, Rodet E, Mendialdua P et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43217425/",
+        "doi": "10.1016/j.jhlto.2026.100744"
       },
       {
         "kind": "paper",
@@ -112,151 +132,141 @@
         "authors": "Adio AA, Gonzalez-Morgado D, Parmar T et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43106990/",
         "doi": "10.1016/j.jsea.2026.100114"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42997735",
-        "title": "Neurosurgical scalp incisions should preserve at least one vascular axis: Two case reports",
-        "source": "JPRAS Open",
-        "date": "2026-10-23",
-        "authors": "Lupon E, Hertzog B, Njessi P et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42997735/",
-        "doi": "10.1016/j.jpra.2026.10.007"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42999535",
-        "title": "Preliminary experience with controlled hypothermic storage of donor heart in combined heart transplantation",
-        "source": "JHLT Open",
-        "date": "2026-10-14",
-        "authors": "Argaw ST, Lora Ronco L, Frering A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42999535/",
-        "doi": "10.1016/j.jhlto.2026.100707"
       }
     ],
     "drug": [
       {
         "kind": "paper",
-        "id": "PMID 43158918",
-        "title": "Pharmacokinetics of the steroidogenesis inhibitor opevesostat (ODM-208/MK-5684): interaction potential with CYP3A4 substrates and effect of food",
-        "source": "Cancer Chemother Pharmacol",
-        "date": "2026-12-09",
-        "authors": "Cook N, de Hoon J, Hussain A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43158918/",
-        "doi": "10.1007/s00280-026-05001-9"
+        "id": "PMID 42706896",
+        "title": "Efficacy of vericiguat by background guideline-directed medical therapy in the VICTOR trial",
+        "source": "Eur J Heart Fail",
+        "date": "2026-12-18",
+        "authors": "Ezekowitz JA, Butler J, Cyr D et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42706896/",
+        "doi": "10.1093/ejhf/xuag294"
       },
       {
         "kind": "paper",
-        "id": "PMID 43133070",
-        "title": "Efficacy and safety of oveporexton, an oral orexin receptor 2-selective agonist, in a phase 2 randomized controlled trial of adults with narcolepsy type 2",
-        "source": "J Clin Sleep Med",
-        "date": "2026-12-03",
-        "authors": "Mignot E, Bogan RK, Del Rio Villegas R et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43133070/",
-        "doi": "10.1007/s44470-026-00242-0"
+        "id": "PMID 42361317",
+        "title": "Consistent efficacy of vutrisiran across sexes in transthyretin cardiac amyloidosis: evidence from the HELIOS-B trial",
+        "source": "Eur J Heart Fail",
+        "date": "2026-12-18",
+        "authors": "Mansell J, Wang X, Jering KS et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42361317/",
+        "doi": "10.1093/ejhf/xuag208"
       },
       {
         "kind": "paper",
-        "id": "PMID 43153227",
-        "title": "Quality of Life With Ribociclib Among Patients With Advanced Breast Cancer: Secondary Analysis of Pooled Data From MONALEESA-2, -3, and -7",
-        "source": "JAMA Netw Open",
-        "date": "2026-12-01",
-        "authors": "Fasching PA, Yardley DA, Nusch A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43153227/",
-        "doi": "10.1001/jamanetworkopen.2026.44862"
+        "id": "PMID 43193453",
+        "title": "Efficacy and safety of amlitelimab, a nondepleting anti-OX40 ligand antibody, in combination with topical therapy in participants with moderate-to-severe atopic dermatitis: 24-week results from the SHORE phase 3 trial",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Simpson E, Weidinger S, Cameron M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193453/",
+        "doi": "10.1093/bjd/ljag444.067"
       },
       {
         "kind": "paper",
-        "id": "PMID 43132067",
-        "title": "Patient-reported outcomes in patients with newly diagnosed multiple myeloma receiving daratumumab plus bortezomib, lenalidomide, and dexamethasone (PERSEUS and CEPHEUS): a post-hoc analysis of two randomised, open-label, multicentre, phase 3 studies",
-        "source": "Lancet Haematol",
-        "date": "2026-12-01",
-        "authors": "Sonneveld P, Venner CP, Dimopoulos MA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43132067/",
-        "doi": "10.1016/S2352-3026(26)00254-1"
+        "id": "PMID 43193450",
+        "title": "Amlitelimab monotherapy improves clinician-reported outcomes and patient-reported outcomes in moderate-to-severe atopic dermatitis: pooled post hoc results from the phase 3 COAST 1 and COAST 2 trials",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Hong HC, Simpson E, Song EJ et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193450/",
+        "doi": "10.1093/bjd/ljag444.081"
       },
       {
         "kind": "paper",
-        "id": "PMID 43112893",
-        "title": "Additional supination osteotomy within chevron osteotomy improves the radiological outcomes after surgery for hallux valgus at six months' follow-up: a randomized controlled trial",
-        "source": "Bone Joint J",
-        "date": "2026-12-01",
-        "authors": "Lalevée M, Piclet B, Mehdi N et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43112893/",
-        "doi": "10.1302/0301-620X.108B12.BJJ-2026-0220.R2"
+        "id": "PMID 43193449",
+        "title": "Tralokinumab treatment in patients with atopic dermatitis and moderate-to-severe hand involvement: results from the 32-week phase 3b ADHAND trial",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Ehst B, Warren RB, Hong HC et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193449/",
+        "doi": "10.1093/bjd/ljag444.039"
       },
       {
         "kind": "paper",
-        "id": "PMID 43051187",
-        "title": "Early middle meningeal artery embolisation plus standard treatment versus standard treatment alone for chronic subdural haematoma in France (OTEMACS): a randomised, open-label, controlled trial",
-        "source": "Lancet Neurol",
-        "date": "2026-12-01",
-        "authors": "Ng S, Derraz I, Marnat G et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43051187/",
-        "doi": "10.1016/S1474-4422(26)00360-1"
+        "id": "PMID 43193446",
+        "title": "Efficacy of amlitelimab in improving hand eczema in moderate-to-severe atopic dermatitis: results from COAST-1, COAST-2, and SHORE phase 3 trials",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Stein Gold L, Merola JF, Bunick CG et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193446/",
+        "doi": "10.1093/bjd/ljag444.070"
       },
       {
         "kind": "paper",
-        "id": "PMID 43076475",
-        "title": "A Phase 2 Study of Imlifidase in the Treatment of Guillain-Barré Syndrome",
-        "source": "NEJM Evid",
-        "date": "2026-11-24",
-        "authors": "Attarian S, Magy L, Echaniz-Laguna A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43076475/",
-        "doi": "10.1056/EVIDoa2600154"
+        "id": "PMID 43193443",
+        "title": "Dupilumab provides sustained improvements in itch, lesions, and quality of life in patients with prurigo nodularis",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Kim BS, Ständer S, Ferrucci SM et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193443/",
+        "doi": "10.1093/bjd/ljag444.049"
       },
       {
         "kind": "paper",
-        "id": "PMID 43007078",
-        "title": "Lymphopenia and Circulating Biomarker Dynamics Associated with Clinical Outcome and Toxicity in Pazopanib-Treated Radioiodine-Refractory Thyroid Cancer: Exploratory Analyses from the Pazothyr Trial",
-        "source": "Thyroid",
-        "date": "2026-11-10",
-        "authors": "Rodriguez C, Dalban C, Colombe-Vermorel A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43007078/",
-        "doi": "10.1177/10507256261500974"
+        "id": "PMID 43193441",
+        "title": "Delgocitinib cream 20 mg/g for moderate to severe chronic hand eczema: outcomes over 16 weeks by prior systemic therapy exposure",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Bissonnette R, Schliemann S, Worm M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193441/",
+        "doi": "10.1093/bjd/ljag444.063"
       },
       {
         "kind": "paper",
-        "id": "PMID 42976409",
-        "title": "Personalized biomarker-based treatment strategy in patients with recurrent/metastatic squamous cell carcinoma of the head and neck: Results of the biomarker-driven cohorts of the EORTC-HNCG-1559 trial (UPSTREAM)",
-        "source": "Eur J Cancer",
-        "date": "2026-10-30",
-        "authors": "Galot R, Le Tourneau C, Licitra L et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42976409/",
-        "doi": "10.1016/j.ejca.2026.117791"
+        "id": "PMID 43193436",
+        "title": "The DELTA TEEN phase 3 trial: systemic exposure and safety profile of delgocitinib cream in adolescents with moderate to severe chronic hand eczema",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Molin S, Baselga E, Navarro-Triviño FJ et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193436/",
+        "doi": "10.1093/bjd/ljag444.064"
       },
       {
         "kind": "paper",
-        "id": "PMID 42950862",
-        "title": "Talazoparib plus enzalutamide versus placebo plus enzalutamide in metastatic androgen pathway modulator-resistant (castration-resistant) prostate cancer (TALAPRO-2): a biomarker analysis of circulating tumour DNA and cells for prognosis and molecular profiling",
-        "source": "Lancet Oncol",
-        "date": "2026-10-28",
-        "authors": "Yip SM, Laird AD, Agarwal N et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42950862/",
-        "doi": "10.1016/S1470-2045(26)00355-4"
+        "id": "PMID 43193432",
+        "title": "Reduced dosing frequency with tralokinumab provides sustained improvements in symptoms and quality of life up to 1 year in adults with moderate-to-severe AD",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Armstrong A, Kircik L, Peris K et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193432/",
+        "doi": "10.1093/bjd/ljag444.033"
       },
       {
         "kind": "paper",
-        "id": "PMID 42950831",
-        "title": "Arginine rewires eIF4F translation initiation to overcome fever-induced CAR T cell dysfunction",
-        "source": "Cell Metab",
-        "date": "2026-10-28",
-        "authors": "Kondo T, Ando M, Moraly J et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42950831/",
-        "doi": "10.1016/j.cmet.2026.10.001"
+        "id": "PMID 43193400",
+        "title": "Long-term skin clearance and itch outcomes with upadacitinib in moderate-to-severe atopic dermatitis: week 260 results from the measure up 1 and measure up 2 phase 3 trials",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Irvine AD, Silverberg JI, Bunick CG et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193400/",
+        "doi": "10.1093/bjd/ljag444.001"
       },
       {
         "kind": "paper",
-        "id": "PMID 42933636",
-        "title": "Extended follow-up of tarlatamab in patients with small-cell lung cancer after platinum-based chemotherapy in the randomized phase III DeLLphi-304 study",
-        "source": "Ann Oncol",
-        "date": "2026-10-26",
-        "authors": "Rudin CM, Ahn MJ, Schuler M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42933636/",
-        "doi": "10.1016/j.annonc.2026.10.095"
+        "id": "PMID 43193385",
+        "title": "Anchored matching-adjusted indirect comparison of the efficacy of dupilumab versus nemolizumab in patients with moderate-to-severe atopic dermatitis",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Steinhoff M, Yeung J, Prajapati VH et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193385/",
+        "doi": "10.1093/bjd/ljag444.022"
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43208687",
+        "title": "From central sensitization to metabolic-gut interactions: evolving perspectives on fibromyalgia mechanisms",
+        "source": "Pain Rep",
+        "date": "2026-12-16",
+        "authors": "Bruyère A, Gambarota G, Le Vée M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43208687/",
+        "doi": "10.1097/PR9.0000000000001523"
+      },
       {
         "kind": "paper",
         "id": "PMID 43130600",
@@ -269,6 +279,26 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43214918",
+        "title": "Associations between adherence to the 2025 EAT-Lancet Planetary Health Diet and coronary heart disease, stroke, greenhouse gas emissions, and land use: a prospective cohort study",
+        "source": "Lancet Reg Health Eur",
+        "date": "2026-12-10",
+        "authors": "Colizzi C, Beigrezaei S, Vellinga RE et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43214918/",
+        "doi": "10.1016/j.lanepe.2026.101961"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43214536",
+        "title": "The Incidence Rate of Tendon Irritation in Distal Radius Fixation: Impact of Modular Plates Contoured and Positioned Distal to the Watershed Line",
+        "source": "J Hand Surg Glob Online",
+        "date": "2026-12-08",
+        "authors": "Donadieu K, Brenac C, Audiffret L et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43214536/",
+        "doi": "10.1016/j.jhsg.2026.101230"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43151710",
         "title": "Neurologic adverse events of linezolid-containing regimens in drug-resistant tuberculosis: A systematic review and Meta-analysis",
         "source": "J Clin Tuberc Other Mycobact Dis",
@@ -276,6 +306,16 @@
         "authors": "Ghafari N, Nasiri MJ, Goudarzi M et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43151710/",
         "doi": "10.1016/j.jctube.2026.100651"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43119867",
+        "title": "[Chronic total occlusion in women: Optimizing percutaneous revascularization and closing the gender gap]",
+        "source": "Ann Cardiol Angeiol (Paris)",
+        "date": "2026-12-01",
+        "authors": "Munnich B, Benamer H",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43119867/",
+        "doi": "10.1016/j.ancard.2026.102102"
       },
       {
         "kind": "paper",
@@ -299,16 +339,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43067158",
-        "title": "Risk of Guillain-Barré syndrome following each dose of HPV vaccination: an 18-year nationwide self-controlled case series study",
-        "source": "Vaccine",
-        "date": "2026-11-21",
-        "authors": "Dufour L, Drouin J, Dray-Spira R et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43067158/",
-        "doi": "10.1016/j.vaccine.2026.129372"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 43051375",
         "title": "Unhealthy lifestyle profiles and the risk of incident depressive symptoms: Findings from the French CONSTANCES population-based cohort",
         "source": "J Affect Disord",
@@ -319,13 +349,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43014165",
-        "title": "Adaptive integration of wastewater and digital proxies for infectious disease forecasting: a flexible pipeline evaluated across multi-country datasets",
-        "source": "Water Res",
-        "date": "2026-11-09",
-        "authors": "Wang L, Kadoya SS, Zhu Y et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43014165/",
-        "doi": "10.1016/j.watres.2026.127302"
+        "id": "PMID 43214719",
+        "title": "Prospective cohort randomized field study: long-term evaluation of torsemide versus furosemide in dogs with chronic myxomatous mitral valve disease stage C. The TORMIC study",
+        "source": "Vet Anim Sci",
+        "date": "2026-11-16",
+        "authors": "Miralles-Plaza I, García-Pedraza E, Pardo-Marín L et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43214719/",
+        "doi": "10.1016/j.vas.2026.100950"
       },
       {
         "kind": "paper",
@@ -339,16 +369,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42988067",
-        "title": "Long-term safety and efficacy of arrhythmia monitoring with an implantable cardiac monitor",
-        "source": "Int J Cardiol",
-        "date": "2026-11-05",
-        "authors": "Martens E, Eschalier R, Cabanas P et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42988067/",
-        "doi": "10.1016/j.ijcard.2026.135041"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 43063846",
         "title": "CPB-REPORT: An automated perioperative data integration platform in cardiac surgery",
         "source": "Int J Med Inform",
@@ -356,39 +376,41 @@
         "authors": "Rekik M, Montandrau O, Koné M et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43063846/",
         "doi": "10.1016/j.ijmedinf.2026.106793"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42944855",
-        "title": "The rise in prevalence of autoantibodies neutralizing type I interferons reaches a plateau in centenarians",
-        "source": "J Hum Immun",
-        "date": "2026-10-27",
-        "authors": "Mørk N, Jensen JA, Bastard P et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42944855/",
-        "doi": "10.70962/jhi.20260143"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42925982",
-        "title": "Development and validation of two multiplex PCR assays for the detection of mollusc parasites Bonamia ostreae, Bonamia exitiosa, Marteilia refringens and Marteilia pararefringens",
-        "source": "J Invertebr Pathol",
-        "date": "2026-10-24",
-        "authors": "Canier L, Noyer M, Nadeau A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42925982/",
-        "doi": "10.1016/j.jip.2026.108774"
       }
     ],
     "trials": [
       {
         "kind": "trial",
-        "id": "NCT07789015",
-        "title": "A Study to Understand How Nerandomilast Works in People With Active Idiopathic Inflammatory Myopathies",
-        "source": "Boehringer Ingelheim",
-        "date": "2026-12-14",
+        "id": "NCT07598825",
+        "title": "A Trial of Inebilizumab in Participants With Autoimmune Hepatitis",
+        "source": "Amgen",
+        "date": "2026-12-18",
         "phase": "Phase 3",
-        "conditions": "Idiopathic Inflammatory Myopathies",
-        "intervention": "Placebo, Nerandomilast",
-        "url": "https://clinicaltrials.gov/study/NCT07789015"
+        "conditions": "Autoimmune Hepatitis, AIH",
+        "intervention": "Inebilizumab, Placebo",
+        "url": "https://clinicaltrials.gov/study/NCT07598825"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07778667",
+        "title": "A Study to Learn How Well Lucerastat Works and How Safe it is in Untreated Adult Male Participants With Fabry Disease",
+        "source": "Idorsia Pharmaceuticals Ltd.",
+        "date": "2026-12-16",
+        "phase": "Phase 3",
+        "conditions": "Fabry Disease",
+        "intervention": "Lucerastat",
+        "url": "https://clinicaltrials.gov/study/NCT07778667"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07603440",
+        "title": "Intravenous Thrombolysis With Tenecteplase Plus Thrombectomy Versus Thrombectomy Alone In Patients With A Large Ischemic Stroke.",
+        "source": "Assistance Publique - Hôpitaux de Paris",
+        "date": "2026-12-15",
+        "phase": "Phase 3",
+        "conditions": "Stroke",
+        "intervention": "Intravenous administration of Tenecteplase, MT alone",
+        "url": "https://clinicaltrials.gov/study/NCT07603440"
       },
       {
         "kind": "trial",
@@ -403,6 +425,17 @@
       },
       {
         "kind": "trial",
+        "id": "NCT07789015",
+        "title": "A Study to Understand How Nerandomilast Works in People With Active Idiopathic Inflammatory Myopathies",
+        "source": "Boehringer Ingelheim",
+        "date": "2026-12-14",
+        "phase": "Phase 3",
+        "conditions": "Idiopathic Inflammatory Myopathies",
+        "intervention": "Placebo, Nerandomilast",
+        "url": "https://clinicaltrials.gov/study/NCT07789015"
+      },
+      {
+        "kind": "trial",
         "id": "NCT07850453",
         "title": "Vortosiran for VTE Prevention",
         "source": "Ribocure Pharmaceuticals AB",
@@ -411,6 +444,39 @@
         "conditions": "Venous Thromboembolism (VTE), Cancer, Pulmonary Embolism (Diagnosis)",
         "intervention": "Vortosiran, Placebo",
         "url": "https://clinicaltrials.gov/study/NCT07850453"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07845994",
+        "title": "SEMAFORCRANIO : Multicenter, Double-blind, Parallel, Randomized Controlled Trial of the Efficacy of Semaglutide in Hypothalamic Obesity Secondary to Craniopharyngioma in Children Aged 12 to 17 Years",
+        "source": "University Hospital, Angers",
+        "date": "2026-12-01",
+        "phase": "Phase 3",
+        "conditions": "Craniopharyngioma, Child",
+        "intervention": "Semaglutide (Wegovy) weekly injection, Placebo weekly Injection",
+        "url": "https://clinicaltrials.gov/study/NCT07845994"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07576452",
+        "title": "FirST Lines of Biologics in pAtients With ulceRaTivE Colitis: a Randomised Controlled Trial",
+        "source": "University Hospital, Clermont-Ferrand",
+        "date": "2026-12-01",
+        "phase": "Phase 4",
+        "conditions": "Ulcerative Colitis (UC)",
+        "intervention": "1: infliximab 2: filgotinib 3: ustekinumab 4: vedolizumab, 1: ustekinumab 2: vedolizumab 3: infliximab 4: filgotinib",
+        "url": "https://clinicaltrials.gov/study/NCT07576452"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07822893",
+        "title": "Effect of Botulinum Toxin on Resting Tremor of the Refractory Upper Limb in Parkinsonians",
+        "source": "University Hospital, Toulouse",
+        "date": "2026-12-01",
+        "phase": "Phase 3",
+        "conditions": "PARKINSON DISEASE (Disorder)",
+        "intervention": "Injection of Dysport then placebo, Injection of placebo then Dysport",
+        "url": "https://clinicaltrials.gov/study/NCT07822893"
       },
       {
         "kind": "trial",
@@ -436,61 +502,6 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07576452",
-        "title": "FirST Lines of Biologics in pAtients With ulceRaTivE Colitis: a Randomised Controlled Trial",
-        "source": "University Hospital, Clermont-Ferrand",
-        "date": "2026-12-01",
-        "phase": "Phase 4",
-        "conditions": "Ulcerative Colitis (UC)",
-        "intervention": "1: infliximab 2: filgotinib 3: ustekinumab 4: vedolizumab, 1: ustekinumab 2: vedolizumab 3: infliximab 4: filgotinib",
-        "url": "https://clinicaltrials.gov/study/NCT07576452"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07612787",
-        "title": "A Multicenter Study of Belantamab Mafodotin and Mezigdomide in Patients With Relapsed Multiple Myeloma",
-        "source": "Centre Hospitalier Universitaire de Saint Etienne",
-        "date": "2026-12-01",
-        "phase": "Phase 1 / Phase 2",
-        "conditions": "Myeloma Multiple",
-        "intervention": "CAR-T cells, BCMA bispecific",
-        "url": "https://clinicaltrials.gov/study/NCT07612787"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07972718",
-        "title": "Benefit of Steroidogenesis Inhibitors in Primary Bilateral Macronodular Adrenocortical Hyperplasia With Mild Autonomous Cortisol Secretion",
-        "source": "Assistance Publique - Hôpitaux de Paris",
-        "date": "2026-12-01",
-        "phase": "Phase 3",
-        "conditions": "Patients With Primary Bilateral Macronodular Adrenal Hyperplasia Causing Moderate Cushing Syndrome",
-        "intervention": "Metyrapone, Placebo",
-        "url": "https://clinicaltrials.gov/study/NCT07972718"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07739459",
-        "title": "Study of Zanubrutinib in Older Patients With Previously Untreated Chronic Lymphocytic Leukemia (CLL)",
-        "source": "The Lymphoma Academic Research Organisation",
-        "date": "2026-12-01",
-        "phase": "Phase 2",
-        "conditions": "Chronic Lymphocytic Leukemia, Small Lymphocytic Lymphoma",
-        "intervention": "Zanubrutinib",
-        "url": "https://clinicaltrials.gov/study/NCT07739459"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07814001",
-        "title": "Epcoritamab Plus Lenalidomide in Relapsed/Refractory Large B-cell Lymphoma After Second-Line CAR T-cell Therapy",
-        "source": "The Lymphoma Academic Research Organisation",
-        "date": "2026-12-01",
-        "phase": "Phase 2",
-        "conditions": "Refractory Diffuse Large B-Cell Lymphoma (DLBCL), Refractory Large B-cell Lymphoma (LBCL), Refractory T-cell/Histiocyte-rich Large B-cell Lymphoma",
-        "intervention": "Epcoritamab, Lenalidomide",
-        "url": "https://clinicaltrials.gov/study/NCT07814001"
-      },
-      {
-        "kind": "trial",
         "id": "NCT07875153",
         "title": "Anticoagulant Cessation After Antiphospholipid Autoantibodies Loss in Thrombotic Antiphospholipid Syndrome",
         "source": "Assistance Publique - Hôpitaux de Paris",
@@ -499,17 +510,6 @@
         "conditions": "Antiphospholipid Syndrome, Thrombotic Antiphospholipid Syndrome, Thrombosis",
         "intervention": "Vitamin K Antagonist - Drug, Anticoagulant Therapy Discontinuation",
         "url": "https://clinicaltrials.gov/study/NCT07875153"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07928258",
-        "title": "A Study of LY4336619 in Adult Participants With Advanced Solid Tumors",
-        "source": "Eli Lilly and Company",
-        "date": "2026-12-01",
-        "phase": "Phase 1",
-        "conditions": "Endometrial Neoplasms, Ovarian Neoplasms, Neoplasms, Germ Cell and Embryonal",
-        "intervention": "LY4336619, Sofetabart Mipitecan (Sofe-M)",
-        "url": "https://clinicaltrials.gov/study/NCT07928258"
       }
     ]
   }

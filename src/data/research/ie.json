@@ -1,18 +1,58 @@
 {
-  "updatedAt": "2026-12-14T05:11:00.932Z",
+  "updatedAt": "2026-12-21T04:16:53.745Z",
   "country": "Ireland",
   "window": {
-    "from": "2025-12-14",
-    "to": "2026-12-14"
+    "from": "2025-12-21",
+    "to": "2026-12-21"
   },
   "totals": {
-    "surgery": 451,
-    "drug": 123,
-    "disease": 1510,
-    "trials": 40
+    "surgery": 454,
+    "drug": 132,
+    "disease": 1533,
+    "trials": 41
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43154196",
+        "title": "Emerging Biologic Therapies in Facial Rejuvenation: Insights into PRP, Exosomes, Polynucleotides, and NCTF",
+        "source": "Facial Plast Surg",
+        "date": "2026-12-17",
+        "authors": "Raina A, Shah S, Joshi A",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43154196/",
+        "doi": "10.1055/a-3023-7614"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43119034",
+        "title": "Diagnosis, Management, and Long-term Outcomes of Hirschsprung Disease: A Systematic Review and Guideline from the European Pediatric Surgeons' Association Evidence and Guidelines Committee",
+        "source": "Eur J Pediatr Surg",
+        "date": "2026-12-16",
+        "authors": "Söderström L, Lauriti G, Morini F et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43119034/",
+        "doi": "10.1055/a-3013-1374"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43192187",
+        "title": "Architecturally Tunable Granular Hydrogels for Injectable, Chondrocyte-Instructive Cartilage Repair",
+        "source": "Biofabrication",
+        "date": "2026-12-15",
+        "authors": "Atwal A, Mahnavi A, Snow M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43192187/",
+        "doi": "10.1088/1758-5090/aeced1"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43187395",
+        "title": "First decompensation as a dynamic predictor of survival in compensated advanced chronic liver disease: individual participant data meta-analysis",
+        "source": "Gut",
+        "date": "2026-12-14",
+        "authors": "Rodrigues SG, D'Amico G, Tripathi D et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43187395/",
+        "doi": "10.1136/gutjnl-2026-338272"
+      },
       {
         "kind": "paper",
         "id": "PMID 43171730",
@@ -65,13 +105,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43154196",
-        "title": "Emerging Biologic Therapies in Facial Rejuvenation: Insights into PRP, Exosomes, Polynucleotides, and NCTF",
-        "source": "Facial Plast Surg",
-        "date": "2026-12-08",
-        "authors": "Raina A, Shah S, Joshi A",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43154196/",
-        "doi": "10.1055/a-3023-7614"
+        "id": "PMID 43198259",
+        "title": "Enhancing orthopedic implant analytics with machine learning: predictive modeling and subgroup discovery from EBRA migration data",
+        "source": "Comput Methods Programs Biomed",
+        "date": "2026-12-06",
+        "authors": "Ziai S, Putzer D, Thaler M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43198259/",
+        "doi": "10.1016/j.cmpb.2026.109749"
       },
       {
         "kind": "paper",
@@ -92,49 +132,69 @@
         "authors": "Langan R, Whyte E, O'Keeffe S et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43138614/",
         "doi": "10.2196/96082"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43137819",
-        "title": "Minimally invasive versus open surgical repair of spigelian, lumbar, and lateral abdominal wall hernias: A systematic review and meta-analysis",
-        "source": "Hernia",
-        "date": "2026-12-04",
-        "authors": "Lee H, Mulhall CB, Clausen NA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43137819/",
-        "doi": "10.1007/s10029-026-03925-y"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42986224",
-        "title": "BK polyomavirus viraemia after kidney transplantation: incidence, graft survival and its association with urinary tract malignancies",
-        "source": "J Nephrol",
-        "date": "2026-12-04",
-        "authors": "Clince M, O'Donoghue D, Sandys V et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42986224/",
-        "doi": "10.1093/joneph/aajag154"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43137535",
-        "title": "Paradoxical Coronary Carbon Dioxide Embolism During Laparoscopic Hepatic Cyst Marsupialization",
-        "source": "JACC Case Rep",
-        "date": "2026-12-03",
-        "authors": "Coyle M, Blake GJ",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43137535/",
-        "doi": "10.1016/j.jaccas.2026.111783"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43130968",
-        "title": "Evaluating the Role of Tranexamic Acid in Laparoscopic Sleeve Gastrectomy: A Systematic Review and Meta-Analysis of Randomised Controlled Trials",
-        "source": "Obes Surg",
-        "date": "2026-12-03",
-        "authors": "Craughan A, Dunne N, Davey MG et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43130968/",
-        "doi": "10.1007/s11695-026-09068-4"
       }
     ],
     "drug": [
+      {
+        "kind": "paper",
+        "id": "PMID 43193415",
+        "title": "Efficacy and safety of Lebrikizumab is maintained up to 4 years in patients with moderate-to-severe atopic dermatitis: first year of ADlong long-term extension trial",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Weidinger S, Irvine A, Thaçi D et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193415/",
+        "doi": "10.1093/bjd/ljag444.005"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43193406",
+        "title": "Continuous Lebrikizumab treatment improves absolute skin and itch measures in patients who did not achieve protocol-defined response criteria at week 16",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Issa N, Haque A, Hoover W et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193406/",
+        "doi": "10.1093/bjd/ljag444.015"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43193400",
+        "title": "Long-term skin clearance and itch outcomes with upadacitinib in moderate-to-severe atopic dermatitis: week 260 results from the measure up 1 and measure up 2 phase 3 trials",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Irvine AD, Silverberg JI, Bunick CG et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193400/",
+        "doi": "10.1093/bjd/ljag444.001"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43193386",
+        "title": "Achieving low disease activity with Lebrikizumab in patients with moderate-to-severe atopic dermatitis: results from the ADvocate trials at weeks 16 and 52",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Merola JF, Simpson E, Guttman-Yassky E et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193386/",
+        "doi": "10.1093/bjd/ljag444.013"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43193378",
+        "title": "Camoteskimab, a novel anti-IL-18 monoclonal antibody, demonstrates proof-of-concept in atopic dermatitis (AD) in a phase 2a clinical trial",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Silverberg JI, Cardinal M, Ziemba S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193378/",
+        "doi": "10.1093/bjd/ljag444.004"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43193375",
+        "title": "Lebrikizumab dosed every 8 weeks as maintenance provides long-lasting response in patients with moderate-to-severe atopic dermatitis",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Silverberg J, Laquer V, Lio P et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193375/",
+        "doi": "10.1093/bjd/ljag444.006"
+      },
       {
         "kind": "paper",
         "id": "PMID 43138537",
@@ -144,6 +204,16 @@
         "authors": "Kelly PJ, Price C, Lemmens R et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43138537/",
         "doi": "10.1212/WNL.0000000000218827"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43210473",
+        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors",
+        "source": "Alzheimers Dement",
+        "date": "2026-12-01",
+        "authors": "Nguyen TA, e‐DiVA team",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43210473/",
+        "doi": "10.1002/alz71968_004991"
       },
       {
         "kind": "paper",
@@ -184,109 +254,9 @@
         "authors": "Bozkurt B, le Roux CW, Wharton S et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43003106/",
         "doi": "10.1016/S0140-6736(26)02140-9"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42663536",
-        "title": "Extended Follow-up of Botensilimab plus Balstilimab in an Expanded Cohort of Microsatellite-Stable Metastatic Colorectal Cancer without Active Liver Metastases",
-        "source": "Clin Cancer Res",
-        "date": "2026-11-02",
-        "authors": "Schlechter BL, Fakih MG, Tsimberidou AM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42663536/",
-        "doi": "10.1158/1078-0432.CCR-26-1610"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42752531",
-        "title": "PDS0101 With Pembrolizumab in HPV16-Positive Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma: A Phase 2 Nonrandomized Clinical Trial",
-        "source": "JAMA Oncol",
-        "date": "2026-11-01",
-        "authors": "Weiss J, Kaczmar J, Chintakuntlawar A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42752531/",
-        "doi": "10.1001/jamaoncol.2026.3492"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42528312",
-        "title": "An Internet-Based Cognitive-Behavioral Program, With Telephone Support, Improves Pain, Disability and Emotional Well-Being in Adults With Chronic Pain: Randomized Controlled Trial of the Pain Course With 2-Year Follow-Up",
-        "source": "Clin J Pain",
-        "date": "2026-11-01",
-        "authors": "Navin C, Dear BF, Bisby MA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42528312/",
-        "doi": "10.1097/AJP.0000000000001409"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42933458",
-        "title": "First-line pembrolizumab versus carboplatin plus paclitaxel in participants with mismatch repair-deficient advanced or recurrent endometrial cancer (KEYNOTE-C93/GOG-3064/ENGOT-en15): interim analysis of a multicentre, open-label, randomised, active-comparator controlled, phase 3 trial",
-        "source": "Lancet",
-        "date": "2026-10-26",
-        "authors": "Slomovitz BM, Zhu J, Yin R et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42933458/",
-        "doi": "10.1016/S0140-6736(26)02095-7"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42915009",
-        "title": "Remibrutinib versus teriflunomide in relapsing multiple sclerosis (REMODEL-1 and REMODEL-2): two randomised, phase 3 trials",
-        "source": "Lancet",
-        "date": "2026-10-23",
-        "authors": "Wiendl H, Bermel R, Airas L et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42915009/",
-        "doi": "10.1016/S0140-6736(26)02058-1"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42911185",
-        "title": "Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis",
-        "source": "N Engl J Med",
-        "date": "2026-10-22",
-        "authors": "Rizk DV, Barratt J, Suzuki Y et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42911185/",
-        "doi": "10.1056/NEJMoa2609127"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42838477",
-        "title": "Design and baseline characteristics of the CagriSema cardiovascular outcomes trial (REDEFINE 3)",
-        "source": "Am Heart J",
-        "date": "2026-10-06",
-        "authors": "Cavender MA, Jastreboff AM, Cheng AYY et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42838477/",
-        "doi": "10.1016/j.ahj.2026.107626"
       }
     ],
     "disease": [
-      {
-        "kind": "paper",
-        "id": "PMID 43178010",
-        "title": "Age of onset of hospital-presenting self-harm among young people in Ireland (2015-2019): A national registry study",
-        "source": "JCPP Adv",
-        "date": "2026-12-10",
-        "authors": "Wiggin D, McMahon E, McNicholas F et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43178010/",
-        "doi": "10.1002/jcv2.70194"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43167510",
-        "title": "Mild Cognitive Impairment in Hypertensive Patients with Atrial Fibrillation: Does Anticoagulation Regimen Matter?",
-        "source": "High Blood Press Cardiovasc Prev",
-        "date": "2026-12-10",
-        "authors": "Visco V, Fucile I, Loria F et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43167510/",
-        "doi": "10.1007/s40292-026-00839-9"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43164235",
-        "title": "Effect of pretreatment with antiseizure medication on the incidence of postattenuation neurologic signs in cats undergoing surgical attenuation of single congenital portosystemic shunts: 121 cases (2007-2023)",
-        "source": "Vet Surg",
-        "date": "2026-12-10",
-        "authors": "Otero Balda I, Selmic LE, Stamenova P et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43164235/",
-        "doi": "10.1111/vsu.70196"
-      },
       {
         "kind": "paper",
         "id": "PMID 43148112",
@@ -316,6 +286,16 @@
         "authors": "Sugrue DD, Eddershaw C, Ryan F et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43064572/",
         "doi": "10.1016/j.urolonc.2026.10.015"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43085019",
+        "title": "Prognostic implications of angiography-derived radial wall strain in physiologically deferred non-flow limiting coronary lesions",
+        "source": "Atherosclerosis",
+        "date": "2026-11-19",
+        "authors": "Fezzi S, Sgreva S, Huang J et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43085019/",
+        "doi": "10.1016/j.atherosclerosis.2026.121960"
       },
       {
         "kind": "paper",
@@ -359,6 +339,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 42994381",
+        "title": "Structural brain age trajectories in antipsychotic-naive first episode psychosis",
+        "source": "Schizophr Res",
+        "date": "2026-11-06",
+        "authors": "Roig-Herrero A, Francey SM, O'Donoghue B et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42994381/",
+        "doi": "10.1016/j.schres.2026.10.020"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42970911",
         "title": "Artificial intelligence-enabled interventions for smoking cessation: a systematic review and meta-analysis of randomised controlled trials",
         "source": "Int J Med Inform",
@@ -366,6 +356,16 @@
         "authors": "Adebisi YA, Alhur AA, Ogunkola IO et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42970911/",
         "doi": "10.1016/j.ijmedinf.2026.106788"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42945505",
+        "title": "Modeling the U.S. National Burden of Severe Hemolytic Disease of the Fetus and Newborn",
+        "source": "Obstet Gynecol",
+        "date": "2026-10-27",
+        "authors": "Abels EA, Louie JZ, Jacobs JW et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42945505/",
+        "doi": "10.1097/AOG.0000000000006447"
       },
       {
         "kind": "paper",
@@ -381,6 +381,17 @@
     "trials": [
       {
         "kind": "trial",
+        "id": "NCT07999797",
+        "title": "Study Of Ivonescimab In Neoadjuvant Treatment For Non-small Cell Lung Cancer Patients",
+        "source": "Fundación GECP",
+        "date": "2026-12-15",
+        "phase": "Phase 2",
+        "conditions": "Non Small Cell Lung Cancer (NSCLC), Stage II Non-small Cell Lung Cancer, Stage IIIA Non-small Cell Lung Cancer",
+        "intervention": "Ivonescimab Combined With Chemotherapy",
+        "url": "https://clinicaltrials.gov/study/NCT07999797"
+      },
+      {
+        "kind": "trial",
         "id": "NCT07977190",
         "title": "A Phase 3 Trial Comparing Ramantamig-D Versus DVRd + HDT + ASCT + DR in Participants With Newly Diagnosed Multiple Myeloma Who Are Transplant Eligible (TRIlogy-6)",
         "source": "European Myeloma Network B.V.",
@@ -389,6 +400,17 @@
         "conditions": "Multiple Myeloma (MM)",
         "intervention": "Ramantamig, Bortezomib",
         "url": "https://clinicaltrials.gov/study/NCT07977190"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07559175",
+        "title": "A Study to Evaluate Safety and Explore Efficacy of New Lipase NHS7108 in Adult Participants With Exocrine Pancreatic Insufficiency.",
+        "source": "Aimmune Nestlé Health Science US R&D, LLC",
+        "date": "2026-11-24",
+        "phase": "Phase 2",
+        "conditions": "Exocrine Pancreatic Insufficiency (EPI), Cystic Fibrosis (CF), Pancreatic Enzyme Abnormality",
+        "intervention": "NHS7108, Zenpep®",
+        "url": "https://clinicaltrials.gov/study/NCT07559175"
       },
       {
         "kind": "trial",
@@ -422,17 +444,6 @@
         "conditions": "Non-small Cell Lung Cancer",
         "intervention": "Divarasib, Pembrolizumab",
         "url": "https://clinicaltrials.gov/study/NCT07541170"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07559175",
-        "title": "A Study to Evaluate Safety and Explore Efficacy of New Lipase NHS7108 in Adult Participants With Exocrine Pancreatic Insufficiency.",
-        "source": "Aimmune Nestlé Health Science US R&D, LLC",
-        "date": "2026-10-01",
-        "phase": "Phase 2",
-        "conditions": "Exocrine Pancreatic Insufficiency (EPI), Cystic Fibrosis (CF), Pancreatic Enzyme Abnormality",
-        "intervention": "NHS7108, Zenpep®",
-        "url": "https://clinicaltrials.gov/study/NCT07559175"
       },
       {
         "kind": "trial",
@@ -499,17 +510,6 @@
         "conditions": "Carcinoma, Non-Small-Cell Lung, Lung Cancer (NSCLC)",
         "intervention": "PF-08634404, Chemotherapy Regimen 1",
         "url": "https://clinicaltrials.gov/study/NCT07489066"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07106632",
-        "title": "Optimising Adjuvant Chemotherapy Prescription in Young Patients With Hormone-dependent Breast Cancer Using Genomic Tests",
-        "source": "UNICANCER",
-        "date": "2026-06-26",
-        "phase": "Phase 3",
-        "conditions": "Early Breast Cancer, Premenopausal Breast Cancer, HR+/HER2- Breast Cancer",
-        "intervention": "test-directed treatment: allocated treatment will depend on the PAM50 score result (centrally assessed) : chemo-endocrine therapy or endocrine therapy alone, In the control arm, the treatment will be as standard of care : chemo-endocrine therapy",
-        "url": "https://clinicaltrials.gov/study/NCT07106632"
       }
     ]
   }

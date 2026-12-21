@@ -1,18 +1,48 @@
 {
-  "updatedAt": "2026-12-14T05:11:00.932Z",
+  "updatedAt": "2026-12-21T04:16:53.745Z",
   "country": "United Arab Emirates",
   "window": {
-    "from": "2025-12-14",
-    "to": "2026-12-14"
+    "from": "2025-12-21",
+    "to": "2026-12-21"
   },
   "totals": {
-    "surgery": 182,
-    "drug": 17,
-    "disease": 665,
+    "surgery": 181,
+    "drug": 19,
+    "disease": 669,
     "trials": 17
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43216147",
+        "title": "Early postoperative arthrogenic muscle inhibition is associated with worse patient-reported outcomes two years after total knee arthroplasty",
+        "source": "Knee Surg Sports Traumatol Arthrosc",
+        "date": "2026-12-19",
+        "authors": "Le Guen A, Bérard E, Pailhé R et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43216147/",
+        "doi": "10.1002/ksa.70766"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43214279",
+        "title": "Donor heart preservation fluids: Conventional solutions, emerging strategies, and current evidence",
+        "source": "World J Transplant",
+        "date": "2026-12-18",
+        "authors": "Butt SP, Badiwala M, Anand R et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43214279/",
+        "doi": "10.5500/wjt.124920"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43193637",
+        "title": "Emerging Trends in the Demand and Frequency of Facial Aesthetic Procedures in Adult Men from 2018 to 2023: A Multicenter Retrospective Cohort Study",
+        "source": "Aesthetic Plast Surg",
+        "date": "2026-12-15",
+        "authors": "Colucci L, García PE, Alghoul MS et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193637/",
+        "doi": "10.1007/s00266-026-06469-9"
+      },
       {
         "kind": "paper",
         "id": "PMID 43173102",
@@ -75,26 +105,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43173855",
-        "title": "The Ovarian Cancer Microbiome and Systemic Therapy: Mechanisms, Clinical Evidence, and Translational Perspectives",
-        "source": "Cancers (Basel)",
-        "date": "2026-11-27",
-        "authors": "Ebrahim NAA, Salama RAA, Soliman SMA",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43173855/",
-        "doi": "10.3390/cancers18233806"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43079134",
-        "title": "Clinical outcomes of posterior-stabilized versus cruciate-retaining ANTHEM total knee arthroplasty using imageless robotic-assisted personalized alignment: a retrospective comparative cohort study",
-        "source": "J Robot Surg",
-        "date": "2026-11-25",
-        "authors": "Albelooshi A, Babikir E, Khan ZA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43079134/",
-        "doi": "10.1007/s11701-026-04219-2"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 43157610",
         "title": "Robotic-assisted surgical repair of a recurrent complex sigmoid neovaginal prolapse in Mayer-Rokitansky-Küster-Hauser syndrome type 2: a case report",
         "source": "Int J Surg Case Rep",
@@ -102,16 +112,6 @@
         "authors": "Kanth SH, Shafi A, Younis MU et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43157610/",
         "doi": "10.1097/RC9.0000000000001177"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43076941",
-        "title": "Sonodynamic therapy for malignant brain tumors: a systematic review​ of preclinical and early clinical evidence",
-        "source": "J Neurooncol",
-        "date": "2026-11-24",
-        "authors": "Shahabinejad E, Pourfridoni M, Shakoeizadeh A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43076941/",
-        "doi": "10.1007/s11060-026-05848-1"
       },
       {
         "kind": "paper",
@@ -135,6 +135,26 @@
       }
     ],
     "drug": [
+      {
+        "kind": "paper",
+        "id": "PMID 43193446",
+        "title": "Efficacy of amlitelimab in improving hand eczema in moderate-to-severe atopic dermatitis: results from COAST-1, COAST-2, and SHORE phase 3 trials",
+        "source": "Br J Dermatol",
+        "date": "2026-12-16",
+        "authors": "Stein Gold L, Merola JF, Bunick CG et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193446/",
+        "doi": "10.1093/bjd/ljag444.070"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43112881",
+        "title": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials",
+        "source": "Lancet",
+        "date": "2026-11-30",
+        "authors": "Gold LS, Hong HC, Simpson E et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43112881/",
+        "doi": "10.1016/S0140-6736(26)01499-6"
+      },
       {
         "kind": "paper",
         "id": "PMID 42945979",
@@ -234,29 +254,59 @@
         "authors": "Khalifa HA, Heneidy WE, Abdelrazek M et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42394542/",
         "doi": "10.23736/S1973-9087.26.09398-6"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42155424",
-        "title": "Plant-dominant low-protein diet versus standard care in adults with chronic kidney disease stages 3-5: A randomized controlled trial protocol",
-        "source": "Nutr Res",
-        "date": "2026-04-22",
-        "authors": "Kharma JA, Sultan R, Rizk R et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42155424/",
-        "doi": "10.1016/j.nutres.2026.04.004"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 41987188",
-        "title": "Clinical, radiographic and histomorphometric assessment of the effects of melatonin gel mixed with a xenograft in augmentation of the maxillary sinus: a randomized controlled clinical trial",
-        "source": "BMC Oral Health",
-        "date": "2026-04-16",
-        "authors": "ElSholkamy M, Makawi DM, ElKhateeb SM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41987188/",
-        "doi": "10.1186/s12903-026-08201-0"
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43205505",
+        "title": "Clinical Impact of Pathological Tumor Size Reporting Near Treatment Thresholds in Breast Cancer",
+        "source": "Mod Pathol",
+        "date": "2026-12-17",
+        "authors": "Yalavaç P, Kain ZE, Kwakkenbos K et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43205505/",
+        "doi": "10.1016/j.modpat.2026.101131"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43199181",
+        "title": "Understanding stigma in rare genetic diseases as a pathway to patient empowerment: lessons from Fabry disease",
+        "source": "J Med Genet",
+        "date": "2026-12-16",
+        "authors": "Laney D, Germain DP, Pavlou M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43199181/",
+        "doi": "10.1136/jmg-2026-111920"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43193747",
+        "title": "Epidemiological surveillance and molecular characterization of A(H9N2) avian influenza viruses in Egyptian live bird markets",
+        "source": "Vet Res Commun",
+        "date": "2026-12-16",
+        "authors": "El Sayes M, Moatasim Y, Gomaa M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43193747/",
+        "doi": "10.1007/s11259-026-11679-2"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43190181",
+        "title": "Photocatalytic degradation and RSM-based process optimization for polystyrene upcycling into value-added organic compounds",
+        "source": "RSC Adv",
+        "date": "2026-12-14",
+        "authors": "Rehman A, Ashraf R, Majeed A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43190181/",
+        "doi": "10.1039/d6ra10259j"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43181676",
+        "title": "Same-Day Discharge After Metabolic Bariatric Surgery: A Critical Appraisal and Procedure-Stratified Meta-Analysis of Comparative Evidence",
+        "source": "Obes Surg",
+        "date": "2026-12-13",
+        "authors": "Hindawi MD, Cohen RV, Wafa A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43181676/",
+        "doi": "10.1007/s11695-026-09009-1"
+      },
       {
         "kind": "paper",
         "id": "PMID 43180975",
@@ -289,66 +339,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43163818",
-        "title": "Green synthesis, cytotoxic activity, and AI-assisted identification of novel 1,2,3-triazole diamide hybrids as potential dual ADORA3/MAPK-14 modulators",
-        "source": "RSC Adv",
-        "date": "2026-12-09",
-        "authors": "Ashour HF, Darwish KM, Selim KB et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43163818/",
-        "doi": "10.1039/d6ra07853b"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43173768",
-        "title": "Beyond the Extremity: Exploring Spinal Contributions to Peripheral Pain: A Narrative Review",
-        "source": "Healthcare (Basel)",
-        "date": "2026-12-07",
-        "authors": "El Melhat AM, Saab IM, Youssef ASA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43173768/",
-        "doi": "10.3390/healthcare14234234"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43148590",
-        "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023",
-        "source": "Lancet Rheumatol",
-        "date": "2026-12-07",
-        "authors": "GBD 2023 Low Back Pain Collaborators",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43148590/",
-        "doi": "10.1016/S2665-9913(26)00281-X"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43126432",
-        "title": "Prevalence of enlarged perivascular spaces in cerebral small vessel disease: a systematic review and meta-analysis across geographic regions",
-        "source": "Exp Neurol",
-        "date": "2026-12-02",
-        "authors": "Hein ZM, Shantakumari N, Mohamad Ghazali M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43126432/",
-        "doi": "10.1016/j.expneurol.2026.116119"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43123318",
-        "title": "Postbiotics and microbiota-derived metabolites as future anti-inflammatory drugs: from plant molecules to microbial effectors",
-        "source": "Arch Microbiol",
-        "date": "2026-12-02",
-        "authors": "Chaitanya MVNL, Dhiman K, Patel M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43123318/",
-        "doi": "10.1007/s00203-026-05358-8"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43118987",
-        "title": "Global, regional, and national dengue burden, 1990-2023: a systematic analysis from the Global Burden of Disease Study 2023",
-        "source": "Lancet Infect Dis",
-        "date": "2026-12-01",
-        "authors": "GBD 2023 Dengue Collaborators",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43118987/",
-        "doi": "10.1016/S1473-3099(26)00528-1"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 43020195",
         "title": "Dynamics of a vector-host epidemic model with generalized nonlinear incidence functions and distinct dispersal kernels",
         "source": "Math Biosci",
@@ -376,6 +366,16 @@
         "authors": "Agarwal N, Bulanov N, Reddy S et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43163890/",
         "doi": "10.1016/j.ekir.2026.107165"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42962323",
+        "title": "Spatiotemporal evolution of SARS-CoV-2 Omicron variant and its lineages in India: Insights from geographic zone-based phylogenomics",
+        "source": "Virology",
+        "date": "2026-10-16",
+        "authors": "Nair SSD, Wasimuddin, Bhaskar Y et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42962323/",
+        "doi": "10.1016/j.virol.2026.111103"
       }
     ],
     "trials": [

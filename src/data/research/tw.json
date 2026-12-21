@@ -1,15 +1,15 @@
 {
-  "updatedAt": "2026-12-14T05:11:00.932Z",
+  "updatedAt": "2026-12-21T04:16:53.745Z",
   "country": "Taiwan",
   "window": {
-    "from": "2025-12-14",
-    "to": "2026-12-14"
+    "from": "2025-12-21",
+    "to": "2026-12-21"
   },
   "totals": {
-    "surgery": 689,
-    "drug": 222,
-    "disease": 2442,
-    "trials": 253
+    "surgery": 686,
+    "drug": 224,
+    "disease": 2449,
+    "trials": 255
   },
   "sections": {
     "surgery": [
@@ -76,10 +76,10 @@
       {
         "kind": "paper",
         "id": "PMID 43160560",
-        "title": "Dose- and Timing-stratified Associations of Preoperative Corticosteroid Injections With Retear-related Reoperation After Arthroscopic Rotator Cuff Repair",
+        "title": "Dose- and timing-stratified associations of preoperative corticosteroid injections with retear-related reoperation after arthroscopic rotator cuff repair",
         "source": "Orthop Traumatol Surg Res",
         "date": "2026-12-09",
-        "authors": "Nguyen VT, Kuo YJ, Lien-Chen W et al.",
+        "authors": "Nguyen VT, Kuo YJ, Wu LC et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43160560/",
         "doi": "10.1016/j.otsr.2026.105050"
       },
@@ -125,16 +125,26 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43175504",
-        "title": "Adjunctive Mirabegron and Early Pad-Free Continence After Robot-Assisted Radical Prostatectomy for Localized Prostate Cancer: A Retrospective Cohort Study",
-        "source": "J Clin Med",
-        "date": "2026-12-04",
-        "authors": "Yang MH, Kao CC, Tsao CW et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43175504/",
-        "doi": "10.3390/jcm15239553"
+        "id": "PMID 43192496",
+        "title": "Free and regional flap reconstruction in solid organ transplant recipients receiving maintenance immunosuppression: A descriptive series",
+        "source": "J Plast Reconstr Aesthet Surg",
+        "date": "2026-12-05",
+        "authors": "Cheng KY, Liu EW, Lee JJ et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43192496/",
+        "doi": "10.1016/j.bjps.2026.11.054"
       }
     ],
     "drug": [
+      {
+        "kind": "paper",
+        "id": "PMID 43198042",
+        "title": "Sevabertinib and Acquired Resistance in HER2-Mutant Non-Small-Cell Lung Cancer",
+        "source": "N Engl J Med",
+        "date": "2026-12-17",
+        "authors": "Le X, Wu L, Daniele G et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43198042/",
+        "doi": "10.1056/NEJMoa2612603"
+      },
       {
         "kind": "paper",
         "id": "PMID 43159767",
@@ -217,16 +227,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 42951461",
-        "title": "A pilot study of electromagnetic therapy versus biofeedback-based pelvic floor muscle training for pelvic organ prolapse: A mixed-methods approach",
-        "source": "Taiwan J Obstet Gynecol",
-        "date": "2026-11-01",
-        "authors": "Lin KY, Wang LY, Wu PC et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42951461/",
-        "doi": "10.1016/j.tjog.2026.01.024"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42933458",
         "title": "First-line pembrolizumab versus carboplatin plus paclitaxel in participants with mismatch repair-deficient advanced or recurrent endometrial cancer (KEYNOTE-C93/GOG-3064/ENGOT-en15): interim analysis of a multicentre, open-label, randomised, active-comparator controlled, phase 3 trial",
         "source": "Lancet",
@@ -259,63 +259,33 @@
     "disease": [
       {
         "kind": "paper",
-        "id": "PMID 43179894",
-        "title": "Surgery-based versus radiotherapy-based initial treatment for T1-T3 external auditory canal squamous cell carcinoma: a retrospective multicenter target trial emulation",
-        "source": "Oral Oncol",
-        "date": "2026-12-12",
-        "authors": "Wu CN, Chen WC, Wang YM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43179894/",
-        "doi": "10.1016/j.oraloncology.2026.108267"
+        "id": "PMID 43216318",
+        "title": "Association of SGLT2 inhibitor use with risk of new-onset autoimmune diseases in type 2 diabetes: A target trial emulation study",
+        "source": "J Autoimmun",
+        "date": "2026-12-19",
+        "authors": "Hung CH, Weng SE, Kuo CY et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43216318/",
+        "doi": "10.1016/j.jaut.2026.103681"
       },
       {
         "kind": "paper",
-        "id": "PMID 43179145",
-        "title": "One drug class, fourteen immune-mediated diseases, and liver outcomes almost never registered before results: a cross-sectional analysis of 162 registered trials of Bruton tyrosine kinase inhibitors",
-        "source": "Acta Clin Belg",
-        "date": "2026-12-12",
-        "authors": "Wang YH",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43179145/",
-        "doi": "10.1080/17843286.2026.2777696"
+        "id": "PMID 43211991",
+        "title": "Sodium-Glucose Cotransporter 2 Inhibitor Use and Incident Thyroid Cancer in Patients with Type 2 Diabetes: A Matched Cohort Study",
+        "source": "Clin Med (Lond)",
+        "date": "2026-12-19",
+        "authors": "Li YH, Lee IT",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43211991/",
+        "doi": "10.1016/j.clinme.2026.100692"
       },
       {
         "kind": "paper",
-        "id": "PMID 43172622",
-        "title": "Quantitative Assessment of Intracranial Pressure Responses to Different Postural Management After Chronic Subdural Hematoma Surgery: A Randomized Pilot Study",
-        "source": "World Neurosurg",
-        "date": "2026-12-11",
-        "authors": "Chen J, Lang L, Zheng R et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43172622/",
-        "doi": "10.1016/j.wneu.2026.125588"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43171781",
-        "title": "Association between air quality index and risk of skin cancer: A nationwide population-based cohort study",
-        "source": "Cancer Epidemiol",
-        "date": "2026-12-11",
-        "authors": "Li MC, Wu CY, Ho HJ et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43171781/",
-        "doi": "10.1016/j.canep.2026.103303"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43171574",
-        "title": "Motion-Sensing Smart Mattress for Fall Prevention in Inpatient and Long-Term Care Settings: Exploratory Evaluation of Hospital-Wide Implementation in a Community Hospital",
-        "source": "J Med Internet Res",
-        "date": "2026-12-11",
-        "authors": "Lee SC, Wu SL, Yeh HC et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43171574/",
-        "doi": "10.2196/104762"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43170543",
-        "title": "Association between the COVID-19 pandemic period and postoperative delirium following spinal surgery: a quasi-experimental historical cohort study based on data from the TriNetX US Collaborative Network",
-        "source": "J Glob Health",
-        "date": "2026-12-11",
-        "authors": "Yang CH, Tsai SL, Fu KH et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43170543/",
-        "doi": "10.7189/jogh.16.04336"
+        "id": "PMID 43211985",
+        "title": "Patritumab deruxtecan (HER3-DXd) versus platinum-based chemotherapy in EGFR-mutated non-small cell lung cancer previously treated with EGFR tyrosine kinase inhibitor therapy: a randomized phase 3 trial (HERTHENA-Lung02)",
+        "source": "Ann Oncol",
+        "date": "2026-12-18",
+        "authors": "Passaro A, Yu HA, Lim SM et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43211985/",
+        "doi": "10.1016/j.annonc.2026.12.005"
       },
       {
         "kind": "paper",
@@ -329,16 +299,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43166673",
-        "title": "Preoperative GLP-1 Receptor Agonist Use and Postoperative Cognitive Impairment After Surgery in Type 2 Diabetes: A Retrospective Multicenter Cohort Study",
-        "source": "Anaesth Crit Care Pain Med",
-        "date": "2026-12-10",
-        "authors": "Lin CL, Lin KC, Yu JM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43166673/",
-        "doi": "10.1016/j.accpm.2026.102013"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 43131460",
         "title": "Association Between Early In-Patient Laxative Use and Poststroke Mortality: A Real-World Nationwide Cohort Study From Taiwan",
         "source": "Neurology",
@@ -346,6 +306,26 @@
         "authors": "Lu CA, Oh JW, Wei CJ et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43131460/",
         "doi": "10.1212/WNL.0000000000218881"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43182538",
+        "title": "Factors associated with public-access defibrillator use in public venues: a retrospective registry-based study with field assessments",
+        "source": "Resusc Plus",
+        "date": "2026-11-26",
+        "authors": "Kang CW, Chen YJ, Chen CY et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43182538/",
+        "doi": "10.1016/j.resplu.2026.101570"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43111009",
+        "title": "Risk of herpes zoster among patients with inflammatory bowel disease: A nationwide population-based cohort study in Taiwan",
+        "source": "J Infect Public Health",
+        "date": "2026-11-23",
+        "authors": "Tsai MJ, Kuo TH, Lai HC et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43111009/",
+        "doi": "10.1016/j.jiph.2026.103438"
       },
       {
         "kind": "paper",
@@ -359,13 +339,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43050900",
-        "title": "Novel diagnostic proteomic biomarkers for stages II and III colorectal cancer",
-        "source": "Biochem Biophys Res Commun",
-        "date": "2026-11-13",
-        "authors": "Chen PH, Lee CT, Chen CJ et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43050900/",
-        "doi": "10.1016/j.bbrc.2026.154886"
+        "id": "PMID 43182337",
+        "title": "Re-emergence of acute hepatitis A with marked sex and age disparities: a national surveillance analysis, Taiwan, 2022-2026",
+        "source": "IJID Reg",
+        "date": "2026-11-20",
+        "authors": "Chiang WL, Wang WY, Chang YW",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43182337/",
+        "doi": "10.1016/j.ijregi.2026.101069"
       },
       {
         "kind": "paper",
@@ -376,9 +356,51 @@
         "authors": "GBD 2023 Gallbladder and Biliary Disease Collaborators",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42982068/",
         "doi": "10.1016/S2468-1253(26)00259-1"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42950641",
+        "title": "Self-reported disease management knowledge by cardiac rehabilitation use multinationally and its correlates",
+        "source": "Patient Educ Couns",
+        "date": "2026-10-25",
+        "authors": "Shaubnaum SS, Grace SL, Farias MSQ et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42950641/",
+        "doi": "10.1016/j.pec.2026.110366"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42906844",
+        "title": "The impact of glucagon-like peptide-1 receptor agonists on post-anesthetic pulmonary and gastrointestinal adverse events: a target trial emulation using multinational database",
+        "source": "Am J Med",
+        "date": "2026-10-21",
+        "authors": "Chen SS, Lin TT, Chiang YL et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42906844/",
+        "doi": "10.1016/j.amjmed.2026.09.033"
       }
     ],
     "trials": [
+      {
+        "kind": "trial",
+        "id": "NCT07976410",
+        "title": "An Interventional Study to Evaluate the Safety and Efficacy of Osimertinib in Combination With Anti-cancer Agents in Participants With Metastatic EGFR-mutated NSCLC Whose Disease Has Progressed on Prior Osimertinib in Combination With Chemotherapy",
+        "source": "AstraZeneca",
+        "date": "2026-12-18",
+        "phase": "Phase 2",
+        "conditions": "Non-small Cell Lung Cancer",
+        "intervention": "Osimertinib, Dato-DXd",
+        "url": "https://clinicaltrials.gov/study/NCT07976410"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07968220",
+        "title": "A Study to Investigate Safety and Efficacy of Gefurulimab SC Compared With Placebo in Participants Aged ≥18 Years of Age With MGFA Class I MG",
+        "source": "Alexion Pharmaceuticals, Inc.",
+        "date": "2026-12-15",
+        "phase": "Phase 3",
+        "conditions": "Ocular Myasthenia Gravis",
+        "intervention": "Gefurulimab, Placebo",
+        "url": "https://clinicaltrials.gov/study/NCT07968220"
+      },
       {
         "kind": "trial",
         "id": "NCT07789015",
@@ -389,6 +411,17 @@
         "conditions": "Idiopathic Inflammatory Myopathies",
         "intervention": "Placebo, Nerandomilast",
         "url": "https://clinicaltrials.gov/study/NCT07789015"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07908524",
+        "title": "MK-2870-U01 Substudy 1: A Clinical Trial of Sacituzumab Tirumotecan to Treat Prostate Cancer (MK-2870-01A)",
+        "source": "Merck Sharp & Dohme LLC",
+        "date": "2026-12-08",
+        "phase": "Phase 1 / Phase 2",
+        "conditions": "Metastatic Castration-resistant Prostate Cancer",
+        "intervention": "Sacituzumab tirumotecan, Rescue medication",
+        "url": "https://clinicaltrials.gov/study/NCT07908524"
       },
       {
         "kind": "trial",
@@ -425,25 +458,25 @@
       },
       {
         "kind": "trial",
-        "id": "NCT05764928",
-        "title": "Evaluate the Safety and Efficacy of BLEX 404 Oral Liquid Combined With Pemetrexed + Cisplatin Therapy",
-        "source": "Rgene Corporation",
+        "id": "NCT07462819",
+        "title": "A Study to Evaluate the Safety and Tolerability of Intravenous Stemis™ in Elderly Subjects With Mild to Moderate Frailty Syndrome",
+        "source": "Ji Yan Biomedical Co., Ltd.",
         "date": "2026-12-01",
-        "phase": "Phase 1 / Phase 2",
-        "conditions": "Nonsquamous Nonsmall Cell Neoplasm of Lung",
-        "intervention": "BLEX 404",
-        "url": "https://clinicaltrials.gov/study/NCT05764928"
+        "phase": "Phase 1",
+        "conditions": "Frailty Syndrome",
+        "intervention": "Stemis™, Normal Saline",
+        "url": "https://clinicaltrials.gov/study/NCT07462819"
       },
       {
         "kind": "trial",
-        "id": "NCT07369791",
-        "title": "Nivolumab Plus Relatlimab and Gemcitabine/Cisplatin as First-Line Treatment in Advanced Biliary Tract Cancer.",
-        "source": "National Health Research Institutes, Taiwan",
+        "id": "NCT08004061",
+        "title": "Safety and Tolerability of AC-1101 Topical Gel in Mild-to-Moderate Alopecia Areata",
+        "source": "TWi Biotechnology, Inc.",
         "date": "2026-12-01",
         "phase": "Phase 2",
-        "conditions": "Advanced Biliary Tract Cancer(BTC)",
-        "intervention": "Nivolumab, Gemcitabine",
-        "url": "https://clinicaltrials.gov/study/NCT07369791"
+        "conditions": "Alopecia Areata(AA)",
+        "intervention": "AC-1101 (Tofacitinib Topical Gel 2%)",
+        "url": "https://clinicaltrials.gov/study/NCT08004061"
       },
       {
         "kind": "trial",
@@ -469,47 +502,14 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07462819",
-        "title": "A Study to Evaluate the Safety and Tolerability of Intravenous Stemis™ in Elderly Subjects With Mild to Moderate Frailty Syndrome",
-        "source": "Ji Yan Biomedical Co., Ltd.",
+        "id": "NCT07369791",
+        "title": "Nivolumab Plus Relatlimab and Gemcitabine/Cisplatin as First-Line Treatment in Advanced Biliary Tract Cancer.",
+        "source": "National Health Research Institutes, Taiwan",
         "date": "2026-12-01",
-        "phase": "Phase 1",
-        "conditions": "Frailty Syndrome",
-        "intervention": "Stemis™, Normal Saline",
-        "url": "https://clinicaltrials.gov/study/NCT07462819"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07871214",
-        "title": "A Study to Assess The Safety and Tolerability of Pumitamig-Based Therapy Administered Before Surgery in Participants With Early-Stage Non-Small Cell Lung Cancer (ROSETTA Lung-220)",
-        "source": "Bristol-Myers Squibb",
-        "date": "2026-11-30",
         "phase": "Phase 2",
-        "conditions": "Early-Stage Non-Small Cell Lung Cancer",
-        "intervention": "Pumitamig, Carboplatin",
-        "url": "https://clinicaltrials.gov/study/NCT07871214"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07876128",
-        "title": "A Clinical Trial of MK-2750 in Participants With Advanced Solid Tumors (MK-2750-002)",
-        "source": "Merck Sharp & Dohme LLC",
-        "date": "2026-11-30",
-        "phase": "Phase 1 / Phase 2",
-        "conditions": "Advanced Solid Tumors, Malignant Neoplasm",
-        "intervention": "MK-2750, 5-HT3 serotonin receptor antagonist",
-        "url": "https://clinicaltrials.gov/study/NCT07876128"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07441408",
-        "title": "Long-term Extension Study to Evaluate Safety and Tolerability of Admilparant in Participants With Pulmonary Fibrosis",
-        "source": "Bristol-Myers Squibb",
-        "date": "2026-11-12",
-        "phase": "Phase 3",
-        "conditions": "Pulmonary Fibrosis",
-        "intervention": "BMS-986278",
-        "url": "https://clinicaltrials.gov/study/NCT07441408"
+        "conditions": "Advanced Biliary Tract Cancer(BTC)",
+        "intervention": "Nivolumab, Gemcitabine",
+        "url": "https://clinicaltrials.gov/study/NCT07369791"
       }
     ]
   }

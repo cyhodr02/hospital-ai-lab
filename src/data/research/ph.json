@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-14T05:11:00.932Z",
+  "updatedAt": "2026-12-21T04:16:53.745Z",
   "country": "Philippines",
   "window": {
-    "from": "2025-12-14",
-    "to": "2026-12-14"
+    "from": "2025-12-21",
+    "to": "2026-12-21"
   },
   "totals": {
     "surgery": 73,
@@ -259,6 +259,16 @@
     "disease": [
       {
         "kind": "paper",
+        "id": "PMID 42901760",
+        "title": "Admission functional status and selection for surgical evacuation as an adjunct to middle meningeal artery embolisation for chronic subdural haematoma: the MESH registry",
+        "source": "J Neurol Neurosurg Psychiatry",
+        "date": "2026-12-14",
+        "authors": "Essibayi MA, DeMessie B, Salim H et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42901760/",
+        "doi": "10.1136/jnnp-2026-339968"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43181407",
         "title": "The need for a neonatal bilirubin screening program in the Philippines",
         "source": "Semin Perinatol",
@@ -286,6 +296,16 @@
         "authors": "Aslan T, Neto GAM, de Souza AC et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43164085/",
         "doi": "10.1161/STROKEAHA.126.057043"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43160833",
+        "title": "Discordance between HbA1c and glucose tests for the diagnosis of pre-diabetes in a Filipino-American cohort",
+        "source": "BMJ Open Diabetes Res Care",
+        "date": "2026-12-09",
+        "authors": "Mercado MEP, Kim S, Cutiongco Dela Paz EM et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43160833/",
+        "doi": "10.1136/bmjdrc-2026-006315"
       },
       {
         "kind": "paper",
@@ -339,6 +359,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43208896",
+        "title": "Factors associated with hospitalization, healthcare utilization, and costs among patients with tuberculosis in Indonesia: a universal health coverage/BPJS-K claims-based study",
+        "source": "Glob Health Action",
+        "date": "2026-12-01",
+        "authors": "Firmansyah Y, Ernawati E, Sari T et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43208896/",
+        "doi": "10.1080/16549716.2026.2775291"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43159086",
         "title": "Pregnancy, Peripartum, and Neonatal Outcomes in Women With Myasthenia Gravis",
         "source": "JAMA Netw Open",
@@ -346,36 +376,6 @@
         "authors": "Breiner A, Matic A, Talarico R et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43159086/",
         "doi": "10.1001/jamanetworkopen.2026.48078"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43133710",
-        "title": "Burden of Respiratory Syncytial Virus Among Filipino Children Aged < 24 Months in Comparison With Influenza and SARS-CoV-2: May 2022-April 2024",
-        "source": "Influenza Other Respir Viruses",
-        "date": "2026-12-01",
-        "authors": "Calaor-Morin J, Arguelles VL, Bocaling CA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43133710/",
-        "doi": "10.1111/irv.70373"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43118987",
-        "title": "Global, regional, and national dengue burden, 1990-2023: a systematic analysis from the Global Burden of Disease Study 2023",
-        "source": "Lancet Infect Dis",
-        "date": "2026-12-01",
-        "authors": "GBD 2023 Dengue Collaborators",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43118987/",
-        "doi": "10.1016/S1473-3099(26)00528-1"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43115258",
-        "title": "The relationship between interleukin-10 and spontaneous preterm birth with intact membranes: A systematic review",
-        "source": "Pregnancy (Hoboken)",
-        "date": "2026-11-29",
-        "authors": "Harrington B, Selim J, Perias GAS et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43115258/",
-        "doi": "10.1002/pmf2.70501"
       }
     ],
     "trials": [
@@ -436,17 +436,6 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07753993",
-        "title": "A Study to Investigate Outcomes With Elecoglipron Compared With Placebo in Adult Participants With Chronic Kidney Disease.",
-        "source": "AstraZeneca",
-        "date": "2026-08-21",
-        "phase": "Phase 3",
-        "conditions": "Chronic Kidney Disease",
-        "intervention": "Elecoglipron, Placebo",
-        "url": "https://clinicaltrials.gov/study/NCT07753993"
-      },
-      {
-        "kind": "trial",
         "id": "NCT07775404",
         "title": "A Study to Investigate the Efficacy and Safety of Elecoglipron in Asian Participants With Obesity or Overweight With or Without Type 2 Diabetes Mellitus",
         "source": "AstraZeneca",
@@ -455,6 +444,17 @@
         "conditions": "Obesity, Overweight",
         "intervention": "Elecoglipron, Placebo",
         "url": "https://clinicaltrials.gov/study/NCT07775404"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07753993",
+        "title": "A Study to Investigate Outcomes With Elecoglipron Compared With Placebo in Adult Participants With Chronic Kidney Disease.",
+        "source": "AstraZeneca",
+        "date": "2026-08-21",
+        "phase": "Phase 3",
+        "conditions": "Chronic Kidney Disease",
+        "intervention": "Elecoglipron, Placebo",
+        "url": "https://clinicaltrials.gov/study/NCT07753993"
       },
       {
         "kind": "trial",
