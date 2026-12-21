@@ -22,25 +22,6 @@ const proposals = [
   },
 ];
 
-// 화면의 '자주 묻는 질문'과 구조화 데이터가 같은 문장을 쓴다. 답은 인포그래픽에 있는 내용만 적는다.
-const faq = [
-  [
-    "번아웃 회복 검진은 어떤 구상인가요?",
-    "오전에 번아웃 회복 검진을 하고 오후에 휴대폰 없는 회복 프로그램을 한 뒤, 4주 후 다시 재는 B2B 검진 상품 기획안입니다."
-  ],
-  [
-    "폰 없는 1일 프로그램은 어떻게 진행되나요?",
-    "점심때 휴대폰을 맡기고 숲길 걷기, 호흡·이완 훈련, 검진센터 로비의 오프라인 라운지를 거쳐 18시 30분에 돌려받는 일정입니다."
-  ],
-  [
-    "기업에는 개인 검진 결과가 전달되나요?",
-    "아니요. 기획안은 개인 결과를 제공하지 않고 참여자 전체의 통계와 4주 후 변화만 드리는 방식입니다."
-  ],
-  [
-    "지금 신청할 수 있는 상품인가요?",
-    "아니요. 제안 단계의 구상이며 실제 운영 중인 상품이 아닙니다."
-  ]
-];
 const site = 'https://hospital-ai-lab.com';
 const ld = JSON.stringify({
   '@context': 'https://schema.org',
@@ -48,10 +29,6 @@ const ld = JSON.stringify({
     {
       '@type': 'ItemList',
       itemListElement: proposals.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.title, url: site + p.href })),
-    },
-    {
-      '@type': 'FAQPage',
-      mainEntity: faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })),
     },
   ],
 });
@@ -79,13 +56,6 @@ const ld = JSON.stringify({
         </li>
       ))}
     </ul>
-    <h2>자주 묻는 질문</h2>
-    {faq.map(([q, a]) => (
-      <>
-        <h3>{q}</h3>
-        <p>{a}</p>
-      </>
-    ))}
     <p>병원 업무에 쓸 AI 도구를 찾는다면 <a href={withBase('/ai-tools/')}>AI 도구 검색</a>을 써 보세요.</p>
     <p class="note">기획안은 제안 단계의 구상이며 실제 운영 중인 상품이 아닙니다. 구성·내용·표현의 지적재산권은 작성자에게 있습니다.</p>
   </div>
