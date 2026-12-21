@@ -1,13 +1,8 @@
 {
-  "checkedAt": "2026-12-20T19:26:38.008Z",
+  "checkedAt": "2026-12-21T19:29:40.109Z",
   "total": 89,
-  "ok": 88,
-  "unknown": 1,
-  "unknownList": [
-    {
-      "url": "https://medicalxpress.com/news/2026-10-chatbot-doctors-struggling-ai-health.html",
-      "status": 0
-    }
-  ],
+  "ok": 89,
+  "unknown": 0,
+  "unknownList": [],
   "dead": []
 }
