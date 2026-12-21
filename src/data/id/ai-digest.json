@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-21T02:59:34.051Z",
+  "updatedAt": "2026-12-21T07:31:58.719Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Agen Bertindak di Luar Kendali, OpenAI Stop Eksperimen",
+      "link": "https://www.cnnindonesia.com/teknologi/20261221103009-192-1441258/agen-bertindak-di-luar-kendali-openai-stop-eksperimen",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-21T06:35:00.000Z"
+    },
+    {
+      "title": "ChatGPT Kini Hadir di Apple Watch, Simak 3 Fitur Utama Asisten AI Dot",
+      "link": "https://mediaindonesia.com/teknologi/969753/chatgpt-kini-hadir-di-apple-watch-simak-3-fitur-utama-asisten-ai-dot",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-21T06:34:00.000Z"
+    },
+    {
+      "title": "Mengenal Artex: Senjata AI Open-Source yang Ancam Keamanan Siber Global",
+      "link": "https://mediaindonesia.com/teknologi/969692/mengenal-artex-senjata-ai-open-source-yang-ancam-keamanan-siber-global",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-21T03:54:00.000Z"
+    },
+    {
+      "title": "ChatGPT Skydive Kini Bisa Dicoba Gratis, AI Bisa Kendalikan Komputer",
+      "link": "https://inet.detik.com/cyberlife/d-8806869/chatgpt-skydive-kini-bisa-dicoba-gratis-ai-bisa-kendalikan-komputer",
+      "source": "detikINET",
+      "pubDate": "2026-12-21T03:45:14.000Z"
+    },
+    {
+      "title": "Manufaktur Cerdas Integrasi ERP dan AI untuk Daya Saing",
+      "link": "https://mediaindonesia.com/teknologi/969704/manufaktur-cerdas-integrasi-erp-dan-ai-untuk-daya-saing",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-21T03:34:00.000Z"
+    },
+    {
+      "title": "Taruhan Besar pada Masa Depan Ekonomi AS Terancam Gagal akibat AI",
+      "link": "https://mediaindonesia.com/internasional/969689/taruhan-besar-pada-masa-depan-ekonomi-as-terancam-gagal-akibat-ai",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-21T03:23:00.000Z"
+    },
+    {
+      "title": "Ancaman Panoptikon Digital: Integrasi AI dan Pengawasan Massal tanpa Batas",
+      "link": "https://mediaindonesia.com/teknologi/969688/ancaman-panoptikon-digital-integrasi-ai-dan-pengawasan-massal-tanpa-batas",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-21T03:07:00.000Z"
+    },
     {
       "title": "Mengenal Panoptikon: Konsep Pengawasan Total di Era Kecerdasan Buatan",
       "link": "https://mediaindonesia.com/teknologi/969687/mengenal-panoptikon-konsep-pengawasan-total-di-era-kecerdasan-buatan",
@@ -1759,48 +1801,6 @@
       "link": "https://www.cnnindonesia.com/teknologi/20261203162247-192-1434669/chatgpt-perluas-akses-dots-tak-lagi-eksklusif-untuk-pengguna-pro",
       "source": "CNN Indonesia",
       "pubDate": "2026-12-03T12:00:47.000Z"
-    },
-    {
-      "title": "Apple Disebut Pangkas Kuota Siri AI hingga 93 Persen di iOS 27.3, Gemini Jadi Alternatif?",
-      "link": "https://www.liputan6.com/tekno/read/8347620/apple-disebut-pangkas-kuota-siri-ai-hingga-93-persen-di-ios-273-gemini-jadi-alternatif",
-      "source": "Liputan6",
-      "pubDate": "2026-12-03T11:12:42.000Z"
-    },
-    {
-      "title": "Model AI Buatan Anthropic Berhasil Pecahkan Enkripsi, Apa Dampaknya?",
-      "link": "https://www.cnnindonesia.com/teknologi/20261203161352-192-1434665/model-ai-buatan-anthropic-berhasil-pecahkan-enkripsi-apa-dampaknya",
-      "source": "CNN Indonesia",
-      "pubDate": "2026-12-03T11:00:01.000Z"
-    },
-    {
-      "title": "Telkom dan BRIN Kolaborasi Kembangkan AI hingga Komputasi Kuantum untuk Perkuat Kedaulatan Digital",
-      "link": "https://www.liputan6.com/tekno/read/8347849/telkom-dan-brin-kolaborasi-kembangkan-ai-hingga-komputasi-kuantum-untuk-perkuat-kedaulatan-digital",
-      "source": "Liputan6",
-      "pubDate": "2026-12-03T10:14:04.000Z"
-    },
-    {
-      "title": "Telkomsel Siapkan Pelatihan AI untuk UKM Lewat DCE ke-6",
-      "link": "https://uzone.id/telkomsel-siapkan-pelatihan-ai-untuk-ukm-lewat-dce-ke-6",
-      "source": "Uzone",
-      "pubDate": "2026-12-03T09:57:36.000Z"
-    },
-    {
-      "title": "Telkomsel Bikin UKM Melesat Lewat Pemanfaatan AI, Ini Strateginya",
-      "link": "https://inet.detik.com/telecommunication/d-8781821/telkomsel-bikin-ukm-melesat-lewat-pemanfaatan-ai-ini-strateginya",
-      "source": "detikINET",
-      "pubDate": "2026-12-03T09:40:44.000Z"
-    },
-    {
-      "title": "Indonesia Peringkat 29 Indeks AI Dunia, Minat Belajar Keamanan AI Melonjak 569 Persen",
-      "link": "https://www.liputan6.com/tekno/read/8347576/indonesia-peringkat-29-indeks-ai-dunia-minat-belajar-keamanan-ai-melonjak-569-persen",
-      "source": "Liputan6",
-      "pubDate": "2026-12-03T09:09:07.000Z"
-    },
-    {
-      "title": "Pembatasan Chip AI Bisa Hambat Data Center di RI? Ini Kata Telkom",
-      "link": "https://uzone.id/pembatasan-chip-ai-bisa-hambat-data-center-di-ri-ini-kata-telkom",
-      "source": "Uzone",
-      "pubDate": "2026-12-03T09:02:47.000Z"
     }
   ]
 }

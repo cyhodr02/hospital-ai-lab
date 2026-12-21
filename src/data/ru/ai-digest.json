@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-21T02:58:47.894Z",
+  "updatedAt": "2026-12-21T07:31:32.056Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Разработка моделей и регулирование ИИ: опыт банковских моделей и мысли о настоящем",
+      "link": "https://habr.com/ru/articles/1122738/?utm_campaign=1122738&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-21T07:00:59.000Z"
+    },
+    {
+      "title": "Linx Cloud запускает GPU-кластер для развития облачных ИИ-сервисов",
+      "link": "https://www.cnews.ru/news/line/2026-12-21_linx_cloud_zapuskaet_gpu-klaster",
+      "source": "CNews",
+      "pubDate": "2026-12-21T06:32:00.000Z"
+    },
+    {
+      "title": "Одна голова хорошо, а две лучше? Шахматы, дипломатия и предательства ИИ‑агентов",
+      "link": "https://habr.com/ru/articles/1122386/?utm_campaign=1122386&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-21T06:01:54.000Z"
+    },
+    {
+      "title": "Топ-10 ИИ-агентов для бизнеса в 2027 году",
+      "link": "https://habr.com/ru/articles/1122824/?utm_campaign=1122824&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-21T05:08:37.000Z"
+    },
+    {
+      "title": "МТС поддержит якутских разработчиков ИИ-продуктов и поможет найти заказчиков",
+      "link": "https://www.cnews.ru/news/line/2026-12-21_mts_podderzhit_yakutskih_razrabotchikov",
+      "source": "CNews",
+      "pubDate": "2026-12-21T04:24:00.000Z"
+    },
+    {
+      "title": "МТС поддержит иркутских разработчиков ИИ-продуктов и поможет найти заказчиков",
+      "link": "https://www.cnews.ru/news/line/2026-12-21_mts_podderzhit_irkutskih",
+      "source": "CNews",
+      "pubDate": "2026-12-21T04:20:00.000Z"
+    },
+    {
+      "title": "Ученые НГУ разработали автономное устройство на основе ИИ для мониторинга соблюдения требований безопасности и учета рабочего времени на нефтяных скважинах",
+      "link": "https://www.cnews.ru/news/line/2026-12-21_uchenye_ngu_razrabotali_avtonomnoe",
+      "source": "CNews",
+      "pubDate": "2026-12-21T04:11:00.000Z"
+    },
+    {
+      "title": "ИИ-агенты OpenAI отложили работу над чипом до свадьбы. Тесты всё ещё падали",
+      "link": "https://habr.com/ru/articles/1122816/?utm_campaign=1122816&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-21T04:04:55.000Z"
+    },
     {
       "title": "Инцидент в OpenAI: ИИ-агенты бросили работу, сочиняли стихи, завели ребёнка и сыграли свадьбу",
       "link": "https://3dnews.ru/1152894/intsident-v-openai-iiagenti-brosili-rabotu-sochinyali-stihi-zaveli-rebyonka-i-sigrali-svadbu",
@@ -1753,54 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-07_tenderpro_spros_na_razrabotku",
       "source": "CNews",
       "pubDate": "2026-12-07T09:38:00.000Z"
-    },
-    {
-      "title": "iTProtect: каждая вторая российская компания уже использует или тестирует корпоративных ИИ-агентов",
-      "link": "https://www.cnews.ru/news/line/2026-12-07_itprotect_kazhdaya_vtoraya_rossijskaya",
-      "source": "CNews",
-      "pubDate": "2026-12-07T09:33:00.000Z"
-    },
-    {
-      "title": "Интерфейс 1990 года, нейросеть 2026-го: AI-агент и человек разбирают сбои в одном окне Turbo Vision",
-      "link": "https://habr.com/ru/articles/1116804/?utm_campaign=1116804&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-07T09:10:49.000Z"
-    },
-    {
-      "title": "Купил по API модель на 400B, а отвечает мелкая в кривом INT4: как криптографически поймать подмену LLM",
-      "link": "https://habr.com/ru/articles/1116660/?utm_campaign=1116660&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-07T09:08:53.000Z"
-    },
-    {
-      "title": "AI Gateway в эксплуатации: где теряются секунды между чатом и моделью",
-      "link": "https://habr.com/ru/companies/agima/articles/1116118/?utm_campaign=1116118&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-07T09:03:52.000Z"
-    },
-    {
-      "title": "Российская ИТ-компания выведет на рынок новые решения на базе ИИ при поддержке «Корпорации МСП»",
-      "link": "https://www.cnews.ru/news/line/2026-12-07_rossijskaya_it-kompaniya_vyvedet",
-      "source": "CNews",
-      "pubDate": "2026-12-07T08:53:00.000Z"
-    },
-    {
-      "title": "АНБ США может ограничить криптографические исследования с использованием ИИ",
-      "link": "https://habr.com/ru/articles/1116784/?utm_campaign=1116784&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-07T08:47:50.000Z"
-    },
-    {
-      "title": "Gemini 4 по API: цены различаются в 20 раз. Прайсы 8 сервисов и четыре места, где легко посчитать не то",
-      "link": "https://habr.com/ru/articles/1116782/?utm_campaign=1116782&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-07T08:43:08.000Z"
-    },
-    {
-      "title": "Modern Web Guidance: шпаргалка от Chrome для ИИ-агентов и 213 устаревших мест в нашем фронтенде",
-      "link": "https://habr.com/ru/articles/1116498/?utm_campaign=1116498&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-07T08:37:49.000Z"
     }
   ]
 }
