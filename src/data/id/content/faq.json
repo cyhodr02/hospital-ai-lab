@@ -132,5 +132,13 @@
     "sources": [
       "https://aistudio.google.com/docs/prompting-strategies"
     ]
+  },
+  {
+    "id": "instruksi-akun-ai-vs-instruksi-proyek",
+    "question": "Apa beda instruksi akun dan instruksi proyek di layanan AI, dan mana yang dipakai staf RS?",
+    "answer": "Menurut pusat bantuan Claude, instruksi akun ('Instructions for Claude') diterapkan pada semua percakapan Anda, sedangkan instruksi proyek hanya berlaku untuk percakapan di dalam proyek tersebut. Jadi perkenalan dan gaya jawaban yang selalu Anda minta cocok ditulis di instruksi akun, sedangkan aturan untuk satu pekerjaan saja, misalnya format notulen, lebih baik di proyek. Nama menu bisa berubah dan layanan AI lain bisa berbeda. Jangan menulis data pribadi pasien atau staf di kolom instruksi.",
+    "sources": [
+      "https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features"
+    ]
   }
 ]

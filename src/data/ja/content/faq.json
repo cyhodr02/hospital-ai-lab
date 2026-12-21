@@ -157,5 +157,13 @@
       "https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/",
       "https://www.jmsf.or.jp/initiatives/page_415"
     ]
+  },
+  {
+    "question": "東京都のサイバーセキュリティ補助金（事業拡充用）がjGrantsで受付中と出ています。すぐ交付申請してよいですか。",
+    "answer": "東京都保健医療局のページは、交付申請の受付開始を令和9年1月頃の予定とし、受付開始まで交付申請フォームを利用しないよう案内しています。jGrantsの掲載には12月17日からの受付期間と補助率3分の2が表示されていますが、都のページに載っている事業内容は拡充前のもので、拡充後の詳細は準備が整い次第公表するとされています。まずは都の正式な案内で受付開始日と要件を確認し、その間に見積書の区分や提出書類をそろえておくのが安全です。",
+    "sources": [
+      "https://www.hokeniryo.metro.tokyo.lg.jp/iryo/jigyo/h_gaiyou/cybersecurity.html",
+      "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004SNKLUA4"
+    ]
   }
 ]

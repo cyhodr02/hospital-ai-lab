@@ -131,5 +131,12 @@
     "sources": [
       "https://aistudio.google.com/docs/prompting-strategies"
     ]
+  },
+  {
+    "question": "Should AI chat instructions go in the account settings or in a project?",
+    "answer": "Claude's help center says account-wide instructions (\"Instructions for Claude\") apply to all of your conversations, while project instructions apply only to chats within that project. So an introduction and tone you always want fit the account level, and a rule for one task, such as a meeting-notes format, fits a project. Menu names can change and other AI services differ. Keep patient and staff personal information out of either field, and follow your organization's privacy policy.",
+    "sources": [
+      "https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features"
+    ]
   }
 ]

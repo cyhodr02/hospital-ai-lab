@@ -132,5 +132,13 @@
     "sources": [
       "https://www.cna.com.tw/news/ahel/202612200026.aspx"
     ]
+  },
+  {
+    "id": "jiguan-hancha-zhenduan-zhengming-yiyuan-chuli",
+    "question": "機關來函查核某張診斷證明書是否為本院開立時，醫院要先準備什麼？",
+    "answer": "2026年12月桃園地檢署起訴以AI偽造診斷證明書等文件的集團時，報導提到專案小組曾向醫療院所函查核對。醫院可以先定好收件與回覆窗口，並列出比對項目，例如開立日期、開立醫師、證明書編號、病人當日是否就診，這些都能和院內病歷與開立紀錄核對。回覆涉及病歷資料，建議事先與法務確認回覆範圍與來函機關的依據。以上是一般資訊，不是法規要求。",
+    "sources": [
+      "https://news.ltn.com.tw/news/Taoyuan/breakingnews/5679466"
+    ]
   }
 ]
