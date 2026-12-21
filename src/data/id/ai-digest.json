@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-20T14:55:17.042Z",
+  "updatedAt": "2026-12-21T02:59:34.051Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Mengenal Panoptikon: Konsep Pengawasan Total di Era Kecerdasan Buatan",
+      "link": "https://mediaindonesia.com/teknologi/969687/mengenal-panoptikon-konsep-pengawasan-total-di-era-kecerdasan-buatan",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-21T02:54:00.000Z"
+    },
+    {
+      "title": "Pakar Wanti-wanti AI Bisa Percepat Serangan Siber",
+      "link": "https://www.cnnindonesia.com/teknologi/20261218172517-192-1440608/pakar-wanti-wanti-ai-bisa-percepat-serangan-siber",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-21T01:35:00.000Z"
+    },
+    {
+      "title": "UNA luncurkan panduan etika AI bagi media 57 negara OKI",
+      "link": "https://www.antaranews.com/berita/5930162/una-luncurkan-panduan-etika-ai-bagi-media-57-negara-oki",
+      "source": "ANTARA",
+      "pubDate": "2026-12-21T01:32:02.000Z"
+    },
+    {
+      "title": "Darurat Regulasi AI, Indonesia Tak Bisa Menunda",
+      "link": "https://katadata.co.id/indepth/opini/6b24a363a6f6a/darurat-regulasi-ai-indonesia-tak-bisa-menunda",
+      "source": "Katadata",
+      "pubDate": "2026-12-21T00:05:00.000Z"
+    },
     {
       "title": "Timothee Chalamet Desak Regulasi AI saat Pandu Saturday Night Live",
       "link": "https://mediaindonesia.com/hiburan/969576/timothee-chalamet-desak-regulasi-ai-saat-pandu-saturday-night-live",
@@ -1777,30 +1801,6 @@
       "link": "https://uzone.id/pembatasan-chip-ai-bisa-hambat-data-center-di-ri-ini-kata-telkom",
       "source": "Uzone",
       "pubDate": "2026-12-03T09:02:47.000Z"
-    },
-    {
-      "title": "Telkom Hitung Ulang Prospek Data Center Indonesia Imbas Pembatasan Cip AI AS",
-      "link": "https://katadata.co.id/digital/teknologi/6b11286dade39/telkom-hitung-ulang-prospek-data-center-indonesia-imbas-pembatasan-cip-ai-as",
-      "source": "Katadata",
-      "pubDate": "2026-12-03T08:29:00.000Z"
-    },
-    {
-      "title": "Pencipta ChatGPT Khawatir AI Makin Pintar dan Berbahaya",
-      "link": "https://inet.detik.com/cyberlife/d-8781536/pencipta-chatgpt-khawatir-ai-makin-pintar-dan-berbahaya",
-      "source": "detikINET",
-      "pubDate": "2026-12-03T07:50:58.000Z"
-    },
-    {
-      "title": "Telkomsel Buka Program DCE ke-6, Dorong UKM Melesat Lewat Adopsi AI",
-      "link": "https://www.liputan6.com/tekno/read/8347599/telkomsel-buka-program-dce-ke-6-dorong-ukm-melesat-lewat-adopsi-ai",
-      "source": "Liputan6",
-      "pubDate": "2026-12-03T06:55:15.000Z"
-    },
-    {
-      "title": "Pembuat ChatGPT Bakar Uang Rp 829 Triliun, Pendanaan Mulai Seret",
-      "link": "https://inet.detik.com/business/d-8781183/pembuat-chatgpt-bakar-uang-rp-829-triliun-pendanaan-mulai-seret",
-      "source": "detikINET",
-      "pubDate": "2026-12-03T05:45:11.000Z"
     }
   ]
 }

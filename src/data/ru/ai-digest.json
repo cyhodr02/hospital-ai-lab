@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-20T22:53:35.359Z",
+  "updatedAt": "2026-12-21T02:58:47.894Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Инцидент в OpenAI: ИИ-агенты бросили работу, сочиняли стихи, завели ребёнка и сыграли свадьбу",
+      "link": "https://3dnews.ru/1152894/intsident-v-openai-iiagenti-brosili-rabotu-sochinyali-stihi-zaveli-rebyonka-i-sigrali-svadbu",
+      "source": "3DNews",
+      "pubDate": "2026-12-21T00:47:00.000Z"
+    },
     {
       "title": "Две проверки ИИ-агентов дали по 418 зачётов из 480. Где они разошлись?",
       "link": "https://habr.com/ru/articles/1122756/?utm_campaign=1122756&utm_source=habrahabr&utm_medium=rss",
@@ -9,7 +15,7 @@
       "pubDate": "2026-12-20T20:00:05.000Z"
     },
     {
-      "title": "Как пустить ИИ-агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5",
+      "title": "Как пустить ИИ‑агента к серверам и не отдать ему пароли: что вошло в MyXterm 0.1.5",
       "link": "https://habr.com/ru/articles/1122736/?utm_campaign=1122736&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-20T18:34:41.000Z"
@@ -33,7 +39,7 @@
       "pubDate": "2026-12-20T14:54:05.000Z"
     },
     {
-      "title": "Как не объяснять ИИ-агенту задачу заново",
+      "title": "Как не объяснять ИИ‑агенту задачу заново",
       "link": "https://habr.com/ru/articles/1122616/?utm_campaign=1122616&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-20T12:16:25.000Z"
@@ -1795,12 +1801,6 @@
       "link": "https://habr.com/ru/articles/1116498/?utm_campaign=1116498&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-07T08:37:49.000Z"
-    },
-    {
-      "title": "Внедрение SDD в AI-first разработку без бюрократии",
-      "link": "https://habr.com/ru/articles/1116770/?utm_campaign=1116770&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-07T08:21:17.000Z"
     }
   ]
 }
