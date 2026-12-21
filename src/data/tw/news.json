@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-21T04:46:08.398Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday",
+  "updatedAt": "2026-12-21T08:07:11.202Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 經濟日報",
   "items": [
+    {
+      "title": "健保攜手北北基宜金連公所推動數位化 服務品質再升級",
+      "link": "https://www.mohw.gov.tw/cp-16-88859-1.html",
+      "source": "衛生福利部",
+      "pubDate": "2026-12-21T07:30:00.000Z"
+    },
+    {
+      "title": "鴻海首度進軍 CES 展現 AI、機器人、數位健康與電動車實力",
+      "link": "https://money.udn.com/money/story/5612/9953299",
+      "source": "經濟日報",
+      "pubDate": "2026-12-21T07:11:36.000Z"
+    },
+    {
+      "title": "出版人呼籲提AI時代出版政策 文化部：持續精進",
+      "link": "https://www.cna.com.tw/news/acul/202612210146.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-21T07:06:22.000Z"
+    },
+    {
+      "title": "資深出版人發聲提建言 文策院：虛心學習、主動對話",
+      "link": "https://www.cna.com.tw/news/acul/202612210137.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-21T06:49:03.000Z"
+    },
+    {
+      "title": "神經外科醫師聯手 Pinterest 前高層，打造只限執業醫師加入的社群平台 Roon",
+      "link": "https://technews.tw/2026/12/21/physician-community-roon-expands-access/",
+      "source": "科技新報",
+      "pubDate": "2026-12-21T06:30:06.000Z"
+    },
+    {
+      "title": "緯謙助攻國家主權AI算力平台上線 未來不僅要衝算力、還要打造生態系",
+      "link": "https://money.udn.com/money/story/5612/9953169",
+      "source": "經濟日報",
+      "pubDate": "2026-12-21T06:11:39.000Z"
+    },
+    {
+      "title": "緯謙算力平台搶攻金融醫療 攜手數發部打造主權AI生態系",
+      "link": "https://www.cna.com.tw/news/afe/202612210088.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-21T04:36:16.000Z"
+    },
+    {
+      "title": "鐵道局人力缺額達14% 局長：從AI技術應用等3方面留才",
+      "link": "https://www.cna.com.tw/news/ahel/202612210073.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-21T03:56:44.000Z"
+    },
+    {
+      "title": "緯謙主權AI平臺WiMaaS上線，以Token儲值制提供境內AI模型服務",
+      "link": "https://www.ithome.com.tw/news/181521",
+      "source": "iThome",
+      "pubDate": "2026-12-21T03:12:19.000Z"
+    },
     {
       "title": "2026台北金融科技展 大秀 AI 軟實力／國泰金打造科技日常",
       "link": "https://money.udn.com/money/story/5613/9952007",
@@ -1561,12 +1615,6 @@
       "link": "https://www.cna.com.tw/news/ahel/202611210135.aspx",
       "source": "中央社",
       "pubDate": "2026-11-21T08:28:49.000Z"
-    },
-    {
-      "title": "學生依賴AI有3大風險 學者籲教師要具辨識能力",
-      "link": "https://www.cna.com.tw/news/ahel/202611210115.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-21T07:04:05.000Z"
     }
   ]
 }
