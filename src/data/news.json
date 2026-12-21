@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-21T18:57:58.604Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · 메디파나뉴스 · 매일경제 · AI타임스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 뉴시스 · ZDNet Korea",
+  "updatedAt": "2026-12-21T20:51:54.980Z",
+  "source": "메디칼타임즈·병원신문",
   "items": [
+    {
+      "title": "가정에서 수술실까지…CES 2027 무대 넓히는 K헬스케어",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172650",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-21T20:30:00.000Z"
+    },
     {
       "title": "한국에자이, AI 기반 치매 조기선별·관리 기술 공유",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424752",
@@ -6387,14 +6393,6 @@
       "link": "http://www.khanews.com/news/articleView.html?idxno=253533",
       "source": "병원신문",
       "pubDate": "2026-12-02T09:53:47.000Z"
-    },
-    {
-      "title": "식약처, 의약품 AI 심사 보조시스템 '심비' 가동",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81291",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-02T08:41:04.000Z",
-      "popular": true,
-      "rank": 9
     }
   ]
 }
