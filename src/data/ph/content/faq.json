@@ -153,5 +153,12 @@
     "sources": [
       "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
     ]
+  },
+  {
+    "question": "Kasama ba ang mobile phone at USB sa 'computer system' sa Cybercrime Prevention Act?",
+    "answer": "Ayon sa Section 3(g) ng Republic Act No. 10175, ang computer system ay anumang device o grupo ng magkakaugnay na device na nagsasagawa ng automated processing ng datos, kasama ang mga device gaya ng computer at mobile phone at ang storage media. Saklaw ng data at system interference sa Section 4(a)(3) at (4) ang sinadya o walang-ingat na gawain nang walang karapatan, kasama ang pagpasok ng virus. Kung offense ang isang partikular na pangyayari ay tanong para sa abogado. Pangkalahatang impormasyon ito at hindi legal advice.",
+    "sources": [
+      "https://lawphil.net/statutes/repacts/ra2012/ra_10175_2012.html"
+    ]
   }
 ]

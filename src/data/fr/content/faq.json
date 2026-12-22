@@ -131,5 +131,12 @@
     "sources": [
       "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
     ]
+  },
+  {
+    "question": "Si un cadre valide chaque proposition d’un outil d’IA, est-ce encore une décision automatisée\u00a0?",
+    "answer": "Cela dépend de la validation. Dans sa FAQ du 11 décembre 2026, la CNIL indique qu’une validation formelle ou mécanique ne suffit pas\u00a0: l’intervention humaine doit être réelle, effective et significative. Parmi ses indices\u00a0: comprendre le résultat, connaître les limites de l’outil, disposer du temps nécessaire, pouvoir réellement s’en écarter et contrôler la qualité de ces validations. Si l’équipe suit systématiquement l’outil, la décision peut être en réalité automatisée. Il s’agit d’une information générale, pas d’un conseil juridique.",
+    "sources": [
+      "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles"
+    ]
   }
 ]

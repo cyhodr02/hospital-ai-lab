@@ -140,5 +140,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "Can a hospital ask for proof before correcting a patient's record under the DPDP Act?",
+    "answer": "The Act points both ways. Section 15(e) says a patient exercising the right to correction or erasure must give only information that is verifiably authentic, so asking for a document you can check fits the text. Section 12(2) still requires the hospital to correct inaccurate or misleading data, so a genuine request should not be stalled. Section 8(1) keeps the hospital responsible for compliance even when a patient fails their duties. Agree the checks with your compliance lead. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]

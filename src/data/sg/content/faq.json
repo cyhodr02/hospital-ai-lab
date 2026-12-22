@@ -122,5 +122,12 @@
     "sources": [
       "https://isomer-user-content.by.gov.sg/409/ae814059-a3ff-4ce3-8192-4534a43ddc6f/gl-07-r2-guidelines-risk-classification-samd-cdss-(2025-jul)-pub.pdf"
     ]
+  },
+  {
+    "question": "Who decides what patients are told about AI in a Singapore hospital?",
+    "answer": "AIHGle 2.0 says organisations may calibrate how much information they give based on the benefits and risks of the AI use, and that this should be deliberated and decided by the organisation's internal governance platform (section 6.9.5(a)). It adds that there is no expectation to communicate each individual tool in a workflow, and that the format, such as pamphlets or website pages, is decided with healthcare professionals. Section 7.5.2 says professionals may share more where appropriate. This is general information, not legal advice.",
+    "sources": [
+      "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
+    ]
   }
 ]

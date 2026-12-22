@@ -132,5 +132,12 @@
     "sources": [
       "https://www.dataprotection.ie/en/can-i-use-gdpr-have-my-medical-records-amended-or-erased"
     ]
+  },
+  {
+    "question": "Does the GDPR require our DPO to approve an AI tool before we use it?",
+    "answer": "The GDPR text speaks of involvement and advice rather than approval. Article 38(1) says the data protection officer must be involved properly and in a timely manner in all issues relating to the protection of personal data, and Article 35(2) says the controller shall seek the DPO's advice when carrying out a data protection impact assessment. Article 38(3) says the DPO does not take instructions on how to do these tasks and reports to the highest management level. Bring the DPO in early. This is general information, not legal advice.",
+    "sources": [
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    ]
   }
 ]

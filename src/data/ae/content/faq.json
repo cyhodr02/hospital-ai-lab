@@ -134,5 +134,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx"
     ]
+  },
+  {
+    "question": "Who should log a broken data feed to an AI tool in an Abu Dhabi facility?",
+    "answer": "The DoH Data Sharing, Integration and Interoperability Standard asks entities to set up a tiered issue framework, with high, medium and low priorities and a response protocol for each (section 2.6.1). It names a data breach or critical system failure as high-priority examples, and data inconsistencies or integration challenges as medium. Section 2.6.6 says the Data and Digital Governance Office, or its equivalent, documents and tracks issues and resolutions in a governance register. This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Data-Sharing-Integration-and-Interoperability-Standard.ashx"
+    ]
   }
 ]
