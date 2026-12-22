@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-22T07:17:04.025Z",
+  "updatedAt": "2026-12-22T08:21:10.308Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "의료 AI 건보 정식등재 어떻게…28일 국회서 해법 찾는다",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045715",
+      "source": "청년의사",
+      "pubDate": "2026-12-22T16:33:30.000Z"
+    },
+    {
+      "title": "비아트리스 코리아, 심혈관질환 헬스케어 생태계 포럼 후원 外",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=260089",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-22T16:30:29.000Z"
+    },
     {
       "title": "바이오 빅데이터 구축 공로…장유수 교수 복지부 장관 표창",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424829",
@@ -316,7 +328,7 @@
       "source": "약사공론",
       "pubDate": "2026-12-22T05:54:00.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "美 FDA, 치과 AI 양대 510(k) 축 완성…K-덴탈 수출 전략 새 국면",
@@ -6349,18 +6361,6 @@
       "link": "http://www.newsmp.com/news/articleView.html?idxno=259683",
       "source": "의약뉴스",
       "pubDate": "2026-12-03T10:03:56.000Z"
-    },
-    {
-      "title": "에스아이티솔루션, AI 처방전 증빙 검증 서비스 공개",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550577",
-      "source": "약사공론",
-      "pubDate": "2026-12-03T09:57:17.000Z"
-    },
-    {
-      "title": "희귀 바터팽대부 종양, AI로 의료진 간 진단 격차 줄인다",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99323",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-03T09:56:04.000Z"
     }
   ]
 }
