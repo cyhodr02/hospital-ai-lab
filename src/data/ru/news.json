@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-22T06:21:12.584Z",
-  "source": "Медвестник · Vademecum · РБК · CNews · iXBT · Ведомости · Росздравнадзор · Хабр · Московский комсомолец · ТАСС · Российская газета",
+  "updatedAt": "2026-12-22T07:44:38.300Z",
+  "source": "Медвестник · Vademecum · Российская газета · CNews · Ведомости · Фармвестник · Росздравнадзор",
   "items": [
+    {
+      "title": "Юрий Крестинский: «Фармрынок остается одним из очагов стабильности»",
+      "link": "https://pharmvestnik.ru/content/videos/urii-krestinskii-farmrynok-ostaetsya-odnim-iz-ochagov-stabilnosti.html",
+      "source": "Фармвестник",
+      "pubDate": "2026-12-22T06:00:02.000Z"
+    },
     {
       "title": "Диагностика автомобиля по звуку с помощью ИИ. Революция или маркетинг?",
       "link": "https://rg.ru/2026/12/22/diagnostika-avtomobilia-po-zvuku-s-pomoshchiu-ii-revoliuciia-ili-marketing.html",
@@ -829,12 +835,6 @@
       "link": "https://www.vademec.ru/news/2026/11/22/analitiki-otnoshenie-patsientov-k-ii-zavisit-ot-tipa-ego-primeneniya-i-tyazhesti-zabolevaniya/",
       "source": "Vademecum",
       "pubDate": "2026-11-22T09:00:00.000Z"
-    },
-    {
-      "title": "ИИ обучили определять устойчивые к терапии клетки опухоли",
-      "link": "https://tass.ru/nauka/28343387",
-      "source": "ТАСС",
-      "pubDate": "2026-11-22T06:37:10.000Z"
     }
   ]
 }
