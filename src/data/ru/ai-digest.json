@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-21T22:48:26.097Z",
+  "updatedAt": "2026-12-22T07:13:42.109Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Anthropic выпустила ИИ-модели Claude Opus 5.6 и Sonnet 5.6 — они поумнели и получили новые ограничения",
+      "link": "https://3dnews.ru/1152942/anthropic-vipustila-iimodeli-claude-opus-56-i-sonnet-56-oni-poumneli-i-poluchili-novie-ogranicheniya",
+      "source": "3DNews",
+      "pubDate": "2026-12-22T06:48:00.000Z"
+    },
+    {
+      "title": "«Транснефтьэнерго» открыла доступ к ИИ-агенту для глубокой аналитики энергоснабжения предприятий",
+      "link": "https://www.cnews.ru/news/line/2026-12-22_transneftenergo_otkryla",
+      "source": "CNews",
+      "pubDate": "2026-12-22T06:20:00.000Z"
+    },
+    {
+      "title": "Heli открыл бесплатный API-доступ к 14 ИИ-моделям из России без VPN и зарубежных карт",
+      "link": "https://www.cnews.ru/news/line/2026-12-22_heli_otkryl_besplatnyj_api-dostup",
+      "source": "CNews",
+      "pubDate": "2026-12-22T03:59:00.000Z"
+    },
     {
       "title": "[Перевод] Если большую часть кода пишут ИИ‑агенты, чем теперь занимаются разработчики?",
       "link": "https://habr.com/ru/companies/otus/articles/1121466/?utm_campaign=1121466&utm_source=habrahabr&utm_medium=rss",
@@ -1783,24 +1801,6 @@
       "link": "https://habr.com/ru/articles/1117554/?utm_campaign=1117554&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-08T15:05:19.000Z"
-    },
-    {
-      "title": "«Индастри софт солюшнс» и «Твэл» расширяют партнерскую экосистему платформы промышленного ИИ «АтомМайнд»",
-      "link": "https://www.cnews.ru/news/line/2026-12-08_indastri_soft_solyushns",
-      "source": "CNews",
-      "pubDate": "2026-12-08T15:00:00.000Z"
-    },
-    {
-      "title": "«УльтимаТек» и «Экспанта» присоединились к партнерской экосистеме платформы промышленного ИИ «АтомМайнд»",
-      "link": "https://www.cnews.ru/news/line/2026-12-08_ultimatek_i_ekspanta",
-      "source": "CNews",
-      "pubDate": "2026-12-08T14:53:00.000Z"
-    },
-    {
-      "title": "AIJ Deep Dive: от корпоративного ИИ до моделей, способных понимать физический мир",
-      "link": "https://habr.com/ru/specials/1117434/?utm_campaign=1117434&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-08T14:27:23.000Z"
     }
   ]
 }

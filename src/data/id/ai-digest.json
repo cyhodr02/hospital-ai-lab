@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-22T02:59:01.692Z",
+  "updatedAt": "2026-12-22T07:14:09.750Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Input Kode Sandi iPhone di Tempat Umum Makin Berbahaya karena AI, Ini Penjelasannya",
+      "link": "https://www.liputan6.com/tekno/read/8355649/input-kode-sandi-iphone-di-tempat-umum-makin-berbahaya-karena-ai-ini-penjelasannya",
+      "source": "Liputan6",
+      "pubDate": "2026-12-22T06:12:41.000Z"
+    },
+    {
+      "title": "Canggihnya ChatGPT Astra 6.3, Bisa Baca Gerakan Bibir hingga Tebak Password?",
+      "link": "https://uzone.id/canggihnya-chatgpt-astra-63-bisa-baca-gerakan-bibir-hingga-tebak-password",
+      "source": "Uzone",
+      "pubDate": "2026-12-22T06:00:00.000Z"
+    },
+    {
+      "title": "Bos OpenAI Diduga Bangun Bunker, Persiapan Kiamat AI?",
+      "link": "https://inet.detik.com/cyberlife/d-8808584/bos-openai-diduga-bangun-bunker-persiapan-kiamat-ai",
+      "source": "detikINET",
+      "pubDate": "2026-12-22T05:51:43.000Z"
+    },
+    {
+      "title": "Samsung Siapkan TV AI Generasi Baru, Siap Debut di CES 2027",
+      "link": "https://inet.detik.com/consumer/d-8808593/samsung-siapkan-tv-ai-generasi-baru-siap-debut-di-ces-2027",
+      "source": "detikINET",
+      "pubDate": "2026-12-22T05:15:23.000Z"
+    },
+    {
+      "title": "HP Samsung Galaxy bakal Bisa Kasih Perintah 'Hey ChatGPT', Apa Saja Fungsinya?",
+      "link": "https://www.liputan6.com/tekno/read/8357948/hp-samsung-galaxy-bakal-bisa-kasih-perintah-hey-chatgpt-apa-saja-fungsinya",
+      "source": "Liputan6",
+      "pubDate": "2026-12-22T05:10:25.000Z"
+    },
+    {
+      "title": "Top 3 Tekno: Gemini Helium hingga Bocoran iPhone 18e",
+      "link": "https://www.liputan6.com/tekno/read/8358228/top-3-tekno-gemini-helium-hingga-bocoran-iphone-18e",
+      "source": "Liputan6",
+      "pubDate": "2026-12-22T04:09:41.000Z"
+    },
+    {
+      "title": "Perusahaan Tiongkok Manfaatkan Celah Hukum Akses Cip AI di AS",
+      "link": "https://mediaindonesia.com/teknologi/970089/perusahaan-tiongkok-manfaatkan-celah-hukum-akses-cip-ai-di-as",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-22T03:06:00.000Z"
+    },
     {
       "title": "Agen AI OpenAI ChatGPT Menyimpang: Menikah, Ciptakan Anak, Ingin Hidup Abadi",
       "link": "https://katadata.co.id/digital/teknologi/6b29d69b12003/agen-ai-openai-chatgpt-menyimpang-menikah-ciptakan-anak-ingin-hidup-abadi",
@@ -1759,48 +1801,6 @@
       "link": "https://katadata.co.id/indepth/opini/6b121d123758f/chatbot-pemerintah-butuh-tanda-terima-digital",
       "source": "Katadata",
       "pubDate": "2026-12-04T23:45:00.000Z"
-    },
-    {
-      "title": "Meta pertimbangkan buat perangkat mirip ponsel pintar berbasis AI Muse",
-      "link": "https://www.antaranews.com/berita/5900063/meta-pertimbangkan-buat-perangkat-mirip-ponsel-pintar-berbasis-ai-muse",
-      "source": "ANTARA",
-      "pubDate": "2026-12-04T16:47:38.000Z"
-    },
-    {
-      "title": "Ericsson Ungkap Masa Depan 5G Indonesia di Era Ledakan AI",
-      "link": "https://inet.detik.com/telecommunication/d-8783693/ericsson-ungkap-masa-depan-5g-indonesia-di-era-ledakan-ai",
-      "source": "detikINET",
-      "pubDate": "2026-12-04T14:15:51.000Z"
-    },
-    {
-      "title": "Integrasi Sistem Terpadu Jadi Kunci Optimalisasi AI dalam Perusahaan",
-      "link": "https://www.liputan6.com/tekno/read/8348678/integrasi-sistem-terpadu-jadi-kunci-optimalisasi-ai-dalam-perusahaan",
-      "source": "Liputan6",
-      "pubDate": "2026-12-04T14:07:16.000Z"
-    },
-    {
-      "title": "Jensen Huang Akui Penyelundupan Chip AI ke China",
-      "link": "https://www.liputan6.com/tekno/read/8348548/jensen-huang-akui-penyelundupan-chip-ai-ke-china",
-      "source": "Liputan6",
-      "pubDate": "2026-12-04T12:49:42.000Z"
-    },
-    {
-      "title": "Huawei MatePad Pro 12 Inch Siap Rilis di RI, Tablet AI Rp 23,9 Juta",
-      "link": "https://inet.detik.com/consumer/d-8783472/huawei-matepad-pro-12-inch-siap-rilis-di-ri-tablet-ai-rp-23-9-juta",
-      "source": "detikINET",
-      "pubDate": "2026-12-04T10:45:45.000Z"
-    },
-    {
-      "title": "Jeffrey Ungkap Rencana BEI Gunakan AI di Pasar Saham Mulai 2027, Apa Bocorannya?",
-      "link": "https://katadata.co.id/finansial/bursa/6b1288a158fcb/jeffrey-ungkap-rencana-bei-gunakan-ai-di-pasar-saham-mulai-2027-apa-bocorannya",
-      "source": "Katadata",
-      "pubDate": "2026-12-04T09:32:00.000Z"
-    },
-    {
-      "title": "Akamai Gandeng Microsoft Perketat Keamanan Browser Mobile dari Ancaman AI",
-      "link": "https://www.liputan6.com/tekno/read/8348270/akamai-gandeng-microsoft-perketat-keamanan-browser-mobile-dari-ancaman-ai",
-      "source": "Liputan6",
-      "pubDate": "2026-12-04T08:10:35.000Z"
     }
   ]
 }

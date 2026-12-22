@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-22T02:59:45.514Z",
-  "source": "Arab News·Khaleej Times·Gulf News·The National·Emirates 24|7·Arabian Business·Gulf Business·Fast Company Middle East·Zawya·Tahawul Tech·Tbreak UAE·WAM·Gulf Today",
+  "updatedAt": "2026-12-22T07:14:53.865Z",
+  "source": "Khaleej Times·Arab News·Gulf News·Gulf Business·The National·Emirates 24|7·Arabian Business·Fast Company Middle East·Zawya·Tahawul Tech·Tbreak UAE·WAM·Gulf Today",
   "items": [
+    {
+      "title": "Dubai's DIFC tightens AI data protection rules, sets 2028 deadline",
+      "link": "https://www.khaleejtimes.com/business/dubais-difc-tightens-ai-data-protection-rules-sets-2028-deadline",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-22T07:07:35.000Z"
+    },
     {
       "title": "AI in healthcare — from consumers to clinicians",
       "link": "https://www.arabnews.com/eye-on-ai/ai-in-healthcare-from-consumers-to-clinicians-3017343",
@@ -43,6 +49,12 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVlJuTnpxb3drQnM4OXdfSE9YdkFTbG1NNFRyYy1tOGZOdXlNa0M3azFtMGZwcFhMWjktTWh1YTBwMlN1cXd4WnBzZ21UTThXT01zTnUzV0lpS01uS0owTjdwYUJNYV9HclowOVV1Tkw3RTBZNzBqSTMwOHNJcElremJpY1VNcmRvOXVsbVpOTVplMmMzUUNLSU1lSlVvM2JxdldPbUxR0gG2AUFVX3lxTE1tWk1fdWt5WDVjVXE5WFp0OG1JMEsxR1hiZEpGUUw5MnFkcG45NE1uTF9fUmR4aUYtamxvOEQ5T014bjV4OHlRbTJiRXJhQkZzTnpsdEhWWlZ3UHBOeXNEeWJacWdteV9NMEdCLXB4MXl6TFgwT1ZKcnlVMDFpR0VEX19jWXIzVXNzRXhNTkJubFloeFBPaS1XSzNrNXhvcE5ndWNVZG5fOFo1VHd0QzhHV18wcXdB?oc=5",
       "source": "Gulf News",
       "pubDate": "2026-12-20T10:24:42.000Z"
+    },
+    {
+      "title": "DIFC enacts updated data protection regulations to strengthen AI governance",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNUUhLYUtYeExZNHp2MU53WXUwNDVSNDdRTUZZQ0xTVTZiMEZyRFRmOXJ0T0pjUFJ3bFlzSEJYQWZackhmTWFKWGJfODVpT1FFeTAtZVk0N2pNdVVSZ3BSOHJqTFFpLTJaSWFFQU1JUF92ZVZ1TzNRMi1tcWgwREJ4b0Q4Y2k2ZHd5U2YyNzNuQWNSa19Rd2tDUzM4RnEwVjJHQklWaFExSmp2YXI0V3lZeTVJRU9sanlZRzR1S3Zxa2tvcFlfaVY3czRzdnRUdw?oc=5",
+      "source": "Gulf Business",
+      "pubDate": "2026-12-20T08:00:00.000Z"
     },
     {
       "title": "Google researcher becomes latest to quit over AI fears as he warns of 'Chernobyl' moment",
@@ -705,12 +717,6 @@
       "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
-      "title": "UAE issues federal decree-law regulating use of AI in government entities",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHl1N1hPVXlWb0liUlBtVllMcFM5cXJPWWJoZEpLX1hCeVRrZ2sxRnZPWm5HY25qQ3VoYzFEdmFPT1N5Y0FMMkVxN2FrWXpXWVRVR2U3LWc1N3dIX3BlVVlENXd4SXIxVnhrSFZ5R1VqVHg0NkJBd1BMY0xpcUZIU0hSSk9sT1ZnRXNrQkVvVGkyX0hheTBsZmo2UnlCUVhqMGF2ejN3R25YNFJCMlBoMEdtYTZ5d1pPOU1LbVdB0gHQAUFVX3lxTE9YaTNGLTlrVW5TQU9GUXZCcVN0WFBJR1Q5d1lQMFZYTWNpWGpra1NlN2pZMVJLTWRid1NkYmVNZzhhdjRjM2JsQ3VReVBuenZoSl9qcEZJQXprb2Uwc0VWc3JVNTAxV2FHU2J5eUJqNDc5eWlnLWdSdGZ2U2c0MXk0Q1JNcE1ZNzU3eTg2ODNHeGE2SE4xODVjWmUyaGpxNzZIUmY3ckZBcE03STd6Z2xXMG5aMnlQdHM4T2RucmpfaG9UNlZESjBxeXcxS2JFNTc?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-12-08T08:00:00.000Z"
-    },
-    {
       "title": "UAE issues new AI law",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fU3J5d3dGUWZiUUZlUmkta0d2VkxFOTRqcVBuSjNtd1Byb3BKdFZqVTdKSW0xVzBiaEpXYmNGbnNhNWo1LV9pUy1GZlc5NkNlaTNKU3dXNkJLSlE2VTlqRlloYWlnckM2QW5vMmh1dUM3dE5GcXhiU2xHS0dJQQ?oc=5",
       "source": "Arabian Business",
@@ -735,21 +741,27 @@
       "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
+      "title": "UAE issues federal decree-law regulating use of AI in government entities",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHl1N1hPVXlWb0liUlBtVllMcFM5cXJPWWJoZEpLX1hCeVRrZ2sxRnZPWm5HY25qQ3VoYzFEdmFPT1N5Y0FMMkVxN2FrWXpXWVRVR2U3LWc1N3dIX3BlVVlENXd4SXIxVnhrSFZ5R1VqVHg0NkJBd1BMY0xpcUZIU0hSSk9sT1ZnRXNrQkVvVGkyX0hheTBsZmo2UnlCUVhqMGF2ejN3R25YNFJCMlBoMEdtYTZ5d1pPOU1LbVdB0gHQAUFVX3lxTE9YaTNGLTlrVW5TQU9GUXZCcVN0WFBJR1Q5d1lQMFZYTWNpWGpra1NlN2pZMVJLTWRid1NkYmVNZzhhdjRjM2JsQ3VReVBuenZoSl9qcEZJQXprb2Uwc0VWc3JVNTAxV2FHU2J5eUJqNDc5eWlnLWdSdGZ2U2c0MXk0Q1JNcE1ZNzU3eTg2ODNHeGE2SE4xODVjWmUyaGpxNzZIUmY3ckZBcE03STd6Z2xXMG5aMnlQdHM4T2RucmpfaG9UNlZESjBxeXcxS2JFNTc?oc=5",
+      "source": "Gulf News",
+      "pubDate": "2026-12-08T08:00:00.000Z"
+    },
+    {
       "title": "UAE Government issues Federal Decree-Law regulating use of artificial intelligence systems by federal entities",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZTlUMlAwWThFRjVZRGN1T1BoNmZMb3JhN3dtWjNsNUhhLWNZZktSaWV5Y3FKRllMYVltbzlzWHlHRkRoNnVjR1pRSmtmbFRiRlFBWkljYzVibV9YVXRGVWxrYzBHaFdjQS1kNnk1TmVFY2N3NnRGNi1fVFd1UmNKa0NkWUo?oc=5",
       "source": "WAM",
       "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
-      "title": "Gitex 2026: DIFC Courts unveils CourtX digital assistant and plans AI reviews for non-Muslim wills",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU2s5RHFHOXVWb3ZGNTJieGxkdzNXUU43RmZvR3RoZ1IzZHd0QmhYRjBtRnF0YWhGTWVIVGNwMDRhZzM4Ujd1ZnNEYmszcGJ6ZVdoa2k5b2VDWndCSjlEVkJtdTVRZjQ4Q292TG56Tk5YNmRzS001SWF2ZnNQS29LQmJ5ZFRWYTRhZkhuRGdKeDRrSHk0MU9OWFlDUW90ZGYzS0hmaWN0YXIyNkdab3NwdHlSdllZVWxCeGJjY090ako0aGVrb0kzM2JybzFzYVF6RXhBQWZFd1NiZlFfMExZLVp5MDNLTTRzUUtIV1JtY3I?oc=5",
-      "source": "The National",
-      "pubDate": "2026-12-08T08:00:00.000Z"
-    },
-    {
       "title": "Dubai judges turn to AI to draft rental dispute rulings using 10 years of court decisions",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTFsczJaOHRnUlZ4NEQwSHB5WFU0NnA1R2VMTlc5c29INjBKSU41R3pobldIWElJNS1uWG1neENIc2gxM2NnR29zZTVaTWZ3T1RrUjB0S2hqN2VRQzN5aEc1b1RfaGZnLVZOdzRVQkVlMlh0bXplLWJ5STdIc3d4c0lqdDQtVFFxX1kwUW13U2t4aVp6OEtPMXpIcHZyYnZzRi1RNjZmRERka2Nf0gG0AUFVX3lxTE1WMlVFb1cyclF6eHNjTWlzS0pueXVHX0lBUFctbXBSSkJrVnhoMXEzcVBsMlg3VWxiSy04YkxMcTJWSmlJdXdYVnZMZV9oc0lSVGxmY0RGY3FCUFlnZVM4Tm5GSHp6UnprdHR4ZkUxSGJJZUdPTExNMVVpTjlJRUJQYndkTXE0d2IzOEJzMThwbGNXeFB6ZzJVbEZfU0FjaTA2ckVkN2FIWkM3M3A0TF9SeC1EcQ?oc=5",
       "source": "Khaleej Times",
+      "pubDate": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "title": "Gitex 2026: DIFC Courts unveils CourtX digital assistant and plans AI reviews for non-Muslim wills",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOU2s5RHFHOXVWb3ZGNTJieGxkdzNXUU43RmZvR3RoZ1IzZHd0QmhYRjBtRnF0YWhGTWVIVGNwMDRhZzM4Ujd1ZnNEYmszcGJ6ZVdoa2k5b2VDWndCSjlEVkJtdTVRZjQ4Q292TG56Tk5YNmRzS001SWF2ZnNQS29LQmJ5ZFRWYTRhZkhuRGdKeDRrSHk0MU9OWFlDUW90ZGYzS0hmaWN0YXIyNkdab3NwdHlSdllZVWxCeGJjY090ako0aGVrb0kzM2JybzFzYVF6RXhBQWZFd1NiZlFfMExZLVp5MDNLTTRzUUtIV1JtY3I?oc=5",
+      "source": "The National",
       "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
@@ -1311,12 +1323,6 @@
       "pubDate": "2026-11-23T08:26:47.000Z"
     },
     {
-      "title": "Sheikh Mohammed says UAE government’s new AI assistant mira will eliminate need for multiple platforms",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3BhZlpaaWYtYmxncTdXUC1ES0kyd2NNWWRQTTR4b180SVVXQXMwcmpGamx6WEp6Sl9wN2JRQktJclpyMTRHbU5Wa3FMQkY2WlA4TWtmYnhMQWRweGdnWTUwLVJ3cHg0SUx0QjRYUm5LdlhYZGZwa1hmRGdzZ1kwVlcxNFIzNTk2OU9EeXY5VUVhdlBZTDdEclJCVlNDUWRhVEFwN2tIZWFDOF9iWnRpaVlrNXFyRFVHaU81bzNmaWpDVXpCR0JMMmZhaFYwTnBrZHd2NNIB5AFBVV95cUxNUjRYbnNlYmlGNzdDNk9lUklVSlVsNGVQZ0hKT0hjSXBTNUl0ODVUNERqUUxpb2hHRGFGdHhwbGFPY0g0RGx5clJwRVdnWHhqSXZtX2N2T0w1RTFlTHVoY2lFTzVQRXVuZmY5dEI2TW1kMUN0UTg3dzhKV3JsaU9tX3hob1cxc1BwY3J6T3JXdlUxdW1qRkszRFRjelVhNEZnMUNvNUFBNEQ1YktmVEd0YVhCTV90Rkc0N0dVMGd0QWJHREJpYXdWb1BSdGdINDVIcDFOX0ZBU3lSOWNCcUJNQ2hBNy0?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-11-23T08:00:00.000Z"
-    },
-    {
       "title": "Risk Outlook 2027: Geopolitics, extreme weather and AI threats raise the stakes for workforce protection",
       "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQOElTSjM2ZWFMdXNLZVJQRGpRU3pPa0dCX1d3Vk80WXJGcUd5T2tsbV93b0NITFJnekkwM0FLOU9pMWxpYkx2VzJZNExDcEVfNWp2RGk4cUdjRXBOLV9tek4tLU1kcV9jODdOTE5BMjhGZGV1YjJhbjZSeDdweXgtNjY0VjlUT0ZkR09JWHMyY242Y3E2SW9sdkwyTkdyS2RVRjZVS2Y5RUZYa29CdENpS2FtU29ncWJRZkp3MjA0YXdublhwbDBEemlWSi01dXpzalRQejg0RjZIMDFQd21XODhVRHFVZXNHZVRMS3FtVXBMNi16MFln?oc=5",
       "source": "Zawya",
@@ -1326,6 +1332,12 @@
       "title": "University of Dubai, AIJRF announce guide to agentic AI governance | Emirates News Agency",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSUg5X2tISmozbzVZQURsVGtMT3Ntc2JOd2JJbjA4TjV2YXNxZExRVHJadUlPdUF4WmhVazN3bnlFZVhPdU5MZlhFUFgwclBNNjhLUHRESlExSVZlOXR2SGN6VHFIY0pjLUp3OEU5VVdpbWlpbW9oVGc4ZEhxQ0FBR1NvdXZPOEZHUXVn?oc=5",
       "source": "WAM",
+      "pubDate": "2026-11-23T08:00:00.000Z"
+    },
+    {
+      "title": "Sheikh Mohammed says UAE government’s new AI assistant mira will eliminate need for multiple platforms",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPM3BhZlpaaWYtYmxncTdXUC1ES0kyd2NNWWRQTTR4b180SVVXQXMwcmpGamx6WEp6Sl9wN2JRQktJclpyMTRHbU5Wa3FMQkY2WlA4TWtmYnhMQWRweGdnWTUwLVJ3cHg0SUx0QjRYUm5LdlhYZGZwa1hmRGdzZ1kwVlcxNFIzNTk2OU9EeXY5VUVhdlBZTDdEclJCVlNDUWRhVEFwN2tIZWFDOF9iWnRpaVlrNXFyRFVHaU81bzNmaWpDVXpCR0JMMmZhaFYwTnBrZHd2NNIB5AFBVV95cUxNUjRYbnNlYmlGNzdDNk9lUklVSlVsNGVQZ0hKT0hjSXBTNUl0ODVUNERqUUxpb2hHRGFGdHhwbGFPY0g0RGx5clJwRVdnWHhqSXZtX2N2T0w1RTFlTHVoY2lFTzVQRXVuZmY5dEI2TW1kMUN0UTg3dzhKV3JsaU9tX3hob1cxc1BwY3J6T3JXdlUxdW1qRkszRFRjelVhNEZnMUNvNUFBNEQ1YktmVEd0YVhCTV90Rkc0N0dVMGd0QWJHREJpYXdWb1BSdGdINDVIcDFOX0ZBU3lSOWNCcUJNQ2hBNy0?oc=5",
+      "source": "Gulf News",
       "pubDate": "2026-11-23T08:00:00.000Z"
     },
     {
@@ -1789,18 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUy1IZE44bVhKSi1faTgwOXdiOVN0d2dzV3V5ejlpQ0o1Q3ZnVDB6VHhQQXNEQkRaU1R6aGk4eFJhUV90S1V2eXk3VXY1XzBRR01YemhoRXNJOTVVYi1iMHI0bmNOZDlMU0J4WVpRM3h0Z1phS1MtQXo4NThwdVR6SWNPTEx1UXNKU2M3a2Zjc0Y0MXlTa2RQSkx5YTJ5UHhJQU9Ed2tDWkQ5cXFwNkl5MW5vWUlmaW9waTBFYTI1NU1jcno4cTEwMVhSZVVQN0w1WHfSAewBQVVfeXFMTjAtZWtqOFVEd3B1RnFGNzFqanJzNnNuT25OekNKcGtadk1tOUJybS1YdmdRYmxEQzFCd2QzNEsxRmVxVjE3Vlp3REkzdEVSejdkWlVOVjNBN0pFTk5xU3kteU5JOWdBOVRVTnVBaGNzY09VeEZES3NZQlVpbXpTUGItY0plUU9NU3lTODYtNDVhWGNyTGJSTzQ4a0lVcHFMUVV2QkNrT052ZHVNUjcxcHR0WUJmd3RaZXhnd2doQWlza0Z4dW81b05Za1JaRWZnb19FZlV4a2ItT3o5a3JMa1Qwa3RtSTJFOTY1dU4?oc=5",
       "source": "Emirates 24|7",
       "pubDate": "2026-11-02T08:00:00.000Z"
-    },
-    {
-      "title": "Dubai announces major new research and AI campus in Zabeel Park for 30,000 innovators",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWXVaS1FYb09CNldLQkNLbVRXYUpJNHk3VTZWcU1ERDhCZFpsV3IwX0g0NHkzcFJzMlJMd3FVdG5Qa3lycEpfS3d6ZmpSUjMzM0p2SUwxMTlMcVFVbG81LUVjSXQydjEzUmJQMldUTkhCc1lSdU12bDlEcERvTDdhakk2Q3lFNkdTNmJwczVTcURNMzdrcFpRZVdGV0Rkc2ppd0hiUkhkemQ2Y3djdjV2R3VBVVNmMDN2M1FZekQ3NTk0dGIyX0NQWU55UjRqSVlvOVE?oc=5",
-      "source": "Arabian Business",
-      "pubDate": "2026-11-01T07:00:00.000Z"
-    },
-    {
-      "title": "AI agents are helping criminals to commit cyber crimes more cheaply and efficiently, say experts",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPc3Y5bFJ6NDliQzlxa016QnNxZnpJb1Y4dnZ2S2trT2NVbTFwbWFCcGVQalR2Q3A0eW1YX1pwTDRNbDFYNlJmVXVCbGpiSmd1VXpHMmlGS3FqWG9XTnRxOEQ5MW1wdWQwS3A0UGVOVmxyRE5VUDB4bkZzYmFBcW1VaU53ZDZ0QUZqMGVqdHBVUVVQSzZIeDFwOHdIcjFyMXg0VmJjM0h5eEpVY05oYVpnZmlON0pkQ0M4MHNCS0NySzlXOE51cEw2R3ZtbHl6eXoxNk5FaUVHZ1JvcUxrVlVpWl9B?oc=5",
-      "source": "The National",
-      "pubDate": "2026-10-31T07:00:00.000Z"
     }
   ]
 }
