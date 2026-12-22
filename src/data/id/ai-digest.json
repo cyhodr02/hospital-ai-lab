@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-22T14:58:31.570Z",
+  "updatedAt": "2026-12-22T22:46:39.963Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Bos Samsung: AI Harus Jadi Pendamping, Bukan Mengambil Alih Kendali",
+      "link": "https://inet.detik.com/consumer/d-8810079/bos-samsung-ai-harus-jadi-pendamping-bukan-mengambil-alih-kendali",
+      "source": "detikINET",
+      "pubDate": "2026-12-22T22:19:12.000Z"
+    },
+    {
+      "title": "Korporasi dinilai makin butuhkan keamanan siber hingga AI pada 2027",
+      "link": "https://www.antaranews.com/berita/5933633/korporasi-dinilai-makin-butuhkan-keamanan-siber-hingga-ai-pada-2027",
+      "source": "ANTARA",
+      "pubDate": "2026-12-22T17:33:17.000Z"
+    },
+    {
+      "title": "Bos Microsoft Kritik Pajak AI akibat Pengembangan Pesat Model Baru",
+      "link": "https://mediaindonesia.com/teknologi/970446/bos-microsoft-kritik-pajak-ai-akibat-pengembangan-pesat-model-baru",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-22T16:59:00.000Z"
+    },
+    {
+      "title": "Skandal Kecurangan AI di Brown University, Puluhan Mahasiswa Minta Maaf",
+      "link": "https://mediaindonesia.com/internasional/970405/skandal-kecurangan-ai-di-brown-university-puluhan-mahasiswa-minta-maaf",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-22T15:47:00.000Z"
+    },
     {
       "title": "Bos Microsoft Sebut AI Sebabkan Krisis Keamanan Siber",
       "link": "https://inet.detik.com/cyberlife/d-8809713/bos-microsoft-sebut-ai-sebabkan-krisis-keamanan-siber",
@@ -1777,30 +1801,6 @@
       "link": "https://katadata.co.id/digital/teknologi/6b15a03db6edf/wef-ungkap-profesi-teknologi-yang-makin-dibutuhkan-di-indonesia-di-era-ai",
       "source": "Katadata",
       "pubDate": "2026-12-07T00:30:00.000Z"
-    },
-    {
-      "title": "Tiga Jenis Pekerjaan di Indonesia yang Terancam Digantikan AI versi WEF",
-      "link": "https://katadata.co.id/digital/teknologi/6b159a885e6f7/tiga-jenis-pekerjaan-di-indonesia-yang-terancam-digantikan-ai-versi-wef",
-      "source": "Katadata",
-      "pubDate": "2026-12-07T00:00:00.000Z"
-    },
-    {
-      "title": "Ancaman Hacker Makin Ganas di Era AI, Begini Cara Menangkalnya",
-      "link": "https://www.liputan6.com/tekno/read/8346610/ancaman-hacker-makin-ganas-di-era-ai-begini-cara-menangkalnya",
-      "source": "Liputan6",
-      "pubDate": "2026-12-06T11:17:40.000Z"
-    },
-    {
-      "title": "Bill Gates: AI Segera Jauh Lebih Pintar dari Manusia, Ini Bahayanya",
-      "link": "https://inet.detik.com/cyberlife/d-8785848/bill-gates-ai-segera-jauh-lebih-pintar-dari-manusia-ini-bahayanya",
-      "source": "detikINET",
-      "pubDate": "2026-12-06T10:15:08.000Z"
-    },
-    {
-      "title": "Alarm dari Badan Mata-Mata Inggris MI6: AI Bisa Lumpuhkan Sistem Keuangan Global",
-      "link": "https://katadata.co.id/berita/internasional/6b14d3bdd8d88/alarm-dari-badan-mata-mata-inggris-mi6-ai-bisa-lumpuhkan-sistem-keuangan-global",
-      "source": "Katadata",
-      "pubDate": "2026-12-06T03:17:00.000Z"
     }
   ]
 }

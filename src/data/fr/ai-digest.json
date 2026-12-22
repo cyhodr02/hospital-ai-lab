@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:00:26.524Z",
+  "updatedAt": "2026-12-22T22:48:35.291Z",
   "source": "Le Monde·ZDNet France·Libération·La Tribune·Numerama·Sud Ouest·Ouest-France·Les Échos·franceinfo·DSIH·20 Minutes·Silicon.fr·France 24·Challenges·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
@@ -36,7 +36,7 @@
       "title": "Ministères français ciblés, chaos dans les supermarchés australiens, FBI en alerte… L’IA fait-elle buguer la cybersécurité",
       "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZno1QWlldFpnNnZGaThUYm5BRjlmRXIyazlrTTZlcFRRNThnQUgtUHNDdDhKVGdzOERTXzAxMjBObWJMcWlpNjEyMnlTcFFSOEJLX3l0cmpTU0Z3WDRCRm95Q0VoS3VvZ0REZmJSUjZhNko0bXoyWHBFN0dYOG5pbWpYWGtCY25LckpGX0lyVjFZdnJCd3o1cFhhTjd0Tm9nTlRBZFhwQ0Y0bXU0RmltTFVYWXFJTXB5U2U3aDROQms4MU5IZjA0blpOdUE3VG42NU5uVlAySjJRN3pCYUJ4VDEwb1FlM3h3c2tZcnFOc1gzajRKcmp3SVJhTjNuS3U5bC1zeFdERWpiQkczeWQ4ZUxISU5keUkxcDY5ZG50UTdETWpXLTlKRGN3cjFXbXpkamxV?oc=5",
       "source": "Libération",
-      "pubDate": "2026-12-21T19:17:00.000Z"
+      "pubDate": "2026-12-21T19:18:49.000Z"
     },
     {
       "title": "IA et politique : une étude de Sciences Po lève le voile sur les affinités politiques des principaux chatbots",
@@ -999,15 +999,15 @@
       "pubDate": "2026-11-24T08:11:36.000Z"
     },
     {
-      "title": "Stages et alternances : ce que l’intelligence artificielle bouleverse pour l’entrée des jeunes dans le monde du travail",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbWsySndGZC1Tem9EWlFqbEh1UTFrUHZTQnc3NThJMUJ2ZnBOTHhXMEktY28xMXQ5ZW5sbWJ1S2RaX2I2ak9NcHozQzRDUFNHRmJsSUdVMXFadFRobDZlaWZqX1liNzZsNFUzbDM1alRuZVFCOUJKMklpWVd6RGFFaXVnaGR5QjJLVklmQUhSTmhEd0tfeXZYQktXWXpaalpDRTBrM3gyVXBOdklFUXdoTmU3QU5YYmdDOElxRWp4TjlRcjhmaU5yWWcxMUVkSE5mYW1KbW9CbFpGdXpsMmNBSmEtcFZTc0x2bTlUYy1CVXZYelZ1emQ3bExnNVpNT0RDakFkMVhTVGIwRE1aUDM1MC1rdUphZw?oc=5",
-      "source": "Libération",
-      "pubDate": "2026-11-24T08:00:00.000Z"
-    },
-    {
       "title": "Paris, Cannes, Nantes… ChatGPT menace-t-il les emplois dans votre ville ? Cette carte inédite de HEC révèle les villes les plus exposées à l'IA... et celles qui en sont protégées",
       "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPcEdIZ3dLUkJ3U2I3S3MtVlNZdE1sM0szUndEaklVLTJKZEFucUJucEtRaEtVbC1tbFJ6alNIUWZPbWVTNzdqUmc5d2FRZjBNNy1NZXExMklybzd3bHpHTm1IOTdGTlpoTmFMc213WHhNZmlMTkg0eEtQbzkwTVFnYlVlV2lFU2thaFJUSDZkLWFWOVdueHNMd3ZKbGJYLU93TV96N01QZ1FabDdrcml1Z1N2ajFsQXpjQzY4N0QwZmM4NHRzQnBvQVVmdzYyZW9nd2FQRzRVLUVwQXY0NWNFMXBzWUsyNS1UbWRGYnhVcHRySXg4aGk5dWVfOTc1c1d5NVpHQWE4OWd5MXBpUGZVeFBkUmhESXdIcEdJRHRJMEZXUVFmQlpwemNhcDBVbmZiVzF3c29R?oc=5",
       "source": "Challenges",
+      "pubDate": "2026-11-24T08:00:00.000Z"
+    },
+    {
+      "title": "Stages et alternances : ce que l’intelligence artificielle bouleverse pour l’entrée des jeunes dans le monde du travail",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbWsySndGZC1Tem9EWlFqbEh1UTFrUHZTQnc3NThJMUJ2ZnBOTHhXMEktY28xMXQ5ZW5sbWJ1S2RaX2I2ak9NcHozQzRDUFNHRmJsSUdVMXFadFRobDZlaWZqX1liNzZsNFUzbDM1alRuZVFCOUJKMklpWVd6RGFFaXVnaGR5QjJLVklmQUhSTmhEd0tfeXZYQktXWXpaalpDRTBrM3gyVXBOdklFUXdoTmU3QU5YYmdDOElxRWp4TjlRcjhmaU5yWWcxMUVkSE5mYW1KbW9CbFpGdXpsMmNBSmEtcFZTc0x2bTlUYy1CVXZYelZ1emQ3bExnNVpNT0RDakFkMVhTVGIwRE1aUDM1MC1rdUphZw?oc=5",
+      "source": "Libération",
       "pubDate": "2026-11-24T08:00:00.000Z"
     },
     {
@@ -1251,15 +1251,15 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
-      "source": "La Croix",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
       "source": "Les Échos",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
+      "source": "La Croix",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {

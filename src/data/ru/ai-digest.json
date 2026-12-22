@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-22T14:58:04.115Z",
+  "updatedAt": "2026-12-22T22:46:12.276Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "ИИ прописали американским больницам от кадрового кризиса — но он сделал только хуже",
+      "link": "https://3dnews.ru/1152983/ii-propisali-amerikanskim-bolnitsam-ot-kadrovogo-krizisa-no-on-sdelal-tolko-huge",
+      "source": "3DNews",
+      "pubDate": "2026-12-22T20:19:00.000Z"
+    },
+    {
+      "title": "Россияне теперь смогут отправлять ИИ за покупками — к SberPay приделали покупки через ИИ-агентов",
+      "link": "https://3dnews.ru/1152981/ii-teper-smoget-zakupatsya-po-porucheniyu-rossiyan-k-sberpay-pridelali-pokupki-cherez-iiagentov",
+      "source": "3DNews",
+      "pubDate": "2026-12-22T18:46:00.000Z"
+    },
+    {
+      "title": "GPT-6.3 Astra читает по губам, угадывает пароли и восстанавливает документы? Проверяем вирусные фейки",
+      "link": "https://habr.com/ru/companies/bothub/articles/1123730/?utm_campaign=1123730&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T16:41:26.000Z"
+    },
+    {
+      "title": "pgrep нашёл процесс, которого нет: три аварии ИИ-агентов, которые объясняет модель процессов Unix",
+      "link": "https://habr.com/ru/articles/1123728/?utm_campaign=1123728&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T16:16:31.000Z"
+    },
+    {
+      "title": "Представлен проект Open UI — каталог из лучших UI‑решений для дизайнеров и ИИ-агентов",
+      "link": "https://habr.com/ru/articles/1123720/?utm_campaign=1123720&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T16:03:08.000Z"
+    },
+    {
+      "title": "«Могу ли дать ответ \"нет\" и выжить?»: ИИ-агент на Claude Mythos нарушил правила и солгал, чтобы ему не стирали память",
+      "link": "https://3dnews.ru/1152971/mogu-li-dat-otvet-net-i-vigit-iiagent-na-claude-mythos-narushil-pravila-i-solgal-chtobi-emu-ne-stirali-pamyat",
+      "source": "3DNews",
+      "pubDate": "2026-12-22T15:49:00.000Z"
+    },
+    {
+      "title": "Украсть, подделать, обмануть — мошенники открыли чёрный рынок почти халявного доступа к ИИ-моделям",
+      "link": "https://3dnews.ru/1152969/ukrast-poddelat-obmanut-moshenniki-otkrili-chyorniy-rinok-pochti-halyavnogo-dostupa-k-iimodelyam",
+      "source": "3DNews",
+      "pubDate": "2026-12-22T15:33:00.000Z"
+    },
+    {
+      "title": "Российский разработчик промышленного ИИ строит нейросетевой кластер на мини-ПК",
+      "link": "https://www.cnews.ru/news/top/2026-12-22_rossijskij_razrabotchik_promyshlennogo",
+      "source": "CNews",
+      "pubDate": "2026-12-22T15:28:00.000Z"
+    },
+    {
+      "title": "Исследуем методы атак и защиты предиктивных моделей ИИ: как обнаружить искажения на изображениях",
+      "link": "https://habr.com/ru/companies/vk/articles/1123686/?utm_campaign=1123686&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T15:03:15.000Z"
+    },
+    {
+      "title": "Новая модель OpenAI GPT-Ada создала процессор RISC-V",
+      "link": "https://habr.com/ru/companies/selectel/articles/1123590/?utm_campaign=1123590&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T15:00:28.000Z"
+    },
     {
       "title": "Вышли новые модели от Anthropic: Claude Sonnet 5.6 и Opus 5.6",
       "link": "https://habr.com/ru/companies/selectel/articles/1123592/?utm_campaign=1123592&utm_source=habrahabr&utm_medium=rss",
@@ -1741,66 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-09_yandex_b2b_tech_vydelit_ii-biznes",
       "source": "CNews",
       "pubDate": "2026-12-09T13:26:00.000Z"
-    },
-    {
-      "title": "ЦРУ в нарушение правил передает американским ИИ-гигантам разведданные о Китае",
-      "link": "https://www.cnews.ru/news/top/2026-12-09_tsru_v_narushenie_pravil_predostavlyaet",
-      "source": "CNews",
-      "pubDate": "2026-12-09T12:48:00.000Z"
-    },
-    {
-      "title": "Как сделать веб-приложение доступным для ИИ: от встроенного ассистента до внешних MCP-агентов",
-      "link": "https://habr.com/ru/articles/1117990/?utm_campaign=1117990&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T12:44:13.000Z"
-    },
-    {
-      "title": "Что ИИ реально дал разработчикам: разбор пяти интервью — от инди-игр до биллинга на 70 000 заказов в день",
-      "link": "https://habr.com/ru/articles/1117988/?utm_campaign=1117988&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T12:43:09.000Z"
-    },
-    {
-      "title": "Будущее разработки 1С: жизнь без IDE, команды ИИ‑агентов и новые правила рынка",
-      "link": "https://habr.com/ru/companies/infostart/articles/1117980/?utm_campaign=1117980&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T12:34:24.000Z"
-    },
-    {
-      "title": "UserGate разработала решение для безопасной работы с ИИ в корпоративной среде",
-      "link": "https://www.cnews.ru/news/line/2026-12-09_usergate_razrabotala_reshenie",
-      "source": "CNews",
-      "pubDate": "2026-12-09T12:24:00.000Z"
-    },
-    {
-      "title": "«Сбер», «К2Тех» и «ЛогЛаб» связали ИИ-агентов разных отечественных платформ для автоматизации бизнес-процессов",
-      "link": "https://www.cnews.ru/news/line/2026-12-09_sberk2teh_i_loglab",
-      "source": "CNews",
-      "pubDate": "2026-12-09T12:07:00.000Z"
-    },
-    {
-      "title": "OpenIDE и OpenIDE Pro 2026.3: российская среда разработки для девяти языков, 14 СУБД и более 20 ИИ-агентов",
-      "link": "https://www.cnews.ru/news/line/2026-12-09_openide_i_openide_pro_20263_rossijskaya",
-      "source": "CNews",
-      "pubDate": "2026-12-09T11:49:00.000Z"
-    },
-    {
-      "title": "Топливный дивизион «Росатома» представил обновленную платформу «АтомМайнд 2.0» для управления промышленными ИИ-решениями",
-      "link": "https://www.cnews.ru/news/line/2026-12-09_toplivnyj_divizion_rosatoma",
-      "source": "CNews",
-      "pubDate": "2026-12-09T11:20:00.000Z"
-    },
-    {
-      "title": "[Перевод] Kubernetes для ИИ-агентов: Agent Substrate сохраняет простаивающие сессии в снимок и освобождает worker-поды",
-      "link": "https://habr.com/ru/companies/vktech/articles/1117926/?utm_campaign=1117926&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T11:08:57.000Z"
-    },
-    {
-      "title": "Разработчики ИИ всё чаще запрещают другим сравнивать свои модели с конкурентами — и это угрожает развитию отрасли",
-      "link": "https://3dnews.ru/1152390/razrabotchiki-ii-vsyo-chashche-zapreshchayut-drugim-sravnivat-svoi-modeli-s-konkurentami-i-eto-ugrogaet-razvitiyu-otrasli",
-      "source": "3DNews",
-      "pubDate": "2026-12-09T10:44:00.000Z"
     }
   ]
 }
