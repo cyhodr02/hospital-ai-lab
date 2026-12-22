@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T09:34:12.349Z",
-  "source": "CXO Digitalpulse · Manila Bulletin · International Business Times Australia · Awani International · StratNews Global · Bloomberg Law News · Traders Union · The Manila Times · The Star · MLex · The Straits Times · Rappler",
+  "updatedAt": "2026-12-22T10:31:20.526Z",
+  "source": "CXO Digitalpulse · Manila Bulletin · Daily Guardian · International Business Times Australia · Awani International · StratNews Global · Bloomberg Law News · Traders Union · The Manila Times · The Star · MLex · The Straits Times",
   "items": [
     {
       "title": "Philippines Advances AI Workforce Development with First BOI-Registered Training Facility.",
@@ -13,6 +13,12 @@
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tT3NkazltbllwY1NwWTU5TVpKY1hTNWhHZG1EemUyQ29FMWhnWGI5TzMtVS1FUFNmdko2TXZ6Umh0M1k5dEVKMmk5dVlLZnJ6eEhkOS1ZTV9BYzRvWmQyUjZnYklXaWhBdFBsVzZWX190Z00?oc=5",
       "source": "Manila Bulletin",
       "pubDate": "2026-12-22T02:37:52.000Z"
+    },
+    {
+      "title": "AI mentions double on Filipino VA résumés without hiring edge",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU21GT2pmM2tTb29PTEY3eGZwX3J5blc0a2otNjk5X2IwYWFTZ0FRUVp3QThlOUpxd1lWTkI4N3RUZUdUTU4xN2ctdzJ3YVRLLTJkRXFrRDlJU3p5RWJQQ0JMSkFmcFFPQ1l5MWxoS2R6Ynd0ZkZ5ekNkbEF2Y1ZDVGZuSTBDUDdnWGhTZlVYMktnMVQxYjR6NE0yODVxMDZu?oc=5",
+      "source": "Daily Guardian",
+      "pubDate": "2026-12-21T19:39:55.000Z"
     },
     {
       "title": "Nvidia Stock Rises Nearly 2% as Senate Passes Tougher AI Chip Export Curbs and House Prepares Fast Vote",
@@ -177,15 +183,15 @@
       "pubDate": "2026-12-09T08:00:00.000Z"
     },
     {
-      "title": "US Senate, House defense bills include major AI chip export control priorities",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZDlCdlRzTkl2WlJwUjhWck1CT0RTSDF4ZHJHMFpZeXdObWxOQXF5NUR2Z3R4QzB5YzI1UlIwM3Rja1ZLSnRPRmxnWXFWVWd5R1ZIMlFPWEZ0QUk1THp0Ymk1SG5UNEhOUXlORTZBZng3NU5abWpzOHI1ejlndGR3YVlOVlFQbHJQZXE1Ry1LbzNpdU5kZ0hMRVBjRXJIVFdPTUhRSWQ1T2V2MjFKYlZZM3p5WXBXdUYxWnRjLdIBWkFVX3lxTE1PbDUwSlJrVkJWdnhxRG81VWI4NHBGeUhxeU1WN2xsckRKNmNxZjY5bnI2UUFoZEpwMlFzVUVfN1J6ektZUXprMHFiTlJqakVLVklZa2VWd3VDQQ?oc=5",
-      "source": "MLex",
-      "pubDate": "2026-12-09T08:00:00.000Z"
-    },
-    {
       "title": "Can Philippine firms turn AI into a competitive edge?",
       "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tVG4tX2F1cXNFMk5mUnlEaWdzUWRUQW52NzZrY2Z6N201SEtQanZUZVhUczRtSmxDanNQTEhsUUtTY2R4UlRjQ2FGaDBfNW90WGJsTWliWG5tNW5Zb0VabmFNR09jWUMwcjRWcUNXWVVvUmg5NVFBSVhtdFB1SzA?oc=5",
       "source": "CoinGeek",
+      "pubDate": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "title": "US Senate, House defense bills include major AI chip export control priorities",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZDlCdlRzTkl2WlJwUjhWck1CT0RTSDF4ZHJHMFpZeXdObWxOQXF5NUR2Z3R4QzB5YzI1UlIwM3Rja1ZLSnRPRmxnWXFWVWd5R1ZIMlFPWEZ0QUk1THp0Ymk1SG5UNEhOUXlORTZBZng3NU5abWpzOHI1ejlndGR3YVlOVlFQbHJQZXE1Ry1LbzNpdU5kZ0hMRVBjRXJIVFdPTUhRSWQ1T2V2MjFKYlZZM3p5WXBXdUYxWnRjLdIBWkFVX3lxTE1PbDUwSlJrVkJWdnhxRG81VWI4NHBGeUhxeU1WN2xsckRKNmNxZjY5bnI2UUFoZEpwMlFzVUVfN1J6ektZUXprMHFiTlJqakVLVklZa2VWd3VDQQ?oc=5",
+      "source": "MLex",
       "pubDate": "2026-12-09T08:00:00.000Z"
     },
     {
@@ -603,15 +609,15 @@
       "pubDate": "2026-11-16T08:00:00.000Z"
     },
     {
-      "title": "Philippine News Agency. . The Southern Philippines Medical Center in Davao City is set to become the first government hospital in Mindanao to adopt the UpToDate Expert AI clinical tool through a partnership with Wolters Kluwer, finalized through an agreement signing on Monday (Nov. 16, 2026). The artificial intelligence-powered platform will provide clinicians with evidence-based medical information, with responses linked to expert-reviewed sources for verification. SPMC is the largest Department of Health-retained public hospital in the Philippines, with an authorized capacity of 1,500 beds. | PNA video by Robinson Niñal Jr.",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcV9WNkw4OVlEMUVLVVkwMGU1M1JiOENsSXFTcGJuTFdoZnhFX1pQcTMzRm9xWThKWVVSUlMzSUVuREVmSEFZekxtTnlmRzBzY3B0dUhaWlg4YmxGdXVXTEpzM1lFc1o5RkNqN0Fac0Q2WVJLVlQzempXOGVoS3F5ZkplZUJaZ0plb0N1STd2eE80MmpsMHZjUTRldTFZeVVjekRYSGFJQ2QtUHJQcVR5dlA3NFhtZHpZZ0NOdVkzdnZOb2JZaHNFN19GaTBLdW1BdG93QkZn?oc=5",
-      "source": "Facebook",
-      "pubDate": "2026-11-16T08:00:00.000Z"
-    },
-    {
       "title": "US, Allies Sign AI Pact In SF as Tens of Thousands Protest Proposed Tech Hub In Philippines",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPS2dMekI4S1pXeVRWNVR1MDFmTVk4d2tuUnl6VnRTUEFZaVVDWkFvVTl1VDVWV0FYYWR4RUhVVGJxT1dXT1RGdjk3RkhubGNVTWUxNVRxWHNxMWlfZXUwWUZHTWR0MzBONjFua1JnUGFFZGlJb2pWYVNxNENGaTVYeWgzcmdVSnBRNFF2Q2hGY2ZrUnRtdWo4RmxnWDFYSVAtdzRrXzQ5VHFjdHoyb081a3k4SU4?oc=5",
       "source": "SFist",
+      "pubDate": "2026-11-16T08:00:00.000Z"
+    },
+    {
+      "title": "Philippine News Agency. . The Southern Philippines Medical Center in Davao City is set to become the first government hospital in Mindanao to adopt the UpToDate Expert AI clinical tool through a partnership with Wolters Kluwer, finalized through an agreement signing on Monday (Nov. 16, 2026). The artificial intelligence-powered platform will provide clinicians with evidence-based medical information, with responses linked to expert-reviewed sources for verification. SPMC is the largest Department of Health-retained public hospital in the Philippines, with an authorized capacity of 1,500 beds. | PNA video by Robinson Niñal Jr.",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOcV9WNkw4OVlEMUVLVVkwMGU1M1JiOENsSXFTcGJuTFdoZnhFX1pQcTMzRm9xWThKWVVSUlMzSUVuREVmSEFZekxtTnlmRzBzY3B0dUhaWlg4YmxGdXVXTEpzM1lFc1o5RkNqN0Fac0Q2WVJLVlQzempXOGVoS3F5ZkplZUJaZ0plb0N1STd2eE80MmpsMHZjUTRldTFZeVVjekRYSGFJQ2QtUHJQcVR5dlA3NFhtZHpZZ0NOdVkzdnZOb2JZaHNFN19GaTBLdW1BdG93QkZn?oc=5",
+      "source": "Facebook",
       "pubDate": "2026-11-16T08:00:00.000Z"
     },
     {
@@ -1125,15 +1131,15 @@
       "pubDate": "2026-10-15T07:00:00.000Z"
     },
     {
-      "title": "Securing Philippine health care in the age of AI",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0piU2pYbTNPdlgxM1l3b2dONFN2WXM4bGttdi1ZNHllU0NHMFctVU9zMFhpUW9KN1ZfbTVMWk9kT1Mwa1RxYWswMU5CeTlva01RMWpyMjZHVkpuOFFxcS1IOG9aNFZ1eTM4MV9qajlrd0xMM0U4WlQyM0xmb3VLZmhpVlBOalFSUjFlakFEVQ?oc=5",
-      "source": "Daily Guardian",
-      "pubDate": "2026-10-14T07:00:00.000Z"
-    },
-    {
       "title": "PH businesses’ AI adoption up in 2026",
       "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE56Zy1xbXFOSW1GQ1lYWk8xXzhBSlBYREFMVldJaUNJTDJlY0xOQjhBTkdnYVNnaExac0dLV1REYnNCZkFkQTREOVUwMm5jOFJtT2FlN2kydHlpbGRmdXl4Z2FzeXBFMC1PbXdzRWFlVi1QdlFFZ2c?oc=5",
       "source": "Philippine News Agency",
+      "pubDate": "2026-10-14T07:00:00.000Z"
+    },
+    {
+      "title": "Securing Philippine health care in the age of AI",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNU0piU2pYbTNPdlgxM1l3b2dONFN2WXM4bGttdi1ZNHllU0NHMFctVU9zMFhpUW9KN1ZfbTVMWk9kT1Mwa1RxYWswMU5CeTlva01RMWpyMjZHVkpuOFFxcS1IOG9aNFZ1eTM4MV9qajlrd0xMM0U4WlQyM0xmb3VLZmhpVlBOalFSUjFlakFEVQ?oc=5",
+      "source": "Daily Guardian",
       "pubDate": "2026-10-14T07:00:00.000Z"
     },
     {
@@ -1795,12 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPams1bVlwZ0FRa1Z5RndlS3BxWGEzY0pjVEd4b0g0WGdKNFNqQzctNVVWSDFnaXJWVnNSZWZkV3ZhT3ZlczdiSjVHcTlHT3RoS1BEb1Q4VWZ0bUNMeEFxd0dIWGQwRWdvb1JacUg2MV83dmdhWU9Ndl9CdUluZnNVMTdVRDlCQkpLMDF1c3hmZXZHd1dxMTdGRlVQZzhpSGVpckJQRThjVEhNMTNXYlZPSnhFc3p0N2lGMFpFUEhrM0RxdDRYb3NYZVlKaU1MNVo5YkE?oc=5",
       "source": "ET CIO SEA",
       "pubDate": "2026-07-28T07:00:00.000Z"
-    },
-    {
-      "title": "JUST IN: President Ferdinand R. Marcos Jr. says the government is scaling up efforts to boost artificial intelligence (AI) readiness among Filipinos, during his 2026 State of the Nation Address at the Batasang Pambansa in Quezon City on Monday (July 27, 2026). Marcos said AI \"is here to stay,\" and that the government is adopting it to enhance critical sectors, from the educational system to industries. He added that massive AI training programs have already reached at least 1.8 million individuals — including students, parents, and teachers — as part of efforts to scale up AI literacy across all sectors and ensure the country's global competitiveness. | Raymond Carl Dela Cruz #SONA2026 #PBBMSONA2026 #BagongPilipinas #ISM #IntegratedStateMedia",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMk53NnNsaHBpUTRmYjZXRl9lUTdtTjhHc1BGNE8wWVlXVWVfdGxMVFI3Q1RyWDBuaG5XNTJ2ZmJuSHVDdEZJWTBCamtMNVUzSmJWWDBZR2NhcFVrSDhkS3A3OVBHbXUwTWtDemljdmhnZnhLYzZlZmpYVEJZUlJYUUFFSlRNQlF3OHo5SnBHWm5iYjd4RTV2djhhSzdsZVk2UW9oUktvT0ZnbjI0MTdkQkxNSkU2S2hUWGVHM3VVUE5Da2thRm1jRURDX0QtQ01UUlNSZA?oc=5",
-      "source": "Facebook",
-      "pubDate": "2026-07-27T07:00:00.000Z"
     }
   ]
 }
