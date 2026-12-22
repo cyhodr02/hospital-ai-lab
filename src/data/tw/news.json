@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-21T22:25:39.362Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 自由時報",
+  "updatedAt": "2026-12-22T01:50:23.346Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 自由時報 · 經濟日報 · 醫療新聞網",
   "items": [
+    {
+      "title": "12月22日盤前／美 AI 晶片出口管制升級、台股區間震盪 聚焦集團概念股",
+      "link": "https://money.udn.com/money/story/5607/9954535",
+      "source": "經濟日報",
+      "pubDate": "2026-12-22T00:18:31.000Z"
+    },
+    {
+      "title": "新AI模型自行設定目標 OpenAI暫時停止實驗",
+      "link": "https://www.mdnkids.com/content.asp?Link_String_=24CM00000VASRLE&utm_source=RSS&utm_campaign=RSS",
+      "source": "醫療新聞網",
+      "pubDate": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "title": "因應AI衝擊 出版人促文化部助產業轉型",
+      "link": "https://www.mdnkids.com/content.asp?Link_String_=24CM00000EGTNMJ&utm_source=RSS&utm_campaign=RSS",
+      "source": "醫療新聞網",
+      "pubDate": "2026-12-22T00:00:00.000Z"
+    },
+    {
+      "title": "Wi-Fi＋AI 讓「穿牆透視」成真！從搜救行動到醫學影像皆受惠",
+      "link": "https://technews.tw/2026/12/22/the-tech-that-can-see-through-walls/",
+      "source": "科技新報",
+      "pubDate": "2026-12-21T23:30:31.000Z"
+    },
     {
       "title": "AI偽證明幫失聯工逃收容 台越集團15人起訴",
       "link": "https://news.ltn.com.tw/news/society/paper/1783228",
@@ -1633,24 +1657,6 @@
       "link": "https://www.cna.com.tw/news/ahel/202611220104.aspx",
       "source": "中央社",
       "pubDate": "2026-11-22T07:33:23.000Z"
-    },
-    {
-      "title": "[國際] 日本防衛預算恐縮水 擬大砍武器採購保AI無人機",
-      "link": "https://www.rti.org.tw/news?uid=3&pid=1052989",
-      "source": "中央廣播電臺",
-      "pubDate": "2026-11-22T00:37:17.000Z"
-    },
-    {
-      "title": "日本防衛預算恐縮水 擬大砍武器採購保AI無人機",
-      "link": "https://newtalk.tw/news/view/2026-11-22/1072483",
-      "source": "新頭殼",
-      "pubDate": "2026-11-22T00:25:57.000Z"
-    },
-    {
-      "title": "AI入教室 黃昆輝基金會：分齡訂使用指引",
-      "link": "https://www.mdnkids.com/content.asp?Link_String_=24BM00000LJDNIE&utm_source=RSS&utm_campaign=RSS",
-      "source": "醫療新聞網",
-      "pubDate": "2026-11-22T00:00:00.000Z"
     }
   ]
 }
