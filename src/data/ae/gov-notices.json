@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-18T06:15:52.486Z",
+  "updatedAt": "2026-12-22T02:28:09.400Z",
   "items": [
+    {
+      "title": "Standard of Care for Mental Health Services Across the Mental Health Integrated Care Model (MHICaM)",
+      "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/DOHSTHQSSCMHSAMHIMCV1260000003141/161226Standard-of-Care-for-MH-across-MHICaM-for-Publication.ashx",
+      "pubDate": "2026-12-21",
+      "kind": "Other DoH standard",
+      "status": "DOH/ST/HQS/SCMHSAMHIMC/V1/26/0000003141"
+    },
+    {
+      "title": "Standard of Care for Mental Health Services of Specialized Populations",
+      "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/DOHSTHQSSCMHSSPV1260000003193/161226Standard-for-Mental-Health-Services-for-Specialized-Populationsfor-publication.ashx",
+      "pubDate": "2026-12-21",
+      "kind": "Other DoH standard",
+      "status": "DOH/ST/HQS/SCMHSSP/V1/26/0000003193"
+    },
     {
       "title": "Pediatric Intensive Care Unit (PICU) Standard",
       "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Pediatric-Intensive-Care-Unit-PICU-Standard_effective-date-edit.ashx",
@@ -287,6 +301,13 @@
       "pubDate": "2026-03-05",
       "kind": "Other DoH standard",
       "status": "DoH/ST/ ECES/PXS/V1/2026"
+    },
+    {
+      "title": "Standard for Therapies in Human Cell-Based, Tissue-Based, and Regenerative Medicine",
+      "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Standard-for-Therapies-in-Human-Cell-Based-Tissue-Based-and-Regenerative-Medicine_for-publication.ashx",
+      "pubDate": "2026-02-15",
+      "kind": "Other DoH standard",
+      "status": "DoH/ST/HLSS/SSCTPRM/V2/2025"
     },
     {
       "title": "Set of Standards for Healthcare Education and Training ( Version 2)",
