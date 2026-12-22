@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-22T20:20:59.917Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · Radiology Business · MIT Technology Review · NEJM AI · The Guardian · NPR · JAMA Network · Healthcare Business Today",
+  "updatedAt": "2026-12-22T21:15:04.659Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · Radiology Business · MIT Technology Review · NEJM AI · The Guardian · NPR",
   "items": [
+    {
+      "title": "HITAC Publishes FY26 Annual Report to Congress Highlighting TEFCA Scale, HTI-5 Deregulation, and AI Governance",
+      "link": "https://hitconsultant.net/2026/12/22/hitac-fy26-annual-report-to-congress-interoperability-ai-patient-access/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-22T21:11:04.000Z"
+    },
+    {
+      "title": "4 AI predictions for 2027 from Mass General Brigham researchers",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/4-ai-predictions-for-2027-from-mass-general-brigham-researchers/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-22T20:55:14.000Z"
+    },
     {
       "title": "Ready Before the First Alert: Building an Effective AI-Enabled Drug Diversion Prevention Program",
       "link": "https://hitconsultant.net/2026/12/22/ready-before-the-first-alert-drug-diversion-prevention-program-wolters-kluwer/",
