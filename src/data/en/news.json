@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-22T13:40:15.575Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · WIRED · Radiology Business · NEJM AI · MIT Technology Review · NPR · The Guardian · JAMA Network · Healthcare Business Today",
+  "updatedAt": "2026-12-22T15:25:01.212Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · NEJM AI · MIT Technology Review · Radiology Business · NPR · The Guardian · JAMA Network · Healthcare Business Today",
   "items": [
+    {
+      "title": "Inside Epic’s 2027 roadmap",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/inside-epics-2027-roadmap/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-22T14:56:29.000Z"
+    },
+    {
+      "title": "STAT+: HHS watchdog probes Epic over information blocking",
+      "link": "https://www.statnews.com/2026/12/22/hhs-watchdog-probes-epic-over-information-blocking-health-tech/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-22T14:32:11.000Z"
+    },
     {
       "title": "US hospitals are pushing AI. Nurses say it makes everything worse",
       "link": "https://www.theguardian.com/technology/2026/dec/22/hospitals-ai-nurses-concerns",
