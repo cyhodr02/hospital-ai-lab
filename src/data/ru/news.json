@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-22T05:24:47.153Z",
-  "source": "Медвестник · Vademecum · РБК · CNews · iXBT · Ведомости · Росздравнадзор · Хабр · Московский комсомолец",
+  "updatedAt": "2026-12-22T06:21:12.584Z",
+  "source": "Медвестник · Vademecum · РБК · CNews · iXBT · Ведомости · Росздравнадзор · Хабр · Московский комсомолец · ТАСС · Российская газета",
   "items": [
+    {
+      "title": "Диагностика автомобиля по звуку с помощью ИИ. Революция или маркетинг?",
+      "link": "https://rg.ru/2026/12/22/diagnostika-avtomobilia-po-zvuku-s-pomoshchiu-ii-revoliuciia-ili-marketing.html",
+      "source": "Российская газета",
+      "pubDate": "2026-12-22T06:00:01.000Z"
+    },
+    {
+      "title": "Россияне рассказали, решение каких жизненных вопросов готовы отдать ИИ",
+      "link": "https://tass.ru/ekonomika/28441181",
+      "source": "ТАСС",
+      "pubDate": "2026-12-22T05:54:01.000Z"
+    },
     {
       "title": "Закрыть больничный в Псковской области теперь можно онлайн — через чат-бот в мессенджере МАКС",
       "link": "https://www.mk-pskov.ru/social/2026/12/22/zakryt-bolnichnyy-v-pskovskoy-oblasti-teper-mozhno-onlayn-cherez-chat-bot-v-messendzhere-maks.html",
