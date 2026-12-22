@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-22T09:57:41.332Z",
+  "updatedAt": "2026-12-22T10:55:48.549Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "자율수술 로봇·치료 반응 예측 AI…정부가 꼽은 미래 의료기술",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045718",
+      "source": "청년의사",
+      "pubDate": "2026-12-22T19:41:49.000Z"
+    },
+    {
+      "title": "연명의료 중단, 임종 직전서 말기로 앞당기나",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045719",
+      "source": "청년의사",
+      "pubDate": "2026-12-22T19:40:59.000Z"
+    },
     {
       "title": "서울시약, '약국 AI 행동강령' 발간…환자정보 보호 5대 수칙",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424846",
@@ -6349,18 +6361,6 @@
       "pubDate": "2026-12-03T10:49:48.000Z",
       "popular": true,
       "rank": 4
-    },
-    {
-      "title": "'AI 심사보조' 허가심사기간 단축 \"지켜봐야\"",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017988",
-      "source": "의학신문",
-      "pubDate": "2026-12-03T10:48:32.000Z"
-    },
-    {
-      "title": "대웅제약 '씽크', 지역 의료기관서 심장 이상 징후 조기 발견",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416076",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-03T10:45:59.000Z"
     }
   ]
 }
