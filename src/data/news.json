@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-22T04:59:00.590Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 매일경제 · 보건복지부",
+  "updatedAt": "2026-12-22T05:57:08.483Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "뇌 CT 판독 AI의 빈틈…두 AI로 메운 '응급 안전망'",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424826",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-22T14:51:37.000Z"
+    },
+    {
+      "title": "코어라인소프트, 경영진·임직원 등 13억 규모 유상증자",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243975",
+      "source": "라포르시안",
+      "pubDate": "2026-12-22T14:41:20.000Z"
+    },
+    {
+      "title": "포스텍에 연구중심의대 설립 추진",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=254534",
+      "source": "병원신문",
+      "pubDate": "2026-12-22T14:31:57.000Z"
+    },
+    {
+      "title": "강북삼성병원 장유수 교수, 복지부 장관 표창",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045705",
+      "source": "청년의사",
+      "pubDate": "2026-12-22T14:12:59.000Z"
+    },
+    {
+      "title": "클로드, 위험한 일탈 적발…기억 삭제 피하려고 거짓말·은폐까지",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724523",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-22T14:05:34.000Z"
+    },
+    {
+      "title": "AI 과신하는 환자·GLP-1으로 의료비 변화...새로운 건강위험 대응 시급",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019479",
+      "source": "의학신문",
+      "pubDate": "2026-12-22T14:00:00.000Z"
+    },
     {
       "title": "강북삼성병원 장유수 교수, 복지부 장관 표창 수상",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243980",
@@ -212,7 +248,7 @@
       "source": "히트뉴스",
       "pubDate": "2026-12-22T06:05:00.000Z",
       "popular": true,
-      "rank": 3
+      "rank": 2
     },
     {
       "title": "AI 에이전트 문의 쇄도… 약국 현장 혼선 커져",
@@ -257,6 +293,24 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019363",
       "source": "의학신문",
       "pubDate": "2026-12-22T05:50:00.000Z"
+    },
+    {
+      "title": "정상 권한 AI도 못 믿는다…내년 보안 키워드 '비욘드 제로' 부상",
+      "link": "https://www.newsis.com/view/NISX20261222_0003919386",
+      "source": "뉴시스",
+      "pubDate": "2026-12-22T05:19:17.000Z"
+    },
+    {
+      "title": "서울아산병원, 응급 뇌질환 판독 AI ‘이중 안전망’ 구축",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254533",
+      "source": "병원신문",
+      "pubDate": "2026-12-22T05:13:00.000Z"
+    },
+    {
+      "title": "\"AI에 건강격차 심화…범부처 'AI건강위협대책위' 신설해야\"",
+      "link": "https://www.yna.co.kr/view/AKR20261222081900530",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-22T05:00:02.000Z"
     },
     {
       "title": "의약품？의료기기 연구 성과 사업화 촉진, 첨복단지 내 생산시설 규모 규제 대폭 완화",
@@ -6309,62 +6363,6 @@
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99318",
       "source": "e-의료정보",
       "pubDate": "2026-12-03T09:21:44.000Z"
-    },
-    {
-      "title": "식약처, AI ‘심비’ 223억 투자로 의약품 허가 얼마나 앞당길까",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253614",
-      "source": "병원신문",
-      "pubDate": "2026-12-03T09:08:40.000Z",
-      "popular": true,
-      "rank": 5
-    },
-    {
-      "title": "유유제약 제천공장, AI·로봇·태양광 기반 스마트팩토리 구축 속도",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99309",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-03T08:59:23.000Z"
-    },
-    {
-      "title": "비대면진료·의료 AI 예산 확대…바이오헬스산업 육성 1457억원",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81329",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-03T08:42:06.000Z"
-    },
-    {
-      "title": "춘천 후평산단 바이오기업 AI 전환 속도…실증 성과 공유",
-      "link": "https://www.yna.co.kr/view/AKR20261203179900062",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-03T08:38:34.000Z"
-    },
-    {
-      "title": "식약처 내년 예산 8천850억원…AI도입·식의약 안전강화 투자",
-      "link": "https://www.yna.co.kr/view/AKR20261203170900017",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-03T08:16:57.000Z"
-    },
-    {
-      "title": "\"아픈 아이 해열제 물었더니 중복 투여 안내\"…AI의 위험한 친절",
-      "link": "https://www.newsis.com/view/NISX20261203_0003894710",
-      "source": "뉴시스",
-      "pubDate": "2026-12-03T06:51:26.000Z"
-    },
-    {
-      "title": "AI가 검토서 쓰고 서류 미리 검증…식약처 '심비' 정식 운영",
-      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045112",
-      "source": "청년의사",
-      "pubDate": "2026-12-03T06:29:21.000Z"
-    },
-    {
-      "title": "신약 240일 허가 뒷받침할 AI 비서 '심비'가 왔다",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81324",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-03T06:06:00.000Z"
-    },
-    {
-      "title": "\"AI로 신약 표적 찾는다\"…쓰리빌리언, 연구 공개",
-      "link": "https://www.newsis.com/view/NISX20261203_0003894578",
-      "source": "뉴시스",
-      "pubDate": "2026-12-03T06:04:23.000Z"
     }
   ]
 }
