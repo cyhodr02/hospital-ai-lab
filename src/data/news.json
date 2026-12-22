@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-22T08:21:10.308Z",
+  "updatedAt": "2026-12-22T09:57:41.332Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "서울시약, '약국 AI 행동강령' 발간…환자정보 보호 5대 수칙",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424846",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-22T17:25:19.000Z"
+    },
+    {
+      "title": "가천대 길병원, 11.74T 초고자장 MRI 성과 공유…글로벌 임상 협력 본격화",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019547",
+      "source": "의학신문",
+      "pubDate": "2026-12-22T17:15:00.000Z"
+    },
+    {
+      "title": "계명대 동산의료원, AI 스마트병원 추진 성과 점검",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019541",
+      "source": "의학신문",
+      "pubDate": "2026-12-22T17:13:33.000Z"
+    },
+    {
+      "title": "의료 AI 건보 정식등재 해법 논의의 장 마련",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019540",
+      "source": "의학신문",
+      "pubDate": "2026-12-22T16:58:28.000Z"
+    },
     {
       "title": "의료 AI 건보 정식등재 어떻게…28일 국회서 해법 찾는다",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045715",
@@ -13,6 +37,12 @@
       "link": "http://www.newsmp.com/news/articleView.html?idxno=260089",
       "source": "의약뉴스",
       "pubDate": "2026-12-22T16:30:29.000Z"
+    },
+    {
+      "title": "강북삼성병원 장유수 교수, ‘의료 AI 보건의료데이터 활용’ 보건복지부 장관 표창",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019533",
+      "source": "의학신문",
+      "pubDate": "2026-12-22T16:20:01.000Z"
     },
     {
       "title": "바이오 빅데이터 구축 공로…장유수 교수 복지부 장관 표창",
@@ -225,6 +255,18 @@
       "pubDate": "2026-12-22T09:27:37.000Z"
     },
     {
+      "title": "희귀질환 진단·자율수술 로봇…보건의료 유망기술 30개 선정",
+      "link": "https://www.newsis.com/view/NISX20261222_0003919624",
+      "source": "뉴시스",
+      "pubDate": "2026-12-22T09:21:07.000Z"
+    },
+    {
+      "title": "AI 맞춤형 의료 등 보건의료 대표기술 30개 선정·육성",
+      "link": "https://www.yna.co.kr/view/AKR20261222060700530",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-22T09:20:53.000Z"
+    },
+    {
       "title": "딥노이드, 생성형 의료 AI 공급 확대…대형병원 넘어 중소병원으로",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424787",
       "source": "메디파나뉴스",
@@ -284,7 +326,7 @@
       "source": "히트뉴스",
       "pubDate": "2026-12-22T06:05:00.000Z",
       "popular": true,
-      "rank": 2
+      "rank": 1
     },
     {
       "title": "[인기검색TOP5] 한컴위드, AP위성, 아리바이오랩, LIG디펜스앤에어로스페이스, 한화에어로스페이스",
@@ -6319,48 +6361,6 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416076",
       "source": "메디칼업저버",
       "pubDate": "2026-12-03T10:45:59.000Z"
-    },
-    {
-      "title": "바이오헬스 R&D·비대면 분야 각각 60억 증액…정부 예산 153조 확정",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550585",
-      "source": "약사공론",
-      "pubDate": "2026-12-03T10:45:30.000Z"
-    },
-    {
-      "title": "유유제약 제천공장, AI·로봇 도입으로 생산성 166.5% 향상",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550582",
-      "source": "약사공론",
-      "pubDate": "2026-12-03T10:32:35.000Z"
-    },
-    {
-      "title": "대웅제약, 수원 버팀병원에 ‘씽크’ 공급",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017991",
-      "source": "의학신문",
-      "pubDate": "2026-12-03T10:22:19.000Z"
-    },
-    {
-      "title": "메디인테크 “AI 로봇 내시경 아시아 시장 접점 확대”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243204",
-      "source": "라포르시안",
-      "pubDate": "2026-12-03T10:20:00.000Z"
-    },
-    {
-      "title": "프로티나, AI가 설계한 항체 검증 '바이오파운드리 사업' 첫 계약",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81335",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-03T10:15:21.000Z"
-    },
-    {
-      "title": "ASCO 브레이크스루 2027, 연구 초록 모집 시작",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423261",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-03T10:09:28.000Z"
-    },
-    {
-      "title": "식약처, 인공지능(AI) 도입 '의약품 허가ㆍ심사 기간' 단축 기대",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259683",
-      "source": "의약뉴스",
-      "pubDate": "2026-12-03T10:03:56.000Z"
     }
   ]
 }
