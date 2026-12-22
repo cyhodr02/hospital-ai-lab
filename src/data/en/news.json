@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:47:06.231Z",
+  "updatedAt": "2026-12-22T09:25:24.471Z",
   "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · WIRED · Radiology Business · NEJM AI · MIT Technology Review · NPR · The Guardian · JAMA Network · Healthcare Business Today",
   "items": [
     {
@@ -91,6 +91,12 @@
       "link": "https://www.statnews.com/2026/12/21/great-ai-audit-science-skeptics-exploit-findings-fuel-skepticism/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-12-21T09:30:00.000Z"
+    },
+    {
+      "title": "Deep Learning–Based Automated Echocardiographic Measurements in Pediatric and Congenital Heart Disease",
+      "link": "https://ai.nejm.org/doi/full/10.1056/AIoa2600228?af=R&rss=currentIssue",
+      "source": "NEJM AI",
+      "pubDate": "2026-12-21T06:00:00.000Z"
     },
     {
       "title": "Elucid Raises $80M to Advance AI-powered Imaging Platform for Cardiovascular Disease",
