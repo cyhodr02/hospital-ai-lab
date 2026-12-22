@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-22T06:31:40.291Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · ZDNet France · Le Parisien · 20 Minutes · Ouest-France · Hospimedia · Egora · Europe 1 · France 24 · Sud Ouest · Libération · Les Échos",
+  "updatedAt": "2026-12-22T07:50:53.632Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · ZDNet France · 20 Minutes · Le Parisien · Ouest-France · Hospimedia · Egora · Europe 1 · France 24 · Sud Ouest · Libération · Les Échos",
   "items": [
+    {
+      "title": "Anthropic dégaine Claude Opus 5.6 et Sonnet 5.6, et bride l'aide à la recherche sur les IA",
+      "link": "https://www.zdnet.fr/actualites/anthropic-degaine-claude-opus-5-6-et-sonnet-5-6-et-bride-laide-a-la-recherche-sur-les-ia-510702.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-22T08:12:17.000Z"
+    },
+    {
+      "title": "De Kant au code : que font des philosophes dans les entreprises d’IA ?",
+      "link": "https://www.lemonde.fr/idees/article/2026/12/22/de-kant-au-code-que-font-des-philosophes-dans-les-entreprises-d-ia_6824473_3232.html",
+      "source": "Le Monde",
+      "pubDate": "2026-12-22T07:00:08.000Z"
+    },
     {
       "title": "Le CHU d’Angers mise sur l’IA dans ses recherches sur la maladie de Charcot",
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVzgzNExNSDhLM2RFUkdfM2k4TlJUdnpVSnpLWkhSUy1CZmNURGxFSTRfYVlQY05SVnR5a1dFUUpMVVdiYURrUnhsS2dqTklRamRXYTh6Y3pHZVVacEo2WmNnZnZDdzMteC1EV3BOWFgwei0zN3d0a2QxNUVEaWNfNUpxTWdQempFcGlDaGNGejBxRVVFUGVwa0praVpwOGpTNklVcHRkVEF1LVVTSnA1UEN6Q0l5d0c4a18ydk1zUkxsdU9GRVRwOVVVYzNlSEhiY21VRFZQM1Z0NmVVMHRDTld1Yk9jcGFwU3NCNVRGckI3ZTBTWjNzeU5xSE9qRlE?oc=5",
@@ -667,12 +679,6 @@
       "source": "DSIH",
       "pubDate": "2026-11-23T00:00:00.000Z",
       "tier": "B"
-    },
-    {
-      "title": "Pr Antoine Tesnière : « L’IA en médecine générale offre un gain de performance dont il serait contraire à l’éthique de se priver »",
-      "link": "http://www.lequotidiendumedecin.fr/sante-societe/e-sante/pr-antoine-tesniere-lia-en-medecine-generale-offre-un-gain-de-performance-dont-il-serait-contraire",
-      "source": "Le Quotidien du Médecin",
-      "pubDate": "2026-11-22T07:00:00.000Z"
     }
   ]
 }
