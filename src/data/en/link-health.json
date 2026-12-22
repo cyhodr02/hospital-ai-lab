@@ -1,9 +1,13 @@
 {
-  "checkedAt": "2026-12-21T19:30:33.455Z",
-  "total": 60,
+  "checkedAt": "2026-12-22T19:35:04.577Z",
+  "total": 61,
   "ok": 59,
-  "unknown": 1,
+  "unknown": 2,
   "unknownList": [
+    {
+      "url": "https://www.pewresearch.org/short-reads/2026/08/25/americans-want-transparency-when-ai-is-used-in-their-healthcare/",
+      "status": 403
+    },
     {
       "url": "https://www.healthcaredive.com/news/healthcare-struggles-to-scale-ai-past-pilot-stage-google-report/874609/",
       "status": 403
