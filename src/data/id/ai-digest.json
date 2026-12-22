@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-22T07:14:09.750Z",
+  "updatedAt": "2026-12-22T10:54:48.933Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Anggota DPR harap ada Undang-Undang AI untuk lindungi informasi negara",
+      "link": "https://www.antaranews.com/berita/5932790/anggota-dpr-harap-ada-undang-undang-ai-untuk-lindungi-informasi-negara",
+      "source": "ANTARA",
+      "pubDate": "2026-12-22T10:09:24.000Z"
+    },
+    {
+      "title": "Pakar: Semua Orang Bisa Jadi Target Serangan Siber Gara-gara AI",
+      "link": "https://www.cnnindonesia.com/teknologi/20261222093847-185-1441692/pakar-semua-orang-bisa-jadi-target-serangan-siber-gara-gara-ai",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-22T10:00:48.000Z"
+    },
+    {
+      "title": "Gegara Chip AI Nvidia, Megaspeed Indonesia Masuk Daftar Hitam AS",
+      "link": "https://uzone.id/gegara-chip-ai-nvidia-megaspeed-indonesia-masuk-daftar-hitam-as",
+      "source": "Uzone",
+      "pubDate": "2026-12-22T08:00:00.000Z"
+    },
     {
       "title": "Input Kode Sandi iPhone di Tempat Umum Makin Berbahaya karena AI, Ini Penjelasannya",
       "link": "https://www.liputan6.com/tekno/read/8355649/input-kode-sandi-iphone-di-tempat-umum-makin-berbahaya-karena-ai-ini-penjelasannya",
@@ -1783,24 +1801,6 @@
       "link": "https://inet.detik.com/cyberlife/d-8784174/mau-punya-website-bisnis-sendiri-sekarang-bisa-bikin-tanpa-coding-pakai-ai",
       "source": "detikINET",
       "pubDate": "2026-12-05T03:45:09.000Z"
-    },
-    {
-      "title": "Waspada Shadow AI, Kebiasaan Karyawan Pakai Akun AI Pribadi Picu Kebocoran Data Kantor",
-      "link": "https://www.liputan6.com/tekno/read/8348697/waspada-shadow-ai-kebiasaan-karyawan-pakai-akun-ai-pribadi-picu-kebocoran-data-kantor",
-      "source": "Liputan6",
-      "pubDate": "2026-12-05T01:46:24.000Z"
-    },
-    {
-      "title": "Bos Nvidia Sebut Cip AI Diselundupkan ke Cina, Begini Respons Beijing",
-      "link": "https://katadata.co.id/digital/teknologi/6b136a1dc062d/bos-nvidia-sebut-cip-ai-diselundupkan-ke-cina-begini-respons-beijing",
-      "source": "Katadata",
-      "pubDate": "2026-12-05T01:34:00.000Z"
-    },
-    {
-      "title": "Chatbot Pemerintah Butuh Tanda Terima Digital",
-      "link": "https://katadata.co.id/indepth/opini/6b121d123758f/chatbot-pemerintah-butuh-tanda-terima-digital",
-      "source": "Katadata",
-      "pubDate": "2026-12-04T23:45:00.000Z"
     }
   ]
 }

@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-22T07:16:03.456Z",
-  "source": "ZDNet France·Le Monde·Libération·La Tribune·Numerama·Sud Ouest·Ouest-France·Les Échos·franceinfo·DSIH·Silicon.fr·France 24·Challenges·20 Minutes·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-22T10:56:53.449Z",
+  "source": "Le Monde·ZDNet France·Libération·La Tribune·Numerama·Sud Ouest·Ouest-France·Les Échos·franceinfo·DSIH·Silicon.fr·France 24·Challenges·20 Minutes·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Le géant allemand SAP veut racheter Pigment, pépite française de l’IA, pour renforcer la planification d’entreprise",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/22/le-geant-allemand-sap-veut-racheter-pigment-pepite-francaise-de-l-ia-pour-renforcer-la-planification-d-entreprise_6824484_3234.html",
+      "source": "Le Monde",
+      "pubDate": "2026-12-22T09:55:14.000Z"
+    },
+    {
+      "title": "GPT-Ada : OpenAI promet un processeur et 72 % d'économie GPU... mais tout reste encore en simulation",
+      "link": "https://www.zdnet.fr/actualites/openai-devoile-gpt-ada-une-ia-capable-de-concevoir-des-processeurs-510704.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-22T09:12:10.000Z"
+    },
     {
       "title": "Anthropic dégaine Claude Opus 5.6 et Sonnet 5.6, et bride l'aide à la recherche sur les IA",
       "link": "https://www.zdnet.fr/actualites/anthropic-degaine-claude-opus-5-6-et-sonnet-5-6-et-bride-laide-a-la-recherche-sur-les-ia-510702.htm#xtor=RSS-1",

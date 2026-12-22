@@ -1,7 +1,109 @@
 {
-  "updatedAt": "2026-12-22T07:13:42.109Z",
+  "updatedAt": "2026-12-22T10:54:21.487Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Что у нас под елкой? GPU на Blackwell, ИИ-платформа, инференс и облачный WAF. Итоги 2026 года в Рег.облаке",
+      "link": "https://habr.com/ru/companies/runity/articles/1123534/?utm_campaign=1123534&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T10:46:59.000Z"
+    },
+    {
+      "title": "«Сбер» запустил оплату покупок через SberPay с помощью ИИ‑агентов",
+      "link": "https://habr.com/ru/articles/1123526/?utm_campaign=1123526&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T10:18:17.000Z"
+    },
+    {
+      "title": "AI-агент в продакшене: 5 архитектурных вопросов, на которые надо ответить до запуска",
+      "link": "https://habr.com/ru/companies/avito/articles/1119946/?utm_campaign=1119946&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T10:13:47.000Z"
+    },
+    {
+      "title": "Агенты OpenAI вместо оптимизации чипов сыграли свадьбу и обучили «дочь» на 600 тыс. параметров",
+      "link": "https://habr.com/ru/companies/syntx_ai/articles/1123452/?utm_campaign=1123452&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T10:05:23.000Z"
+    },
+    {
+      "title": "Самая мощная ИИ-модель для устранения дыр в ПО — OpenAI представила GPT‑6.2 Cyber",
+      "link": "https://3dnews.ru/1152948/samaya-moshchnaya-iimodel-dlya-ustraneniya-dir-v-po-openai-predstavila-gpt62-cyber",
+      "source": "3DNews",
+      "pubDate": "2026-12-22T09:47:00.000Z"
+    },
+    {
+      "title": "От требований до релиза: как мы объединили AI,.NET и многоступенчатое тестирование банковской платформы",
+      "link": "https://habr.com/ru/companies/alfa/articles/1123042/?utm_campaign=1123042&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T09:34:22.000Z"
+    },
+    {
+      "title": "Webiomed протестировала решение Yandex B2B Tech для обезличивания медицинских данных на базе LLM",
+      "link": "https://www.cnews.ru/news/line/2026-12-22_webiomed_protestirovala_reshenie",
+      "source": "CNews",
+      "pubDate": "2026-12-22T09:34:00.000Z"
+    },
+    {
+      "title": "Миллион токенов за копейки — Moonshot AI выпустила быструю и дешёвую модель Kimi K3.2 Flash",
+      "link": "https://3dnews.ru/1152949/million-tokenov-za-kopeyki-moonshot-ai-vipustila-bistruyu-i-deshyovuyu-model-kimi-k32-flash",
+      "source": "3DNews",
+      "pubDate": "2026-12-22T09:32:00.000Z"
+    },
+    {
+      "title": "OpenAI показала, как ИИ поднаторел в геймдеве — секретная GPT-Ada разработала две игры всего за две недели",
+      "link": "https://3dnews.ru/1152943/openai-pokazala-kak-ii-podnatorel-v-geymdeve-sekretnaya-gptada-razrabotala-dve-igri-vsego-za-dve-nedeli",
+      "source": "3DNews",
+      "pubDate": "2026-12-22T08:55:00.000Z"
+    },
+    {
+      "title": "Как мы делали справку для ИИ-агента, а сделали для всех, кто работает с DATAREON",
+      "link": "https://habr.com/ru/companies/w_code/articles/1123478/?utm_campaign=1123478&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T08:54:30.000Z"
+    },
+    {
+      "title": "«Платформа ОФД» открыла малому бизнесу аналитику спроса, цен и локаций с ИИ-рекомендациями",
+      "link": "https://www.cnews.ru/news/line/2026-12-22_platforma_ofd_otkryla",
+      "source": "CNews",
+      "pubDate": "2026-12-22T08:44:00.000Z"
+    },
+    {
+      "title": "ИИ-агенты смогут учиться друг у друга с помощью открытого фреймворка Era от Сбербанка",
+      "link": "https://www.cnews.ru/news/line/2026-12-22_ii-agenty_smogut_uchitsya",
+      "source": "CNews",
+      "pubDate": "2026-12-22T08:40:00.000Z"
+    },
+    {
+      "title": "Avis Expert внедрил ИИ-сервисы Directum RX в договорную работу JUTEKS",
+      "link": "https://www.cnews.ru/news/line/2026-12-22_avis_expert_vnedril_ii-servisy",
+      "source": "CNews",
+      "pubDate": "2026-12-22T08:27:00.000Z"
+    },
+    {
+      "title": "Предприниматель из Уссурийска в 50 лет открыл собственный бизнес с помощью ИИ-агентов и вайб-кодинга в облаке Cloud.ru",
+      "link": "https://www.cnews.ru/news/line/2026-12-22_predprinimatel_iz_ussurijska",
+      "source": "CNews",
+      "pubDate": "2026-12-22T08:12:00.000Z"
+    },
+    {
+      "title": "Российские ИТ-компании стали в пять раз чаще рассказывать об ИИ-решениях",
+      "link": "https://www.cnews.ru/news/line/2026-12-22_rossijskie_it-kompanii_stali",
+      "source": "CNews",
+      "pubDate": "2026-12-22T08:10:00.000Z"
+    },
+    {
+      "title": "«Солар»: с помощью Hexway ASOC ИИ-агенты помогут снизить нагрузку на AppSec-команду",
+      "link": "https://www.cnews.ru/news/line/2026-12-22_solar_s_pomoshchyu_hexway_asoc",
+      "source": "CNews",
+      "pubDate": "2026-12-22T07:33:00.000Z"
+    },
+    {
+      "title": "Научные работы про ИИ, агентов и все такое. Октябрь-2026: атаки на агентов, права доступа и управление роботами",
+      "link": "https://habr.com/ru/companies/ru_mts/articles/1123104/?utm_campaign=1123104&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T07:23:08.000Z"
+    },
     {
       "title": "Anthropic выпустила ИИ-модели Claude Opus 5.6 и Sonnet 5.6 — они поумнели и получили новые ограничения",
       "link": "https://3dnews.ru/1152942/anthropic-vipustila-iimodeli-claude-opus-56-i-sonnet-56-oni-poumneli-i-poluchili-novie-ogranicheniya",
@@ -1699,108 +1801,6 @@
       "link": "https://3dnews.ru/1152377/microsoft-iiagenti-nachali-obshchatsya-na-svoyom-neponyatnom-yazike-i-skrivatsya-ot-lyudey",
       "source": "3DNews",
       "pubDate": "2026-12-09T07:47:00.000Z"
-    },
-    {
-      "title": "«Айтеко ВЦ» разработала российскую платформу для управления данными на базе ИИ",
-      "link": "https://www.cnews.ru/news/line/2026-12-09_ajteko_vts_razrabotala",
-      "source": "CNews",
-      "pubDate": "2026-12-09T07:35:00.000Z"
-    },
-    {
-      "title": "Apple может создать App Store для ИИ‑агентов",
-      "link": "https://habr.com/ru/articles/1117784/?utm_campaign=1117784&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T07:27:25.000Z"
-    },
-    {
-      "title": "Bell Integrator FabricaONE.AI реализовала проект по созданию eCommerce-платформы для производителя косметики и парфюмерии",
-      "link": "https://www.cnews.ru/news/line/2026-12-09_bell_integrator_fabricaoneai_realizovala",
-      "source": "CNews",
-      "pubDate": "2026-12-09T07:24:00.000Z"
-    },
-    {
-      "title": "Корпоративный ИИ и база знаний: как подготовиться к внедрению ассистента",
-      "link": "https://habr.com/ru/companies/teamly/articles/1117336/?utm_campaign=1117336&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T07:21:25.000Z"
-    },
-    {
-      "title": "В России разработали ИИ-тренажер для развития командных навыков управленцев",
-      "link": "https://www.cnews.ru/news/line/2026-12-09_v_rossii_razrabotali_ii-trenazher",
-      "source": "CNews",
-      "pubDate": "2026-12-09T07:13:00.000Z"
-    },
-    {
-      "title": "CoT, Self-Consistency и ToT: разбираем 3 основных подхода к reasoning в LLM-моделях",
-      "link": "https://habr.com/ru/articles/1117778/?utm_campaign=1117778&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T07:12:22.000Z"
-    },
-    {
-      "title": "Я хочу быть с тобой 24 на 7: как ИИ‑агенты захватывают наш разум",
-      "link": "https://habr.com/ru/articles/1117776/?utm_campaign=1117776&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T07:11:56.000Z"
-    },
-    {
-      "title": "Четыре режима работы с ИИ-агентами: от одиночки на 1,5 млн строк до фабрики Uber",
-      "link": "https://habr.com/ru/articles/1116958/?utm_campaign=1116958&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T07:00:22.000Z"
-    },
-    {
-      "title": "Петербургский бизнес стал в пять раз чаще использовать ИИ на встречах",
-      "link": "https://www.cnews.ru/news/line/2026-12-09_peterburgskij_biznes_stal",
-      "source": "CNews",
-      "pubDate": "2026-12-09T06:37:00.000Z"
-    },
-    {
-      "title": "12 ИИ-агентов 11 дней продвигают наш стартап: что работает, а что сломалось",
-      "link": "https://habr.com/ru/articles/1117736/?utm_campaign=1117736&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T06:13:11.000Z"
-    },
-    {
-      "title": "Microsoft выпустила локальные ИИ-модели, которые могут управлять Android-смартфоном",
-      "link": "https://habr.com/ru/articles/1117706/?utm_campaign=1117706&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-08T22:38:01.000Z"
-    },
-    {
-      "title": "AgentWard: однофайловый сканер безопасности AI-агентов, SKILL.md и MCP на Rust (~3 МБ, GUI + CLI + MCP)",
-      "link": "https://habr.com/ru/articles/1117680/?utm_campaign=1117680&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-08T20:14:24.000Z"
-    },
-    {
-      "title": "M**a представила Muse Ember 1.1 для создания армий ИИ-субагентов — так низко цена на токены ещё не падала",
-      "link": "https://3dnews.ru/1152360/meta-predstavila-muse-ember-11-dlya-sozdaniya-armiy-iisubagentov-tak-nizko-tsena-na-tokeni-eshchyo-ne-padala",
-      "source": "3DNews",
-      "pubDate": "2026-12-08T19:34:00.000Z"
-    },
-    {
-      "title": "[Перевод] Три сотрудника с ИИ работают за целый отдел. Почему компания от этого не становится эффективнее?",
-      "link": "https://habr.com/ru/companies/otus/articles/1115164/?utm_campaign=1115164&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-08T19:16:35.000Z"
-    },
-    {
-      "title": "Microsoft призвала запретить ИИ, угрожающий защите интернета, — и взять передовые модели под государственный контроль",
-      "link": "https://3dnews.ru/1152348/microsoft-prizvala-zapretit-ii-ugrogayushchiy-zashchite-interneta-i-vzyat-peredovie-modeli-pod-gosudarstvenniy-kontrol",
-      "source": "3DNews",
-      "pubDate": "2026-12-08T16:53:00.000Z"
-    },
-    {
-      "title": "Создана экспериментальная платформа для испытаний доверенной электроники и модулей ИИ.",
-      "link": "https://www.cnews.ru/news/line/2026-12-08_sozdana_eksperimentalnaya",
-      "source": "CNews",
-      "pubDate": "2026-12-08T15:36:00.000Z"
-    },
-    {
-      "title": "ИИ-агент и Vaultwarden: почему я отказался от bw serve и как отучил MCP-сервер Bitwarden зависать",
-      "link": "https://habr.com/ru/articles/1117554/?utm_campaign=1117554&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-08T15:05:19.000Z"
     }
   ]
 }
