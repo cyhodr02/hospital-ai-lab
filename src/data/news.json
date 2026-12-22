@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-22T03:57:48.522Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 매일경제",
+  "updatedAt": "2026-12-22T04:59:00.590Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 매일경제 · 보건복지부",
   "items": [
+    {
+      "title": "강북삼성병원 장유수 교수, 복지부 장관 표창 수상",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243980",
+      "source": "라포르시안",
+      "pubDate": "2026-12-22T13:45:36.000Z"
+    },
     {
       "title": "다국적사 AI 신약 발굴 제휴 잇단 체결",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019301",
@@ -31,6 +37,12 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243955",
       "source": "라포르시안",
       "pubDate": "2026-12-22T11:09:42.000Z"
+    },
+    {
+      "title": "고양시약, 선배·원로 약사 초청해 '선구자 송년회' 개최",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551863",
+      "source": "약사공론",
+      "pubDate": "2026-12-22T11:07:00.000Z"
     },
     {
       "title": "125년 전 클림트의 '의학'에서 AI 시대를 성찰하다",
@@ -236,7 +248,9 @@
       "title": "약국에 걸려온 AI 비서 전화…재고는 OK, 복약상담은 NO",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551808",
       "source": "약사공론",
-      "pubDate": "2026-12-22T05:54:00.000Z"
+      "pubDate": "2026-12-22T05:54:00.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "美 FDA, 치과 AI 양대 510(k) 축 완성…K-덴탈 수출 전략 새 국면",
@@ -245,10 +259,34 @@
       "pubDate": "2026-12-22T05:50:00.000Z"
     },
     {
+      "title": "의약품？의료기기 연구 성과 사업화 촉진, 첨복단지 내 생산시설 규모 규제 대폭 완화",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493145&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-22T04:30:00.000Z"
+    },
+    {
+      "title": "분당차병원, 의료 AI 교육 최우수기관 선정",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254517",
+      "source": "병원신문",
+      "pubDate": "2026-12-22T04:16:00.000Z"
+    },
+    {
+      "title": "중기부·외교부, K뷰티 이어 AI·바이오헬스 특화공관 확대 논의",
+      "link": "https://www.yna.co.kr/view/AKR20261222080500030",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-22T04:00:00.000Z"
+    },
+    {
       "title": "유니온바이오메트릭스, 2026년 가족친화인증 획득…공공조달 우대도 확보",
       "link": "https://www.mk.co.kr/news/stock/12240201",
       "source": "매일경제",
       "pubDate": "2026-12-22T03:49:12.000Z"
+    },
+    {
+      "title": "유니온바이오, 생체인증 기반 출입·로그인 '오피스가드' 1월 출시",
+      "link": "https://zdnet.co.kr/view/?no=20261222123631",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-22T03:40:06.000Z"
     },
     {
       "title": "클라우드로 원내 서버 부담 낮춘 딥노이드…중소병원 공략",
@@ -6327,50 +6365,6 @@
       "link": "https://www.newsis.com/view/NISX20261203_0003894578",
       "source": "뉴시스",
       "pubDate": "2026-12-03T06:04:23.000Z"
-    },
-    {
-      "title": "광자계수 CT부터 AI까지…RSNA 달군 의료기기 신기술 경쟁",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416007",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-03T06:00:27.000Z"
-    },
-    {
-      "title": "환자 대신 전화 섬뜩한 'AI 비서'…약국 복약지도 뚫리면 어쩌나",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550535",
-      "source": "약사공론",
-      "pubDate": "2026-12-03T05:55:00.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "의약품 허가 신속화 나선 식약처, AI 심사 돌입",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259671",
-      "source": "의약뉴스",
-      "pubDate": "2026-12-03T05:54:00.000Z"
-    },
-    {
-      "title": "가천대·성균관대 약대 논술서 AI 부정행위…\"수험생 노력 기만\"",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550519",
-      "source": "약사공론",
-      "pubDate": "2026-12-03T05:52:00.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "223억 들인 식약처 AI ‘심비’…의약품 허가 얼마나 빨라질까",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550536",
-      "source": "약사공론",
-      "pubDate": "2026-12-03T05:51:00.000Z",
-      "popular": true,
-      "rank": 6
-    },
-    {
-      "title": "“인프라 넘어 자율형 에이전트로” ‘AI x 소프트웨이브 2026’ 달군 의료 AX 격전지",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017941",
-      "source": "의학신문",
-      "pubDate": "2026-12-03T05:50:00.000Z",
-      "popular": true,
-      "rank": 4
     }
   ]
 }
