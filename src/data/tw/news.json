@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T04:35:11.557Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 自由時報 · 經濟日報 · 醫療新聞網",
+  "updatedAt": "2026-12-22T07:53:29.820Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 經濟日報 · 醫療新聞網 · 中央廣播電臺",
   "items": [
     {
       "title": "臺灣受網路威脅影響居亞太之首，微軟籲政府預先畫定AI應變權限",
@@ -9,10 +9,22 @@
       "pubDate": "2026-12-22T11:12:12.000Z"
     },
     {
+      "title": "清大攜AMD開課 學生打造AI助教、智慧棋盤",
+      "link": "https://www.cna.com.tw/news/ahel/202612220143.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-22T06:32:47.000Z"
+    },
+    {
       "title": "AI 投資疑慮升溫！生醫股成避風港？浩鼎逾4,000張排隊搶買、6檔攻漲停",
       "link": "https://money.udn.com/money/story/5607/9955070",
       "source": "經濟日報",
       "pubDate": "2026-12-22T03:47:43.000Z"
+    },
+    {
+      "title": "中華電AI構築保育 守住黑面琵鷺濕地和石虎回家路",
+      "link": "https://www.cna.com.tw/news/ahel/202612220072.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-22T03:38:12.000Z"
     },
     {
       "title": "12月22日盤前／美 AI 晶片出口管制升級、台股區間震盪 聚焦集團概念股",
@@ -55,6 +67,12 @@
       "link": "https://www.cna.com.tw/news/asoc/202612210210.aspx",
       "source": "中央社",
       "pubDate": "2026-12-21T09:23:40.000Z"
+    },
+    {
+      "title": "[財經] 鴻海首度參展CES 秀AI、電動車實力",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1058782",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-21T08:39:58.000Z"
     },
     {
       "title": "用AI幫失聯移工「假生病、逃收容」 桃檢起訴台越犯罪集團15人",
@@ -1663,12 +1681,6 @@
       "link": "https://www.cna.com.tw/news/ahel/202611220159.aspx",
       "source": "中央社",
       "pubDate": "2026-11-22T10:42:25.000Z"
-    },
-    {
-      "title": "無圍牆醫院盼成日常 陳志鴻提出5大照護轉型解方",
-      "link": "https://www.cna.com.tw/news/ahel/202611220104.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-22T07:33:23.000Z"
     }
   ]
 }
