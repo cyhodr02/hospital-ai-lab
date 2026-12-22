@@ -2301,4 +2301,95 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 34,
+    title: '종이 안내문을 사진으로 읽힐 때는 "똑바로, 또렷하게" 찍으세요',
+    hook: '기울거나 흐린 사진은 AI가 잘못 읽을 수 있습니다. 부탁 문장보다 사진부터 살펴보세요',
+    fullTitle: '종이 문서를 사진으로 찍어 AI에게 옮겨 적게 할 때 잘못 읽는 일을 줄이는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '사진을 올렸더니 없는 숫자가 적혀 왔다면',
+        paragraphs: [
+          '파일은 없고 종이만 남은 옛 안내문을 다시 써야 할 때가 있습니다. 휴대전화로 찍어 AI에게 "글자로 옮겨 줘"라고 부탁하면 편하지요. 그런데 돌아온 글의 전화번호나 시간이 종이와 다르면 난감합니다. 이럴 때 부탁 문장만 고치기 쉬운데, 먼저 볼 것은 사진입니다.',
+        ],
+      },
+      {
+        heading: '해법: 돌리고, 또렷하게, 글자는 크게',
+        paragraphs: [
+          'Anthropic(Claude를 만든 회사)의 공식 문서는 화질이 낮거나, 돌아가 있거나, 아주 작은 사진을 읽을 때 AI가 없는 내용을 지어내거나 실수할 수 있다고 알립니다. 그래서 사진은 흐리지 않게, 중요한 글자는 읽을 수 있는 크기로 준비하라고 권합니다. Google의 Gemini 공식 문서도 사진의 방향이 바른지 확인하고 흐리지 않은 사진을 쓰라고 안내합니다.',
+          '올리기 전에 사진을 바로 세우고, 내 눈으로 글자가 읽히는지 확대해 보세요. 그다음 아래 문장을 붙이면 됩니다. 문서의 권고를 병원 업무에 응용한 문장입니다.',
+        ],
+        copy: '이 사진은 (외래 안내문)입니다. 적힌 글자를 그대로 옮겨 적어 주세요. 흐리거나 잘려서 읽기 어려운 글자는 짐작하지 말고 [읽기 어려움]이라고 적어 주세요. 맨 끝에 전화번호, 날짜, 시간, 금액만 따로 모아 적어 주세요.',
+      },
+      {
+        heading: '하나만 더: 글자를 키우려고 너무 바짝 자르지 마세요',
+        paragraphs: [
+          '글자가 작으면 그 부분만 잘라 올리고 싶어집니다. 하지만 Anthropic 문서는 글자를 키우려는 목적만으로 중요한 주변 내용을 잘라 내지 말라고 합니다. 예를 들어 표의 숫자만 남기고 제목 줄을 잘라 내면, 그 숫자가 평일 시간인지 토요일 시간인지 알 수 없게 됩니다.',
+        ],
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '사진이 또렷해도 틀리게 읽을 수 있습니다. 맨 끝에 모아 둔 전화번호, 날짜, 시간, 금액은 종이와 하나씩 맞춰 보세요. [읽기 어려움]이 하나도 없다고 해서 모두 맞게 읽었다는 뜻은 아닙니다.',
+          '환자 이름이나 등록번호가 보이는 서류는 찍어 올리지 마세요. 안내문 뒤로 다른 서류나 모니터 화면이 함께 찍히지 않았는지도 살펴보세요. AI 서비스를 쓰기 전에 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Anthropic, Claude 비전(이미지 이해) 공식 문서 \'Image quality\'·\'Limitations\'', url: 'https://platform.claude.com/docs/en/build-with-claude/vision' },
+      { label: 'Google, Gemini 이미지 이해 공식 문서 \'Tips and best practices\'', url: 'https://aistudio.google.com/docs/image-understanding' },
+    ],
+    checked: '2026-12-23',
+    webtoon: [
+      {
+        caption: '파일은 없고 종이만 남은 옛 안내문',
+        lines: [{ who: 'staff', text: '사진 찍어 올릴게. 글자로 옮겨 줘.' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'upload' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '다 옮겼어요! 전화번호까지 완벽… 하겠죠?' },
+          { who: 'staff', text: '잠깐, 종이랑 번호가 다른데?' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'mismatch' },
+      },
+      {
+        caption: '꾸며 낸 상황입니다. 부탁 문장만 고치기 쉬운데, 먼저 볼 것은 사진입니다.',
+        lines: [{ who: 'bot', text: '사실 사진이 옆으로 누워 있고 흐렸어요…' }],
+        scene: { staff: 'think', bot: 'unsure', prop: 'magnify' },
+      },
+      {
+        caption: 'Anthropic(Claude를 만든 회사)의 공식 문서는 화질이 낮거나, 돌아가 있거나, 아주 작은 사진을 읽을 때 AI가 없는 내용을 지어내거나 실수할 수 있다고 알립니다.',
+        lines: [{ who: 'staff', text: '똑바로, 또렷하게 다시 찍자!' }],
+        scene: { staff: 'firm', bot: 'honest', prop: 'idea' },
+      },
+      {
+        caption: '문서의 권고를 병원 업무에 응용한 문장입니다. 괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '짐작하지 말라고도 적어 두자.' }],
+        scene: { staff: 'firm', bot: 'ready', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: '토요일 진료는 [읽기 어려움]까지입니다.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'notfound' },
+      },
+      {
+        caption: '글자를 키우려고 너무 바짝 자르지 마세요. 표의 제목 줄이 잘리면 무슨 숫자인지 알 수 없습니다.',
+        lines: [{ who: 'staff', text: '제목 줄까지 넣어서 찍기!' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'table' },
+      },
+      {
+        caption: '꼭 알아 둘 점: 사진이 또렷해도 틀리게 읽을 수 있습니다.',
+        lines: [{ who: 'staff', text: '번호, 날짜, 시간, 금액은 종이와 직접 대조!' }],
+        scene: { staff: 'firm', prop: 'checklist' },
+      },
+      {
+        caption: '환자 이름이나 등록번호가 보이는 서류는 찍어 올리지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];

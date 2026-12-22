@@ -7,6 +7,42 @@
   },
   "sections": [
     {
+      "heading": "TIP 34 — Meminta AI membaca foto pengumuman kertas? Potret tegak dan jelas",
+      "body": "Foto yang miring atau buram bisa salah dibaca AI. Sebelum mengubah kalimat permintaan, periksa dulu fotonya.",
+      "items": []
+    },
+    {
+      "heading": "Foto sudah dikirim, tetapi muncul angka yang tidak ada di kertas",
+      "body": "Kadang pengumuman lama harus diketik ulang, padahal filenya sudah tidak ada dan yang tersisa hanya kertasnya. Memotretnya lalu meminta AI 'tolong salin teksnya' memang praktis. Namun, repot jadinya bila nomor telepon atau jam layanan di jawaban berbeda dengan kertasnya. Biasanya kita langsung mengubah kalimat permintaan, padahal yang perlu dilihat lebih dulu adalah fotonya.",
+      "items": []
+    },
+    {
+      "heading": "Solusi: tegakkan, pastikan tajam, dan hurufnya cukup besar",
+      "body": "Dokumentasi resmi Anthropic (perusahaan pembuat Claude) mengingatkan bahwa AI bisa keliru atau mengarang isi saat membaca gambar yang berkualitas rendah, terputar, atau sangat kecil. Karena itu, dokumentasi tersebut menyarankan gambar yang tidak buram dan teks penting yang terbaca serta tidak terlalu kecil. Dokumentasi resmi Google Gemini juga menyarankan untuk memastikan arah gambar sudah benar dan memakai gambar yang tidak buram. Sebelum mengirim, tegakkan foto dan perbesar untuk memastikan Anda sendiri bisa membaca hurufnya. Setelah itu, sertakan kalimat di bawah, yang merupakan penerapan saran tersebut untuk pekerjaan rumah sakit.",
+      "items": [
+        "Foto ini adalah (pengumuman rawat jalan). Tolong salin teksnya persis seperti tertulis. Jika ada huruf yang buram atau terpotong sehingga sulit dibaca, jangan menebak; tulis [sulit dibaca]. Di bagian paling akhir, kumpulkan hanya nomor telepon, tanggal, jam, dan nominal uang."
+      ]
+    },
+    {
+      "heading": "Satu lagi: jangan memotong foto terlalu rapat",
+      "body": "Jika hurufnya kecil, kita tergoda untuk memotong bagian itu saja. Namun, dokumentasi Anthropic menyarankan agar konteks penting di sekitarnya tidak dibuang hanya demi memperbesar teks. Misalnya, jika hanya angka tabel yang disisakan dan baris judulnya terpotong, tidak jelas lagi apakah itu jam hari kerja atau jam hari Sabtu.",
+      "items": []
+    },
+    {
+      "heading": "Yang perlu Anda ketahui",
+      "body": "Foto yang jelas pun bisa salah dibaca. Cocokkan satu per satu nomor telepon, tanggal, jam, dan nominal yang dikumpulkan di akhir dengan kertas aslinya. Tidak adanya tanda [sulit dibaca] bukan berarti semuanya terbaca benar. Jangan memotret dokumen yang memperlihatkan nama pasien atau nomor rekam medis, dan pastikan tidak ada dokumen lain atau layar monitor yang ikut terfoto. Periksa dulu aturan perlindungan informasi di rumah sakit Anda sebelum memakai layanan AI.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Anthropic, 'Vision' (dokumentasi resmi Claude) https://platform.claude.com/docs/en/build-with-claude/vision",
+        "Google, 'Image understanding' (dokumentasi resmi Gemini API) https://aistudio.google.com/docs/image-understanding",
+        "Tanggal pemeriksaan sumber: 23 Desember 2026"
+      ]
+    },
+    {
       "heading": "TIP 33 — Selalu menulis perkenalan yang sama? Tulis sekali saja di instruksi akun",
       "body": "Instruksi yang berlaku untuk semua percakapan membuat Anda tidak perlu mengulang penjelasan yang sama di setiap obrolan baru.",
       "items": []
