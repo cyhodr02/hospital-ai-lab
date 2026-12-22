@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-22T01:12:06.751Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 뉴시스 · 연합뉴스 · 한국경제 · 보건복지부 · 디지털투데이 · 매일경제",
+  "updatedAt": "2026-12-22T02:10:35.340Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "의료 AI 건강보험 정식등재 방안, 28일 국회서 논의",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424803",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-22T10:39:09.000Z"
+    },
+    {
+      "title": "응급 뇌 질환 판독, ‘협업형 AI 안전망’으로 오진 위험 감소",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243948",
+      "source": "라포르시안",
+      "pubDate": "2026-12-22T10:38:22.000Z"
+    },
+    {
+      "title": "정부, 100일·200일 내 국산 백신·치료제 확보 체계 구축",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019498",
+      "source": "의학신문",
+      "pubDate": "2026-12-22T10:37:31.000Z"
+    },
+    {
+      "title": "모두의 AI 캐시워크 퀴즈 이벤트 진행",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243954",
+      "source": "라포르시안",
+      "pubDate": "2026-12-22T10:24:21.000Z"
+    },
+    {
+      "title": "녹조, 근원부터 잡는다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019480",
+      "source": "의학신문",
+      "pubDate": "2026-12-22T10:12:51.000Z"
+    },
     {
       "title": "다양한 응급 뇌 질환 정확히 찾아내는 AI 개발",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019465",
@@ -167,10 +197,28 @@
       "pubDate": "2026-12-22T05:50:00.000Z"
     },
     {
+      "title": "클라우드로 원내 서버 부담 낮춘 딥노이드…중소병원 공략",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172658",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-22T02:09:50.000Z"
+    },
+    {
+      "title": "대구 의료계 \"보건·의료기관 13곳 대구로\" 촉구",
+      "link": "https://www.newsis.com/view/NISX20261222_0003918923",
+      "source": "뉴시스",
+      "pubDate": "2026-12-22T01:11:42.000Z"
+    },
+    {
       "title": "퓨리움, 이집트 소아암병원서 AI 에어샤워 실증…중동 진출 추진",
       "link": "https://www.yna.co.kr/view/AKR20261222051400030",
       "source": "연합뉴스",
       "pubDate": "2026-12-22T01:00:57.000Z"
+    },
+    {
+      "title": "앤트로픽, 신모델 2종 출시…오픈AI와 경쟁 치열",
+      "link": "https://zdnet.co.kr/view/?no=20261222094537",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-22T00:50:37.000Z"
     },
     {
       "title": "법률·의료조언도 GPT 뛰어넘어…더 좋아진 클로드, 가격은 동결",
@@ -6323,60 +6371,6 @@
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172305",
       "source": "메디칼타임즈",
       "pubDate": "2026-12-03T00:11:34.000Z"
-    },
-    {
-      "title": "프로티나, AI 바이오파운드리 첫 계약…항체 검증 사업 본격화",
-      "link": "https://www.hankyung.com/article/202612036277i",
-      "source": "한국경제",
-      "pubDate": "2026-12-02T23:56:00.000Z"
-    },
-    {
-      "title": "“의료 AI, 임상적 가치 반영한 적정 수가 필요”",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253607",
-      "source": "병원신문",
-      "pubDate": "2026-12-02T21:38:31.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "진료실 파고든 생성형 AI '국내 서버·데이터 통제' 시험대",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172293",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-02T20:30:00.000Z"
-    },
-    {
-      "title": "\"AI 월 200번 안 쓰면 벌금\"…사용 목표 절반 줄였더니 매출 7% 올랐다",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720024",
-      "source": "디지털투데이",
-      "pubDate": "2026-12-02T19:40:00.000Z"
-    },
-    {
-      "title": "식약처, AI 심사 보조시스템 ‘심비’ 가동 外",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259663",
-      "source": "의약뉴스",
-      "pubDate": "2026-12-02T19:26:00.000Z"
-    },
-    {
-      "title": "구글, '셀젬마' 공개…100만회 가상 실험으로 암 치료 후보 발굴",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218025",
-      "source": "AI타임스",
-      "pubDate": "2026-12-02T18:15:55.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "대웅제약, 오산 버팀병원에 병상 모니터링 시스템 '씽크' 공급",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243186",
-      "source": "라포르시안",
-      "pubDate": "2026-12-02T18:05:00.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "[HIT알공] 알파AI, 상장 적격성 실질심사 받는다",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81319",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-02T18:02:50.000Z"
     }
   ]
 }
