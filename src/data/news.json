@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-22T05:57:08.483Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
+  "updatedAt": "2026-12-22T07:17:04.025Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "바이오 빅데이터 구축 공로…장유수 교수 복지부 장관 표창",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424829",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-22T14:57:12.000Z"
+    },
     {
       "title": "뇌 CT 판독 AI의 빈틈…두 AI로 메운 '응급 안전망'",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424826",
@@ -19,6 +25,12 @@
       "link": "http://www.khanews.com/news/articleView.html?idxno=254534",
       "source": "병원신문",
       "pubDate": "2026-12-22T14:31:57.000Z"
+    },
+    {
+      "title": "양산부산대병원, AI기반 자율 수술 보조로봇 개발 본격화",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019525",
+      "source": "의학신문",
+      "pubDate": "2026-12-22T14:15:08.000Z"
     },
     {
       "title": "강북삼성병원 장유수 교수, 복지부 장관 표창",
@@ -237,6 +249,18 @@
       "pubDate": "2026-12-22T07:19:36.000Z"
     },
     {
+      "title": "고령화·기후변화부터 AI 중독까지…미래 건강위험 대응 모색",
+      "link": "https://www.newsis.com/view/NISX20261222_0003919221",
+      "source": "뉴시스",
+      "pubDate": "2026-12-22T06:42:40.000Z"
+    },
+    {
+      "title": "식당·병원 대신 예약하는 AI 비서 '피클', 1000억 투자 유치",
+      "link": "https://www.newsis.com/view/NISX20261222_0003919662",
+      "source": "뉴시스",
+      "pubDate": "2026-12-22T06:42:33.000Z"
+    },
+    {
       "title": "팬데믹 오면 100일 내 국산 백신…정부, 감염병 R&D 전략 확정",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045673",
       "source": "청년의사",
@@ -249,6 +273,12 @@
       "pubDate": "2026-12-22T06:05:00.000Z",
       "popular": true,
       "rank": 2
+    },
+    {
+      "title": "[인기검색TOP5] 한컴위드, AP위성, 아리바이오랩, LIG디펜스앤에어로스페이스, 한화에어로스페이스",
+      "link": "https://www.mk.co.kr/news/stock/12240335",
+      "source": "매일경제",
+      "pubDate": "2026-12-22T06:04:01.000Z"
     },
     {
       "title": "AI 에이전트 문의 쇄도… 약국 현장 혼선 커져",
@@ -6331,38 +6361,6 @@
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99323",
       "source": "e-의료정보",
       "pubDate": "2026-12-03T09:56:04.000Z"
-    },
-    {
-      "title": "루닛 파운데이션 모델, MS 마켓플레이스서 판매 개시",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243194",
-      "source": "라포르시안",
-      "pubDate": "2026-12-03T09:53:03.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "NCCN, 암 진료 가이드라인에 생성형 AI 도입…임상 질문에 근거 기반 답변",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243202",
-      "source": "라포르시안",
-      "pubDate": "2026-12-03T09:39:31.000Z"
-    },
-    {
-      "title": "에이슬립, 슬립테크 편집숍 '테크 웰니스' 운영…“맞춤형 제품 체험”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243200",
-      "source": "라포르시안",
-      "pubDate": "2026-12-03T09:31:00.000Z"
-    },
-    {
-      "title": "휴이노, 인접 심박 활용 부정맥 AI 보정 기술 유효성 입증",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416067",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-03T09:30:50.000Z"
-    },
-    {
-      "title": "AI 생체신호 모니터링으로 부정맥 잡는다",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99318",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-03T09:21:44.000Z"
     }
   ]
 }
