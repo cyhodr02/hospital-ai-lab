@@ -140,5 +140,13 @@
     "sources": [
       "https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features"
     ]
+  },
+  {
+    "id": "ai-salah-baca-foto-dokumen",
+    "question": "Mengapa AI salah membaca angka di foto dokumen, dan apa yang perlu dicek staf?",
+    "answer": "Dokumentasi resmi Anthropic menyebut Claude bisa mengarang isi atau keliru saat membaca gambar yang berkualitas rendah, terputar, atau sangat kecil, dan meminta hasil pembacaan gambar selalu diperiksa dengan teliti. Jadi, tegakkan foto, pastikan tidak buram, dan jangan memotong baris judul tabel. Setelah teks disalin, cocokkan nomor telepon, tanggal, jam, dan nominal satu per satu dengan kertas asli. Jangan mengunggah foto dokumen yang memuat data pasien ke layanan AI umum, dan ikuti aturan rumah sakit Anda.",
+    "sources": [
+      "https://platform.claude.com/docs/en/build-with-claude/vision"
+    ]
   }
 ]

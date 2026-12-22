@@ -140,5 +140,13 @@
     "sources": [
       "https://news.ltn.com.tw/news/Taoyuan/breakingnews/5679466"
     ]
+  },
+  {
+    "id": "ai-zhunquelv-bacheng-yiyuan-wen-shenme",
+    "question": "新聞說醫療AI「準確率8成」，醫院還應該問什麼？",
+    "answer": "先問這個數字怎麼算：和醫師判讀比，還是和最後診斷比；再問漏判和誤報各有多少，因為兩者對急診的影響不同。以中央社2026年12月21日的報導為例，臺北市救護車AI心電圖已完成近4000件、準確率達8成，但報導沒有說明準確率的定義與比較對象。這不代表系統有問題，只是單看新聞無法判斷。院內可以先講好警示由誰接收、沒有警示時怎麼做，並用不含病人姓名的紀錄表累積自己的數字。",
+    "sources": [
+      "https://www.cna.com.tw/news/ahel/202612210224.aspx"
+    ]
   }
 ]

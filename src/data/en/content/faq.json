@@ -138,5 +138,13 @@
     "sources": [
       "https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features"
     ]
+  },
+  {
+    "question": "A caller sounds exactly like a colleague. How can desk staff confirm who it is?",
+    "answer": "Do not rely on the voice. The FBI says AI-generated voice messages can sound nearly identical to someone you know, and advises finding a phone number for the person independently and calling to verify. In a hospital, that can mean ending the call and dialing the number in your own directory rather than one the caller offers. The FBI also says never to give a two-factor code to anyone by email, text or encrypted messaging app. Its advice is written for the general public, so set your own rule with security and privacy leaders, including who can approve an exception in an emergency.",
+    "sources": [
+      "https://www.ic3.gov/PSA/2025/PSA250515",
+      "https://www.ic3.gov/PSA/2024/PSA241203"
+    ]
   }
 ]
