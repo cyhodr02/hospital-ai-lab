@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T16:59:10.822Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 연합뉴스 · 뉴시스 · 보건복지부",
+  "updatedAt": "2026-12-22T20:53:44.151Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
     {
       "title": "가천대 길병원, 11.74T 초고자장 MRI 개발 성과 국제 워크숍 개최 外",
@@ -9,16 +9,26 @@
       "pubDate": "2026-12-22T23:59:36.000Z"
     },
     {
+      "title": "판 커진 유럽 AI 검진 시장…코어라인 글로벌 강자와 격돌",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172672",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-22T20:30:00.000Z"
+    },
+    {
       "title": "보건의료데이터 연구 ‘포괄 동의’ 도입 검토...IRB·DRB 통합 운영 권고",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019489",
       "source": "의학신문",
-      "pubDate": "2026-12-22T20:00:00.000Z"
+      "pubDate": "2026-12-22T20:00:00.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "정부, 보건의료 대표유망기술 30개 선정...R&D 전주기 지원",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019485",
       "source": "의학신문",
-      "pubDate": "2026-12-22T20:00:00.000Z"
+      "pubDate": "2026-12-22T20:00:00.000Z",
+      "popular": true,
+      "rank": 5
     },
     {
       "title": "자율수술 로봇·치료 반응 예측 AI…정부가 꼽은 미래 의료기술",
@@ -6365,14 +6375,6 @@
       "pubDate": "2026-12-03T11:34:58.000Z",
       "popular": true,
       "rank": 2
-    },
-    {
-      "title": "내년 보건의료 분야 예산 5조 돌파…지역·필수의료·의료 AI 투자 확대",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243223",
-      "source": "라포르시안",
-      "pubDate": "2026-12-03T11:34:09.000Z",
-      "popular": true,
-      "rank": 1
     }
   ]
 }
