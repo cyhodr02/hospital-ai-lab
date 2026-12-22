@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-22T13:45:39.210Z",
+  "updatedAt": "2026-12-22T22:22:30.573Z",
   "source": "CBnews・厚生労働省・デジタル庁 · 日経クロステック · デジタル庁 · CBnews · 厚生労働省 · 東洋経済オンライン · 朝日新聞",
   "items": [
+    {
+      "title": "AIによる「侵入テスト」が危ない、ARTEXは悪用放置で新たな脆弱性招く恐れ",
+      "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00676/121300242/",
+      "source": "日経クロステック",
+      "pubDate": "2026-12-22T20:00:00.000Z"
+    },
     {
       "title": "金融機関のシステム脆弱性、AIで診断 金融庁、新年度予算案に計上",
       "link": "http://www.asahi.com/articles/ASVDQ3G9BVDQULFA02GM.html?ref=rss",
