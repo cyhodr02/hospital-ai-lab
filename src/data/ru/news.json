@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T12:15:11.709Z",
-  "source": "Медвестник · Vademecum · CNews · Rusbase · Ведомости · Росздравнадзор · Российская газета · Фармвестник",
+  "updatedAt": "2026-12-22T18:12:11.391Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "25 тысяч медсестер в США объявили забастовку из-за внедрения ИИ",
@@ -847,12 +847,6 @@
       "link": "https://www.zdrav.ru/news/1107956-klinika-proveryaet-dogovory-s-postavshchikami-cherez-ii-prodakt",
       "source": "Zdrav.ru",
       "pubDate": "2026-11-23T08:00:00.000Z"
-    },
-    {
-      "title": "Способен ли ИИ разработать лекарство? OpenAI представила MedChemBench — тест из 99 задач по медицинской химии, приближенных к реальной деятельности специалистов",
-      "link": "https://www.ixbt.com/news/2026/11/22/sposoben-li-ii-razrabotat-lekarstvo-openai-predstavila-medchembench-test-iz-99-zadac-po-medicinskoi-ximii-priblizennyx-k-realnoi-deiatelnosti-specialistov.html",
-      "source": "iXBT",
-      "pubDate": "2026-11-22T17:32:00.000Z"
     }
   ]
 }
