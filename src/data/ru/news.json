@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-21T17:16:36.788Z",
-  "source": "Медвестник · Vademecum · РБК · CNews · iXBT · Ведомости · Росздравнадзор · Хабр",
+  "updatedAt": "2026-12-22T05:24:47.153Z",
+  "source": "Медвестник · Vademecum · РБК · CNews · iXBT · Ведомости · Росздравнадзор · Хабр · Московский комсомолец",
   "items": [
+    {
+      "title": "Закрыть больничный в Псковской области теперь можно онлайн — через чат-бот в мессенджере МАКС",
+      "link": "https://www.mk-pskov.ru/social/2026/12/22/zakryt-bolnichnyy-v-pskovskoy-oblasti-teper-mozhno-onlayn-cherez-chat-bot-v-messendzhere-maks.html",
+      "source": "Московский комсомолец",
+      "pubDate": "2026-12-22T05:14:35.000Z"
+    },
     {
       "title": "Кто пустил робота на прод? Разбираем ARTEX, ИИ-пентестер из сводки ФБР",
       "link": "https://habr.com/ru/articles/1123228/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1123228",
