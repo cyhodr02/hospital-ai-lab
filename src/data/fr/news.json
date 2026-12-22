@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-22T13:46:32.111Z",
+  "updatedAt": "2026-12-22T14:30:52.747Z",
   "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · ZDNet France · 20 Minutes · Le Parisien · Ouest-France · Hospimedia · Egora · Europe 1 · France 24 · Sud Ouest · Libération · Les Échos",
   "items": [
+    {
+      "title": "Dans son livre Un cirque pour prendre soin du monde, la Dr Maddly Guillaume explique comment le cirque peut contribuer à prendre soin de la santé",
+      "link": "http://www.lequotidiendumedecin.fr/temoignages/dans-son-livre-un-cirque-pour-prendre-soin-du-monde-la-dr-maddly-guillaume-explique-comment-le",
+      "source": "Le Quotidien du Médecin",
+      "pubDate": "2026-12-22T14:21:36.000Z"
+    },
     {
       "title": "Anthropic dégaine Claude Opus 5.6 et Sonnet 5.6, et bride l'aide à la recherche sur les IA",
       "link": "https://www.zdnet.fr/actualites/anthropic-degaine-claude-opus-5-6-et-sonnet-5-6-et-bride-laide-a-la-recherche-sur-les-ia-510702.htm#xtor=RSS-1",
@@ -19,6 +25,12 @@
       "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPVzgzNExNSDhLM2RFUkdfM2k4TlJUdnpVSnpLWkhSUy1CZmNURGxFSTRfYVlQY05SVnR5a1dFUUpMVVdiYURrUnhsS2dqTklRamRXYTh6Y3pHZVVacEo2WmNnZnZDdzMteC1EV3BOWFgwei0zN3d0a2QxNUVEaWNfNUpxTWdQempFcGlDaGNGejBxRVVFUGVwa0praVpwOGpTNklVcHRkVEF1LVVTSnA1UEN6Q0l5d0c4a18ydk1zUkxsdU9GRVRwOVVVYzNlSEhiY21VRFZQM1Z0NmVVMHRDTld1Yk9jcGFwU3NCNVRGckI3ZTBTWjNzeU5xSE9qRlE?oc=5",
       "source": "Ouest-France",
       "pubDate": "2026-12-22T05:30:52.000Z"
+    },
+    {
+      "title": "IA locale sur PC et Mac, pourquoi la mémoire compte autant que votre GPU Nvidia",
+      "link": "https://www.zdnet.fr/pratique/ia-locale-sur-pc-et-mac-pourquoi-la-memoire-compte-autant-que-votre-gpu-nvidia-510770.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-22T03:12:12.000Z"
     },
     {
       "title": "OpenAI face au mur de la dette : pourquoi les banques freinent le financement de ses infrastructures IA",
