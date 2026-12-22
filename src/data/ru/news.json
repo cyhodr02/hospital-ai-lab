@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-22T10:21:21.225Z",
-  "source": "Медвестник · Vademecum · CNews · Rusbase · Ведомости · Росздравнадзор",
+  "updatedAt": "2026-12-22T11:15:26.431Z",
+  "source": "Медвестник · Vademecum · CNews · Rusbase · Ведомости · Росздравнадзор · Российская газета · Фармвестник",
   "items": [
+    {
+      "title": "25 тысяч медсестер в США объявили забастовку из-за внедрения ИИ",
+      "link": "https://rg.ru/2026/12/22/25-tysiach-medsester-v-ssha-obiavili-zabastovku-iz-za-vnedreniia-ii.html",
+      "source": "Российская газета",
+      "pubDate": "2026-12-22T10:26:38.000Z"
+    },
     {
       "title": "Каждый четвёртый в России планирует сменить профессию в 2027 году — наибольший интерес вызывает работа с ИИ",
       "link": "https://rb.ru/news/kazhdyj-chetvyortyj-v-rossii-planiruet-smenit-professiyu-v-2027-godu-naibolshij-interes-vyzyvaet-rabota-s-ii/",
