@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-21T19:33:15.469Z",
-  "readOk": 1,
+  "checkedAt": "2026-12-22T19:36:46.790Z",
+  "readOk": 10,
   "total": 10,
   "laws": [
     {
@@ -12,8 +12,8 @@
       "current": "Wed, 13 Mar 2019 11:06:46 GMT | 276924 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-20T19:27:46.861Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "lastRead": "2026-12-22T19:36:34.525Z",
+      "error": null
     },
     {
       "id": "dha-ai",
@@ -24,7 +24,7 @@
       "current": "Mon, 09 Sep 2024 08:09:45 GMT | 276863 | W/\"4397f-191d5d4e528\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-21T19:31:49.514Z",
+      "lastRead": "2026-12-22T19:36:35.495Z",
       "error": null
     },
     {
@@ -36,8 +36,8 @@
       "current": "Tue, 31 Mar 2026 09:23:34 GMT | 728557 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-20T19:27:49.478Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "lastRead": "2026-12-22T19:36:36.606Z",
+      "error": null
     },
     {
       "id": "doh-data-access",
@@ -48,8 +48,8 @@
       "current": "Tue, 20 Jan 2026 11:34:15 GMT | 834926 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-20T19:27:50.873Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "lastRead": "2026-12-22T19:36:37.719Z",
+      "error": null
     },
     {
       "id": "doh-dsii",
@@ -60,8 +60,8 @@
       "current": "Mon, 12 Jan 2026 09:18:15 GMT | 474047 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-20T19:27:52.262Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "lastRead": "2026-12-22T19:36:38.944Z",
+      "error": null
     },
     {
       "id": "doh-retention",
@@ -72,8 +72,8 @@
       "current": "Mon, 29 Dec 2025 12:37:00 GMT | 615184 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-20T19:27:53.637Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "lastRead": "2026-12-22T19:36:40.202Z",
+      "error": null
     },
     {
       "id": "doh-analytics",
@@ -84,8 +84,8 @@
       "current": "Thu, 09 Apr 2026 08:15:15 GMT | 973011 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-20T19:27:55.491Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "lastRead": "2026-12-22T19:36:43.179Z",
+      "error": null
     },
     {
       "id": "doh-mdr",
@@ -96,8 +96,8 @@
       "current": "Thu, 27 Aug 2026 08:24:47 GMT | 869676 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-20T19:27:56.835Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "lastRead": "2026-12-22T19:36:44.314Z",
+      "error": null
     },
     {
       "id": "doh-cyber",
@@ -108,8 +108,8 @@
       "current": "Wed, 04 Nov 2026 12:01:04 GMT | 547901 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-20T19:27:58.251Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "lastRead": "2026-12-22T19:36:45.550Z",
+      "error": null
     },
     {
       "id": "doh-hie",
@@ -120,8 +120,8 @@
       "current": "Mon, 20 Apr 2020 04:37:45 GMT | 1022559 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-20T19:27:59.593Z",
-      "error": "Client network socket disconnected before secure TLS connection was established"
+      "lastRead": "2026-12-22T19:36:46.790Z",
+      "error": null
     }
   ]
 }
