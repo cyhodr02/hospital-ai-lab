@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-21T09:33:49.137Z",
+  "updatedAt": "2026-12-22T01:41:58.831Z",
   "items": [
+    {
+      "title": "의료 AI 건강보험 정식등재 방안, 28일 국회서 논의",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424803",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-22T10:39:09.000Z"
+    },
+    {
+      "title": "노을, 한-멕시코 AI·디지털정부 민관협력사절단 참가",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243937",
+      "source": "라포르시안",
+      "pubDate": "2026-12-22T09:35:51.000Z"
+    },
+    {
+      "title": "비아트리스 코리아, AI 기반 심혈관질환 관리 방향 모색",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99676",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-22T09:33:41.000Z"
+    },
+    {
+      "title": "신약개발 전반 파고든 AI···'모델 신뢰성 확보' 과제로",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416576",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-22T05:58:35.000Z"
+    },
+    {
+      "title": "\"제품 넘어 공간까지 구독\"…세라젬, CES서 공개",
+      "link": "https://www.newsis.com/view/NISX20261222_0003918819",
+      "source": "뉴시스",
+      "pubDate": "2026-12-22T00:48:14.000Z"
+    },
     {
       "title": "의료 AI 기술 종속성 해소…연세의료원·KT, 개방형 플랫폼 구축",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424725",
@@ -29,7 +59,9 @@
       "title": "연세의료원, KT와 의료 AI 개발·검증 플랫폼 구축",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045646",
       "source": "청년의사",
-      "pubDate": "2026-12-21T13:37:10.000Z"
+      "pubDate": "2026-12-21T13:37:10.000Z",
+      "popular": true,
+      "rank": 5
     },
     {
       "title": "왜 AI가 인간 창의성의 변혁적 힘을 대체할 수 없나?",
@@ -1864,39 +1896,7 @@
       "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492719&act=view",
       "source": "보건복지부",
       "pubDate": "2026-11-30T05:37:00.000Z"
-    },
-    {
-      "title": "고려대 안암병원, ‘KUM AI+Digital Bio Med Summit 2026’ 개최",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253404",
-      "source": "병원신문",
-      "pubDate": "2026-11-29T16:45:00.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "[영상] AI 대전환 맞은 약사사회…위기를 직능 도약의 기회로",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550182",
-      "source": "약사공론",
-      "pubDate": "2026-11-29T12:22:54.000Z"
-    },
-    {
-      "title": "30일부터 '2026 소프트웨어 주간' 열려…13개 행사에 2만5000명 몰린다",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=217880",
-      "source": "AI타임스",
-      "pubDate": "2026-11-29T12:00:00.000Z"
-    },
-    {
-      "title": "과기정통부, '2026 소프트웨어 주간' 개최…AI 전환 성과 공유",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718786",
-      "source": "디지털투데이",
-      "pubDate": "2026-11-29T12:00:00.000Z"
-    },
-    {
-      "title": "약국에 들어온 AI… '2026 대한민국 약사 학술제' 개최",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=422880",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-11-29T11:50:20.000Z"
     }
   ],
-  "source": "청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · 디지털투데이 · 보건복지부 · ZDNet Korea"
+  "source": "청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 병원신문 · 의약뉴스 · 메디파나뉴스 · 디지털투데이 · 보건복지부 · ZDNet Korea · 뉴시스"
 }
