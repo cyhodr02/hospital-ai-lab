@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T10:56:53.449Z",
-  "source": "Le Monde·ZDNet France·Libération·La Tribune·Numerama·Sud Ouest·Ouest-France·Les Échos·franceinfo·DSIH·Silicon.fr·France 24·Challenges·20 Minutes·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-22T15:00:26.524Z",
+  "source": "Le Monde·ZDNet France·Libération·La Tribune·Numerama·Sud Ouest·Ouest-France·Les Échos·franceinfo·DSIH·20 Minutes·Silicon.fr·France 24·Challenges·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
       "title": "Le géant allemand SAP veut racheter Pigment, pépite française de l’IA, pour renforcer la planification d’entreprise",
@@ -36,7 +36,7 @@
       "title": "Ministères français ciblés, chaos dans les supermarchés australiens, FBI en alerte… L’IA fait-elle buguer la cybersécurité",
       "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZno1QWlldFpnNnZGaThUYm5BRjlmRXIyazlrTTZlcFRRNThnQUgtUHNDdDhKVGdzOERTXzAxMjBObWJMcWlpNjEyMnlTcFFSOEJLX3l0cmpTU0Z3WDRCRm95Q0VoS3VvZ0REZmJSUjZhNko0bXoyWHBFN0dYOG5pbWpYWGtCY25LckpGX0lyVjFZdnJCd3o1cFhhTjd0Tm9nTlRBZFhwQ0Y0bXU0RmltTFVYWXFJTXB5U2U3aDROQms4MU5IZjA0blpOdUE3VG42NU5uVlAySjJRN3pCYUJ4VDEwb1FlM3h3c2tZcnFOc1gzajRKcmp3SVJhTjNuS3U5bC1zeFdERWpiQkczeWQ4ZUxISU5keUkxcDY5ZG50UTdETWpXLTlKRGN3cjFXbXpkamxV?oc=5",
       "source": "Libération",
-      "pubDate": "2026-12-21T19:18:49.000Z"
+      "pubDate": "2026-12-21T19:17:00.000Z"
     },
     {
       "title": "IA et politique : une étude de Sciences Po lève le voile sur les affinités politiques des principaux chatbots",
@@ -175,6 +175,12 @@
       "link": "https://dsih.fr/articles/6513/assistant-public-dia-en-sante-le-modele-dialogue-lalgorithme-oriente",
       "source": "DSIH",
       "pubDate": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "title": "Trump ne veut pas entendre parler d’une régulation mondiale de l’IA",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOFc3X2xXU3h6a21oWWl6ZlM1OGlqWmM1UkxzLWl5ZTVRamJWLUFtdW9JNFhNaWRTT21NNGJVRzY2LVhScktKMVYzQmtVRTA0X3lLOHlIU2x5QWJNajk4TDQ1ZWh2V2s5UWZBOEY5bDhzSk1ySFhzRVBxQ3ZyeEhrTlpSbmFuNGpORjZ2REhhUG5zbXFfNW42SkdjdXItdE9jbHpWbWlGdE1WOGdtZm5LVjBTZS1mOFJTSFRjc2NDTVhkQVFDN2dobExR?oc=5",
+      "source": "20 Minutes",
+      "pubDate": "2026-12-15T19:19:00.000Z"
     },
     {
       "title": "Emploi : l’Union européenne veut interdire les licenciements par l’intelligence artificielle et consacrer le droit à la déconnexion",
@@ -1245,15 +1251,15 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
-      "source": "Les Échos",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
       "source": "La Croix",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
+      "source": "Les Échos",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {

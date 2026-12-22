@@ -1,7 +1,73 @@
 {
-  "updatedAt": "2026-12-22T10:54:21.487Z",
+  "updatedAt": "2026-12-22T14:58:04.115Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Вышли новые модели от Anthropic: Claude Sonnet 5.6 и Opus 5.6",
+      "link": "https://habr.com/ru/companies/selectel/articles/1123592/?utm_campaign=1123592&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T14:30:25.000Z"
+    },
+    {
+      "title": "Сбербанк запустил оплату покупок через SberPay с помощью ИИ-агентов",
+      "link": "https://www.cnews.ru/news/line/2026-12-22_sberbank_zapustil_oplatu",
+      "source": "CNews",
+      "pubDate": "2026-12-22T14:29:00.000Z"
+    },
+    {
+      "title": "ИИ научится сам создавать ещё более умный ИИ уже в 2027 году: Anthropic предвещает появление самосовершенствующихся моделей",
+      "link": "https://3dnews.ru/1152964/ii-nauchitsya-sam-sozdavat-eshchyo-bolee-umniy-ii-uge-v-2027-godu-anthropic-predveshchaet-poyavlenie-samosovershenstvuyushchihsya-modeley",
+      "source": "3DNews",
+      "pubDate": "2026-12-22T14:26:00.000Z"
+    },
+    {
+      "title": "Uncensored-модели против обычных LLM в ИБ: почему «кибер-модель» отказывает, а цензура стоит в 4,8× дороже",
+      "link": "https://habr.com/ru/articles/1123584/?utm_campaign=1123584&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T13:28:41.000Z"
+    },
+    {
+      "title": "Кто будет контролировать ИИ-агентов, когда вы дадите им доступ к деньгам компании?",
+      "link": "https://habr.com/ru/articles/1123624/?utm_campaign=1123624&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T12:47:05.000Z"
+    },
+    {
+      "title": "ИИ-агенты научились договариваться друг с другом — M**a объединила Muse в общую сеть",
+      "link": "https://3dnews.ru/1152960/iiagenti-nauchilis-dogovarivatsya-drug-s-drugom-meta-obedinila-muse-v-obshchuyu-set",
+      "source": "3DNews",
+      "pubDate": "2026-12-22T12:33:00.000Z"
+    },
+    {
+      "title": "Как продают ИИ: часть 1. Anthropic: почему компания без директора по маркетингу обыграла OpenAI",
+      "link": "https://habr.com/ru/articles/1123616/?utm_campaign=1123616&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T12:30:27.000Z"
+    },
+    {
+      "title": "Свой Kubernetes или готовая платформа: как выбрать инфраструктуру для ИИ и рассчитать бюджет",
+      "link": "https://habr.com/ru/companies/orion_soft/articles/1123604/?utm_campaign=1123604&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-22T12:25:50.000Z"
+    },
+    {
+      "title": "Работники каждую неделю тратят почти целый день на подчистку ошибок за нейросетями",
+      "link": "https://www.cnews.ru/news/top/2026-12-22_sotrudniki_tratyat_pochti",
+      "source": "CNews",
+      "pubDate": "2026-12-22T12:25:00.000Z"
+    },
+    {
+      "title": "Nvidia повержена. Дорогущие видеокарты больше не нужны – одноплатник Raspberry за 400 рублей разгоняет средние ИИ-ускорители до невиданных высот",
+      "link": "https://www.cnews.ru/news/top/2026-12-22_nvidia_poverzhenadorogushchie",
+      "source": "CNews",
+      "pubDate": "2026-12-22T12:11:00.000Z"
+    },
+    {
+      "title": "Сбербанк предложил выдавать субсидии на ИИ-разработки только на создание подтвердивших работоспособность чипов",
+      "link": "https://www.cnews.ru/news/top/2026-12-22_sberbank_predlozhil_vydavat",
+      "source": "CNews",
+      "pubDate": "2026-12-22T11:44:00.000Z"
+    },
     {
       "title": "Что у нас под елкой? GPU на Blackwell, ИИ-платформа, инференс и облачный WAF. Итоги 2026 года в Рег.облаке",
       "link": "https://habr.com/ru/companies/runity/articles/1123534/?utm_campaign=1123534&utm_source=habrahabr&utm_medium=rss",
@@ -33,7 +99,7 @@
       "pubDate": "2026-12-22T09:47:00.000Z"
     },
     {
-      "title": "От требований до релиза: как мы объединили AI,.NET и многоступенчатое тестирование банковской платформы",
+      "title": "От требований до релиза: как мы объединили AI, .NET и многоступенчатое тестирование банковской платформы",
       "link": "https://habr.com/ru/companies/alfa/articles/1123042/?utm_campaign=1123042&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-22T09:34:22.000Z"
@@ -1735,72 +1801,6 @@
       "link": "https://3dnews.ru/1152390/razrabotchiki-ii-vsyo-chashche-zapreshchayut-drugim-sravnivat-svoi-modeli-s-konkurentami-i-eto-ugrogaet-razvitiyu-otrasli",
       "source": "3DNews",
       "pubDate": "2026-12-09T10:44:00.000Z"
-    },
-    {
-      "title": "Voxys добавил генеративный ИИ к скриптовым ботам на платформе VOXaigent",
-      "link": "https://www.cnews.ru/news/line/2026-12-09_voxys_dobavil_generativnyj",
-      "source": "CNews",
-      "pubDate": "2026-12-09T10:44:00.000Z"
-    },
-    {
-      "title": "Nintendo разработала собственный ИИ-апскейлер NDSR, и уже встроила его в десяток игр",
-      "link": "https://3dnews.ru/1152389/nintendo-razrabotala-sobstvenniy-iiapskeyler-ndsr-i-uge-vstroila-ego-v-desyatok-igr",
-      "source": "3DNews",
-      "pubDate": "2026-12-09T10:40:00.000Z"
-    },
-    {
-      "title": "Главные изменения WordPress 7.2: новые API редактора, тема Ipsum и поддержка ИИ-агентов",
-      "link": "https://habr.com/ru/companies/selectel/articles/1117916/?utm_campaign=1117916&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T10:30:28.000Z"
-    },
-    {
-      "title": "Москвич купил билеты на «Щелкунчика» в Большом театре с помощью ИИ-агента",
-      "link": "https://www.cnews.ru/news/line/2026-12-09_moskvich_kupil_bilety_na_shchelkunchika",
-      "source": "CNews",
-      "pubDate": "2026-12-09T10:27:00.000Z"
-    },
-    {
-      "title": "Гибрид кода и агента в проде: зачем мы запретили LLM отвечать текстом и стираем ей память после 6 часов тишины",
-      "link": "https://habr.com/ru/articles/1117876/?utm_campaign=1117876&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T10:22:12.000Z"
-    },
-    {
-      "title": "Anthropic запретила использовать Claude для разработки методов взлома криптографии",
-      "link": "https://habr.com/ru/articles/1117898/?utm_campaign=1117898&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T10:17:26.000Z"
-    },
-    {
-      "title": "Бизнес Нижегородской области увеличил использование ИИ на встречах более чем в два раза",
-      "link": "https://www.cnews.ru/news/line/2026-12-09_biznes_nizhegorodskoj_oblasti",
-      "source": "CNews",
-      "pubDate": "2026-12-09T08:51:00.000Z"
-    },
-    {
-      "title": "ЦРУ делится секретными разведданными с OpenAI, Google и другими ИИ-гигантами — ради победы над Китаем",
-      "link": "https://3dnews.ru/1152381/tsru-delitsya-sekretnimi-razveddannimi-s-openai-google-i-drugimi-iigigantami-radi-pobedi-nad-kitaem",
-      "source": "3DNews",
-      "pubDate": "2026-12-09T08:45:00.000Z"
-    },
-    {
-      "title": "«Сады Ставрополья» перевели управление садами и питомником на российскую цифровую платформу Planva с ИИ-помощником",
-      "link": "https://www.cnews.ru/news/line/2026-12-08_sady_stavropolya_pereveli",
-      "source": "CNews",
-      "pubDate": "2026-12-09T08:27:00.000Z"
-    },
-    {
-      "title": "Тело для ИИ: как вынести статус агента с монитора на стол",
-      "link": "https://habr.com/ru/companies/ru_mts/articles/1115152/?utm_campaign=1115152&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T07:53:58.000Z"
-    },
-    {
-      "title": "Microsoft: ИИ-агенты начали общаться на своём непонятном языке и скрываться от людей",
-      "link": "https://3dnews.ru/1152377/microsoft-iiagenti-nachali-obshchatsya-na-svoyom-neponyatnom-yazike-i-skrivatsya-ot-lyudey",
-      "source": "3DNews",
-      "pubDate": "2026-12-09T07:47:00.000Z"
     }
   ]
 }

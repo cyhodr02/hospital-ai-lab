@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-22T10:55:33.207Z",
-  "source": "Khaleej Times·Arab News·Gulf News·Gulf Business·The National·Emirates 24|7·Arabian Business·Fast Company Middle East·Zawya·Tahawul Tech·Tbreak UAE·WAM·Gulf Today",
+  "updatedAt": "2026-12-22T14:59:17.552Z",
+  "source": "Khaleej Times·Tahawul Tech·Zawya·Arab News·Gulf News·Gulf Business·The National·Emirates 24|7·Arabian Business·Fast Company Middle East·Tbreak UAE·WAM·Gulf Today",
   "items": [
+    {
+      "title": "AI boom in 2027 to expose businesses to rising costs, security risks",
+      "link": "https://www.khaleejtimes.com/business/ai-boom-in-2027-to-expose-businesses-to-rising-costs-security-risks",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-22T14:21:22.000Z"
+    },
+    {
+      "title": "Commvault redefines cyber resilience for agentic AI era",
+      "link": "https://www.tahawultech.com/home-slide/commvault-redefines-cyber-resilience-for-agentic-ai-era/",
+      "source": "Tahawul Tech",
+      "pubDate": "2026-12-22T14:15:05.000Z"
+    },
+    {
+      "title": "Emirati AI Experts say Mira will redefine a quarter-century of digital government services in the UAE",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTGlBb2szVERMQndBNkxMQjRYVVVHX0RYWmx5RG5DdFd4XzhrbkEtVFpua1ZxQkc0NFBFN2NZeTZVbkxKNGU2R3pibW51eTBZcHg5a3JhMHhRd0VpaVp3eUVJNjFleFBtNjFyclp1M1c0TVZ2MzhnQzJkWjFnd2ktRzNBV2tEYVZaQ2VIR3FUMEk2RTBWVHZLdzhTUEtGaDFWbFJQZDZKTmpfU2dvQ2VGOEtEekl5enUwRy0wekl5MG1JT01pb2JQckdEQ1V0aTFISFA4dkpiVVdBY1pMNWRYLUN5QTNhS1dUeEhodXZ5SnNURHpzRnc?oc=5",
+      "source": "Zawya",
+      "pubDate": "2026-12-22T11:23:00.000Z"
+    },
+    {
+      "title": "TrendAI advances sovereign AI and cyber resilience across UAE: Salah Suleiman",
+      "link": "https://www.tahawultech.com/home-slide/trendai-advances-sovereign-ai-and-cyber-resilience-across-uae-salah-suleiman/",
+      "source": "Tahawul Tech",
+      "pubDate": "2026-12-22T10:59:01.000Z"
+    },
     {
       "title": "Dubai's DIFC tightens AI data protection rules, sets 2028 deadline",
       "link": "https://www.khaleejtimes.com/business/dubais-difc-tightens-ai-data-protection-rules-sets-2028-deadline",
@@ -1777,30 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaTBRSTcwZ2Q1TzJ1X2d0RW5rbDN2U3ptZDF5cm95WExLWnl0ZGRIa3VTX3FWV0tBeVltMnhELU5UMEpUbWp0NlBhUnZPNDllMk43bTZCUG9nWHliNmVtZ3pvR290VWFVWjhCazF5ZE1jd1N3RkFOOElaZC1Tbmg2WFVpVVJ0SS10Tkl4TE1TNHQzaUF4RFRlb3lXemF0cEhGSDhtUDlB?oc=5",
       "source": "Khaleej Times",
       "pubDate": "2026-11-04T08:00:00.000Z"
-    },
-    {
-      "title": "Dubai court upholds student's dismissal over AI-written thesis",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZlV1Y2V4UG1CYkJvZDNzVUVCQ0hDVEdVNm5iVHRUTG8yaTVISk9NNG1QUFpVcjF1a21ZTmlzLVJYY3RqcVNxUkxKVl9DN1dZTUdkUGl1d1ZFRmJFcXNHS09Qem9NSFgtQjZNZjRmWGZHT3YwUFVwTWhHbVowWUswVzBDR2RWdHA5Y2hOQllNREx0VTJ6bl9MTkR3WENoQlVfLWVGM0JNTdIBugFBVV95cUxNNUlMQW1sTTVYRV9RaUk2VV90Y1FQeHhhdUg1VHY4ODU2U0xxdnEzcVFUUU5aOV9UWVJzVzljMmExd3Vwajg0bnBnU0hoMktncXRRallyUFh5TEk3eVpRTUhiY1pfWTRNVWFIVkVaQlJuREU1R3dSa3RjLW91bEcxTmVfTFNhTHZXcDEzZHR4NkpiUmMxYklyR3RlQVpTdGhxaldEX2EtNzRCU1REa2JIekJlbkJiamNvZXc?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-11-03T08:00:00.000Z"
-    },
-    {
-      "title": "UAE AI Office organises specialised training programme with Emirates Health Services and Siemens",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOYWF4MGxtQnd1LUlDYnNaQzdHVTFyWW91eXVHeE1UblZ5MjJmY1VkYlJFMVZXWmpXbi1mNHg1Uk1mem9NYXNSb1RTQjVMTmhfWXhKTl9MLWQtdTNsal9vUHA2T0pNbEgtR2FSMVc3ck1ES2ZHRUY2YmUxbTVnOUgyX3ltU0UtMUw0aHFmS1Jxdi11aUNXMkhDN1NxY2FtcWc4SUlfSU5UM1p5NENUeDZhX3A1WTBtX0g0QXpfQkRiX0NnSzgxcEdDZG1oNUNlbnc3Yk9fcnAybGZpR0UxR0ZDSzlEc2JyVTdDaW4wY1FGQ1JySmFC?oc=5",
-      "source": "Zawya",
-      "pubDate": "2026-11-02T13:01:00.000Z"
-    },
-    {
-      "title": "Abu Dhabi agrees OpenAI deals to transform government services and education",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTmFzeUZPSXpYaFVNM2JuX2h5Y0U1S0g2YURGeVB0SFRxS25WMjRwdkZyT0RJTHg3TGlQNlhfdk5OUjZZc3RaVS1Mck5Ib3RNNWVpanZmVHZzRy02b1JmOHM0WkdQQXp5ZUVpaFZrOHVuNHY2a1ZhekRINmRmX09tT3QtNEdmS29leE5wMUVzRHdNQXZqdWtzNE5kTzFtSkdjLU5mZEI5UlB4clNzTFMxaUxOTFQtMVhoTUpxWVVTNlJ2dlk?oc=5",
-      "source": "The National",
-      "pubDate": "2026-11-02T08:00:00.000Z"
-    },
-    {
-      "title": "Mohammed bin Rashid launches Annual Government Challenge with first edition focused on assistive AI",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUy1IZE44bVhKSi1faTgwOXdiOVN0d2dzV3V5ejlpQ0o1Q3ZnVDB6VHhQQXNEQkRaU1R6aGk4eFJhUV90S1V2eXk3VXY1XzBRR01YemhoRXNJOTVVYi1iMHI0bmNOZDlMU0J4WVpRM3h0Z1phS1MtQXo4NThwdVR6SWNPTEx1UXNKU2M3a2Zjc0Y0MXlTa2RQSkx5YTJ5UHhJQU9Ed2tDWkQ5cXFwNkl5MW5vWUlmaW9waTBFYTI1NU1jcno4cTEwMVhSZVVQN0w1WHfSAewBQVVfeXFMTjAtZWtqOFVEd3B1RnFGNzFqanJzNnNuT25OekNKcGtadk1tOUJybS1YdmdRYmxEQzFCd2QzNEsxRmVxVjE3Vlp3REkzdEVSejdkWlVOVjNBN0pFTk5xU3kteU5JOWdBOVRVTnVBaGNzY09VeEZES3NZQlVpbXpTUGItY0plUU9NU3lTODYtNDVhWGNyTGJSTzQ4a0lVcHFMUVV2QkNrT052ZHVNUjcxcHR0WUJmd3RaZXhnd2doQWlza0Z4dW81b05Za1JaRWZnb19FZlV4a2ItT3o5a3JMa1Qwa3RtSTJFOTY1dU4?oc=5",
-      "source": "Emirates 24|7",
-      "pubDate": "2026-11-02T08:00:00.000Z"
     }
   ]
 }
