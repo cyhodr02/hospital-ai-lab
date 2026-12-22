@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-21T19:56:36.918Z",
+  "checkedAt": "2026-12-22T20:00:44.132Z",
   "total": 21,
-  "ok": 7,
-  "unknown": 14,
+  "ok": 8,
+  "unknown": 13,
   "unknownList": [
     {
       "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/070426Analytics-and-Reporting-Standard.ashx",
@@ -13,11 +13,11 @@
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx",
+      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/24032026--Digital-Products-Governance-Standard.ashx",
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/24032026--Digital-Products-Governance-Standard.ashx",
+      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx",
       "status": 0
     },
     {
@@ -33,11 +33,11 @@
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Data-Sharing-Integration-and-Interoperability-Standard.ashx",
+      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2025/Data-Storage-and-Retention_Standard.ashx",
       "status": 0
     },
     {
-      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2025/Data-Storage-and-Retention_Standard.ashx",
+      "url": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Data-Sharing-Integration-and-Interoperability-Standard.ashx",
       "status": 0
     },
     {
@@ -54,10 +54,6 @@
     },
     {
       "url": "https://www.doh.gov.ae/en/resources/policies",
-      "status": 0
-    },
-    {
-      "url": "https://digitaldubai.ae",
       "status": 0
     }
   ],
