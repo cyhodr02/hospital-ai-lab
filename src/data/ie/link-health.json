@@ -1,8 +1,41 @@
 {
-  "checkedAt": "2026-12-22T20:03:57.194Z",
-  "total": 26,
-  "ok": 26,
-  "unknown": 0,
-  "unknownList": [],
+  "checkedAt": "2026-12-23T19:59:15.028Z",
+  "total": 27,
+  "ok": 19,
+  "unknown": 8,
+  "unknownList": [
+    {
+      "url": "https://www.hiqa.ie/ga/node/74973",
+      "status": 503
+    },
+    {
+      "url": "https://www.hiqa.ie/sites/default/files/2026-01/Draft-National-Guidance-for-the-Responsible-and-Safe-Use-of-Artificial-Intelligence-in-Health-and-Social-Care-Services-for-public-consultation.pdf",
+      "status": 503
+    },
+    {
+      "url": "https://www.hiqa.ie/hiqa-news-updates/hiqa-begins-rollout-new-national-health-dataset-catalogue-health-data-holders",
+      "status": 503
+    },
+    {
+      "url": "https://www.hiqa.ie/areas-we-work/health-information/healthdataie",
+      "status": 503
+    },
+    {
+      "url": "https://www.hiqa.ie/hiqa-news-updates/hiqa-launches-public-consultation-draft-national-guidance-enhancing-data-quality",
+      "status": 503
+    },
+    {
+      "url": "https://www.hiqa.ie/sites/default/files/2026-12/Draft-National-Guidance-for-Data-Quality.pdf",
+      "status": 503
+    },
+    {
+      "url": "https://www.hiqa.ie/rss.xml",
+      "status": 503
+    },
+    {
+      "url": "https://www.hiqa.ie/hiqa-news-updates",
+      "status": 503
+    }
+  ],
   "dead": []
 }
