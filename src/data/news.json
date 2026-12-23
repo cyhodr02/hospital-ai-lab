@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-23T02:11:11.826Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · ZDNet Korea · 연합뉴스 · 보건복지부 · 뉴시스 · 디지털투데이",
+  "updatedAt": "2026-12-23T02:57:37.065Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 뉴시스",
   "items": [
+    {
+      "title": "심평원, AI 기반 심사체계 구축 및 사전예방 강화한다",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99718",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-23T11:20:37.000Z"
+    },
+    {
+      "title": "AI가 읽는 심사기준…심평원, '예측 가능한 심사'로 전환",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424920",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-23T11:15:38.000Z"
+    },
+    {
+      "title": "[동정] 춘천성심 최윤호 교수, ISMAI 2026서 우수초록상 금상",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416677",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-23T11:08:59.000Z"
+    },
     {
       "title": "다국적제약사 AI·디지털·인재에 투자 확대 \"헬스케어 생태계 구축\"",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019559",
@@ -75,6 +93,12 @@
       "pubDate": "2026-12-23T09:21:47.000Z"
     },
     {
+      "title": "유료 AI라도 처방전 입력 금물…서울시약, '약국 AI 행동강령' 발간",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551939",
+      "source": "약사공론",
+      "pubDate": "2026-12-23T09:10:57.000Z"
+    },
+    {
       "title": "고대구로병원, 교직원 주도 AI 도구 30여 건 개발…“업무 혁신 본격화”",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243995",
       "source": "라포르시안",
@@ -127,6 +151,18 @@
       "link": "http://www.newsmp.com/news/articleView.html?idxno=260099",
       "source": "의약뉴스",
       "pubDate": "2026-12-23T06:00:00.000Z"
+    },
+    {
+      "title": "심평원, 2027년 심사발전계획…AI·자율·소통",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254585",
+      "source": "병원신문",
+      "pubDate": "2026-12-23T02:30:00.000Z"
+    },
+    {
+      "title": "AI 감시체계로 신종감염병 유행 예측…200일내 백신 개발 추진",
+      "link": "https://www.yna.co.kr/view/AKR20261223067600530",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-23T02:12:56.000Z"
     },
     {
       "title": "대구 의료계, 국시원·의료기관평가인증원 이전 환영[공공기관 이전]",
@@ -6343,46 +6379,6 @@
       "pubDate": "2026-12-03T17:58:01.000Z",
       "popular": true,
       "rank": 7
-    },
-    {
-      "title": "식약처 내년 예산 8850억원 '역대 최대'…필수약 비축·바이오 심사 지원 확대",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541239",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-12-03T17:56:19.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "식약처, 내년 예산 8850억 확정…의약품 AI 심사 확대",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81359",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-03T17:44:26.000Z"
-    },
-    {
-      "title": "보건산업진흥원, 대한민국디지털AI경영혁신대상 우수상 수상",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018046",
-      "source": "의학신문",
-      "pubDate": "2026-12-03T17:16:56.000Z"
-    },
-    {
-      "title": "AI 신경근육 평가 상용화 공로…엑소시스템즈 이후만 대표, 국무총리 표창",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018043",
-      "source": "의학신문",
-      "pubDate": "2026-12-03T17:00:40.000Z"
-    },
-    {
-      "title": "식약처 2027년 예산 8,850억 원 확정",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99334",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-03T16:52:58.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "관절·척추병원도 AI로 24시간 병상 감시…대웅제약 '씽크' 공급",
-      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045138",
-      "source": "청년의사",
-      "pubDate": "2026-12-03T16:46:21.000Z"
     }
   ]
 }
