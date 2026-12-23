@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-22T23:45:15.535Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디파나뉴스 · 메디팜스투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
+  "updatedAt": "2026-12-23T01:14:40.246Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · ZDNet Korea · 연합뉴스 · 보건복지부 · 뉴시스",
   "items": [
+    {
+      "title": "로킷헬스케어, 사우디 연골재생 독점계약…150만 환자 시장 공략",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424890",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-23T09:53:58.000Z"
+    },
+    {
+      "title": "식품안전정보원 올해 식품안전 성과는?",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019589",
+      "source": "의학신문",
+      "pubDate": "2026-12-23T09:51:35.000Z"
+    },
+    {
+      "title": "춘천성심병원 최윤호 교수팀, ‘ISMAI 2026’서 우수초록상 금상 수상",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019574",
+      "source": "의학신문",
+      "pubDate": "2026-12-23T09:21:47.000Z"
+    },
+    {
+      "title": "고대구로병원, 교직원 주도 AI 도구 30여 건 개발…“업무 혁신 본격화”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=243995",
+      "source": "라포르시안",
+      "pubDate": "2026-12-23T09:03:31.000Z"
+    },
+    {
+      "title": "고대 구로병원, 현장 중심 AI 개발 성과 가시화",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416668",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-23T08:49:21.000Z"
+    },
     {
       "title": "제이앤피메디, 인허가 전문가 김영은 전무 영입…APAC 사업 강화",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424870",
@@ -45,10 +75,34 @@
       "pubDate": "2026-12-23T06:00:00.000Z"
     },
     {
+      "title": "\"위암 누락 96% 줄인 병리 선별 AI\"…금상 수상",
+      "link": "https://www.newsis.com/view/NISX20261223_0003920625",
+      "source": "뉴시스",
+      "pubDate": "2026-12-23T00:53:53.000Z"
+    },
+    {
+      "title": "\"의료AI 확대\"…휴이노·유한양행, 119병상에 공급",
+      "link": "https://www.newsis.com/view/NISX20261223_0003920582",
+      "source": "뉴시스",
+      "pubDate": "2026-12-23T00:53:21.000Z"
+    },
+    {
+      "title": "질병관리, AI로 선제 대응한다",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254567",
+      "source": "병원신문",
+      "pubDate": "2026-12-23T00:41:00.000Z"
+    },
+    {
       "title": "가천대 길병원, 11.74T 초고자장 MRI 개발 성과 국제 워크숍 개최 外",
       "link": "http://www.newsmp.com/news/articleView.html?idxno=260097",
       "source": "의약뉴스",
       "pubDate": "2026-12-22T23:59:36.000Z"
+    },
+    {
+      "title": "라온시큐어, 암호자산 진단 솔루션 'PQC 스캐너' 무상 공급",
+      "link": "https://zdnet.co.kr/view/?no=20261223082949",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-22T23:29:49.000Z"
     },
     {
       "title": "판 커진 유럽 AI 검진 시장…코어라인 글로벌 강자와 격돌",
@@ -76,7 +130,9 @@
       "title": "자율수술 로봇·치료 반응 예측 AI…정부가 꼽은 미래 의료기술",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045718",
       "source": "청년의사",
-      "pubDate": "2026-12-22T19:41:49.000Z"
+      "pubDate": "2026-12-22T19:41:49.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "연명의료 중단, 임종 직전서 말기로 앞당기나",
@@ -256,7 +312,9 @@
       "title": "응급 뇌 질환 판독, ‘협업형 AI 안전망’으로 오진 위험 감소",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243948",
       "source": "라포르시안",
-      "pubDate": "2026-12-22T10:38:22.000Z"
+      "pubDate": "2026-12-22T10:38:22.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "정부, 100일·200일 내 국산 백신·치료제 확보 체계 구축",
@@ -270,7 +328,9 @@
       "title": "모두의 AI 캐시워크 퀴즈 이벤트 진행",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243954",
       "source": "라포르시안",
-      "pubDate": "2026-12-22T10:24:21.000Z"
+      "pubDate": "2026-12-22T10:24:21.000Z",
+      "popular": true,
+      "rank": 4
     },
     {
       "title": "녹조, 근원부터 잡는다",
@@ -416,7 +476,9 @@
       "title": "미래 팬데믹 대비 AI로 백신·치료제 신속개발…'한국형 팬데믹 대비 엔진' 구축",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243935",
       "source": "라포르시안",
-      "pubDate": "2026-12-22T07:55:00.000Z"
+      "pubDate": "2026-12-22T07:55:00.000Z",
+      "popular": true,
+      "rank": 5
     },
     {
       "title": "대구 의료계 '보건·의료 공공기관 대구로 일괄 이전' 촉구",
@@ -6323,62 +6385,6 @@
       "pubDate": "2026-12-03T14:29:34.000Z",
       "popular": true,
       "rank": 6
-    },
-    {
-      "title": "SK바이오팜, 전략·AX 일원화···최윤정 부문장 승진",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416093",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-03T14:27:55.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "SK바이오팜, 성장전략·AI 전환 통합…최윤정 전략·AX부문장 승진",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541228",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-12-03T14:12:21.000Z"
-    },
-    {
-      "title": "최태원 회장 장녀 최윤정, SK바이오팜 전략·AX부문장 승진",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423281",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-03T14:01:18.000Z"
-    },
-    {
-      "title": "AI 신약개발·제조 혁신 속도 낸다…정부, 전주기 지원 검토",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81345",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "title": "복지부, AI 신약개발 전주기 지원·제조 혁신 방안 마련 추진",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018014",
-      "source": "의학신문",
-      "pubDate": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "title": "AI 신약개발, 3상 진입했지만…국내 제약 '전주기 지원' 과제",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550593",
-      "source": "약사공론",
-      "pubDate": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "title": "직원이 만든 AI에 로봇까지…유유제약 제천공장 생산성 2.7배",
-      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045133",
-      "source": "청년의사",
-      "pubDate": "2026-12-03T13:34:28.000Z"
-    },
-    {
-      "title": "'지필공ㆍ초고령화' 돌파구, “독자적 AI 파운데이션 모델 확보”",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259688",
-      "source": "의약뉴스",
-      "pubDate": "2026-12-03T12:29:32.000Z"
-    },
-    {
-      "title": "광주 GPU 지원받은 고려대, 맥파 분석 AI 개발…비교 평가 18개 중 12개 최고점",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218046",
-      "source": "AI타임스",
-      "pubDate": "2026-12-03T11:58:40.000Z"
     }
   ]
 }
