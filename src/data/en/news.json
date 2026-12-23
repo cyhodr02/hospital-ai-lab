@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-23T13:39:40.056Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · MedCity News · STAT · Radiology Business · HIT Consultant · MIT Technology Review · NEJM AI · The Guardian",
+  "updatedAt": "2026-12-23T15:25:57.506Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · MIT Technology Review · NEJM AI · The Guardian",
   "items": [
+    {
+      "title": "Clinical AI in 2027: What Will Scale & What Will Stall",
+      "link": "https://medcitynews.com/2026/12/clinical-ai-in-2027-what-will-scale-what-will-stall/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-23T14:55:00.000Z"
+    },
+    {
+      "title": "AI Won’t Replace Nurses – But it Could Help Save Rural Healthcare",
+      "link": "https://medcitynews.com/2026/12/ai-wont-replace-nurses-but-it-could-help-save-rural-healthcare/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-23T14:17:00.000Z"
+    },
     {
       "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
       "link": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
@@ -1747,24 +1759,6 @@
       "link": "https://medcitynews.com/2026/11/the-future-of-ai-in-nursing-must-begin-with-the-outcomes-we-intend-to-achieve/",
       "source": "MedCity News",
       "pubDate": "2026-11-23T21:13:25.000Z"
-    },
-    {
-      "title": "From APIs to AI Agents: Why Embedded Payments Need Agent-Native Infrastructure",
-      "link": "https://www.healthcarebusinesstoday.com/agent-native-payment-infrastructure-embedded-payments/",
-      "source": "Healthcare Business Today",
-      "pubDate": "2026-11-23T14:31:56.000Z"
-    },
-    {
-      "title": "Finding Focus in the Noise: Key Opportunities and Risks of AI’s Increasing Role in Healthcare",
-      "link": "https://medcitynews.com/2026/11/finding-focus-in-the-noise-key-opportunities-and-risks-of-ais-increasing-role-in-healthcare/",
-      "source": "MedCity News",
-      "pubDate": "2026-11-23T14:09:00.000Z"
-    },
-    {
-      "title": "Innovaccer Expands Gravity Voice AI with Grok Voice for Autonomous Patient",
-      "link": "https://hitconsultant.net/2026/11/23/innovaccer-expands-gravity-voice-ai-grok-voice-autonomous-patient-engagement/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-23T14:00:00.000Z"
     }
   ]
 }
