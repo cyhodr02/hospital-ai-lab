@@ -146,5 +146,12 @@
       "https://www.ic3.gov/PSA/2025/PSA250515",
       "https://www.ic3.gov/PSA/2024/PSA241203"
     ]
+  },
+  {
+    "question": "If software suggests which nurse takes which patient, who makes the assignment?",
+    "answer": "Under the Medicare conditions of participation, 42 CFR 482.23(b)(5) says a registered nurse must assign the nursing care of each patient to other nursing personnel, in accordance with the patient's needs and the qualifications and competence of the staff available. The rule does not mention AI. If your tool proposes assignments, check with compliance how the registered nurse reviews, changes and approves them, and whether that decision is visible in your records. State law or a union contract may add more. This is general information, not legal advice.",
+    "sources": [
+      "https://www.ecfr.gov/current/title-42/section-482.23"
+    ]
   }
 ]

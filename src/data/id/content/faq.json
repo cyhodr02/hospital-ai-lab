@@ -148,5 +148,14 @@
     "sources": [
       "https://platform.claude.com/docs/en/build-with-claude/vision"
     ]
+  },
+  {
+    "id": "batas-lembur-istirahat-jadwal-jaga-ai",
+    "question": "Batas lembur dan istirahat apa yang perlu ditulis sebelum AI menyusun jadwal jaga?",
+    "answer": "Mulailah dari UU 27/2026, yang menurut JDIH Kemnaker mencabut UU 13/2003 pada 28 Oktober 2026. Pasal 116 membatasi lembur paling lama 4 jam sehari dan 18 jam seminggu, dengan persetujuan pekerja dan perintah tertulis atau digital. Pasal 118 mengatur istirahat paling sedikit setengah jam setelah bekerja 4 jam terus-menerus dan istirahat mingguan 1 hari untuk 6 hari kerja. Penerapannya pada sif rumah sakit, termasuk aturan pelaksananya, perlu dipastikan dengan bagian SDM atau penasihat hukum. Ini informasi umum, bukan nasihat hukum.",
+    "sources": [
+      "https://jdih.kemnaker.go.id/peraturan/detail/3126/undang-undang-nomor-27-tahun-2026",
+      "https://jdih.kemnaker.go.id/peraturan/baca_digital/3126"
+    ]
   }
 ]

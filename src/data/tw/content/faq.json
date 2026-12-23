@@ -148,5 +148,13 @@
     "sources": [
       "https://www.cna.com.tw/news/ahel/202612210224.aspx"
     ]
+  },
+  {
+    "id": "ai-xie-excel-gongshi-ruhe-hedui",
+    "question": "AI 寫的 Excel 公式，用在護理月報前要怎麼核對？",
+    "answer": "先自己編一張只有三、四列的小表格，用計算機算好答案，再套公式比對；接著確認正式表格的範圍涵蓋第一列和最後一列。Google 的官方說明指出，試算表中的 Gemini 可以產生公式，但也提醒 Gemini 功能可能提供不正確的資訊，所以公式仍要由人檢查。比率的分母與定義，請以院內品管或統計單位為準。請求時只說明欄位名稱與儲存格位置即可，不要貼上病人姓名或病歷號碼。核對步驟是本站的建議，不是官方規定。",
+    "sources": [
+      "https://support.google.com/docs/answer/14356410"
+    ]
   }
 ]
