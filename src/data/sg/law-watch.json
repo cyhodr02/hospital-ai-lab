@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-22T19:33:17.421Z",
-  "readOk": 4,
+  "checkedAt": "2026-12-23T19:31:40.283Z",
+  "readOk": 5,
   "total": 5,
   "laws": [
     {
@@ -12,7 +12,7 @@
       "current": "Fri, 13 Mar 2026 02:57:21 GMT | 1056842 | \"8fdd6bc8cfcb9d3365c93ab4aca782d0\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-22T19:33:06.551Z",
+      "lastRead": "2026-12-23T19:31:39.128Z",
       "error": null
     },
     {
@@ -24,7 +24,7 @@
       "current": "Fri, 13 Mar 2026 02:58:14 GMT | 401020 | \"ab2ee21d3f7f355932984b23a43dae4a\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-22T19:33:07.325Z",
+      "lastRead": "2026-12-23T19:31:39.929Z",
       "error": null
     },
     {
@@ -36,7 +36,7 @@
       "current": "Fri, 13 Mar 2026 02:57:38 GMT | 300704 | \"5530de21bf2cb190794eb0822d99e63e\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-22T19:33:08.039Z",
+      "lastRead": "2026-12-23T19:31:39.950Z",
       "error": null
     },
     {
@@ -48,7 +48,7 @@
       "current": "Mon, 13 Apr 2026 11:41:34 GMT | 4336742 | \"4eda025146b78eb2a6fa4faab4921788\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-22T19:33:08.061Z",
+      "lastRead": "2026-12-23T19:31:40.234Z",
       "error": null
     },
     {
@@ -57,11 +57,11 @@
       "url": "https://www.pdpc.gov.sg/-/media/files/pdpc/pdf-files/other-guides/guide-on-managing-and-notifying-data-breaches-under-the-pdpa-15-mar-2021.pdf",
       "baseline": "Thu, 09 Apr 2026 15:48:31 GMT | 382879 | \"4882d93f1478d4e9335da028ee4f43ac\"",
       "baselinePending": false,
-      "current": "Thu, 09 Apr 2026 15:48:31 GMT | 382879 | \"4882d93f1478d4e9335da028ee4f43ac\"",
+      "current": "Thu, 09 Apr 2026 15:48:31 GMT |  | \"4882d93f1478d4e9335da028ee4f43ac\"",
       "pending": false,
-      "changed": false,
-      "lastRead": "2026-12-19T19:21:23.434Z",
-      "error": "HTTP 202"
+      "changed": true,
+      "lastRead": "2026-12-23T19:31:40.283Z",
+      "error": null
     }
   ]
 }
