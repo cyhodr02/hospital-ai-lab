@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-22T22:12:05.112Z",
-  "source": "Медвестник · Vademecum · 3DNews · CNews · Росздравнадзор · Ведомости",
+  "updatedAt": "2026-12-23T00:06:14.088Z",
+  "source": "Медвестник · Vademecum · ТАСС · CNews · 3DNews · Ведомости · Росздравнадзор",
   "items": [
+    {
+      "title": "На Камчатке запустили чат-бот для решения вопросов лекарственного обеспечения",
+      "link": "https://tass.ru/obschestvo/28444485",
+      "source": "ТАСС",
+      "pubDate": "2026-12-22T23:49:13.000Z"
+    },
     {
       "title": "ИИ прописали американским больницам от кадрового кризиса — но он сделал только хуже",
       "link": "https://3dnews.ru/1152983/ii-propisali-amerikanskim-bolnitsam-ot-kadrovogo-krizisa-no-on-sdelal-tolko-huge",
@@ -237,15 +243,15 @@
       "pubDate": "2026-12-15T09:54:00.000Z"
     },
     {
-      "title": "Регулятор планирует понизить класс риска для медизделий с ИИ",
-      "link": "https://medvestnik.ru/content/news/regulyator-planiruet-ponizit-klassa-riska-dlya-medizdelii-s-ii.html",
-      "source": "Медвестник",
-      "pubDate": "2026-12-15T09:00:00.000Z"
-    },
-    {
       "title": "Минздрав готовит механизм снижения класса потенциального риска применения медизделий с ИИ",
       "link": "https://www.vademec.ru/news/2026/12/15/minzdrav-vyrabatyvaet-mekhanizm-snizheniya-klassa-potentsialnogo-riska-primeneniya-u-medizdeliy-s-ii/",
       "source": "Vademecum",
+      "pubDate": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "title": "Регулятор планирует понизить класс риска для медизделий с ИИ",
+      "link": "https://medvestnik.ru/content/news/regulyator-planiruet-ponizit-klassa-riska-dlya-medizdelii-s-ii.html",
+      "source": "Медвестник",
       "pubDate": "2026-12-15T09:00:00.000Z"
     },
     {
@@ -837,15 +843,15 @@
       "pubDate": "2026-11-23T14:35:57.000Z"
     },
     {
-      "title": "Половина медорганизаций считает управление ИИ одной из главных уязвимостей",
-      "link": "https://medvestnik.ru/content/news/polovina-medorganizacii-schitaet-upravlenie-ii-odnoi-iz-glavnyh-uyazvimostei.html",
-      "source": "Медвестник",
-      "pubDate": "2026-11-23T09:00:00.000Z"
-    },
-    {
       "title": "Разработан фреймворк для оценки траекторного темпа старения",
       "link": "https://www.vademec.ru/news/2026/11/23/razrabotan-freymvork-dlya-otsenki-traektornogo-tempa-stareniya/",
       "source": "Vademecum",
+      "pubDate": "2026-11-23T09:00:00.000Z"
+    },
+    {
+      "title": "Половина медорганизаций считает управление ИИ одной из главных уязвимостей",
+      "link": "https://medvestnik.ru/content/news/polovina-medorganizacii-schitaet-upravlenie-ii-odnoi-iz-glavnyh-uyazvimostei.html",
+      "source": "Медвестник",
       "pubDate": "2026-11-23T09:00:00.000Z"
     },
     {
