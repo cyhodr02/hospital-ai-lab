@@ -1,12 +1,18 @@
 {
-  "updatedAt": "2026-12-23T12:16:18.211Z",
-  "source": "ET HealthWorld · Express Healthcare · Medical Dialogues · The Economic Times · The Hindu · YourStory · Analytics India Magazine",
+  "updatedAt": "2026-12-23T13:38:14.983Z",
+  "source": "ET HealthWorld · Express Healthcare · Medical Dialogues · The Economic Times · The Hindu · The Indian Express · YourStory · Analytics India Magazine",
   "items": [
     {
       "title": "Why upGrad Is Betting on Healthcare AI | upGrad’s Chirag Samdaria & Lymph AI’s Deepak Singh",
       "link": "https://economictimes.indiatimes.com/tech/tech-and-gadgets/why-upgrad-is-betting-on-healthcare-ai-upgrads-chirag-samdaria-lymph-ais-deepak-singh/videoshow/136979039.cms",
       "source": "The Economic Times",
       "pubDate": "2026-12-23T10:19:02.000Z"
+    },
+    {
+      "title": "India 2026, through the health lens",
+      "link": "https://www.thehindu.com/sci-tech/health/health-matters-newsletter-india-2026-through-the-health-lens/article71844246.ece",
+      "source": "The Hindu",
+      "pubDate": "2026-12-23T09:30:05.000Z"
     },
     {
       "title": "Gabit launches new health and fitness wearable, Gabit Band",
@@ -416,12 +422,6 @@
       "link": "https://health.economictimes.indiatimes.com/news/industry/health-cos-set-sights-on-medical-geeks-for-leadership-roles/136145820",
       "source": "ET HealthWorld",
       "pubDate": "2026-11-25T02:16:46.000Z"
-    },
-    {
-      "title": "England launches world's largest AI-aided breast cancer screening trial",
-      "link": "https://www.thehindu.com/sci-tech/health/england-launches-worlds-largest-ai-aided-breast-cancer-screening-trial/article71734765.ece",
-      "source": "The Hindu",
-      "pubDate": "2026-11-23T13:32:55.000Z"
     }
   ]
 }
