@@ -2392,4 +2392,95 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 35,
+    title: '합계를 물을 때는 "답" 말고 "엑셀 수식"을 달라고 하세요',
+    hook: 'AI가 바로 말한 합계는 틀려도 티가 나지 않습니다. 수식으로 받으면 계산은 엑셀이 하고, 나는 범위를 확인할 수 있습니다',
+    fullTitle: 'AI에게 합계나 평균을 맡길 때 숫자 대신 수식을 받아 확인하는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '그럴듯한 합계가 돌아왔는데, 맞는지 알 수 없다면',
+        paragraphs: [
+          '월별 외래 건수를 붙여 넣고 "합계 내 줘"라고 부탁하면 금세 숫자 하나가 돌아옵니다. 그런데 그 숫자만 봐서는 어느 달을 빠뜨렸는지, 잘못 더했는지 알 수 없습니다. 보고서에 옮긴 뒤에 틀린 것을 발견하면 더 난감합니다.',
+        ],
+      },
+      {
+        heading: '해법: 숫자가 아니라 수식을 부탁하세요',
+        paragraphs: [
+          '2022년에 공개된 한 연구(PAL)는 AI 언어모델이 문제를 올바르게 나누어 놓고도 풀이 과정에서 논리나 계산을 틀리는 일이 잦다고 설명합니다. 그래서 연구진은 AI에게는 푸는 방법을 프로그램으로 쓰게 하고, 실제 계산은 프로그램 실행기에 맡겼습니다.',
+          '이 생각을 사무실로 옮기면 "AI는 수식을 쓰고, 계산은 엑셀이 한다"가 됩니다. 아래 문장은 연구를 업무에 응용한 예입니다. 표의 숫자는 붙일 필요 없이 칸 위치만 알려 주면 됩니다.',
+        ],
+        copy: '엑셀 표가 있습니다. A열은 (월), B열은 (진료과), C열은 (외래 건수)이고, 자료는 2행부터 (121)행까지입니다. (진료과별 합계)를 구하는 수식을 써 주세요. 계산 결과를 짐작해서 숫자로 적지는 마세요. 수식이 어느 칸을 더하는지 한 줄로 설명해 주세요.',
+      },
+      {
+        heading: '하나만 더: 작은 표로 먼저 시험하세요',
+        paragraphs: [
+          '받은 수식을 바로 전체 표에 쓰지 말고, 서너 줄짜리 표에 넣어 손으로 더한 값과 맞춰 보세요. 작은 표에서 맞으면 전체 표로 옮기고, 더하는 범위가 마지막 행까지 닿는지 한 번 더 봅니다.',
+        ],
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          'AI가 써 준 수식도 틀릴 수 있습니다. Google은 스프레드시트의 Gemini로 수식을 만들 수 있다고 안내하면서, Gemini 기능이 부정확한 정보를 제안할 수 있다고도 알립니다. 위 연구는 엑셀이 아니라 프로그램 코드를 쓴 실험이었고, 그 뒤로 AI 서비스도 달라졌습니다. 수식을 쓰면 틀리지 않는다는 뜻이 아니라, 틀린 곳을 찾기 쉬워진다는 뜻으로 읽어 주세요.',
+          '환자 이름이나 등록번호가 든 표는 붙여 넣지 마세요. 이 방법은 열 이름과 칸 위치만으로 부탁할 수 있습니다. AI 서비스를 쓰기 전에 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Gao 외, PAL: Program-aided Language Models (arXiv 2211.10435)', url: 'https://arxiv.org/abs/2211.10435' },
+      { label: 'Google 문서 편집기 고객센터, Google 스프레드시트의 Gemini 안내', url: 'https://support.google.com/docs/answer/14356410' },
+    ],
+    checked: '2026-12-24',
+    webtoon: [
+      {
+        caption: '월별 외래 건수를 정리하던 날',
+        lines: [{ who: 'staff', text: '이 표, 합계 좀 내 줘.' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'table' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '합계 나왔습니다! 숫자 하나로 깔끔하게!' },
+          { who: 'staff', text: '어느 달을 더한 건지 모르겠는데?' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'count' },
+      },
+      {
+        caption: '꾸며 낸 상황입니다. 2022년에 공개된 연구(PAL)는 AI 언어모델이 문제를 올바르게 나누어 놓고도 계산을 틀리는 일이 잦다고 설명합니다.',
+        lines: [{ who: 'bot', text: '방법은 알았는데, 더하다가 삐끗했어요…' }],
+        scene: { staff: 'think', bot: 'unsure', prop: 'chart' },
+      },
+      {
+        caption: '그래서 연구진은 AI에게 푸는 방법을 프로그램으로 쓰게 하고, 계산은 실행기에 맡겼습니다. 사무실에서는 엑셀이 그 역할을 할 수 있습니다.',
+        lines: [{ who: 'staff', text: '너는 수식만 써. 계산은 엑셀이 할게!' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'idea' },
+      },
+      {
+        caption: '연구를 업무에 응용한 문장입니다. 괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '표 숫자는 빼고, 칸 위치만 알려 주자.' }],
+        scene: { staff: 'firm', bot: 'ready', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: 'B열이 그 진료과인 행만 골라 C열을 더하는 수식입니다.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'example' },
+      },
+      {
+        caption: '받은 수식은 서너 줄짜리 작은 표에 먼저 넣어 보세요.',
+        lines: [{ who: 'staff', text: '손으로 더한 값이랑 맞네. 이제 전체 표로!' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'steps' },
+      },
+      {
+        caption: '꼭 알아 둘 점: AI가 써 준 수식도 틀릴 수 있습니다. 다만 틀린 곳을 찾기가 쉬워집니다.',
+        lines: [{ who: 'staff', text: '더하는 범위가 마지막 행까지 닿는지 확인!' }],
+        scene: { staff: 'firm', prop: 'magnify' },
+      },
+      {
+        caption: '환자 이름이나 등록번호가 든 표는 붙여 넣지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];

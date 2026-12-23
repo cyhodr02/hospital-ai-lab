@@ -7,6 +7,42 @@
   },
   "sections": [
     {
+      "heading": "TIP 35 — Butuh jumlah total? Minta rumus Excel, bukan angkanya",
+      "body": "Jika AI langsung menyebut totalnya, kesalahan tidak terlihat. Dengan rumus, Excel yang menghitung dan Anda bisa memeriksa rentangnya.",
+      "items": []
+    },
+    {
+      "heading": "Totalnya tampak meyakinkan, tetapi apakah benar?",
+      "body": "Anda menempelkan jumlah kunjungan rawat jalan per bulan lalu meminta 'tolong hitung totalnya'. Satu angka segera muncul. Namun, dari angka itu saja tidak terlihat apakah ada bulan yang terlewat atau penjumlahan yang keliru. Lebih repot lagi bila kesalahan baru ketahuan setelah angkanya masuk ke laporan.",
+      "items": []
+    },
+    {
+      "heading": "Solusi: minta rumus, bukan angka",
+      "body": "Penelitian PAL yang terbit pada 2022 menjelaskan bahwa model bahasa AI sering membuat kesalahan logika dan hitungan pada tahap penyelesaian, meskipun soalnya sudah diuraikan dengan benar. Karena itu, para peneliti meminta AI menuliskan cara penyelesaian sebagai program, sedangkan penghitungannya diserahkan kepada penerjemah program. Di kantor, gagasan ini menjadi: AI menulis rumus, Excel yang menghitung. Kalimat di bawah adalah contoh penerapannya. Angka tabel tidak perlu ditempelkan, cukup sebutkan letak selnya.",
+      "items": [
+        "Saya punya tabel Excel. Kolom A berisi (bulan), kolom B (poliklinik), kolom C (jumlah kunjungan), dengan data dari baris 2 sampai baris (121). Tolong tuliskan rumus untuk menghitung (total per poliklinik). Jangan menebak hasilnya dan jangan menuliskannya sebagai angka. Jelaskan dalam satu baris sel mana saja yang dijumlahkan rumus itu."
+      ]
+    },
+    {
+      "heading": "Satu lagi: uji dulu di tabel kecil",
+      "body": "Jangan langsung memakai rumus itu di seluruh tabel. Masukkan dulu ke tabel berisi tiga atau empat baris, lalu bandingkan dengan hasil hitungan tangan. Jika cocok, pindahkan ke tabel lengkap dan periksa sekali lagi apakah rentangnya mencapai baris terakhir.",
+      "items": []
+    },
+    {
+      "heading": "Yang perlu Anda ketahui",
+      "body": "Rumus buatan AI juga bisa salah. Google menjelaskan bahwa Gemini di Google Spreadsheet dapat membuat rumus, tetapi juga mengingatkan bahwa fitur Gemini bisa menyarankan informasi yang tidak akurat. Penelitian di atas memakai kode program, bukan Excel, dan layanan AI sudah berubah sejak itu. Artinya bukan 'rumus pasti benar', melainkan kesalahannya lebih mudah ditemukan. Jangan menempelkan tabel yang memuat nama pasien atau nomor rekam medis, dan periksa dulu aturan perlindungan informasi di rumah sakit Anda sebelum memakai layanan AI.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Gao dkk., 'PAL: Program-aided Language Models' (arXiv 2211.10435) https://arxiv.org/abs/2211.10435",
+        "Google, bantuan resmi tentang Gemini di Google Spreadsheet https://support.google.com/docs/answer/14356410",
+        "Tanggal pemeriksaan sumber: 24 Desember 2026"
+      ]
+    },
+    {
       "heading": "TIP 34 — Meminta AI membaca foto pengumuman kertas? Potret tegak dan jelas",
       "body": "Foto yang miring atau buram bisa salah dibaca AI. Sebelum mengubah kalimat permintaan, periksa dulu fotonya.",
       "items": []
