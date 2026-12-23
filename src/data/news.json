@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-23T01:14:40.246Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · ZDNet Korea · 연합뉴스 · 보건복지부 · 뉴시스",
+  "updatedAt": "2026-12-23T02:11:11.826Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · ZDNet Korea · 연합뉴스 · 보건복지부 · 뉴시스 · 디지털투데이",
   "items": [
+    {
+      "title": "다국적제약사 AI·디지털·인재에 투자 확대 \"헬스케어 생태계 구축\"",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019559",
+      "source": "의학신문",
+      "pubDate": "2026-12-23T11:00:00.000Z"
+    },
+    {
+      "title": "질병청, AI 기반 질병관리체계 전환...백신 개발부터 의료자원 관리까지",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019616",
+      "source": "의학신문",
+      "pubDate": "2026-12-23T10:59:33.000Z"
+    },
+    {
+      "title": "라온시큐어, PQC 진단·전환 솔루션 출시",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724903",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-23T10:57:59.000Z"
+    },
+    {
+      "title": "위암 영상 누락 96% 줄인 AI…한림대춘천성심병원 금상",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424909",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-23T10:57:01.000Z"
+    },
+    {
+      "title": "분당차병원, 의료 AI 직무교육 최우수기관…복지부장관상",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424905",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-23T10:45:13.000Z"
+    },
+    {
+      "title": "휴이노-유한양행, 울산 제니스병원에 AI 텔레메트리 ‘메모큐’ 공급",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019611",
+      "source": "의학신문",
+      "pubDate": "2026-12-23T10:37:26.000Z"
+    },
+    {
+      "title": "휴이노·유한양행, 울산 제니스병원에 '메모큐' 공급",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424897",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-23T10:26:02.000Z"
+    },
+    {
+      "title": "고대구로병원, 직원이 개발한 AI로 업무 효율화 나선다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019594",
+      "source": "의학신문",
+      "pubDate": "2026-12-23T10:15:25.000Z"
+    },
+    {
+      "title": "해썹인증원, 식품기업 인공지능 전환 지원",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019592",
+      "source": "의학신문",
+      "pubDate": "2026-12-23T10:15:19.000Z"
+    },
     {
       "title": "로킷헬스케어, 사우디 연골재생 독점계약…150만 환자 시장 공략",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424890",
@@ -75,6 +129,24 @@
       "pubDate": "2026-12-23T06:00:00.000Z"
     },
     {
+      "title": "대구 의료계, 국시원·의료기관평가인증원 이전 환영[공공기관 이전]",
+      "link": "https://www.newsis.com/view/NISX20261223_0003920843",
+      "source": "뉴시스",
+      "pubDate": "2026-12-23T01:48:19.000Z"
+    },
+    {
+      "title": "시들해진 CES…K-의료기기 \"참가비 돌려주세요\"",
+      "link": "https://www.newsis.com/view/NISX20261222_0003919737",
+      "source": "뉴시스",
+      "pubDate": "2026-12-23T01:36:55.000Z"
+    },
+    {
+      "title": "국산 AI 반도체 활용처 넓힌다…첫 타자는 금융권",
+      "link": "https://www.yna.co.kr/view/AKR20261222163500017",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-23T01:30:01.000Z"
+    },
+    {
       "title": "\"위암 누락 96% 줄인 병리 선별 AI\"…금상 수상",
       "link": "https://www.newsis.com/view/NISX20261223_0003920625",
       "source": "뉴시스",
@@ -116,7 +188,7 @@
       "source": "의학신문",
       "pubDate": "2026-12-22T20:00:00.000Z",
       "popular": true,
-      "rank": 9
+      "rank": 6
     },
     {
       "title": "정부, 보건의료 대표유망기술 30개 선정...R&D 전주기 지원",
@@ -124,7 +196,7 @@
       "source": "의학신문",
       "pubDate": "2026-12-22T20:00:00.000Z",
       "popular": true,
-      "rank": 5
+      "rank": 3
     },
     {
       "title": "자율수술 로봇·치료 반응 예측 AI…정부가 꼽은 미래 의료기술",
@@ -6311,80 +6383,6 @@
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045138",
       "source": "청년의사",
       "pubDate": "2026-12-03T16:46:21.000Z"
-    },
-    {
-      "title": "메디인테크, ‘APDW 2026’서 AI 로봇 내시경 경쟁력 입증",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018042",
-      "source": "의학신문",
-      "pubDate": "2026-12-03T16:45:31.000Z"
-    },
-    {
-      "title": "길리어드, '제네시스'와 AI 신약개발 협력 확대",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259691",
-      "source": "의약뉴스",
-      "pubDate": "2026-12-03T16:36:57.000Z"
-    },
-    {
-      "title": "한양대구리병원 황선진 교수, '한빛사’ 재등재",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018038",
-      "source": "의학신문",
-      "pubDate": "2026-12-03T16:31:22.000Z"
-    },
-    {
-      "title": "에이슬립, 현대백화점서 슬립테크 편집숍 운영",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423298",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-03T16:28:29.000Z"
-    },
-    {
-      "title": "망막 사진 한 장으로…당뇨병 환자의 심혈관 위험 예측",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423294",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-03T16:17:39.000Z"
-    },
-    {
-      "title": "뉴로핏, RSNA 2026 무대서 ‘글로벌 연합전선’ 구축",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018037",
-      "source": "의학신문",
-      "pubDate": "2026-12-03T16:04:53.000Z"
-    },
-    {
-      "title": "SK바이오팜, 최태원 장녀 최윤정 전략·AX부문장 승진",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550637",
-      "source": "약사공론",
-      "pubDate": "2026-12-03T15:31:22.000Z"
-    },
-    {
-      "title": "SK바이오팜, 전략·AI 조직 통합",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99328",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-03T15:09:09.000Z"
-    },
-    {
-      "title": "최태원 장녀 최윤정, SK바이오팜 부문장 승진·수펙스 합류",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81349",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-03T14:57:58.000Z"
-    },
-    {
-      "title": "제약-복지부, 신약개발과 제조혁신 발전 위한 AI 활용 논의",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423287",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-03T14:43:08.000Z"
-    },
-    {
-      "title": "의료 AI 건강보험 적용 논의 본격화, 산업계가 밝힌 원칙은?",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200402",
-      "source": "의협신문",
-      "pubDate": "2026-12-03T14:30:00.000Z"
-    },
-    {
-      "title": "내년 보건 예산 20조원 돌파…비대면진료·의료AI 투자 확대",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541231",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-12-03T14:29:34.000Z",
-      "popular": true,
-      "rank": 6
     }
   ]
 }
