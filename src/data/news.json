@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-23T10:56:05.036Z",
+  "updatedAt": "2026-12-23T11:52:31.230Z",
   "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "[초점] 의료AI 성장의 핵심 '환자 데이터'…활용 기준 손본다",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424984",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-23T20:25:46.000Z"
+    },
+    {
+      "title": "AI 신약부터 세포·유전자치료제까지…정부, 내년 8736억원 투자",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424980",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-23T19:58:23.000Z"
+    },
     {
       "title": "루닛 백승욱 의장·서범석 대표, 보유 주식 일부 매도…“개인 채무 상환”",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244042",
@@ -344,7 +356,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-23T02:30:00.000Z",
       "popular": true,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "AI 감시체계로 신종감염병 유행 예측…200일내 백신 개발 추진",
@@ -6359,18 +6371,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018099",
       "source": "의학신문",
       "pubDate": "2026-12-04T10:20:05.000Z"
-    },
-    {
-      "title": "딥노이드, AI 학회 ‘뉴립스’서 논문 3편 채택…“기술력 입증”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243257",
-      "source": "라포르시안",
-      "pubDate": "2026-12-04T10:10:00.000Z"
-    },
-    {
-      "title": "대웅 다나아데이터, AI코치 검진 상담 넘어 맞춤형 건강관리 확대",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550703",
-      "source": "약사공론",
-      "pubDate": "2026-12-04T10:03:33.000Z"
     }
   ]
 }
