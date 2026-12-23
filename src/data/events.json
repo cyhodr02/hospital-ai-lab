@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-23T01:42:23.804Z",
+  "updatedAt": "2026-12-23T05:23:36.559Z",
   "items": [
+    {
+      "title": "박성열 교수, 대한비뇨내시경로봇학회 회장 선출",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99724",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-23T14:13:05.000Z"
+    },
+    {
+      "title": "고대구로병원, 교직원 주도 AI 도구 30여 건 개발",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424935",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-23T13:15:15.000Z"
+    },
+    {
+      "title": "[동정] 춘천성심 최윤호 교수, ISMAI 2026서 우수초록상 금상",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416677",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-23T11:08:59.000Z"
+    },
+    {
+      "title": "다국적제약사 AI·디지털·인재에 투자 확대 \"헬스케어 생태계 구축\"",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019559",
+      "source": "의학신문",
+      "pubDate": "2026-12-23T11:00:00.000Z"
+    },
+    {
+      "title": "질병청, AI 기반 질병관리체계 전환...백신 개발부터 의료자원 관리까지",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019616",
+      "source": "의학신문",
+      "pubDate": "2026-12-23T10:59:33.000Z"
+    },
+    {
+      "title": "위암 영상 누락 96% 줄인 AI…한림대춘천성심병원 금상",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424909",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-23T10:57:01.000Z"
+    },
     {
       "title": "과기정통부, 금융권 국산 AI반도체 도입 확대 추진…내년 풀스택 실증",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724633",
@@ -81,7 +117,7 @@
       "source": "청년의사",
       "pubDate": "2026-12-22T19:41:49.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "가천대 길병원, 11.74T 초고자장 MRI 성과 공유…글로벌 임상 협력 본격화",
@@ -93,7 +129,9 @@
       "title": "의료 AI 건보 정식등재 해법 논의의 장 마련",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019540",
       "source": "의학신문",
-      "pubDate": "2026-12-22T16:58:28.000Z"
+      "pubDate": "2026-12-22T16:58:28.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "비아트리스 코리아, 심혈관질환 헬스케어 생태계 포럼 후원 外",
@@ -167,7 +205,9 @@
       "title": "비아트리스 코리아, AI 기반 심혈관질환 관리 방향 모색",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99676",
       "source": "e-의료정보",
-      "pubDate": "2026-12-22T09:33:41.000Z"
+      "pubDate": "2026-12-22T09:33:41.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "[ZD SW 투데이] NIA, 디지털포용법 시행 첫해 성과 점검",
@@ -1856,44 +1896,6 @@
       "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492761&act=view",
       "source": "보건복지부",
       "pubDate": "2026-12-02T04:23:00.000Z"
-    },
-    {
-      "title": "안랩, 정부 'AI 해킹방어대회' 종합우승",
-      "link": "https://www.newsis.com/view/NISX20261202_0003891988",
-      "source": "뉴시스",
-      "pubDate": "2026-12-02T03:30:00.000Z"
-    },
-    {
-      "title": "아마존·오픈AI, 기업 보안 '맞손'…AWS 클라우드에서 'GPT-6 사이버' 쓴다",
-      "link": "https://www.newsis.com/view/NISX20261202_0003892130",
-      "source": "뉴시스",
-      "pubDate": "2026-12-02T01:49:19.000Z"
-    },
-    {
-      "title": "아주대 의과대학, 대만ㆍ하버드의대와 AI 기반 정밀의료 국제 공동연구 추진 外",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259640",
-      "source": "의약뉴스",
-      "pubDate": "2026-12-01T19:30:12.000Z"
-    },
-    {
-      "title": "포항시약, 생성형 AI 약국 실무 활용 특강 개최",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550422",
-      "source": "약사공론",
-      "pubDate": "2026-12-01T18:17:41.000Z"
-    },
-    {
-      "title": "[12월 1일 병원·의료소식] 해운대백병원, 강남세브란스병원, 고려대, 이대뇌혈관병원, 가천대 길병원, 고대구로병원",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99272",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-01T17:55:08.000Z",
-      "popular": true,
-      "rank": 1
-    },
-    {
-      "title": "해외 의사 454명 참가…세계로 뻗는 한국 성형외과 60년",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423104",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-01T17:24:59.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 보건복지부 · 디지털투데이"
