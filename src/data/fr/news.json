@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T23:18:05.649Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · ZDNet France · 20 Minutes · Le Parisien · Ouest-France · Hospimedia · Egora · Europe 1 · France 24 · Sud Ouest · Libération · Les Échos",
+  "updatedAt": "2026-12-23T00:16:18.447Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · Le Figaro · ZDNet France · Hospimedia · Egora · Le Parisien · 20 Minutes · Ouest-France · Libération · Europe 1 · France 24 · Sud Ouest · Les Échos",
   "items": [
     {
       "title": "Dans son livre Un cirque pour prendre soin du monde, la Dr Maddly Guillaume explique comment le cirque peut contribuer à prendre soin de la santé",
@@ -663,34 +663,6 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNSnJRd0g3bHR1REtEdEFpSmo5VndBbzQtYUtLVFZLa0VFNWdWczdlQnFvTTdWUFdma204S3BwRld5a2RvLTRkWWVieTNGZnRWczJ0QXJob0c1aC1fY2JjTm5ZQk1oWXlZTEhHN2hBTkZFeVJFcml0YUtBNGZ3VnBWQVBsNnJRTzMxeWVIN2pfNnNZalMwcHRzSGtWTVFnelF2MzFGM1RMTHJVZ09Ha2tXZVd4MTYyYkk5d0NQeDI2RnNxVm1ManY5Vm1zNjRvVGM?oc=5",
       "source": "France 24",
       "pubDate": "2026-11-23T12:06:23.000Z"
-    },
-    {
-      "title": "Données de santé : la Suisse prépare une architecture fédérée pour connecter ses établissements",
-      "link": "https://dsih.fr/articles/6476/donnees-de-sante-la-suisse-prepare-une-architecture-federee-pour-connecter-ses-etablissements",
-      "source": "DSIH",
-      "pubDate": "2026-11-23T00:00:00.000Z",
-      "tier": "B"
-    },
-    {
-      "title": "Doctrine du numérique en santé 2027 : l'ANS met le DMP, l'identité numérique et la régulation en concertation",
-      "link": "https://dsih.fr/articles/6475/doctrine-du-numerique-en-sante-2027-lans-met-le-dmp-lidentite-numerique-et-la-regulation-en-concertation",
-      "source": "DSIH",
-      "pubDate": "2026-11-23T00:00:00.000Z",
-      "tier": "B"
-    },
-    {
-      "title": "Cyberattaque au CHU de Guadeloupe : le plan blanc déclenché, des soins reportés jusqu'au 27 novembre",
-      "link": "https://dsih.fr/articles/6474/cyberattaque-au-chu-de-guadeloupe-le-plan-blanc-declenche-des-soins-reportes-jusquau-27-novembre",
-      "source": "DSIH",
-      "pubDate": "2026-11-23T00:00:00.000Z",
-      "tier": "B"
-    },
-    {
-      "title": "SIH data centré : faire de la donnée un levier de transformation et d'innovation avec Docaposte Santé",
-      "link": "https://dsih.fr/articles/6472/sih-data-centre-faire-de-la-donnee-un-levier-de-transformation-et-dinnovation-avec-docaposte-sante",
-      "source": "DSIH",
-      "pubDate": "2026-11-23T00:00:00.000Z",
-      "tier": "B"
     }
   ]
 }
