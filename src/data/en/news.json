@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-23T09:26:28.238Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · MIT Technology Review · NEJM AI · Radiology Business · The Guardian",
+  "updatedAt": "2026-12-23T10:27:04.973Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · MedCity News · STAT · Radiology Business · HIT Consultant · MIT Technology Review · NEJM AI · The Guardian",
   "items": [
+    {
+      "title": "Opinion: STAT+: Japan’s risky experiment in regenerative medicine oversight is no model for the U.S.",
+      "link": "https://www.statnews.com/2026/12/23/japan-regenerative-medicine-regulatory-system-fda-model-risk/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-23T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: Your AI remembers your health history. Can you take it with you?",
+      "link": "https://www.statnews.com/2026/12/23/health-chatbots-medical-records-portability-privacy-ai/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-23T09:30:00.000Z"
+    },
     {
       "title": "Deloitte’s 2027 US Healthcare Outlook Warns of a Consumer Affordability Gap and Friction Boom",
       "link": "https://hitconsultant.net/2026/12/22/deloitte-2027-us-healthcare-outlook-affordability-ai-friction-prevention/",
@@ -1753,12 +1765,6 @@
       "link": "https://hitconsultant.net/2026/11/23/innovaccer-expands-gravity-voice-ai-grok-voice-autonomous-patient-engagement/",
       "source": "HIT Consultant",
       "pubDate": "2026-11-23T14:00:00.000Z"
-    },
-    {
-      "title": "Opinion: If the AI bubble bursts, it could create a serious problem for health care",
-      "link": "https://www.statnews.com/2026/11/23/ai-bubble-medical-artificial-intelligence-health/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-23T09:30:00.000Z"
     }
   ]
 }
