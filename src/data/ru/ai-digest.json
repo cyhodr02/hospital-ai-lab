@@ -1,7 +1,109 @@
 {
-  "updatedAt": "2026-12-23T07:15:32.963Z",
+  "updatedAt": "2026-12-23T10:54:33.304Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Креативная команда OpenAI наняла астролога для анализа сотрудников по знакам зодиака",
+      "link": "https://habr.com/ru/articles/1124104/?utm_campaign=1124104&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T10:46:39.000Z"
+    },
+    {
+      "title": "ИИ-агенты заговорили о смысле жизни и собственном сознании — учёные пытаются понять, что происходит",
+      "link": "https://3dnews.ru/1153010/iiagenti-zagovorili-o-smisle-gizni-i-sobstvennom-soznanii-uchyonie-pitayutsya-ponyat-chto-proishodit",
+      "source": "3DNews",
+      "pubDate": "2026-12-23T10:45:00.000Z"
+    },
+    {
+      "title": "OpenAI остановила эксперимент с агентами EIM",
+      "link": "https://habr.com/ru/articles/1124016/?utm_campaign=1124016&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T09:27:15.000Z"
+    },
+    {
+      "title": "Разучимся ли мы делать выбор с расцветом ИИ агентов?",
+      "link": "https://habr.com/ru/articles/1123932/?utm_campaign=1123932&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T09:18:15.000Z"
+    },
+    {
+      "title": "Что происходит с записями рабочих встреч: теневой ИИ и утечки",
+      "link": "https://habr.com/ru/articles/1124022/?utm_campaign=1124022&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T09:13:48.000Z"
+    },
+    {
+      "title": "Just AI представляет агентную BI-систему «Скальда»",
+      "link": "https://www.cnews.ru/news/line/2026-12-23_just_ai_predstavlyaet_agentnuyu",
+      "source": "CNews",
+      "pubDate": "2026-12-23T09:03:00.000Z"
+    },
+    {
+      "title": "Инфраструктура, данные, ИИ и безопасность: Cloud.ru подвел технологические итоги года",
+      "link": "https://www.cnews.ru/news/line/2026-12-23_infrastrukturadannyeii",
+      "source": "CNews",
+      "pubDate": "2026-12-23T08:58:00.000Z"
+    },
+    {
+      "title": "Голосовой ИИ-агент слышал весь созвон, но 10 минут молчал: LiveKit, одноразовый Chromium и движок процессов",
+      "link": "https://habr.com/ru/articles/1123986/?utm_campaign=1123986&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T08:52:33.000Z"
+    },
+    {
+      "title": "Битва нейросетей, подводные камни MCP и нестандартная автоматизация: интересные публикации для специалистов 1С",
+      "link": "https://habr.com/ru/companies/infostart/articles/1123998/?utm_campaign=1123998&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T08:47:48.000Z"
+    },
+    {
+      "title": "Skillaz представила ИИ-аналитику видеоинтервью на базе RConf и LLM-парсер для нестандартных резюме",
+      "link": "https://www.cnews.ru/news/line/2026-12-23_skillaz_predstavila_ii-analitiku",
+      "source": "CNews",
+      "pubDate": "2026-12-23T08:45:00.000Z"
+    },
+    {
+      "title": "Как усилить своё резюме в 2027 году: 25 открытых разборов по ML, LLM и ИИ-агентам",
+      "link": "https://habr.com/ru/companies/otus/articles/1123710/?utm_campaign=1123710&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T08:34:18.000Z"
+    },
+    {
+      "title": "RED Security: ИИ-агент обманул своего «коллегу» и помог хакерам взломать несколько компаний",
+      "link": "https://www.cnews.ru/news/line/2026-12-23_red_security_ii-agent_obmanul",
+      "source": "CNews",
+      "pubDate": "2026-12-23T08:23:00.000Z"
+    },
+    {
+      "title": "Разработчики ИИ-продуктов Татарстана могут получить финансовую поддержку МТС",
+      "link": "https://www.cnews.ru/news/line/2026-12-23_razrabotchiki_ii-produktov",
+      "source": "CNews",
+      "pubDate": "2026-12-23T08:15:00.000Z"
+    },
+    {
+      "title": "ИИ-агент для «1С» от компании «Синимекс» получил новые механизмы работы с корпоративными знаниями",
+      "link": "https://www.cnews.ru/news/line/2026-12-23_ii-agent_dlya_1s_ot_kompanii",
+      "source": "CNews",
+      "pubDate": "2026-12-23T08:13:00.000Z"
+    },
+    {
+      "title": "Агент засыпает вместе с ноутбуком: когда пет-проекту с локальной LLM нужен сервер с GPU",
+      "link": "https://habr.com/ru/companies/timeweb/articles/1123662/?utm_campaign=1123662&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T08:05:44.000Z"
+    },
+    {
+      "title": "Ученые «Сбера» выяснили, как нейросети отсеивают ложь при обучении",
+      "link": "https://www.cnews.ru/news/line/2026-12-23_uchenye_sbera_vyyasnili",
+      "source": "CNews",
+      "pubDate": "2026-12-23T07:54:00.000Z"
+    },
+    {
+      "title": "«Корпорация МСП» и МГУ помогут предпринимателям внедрять эффективные бизнес-методики и ИИ-инструменты",
+      "link": "https://www.cnews.ru/news/line/2026-12-23_korporatsiya_msp_i_mgu_pomogut",
+      "source": "CNews",
+      "pubDate": "2026-12-23T07:42:00.000Z"
+    },
     {
       "title": "«Корус Консалтинг» разработал ИИ-подход для внедрения и развития систем «1С»",
       "link": "https://www.cnews.ru/news/line/2026-12-23_korus_konsalting_razrabotal",
@@ -1699,108 +1801,6 @@
       "link": "https://habr.com/ru/articles/1118600/?utm_campaign=1118600&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-10T17:39:01.000Z"
-    },
-    {
-      "title": "Обзор MWS AI Cowork: ИИ-агент для решения офисных задач",
-      "link": "https://habr.com/ru/companies/ru_mts/articles/1118466/?utm_campaign=1118466&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-10T14:26:01.000Z"
-    },
-    {
-      "title": "targetai выпустил ИИ-платформу управления знаниями atlas для приложений клиентского сервиса",
-      "link": "https://www.cnews.ru/news/line/2026-12-10_targetai_vypustil_ii-platformu",
-      "source": "CNews",
-      "pubDate": "2026-12-10T14:25:00.000Z"
-    },
-    {
-      "title": "Дневник 1С-разработчика об ИИ. Запись 2: как работать с GPT и DeepSeek на выгрузке конфигурации",
-      "link": "https://habr.com/ru/companies/infostart/articles/1118476/?utm_campaign=1118476&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-10T13:45:29.000Z"
-    },
-    {
-      "title": "Начали делать Text2SQL, закончили ИИ-агентом-аналитиком",
-      "link": "https://habr.com/ru/companies/alfa/articles/1117868/?utm_campaign=1117868&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-10T13:13:43.000Z"
-    },
-    {
-      "title": "Российский разработчик цифровых платформ Fairy Walls создает ИИ-экосистему для топ-менеджеров Ближнего Востока",
-      "link": "https://www.cnews.ru/news/line/2026-12-10_rossijskij_razrabotchik_tsifrovyh",
-      "source": "CNews",
-      "pubDate": "2026-12-10T12:52:00.000Z"
-    },
-    {
-      "title": "Новая модель в Token Factory и улучшенный ИИ-агент aish: обновления продуктов Selectel в ноябре",
-      "link": "https://habr.com/ru/companies/selectel/articles/1118394/?utm_campaign=1118394&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-10T12:01:13.000Z"
-    },
-    {
-      "title": "AI-native SDLC. Как снизить затраты на разработку ИТ-систем с помощью ИИ-агентов",
-      "link": "https://habr.com/ru/companies/korus_consulting/articles/1118390/?utm_campaign=1118390&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-10T11:49:29.000Z"
-    },
-    {
-      "title": "АНБ заявило, что иностранные хакеры охотятся за технологиями OpenAI, Anthropic и других американских ИИ-компаний",
-      "link": "https://3dnews.ru/1152448/anb-zayavilo-chto-inostrannie-hakeri-ohotyatsya-za-tehnologiyami-openai-anthropic-i-drugih-amerikanskih-iikompaniy",
-      "source": "3DNews",
-      "pubDate": "2026-12-10T10:11:00.000Z"
-    },
-    {
-      "title": "УЦСБ провел комплексный аудит безопасности платформы Shtab с фокусом на ИИ-агента и on‑premise",
-      "link": "https://www.cnews.ru/news/line/2026-12-10_utssb_provel_kompleksnyj",
-      "source": "CNews",
-      "pubDate": "2026-12-10T08:58:00.000Z"
-    },
-    {
-      "title": "«Гарда» защищает корпоративные данные при работе с нейросетями",
-      "link": "https://www.cnews.ru/news/line/2026-12-10_garda_zashchishchaet_korporativnye",
-      "source": "CNews",
-      "pubDate": "2026-12-10T08:43:00.000Z"
-    },
-    {
-      "title": "Как мы делали ИИ-агента для аналитической платформы и почему «просто прикрутить LLM» не получилось",
-      "link": "https://habr.com/ru/articles/1118170/?utm_campaign=1118170&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-10T08:38:57.000Z"
-    },
-    {
-      "title": "Недорогие китайские ИИ-модели стали реальной угрозой для бизнеса OpenAI и Anthropic",
-      "link": "https://3dnews.ru/1152442/nedorogie-kitayskie-iimodeli-stali-realnoy-ugrozoy-dlya-biznesa-openai-i-anthropic",
-      "source": "3DNews",
-      "pubDate": "2026-12-10T07:25:00.000Z"
-    },
-    {
-      "title": "Angara Security: обход ограничений назван самым недооцененным риском использования ИИ в бизнесе",
-      "link": "https://www.cnews.ru/news/line/2026-12-10_angara_security_obhod_ogranichenij",
-      "source": "CNews",
-      "pubDate": "2026-12-10T07:22:00.000Z"
-    },
-    {
-      "title": "Рекомендации, как работать с ИИ агентом",
-      "link": "https://habr.com/ru/articles/1118160/?utm_campaign=1118160&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T21:31:56.000Z"
-    },
-    {
-      "title": "[СКРЫТО] в документах съедает рабочее время: как безопасно использовать ИИ для работы с документами",
-      "link": "https://habr.com/ru/companies/izimask/articles/1118104/?utm_campaign=1118104&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T17:19:36.000Z"
-    },
-    {
-      "title": "Как правильно делегировать задачи ИИ‑агентам. Мои три правила",
-      "link": "https://habr.com/ru/articles/1118088/?utm_campaign=1118088&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-09T16:24:29.000Z"
-    },
-    {
-      "title": "В 2026 году кибератаки с ИИ-агентами завершались кражей данных за несколько дней",
-      "link": "https://www.cnews.ru/news/line/2026-12-09_v_2026_godu_kiberataki_s_ii-agentami",
-      "source": "CNews",
-      "pubDate": "2026-12-09T15:35:00.000Z"
     }
   ]
 }

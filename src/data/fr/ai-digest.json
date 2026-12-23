@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-23T07:18:02.537Z",
-  "source": "ZDNet France·Le Monde·Libération·La Tribune·Numerama·Sud Ouest·Ouest-France·Les Échos·franceinfo·DSIH·20 Minutes·Silicon.fr·France 24·Challenges·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-23T10:57:00.472Z",
+  "source": "France 24·ZDNet France·Le Monde·Libération·La Tribune·Numerama·Sud Ouest·Ouest-France·Les Échos·franceinfo·DSIH·20 Minutes·Silicon.fr·Challenges·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Cybersécurité : les grandes craintes du secteur face aux progrès de l'IA",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZmo5OFlvTElWSU1ENUdNdC1PeEVzV19ranZWOUg4UDlaSDQxSmdmMGlKYks0OUNjTmZpcWlSeXVaeURtR0pybjlKQ0JDOVAyTjRGTy1tMm8zbUZDME5YNXRDeHh0VDc0STVDV19qOGp6ZElneFpDWEVZMkQ4OG9kS3pvLVBhWjJLdDhrZ2VyWVFzXzhUZXdjR3VITHdSWWtQeVk1VkNXU3hjRGQ0am5lTkg3eXVBazBJWjBYNzFlbDVobjlPS2d6V3h3U0dQWnJWN1Vtbg?oc=5",
+      "source": "France 24",
+      "pubDate": "2026-12-23T10:01:47.000Z"
+    },
     {
       "title": "ZD Tech : Google et OpenAI perdent leurs experts sécurité, devez-vous vous inquiéter ?",
       "link": "https://www.zdnet.fr/actualites/zd-tech-google-et-openai-perdent-leurs-experts-securite-devez-vous-vous-inquieter-510786.htm#xtor=RSS-1",
@@ -258,7 +264,7 @@
       "title": "A la pointe dans le cyber, Israël renforce sa défense face aux menaces de l'IA et du quantique",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPemlIRzJUeUsxcUd4SmxtOVdmSDMzTWp5QmRKZDRXZlFULU1UNEoyeEpNYng0Smd3VTRFbU1TaXlpVzdaTDEtRVV1RHVXZHhBdVUwZkl1dGlLMFF2N2V6Uk5NWGd1eWpjQ0VSX1ZDakNGLXpYcldJaFo5ZkFiVXEtLTNTblI0RzNaR3luTXZnczVxbDhhQ1pVTGlsTFE0bW8teTUwd2llTDhyTWlhR01fRldFU2dhWWJMcmFSZG50N1cxek1aeFFuOFh1RHpaOWY2LXVNWmI1M1E2aVhiaGc?oc=5",
       "source": "Les Échos",
-      "pubDate": "2026-12-14T13:31:30.000Z"
+      "pubDate": "2026-12-14T08:00:00.000Z"
     },
     {
       "title": "Comment informer les patients quand une IA intervient dans leurs soins ?",
@@ -489,15 +495,15 @@
       "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
-      "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAyWEFWYlR2SzdVSUItSVBtR0ttOGJyX1M4MTk3LTBWMjBFTlQ0RzNZNVQ3dW90LVNRaHdseHV4MUt2NEk?oc=5",
-      "source": "CNIL",
-      "pubDate": "2026-12-08T08:00:00.000Z"
-    },
-    {
       "title": "IA : la Méditerranée à la conquête de sa souveraineté numérique",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdjlmWVRNcWdWc2J3M3dBSTNUOHE3U2xTRmlPZmtsSW9sT296V1dLOVJhTmh3S1hzcjBqdlQydkxOWUI1OG5id0xzc0pHaER6dFpEQ2w4RnFlMmJid0NTWlRmblYySndFb0xoRG9oQ1hObFdidWVQSGFDUTJ6dGdDQkJKTFFNMEREUHh2TlpfcVljTE5ocHZDNW50Yk4tOTFHOV9WcEhxb0Q5ejkyelQ4VUtBT09ZYU53V1FjazJidXRHVDJkUk0wNFVKV3pVQTk1OVp0TTdpbGJIZw?oc=5",
       "source": "La Tribune",
+      "pubDate": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAyWEFWYlR2SzdVSUItSVBtR0ttOGJyX1M4MTk3LTBWMjBFTlQ0RzNZNVQ3dW90LVNRaHdseHV4MUt2NEk?oc=5",
+      "source": "CNIL",
       "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
@@ -603,15 +609,15 @@
       "pubDate": "2026-12-04T09:50:09.000Z"
     },
     {
-      "title": "La cybersécurité en danger face à l'IA",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUNhQ3E2S3QtaEQtUF9UV3FFSGswNzF6Q0FBSVJ1dDRlRFA0eDNqaHRKQU5PNlRKZkpaVkF5YVpmbS1lUGFiR3U4RGE3Q1JrYzg5OElGUGdFWWU5TnRMY3owRkF2YVNqZWhFU0dSakZFQVFyVzBFSUswZ09peVI0dzhQS1BtQ2h2X1ZMRXNFNmljREY4ZWlfNTdZVUpfMWxHem44aUpoZmdrLTVSbC12bHJn?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-12-04T08:00:00.000Z"
-    },
-    {
       "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXFuM1NmWTl3WDktVmFnSnQ5Wi12dVNoS0VIeWc2UnJfM3c4OGxaUGl6T0JVTnhRbHJPRkRucHRnb0huVEJfdW5fWkRkdlVaV0tOX05rWWQ1YXRSQ0wxNGR5eWJOa1JmUVVyZHdpLW5yVHY4YjdGTEg0T0dheGVjMWFmd1JBTG9hUGFLbVdVUFVMU1hfT1kxekttdldDN0RmWEtuTm5qZVlvWjY30gGyAUFVX3lxTE9ocVhtc3NCSXlVRWRiQnBObjlGODlPZzdPMTBIVW1SZTAtUUtkdUs0Y3A1MmtaX3A3aGlnaGFlcmxpSmxZV2NuYkhBZXNBYmJIaEh4NGxiRUdGNUpiamVmOF95OU4zeGtGSXh0azJWLTNWLXhIMFNma3l1RjBWWDdTTjBETkN1ZlF0Rk1ESERNd192bmxkaFlEbG51TzNXbEk0VGxRUDJTODFOai1yN2tUWHc?oc=5",
       "source": "Silicon.fr",
+      "pubDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "title": "La cybersécurité en danger face à l'IA",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUNhQ3E2S3QtaEQtUF9UV3FFSGswNzF6Q0FBSVJ1dDRlRFA0eDNqaHRKQU5PNlRKZkpaVkF5YVpmbS1lUGFiR3U4RGE3Q1JrYzg5OElGUGdFWWU5TnRMY3owRkF2YVNqZWhFU0dSakZFQVFyVzBFSUswZ09peVI0dzhQS1BtQ2h2X1ZMRXNFNmljREY4ZWlfNTdZVUpfMWxHem44aUpoZmdrLTVSbC12bHJn?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-12-04T08:00:00.000Z"
     },
     {
