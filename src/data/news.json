@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-23T02:57:37.065Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 뉴시스",
+  "updatedAt": "2026-12-23T03:58:55.470Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "건보 급여기준 AI가 읽고 활용…심평원, 심사체계 개편",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045757",
+      "source": "청년의사",
+      "pubDate": "2026-12-23T12:33:19.000Z"
+    },
+    {
+      "title": "AI가 답할 때, 약사는 묻는다",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551842",
+      "source": "약사공론",
+      "pubDate": "2026-12-23T12:05:00.000Z"
+    },
+    {
+      "title": "내년 바이오·의료 R&D 8736억원 투자…AI 신약·뇌산업 개발 가속",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724811",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-23T12:00:00.000Z"
+    },
+    {
+      "title": "대구 의료계, 국시원·인증원 유치 환영",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019621",
+      "source": "의학신문",
+      "pubDate": "2026-12-23T11:49:27.000Z"
+    },
+    {
+      "title": "홍승권 심평원장 \"사후 삭감중심 심사 바꾼다\"…AI·자율예방 체계로 전환",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551960",
+      "source": "약사공론",
+      "pubDate": "2026-12-23T11:48:43.000Z"
+    },
     {
       "title": "심평원, AI 기반 심사체계 구축 및 사전예방 강화한다",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99718",
@@ -153,6 +183,30 @@
       "pubDate": "2026-12-23T06:00:00.000Z"
     },
     {
+      "title": "AI 신약·질병 진단 기술 개발에 내년 8천736억 투자",
+      "link": "https://www.yna.co.kr/view/AKR20261223080200017",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-23T03:00:54.000Z"
+    },
+    {
+      "title": "AI가 신약 설계, 로봇이 실험…내년 바이오 R&D 8736억 투입",
+      "link": "https://www.newsis.com/view/NISX20261223_0003920747",
+      "source": "뉴시스",
+      "pubDate": "2026-12-23T03:00:00.000Z"
+    },
+    {
+      "title": "정부, 의료 연구데이터 등록 의무화…AI 개발 활용 넓힌다",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172682",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-23T02:58:00.000Z"
+    },
+    {
+      "title": "유방암 검진서 AI가 정상 판정하면 의사 판독 생략하나",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172674",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-23T02:58:00.000Z"
+    },
+    {
       "title": "심평원, 2027년 심사발전계획…AI·자율·소통",
       "link": "https://www.khanews.com/news/articleView.html?idxno=254585",
       "source": "병원신문",
@@ -240,7 +294,7 @@
       "source": "청년의사",
       "pubDate": "2026-12-22T19:41:49.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "연명의료 중단, 임종 직전서 말기로 앞당기나",
@@ -586,7 +640,7 @@
       "source": "라포르시안",
       "pubDate": "2026-12-22T07:55:00.000Z",
       "popular": true,
-      "rank": 5
+      "rank": 4
     },
     {
       "title": "대구 의료계 '보건·의료 공공기관 대구로 일괄 이전' 촉구",
@@ -4515,12 +4569,6 @@
       "pubDate": "2026-12-09T22:00:03.000Z"
     },
     {
-      "title": "흉부 CT 분석 시간 절반으로…딥노이드 AI 실증 성과",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172474",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-09T20:20:00.000Z"
-    },
-    {
       "title": "기존 EMR에 AI 얹는다…아크릴 병원 사업 확대 본격화",
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172468",
       "source": "메디칼타임즈",
@@ -4529,6 +4577,12 @@
     {
       "title": "IBM 출신 AI 전문가가 꿈꾸는 의료기관 네트워크",
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172349",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-09T20:20:00.000Z"
+    },
+    {
+      "title": "흉부 CT 분석 시간 절반으로…딥노이드 AI 실증 성과",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172474",
       "source": "메디칼타임즈",
       "pubDate": "2026-12-09T20:20:00.000Z"
     },
@@ -6323,62 +6377,6 @@
       "link": "https://www.newsis.com/view/NISX20261204_0003895526",
       "source": "뉴시스",
       "pubDate": "2026-12-04T00:43:58.000Z"
-    },
-    {
-      "title": "\"업무방식 전환\"…보령, AI 플랫폼 전사업무 도입",
-      "link": "https://www.newsis.com/view/NISX20261204_0003895555",
-      "source": "뉴시스",
-      "pubDate": "2026-12-04T00:40:31.000Z"
-    },
-    {
-      "title": "한국암웨이 뉴트리라이트, AI로 맞춤 영양 관리 웰니스 솔루션 제안",
-      "link": "https://www.newsis.com/view/NISX20261203_0003894852",
-      "source": "뉴시스",
-      "pubDate": "2026-12-03T20:55:00.000Z"
-    },
-    {
-      "title": "인하대병원, 무릎·고관절 이어 척추까지 로봇수술 확대",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018059",
-      "source": "의학신문",
-      "pubDate": "2026-12-03T20:43:53.000Z"
-    },
-    {
-      "title": "복지부, 제약산업 혁신 민ㆍ관협의체에서 AI 신약개발ㆍ제조 혁신 방안 논의 外",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259696",
-      "source": "의약뉴스",
-      "pubDate": "2026-12-03T19:57:17.000Z"
-    },
-    {
-      "title": "시리 AI 확 바꾸고 신제품까지 쏟아낸다…애플 12월 업데이트 총정리",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720345",
-      "source": "디지털투데이",
-      "pubDate": "2026-12-03T19:30:00.000Z"
-    },
-    {
-      "title": "쓰리빌리언, 세계 3대 AI 학회서 신약 표적 탐색 기술 공개",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423308",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-03T18:46:35.000Z"
-    },
-    {
-      "title": "식약처 내년 예산 8850억…AI 허가심사 확대",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423307",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-03T18:42:01.000Z"
-    },
-    {
-      "title": "아센디오, 최대주주 경남제약 등 주식 5750주 증가…임원 정회정 등 장내매수 영향",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720492",
-      "source": "디지털투데이",
-      "pubDate": "2026-12-03T18:41:01.000Z"
-    },
-    {
-      "title": "AI, 살아 있는 쥐의 뇌 활동 관찰...3일 만에 행동 예측 모델 구축",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218075",
-      "source": "AI타임스",
-      "pubDate": "2026-12-03T17:58:01.000Z",
-      "popular": true,
-      "rank": 7
     }
   ]
 }
