@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-22T22:25:59.007Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · ETtoday · 醫療新聞網 · 科技橘報",
+  "updatedAt": "2026-12-23T01:49:05.926Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 經濟日報 · ETtoday · 科技橘報",
   "items": [
+    {
+      "title": "生策會 SNQ 品質獎揭曉 以品質實證搶攻國際醫療市場商機",
+      "link": "https://money.udn.com/money/story/5612/9956855",
+      "source": "經濟日報",
+      "pubDate": "2026-12-23T00:23:30.000Z"
+    },
     {
       "title": "臺灣受網路威脅影響居亞太之首，微軟籲政府預先畫定AI應變權限",
       "link": "https://www.ithome.com.tw/news/181547",
@@ -1693,12 +1699,6 @@
       "link": "https://www.ithome.com.tw/news/180718",
       "source": "iThome",
       "pubDate": "2026-11-23T02:11:19.000Z"
-    },
-    {
-      "title": "116年度「擴增中藥材數位智慧辨識模組及使用者介面試行計畫」採購案招標公告",
-      "link": "https://www.mohw.gov.tw/cp-18-88559-1.html",
-      "source": "衛生福利部",
-      "pubDate": "2026-11-23T01:01:00.000Z"
     }
   ]
 }
