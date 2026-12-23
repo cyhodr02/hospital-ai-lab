@@ -1,12 +1,24 @@
 {
-  "updatedAt": "2026-12-22T23:11:23.811Z",
+  "updatedAt": "2026-12-23T00:09:37.990Z",
   "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · KFF Health News · Radiology Business · MIT Technology Review · NEJM AI · The Guardian · NPR",
   "items": [
+    {
+      "title": "Startup Raises $2M To Help Patients Navigate Healthcare with AI",
+      "link": "https://medcitynews.com/2026/12/startup-raises-2m-to-help-patients-navigate-healthcare-with-ai/",
+      "source": "MedCity News",
+      "pubDate": "2026-12-22T23:19:22.000Z"
+    },
     {
       "title": "How AI Could Help Independent Medical Practices Streamline Front and Back Office Work",
       "link": "https://medcitynews.com/2026/12/how-ai-could-help-independent-medical-practices-streamline-front-and-back-office-work/",
       "source": "MedCity News",
       "pubDate": "2026-12-22T22:45:19.000Z"
+    },
+    {
+      "title": "Vibe coding offers radiologists a faster way to prototype AI tools without programming experience",
+      "link": "https://radiologybusiness.com/topics/artificial-intelligence/vibe-coding-offers-radiologists-faster-way-prototype-ai-tools-without-programming-experience",
+      "source": "Radiology Business",
+      "pubDate": "2026-12-22T21:50:34.000Z"
     },
     {
       "title": "HITAC Publishes FY26 Annual Report to Congress Highlighting TEFCA Scale, HTI-5 Deregulation, and AI Governance",
