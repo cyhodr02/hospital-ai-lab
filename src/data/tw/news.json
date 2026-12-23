@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-23T10:33:20.692Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 遠見雜誌 · 經濟日報 · 科技橘報",
+  "updatedAt": "2026-12-23T13:46:09.818Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 遠見雜誌 · 自由時報 · 科技橘報 · ETtoday",
   "items": [
+    {
+      "title": "商研院攜手馬偕醫院作跨域整合 布局智慧醫療及國際市場",
+      "link": "https://finance.ettoday.net/news/3293815",
+      "source": "ETtoday",
+      "pubDate": "2026-12-23T12:28:00.000Z"
+    },
+    {
+      "title": "《遠見》2027民心動向調查：過半對AI紅利無感、近五成贊成引進外國人力",
+      "link": "https://www.gvm.com.tw/article/135548",
+      "source": "遠見雜誌",
+      "pubDate": "2026-12-23T11:11:00.000Z"
+    },
+    {
+      "title": "長聯科技24日以46元登錄興櫃 明年智慧醫療機器人租賃再增100台",
+      "link": "https://ec.ltn.com.tw/article/breakingnews/5681882",
+      "source": "自由時報",
+      "pubDate": "2026-12-23T10:50:09.000Z"
+    },
+    {
+      "title": "醫療機器人廠長聯科技24日登興櫃 拚2028年損平",
+      "link": "https://www.cna.com.tw/news/afe/202612230291.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-23T10:16:57.000Z"
+    },
     {
       "title": "長聯科技24日以46元登興櫃 AI 照護機器人明年啟動海外、居家照護布局",
       "link": "https://money.udn.com/money/story/5612/9958230",
@@ -1687,12 +1711,6 @@
       "link": "https://www.gvm.com.tw/article/134746",
       "source": "遠見雜誌",
       "pubDate": "2026-11-23T18:53:00.000Z"
-    },
-    {
-      "title": "東亞多所大學遭鎖定，中國駭客用AI攻擊框架Cairn發動攻擊，11分鐘內發現並利用醫療影像AI軟體零時差漏洞",
-      "link": "https://www.ithome.com.tw/news/180697",
-      "source": "iThome",
-      "pubDate": "2026-11-23T11:11:02.000Z"
     }
   ]
 }
