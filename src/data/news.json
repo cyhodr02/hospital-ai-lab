@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-23T03:58:55.470Z",
+  "updatedAt": "2026-12-23T05:00:32.470Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "심평원, 건별 심사 넘어 의료기관 단위 청구경향 통합관리 추진",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019628",
+      "source": "의학신문",
+      "pubDate": "2026-12-23T13:24:07.000Z"
+    },
+    {
+      "title": "고대구로병원, 교직원 주도 AI 도구 30여 건 개발",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424935",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-23T13:15:15.000Z"
+    },
     {
       "title": "건보 급여기준 AI가 읽고 활용…심평원, 심사체계 개편",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045757",
@@ -183,6 +195,12 @@
       "pubDate": "2026-12-23T06:00:00.000Z"
     },
     {
+      "title": "송기헌 의원 \"공공기관 18곳 원주 이전…의료AI산업 성장 기대\"",
+      "link": "https://www.yna.co.kr/view/AKR20261223101900062",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-23T04:49:53.000Z"
+    },
+    {
       "title": "AI 신약·질병 진단 기술 개발에 내년 8천736억 투자",
       "link": "https://www.yna.co.kr/view/AKR20261223080200017",
       "source": "연합뉴스",
@@ -278,7 +296,7 @@
       "source": "의학신문",
       "pubDate": "2026-12-22T20:00:00.000Z",
       "popular": true,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "정부, 보건의료 대표유망기술 30개 선정...R&D 전주기 지원",
@@ -324,7 +342,9 @@
       "title": "의료 AI 건보 정식등재 해법 논의의 장 마련",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019540",
       "source": "의학신문",
-      "pubDate": "2026-12-22T16:58:28.000Z"
+      "pubDate": "2026-12-22T16:58:28.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "의료 AI 건보 정식등재 어떻게…28일 국회서 해법 찾는다",
@@ -6359,24 +6379,6 @@
       "link": "https://www.yna.co.kr/view/AKR20261204070000530",
       "source": "연합뉴스",
       "pubDate": "2026-12-04T01:56:54.000Z"
-    },
-    {
-      "title": "정재민 KAIST 부총장 \"AI 혜택, 더 많은 공동체에 닿아야\"",
-      "link": "https://www.yna.co.kr/view/AKR20261204069800063",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-04T01:56:21.000Z"
-    },
-    {
-      "title": "한·중·일 3국 보건의료·고령화 관련 현안 공유 및 협력방안 논의",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492789&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-12-04T01:32:00.000Z"
-    },
-    {
-      "title": "\"AI로 병리영상 생성\"…딥노이드, 국제학회 발표",
-      "link": "https://www.newsis.com/view/NISX20261204_0003895526",
-      "source": "뉴시스",
-      "pubDate": "2026-12-04T00:43:58.000Z"
     }
   ]
 }
