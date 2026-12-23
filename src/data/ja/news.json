@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-22T22:22:30.573Z",
-  "source": "CBnews・厚生労働省・デジタル庁 · 日経クロステック · デジタル庁 · CBnews · 厚生労働省 · 東洋経済オンライン · 朝日新聞",
+  "updatedAt": "2026-12-23T01:47:29.083Z",
+  "source": "CBnews・厚生労働省・デジタル庁 · 日経クロステック · デジタル庁 · CBnews · 厚生労働省 · 東洋経済オンライン · 朝日新聞 · ITmedia",
   "items": [
+    {
+      "title": "“AI覆面調査員”が探るサイバー犯罪者取引 横浜国大セキュリティ研究で見えた闇市場の実態",
+      "link": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
+      "source": "ITmedia",
+      "pubDate": "2026-12-22T22:00:00.000Z"
+    },
     {
       "title": "AIによる「侵入テスト」が危ない、ARTEXは悪用放置で新たな脆弱性招く恐れ",
       "link": "https://xtech.nikkei.com/atcl/nxt/column/18/00676/121300242/",
