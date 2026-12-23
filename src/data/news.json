@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-23T05:00:32.470Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
+  "updatedAt": "2026-12-23T05:56:31.155Z",
+  "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "박성열 교수, 대한비뇨내시경로봇학회 회장 선출",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99724",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-23T14:13:05.000Z"
+    },
     {
       "title": "심평원, 건별 심사 넘어 의료기관 단위 청구경향 통합관리 추진",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019628",
@@ -193,6 +199,24 @@
       "link": "http://www.newsmp.com/news/articleView.html?idxno=260099",
       "source": "의약뉴스",
       "pubDate": "2026-12-23T06:00:00.000Z"
+    },
+    {
+      "title": "공공기관 18곳 더 품는 원주시…의료·바이오·AI 산업 육성",
+      "link": "https://www.yna.co.kr/view/AKR20261223115600062",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-23T05:44:48.000Z"
+    },
+    {
+      "title": "보건의료산업 AI 공정전환 위한 사회적 대화 본격화",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254606",
+      "source": "병원신문",
+      "pubDate": "2026-12-23T05:37:00.000Z"
+    },
+    {
+      "title": "\"AI도 믿지 마라\"…보안업계 \"제로트러스트, AI 행위 통제까지 확대해야\"",
+      "link": "https://www.newsis.com/view/NISX20261223_0003921283",
+      "source": "뉴시스",
+      "pubDate": "2026-12-23T05:31:11.000Z"
     },
     {
       "title": "송기헌 의원 \"공공기관 18곳 원주 이전…의료AI산업 성장 기대\"",
@@ -6355,30 +6379,6 @@
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172345",
       "source": "메디칼타임즈",
       "pubDate": "2026-12-04T04:23:55.000Z"
-    },
-    {
-      "title": "에어스메디컬 MRI로 본 감량…지방과 근육 따로 추적",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172342",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-04T03:00:00.000Z"
-    },
-    {
-      "title": "파킨슨 의심 환자 PET 줄일까…휴런이 제시한 MRI 선별법",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172333",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-04T03:00:00.000Z"
-    },
-    {
-      "title": "전유라 GC녹십자의료재단 부원장, 복지장관 표창",
-      "link": "https://www.newsis.com/view/NISX20261204_0003895828",
-      "source": "뉴시스",
-      "pubDate": "2026-12-04T02:01:25.000Z"
-    },
-    {
-      "title": "한중일 보건장관회의…AI 시대 보건의료 협력 논의",
-      "link": "https://www.yna.co.kr/view/AKR20261204070000530",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-04T01:56:54.000Z"
     }
   ]
 }
