@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-23T07:43:58.433Z",
-  "source": "Медвестник · Vademecum · ТАСС · CNews · 3DNews · Ведомости · Фармвестник · Росздравнадзор",
+  "updatedAt": "2026-12-23T09:21:00.317Z",
+  "source": "Медвестник · Vademecum · 3DNews · CNews · Ведомости · Фармвестник · Росздравнадзор",
   "items": [
+    {
+      "title": "В МФТИ создали единый бенчмарк для сравнения геномных нейросетей",
+      "link": "https://www.cnews.ru/news/line/2026-12-23_v_mfti_sozdali_edinyj_benchmark",
+      "source": "CNews",
+      "pubDate": "2026-12-23T07:51:00.000Z"
+    },
     {
       "title": "Ученые разработали ИИ-сервис для анализа гистологических препаратов в реальном времени",
       "link": "https://vademec.ru/news/2026/12/23/uchenye-razrabotali-ii-servis-dlya-analiza-gistologicheskikh-preparatov-v-realnom-vremeni/",
@@ -853,24 +859,6 @@
       "link": "https://habr.com/ru/companies/speshu_ai/articles/1111386/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111386",
       "source": "Хабр",
       "pubDate": "2026-11-23T14:35:57.000Z"
-    },
-    {
-      "title": "Половина медорганизаций считает управление ИИ одной из главных уязвимостей",
-      "link": "https://medvestnik.ru/content/news/polovina-medorganizacii-schitaet-upravlenie-ii-odnoi-iz-glavnyh-uyazvimostei.html",
-      "source": "Медвестник",
-      "pubDate": "2026-11-23T09:00:00.000Z"
-    },
-    {
-      "title": "Разработан фреймворк для оценки траекторного темпа старения",
-      "link": "https://www.vademec.ru/news/2026/11/23/razrabotan-freymvork-dlya-otsenki-traektornogo-tempa-stareniya/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-23T09:00:00.000Z"
-    },
-    {
-      "title": "Клиника проверяет договоры с поставщиками через ИИ",
-      "link": "https://www.zdrav.ru/news/1107956-klinika-proveryaet-dogovory-s-postavshchikami-cherez-ii-prodakt",
-      "source": "Zdrav.ru",
-      "pubDate": "2026-11-23T08:00:00.000Z"
     }
   ]
 }
