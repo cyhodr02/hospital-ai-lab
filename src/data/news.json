@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-23T21:48:34.260Z",
+  "updatedAt": "2026-12-23T23:46:55.502Z",
   "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "한양대병원 박성열 교수, 대한비뇨내시경로봇학회 회장 선출",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019673",
+      "source": "의학신문",
+      "pubDate": "2026-12-24T08:30:00.000Z"
+    },
     {
       "title": "[현장] 약국 자동화의 다음 단계…약국에 들어온 '피지컬 AI'",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424992",
@@ -6379,12 +6385,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423363",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-04T10:47:07.000Z"
-    },
-    {
-      "title": "한양대병원, '2026 AI 전문가 부트캠프’ 성과 발표회 성료",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018103",
-      "source": "의학신문",
-      "pubDate": "2026-12-04T10:21:45.000Z"
     }
   ]
 }
