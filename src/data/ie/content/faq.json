@@ -139,5 +139,13 @@
     "sources": [
       "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
     ]
+  },
+  {
+    "question": "If an AI tool has a GDPR certification, do we still need to check its default settings?",
+    "answer": "Yes, it is still worth checking. Article 25(3) of the GDPR says an approved certification mechanism under Article 42 may be used as an element to demonstrate compliance with data protection by design and by default. An element is not the whole answer. Article 25(2) places the duty on the controller, and it covers the amount of data collected, the extent of processing, the storage period and accessibility. Those depend on how your hospital sets the tool up, so review the settings with your DPO. This is general information, not legal advice.",
+    "sources": [
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+      "https://www.dataprotection.ie/en/organisations/know-your-obligations/data-protection-design-and-default"
+    ]
   }
 ]

@@ -160,5 +160,12 @@
     "sources": [
       "https://lawphil.net/statutes/repacts/ra2012/ra_10175_2012.html"
     ]
+  },
+  {
+    "question": "Kapag awtomatikong nagpadala ng mensahe ang system ng ospital, sino ang itinuturing na nagpadala?",
+    "answer": "Ayon sa Section 18(2)(b) ng Republic Act No. 8792, sa pagitan ng nagpadala at tumanggap, itinuturing na galing sa originator ang mensahe kung ipinadala ito ng information system na naka-program, niya o para sa kaniya, na gumana nang awtomatiko. May limitasyon sa Section 18(4)(b): hindi na ito maaasahan kapag alam o dapat sanang alam ng tumanggap na hindi galing sa originator ang mensahe. Kaya suriin muna ang mga awtomatikong mensahe bago i-on ang mga ito. Pangkalahatang impormasyon ito at hindi legal advice.",
+    "sources": [
+      "https://lawphil.net/statutes/repacts/ra2000/ra_8792_2000.html"
+    ]
   }
 ]

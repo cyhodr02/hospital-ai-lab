@@ -129,5 +129,12 @@
     "sources": [
       "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
     ]
+  },
+  {
+    "question": "Can staff enter patient details into an AI tool our hospital has approved?",
+    "answer": "Approval of the tool does not settle it. AIHGle 2.0 says organisations should specify the permissible data types for each AI solution (section 6.1.1(d)). Table 5 in section 7.1.1 says users must review all input, including files and images, to make sure it is within the permitted security and sensitivity classification for that tool, and anonymise personal data whenever necessary or operationally possible. If the permitted data types are not written down, ask your AI governance team first. This is general information, not legal advice.",
+    "sources": [
+      "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
+    ]
   }
 ]

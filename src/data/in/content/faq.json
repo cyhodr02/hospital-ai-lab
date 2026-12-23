@@ -147,5 +147,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "Do we need each nurse's consent before an AI roster tool uses staff records?",
+    "answer": "Not always. Section 7(i) of the DPDP Act lists processing for the purposes of employment among the legitimate uses that do not rest on consent. The Act does not say whether a particular roster tool fits, so ask your legal team, especially if the vendor wants to reuse the data. Duties in section 8 still matter: the hospital is responsible for the vendor's processing, must ensure accuracy where data is likely to be used for decisions affecting the person, and must take reasonable security safeguards. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]

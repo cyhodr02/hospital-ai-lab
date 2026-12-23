@@ -141,5 +141,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Data-Sharing-Integration-and-Interoperability-Standard.ashx"
     ]
+  },
+  {
+    "question": "Is having a backup enough if a medical device system is locked in Abu Dhabi?",
+    "answer": "The DoH Medical Device Cybersecurity in Healthcare Facilities Guideline goes further than having a copy. Section 3.4.5 asks facilities to store backups securely, preferably off-site or in the cloud, to test backup and recovery regularly, to keep recovery documents updated and to train the staff who restore systems. Ask IT when a restore was last tested. Incidents involving connected medical devices are to be reported to ADHCCERT immediately upon discovery (section 3.5). The guideline lists January 2027 as its effective date. This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx"
+    ]
   }
 ]

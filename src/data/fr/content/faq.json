@@ -138,5 +138,13 @@
     "sources": [
       "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles"
     ]
+  },
+  {
+    "question": "Comment savoir si une image de notre hôpital a été générée par IA\u00a0?",
+    "answer": "On ne peut pas toujours le savoir à l’œil nu. La CNIL indique qu’avec l’IA générative, il peut être de plus en plus difficile de distinguer une vraie image d’une fausse. L’affiche CNIL-VIGINUM publiée le 14 décembre 2026 conseille de vérifier qui publie, de chercher une autre version de l’image et de contrôler les faits, la date et la situation avant de partager. Un contenu frauduleux ou illicite peut être signalé à la plateforme ou sur PHAROS. Sur place, demandez au cadre du service si la scène est possible. Il s’agit d’une information générale, pas d’un conseil juridique.",
+    "sources": [
+      "https://www.cnil.fr/fr/conseils-risques-manipulation",
+      "https://www.cnil.fr/sites/default/files/2026-12/poster_viginum_cnil.pdf"
+    ]
   }
 ]
