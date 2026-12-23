@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T21:12:18.895Z",
+  "updatedAt": "2026-12-23T23:11:23.181Z",
   "source": "Медвестник·Vademecum",
   "items": [
     {
@@ -15,16 +15,16 @@
       "pubDate": "2026-12-23T09:27:00.000Z"
     },
     {
+      "title": "Ученые разработали ИИ-сервис для анализа гистологических препаратов в реальном времени",
+      "link": "https://www.vademec.ru/news/2026/12/23/uchenye-razrabotali-ii-servis-dlya-analiza-gistologicheskikh-preparatov-v-realnom-vremeni/",
+      "source": "Vademecum",
+      "pubDate": "2026-12-23T09:00:00.000Z"
+    },
+    {
       "title": "В МФТИ создали единый бенчмарк для сравнения геномных нейросетей",
       "link": "https://www.cnews.ru/news/line/2026-12-23_v_mfti_sozdali_edinyj_benchmark",
       "source": "CNews",
       "pubDate": "2026-12-23T07:51:00.000Z"
-    },
-    {
-      "title": "Ученые разработали ИИ-сервис для анализа гистологических препаратов в реальном времени",
-      "link": "https://vademec.ru/news/2026/12/23/uchenye-razrabotali-ii-servis-dlya-analiza-gistologicheskikh-preparatov-v-realnom-vremeni/",
-      "source": "Vademecum",
-      "pubDate": "2026-12-23T06:29:00.000Z"
     },
     {
       "title": "Эксперт Храмов: ИИ-агенты не смогут взять на себя диагностику и выбор лечения",
