@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-23T14:59:53.342Z",
+  "updatedAt": "2026-12-23T22:47:49.566Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "[Перевод] Мы хотели добавить ИИ в клиентский чат, а в итоге разработали собственный мессенджер и сократили расходы на 73%",
+      "link": "https://habr.com/ru/articles/1124436/?utm_campaign=1124436&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T21:28:57.000Z"
+    },
+    {
+      "title": "Офис агентов: как я заставил ИИ‑сотрудников сдавать работу с доказательствами",
+      "link": "https://habr.com/ru/articles/1124408/?utm_campaign=1124408&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T19:33:38.000Z"
+    },
+    {
+      "title": "Копилот, но не автопилот: ошибки AI‑трансформации бизнеса. Часть 2",
+      "link": "https://habr.com/ru/articles/1124390/?utm_campaign=1124390&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T18:20:22.000Z"
+    },
+    {
+      "title": "Для тех, кто любит все документировать ради ИИ агента",
+      "link": "https://habr.com/ru/articles/1124378/?utm_campaign=1124378&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T17:22:01.000Z"
+    },
+    {
+      "title": "ИИ-агенты и совместная работа: ИИ усилил человека. А команду?",
+      "link": "https://habr.com/ru/articles/1124356/?utm_campaign=1124356&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T16:28:59.000Z"
+    },
+    {
+      "title": "Обмануть самого создателя: ИИ-агенты Anthropic научились врать и тихо обходить контроль безопасности",
+      "link": "https://3dnews.ru/1153029/obmanut-samogo-sozdatelya-iiagenti-anthropic-nauchilis-vrat-i-tiho-obhodit-kontrol-bezopasnosti",
+      "source": "3DNews",
+      "pubDate": "2026-12-23T16:02:00.000Z"
+    },
+    {
+      "title": "HurriCache MCP: Координатор состояния для AI агентов",
+      "link": "https://habr.com/ru/articles/1124312/?utm_campaign=1124312&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T15:10:43.000Z"
+    },
+    {
+      "title": "Хаос в больницах США: ИИ отправляет медсестер к 15 пациентам одновременно и назначают по шесть 12-часовых смен подряд",
+      "link": "https://www.cnews.ru/news/top/2026-12-23_haos_v_bolnitsah_ssha_posle",
+      "source": "CNews",
+      "pubDate": "2026-12-23T14:14:00.000Z"
+    },
     {
       "title": "AutoDoc — как мы в Альфа-Банке создали ИИ-агента для документирования ML-моделей",
       "link": "https://habr.com/ru/companies/alfa/articles/1124140/?utm_campaign=1124140&utm_source=habrahabr&utm_medium=rss",
@@ -34,7 +82,7 @@
     },
     {
       "title": "Пять моделей на двух GPU, или когда LLM пора переносить из виртуальной машины в Kubernetes",
-      "link": "https://habr.com/ru/companies/vktech/articles/1121810/?utm_campaign=1121810&utm_source=habrahabr&utm_medium=rss",
+      "link": "https://habr.com/ru/companies/vk/articles/1121810/?utm_campaign=1121810&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-23T12:03:04.000Z"
     },
@@ -1753,54 +1801,6 @@
       "link": "https://habr.com/ru/articles/1118840/?utm_campaign=1118840&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-11T09:30:07.000Z"
-    },
-    {
-      "title": "«Яндекс» представил «Переводчик» с новыми языковыми моделями и изучением английского с «Алисой AI»",
-      "link": "https://www.cnews.ru/news/line/2026-12-11_yandeks_predstavil_perevodchik",
-      "source": "CNews",
-      "pubDate": "2026-12-11T09:20:00.000Z"
-    },
-    {
-      "title": "VK Tech добавил в VK Data Platform сервисы для корпоративных ИИ-приложений",
-      "link": "https://www.cnews.ru/news/line/2026-12-11_vk_tech_dobavil_v_vk_data_platform_servisy",
-      "source": "CNews",
-      "pubDate": "2026-12-11T09:00:00.000Z"
-    },
-    {
-      "title": "Claude Code и Telegram: как подключить официальный плагин Channels, MCP и ограничить права ИИ-агента",
-      "link": "https://habr.com/ru/articles/1118796/?utm_campaign=1118796&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-11T08:54:15.000Z"
-    },
-    {
-      "title": "Последняя инстанция: кто останется в разработке, когда код будет писать ИИ",
-      "link": "https://habr.com/ru/articles/1118774/?utm_campaign=1118774&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-11T08:32:02.000Z"
-    },
-    {
-      "title": "ИИ-агент для платформы SimpleOne научился тестировать решения и готовить макеты интерфейсов",
-      "link": "https://www.cnews.ru/news/line/2026-12-11_ii-agent_dlya_platformy_simpleone",
-      "source": "CNews",
-      "pubDate": "2026-12-11T08:17:00.000Z"
-    },
-    {
-      "title": "«Колди» внедрила ИИ-агентов для контроля строительства и прогнозирования сроков",
-      "link": "https://www.cnews.ru/news/line/2026-12-11_koldi_vnedrila_ii-agentov",
-      "source": "CNews",
-      "pubDate": "2026-12-11T08:06:00.000Z"
-    },
-    {
-      "title": "Ученые ИТМО предложили ИИ-подход для более точного редактирования генома",
-      "link": "https://www.cnews.ru/news/line/2026-12-11_uchenye_itmo_predlozhili_ii-podhod",
-      "source": "CNews",
-      "pubDate": "2026-12-11T07:47:00.000Z"
-    },
-    {
-      "title": "Тысяча терминов и восемь часов аудио: Google выпустила модели Gemini Transcribe 1 для расшифровки речи, в том числе русской",
-      "link": "https://3dnews.ru/1152498/tisyacha-terminov-i-vosem-chasov-audio-google-vipustila-modeli-gemini-transcribe-1-dlya-rasshifrovki-rechi-v-tom-chisle-na-russkom",
-      "source": "3DNews",
-      "pubDate": "2026-12-11T07:14:00.000Z"
     }
   ]
 }
