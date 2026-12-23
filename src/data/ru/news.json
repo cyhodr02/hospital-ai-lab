@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-23T10:21:44.735Z",
-  "source": "Медвестник · Vademecum · 3DNews · CNews · Ведомости · Фармвестник · Росздравнадзор",
+  "updatedAt": "2026-12-23T15:21:58.489Z",
+  "source": "Медвестник · Vademecum · 3DNews · CNews · Фармвестник · Ведомости · Росздравнадзор",
   "items": [
+    {
+      "title": "Хаос в больницах США: ИИ отправляет медсестер к 15 пациентам одновременно и назначают по шесть 12-часовых смен подряд",
+      "link": "https://www.cnews.ru/news/top/2026-12-23_haos_v_bolnitsah_ssha_posle",
+      "source": "CNews",
+      "pubDate": "2026-12-23T14:14:00.000Z"
+    },
     {
       "title": "В «Авиапарке» Сбербанк открыл цифровую капсулу с ИИ-ассистентом и проверкой здоровья",
       "link": "https://www.cnews.ru/news/line/2026-12-23_v_aviaparke_sberbank_otkryl",
@@ -859,12 +865,6 @@
       "link": "http://www.roszdravnadzor.gov.ru/news/50257",
       "source": "Росздравнадзор",
       "pubDate": "2026-11-23T21:00:00.000Z"
-    },
-    {
-      "title": "[Перевод] ИИ оказался внимательнее и заметил кровоизлияние, а врач — нет",
-      "link": "https://habr.com/ru/companies/speshu_ai/articles/1111386/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111386",
-      "source": "Хабр",
-      "pubDate": "2026-11-23T14:35:57.000Z"
     }
   ]
 }
