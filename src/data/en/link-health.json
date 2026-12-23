@@ -1,15 +1,15 @@
 {
-  "checkedAt": "2026-12-22T19:35:04.577Z",
-  "total": 61,
-  "ok": 59,
+  "checkedAt": "2026-12-23T19:33:13.072Z",
+  "total": 65,
+  "ok": 63,
   "unknown": 2,
   "unknownList": [
     {
-      "url": "https://www.pewresearch.org/short-reads/2026/08/25/americans-want-transparency-when-ai-is-used-in-their-healthcare/",
+      "url": "https://www.healthcaredive.com/news/healthcare-struggles-to-scale-ai-past-pilot-stage-google-report/874609/",
       "status": 403
     },
     {
-      "url": "https://www.healthcaredive.com/news/healthcare-struggles-to-scale-ai-past-pilot-stage-google-report/874609/",
+      "url": "https://www.healthcaredive.com/news/chai-releases-playbooks-to-help-healthcare-tackle-ai-enabled-cyberattacks/886426/",
       "status": 403
     }
   ],
