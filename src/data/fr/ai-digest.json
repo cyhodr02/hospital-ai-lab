@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-23T10:57:00.472Z",
-  "source": "France 24·ZDNet France·Le Monde·Libération·La Tribune·Numerama·Sud Ouest·Ouest-France·Les Échos·franceinfo·DSIH·20 Minutes·Silicon.fr·Challenges·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-23T15:03:25.697Z",
+  "source": "Le Monde·France 24·Sud Ouest·ZDNet France·Libération·La Tribune·Numerama·Ouest-France·Les Échos·franceinfo·DSIH·20 Minutes·Silicon.fr·Challenges·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
+      "link": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
+      "source": "Le Monde",
+      "pubDate": "2026-12-23T12:30:11.000Z"
+    },
     {
       "title": "Cybersécurité : les grandes craintes du secteur face aux progrès de l'IA",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZmo5OFlvTElWSU1ENUdNdC1PeEVzV19ranZWOUg4UDlaSDQxSmdmMGlKYks0OUNjTmZpcWlSeXVaeURtR0pybjlKQ0JDOVAyTjRGTy1tMm8zbUZDME5YNXRDeHh0VDc0STVDV19qOGp6ZElneFpDWEVZMkQ4OG9kS3pvLVBhWjJLdDhrZ2VyWVFzXzhUZXdjR3VITHdSWWtQeVk1VkNXU3hjRGQ0am5lTkg3eXVBazBJWjBYNzFlbDVobjlPS2d6V3h3U0dQWnJWN1Vtbg?oc=5",
@@ -9,10 +15,22 @@
       "pubDate": "2026-12-23T10:01:47.000Z"
     },
     {
+      "title": "Cybersécurité : quelles sont les grandes craintes du secteur face aux progrès de l’intelligence artificielle ?",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbS16REVCUHFvOGx5b0xaeldYbmhabE5Rc1NLeTl0RUpBYy1yZGFOcENJM3RkYjhsb25lWm5jWFM3NUJKamw5dDJ0ZjBCLWpMVzJaSGVuN0pvbVdPR1hZMnNSRHBoM1VfUDNpMm5pMXl5dEZVNWI1M0pjWmpZZ2daYlgtYloxa3Yxa3BqRm5ra2diaC14a2JIeUlhaGpBam03QnE3MGtJUGRwblV6OEVFMU9sclJTaGQzbEhRemtTVUY1dC1RMjF4TnRWQTVfYjdNc295LTMwRkJrR0pvMG5aQ3NNcXI0T25SaE14RWdMZ3gxLXYxUl94OTR3?oc=5",
+      "source": "Sud Ouest",
+      "pubDate": "2026-12-23T09:28:41.000Z"
+    },
+    {
       "title": "ZD Tech : Google et OpenAI perdent leurs experts sécurité, devez-vous vous inquiéter ?",
       "link": "https://www.zdnet.fr/actualites/zd-tech-google-et-openai-perdent-leurs-experts-securite-devez-vous-vous-inquieter-510786.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-23T08:12:34.000Z"
+    },
+    {
+      "title": "Nouvelle application Copilot : vous avez jusqu’au 31 décembre pour sauver vos données (et ce qui va disparaître)",
+      "link": "https://www.zdnet.fr/actualites/nouvelle-application-copilot-vous-avez-jusquau-31-decembre-pour-sauver-vos-donnees-et-ce-qui-va-disparaitre-510882.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-23T04:12:18.000Z"
     },
     {
       "title": "Le géant allemand SAP veut racheter Pigment, pépite française de l’IA, pour renforcer la planification d’entreprise",
@@ -1257,12 +1275,6 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "25 000 offres d'emploi supprimées sur France Travail à cause de l'IA : quels secteurs sont concernés",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSFVGVGpBa3k1LWEtTG1ZdExwbmkweWRaemh2UEozQ2ZiazJKMEQ4bUM1YjNmcGFYZWJKcVJoMzU3RUx0LUQwcUZZWHFoa1BuTk5mZXhUQUxyQ3VRQzJ6THhRa08wLVV4NnVsOS12VEROM3R3VlkybXpvbm5JVEpuaHlycXgzNlNid3N6ZkRNMFFfN0NQTUFSZnFDVzNWbEp6dnBrTXdwYm1Pd3d1UjBrUEZVbVZKZjQ3SUlUaUhQdnQtdnZ2WHU1RG9kMndyWmxqOS16RTE4RGM3ckJGWEkyYXMyWVhRZ1ZPbVpsbzFFWlBDSnROODJRc3VZTlRUTWpDZVE?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
       "source": "Les Échos",
@@ -1278,6 +1290,12 @@
       "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
       "source": "Ouest-France",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "25 000 offres d'emploi supprimées sur France Travail à cause de l'IA : quels secteurs sont concernés",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSFVGVGpBa3k1LWEtTG1ZdExwbmkweWRaemh2UEozQ2ZiazJKMEQ4bUM1YjNmcGFYZWJKcVJoMzU3RUx0LUQwcUZZWHFoa1BuTk5mZXhUQUxyQ3VRQzJ6THhRa08wLVV4NnVsOS12VEROM3R3VlkybXpvbm5JVEpuaHlycXgzNlNid3N6ZkRNMFFfN0NQTUFSZnFDVzNWbEp6dnBrTXdwYm1Pd3d1UjBrUEZVbVZKZjQ3SUlUaUhQdnQtdnZ2WHU1RG9kMndyWmxqOS16RTE4RGM3ckJGWEkyYXMyWVhRZ1ZPbVpsbzFFWlBDSnROODJRc3VZTlRUTWpDZVE?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {

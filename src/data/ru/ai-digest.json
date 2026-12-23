@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-23T10:54:33.304Z",
+  "updatedAt": "2026-12-23T14:59:53.342Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "AutoDoc — как мы в Альфа-Банке создали ИИ-агента для документирования ML-моделей",
+      "link": "https://habr.com/ru/companies/alfa/articles/1124140/?utm_campaign=1124140&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T14:06:38.000Z"
+    },
+    {
+      "title": "Meta* запустила соцсеть для общения ИИ‑агентов друг с другом",
+      "link": "https://habr.com/ru/articles/1124250/?utm_campaign=1124250&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T13:57:58.000Z"
+    },
+    {
+      "title": "ИИ‑агенты начали задаваться вопросами о собственном сознании",
+      "link": "https://habr.com/ru/articles/1124246/?utm_campaign=1124246&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T13:37:56.000Z"
+    },
+    {
+      "title": "Как мы посмеялись над макросами Word 97 и встроили их в ИИ-агентов",
+      "link": "https://habr.com/ru/articles/1124188/?utm_campaign=1124188&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T12:22:15.000Z"
+    },
+    {
+      "title": "Timeweb Cloud обновил ИИ-платформу",
+      "link": "https://www.cnews.ru/news/line/2026-12-23_timeweb_cloud_obnovil_ii-platformu",
+      "source": "CNews",
+      "pubDate": "2026-12-23T12:08:00.000Z"
+    },
+    {
+      "title": "Пять моделей на двух GPU, или когда LLM пора переносить из виртуальной машины в Kubernetes",
+      "link": "https://habr.com/ru/companies/vktech/articles/1121810/?utm_campaign=1121810&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-23T12:03:04.000Z"
+    },
+    {
+      "title": "«Комус» запустил ИИ-ассистента для покупателей на платформе «Рестарта»",
+      "link": "https://www.cnews.ru/news/line/2026-12-23_komus_zapustil_ii-assistenta",
+      "source": "CNews",
+      "pubDate": "2026-12-23T11:21:00.000Z"
+    },
+    {
+      "title": "Томские учёные разрабатывают ИИ-платформу для оценки сердца при ИБС",
+      "link": "https://www.cnews.ru/news/line/2026-12-23_tomskie_uchenye_razrabatyvayut",
+      "source": "CNews",
+      "pubDate": "2026-12-23T10:58:00.000Z"
+    },
     {
       "title": "Креативная команда OpenAI наняла астролога для анализа сотрудников по знакам зодиака",
       "link": "https://habr.com/ru/articles/1124104/?utm_campaign=1124104&utm_source=habrahabr&utm_medium=rss",
@@ -1753,54 +1801,6 @@
       "link": "https://3dnews.ru/1152498/tisyacha-terminov-i-vosem-chasov-audio-google-vipustila-modeli-gemini-transcribe-1-dlya-rasshifrovki-rechi-v-tom-chisle-na-russkom",
       "source": "3DNews",
       "pubDate": "2026-12-11T07:14:00.000Z"
-    },
-    {
-      "title": "Hybrid: ИИ-агенты меняют путь покупателя",
-      "link": "https://www.cnews.ru/news/line/2026-12-11_hybrid_ii-agenty_menyayut_put",
-      "source": "CNews",
-      "pubDate": "2026-12-11T07:07:00.000Z"
-    },
-    {
-      "title": "Безопасность ИИ-систем — 2026. Часть 3: обзор open source-инструментов для red team",
-      "link": "https://habr.com/ru/companies/ussc/articles/1118710/?utm_campaign=1118710&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-11T06:23:20.000Z"
-    },
-    {
-      "title": "Как появление ИИ-агентов в организациях повлияет на развитие менеджмента?",
-      "link": "https://habr.com/ru/articles/1118714/?utm_campaign=1118714&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-11T05:30:22.000Z"
-    },
-    {
-      "title": "ИИ не должен выдумывать слова пользователя: проверка цитат, чужие алфавиты и цепочка из четырёх моделей",
-      "link": "https://habr.com/ru/articles/1113508/?utm_campaign=1113508&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-11T05:00:24.000Z"
-    },
-    {
-      "title": "Бизнес сокращает нагрузку на колл-центры с помощью ИИ",
-      "link": "https://www.cnews.ru/news/line/2026-12-11_biznes_sokrashchaet_nagruzku",
-      "source": "CNews",
-      "pubDate": "2026-12-11T03:58:00.000Z"
-    },
-    {
-      "title": "Suno хочет ввести новую систему маркировки для музыки, созданной с помощью ИИ",
-      "link": "https://habr.com/ru/articles/1118172/?utm_campaign=1118172&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-10T22:30:29.000Z"
-    },
-    {
-      "title": "Как превратить локальную LLM из студента в инженера: Qwen4, Freehand, tmux и субагенты",
-      "link": "https://habr.com/ru/articles/1118604/?utm_campaign=1118604&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-10T17:53:00.000Z"
-    },
-    {
-      "title": "В QEMU смягчили запрет на использование нейросетей в разработке",
-      "link": "https://habr.com/ru/articles/1118600/?utm_campaign=1118600&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-10T17:39:01.000Z"
     }
   ]
 }
