@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-23T01:47:29.083Z",
-  "source": "CBnews・厚生労働省・デジタル庁 · 日経クロステック · デジタル庁 · CBnews · 厚生労働省 · 東洋経済オンライン · 朝日新聞 · ITmedia",
+  "updatedAt": "2026-12-23T07:51:24.533Z",
+  "source": "CBnews・厚生労働省・デジタル庁",
   "items": [
+    {
+      "title": "委託事業に係る不正アクセスによる個人情報の漏えいのおそれについて",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78189.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-12-23T00:00:00.000Z"
+    },
     {
       "title": "“AI覆面調査員”が探るサイバー犯罪者取引 横浜国大セキュリティ研究で見えた闇市場の実態",
       "link": "https://kn.itmedia.co.jp/kn/article/2612/23/2000004297/",
@@ -326,12 +332,6 @@
       "link": "https://www.digital.go.jp/councils/ai-digital-expert/593ce00b-e109-4394-b879-79f42bc8e8c3",
       "source": "デジタル庁",
       "pubDate": "2026-12-03T08:59:28.000Z"
-    },
-    {
-      "title": "委託事業に係る不正アクセスによる個人情報の漏えいのおそれについて",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77767.html",
-      "source": "厚生労働省",
-      "pubDate": "2026-12-03T00:00:00.000Z"
     },
     {
       "title": "「ボーダーランズ3」に組み込まれた医学研究支援ミニゲームで炎症性腸疾患に関連する細菌を特定することに成功",
