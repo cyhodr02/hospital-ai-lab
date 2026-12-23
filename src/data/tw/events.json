@@ -1,12 +1,24 @@
 {
-  "updatedAt": "2026-12-22T09:10:58.421Z",
-  "source": "中央社 · 衛生福利部 · 食品藥物管理署 · 科技新報 · Heho健康 · 經濟日報 · iThome · 新頭殼",
+  "updatedAt": "2026-12-23T01:33:04.557Z",
+  "source": "中央社 · 衛生福利部 · 食品藥物管理署 · 科技新報 · Heho健康 · 經濟日報 · iThome · 新頭殼 · 遠見雜誌 · 科技橘報",
   "items": [
+    {
+      "title": "黃仁勳年終信道歉仍力挺開源！AI防駭必須有它？資安股點火名單",
+      "link": "https://www.gvm.com.tw/article/135526",
+      "source": "遠見雜誌",
+      "pubDate": "2026-12-22T14:38:00.000Z"
+    },
     {
       "title": "臺灣受網路威脅影響居亞太之首，微軟籲政府預先畫定AI應變權限",
       "link": "https://www.ithome.com.tw/news/181547",
       "source": "iThome",
       "pubDate": "2026-12-22T11:12:12.000Z"
+    },
+    {
+      "title": "空間量測、AI 門衛到急診交接──NVIDIA 技術協辦 2026 Agentic AI 邊緣黑客松決賽展現多場域應用潛力",
+      "link": "https://techorange.com/2026/12/22/nvidia-agentic-edge-ai-hackathon/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
+      "source": "科技橘報",
+      "pubDate": "2026-12-22T09:28:20.000Z"
     },
     {
       "title": "清大攜AMD開課 學生打造AI助教、智慧棋盤",
