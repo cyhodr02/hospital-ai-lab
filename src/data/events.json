@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-23T05:23:36.559Z",
+  "updatedAt": "2026-12-23T09:20:39.189Z",
   "items": [
+    {
+      "title": "비아트리스 코리아, 심혈관질환 관리 AI 활용 포럼 후원",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416694",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-23T15:27:13.000Z"
+    },
+    {
+      "title": "AI·로봇수술 연구 강화…비뇨내시경로봇학회장에 박성열",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424947",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-23T15:17:51.000Z"
+    },
+    {
+      "title": "홍성희 신임 을지대의료원장 “의정부을지대, 경기 북부 대표 거점병원으로”",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045765",
+      "source": "청년의사",
+      "pubDate": "2026-12-23T15:10:01.000Z"
+    },
     {
       "title": "박성열 교수, 대한비뇨내시경로봇학회 회장 선출",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99724",
@@ -68,6 +86,12 @@
       "pubDate": "2026-12-23T08:49:21.000Z"
     },
     {
+      "title": "고대구로병원 'AI교육' 해보니…\"도구 30건 제작\"",
+      "link": "https://www.newsis.com/view/NISX20261223_0003921539",
+      "source": "뉴시스",
+      "pubDate": "2026-12-23T06:56:14.000Z"
+    },
+    {
       "title": "연명의료 유보·중단 임종 말기로 조정···사전돌봄계획 도입",
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416654",
       "source": "메디칼업저버",
@@ -78,6 +102,12 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416653",
       "source": "메디칼업저버",
       "pubDate": "2026-12-23T06:05:02.000Z"
+    },
+    {
+      "title": "\"AI도 믿지 마라\"…보안업계 \"제로트러스트, AI 행위 통제까지 확대해야\"",
+      "link": "https://www.newsis.com/view/NISX20261223_0003921283",
+      "source": "뉴시스",
+      "pubDate": "2026-12-23T05:31:11.000Z"
     },
     {
       "title": "시들해진 CES…K-의료기기 \"참가비 돌려주세요\"",
@@ -1864,38 +1894,6 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243153",
       "source": "라포르시안",
       "pubDate": "2026-12-02T10:38:00.000Z"
-    },
-    {
-      "title": "휴이노, 전후 심박 맥락 읽는 AI 보정 기술 '부정맥 검출 정밀도' 향상",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017886",
-      "source": "의학신문",
-      "pubDate": "2026-12-02T10:28:27.000Z",
-      "popular": true,
-      "rank": 6
-    },
-    {
-      "title": "개인정보위, 신임 분쟁조정위원장에 최경진 교수 위촉",
-      "link": "https://www.newsis.com/view/NISX20261202_0003892404",
-      "source": "뉴시스",
-      "pubDate": "2026-12-02T06:00:00.000Z"
-    },
-    {
-      "title": "'의료 AI와 인간 공존 모색'…복지부·서울대병원 ELSI 포럼",
-      "link": "https://www.newsis.com/view/NISX20261202_0003892502",
-      "source": "뉴시스",
-      "pubDate": "2026-12-02T05:47:20.000Z"
-    },
-    {
-      "title": "\"앞뒤 심박까지 살펴\"…휴이노, 부정맥 AI 고도화",
-      "link": "https://www.newsis.com/view/NISX20261202_0003892532",
-      "source": "뉴시스",
-      "pubDate": "2026-12-02T05:11:10.000Z"
-    },
-    {
-      "title": "‘의료 AI와 인간, 공존의 조건을 묻다’ 2026 ELSI 포럼 개최",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492761&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-12-02T04:23:00.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 보건복지부 · 디지털투데이"
