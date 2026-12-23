@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-23T15:00:36.736Z",
+  "updatedAt": "2026-12-23T21:48:34.260Z",
   "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "[현장] 약국 자동화의 다음 단계…약국에 들어온 '피지컬 AI'",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=424992",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-24T06:03:00.000Z"
+    },
     {
       "title": "[초점] 의료AI 성장의 핵심 '환자 데이터'…활용 기준 손본다",
       "link": "https://www.medipana.com/news/articleView.html?idxno=424984",
@@ -42,7 +48,9 @@
       "title": "심평원, AI 기반 심사혁신 본격화…MRI 중복검사·과잉처방 관리 강화",
       "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541422",
       "source": "메디팜스투데이",
-      "pubDate": "2026-12-23T15:40:32.000Z"
+      "pubDate": "2026-12-23T15:40:32.000Z",
+      "popular": true,
+      "rank": 5
     },
     {
       "title": "비아트리스 코리아, 심혈관질환 관리 AI 활용 포럼 후원",
@@ -84,7 +92,9 @@
       "title": "심평원, 건별 심사 넘어 의료기관 단위 청구경향 통합관리 추진",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019628",
       "source": "의학신문",
-      "pubDate": "2026-12-23T13:24:07.000Z"
+      "pubDate": "2026-12-23T13:24:07.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "고대구로병원, 교직원 주도 AI 도구 30여 건 개발",
@@ -96,7 +106,9 @@
       "title": "건보 급여기준 AI가 읽고 활용…심평원, 심사체계 개편",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045757",
       "source": "청년의사",
-      "pubDate": "2026-12-23T12:33:19.000Z"
+      "pubDate": "2026-12-23T12:33:19.000Z",
+      "popular": true,
+      "rank": 4
     },
     {
       "title": "AI가 답할 때, 약사는 묻는다",
@@ -158,7 +170,9 @@
       "title": "질병청, AI 기반 질병관리체계 전환...백신 개발부터 의료자원 관리까지",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019616",
       "source": "의학신문",
-      "pubDate": "2026-12-23T10:59:33.000Z"
+      "pubDate": "2026-12-23T10:59:33.000Z",
+      "popular": true,
+      "rank": 8
     },
     {
       "title": "라온시큐어, PQC 진단·전환 솔루션 출시",
@@ -194,7 +208,9 @@
       "title": "고대구로병원, 직원이 개발한 AI로 업무 효율화 나선다",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019594",
       "source": "의학신문",
-      "pubDate": "2026-12-23T10:15:25.000Z"
+      "pubDate": "2026-12-23T10:15:25.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "해썹인증원, 식품기업 인공지능 전환 지원",
@@ -224,7 +240,9 @@
       "title": "유료 AI라도 처방전 입력 금물…서울시약, '약국 AI 행동강령' 발간",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551939",
       "source": "약사공론",
-      "pubDate": "2026-12-23T09:10:57.000Z"
+      "pubDate": "2026-12-23T09:10:57.000Z",
+      "popular": true,
+      "rank": 5
     },
     {
       "title": "고대구로병원, 교직원 주도 AI 도구 30여 건 개발…“업무 혁신 본격화”",
@@ -6367,12 +6385,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018103",
       "source": "의학신문",
       "pubDate": "2026-12-04T10:21:45.000Z"
-    },
-    {
-      "title": "대웅 다나아데이터, 일상 속 건강관리까지 서비스 확대",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018099",
-      "source": "의학신문",
-      "pubDate": "2026-12-04T10:20:05.000Z"
     }
   ]
 }
