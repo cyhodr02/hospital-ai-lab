@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-23T01:49:05.926Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 經濟日報 · ETtoday · 科技橘報",
+  "updatedAt": "2026-12-23T04:37:12.285Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 科技橘報 · ETtoday",
   "items": [
+    {
+      "title": "亞大發布AI高教行動倡議 教部：AI是工具非取代",
+      "link": "https://www.cna.com.tw/news/ahel/202612230044.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-23T02:24:10.000Z"
+    },
     {
       "title": "生策會 SNQ 品質獎揭曉 以品質實證搶攻國際醫療市場商機",
       "link": "https://money.udn.com/money/story/5612/9956855",
@@ -1687,18 +1693,6 @@
       "link": "https://www.mohw.gov.tw/cp-16-88569-1.html",
       "source": "衛生福利部",
       "pubDate": "2026-11-23T06:29:00.000Z"
-    },
-    {
-      "title": "台灣醫療科技展 佳世達推AI醫療與健康照護4大看點",
-      "link": "https://www.cna.com.tw/news/afe/202611230032.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-23T04:00:00.000Z"
-    },
-    {
-      "title": "【資安日報】11月23日，東亞多所大學遭鎖定，中國駭客用AI攻擊框架Cairn發動攻擊，11分鐘內發現並利用醫療影像AI軟體零時差漏洞",
-      "link": "https://www.ithome.com.tw/news/180718",
-      "source": "iThome",
-      "pubDate": "2026-11-23T02:11:19.000Z"
     }
   ]
 }
