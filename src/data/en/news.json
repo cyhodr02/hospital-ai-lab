@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-23T20:15:48.431Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · MIT Technology Review · NEJM AI · The Guardian",
+  "updatedAt": "2026-12-23T21:15:24.306Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · NEJM AI · MIT Technology Review · The Guardian",
   "items": [
+    {
+      "title": "What 10 UnitedHealth executives told Becker’s in 2026",
+      "link": "https://www.beckershospitalreview.com/hospital-management-administration/what-10-unitedhealth-executives-told-beckers-in-2026/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-23T20:57:45.000Z"
+    },
     {
       "title": "The tech projects that fell short, from 27 health system leaders",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/the-tech-projects-that-fell-short-from-27-health-system-leaders/",
@@ -1783,12 +1789,6 @@
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/homegrown-ai-app-saves-pediatric-radiologists-4-5-minutes-per-case-microsoft/",
       "source": "Becker's Hospital Review",
       "pubDate": "2026-11-23T22:08:08.000Z"
-    },
-    {
-      "title": "The Future of AI in Nursing Must Begin with the Outcomes We Intend to Achieve",
-      "link": "https://medcitynews.com/2026/11/the-future-of-ai-in-nursing-must-begin-with-the-outcomes-we-intend-to-achieve/",
-      "source": "MedCity News",
-      "pubDate": "2026-11-23T21:13:25.000Z"
     }
   ]
 }
