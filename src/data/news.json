@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-24T01:12:17.189Z",
+  "updatedAt": "2026-12-24T02:11:15.678Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "양산부산대병원 손경모 교수, 부산·경남 최초 SP 대장수술 100례",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019720",
+      "source": "의학신문",
+      "pubDate": "2026-12-24T10:48:20.000Z"
+    },
+    {
+      "title": "병원 경영진의 AI 역량 강화…병협, 디지털헬스케어 교육",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425041",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-24T10:39:32.000Z"
+    },
+    {
+      "title": "비아트리스 코리아, AI 기반 심혈관질환 관리 포럼 후원",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552057",
+      "source": "약사공론",
+      "pubDate": "2026-12-24T10:34:18.000Z"
+    },
+    {
+      "title": "KISIA-KAMPA, AI 기반 자율제조 확산 따른 보안 위협 대응 협력",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725225",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-24T10:32:05.000Z"
+    },
+    {
+      "title": "세일즈포스, 루멘테라 제약 영업 데이터 고도화 지원",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725165",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-24T10:17:25.000Z"
+    },
     {
       "title": "금융보안원, 금융사 보안진단 범위 AI까지 확대…자율보안 역량 강화",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725173",
@@ -6365,36 +6395,6 @@
       "pubDate": "2026-12-04T11:43:27.000Z",
       "popular": true,
       "rank": 10
-    },
-    {
-      "title": "보산진 생성형 AI '바이온 지피티', 디지털AI경영혁신 우수상",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423383",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-04T11:41:28.000Z"
-    },
-    {
-      "title": "고대의료원, ‘AI·데이터 기반 차세대 의료’ 특별 세미나 개최",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018108",
-      "source": "의학신문",
-      "pubDate": "2026-12-04T11:37:17.000Z"
-    },
-    {
-      "title": "한양대병원, 간호사·행정직원 등 바이브 코딩으로 업무용 앱 21개 개발...업무에 적용",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243274",
-      "source": "라포르시안",
-      "pubDate": "2026-12-04T11:06:00.000Z"
-    },
-    {
-      "title": "GC녹십자의료재단 전유라 부원장, 보건복지부 표창 수상",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423365",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-04T10:53:44.000Z"
-    },
-    {
-      "title": "라이트재단-게이츠재단, 국내 바이오 8개사와 협력 논의",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423368",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-04T10:53:17.000Z"
     }
   ]
 }
