@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T07:46:57.919Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · MIT Technology Review · NEJM AI · The Guardian",
+  "updatedAt": "2026-12-24T09:27:36.661Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · Radiology Business · MIT Technology Review · The Guardian",
   "items": [
     {
       "title": "Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety",
@@ -67,6 +67,24 @@
       "link": "https://hitconsultant.net/2026/12/23/clinical-ai-earns-return-at-bottleneck-ucp-merchant-medicine-intellivisit/",
       "source": "HIT Consultant",
       "pubDate": "2026-12-23T05:12:00.000Z"
+    },
+    {
+      "title": "Visual AI Models Guide Human Learning in Medical Image Interpretation: A Prospective Controlled Study",
+      "link": "https://ai.nejm.org/doi/full/10.1056/AIoa2600421?af=R&rss=currentIssue",
+      "source": "NEJM AI",
+      "pubDate": "2026-12-23T05:00:00.000Z"
+    },
+    {
+      "title": "AI and the Human Experience of Clinical Trials",
+      "link": "https://ai.nejm.org/doi/full/10.1056/AIra2601054?af=R&rss=currentIssue",
+      "source": "NEJM AI",
+      "pubDate": "2026-12-23T05:00:00.000Z"
+    },
+    {
+      "title": "A New Standard for AI-Augmented Peer Review at NEJM AI",
+      "link": "https://ai.nejm.org/doi/full/10.1056/AIe2601578?af=R&rss=currentIssue",
+      "source": "NEJM AI",
+      "pubDate": "2026-12-23T05:00:00.000Z"
     },
     {
       "title": "Deloitte’s 2027 US Healthcare Outlook Warns of a Consumer Affordability Gap and Friction Boom",
@@ -1759,18 +1777,6 @@
       "link": "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-11-24T09:30:00.000Z"
-    },
-    {
-      "title": "World’s largest breast imaging AI trial launches with $13M in government support",
-      "link": "https://radiologybusiness.com/topics/artificial-intelligence/worlds-largest-breast-imaging-ai-trial-launches-13m-government-support",
-      "source": "Radiology Business",
-      "pubDate": "2026-11-24T08:50:59.000Z"
-    },
-    {
-      "title": "World’s largest imaging AI trial launches with $13M in government support",
-      "link": "https://radiologybusiness.com/topics/artificial-intelligence/worlds-largest-imaging-ai-trial-launches-13m-government-support",
-      "source": "Radiology Business",
-      "pubDate": "2026-11-24T08:50:59.000Z"
     }
   ]
 }
