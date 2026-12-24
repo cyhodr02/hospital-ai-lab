@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-24T01:42:11.459Z",
+  "updatedAt": "2026-12-24T05:24:59.814Z",
   "items": [
+    {
+      "title": "고대보건대학원, 헬스케어퓨처포럼 최고위 과정 5기 수료식 개최",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244075",
+      "source": "라포르시안",
+      "pubDate": "2026-12-24T13:48:35.000Z"
+    },
+    {
+      "title": "병협 2027년 디지털헬스케어 리더십 아카데미 개설",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416748",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-24T12:12:41.000Z"
+    },
+    {
+      "title": "병협, ‘2027 디지털헬스케어 리더십 아카데미’ 개설",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244070",
+      "source": "라포르시안",
+      "pubDate": "2026-12-24T11:20:00.000Z"
+    },
     {
       "title": "병원 경영진의 AI 역량 강화…병협, 디지털헬스케어 교육",
       "link": "https://www.medipana.com/news/articleView.html?idxno=425041",
@@ -8,10 +26,22 @@
       "pubDate": "2026-12-24T10:39:32.000Z"
     },
     {
+      "title": "비아트리스 코리아, AI 기반 심혈관질환 관리 포럼 후원",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552057",
+      "source": "약사공론",
+      "pubDate": "2026-12-24T10:34:18.000Z"
+    },
+    {
       "title": "한양대병원 박성열 교수, 대한비뇨내시경로봇학회 회장 선출",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019673",
       "source": "의학신문",
       "pubDate": "2026-12-24T08:30:00.000Z"
+    },
+    {
+      "title": "코드프레소, 상명대와 AI•데이터 기반 교육•업무혁신 협약 체결",
+      "link": "https://zdnet.co.kr/view/?no=20261224121003",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-24T03:10:03.000Z"
     },
     {
       "title": "비아트리스 코리아, 심혈관질환 관리 AI 활용 포럼 후원",
@@ -1868,38 +1898,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423206",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-02T15:48:24.000Z"
-    },
-    {
-      "title": "위스프, 일상 통화 프라이버시 위한 온디바이스 엣지 AI 공개",
-      "link": "https://zdnet.co.kr/view/?no=20261203001003",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-12-02T15:10:03.000Z"
-    },
-    {
-      "title": "「제21회 병원 의료정보화 발전 포럼」 재교육 실시 안내",
-      "link": "https://www.kha.or.kr/kha_home/notice_list.do?mode=view&articleNo=47838",
-      "source": "대한병원협회",
-      "pubDate": "2026-12-02T15:00:00.000Z"
-    },
-    {
-      "title": "의료 AI 확산에 진료 책임·보상체계 재정립 과제 부상",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017919",
-      "source": "의학신문",
-      "pubDate": "2026-12-02T13:45:05.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "[동정] 서울대 김정수 교수, 김용철 학술상 수상",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416036",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-02T11:32:17.000Z"
-    },
-    {
-      "title": "피씨엔, ‘SOFTWAVE 2026’ 행안부 장관상 수상",
-      "link": "https://zdnet.co.kr/view/?no=20261202195422",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-12-02T10:54:22.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 보건복지부 · 디지털투데이"
