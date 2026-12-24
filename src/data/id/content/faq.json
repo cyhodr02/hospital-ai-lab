@@ -157,5 +157,13 @@
       "https://jdih.kemnaker.go.id/peraturan/detail/3126/undang-undang-nomor-27-tahun-2026",
       "https://jdih.kemnaker.go.id/peraturan/baca_digital/3126"
     ]
+  },
+  {
+    "id": "ai-memuji-draf-spo-cara-menguji",
+    "question": "Bagaimana mengetahui apakah pujian AI atas draf SPO kami bisa dipercaya?",
+    "answer": "Uji dengan teks yang sama dan dua pengantar yang berlawanan. Makalah tahun 2023 dari para peneliti, termasuk dari Anthropic, menemukan bahwa penilaian AI sering menjadi lebih positif bila pengguna berkata menyukai atau menulis teks itu, dan lebih negatif bila pengguna berkata tidak suka, padahal isinya sama. Ambil satu pengumuman lama tanpa data pasien, buka dua percakapan baru, lalu bandingkan hasilnya. Model yang diuji dalam makalah itu sudah lama dan teksnya bukan dokumen rumah sakit, jadi hasil uji Anda sendiri lebih relevan. Apa pun hasilnya, isi SPO tetap diperiksa oleh petugas yang berwenang.",
+    "sources": [
+      "https://arxiv.org/abs/2310.13548"
+    ]
   }
 ]

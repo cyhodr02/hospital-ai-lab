@@ -153,5 +153,14 @@
     "sources": [
       "https://www.ecfr.gov/current/title-42/section-482.23"
     ]
+  },
+  {
+    "question": "Does the federal rule on biased clinical decision tools also cover our scheduling and billing software?",
+    "answer": "Generally not under that section. 45 CFR 92.210 applies to patient care decision support tools, which 45 CFR 92.4 defines as automated or non-automated tools used to support clinical decision-making. The preamble to the 2024 rule says the section does not apply to administrative and billing tools or patient scheduling when those uses are unrelated to clinical decisions. If a scheduling tool also ranks patients by clinical urgency, ask your compliance team how it should be treated. Other nondiscrimination rules may still apply. This is general information, not legal advice.",
+    "sources": [
+      "https://www.ecfr.gov/current/title-45/section-92.210",
+      "https://www.ecfr.gov/current/title-45/section-92.4",
+      "https://www.federalregister.gov/documents/2024/05/06/2024-08711/nondiscrimination-in-health-programs-and-activities"
+    ]
   }
 ]
