@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-24T03:58:49.202Z",
+  "updatedAt": "2026-12-24T05:00:51.163Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · ZDNet Korea",
   "items": [
+    {
+      "title": "동아에스티, 릴리와 AI 신약개발 협업···'튠랩' 참여",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416754",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-24T13:53:11.000Z"
+    },
+    {
+      "title": "고대보건대학원, 헬스케어퓨처포럼 최고위 과정 5기 수료식 개최",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244075",
+      "source": "라포르시안",
+      "pubDate": "2026-12-24T13:48:35.000Z"
+    },
     {
       "title": "동아ST, 릴리 AI 신약개발 플랫폼 튠랩 참여",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552093",
@@ -6377,20 +6389,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423414",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-04T17:11:52.000Z"
-    },
-    {
-      "title": "보건산업진흥원, ‘바이온 지피티’ 디지털AI경영혁신대상 우수상 수상",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243299",
-      "source": "라포르시안",
-      "pubDate": "2026-12-04T17:03:51.000Z"
-    },
-    {
-      "title": "보건의료 빅데이터, AI 혁신 넘어 국민 체감 성과로",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99359",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-04T17:02:33.000Z",
-      "popular": true,
-      "rank": 10
     }
   ]
 }
