@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-24T07:16:07.313Z",
-  "source": "ZDNet France·Le Monde·France 24·Sud Ouest·Libération·La Tribune·Numerama·Ouest-France·Les Échos·franceinfo·DSIH·20 Minutes·Silicon.fr·Challenges·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-24T11:00:44.433Z",
+  "source": "La Tribune·ZDNet France·Le Monde·France 24·Sud Ouest·Libération·Numerama·Ouest-France·Les Échos·franceinfo·DSIH·Silicon.fr·20 Minutes·Challenges·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "IA et cybermenaces : comment les entreprises peuvent-elles garder l’avantage ?",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFlMT3FPcUEtaXhZR05FRnJld3FEZHNBSmt1a1RpRFhmaVVzdlVwUThrVXpiYmR2b2ZyTURzQjVfODNSM0d5RnRzZ1p3R2s2VnJBcllVYmJEc0N0dnpycnF1cHhzOERtbTJva2NSeXRTTHdCYjhLbGpyY19kR25sT3dPTEstUXNfMWwxeFBTMmEtRUM2ejFHNURZOWJnQjdNVk1iRUhmMUl0ZHVtY3Z0cHBGNVJ3RjFxdTRfSFhTTHIxdUFiekJxSnYyT2s5V25QZVpPLXVRT3lnQnRLU0E?oc=5",
+      "source": "La Tribune",
+      "pubDate": "2026-12-24T10:05:04.000Z"
+    },
     {
       "title": "ZD Tech : Avec OpenAI GPT 6.3 Astra, vos documents déchiquetés ne sont plus en sécurité",
       "link": "https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1",
@@ -231,12 +237,6 @@
       "pubDate": "2026-12-16T00:00:00.000Z"
     },
     {
-      "title": "Trump ne veut pas entendre parler d’une régulation mondiale de l’IA",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOFc3X2xXU3h6a21oWWl6ZlM1OGlqWmM1UkxzLWl5ZTVRamJWLUFtdW9JNFhNaWRTT21NNGJVRzY2LVhScktKMVYzQmtVRTA0X3lLOHlIU2x5QWJNajk4TDQ1ZWh2V2s5UWZBOEY5bDhzSk1ySFhzRVBxQ3ZyeEhrTlpSbmFuNGpORjZ2REhhUG5zbXFfNW42SkdjdXItdE9jbHpWbWlGdE1WOGdtZm5LVjBTZS1mOFJTSFRjc2NDTVhkQVFDN2dobExR?oc=5",
-      "source": "20 Minutes",
-      "pubDate": "2026-12-15T19:19:00.000Z"
-    },
-    {
       "title": "Emploi : l’Union européenne veut interdire les licenciements par l’intelligence artificielle et consacrer le droit à la déconnexion",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSXA4NkpJMVFNUkdnTWFNVm02bEpfczEyZ0FndU9JZ1JqeWVFOFQtSy1hTUtjb0lyTEJNSGJDaWlPX3ZNbkRDQlNubUowamNoa2lUSDR4bmxLelhpUzBHUTgyQWJicEN1b1IyRGVLSUNTZTF0cGtVbUhuR3hXY1k0SjNybHlwVjNwc3M1RklqZkZyWHpYVGxZcktVMUFDMzlDcW1wTU1IdE5SX0hJNXMxYkhYZnRoUjk4Y0xZTHh2TlFLVHFjaGJKSlVEQjFTZklFXzU3YUR1N0Z2TlBkbGpnVFd2U09YVlNkcDhUMkFNczJPSmlCU0NfSFJ4YXMxYk13TzQzVl9Cc050SEtIeUpN?oc=5",
       "source": "Sud Ouest",
@@ -277,6 +277,12 @@
       "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOUV9ERXkyTG8xTExodHhQdWJiR1VZRzlQZ2V6Y004Mkd1R0Z3aDkyYzBQNEczNVN3dGVRTmhsd1E3c1NNZGpWS2tNdktCZFI3Ni1mOVF5YlpTYndYTFYxNzMzcmRZUkpoZEdaMUdJTmRGX3hUTWx0ak5yT0drZVp2YThRaHZ4SFYyRlhlQ1ZTcWNScHVjWHV2YTFpeE5RcHJCX0p2ZVRTWHJzelNNN0Z1TGx5Z1NQM1RkRVI2aUhyOVp2THNSdnpBbTViOEtuM0FnNV9tNlEyRWlnYzZRQVNzZVFRYmRnLU5BazFKSVRlRHFmcExoalIybg?oc=5",
       "source": "France 24",
       "pubDate": "2026-12-15T09:21:41.000Z"
+    },
+    {
+      "title": "Trump ne veut pas entendre parler d’une régulation mondiale de l’IA",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOFc3X2xXU3h6a21oWWl6ZlM1OGlqWmM1UkxzLWl5ZTVRamJWLUFtdW9JNFhNaWRTT21NNGJVRzY2LVhScktKMVYzQmtVRTA0X3lLOHlIU2x5QWJNajk4TDQ1ZWh2V2s5UWZBOEY5bDhzSk1ySFhzRVBxQ3ZyeEhrTlpSbmFuNGpORjZ2REhhUG5zbXFfNW42SkdjdXItdE9jbHpWbWlGdE1WOGdtZm5LVjBTZS1mOFJTSFRjc2NDTVhkQVFDN2dobExR?oc=5",
+      "source": "20 Minutes",
+      "pubDate": "2026-12-15T08:00:00.000Z"
     },
     {
       "title": "Avec l’IA, l’inquiétude des développeurs web pour leur emploi : « J’ai l’impression d’être un ébéniste se faisant remplacer par Ikea »",
@@ -1795,12 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPdVNQWmpiNjZEU1RWdkJKYjN6UVl6a3pCVmNfaV80eGp5VGxNZ2pCRGZyOWtkbkpGWWxnbjh2Mm9yTTBDSWtkQ280UWI4cGd6dHdqSUNyaGNrTklVX2U1cnRtV3hEamVCRTJnaGZWZF9vWFJqeng0NHJjaVpPZU9oWndqeXJkNEh1X0R0NVdjUWtQX1RObjYzVkJhNkMzcHBHMm10YXJRT2hUb2JYX2ZkWmhVYXJ0a0Nlb0pxNnhLVWRCRzZuNDA0TDhXZkl4QVJ3Z3ljWGFHMUI4UXlNSE5RR0FyMFdWR2lKSXNOWGk2RmNCSmYwNG5fRmJDbUNpZ3RYR2k0YlV2cm5zQlBJRFRMRjhmUi1jdUE4cVdtazFB?oc=5",
       "source": "Les Échos",
       "pubDate": "2026-09-21T07:00:00.000Z"
-    },
-    {
-      "title": "Inquiétude sincère ou intérêt économique ? Pourquoi les géants de l'IA réclament plus de régulation du secteur",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZG42dVhpN0pvb3BIVnhlUk1wc0lOTXNnbUY1VGVjNzRuSXZoVlR1V0VKNjNoNE5EU0FzYlZOU3JfVXN0UmdIYVo1UjVrVDlpYkdfT2VZR0hZbmV4Nk0tUzRXc3prMFZVSnRKUGVhdFpPRV9rS01lYURIRzVDWUpWVWFBeDRXSHFpYjh5WHFvUWZyOTlPUU5meC02QXQxRXduWUdSanhpLWtndHo5a1ZfWjZkd0lkdUJrWTVlMTZYdkpkcmZiSDc4VHVmQm1zOEpEdDJFcks1MTdhc3VKTF9OUlVXd3ZUT29TZ1JSVlJoWFJuQnllX2tVQ2Vkekl5SE42d2VsQnh3bHI2bXR5MlY4?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-09-20T07:00:00.000Z"
     }
   ]
 }
