@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T08:43:27.648Z",
+  "updatedAt": "2026-12-24T08:56:21.447Z",
   "items": [
     {
       "id": "a0WfQ000004BTqnUAG",
@@ -203,6 +203,18 @@
       "rate": "1/4",
       "area": "東京都",
       "startDate": "2026-07-15T00:00:00.000Z",
+      "endDate": "2027-03-31T14:59:00.000Z"
+    },
+    {
+      "id": "a0WfQ000004U5zFUAS",
+      "title": "令和８年度勤務環境改善体制医師派遣等推進事業",
+      "link": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004U5zFUAS",
+      "usePurpose": "雇用・職場環境を改善したい / 設備整備・IT導入をしたい",
+      "catchPhrase": "医師派遣事業",
+      "maxLimit": 0,
+      "rate": "10/10（資産形成経費は9/10）",
+      "area": "東京都",
+      "startDate": "2026-12-04T00:00:00.000Z",
       "endDate": "2027-03-31T14:59:00.000Z"
     },
     {
