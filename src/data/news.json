@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-24T07:16:25.934Z",
+  "updatedAt": "2026-12-24T08:23:46.154Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 뉴시스",
   "items": [
+    {
+      "title": "신약·첨단바이오의약품, 2045 미래 의료 핵심축으로",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552130",
+      "source": "약사공론",
+      "pubDate": "2026-12-24T16:52:21.000Z"
+    },
+    {
+      "title": "의료혁신위 2기 출범...보건의료 인력·재정·AI 활용 구체화 나선다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019765",
+      "source": "의학신문",
+      "pubDate": "2026-12-24T16:27:42.000Z"
+    },
+    {
+      "title": "동아ST, 릴리 ‘TuneLab’ 합류",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99765",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-24T16:13:26.000Z"
+    },
     {
       "title": "구글, '모델 스페셜라이저' 공개…비전문가도 자체 데이터로 LLM 조정",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725322",
@@ -139,6 +157,12 @@
       "link": "https://www.khanews.com/news/articleView.html?idxno=254676",
       "source": "병원신문",
       "pubDate": "2026-12-24T06:57:00.000Z"
+    },
+    {
+      "title": "AI 최고책임자 '기관장' 격상 가스안전공사, 가스안전 AI 성과 가시화",
+      "link": "https://zdnet.co.kr/view/?no=20261224153758",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-24T06:37:58.000Z"
     },
     {
       "title": "[현장] 약국 자동화의 다음 단계…약국에 들어온 '피지컬 AI'",
@@ -6363,30 +6387,6 @@
       "link": "https://zdnet.co.kr/view/?no=20261205110907",
       "source": "ZDNet Korea",
       "pubDate": "2026-12-05T02:09:07.000Z"
-    },
-    {
-      "title": "가천대 길병원, 서해 최북단 백령도서 ‘AI 만성질환 원격협진’ 실증 본격화",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018162",
-      "source": "의학신문",
-      "pubDate": "2026-12-04T22:08:03.000Z"
-    },
-    {
-      "title": "간호사 등 보건의료 국시 문제지 회수…AI 부정행위 추적",
-      "link": "https://www.yna.co.kr/view/AKR20261204124000530",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-04T21:01:01.000Z"
-    },
-    {
-      "title": "\"대기 줄었다\"…AI, 10분만에 의뢰 회신서 뚝딱[빠정예진]",
-      "link": "https://www.newsis.com/view/NISX20261204_0003895680",
-      "source": "뉴시스",
-      "pubDate": "2026-12-04T21:01:00.000Z"
-    },
-    {
-      "title": "한국혈관관리협회, AI 기반 연구·예방 중심 혈관관리 강화한다",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550755",
-      "source": "약사공론",
-      "pubDate": "2026-12-04T20:40:42.000Z"
     }
   ]
 }
