@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-24T08:23:46.154Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 뉴시스",
+  "updatedAt": "2026-12-24T09:58:04.011Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 뉴시스 · 매일경제",
   "items": [
+    {
+      "title": "동아ST, 릴리 신약 개발 프로그램 'TuneLab' 참여",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045837",
+      "source": "청년의사",
+      "pubDate": "2026-12-24T18:30:57.000Z"
+    },
     {
       "title": "신약·첨단바이오의약품, 2045 미래 의료 핵심축으로",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552130",
@@ -133,6 +139,12 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725165",
       "source": "디지털투데이",
       "pubDate": "2026-12-24T10:17:25.000Z"
+    },
+    {
+      "title": "동아에스티, 릴리 AI 신약개발 플랫폼 참여…국내 전통 제약사 중 처음",
+      "link": "https://www.mk.co.kr/news/it/12242585",
+      "source": "매일경제",
+      "pubDate": "2026-12-24T09:26:11.000Z"
     },
     {
       "title": "금융보안원, 금융사 보안진단 범위 AI까지 확대…자율보안 역량 강화",
@@ -6375,18 +6387,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423429",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-05T06:00:00.000Z"
-    },
-    {
-      "title": "[약국에서 바로 쓰는 AI] 관광객이 찾는 'K-뷰티 약국 제품' AI로 예습하기",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550650",
-      "source": "약사공론",
-      "pubDate": "2026-12-05T05:50:00.000Z"
-    },
-    {
-      "title": "[보안 칼럼] AI시대, 다시 화두가 돼야 할 보안산업 성장",
-      "link": "https://zdnet.co.kr/view/?no=20261205110907",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-12-05T02:09:07.000Z"
     }
   ]
 }
