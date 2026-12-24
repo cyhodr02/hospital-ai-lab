@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-24T02:58:32.027Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
+  "updatedAt": "2026-12-24T03:58:49.202Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · ZDNet Korea",
   "items": [
+    {
+      "title": "동아ST, 릴리 AI 신약개발 플랫폼 튠랩 참여",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552093",
+      "source": "약사공론",
+      "pubDate": "2026-12-24T12:17:33.000Z"
+    },
+    {
+      "title": "병협 2027년 디지털헬스케어 리더십 아카데미 개설",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416748",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-24T12:12:41.000Z"
+    },
+    {
+      "title": "AI 의료기기 GMP 심사, 절차 마련으론 부족…'이행 기록'이 관건",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552080",
+      "source": "약사공론",
+      "pubDate": "2026-12-24T12:01:00.000Z"
+    },
     {
       "title": "[동정] 강북삼성병원 장유수 교수, 보건복지부장관 표창 수상",
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416738",
@@ -25,6 +43,24 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416724",
       "source": "메디칼업저버",
       "pubDate": "2026-12-24T11:18:53.000Z"
+    },
+    {
+      "title": "분당차병원, 첫 상급종병 진입…중증질환 진료 경쟁력 강화",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019705",
+      "source": "의학신문",
+      "pubDate": "2026-12-24T11:15:54.000Z"
+    },
+    {
+      "title": "루닛, MSCI ESG 평가 ‘AA’ 획득…1년 새 5단계 상승",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019732",
+      "source": "의학신문",
+      "pubDate": "2026-12-24T11:13:24.000Z"
+    },
+    {
+      "title": "루닛 백승욱 의장·서범석 대표, 312억원 규모 주식 매도 예고",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019730",
+      "source": "의학신문",
+      "pubDate": "2026-12-24T11:11:16.000Z"
     },
     {
       "title": "양산부산대병원 손경모 교수, 부산·경남 최초 SP 대장수술 100례",
@@ -79,6 +115,12 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=424992",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-24T06:03:00.000Z"
+    },
+    {
+      "title": "코드프레소, 상명대와 AI•데이터 기반 교육•업무혁신 협약 체결",
+      "link": "https://zdnet.co.kr/view/?no=20261224121003",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-24T03:10:03.000Z"
     },
     {
       "title": "동아에스티, 릴리 AI 신약개발 플랫폼 '튠랩' 참여",
@@ -170,7 +212,7 @@
       "source": "라포르시안",
       "pubDate": "2026-12-23T14:59:25.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 9
     },
     {
       "title": "박성열 교수, 대한비뇨내시경로봇학회 회장 선출",
@@ -6349,50 +6391,6 @@
       "pubDate": "2026-12-04T17:02:33.000Z",
       "popular": true,
       "rank": 10
-    },
-    {
-      "title": "구글, 의료 업무 지원 모델 '메드젬마 2' 공개...스마트폰서도 구동",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218110",
-      "source": "AI타임스",
-      "pubDate": "2026-12-04T16:52:16.000Z"
-    },
-    {
-      "title": "고려대의료원, 'AI·데이터 기반 차세대 의료' 특별 세미나 개최",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423407",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-04T16:37:15.000Z"
-    },
-    {
-      "title": "[주식] 제약바이오株 줄줄이 하락… 관리종목 지정 영진약품 17.91%↓",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81396",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-04T16:30:27.000Z",
-      "popular": true,
-      "rank": 10
-    },
-    {
-      "title": "GC녹십자의료재단 전유라 부원장, 보건복지부 장관 표창",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018150",
-      "source": "의학신문",
-      "pubDate": "2026-12-04T16:06:34.000Z"
-    },
-    {
-      "title": "심평원, 의료 빅데이터 'AX 전환' 모색…의료AI·산업화 활용 확대",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541253",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-12-04T16:00:44.000Z"
-    },
-    {
-      "title": "EY 설문조사: 연결된 AI 에이전트 통제 체인을 갖춘 조직에서 비용 절감과 성장 재투자 보고 가능성 높아",
-      "link": "https://zdnet.co.kr/view/?no=20261204231003",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-12-04T14:10:03.000Z"
-    },
-    {
-      "title": "보령, 美 케이론 AI 플랫폼 도입···탁소텔 우선 적용",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416131",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-04T13:54:46.000Z"
     }
   ]
 }
