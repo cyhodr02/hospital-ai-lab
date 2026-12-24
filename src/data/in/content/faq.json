@@ -154,5 +154,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "If we remove names, is patient data outside the DPDP Act?",
+    "answer": "Not automatically. Section 2(t) of the DPDP Act, 2023 defines personal data as any data about an individual who is identifiable by or in relation to such data. The test is whether the person is identifiable, not whether a name is present. A rare diagnosis with a date and a village may still point to one patient. Before sharing a file with an AI vendor, list the fields that could identify someone and ask your legal team to confirm. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]

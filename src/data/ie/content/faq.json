@@ -147,5 +147,12 @@
       "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
       "https://www.dataprotection.ie/en/organisations/know-your-obligations/data-protection-design-and-default"
     ]
+  },
+  {
+    "question": "Does the GDPR cover the records of patients who have died, if we use them to test an AI tool?",
+    "answer": "Recital 27 of the GDPR says the Regulation does not apply to the personal data of deceased persons, and that Member States may provide their own rules. That does not make such records free to share. A file may also contain details of living people, such as relatives, and those can still be personal data. Other duties, such as confidentiality, may apply too, and we have not reviewed Irish law on this point. Ask your DPO before any file leaves. This is general information, not legal advice.",
+    "sources": [
+      "https://publications.europa.eu/resource/celex/32016R0679"
+    ]
   }
 ]

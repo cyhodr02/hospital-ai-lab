@@ -136,5 +136,12 @@
     "sources": [
       "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
     ]
+  },
+  {
+    "question": "Should an AI tool be allowed to lower the severity of an existing alert?",
+    "answer": "AIHGle 2.0 does not set a general rule on this, but it gives a useful example. In Case Study 4, the MOH Office for Healthcare Transformation deploys AI models that may only escalate cases to clinicians and can never lower the severity of existing alerts. Ask your vendor whether its tool can downgrade or hide an alert, whether that can be switched off, and who would notice. Raise the answer with your AI governance team. This is general information, not legal advice.",
+    "sources": [
+      "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
+    ]
   }
 ]

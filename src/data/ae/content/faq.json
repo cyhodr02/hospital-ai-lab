@@ -148,5 +148,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx"
     ]
+  },
+  {
+    "question": "Does Abu Dhabi’s primary care standard cover a clinic based in our hospital?",
+    "answer": "It can. The revised DoH Standard for Primary Healthcare Services says it applies to DoH-licensed providers delivering primary healthcare in the emirate, including hospital- and medical-center-based, virtual and hybrid services. For those services, section 3.16.1 asks for named AI system ownership where AI-enabled tools are used. The effective date shown is May 2027, and the copy we read still has the words “DRAFT 2026” on its cover, so check the DoH page for the final version. This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/211226PrimaryCareStandardfor-publication.ashx"
+    ]
   }
 ]
