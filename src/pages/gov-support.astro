@@ -19,6 +19,7 @@ const fmtDay = new Intl.DateTimeFormat('ko-KR', {
   day: 'numeric',
 });
 
+const koYear = (d: Date) => new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Seoul', year: 'numeric' }).format(d);
 const fmtShort = new Intl.DateTimeFormat('ko-KR', { timeZone: 'Asia/Seoul', year: '2-digit', month: '2-digit', day: '2-digit' });
 const updatedAt = fmtFull.format(new Date(programs.updatedAt));
 const items = programs.items;
@@ -35,6 +36,7 @@ type Row = {
   source: string;
   summary?: string;
   dept?: string;
+  license?: number;
   body?: string;
   files?: { name: string; path: string; bytes: number }[];
 };
@@ -174,6 +176,19 @@ const pressList = {
                           <div class="pbody">{item.body}</div>
                         </details>
                       )}
+                      {item.kind === 'press' && (
+                        <p class="kogl">
+                          {item.license === 1 && (
+                            <img src={withBase('/media/kogl-type1.jpg')} width="84" height="32" alt="공공누리 제1유형 출처표시" loading="lazy" />
+                          )}
+                          <span>
+                            본 저작물은 '보건복지부'에서 '{koYear(new Date(item.pubDate))}년' 작성하여 공공누리 제{item.license}유형으로 개방한
+                            '<a href={item.link} target="_blank" rel="noopener">{item.title}</a>{item.dept ? `(작성자:${item.dept})` : ''}'을 이용하였으며,
+                            해당 저작물은 '보건복지부'(<a href="https://www.mohw.go.kr" target="_blank" rel="noopener">www.mohw.go.kr</a>)에서 무료로 다운받으실 수 있습니다.
+                            {item.license === 3 && ' (변경금지: 원본 그대로 실었습니다)'}
+                          </span>
+                        </p>
+                      )}
                     </div>
                   </li>
                 ))}
@@ -191,7 +206,7 @@ const pressList = {
         '보건복지부 보도자료' 표시가 붙은 항목은 지원사업 공고가 아니라 보건복지부 누리집의 보도자료입니다.
         3시간마다 확인해 최근 한 달 치의 본문과 원문 파일(PDF·hwpx)을 날짜순으로 함께 모아 둡니다. 공공누리 제1유형(출처표시)과
         제3유형(출처표시·변경금지)만 본문과 파일을 싣고, 그 밖의 유형은 원문 링크만 겁니다. 본문과 파일은 누리집에
-        올라온 그대로이며 연구소가 고치지 않았습니다. 정확한 기준은 보건복지부 누리집의 원문입니다.
+        올라온 그대로이며 연구소가 고치지 않았습니다. 각 보도자료 아래에 공공누리 이용 조건에 따른 출처표시를 붙였습니다. 이는 이용 조건에 따른 표기일 뿐, 보건복지부가 연구소를 후원하거나 특별한 관계에 있다는 뜻이 아닙니다. 정확한 기준은 보건복지부 누리집의 원문입니다.
       </p>
       <p>
         이 목록은 각 기관 홈페이지에 올라온 공고 가운데 조건에 걸리는 것만
@@ -340,6 +355,17 @@ const pressList = {
     font-size: 0.85rem;
     overflow-wrap: anywhere;
   }
+  .kogl {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    margin: 0.4rem 0 0;
+    font-size: 0.78rem;
+    line-height: 1.55;
+    color: var(--color-muted);
+  }
+  .kogl img { flex: none; width: 84px; height: auto; }
+  .kogl a { color: inherit; text-decoration: underline; }
   .pfiles small {
     color: var(--color-muted);
   }
