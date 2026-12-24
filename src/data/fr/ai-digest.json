@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-24T11:00:44.433Z",
-  "source": "La Tribune·ZDNet France·Le Monde·France 24·Sud Ouest·Libération·Numerama·Ouest-France·Les Échos·franceinfo·DSIH·Silicon.fr·20 Minutes·Challenges·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-24T14:59:35.232Z",
+  "source": "franceinfo·La Tribune·ZDNet France·Le Monde·France 24·Sud Ouest·Libération·Numerama·Ouest-France·Les Échos·DSIH·Silicon.fr·20 Minutes·Challenges·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Ces outils IA d&#xE9;tourn&#xE9;s pour faciliter et acc&#xE9;l&#xE9;rer les cyberattaques",
+      "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/ces-outils-ia-detournes-pour-faciliter-et-accelerer-les-cyberattaques_8342930.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "pubDate": "2026-12-24T13:52:22.000Z"
+    },
     {
       "title": "IA et cybermenaces : comment les entreprises peuvent-elles garder l’avantage ?",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPVFlMT3FPcUEtaXhZR05FRnJld3FEZHNBSmt1a1RpRFhmaVVzdlVwUThrVXpiYmR2b2ZyTURzQjVfODNSM0d5RnRzZ1p3R2s2VnJBcllVYmJEc0N0dnpycnF1cHhzOERtbTJva2NSeXRTTHdCYjhLbGpyY19kR25sT3dPTEstUXNfMWwxeFBTMmEtRUM2ejFHNURZOWJnQjdNVk1iRUhmMUl0ZHVtY3Z0cHBGNVJ3RjFxdTRfSFhTTHIxdUFiekJxSnYyT2s5V25QZVpPLXVRT3lnQnRLU0E?oc=5",
@@ -543,15 +549,15 @@
       "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
-      "title": "IA : la Méditerranée à la conquête de sa souveraineté numérique",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdjlmWVRNcWdWc2J3M3dBSTNUOHE3U2xTRmlPZmtsSW9sT296V1dLOVJhTmh3S1hzcjBqdlQydkxOWUI1OG5id0xzc0pHaER6dFpEQ2w4RnFlMmJid0NTWlRmblYySndFb0xoRG9oQ1hObFdidWVQSGFDUTJ6dGdDQkJKTFFNMEREUHh2TlpfcVljTE5ocHZDNW50Yk4tOTFHOV9WcEhxb0Q5ejkyelQ4VUtBT09ZYU53V1FjazJidXRHVDJkUk0wNFVKV3pVQTk1OVp0TTdpbGJIZw?oc=5",
-      "source": "La Tribune",
-      "pubDate": "2026-12-08T08:00:00.000Z"
-    },
-    {
       "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
       "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAyWEFWYlR2SzdVSUItSVBtR0ttOGJyX1M4MTk3LTBWMjBFTlQ0RzNZNVQ3dW90LVNRaHdseHV4MUt2NEk?oc=5",
       "source": "CNIL",
+      "pubDate": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "title": "IA : la Méditerranée à la conquête de sa souveraineté numérique",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdjlmWVRNcWdWc2J3M3dBSTNUOHE3U2xTRmlPZmtsSW9sT296V1dLOVJhTmh3S1hzcjBqdlQydkxOWUI1OG5id0xzc0pHaER6dFpEQ2w4RnFlMmJid0NTWlRmblYySndFb0xoRG9oQ1hObFdidWVQSGFDUTJ6dGdDQkJKTFFNMEREUHh2TlpfcVljTE5ocHZDNW50Yk4tOTFHOV9WcEhxb0Q5ejkyelQ4VUtBT09ZYU53V1FjazJidXRHVDJkUk0wNFVKV3pVQTk1OVp0TTdpbGJIZw?oc=5",
+      "source": "La Tribune",
       "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
@@ -657,15 +663,15 @@
       "pubDate": "2026-12-04T09:50:09.000Z"
     },
     {
-      "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXFuM1NmWTl3WDktVmFnSnQ5Wi12dVNoS0VIeWc2UnJfM3c4OGxaUGl6T0JVTnhRbHJPRkRucHRnb0huVEJfdW5fWkRkdlVaV0tOX05rWWQ1YXRSQ0wxNGR5eWJOa1JmUVVyZHdpLW5yVHY4YjdGTEg0T0dheGVjMWFmd1JBTG9hUGFLbVdVUFVMU1hfT1kxekttdldDN0RmWEtuTm5qZVlvWjY30gGyAUFVX3lxTE9ocVhtc3NCSXlVRWRiQnBObjlGODlPZzdPMTBIVW1SZTAtUUtkdUs0Y3A1MmtaX3A3aGlnaGFlcmxpSmxZV2NuYkhBZXNBYmJIaEh4NGxiRUdGNUpiamVmOF95OU4zeGtGSXh0azJWLTNWLXhIMFNma3l1RjBWWDdTTjBETkN1ZlF0Rk1ESERNd192bmxkaFlEbG51TzNXbEk0VGxRUDJTODFOai1yN2tUWHc?oc=5",
-      "source": "Silicon.fr",
-      "pubDate": "2026-12-04T08:00:00.000Z"
-    },
-    {
       "title": "La cybersécurité en danger face à l'IA",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUNhQ3E2S3QtaEQtUF9UV3FFSGswNzF6Q0FBSVJ1dDRlRFA0eDNqaHRKQU5PNlRKZkpaVkF5YVpmbS1lUGFiR3U4RGE3Q1JrYzg5OElGUGdFWWU5TnRMY3owRkF2YVNqZWhFU0dSakZFQVFyVzBFSUswZ09peVI0dzhQS1BtQ2h2X1ZMRXNFNmljREY4ZWlfNTdZVUpfMWxHem44aUpoZmdrLTVSbC12bHJn?oc=5",
       "source": "franceinfo",
+      "pubDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXFuM1NmWTl3WDktVmFnSnQ5Wi12dVNoS0VIeWc2UnJfM3c4OGxaUGl6T0JVTnhRbHJPRkRucHRnb0huVEJfdW5fWkRkdlVaV0tOX05rWWQ1YXRSQ0wxNGR5eWJOa1JmUVVyZHdpLW5yVHY4YjdGTEg0T0dheGVjMWFmd1JBTG9hUGFLbVdVUFVMU1hfT1kxekttdldDN0RmWEtuTm5qZVlvWjY30gGyAUFVX3lxTE9ocVhtc3NCSXlVRWRiQnBObjlGODlPZzdPMTBIVW1SZTAtUUtkdUs0Y3A1MmtaX3A3aGlnaGFlcmxpSmxZV2NuYkhBZXNBYmJIaEh4NGxiRUdGNUpiamVmOF95OU4zeGtGSXh0azJWLTNWLXhIMFNma3l1RjBWWDdTTjBETkN1ZlF0Rk1ESERNd192bmxkaFlEbG51TzNXbEk0VGxRUDJTODFOai1yN2tUWHc?oc=5",
+      "source": "Silicon.fr",
       "pubDate": "2026-12-04T08:00:00.000Z"
     },
     {
@@ -1795,12 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT3JCa2VnaWRFYXRkaFVJUThNYm11SllVbmtFN1VVUEhCMTQtZlFPUmZpc2lCOTVZRVNGcHJOUTNOQTRMNUxoYk5fdzltWmZBNmJpMWVpLTdROFk0YW1kZzFKaGhnMm5Ka190a1dpVGZib1BRTDRrZ3U0SEdkckxWNUp1ck0zdkp4eXAyTmtmbjdKc0xVTU5HbEhNeXZJNnFqREF5d1NKS05YQjV4WkczRFBFWQ?oc=5",
       "source": "La Tribune",
       "pubDate": "2026-09-22T07:00:00.000Z"
-    },
-    {
-      "title": "« Plus les salariés s'emparent de l'IA, plus ils l'apprécient » : pourquoi l'intelligence artificielle fait moins peur qu'on ne le pense",
-      "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPdVNQWmpiNjZEU1RWdkJKYjN6UVl6a3pCVmNfaV80eGp5VGxNZ2pCRGZyOWtkbkpGWWxnbjh2Mm9yTTBDSWtkQ280UWI4cGd6dHdqSUNyaGNrTklVX2U1cnRtV3hEamVCRTJnaGZWZF9vWFJqeng0NHJjaVpPZU9oWndqeXJkNEh1X0R0NVdjUWtQX1RObjYzVkJhNkMzcHBHMm10YXJRT2hUb2JYX2ZkWmhVYXJ0a0Nlb0pxNnhLVWRCRzZuNDA0TDhXZkl4QVJ3Z3ljWGFHMUI4UXlNSE5RR0FyMFdWR2lKSXNOWGk2RmNCSmYwNG5fRmJDbUNpZ3RYR2k0YlV2cm5zQlBJRFRMRjhmUi1jdUE4cVdtazFB?oc=5",
-      "source": "Les Échos",
-      "pubDate": "2026-09-21T07:00:00.000Z"
     }
   ]
 }

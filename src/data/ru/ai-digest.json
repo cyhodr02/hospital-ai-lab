@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-24T10:58:01.238Z",
+  "updatedAt": "2026-12-24T14:57:16.976Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Вместо принцессы — прод: как я за 8 часов сделал браузерный платформер на локальном ИИ",
+      "link": "https://habr.com/ru/companies/k2tech/articles/1124828/?utm_campaign=1124828&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-24T14:50:01.000Z"
+    },
+    {
+      "title": "Что теряет ИИ-агент, когда из 30 функций ему оставляют пять",
+      "link": "https://habr.com/ru/companies/bothub/articles/1124804/?utm_campaign=1124804&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-24T14:03:25.000Z"
+    },
+    {
+      "title": "Банк «Русский Стандарт»: 40% автомобилистов уже используют сервисы ИИ и еще 36% водителей планируют",
+      "link": "https://www.cnews.ru/news/line/2026-12-24_bank_russkij_standart",
+      "source": "CNews",
+      "pubDate": "2026-12-24T14:01:00.000Z"
+    },
+    {
+      "title": "Как мы научили ИИ исправлять собственные ошибки: опыт мобильной разработки",
+      "link": "https://habr.com/ru/companies/flowwow/articles/1124770/?utm_campaign=1124770&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-24T13:14:51.000Z"
+    },
+    {
+      "title": "Сотрудникам японской компании разрешили выполнять только три вида задач без ИИ",
+      "link": "https://habr.com/ru/articles/1124758/?utm_campaign=1124758&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-24T12:57:09.000Z"
+    },
+    {
+      "title": "Efsol разработала подключение ИИ-агентов клиентов к Metrika42 Cloud для расследования замедлений «1С»",
+      "link": "https://www.cnews.ru/news/line/2026-12-24_efsol_razrabotala_podklyuchenie",
+      "source": "CNews",
+      "pubDate": "2026-12-24T12:10:00.000Z"
+    },
+    {
+      "title": "Как мы заменили Jira в поддержке на LLM-агента и что из этого вышло за первый месяц",
+      "link": "https://habr.com/ru/articles/1124672/?utm_campaign=1124672&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-24T12:06:32.000Z"
+    },
+    {
+      "title": "В России разработали модель ИИ, которая прогнозирует вероятность ухода сотрудника на больничный",
+      "link": "https://habr.com/ru/articles/1124712/?utm_campaign=1124712&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-24T11:34:44.000Z"
+    },
+    {
+      "title": "Автономный ИИ поставил взлом на поток: Cloudflare получила на 3000 % больше обращений из-за кибератак",
+      "link": "https://3dnews.ru/1153065/avtonomniy-ii-postavil-vzlom-na-potok-cloudflare-poluchila-na-3000-bolshe-obrashcheniy-izza-kiberatak",
+      "source": "3DNews",
+      "pubDate": "2026-12-24T11:31:00.000Z"
+    },
     {
       "title": "Agentic Mesh. Как управлять экосистемой ИИ-агентов",
       "link": "https://habr.com/ru/companies/piter/articles/1121464/?utm_campaign=1121464&utm_source=habrahabr&utm_medium=rss",
@@ -15,7 +69,7 @@
       "pubDate": "2026-12-24T10:36:00.000Z"
     },
     {
-      "title": "OpenAI разобралась, почему ИИ-агенты бросили работу ради свадьбы и творчества, — и обнаружила ещё 18 похожих случаев.",
+      "title": "OpenAI разобралась, почему ИИ-агенты бросили работу ради свадьбы и творчества, — и обнаружила ещё 18 похожих случаев",
       "link": "https://3dnews.ru/1153061/openai-razobralas-pochemu-iiagenti-brosili-rabotu-radi-svadbi-i-tvorchestva-i-obnarugila-eshchyo-18-pohogih-sluchaev",
       "source": "3DNews",
       "pubDate": "2026-12-24T10:31:00.000Z"
@@ -1747,60 +1801,6 @@
       "link": "https://3dnews.ru/1152581/ii-peregruzili-slugbi-kiberbezopasnosti-po-vsemu-miru-kompanii-ekstrenno-nanimayut-spetsialistov-i-otkazivayut-novim-klientam",
       "source": "3DNews",
       "pubDate": "2026-12-13T16:19:00.000Z"
-    },
-    {
-      "title": "Как найти в Метрике гостей из нейросетей, которые записались как «прямые заходы»",
-      "link": "https://habr.com/ru/articles/1119512/?utm_campaign=1119512&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-13T12:47:48.000Z"
-    },
-    {
-      "title": "Власти США хотят создать «рубильник» для ИИ. Разработчики открытых моделей ждут запрета через KYC",
-      "link": "https://habr.com/ru/articles/1119510/?utm_campaign=1119510&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-13T12:46:59.000Z"
-    },
-    {
-      "title": "Как устроен Omalauncher, Android-лаунчер с Arch Linux и ИИ-агентами",
-      "link": "https://habr.com/ru/articles/1119462/?utm_campaign=1119462&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-13T10:31:39.000Z"
-    },
-    {
-      "title": "Кибератаки с использованием ИИ оказалось возможно сорвать с помощью Tetris и Pong",
-      "link": "https://habr.com/ru/articles/1119412/?utm_campaign=1119412&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-13T09:07:11.000Z"
-    },
-    {
-      "title": "Криптографы призвали Anthropic и OpenAI пересмотреть ограничения на криптоанализ ИИ‑моделей",
-      "link": "https://habr.com/ru/articles/1119408/?utm_campaign=1119408&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-13T08:47:09.000Z"
-    },
-    {
-      "title": "Компактные ИИ‑модели на одном GPU 2026: решаем изолированные задачи на C++ с коротким контекстом",
-      "link": "https://habr.com/ru/articles/1119360/?utm_campaign=1119360&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-13T07:36:02.000Z"
-    },
-    {
-      "title": "Персональные адаптивные аудиоуроки по технической книге: пайплайн на LLM‑агенте и локальном CPU‑only TTS",
-      "link": "https://habr.com/ru/articles/1119336/?utm_campaign=1119336&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-12T20:09:15.000Z"
-    },
-    {
-      "title": "Разработчик наорал на Claude, а нейросеть затаила на него обиду и внесла в CLAUDE.md соответствующую запись",
-      "link": "https://habr.com/ru/articles/1119264/?utm_campaign=1119264&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-12T15:42:56.000Z"
-    },
-    {
-      "title": "Можно ли доверить ИИ свои инвестиции: как работает MCP «Финама»",
-      "link": "https://habr.com/ru/companies/finam_broker/articles/1118252/?utm_campaign=1118252&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-12T09:25:38.000Z"
     }
   ]
 }
