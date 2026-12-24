@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-23T19:59:15.028Z",
-  "total": 27,
-  "ok": 19,
+  "checkedAt": "2026-12-24T19:58:14.817Z",
+  "total": 29,
+  "ok": 21,
   "unknown": 8,
   "unknownList": [
     {
@@ -29,11 +29,11 @@
       "status": 503
     },
     {
-      "url": "https://www.hiqa.ie/rss.xml",
+      "url": "https://www.hiqa.ie/hiqa-news-updates",
       "status": 503
     },
     {
-      "url": "https://www.hiqa.ie/hiqa-news-updates",
+      "url": "https://www.hiqa.ie/rss.xml",
       "status": 503
     }
   ],
