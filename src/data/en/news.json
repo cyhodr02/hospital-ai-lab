@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T09:27:36.661Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · Radiology Business · MIT Technology Review · The Guardian",
+  "updatedAt": "2026-12-24T10:30:24.235Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · MIT Technology Review · The Guardian · NEJM AI",
   "items": [
     {
       "title": "Kaiser Nurses: AI Use is Jeopardizing Patient Privacy and Safety",
@@ -1765,18 +1765,6 @@
       "link": "https://www.statnews.com/2026/11/24/alaskan-hospitals-using-ai-rsna-2026-peptides-health-tech/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-11-24T14:19:30.000Z"
-    },
-    {
-      "title": "STAT+: AI can analyze X-rays and CT scans to draft radiology reports. Will it make care better, safer?",
-      "link": "https://www.statnews.com/2026/11/24/does-radiology-ai-draft-reports-make-care-better-safer-rsna/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-24T09:30:00.000Z"
-    },
-    {
-      "title": "How artificial intelligence is offering new hope for stroke patients in the Last Frontier",
-      "link": "https://www.statnews.com/2026/11/24/alaskan-hospitals-artificial-intelligence-bet-improve-stroke-care/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-24T09:30:00.000Z"
     }
   ]
 }
