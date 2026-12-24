@@ -164,5 +164,13 @@
     "sources": [
       "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020121"
     ]
+  },
+  {
+    "id": "ai-caogao-bu-lixiang-xian-jiancha",
+    "question": "AI 擬的草稿不理想時，要先檢查請求中的哪些地方？",
+    "answer": "Anthropic 的官方提示詞指南把模型比喻為不了解組織規範與工作流程、但很聰明的新進員工。檢查辦法是把請求拿給幾乎不知道背景的同事看，若對方一頭霧水，AI 多半也是。指南也建議具體說明輸出格式與限制、步驟順序重要時加上編號，並交代指示背後的原因。指南是寫給開發者的，在對話視窗中使用屬於應用，結果仍須由人確認。",
+    "sources": [
+      "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+    ]
   }
 ]

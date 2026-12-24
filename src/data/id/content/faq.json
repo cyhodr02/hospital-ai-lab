@@ -165,5 +165,13 @@
     "sources": [
       "https://arxiv.org/abs/2310.13548"
     ]
+  },
+  {
+    "id": "draf-ai-kurang-pas-cek-permintaan",
+    "question": "Jika draf dari AI kurang pas, bagian mana dari permintaan yang dicek lebih dulu?",
+    "answer": "Panduan prompt resmi Anthropic membandingkan model dengan pegawai baru yang cemerlang tetapi belum tahu norma dan alur kerja organisasi. Cara mengeceknya: tunjukkan permintaan kepada rekan yang hampir tidak tahu konteks; jika rekan itu bingung, AI kemungkinan juga bingung. Panduan itu juga menyarankan menyebutkan format dan batasan hasil secara konkret, memberi nomor bila urutan penting, dan menjelaskan alasan sebuah instruksi. Panduan ditujukan bagi pengembang sehingga pemakaian di layar obrolan adalah adaptasi, dan hasilnya tetap perlu diperiksa manusia.",
+    "sources": [
+      "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+    ]
   }
 ]

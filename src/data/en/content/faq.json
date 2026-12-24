@@ -162,5 +162,12 @@
       "https://www.ecfr.gov/current/title-45/section-92.4",
       "https://www.federalregister.gov/documents/2024/05/06/2024-08711/nondiscrimination-in-health-programs-and-activities"
     ]
+  },
+  {
+    "question": "When an AI draft misses the mark, what should we check in the request first?",
+    "answer": "Anthropic's official prompting guide compares the model to a brilliant but new employee who lacks context on your norms and workflows. Its test is to show your request to a colleague who knows little about the background; if that colleague would be confused, the AI likely will be too. The guide also suggests stating the output format and constraints, numbering steps when order matters, and explaining the reason behind an instruction. It is written for developers, so using it in a chat window is an adaptation, and a person should check the result.",
+    "sources": [
+      "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+    ]
   }
 ]

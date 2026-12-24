@@ -200,4 +200,9 @@ export const faqItems: FaqItem[] = [
     answer: '연구 하나만으로 멈춰야 한다고 볼 수는 없습니다. 2026년 12월 사이언스에 실린 연구는 가상의 환자 상황 30가지로 일반 AI 모델을 시험한 것입니다. 하버드 의대 보도자료에 따르면 안전한 조언이 유지된 비율은 첫 답에서 96%였고, 환자가 계속 버틴 대화의 끝에서는 17%였습니다. 실제 환자의 피해 비율이 아니며, 답변 범위를 좁힌 병원용 챗봇은 결과가 다를 수 있습니다. 먼저 우리 병원의 승인된 안내문으로 답을 가릴 수 있는 주제를 골라, 반박하는 말을 서너 번 이어 가도 답이 유지되는지, 직원에게 연결해 주는지 시험해 보세요. 답이 바뀐다면 그 주제는 챗봇이 답하지 않고 담당 부서로 연결하도록 업체와 상의하는 방법이 있습니다.',
     source: 'https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance',
   },
+  {
+    question: 'AI가 쓴 초안이 아쉬울 때, 부탁 문장에서 무엇을 먼저 확인하나요?',
+    answer: 'Anthropic의 공식 프롬프트 안내서는 AI를 우리 조직의 규칙과 업무 방식을 모르는 똑똑한 신입 직원에 빗댑니다. 배경을 거의 모르는 동료에게 부탁 문장을 보여 줘서 동료가 어리둥절하면 AI도 그럴 가능성이 크다는 것이 안내서의 확인법입니다. 결과물의 형식과 제약을 구체적으로 적고, 순서가 중요하면 번호를 붙이고, 지시의 이유를 함께 알려 주는 것도 권합니다. 안내서는 개발자를 위한 문서이므로 대화창에서 쓰는 것은 응용이며, 결과는 사람이 확인해야 합니다.',
+    source: 'https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices',
+  },
 ];

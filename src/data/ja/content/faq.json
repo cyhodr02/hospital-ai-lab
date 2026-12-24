@@ -188,5 +188,12 @@
       "https://www.pmda.go.jp/safety/reports/hcp/pmd-act/0003.html",
       "https://www.pmda.go.jp/safety/reports/hcp/0002.html"
     ]
+  },
+  {
+    "question": "AIの下書きが期待と違うとき、頼む文のどこを先に見直しますか。",
+    "answer": "Anthropic社の公式プロンプトガイドは、AIを「組織の進め方を知らない優秀な新人職員」にたとえています。事情をほとんど知らない同僚に依頼文を見せて戸惑うようなら、AIも戸惑う可能性が高いというのがガイドの確認方法です。出力の形式や制約を具体的に書く、順番が大切なら番号を付ける、指示の理由を添える、といった点も勧められています。ガイドは開発者向けなのでチャット画面での利用は応用であり、結果は人が確認してください。",
+    "sources": [
+      "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
+    ]
   }
 ]
