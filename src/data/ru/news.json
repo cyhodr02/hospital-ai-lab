@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-24T18:10:03.947Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-24T23:15:24.445Z",
+  "source": "Медвестник · Vademecum · CNews · iXBT · Ведомости · Фармвестник",
   "items": [
+    {
+      "title": "В России создали первый отечественный медицинский 3D-биопринтер",
+      "link": "https://www.ixbt.com/news/2026/12/25/v-rossii-sozdali-pervyi-otecestvennyi-medicinskii-3d-bioprinter.html",
+      "source": "iXBT",
+      "pubDate": "2026-12-24T23:08:00.000Z"
+    },
     {
       "title": "В России разработали модель ИИ, которая прогнозирует вероятность ухода сотрудника на больничный",
       "link": "https://habr.com/ru/articles/1124712/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124712",
