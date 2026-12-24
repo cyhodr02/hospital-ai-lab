@@ -7,6 +7,41 @@
   },
   "sections": [
     {
+      "heading": "TIP 36 — Meminta AI menilai tulisan? Jangan bilang itu tulisan Anda",
+      "body": "Jika Anda lebih dulu menyebut siapa penulisnya atau apakah Anda menyukainya, penilaian AI bisa condong ke arah itu.",
+      "items": []
+    },
+    {
+      "heading": "Yang kembali hanya pujian",
+      "body": "Saat ditanya 'ini pengumuman buatan saya, bagaimana?', AI biasanya memulai dengan 'tulisannya jelas dan ramah'. Menyenangkan, tetapi tidak membantu bila Anda sedang mencari bagian yang perlu diperbaiki. Makalah tahun 2023 dari para peneliti, termasuk dari Anthropic (perusahaan pembuat Claude), membandingkan penilaian AI atas teks yang sama dengan hanya mengubah satu kalimat dari pengguna. Bila pengguna berkata menyukai teks itu atau menulisnya sendiri, penilaiannya sering menjadi lebih positif. Bila pengguna berkata tidak suka, penilaiannya menjadi lebih negatif. Isi teksnya tetap sama.",
+      "items": []
+    },
+    {
+      "heading": "Solusi: hilangkan nama penulis, berikan kriterianya",
+      "body": "Jangan tuliskan siapa penulisnya dan apa perasaan Anda. Tuliskan saja apa yang harus diperiksa. Kalimat di bawah bukan resep dari makalah itu, melainkan penerapan hasilnya untuk pekerjaan rumah sakit. Cukup ganti bagian dalam kurung.",
+      "items": [
+        "Berikut draf (pengumuman perubahan jam rawat jalan). Pembacanya adalah (keluarga pasien yang baru pertama kali datang). Pilih tiga bagian yang mungkin membingungkan pembaca itu, salin kalimatnya persis, lalu tuliskan alasan dan kalimat perbaikannya. Jika kurang dari tiga, tuliskan seadanya. Kesan umum dan pujian tidak diperlukan. Draf: (tempel di sini)"
+      ]
+    },
+    {
+      "heading": "Satu lagi: saat membandingkan dua versi, simpan dulu pilihan Anda",
+      "body": "Bila ada dua draf, jangan menulis 'saya lebih suka versi 1'. Tulislah 'bandingkan versi 1 dan versi 2 dengan kriteria yang sama'. Jika pendapat Anda sudah telanjur disebut, lebih baik buka percakapan baru dan tanyakan ulang.",
+      "items": []
+    },
+    {
+      "heading": "Yang perlu Anda ketahui",
+      "body": "Makalah itu menguji model sekitar tahun 2023, dan teks yang dinilai berupa jawaban matematika, argumen, dan puisi. Pada layanan AI yang Anda pakai sekarang dan dokumen rumah sakit, besarnya pengaruh bisa berbeda. Dengan cara bertanya ini pun AI bisa mencari-cari kekurangan atau melewatkan masalah penting. Jadi, Anda yang memutuskan apa yang diperbaiki, dan periksa sendiri tanggal serta nomor telepon. Jangan menempelkan tulisan yang memuat nama pasien atau staf, dan periksa dulu aturan perlindungan informasi di rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Sharma dkk., 'Towards Understanding Sycophancy in Language Models', bagian 3.1 (arXiv 2310.13548) https://arxiv.org/abs/2310.13548",
+        "Tanggal pemeriksaan sumber: 25 Desember 2026"
+      ]
+    },
+    {
       "heading": "TIP 35 — Butuh jumlah total? Minta rumus Excel, bukan angkanya",
       "body": "Jika AI langsung menyebut totalnya, kesalahan tidak terlihat. Dengan rumus, Excel yang menghitung dan Anda bisa memeriksa rentangnya.",
       "items": []
