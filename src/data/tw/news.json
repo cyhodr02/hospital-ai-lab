@@ -1,12 +1,24 @@
 {
-  "updatedAt": "2026-12-24T10:38:42.147Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · ETtoday · 科技橘報",
+  "updatedAt": "2026-12-24T13:45:10.418Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · ETtoday · 科技橘報 · 經濟日報",
   "items": [
+    {
+      "title": "故宮推主權AI與資料治理計畫 盼打造故宮學資料庫",
+      "link": "https://www.cna.com.tw/news/acul/202612240344.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-24T12:53:23.000Z"
+    },
     {
       "title": "Google公布多代理人研究系統Model Specializer協助領域專家調校LLM",
       "link": "https://www.ithome.com.tw/news/181647",
       "source": "iThome",
       "pubDate": "2026-12-24T12:12:09.000Z"
+    },
+    {
+      "title": "AMD新一代EPYC伺服器CPU正式量產 搶攻企業代理式AI商機",
+      "link": "https://money.udn.com/money/story/5612/9961092",
+      "source": "經濟日報",
+      "pubDate": "2026-12-24T11:49:45.000Z"
     },
     {
       "title": "普發現金1萬過年前可領到 領取資格、發放5管道QA一次看",
