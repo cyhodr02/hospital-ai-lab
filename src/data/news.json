@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-24T02:11:15.678Z",
+  "updatedAt": "2026-12-24T02:58:32.027Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "[동정] 강북삼성병원 장유수 교수, 보건복지부장관 표창 수상",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416738",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-24T11:32:23.000Z"
+    },
+    {
+      "title": "동아ST, 릴리 AI 신약개발 플랫폼 합류…글로벌 R&D 협업 확대",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425057",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-24T11:30:49.000Z"
+    },
+    {
+      "title": "병협, ‘2027 디지털헬스케어 리더십 아카데미’ 개설",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244070",
+      "source": "라포르시안",
+      "pubDate": "2026-12-24T11:20:00.000Z"
+    },
+    {
+      "title": "루닛, MSCI ESG 평가에서 ‘AA’ 등급 획득…의료 AI 최고 레벨",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416724",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-24T11:18:53.000Z"
+    },
     {
       "title": "양산부산대병원 손경모 교수, 부산·경남 최초 SP 대장수술 100례",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019720",
@@ -55,6 +79,12 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=424992",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-24T06:03:00.000Z"
+    },
+    {
+      "title": "동아에스티, 릴리 AI 신약개발 플랫폼 '튠랩' 참여",
+      "link": "https://www.newsis.com/view/NISX20261224_0003922842",
+      "source": "뉴시스",
+      "pubDate": "2026-12-24T02:46:06.000Z"
     },
     {
       "title": "루닛 MSCI ESG 평가서 1년 새 다섯 계단 상승",
@@ -6363,38 +6393,6 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416131",
       "source": "메디칼업저버",
       "pubDate": "2026-12-04T13:54:46.000Z"
-    },
-    {
-      "title": "식약처 내년 예산 8850억원…AI 기반 의료제품 허가·심사 혁신",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243284",
-      "source": "라포르시안",
-      "pubDate": "2026-12-04T13:35:00.000Z"
-    },
-    {
-      "title": "한국AI의료헬스케어연구원·전경수 팀장, 식약처장 표창 수상",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243278",
-      "source": "라포르시안",
-      "pubDate": "2026-12-04T13:05:00.000Z"
-    },
-    {
-      "title": "간호사·행정직원이 AI로 업무용 앱 21개 개발…한양대병원 '현장 혁신'",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541246",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-12-04T13:01:50.000Z"
-    },
-    {
-      "title": "AI로 신약개발 비용 줄이면 약값도 내려갈까…제약산업에 던진 질문",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423386",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-04T12:17:01.000Z"
-    },
-    {
-      "title": "AI 보조 판독, 바터팽대부 종양 진단 격차 줄인다",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018124",
-      "source": "의학신문",
-      "pubDate": "2026-12-04T11:43:27.000Z",
-      "popular": true,
-      "rank": 10
     }
   ]
 }
