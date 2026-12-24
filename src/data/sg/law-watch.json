@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-23T19:31:40.283Z",
-  "readOk": 5,
+  "checkedAt": "2026-12-24T19:28:34.129Z",
+  "readOk": 4,
   "total": 5,
   "laws": [
     {
@@ -12,7 +12,7 @@
       "current": "Fri, 13 Mar 2026 02:57:21 GMT | 1056842 | \"8fdd6bc8cfcb9d3365c93ab4aca782d0\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-23T19:31:39.128Z",
+      "lastRead": "2026-12-24T19:28:22.834Z",
       "error": null
     },
     {
@@ -24,7 +24,7 @@
       "current": "Fri, 13 Mar 2026 02:58:14 GMT | 401020 | \"ab2ee21d3f7f355932984b23a43dae4a\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-23T19:31:39.929Z",
+      "lastRead": "2026-12-24T19:28:22.866Z",
       "error": null
     },
     {
@@ -36,7 +36,7 @@
       "current": "Fri, 13 Mar 2026 02:57:38 GMT | 300704 | \"5530de21bf2cb190794eb0822d99e63e\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-23T19:31:39.950Z",
+      "lastRead": "2026-12-24T19:28:23.733Z",
       "error": null
     },
     {
@@ -48,7 +48,7 @@
       "current": "Mon, 13 Apr 2026 11:41:34 GMT | 4336742 | \"4eda025146b78eb2a6fa4faab4921788\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-23T19:31:40.234Z",
+      "lastRead": "2026-12-24T19:28:24.577Z",
       "error": null
     },
     {
@@ -61,7 +61,7 @@
       "pending": false,
       "changed": true,
       "lastRead": "2026-12-23T19:31:40.283Z",
-      "error": null
+      "error": "HTTP 202"
     }
   ]
 }
