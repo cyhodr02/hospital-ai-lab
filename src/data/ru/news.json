@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-23T23:11:23.181Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-24T07:44:22.391Z",
+  "source": "Медвестник · Vademecum · CNews · 3DNews · Ведомости · Фармвестник · Росздравнадзор",
   "items": [
+    {
+      "title": "В Тюменском медицинском университете ИИ переведет лекции на китайский язык",
+      "link": "https://www.cnews.ru/news/line/2026-12-24_v_tyumenskom_meditsinskom",
+      "source": "CNews",
+      "pubDate": "2026-12-24T06:31:00.000Z"
+    },
     {
       "title": "Хаос в больницах США: ИИ отправляет медсестер к 15 пациентам одновременно и назначают по шесть 12-часовых смен подряд",
       "link": "https://www.cnews.ru/news/top/2026-12-23_haos_v_bolnitsah_ssha_posle",
@@ -853,12 +859,6 @@
       "link": "https://www.cnews.ru/news/line/2026-11-24_rtu_mirea_predstavil_ii-razrabotku",
       "source": "CNews",
       "pubDate": "2026-11-24T10:23:00.000Z"
-    },
-    {
-      "title": "Сеть клиник «Будь Здоров» развивает ИИ-сервисы в облаке Cloud X",
-      "link": "https://www.cnews.ru/news/line/2026-11-24_set_klinik_bud_zdorov",
-      "source": "CNews",
-      "pubDate": "2026-11-24T07:04:00.000Z"
     }
   ]
 }
