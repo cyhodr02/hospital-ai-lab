@@ -1,8 +1,13 @@
 {
-  "checkedAt": "2026-12-23T19:32:04.601Z",
-  "total": 92,
-  "ok": 92,
-  "unknown": 0,
-  "unknownList": [],
+  "checkedAt": "2026-12-24T19:29:24.446Z",
+  "total": 96,
+  "ok": 95,
+  "unknown": 1,
+  "unknownList": [
+    {
+      "url": "https://doi.org/10.1038/s44360-026-00205-y",
+      "status": 503
+    }
+  ],
   "dead": []
 }
