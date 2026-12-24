@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-24T13:45:10.418Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · ETtoday · 科技橘報 · 經濟日報",
+  "updatedAt": "2026-12-24T16:31:08.720Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · 經濟日報 · 科技橘報 · ETtoday · 中央廣播電臺",
   "items": [
+    {
+      "title": "昕力資訊IPO申請啟動！主權AI業務開始貢獻營收 明年第二季拚上櫃",
+      "link": "https://money.udn.com/money/story/5612/9960695",
+      "source": "經濟日報",
+      "pubDate": "2026-12-24T14:59:46.000Z"
+    },
     {
       "title": "故宮推主權AI與資料治理計畫 盼打造故宮學資料庫",
       "link": "https://www.cna.com.tw/news/acul/202612240344.aspx",
@@ -19,6 +25,12 @@
       "link": "https://money.udn.com/money/story/5612/9961092",
       "source": "經濟日報",
       "pubDate": "2026-12-24T11:49:45.000Z"
+    },
+    {
+      "title": "[專題] AI短劇入侵！是商機還是危機？",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1059405",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-24T05:40:31.000Z"
     },
     {
       "title": "普發現金1萬過年前可領到 領取資格、發放5管道QA一次看",
@@ -1711,18 +1723,6 @@
       "link": "https://www.mdnkids.com/content.asp?Link_String_=24BP00000POQJFJ&utm_source=RSS&utm_campaign=RSS",
       "source": "醫療新聞網",
       "pubDate": "2026-11-25T00:00:00.000Z"
-    },
-    {
-      "title": "博來科技攻邊緣AI商機 明年1月拚上櫃",
-      "link": "https://finance.ettoday.net/news/3277920",
-      "source": "ETtoday",
-      "pubDate": "2026-11-24T14:53:00.000Z"
-    },
-    {
-      "title": "高齡防詐、口腔癌語音辨識 總統盃黑客松國際松2大AI解方勝出",
-      "link": "https://ec.ltn.com.tw/article/breakingnews/5652214",
-      "source": "自由時報",
-      "pubDate": "2026-11-24T14:08:22.000Z"
     }
   ]
 }
