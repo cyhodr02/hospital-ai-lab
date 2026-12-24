@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-23T23:46:55.502Z",
-  "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-24T01:12:17.189Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 의약뉴스 · 메디팜스투데이 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "금융보안원, 금융사 보안진단 범위 AI까지 확대…자율보안 역량 강화",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725173",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-24T09:19:20.000Z"
+    },
+    {
+      "title": "루닛, MSCI ESG 평가서 리더기업 등급 ‘AA’ 획득",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244049",
+      "source": "라포르시안",
+      "pubDate": "2026-12-24T09:17:30.000Z"
+    },
     {
       "title": "한양대병원 박성열 교수, 대한비뇨내시경로봇학회 회장 선출",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019673",
@@ -13,6 +25,12 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=424992",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-24T06:03:00.000Z"
+    },
+    {
+      "title": "루닛 MSCI ESG 평가서 1년 새 다섯 계단 상승",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172703",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-24T00:06:14.000Z"
     },
     {
       "title": "[초점] 의료AI 성장의 핵심 '환자 데이터'…활용 기준 손본다",
@@ -30,7 +48,9 @@
       "title": "루닛 백승욱 의장·서범석 대표, 보유 주식 일부 매도…“개인 채무 상환”",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244042",
       "source": "라포르시안",
-      "pubDate": "2026-12-23T18:20:00.000Z"
+      "pubDate": "2026-12-23T18:20:00.000Z",
+      "popular": true,
+      "rank": 1
     },
     {
       "title": "질병청, AI로 해외 감염병 실시간 감시…질병관리 AI 전환 41개 과제 추진",
@@ -62,7 +82,9 @@
       "title": "비아트리스 코리아, 심혈관질환 관리 AI 활용 포럼 후원",
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416694",
       "source": "메디칼업저버",
-      "pubDate": "2026-12-23T15:27:13.000Z"
+      "pubDate": "2026-12-23T15:27:13.000Z",
+      "popular": true,
+      "rank": 4
     },
     {
       "title": "일상 언어로 스트레스 측정…AI 분석의 신뢰도 검증",
@@ -86,7 +108,9 @@
       "title": "로킷헬스케어, 사우디 라이프호프 메디컬과 연골 재생 플랫폼 판매 계약",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244022",
       "source": "라포르시안",
-      "pubDate": "2026-12-23T14:59:25.000Z"
+      "pubDate": "2026-12-23T14:59:25.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "박성열 교수, 대한비뇨내시경로봇학회 회장 선출",
@@ -254,7 +278,9 @@
       "title": "고대구로병원, 교직원 주도 AI 도구 30여 건 개발…“업무 혁신 본격화”",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243995",
       "source": "라포르시안",
-      "pubDate": "2026-12-23T09:03:31.000Z"
+      "pubDate": "2026-12-23T09:03:31.000Z",
+      "popular": true,
+      "rank": 2
     },
     {
       "title": "고대 구로병원, 현장 중심 AI 개발 성과 가시화",
@@ -338,7 +364,9 @@
       "title": "보건의료산업 AI 공정전환 위한 사회적 대화 본격화",
       "link": "https://www.khanews.com/news/articleView.html?idxno=254606",
       "source": "병원신문",
-      "pubDate": "2026-12-23T05:37:00.000Z"
+      "pubDate": "2026-12-23T05:37:00.000Z",
+      "popular": true,
+      "rank": 4
     },
     {
       "title": "\"AI도 믿지 마라\"…보안업계 \"제로트러스트, AI 행위 통제까지 확대해야\"",
@@ -382,7 +410,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-23T02:30:00.000Z",
       "popular": true,
-      "rank": 6
+      "rank": 2
     },
     {
       "title": "AI 감시체계로 신종감염병 유행 예측…200일내 백신 개발 추진",
@@ -4743,6 +4771,12 @@
       "pubDate": "2026-12-09T22:00:03.000Z"
     },
     {
+      "title": "흉부 CT 분석 시간 절반으로…딥노이드 AI 실증 성과",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172474",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-09T20:20:00.000Z"
+    },
+    {
       "title": "기존 EMR에 AI 얹는다…아크릴 병원 사업 확대 본격화",
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172468",
       "source": "메디칼타임즈",
@@ -4751,12 +4785,6 @@
     {
       "title": "IBM 출신 AI 전문가가 꿈꾸는 의료기관 네트워크",
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172349",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-09T20:20:00.000Z"
-    },
-    {
-      "title": "흉부 CT 분석 시간 절반으로…딥노이드 AI 실증 성과",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172474",
       "source": "메디칼타임즈",
       "pubDate": "2026-12-09T20:20:00.000Z"
     },
@@ -6367,24 +6395,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423368",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-04T10:53:17.000Z"
-    },
-    {
-      "title": "병원계 경영 부담 여전…병협, 적정 보상·의료이용 홍보 강화",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423373",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-04T10:51:01.000Z"
-    },
-    {
-      "title": "한양대병원, 'AI 전문가 부트캠프 성과 발표회' 개최",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416129",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-04T10:48:16.000Z"
-    },
-    {
-      "title": "쓰리빌리언, 무역의 날 '500만불 수출의 탑' 수상",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423363",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-04T10:47:07.000Z"
     }
   ]
 }
