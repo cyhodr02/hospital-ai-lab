@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-24T01:50:57.677Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 經濟日報 · 遠見雜誌 · 科技橘報 · ETtoday",
+  "updatedAt": "2026-12-24T04:38:45.224Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 遠見雜誌 · 經濟日報 · 科技橘報 · ETtoday",
   "items": [
+    {
+      "title": "三一東林布局 AI 健康照護 Physical AI 打造主動式居家關懷",
+      "link": "https://money.udn.com/money/story/5612/9959581",
+      "source": "經濟日報",
+      "pubDate": "2026-12-24T02:34:55.000Z"
+    },
     {
       "title": "不只教學生用AI！雲科大校長揭布局 3年內成立機器人系",
       "link": "https://money.udn.com/money/story/5612/9958977",
@@ -1693,12 +1699,6 @@
       "link": "https://www.cna.com.tw/news/acul/202611240264.aspx",
       "source": "中央社",
       "pubDate": "2026-11-24T10:37:26.000Z"
-    },
-    {
-      "title": "CISA警告醫療影像軟體、N-able郵件防護平臺漏洞遭積極利用",
-      "link": "https://www.ithome.com.tw/news/180757",
-      "source": "iThome",
-      "pubDate": "2026-11-24T04:11:26.000Z"
     }
   ]
 }
