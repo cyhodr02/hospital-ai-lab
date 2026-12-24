@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T12:14:49.943Z",
-  "source": "Медвестник · Vademecum · Хабр · CNews · Ведомости",
+  "updatedAt": "2026-12-24T16:18:31.552Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "В России разработали модель ИИ, которая прогнозирует вероятность ухода сотрудника на больничный",
@@ -877,12 +877,6 @@
       "link": "https://www.ng.ru/news/851537.html",
       "source": "Независимая газета",
       "pubDate": "2026-11-24T16:38:00.000Z"
-    },
-    {
-      "title": "Кто управляет спросом на фармрынке: производитель, аптека или ИИ",
-      "link": "https://pharmvestnik.ru/content/articles/kto-upravlyaet-sprosom-na-farmrynke-proizvoditel-apteka-ili-ii.html",
-      "source": "Фармвестник",
-      "pubDate": "2026-11-24T16:05:02.000Z"
     }
   ]
 }
