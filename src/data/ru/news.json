@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-24T09:20:35.978Z",
-  "source": "Медвестник · Vademecum · CNews · 3DNews · Ведомости · Фармвестник · Росздравнадзор · Хабр",
+  "updatedAt": "2026-12-24T10:20:31.832Z",
+  "source": "Медвестник · Vademecum · ТАСС · 3DNews · CNews · Ведомости · Фармвестник · Московский комсомолец · Росздравнадзор",
   "items": [
+    {
+      "title": "Брянцам разрешили продлевать рецепты на льготные лекарства через MAX",
+      "link": "https://www.mkbryansk.ru/social/2026/12/24/bryancam-razreshili-prodlevat-recepty-na-lgotnye-lekarstva-cherez-max.html",
+      "source": "Московский комсомолец",
+      "pubDate": "2026-12-24T10:01:57.000Z"
+    },
+    {
+      "title": "Мурашко отметил расширение методов ранней диагностики рака",
+      "link": "https://tass.ru/obschestvo/28450091",
+      "source": "ТАСС",
+      "pubDate": "2026-12-24T09:39:44.000Z"
+    },
+    {
+      "title": "Госзакупки медицинских ИИ-систем в 2026 году выросли почти на 80%",
+      "link": "https://medvestnik.ru/content/news/goszakupki-medicinskih-ii-sistem-v-2026-godu-vyrosli-pochti-na-80.html",
+      "source": "Медвестник",
+      "pubDate": "2026-12-24T09:00:00.000Z"
+    },
     {
       "title": "«Сбер» открыл в Москве цифровую капсулу с ИИ‑ассистентом и проверкой здоровья",
       "link": "https://habr.com/ru/articles/1124526/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1124526",
