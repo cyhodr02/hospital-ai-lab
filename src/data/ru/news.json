@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T10:20:31.832Z",
-  "source": "Медвестник · Vademecum · ТАСС · 3DNews · CNews · Ведомости · Фармвестник · Московский комсомолец · Росздравнадзор",
+  "updatedAt": "2026-12-24T11:19:51.688Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "Брянцам разрешили продлевать рецепты на льготные лекарства через MAX",
@@ -877,12 +877,6 @@
       "link": "https://pharmvestnik.ru/content/articles/kto-upravlyaet-sprosom-na-farmrynke-proizvoditel-apteka-ili-ii.html",
       "source": "Фармвестник",
       "pubDate": "2026-11-24T16:05:02.000Z"
-    },
-    {
-      "title": "РТУ МИРЭА представил ИИ-разработку для оценки состояния плода",
-      "link": "https://www.cnews.ru/news/line/2026-11-24_rtu_mirea_predstavil_ii-razrabotku",
-      "source": "CNews",
-      "pubDate": "2026-11-24T10:23:00.000Z"
     }
   ]
 }
