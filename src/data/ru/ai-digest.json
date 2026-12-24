@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-24T14:57:16.976Z",
+  "updatedAt": "2026-12-24T22:50:59.430Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Илон Маск обещал выпустить «отличную игру, созданную ИИ» в этом году — у него осталась неделя",
+      "link": "https://3dnews.ru/1153094/ilon-mask-obeshchal-vipustit-otlichnuyu-igru-sozdannuyu-ii-v-etom-godu-u-nego-ostalas-nedelya",
+      "source": "3DNews",
+      "pubDate": "2026-12-24T20:16:00.000Z"
+    },
+    {
+      "title": "ИИ вскрыл «заговор» учёных — в сотнях научных статей нашлись данные из генераторов случайных чисел",
+      "link": "https://3dnews.ru/1153093/ii-vskril-zagovor-uchyonih-v-sotnyah-nauchnih-statey-nashlis-dannie-iz-generatorov-sluchaynih-chisel",
+      "source": "3DNews",
+      "pubDate": "2026-12-24T20:07:00.000Z"
+    },
+    {
+      "title": "[Перевод] ИИ ускорил разработку, но обострил её главную проблему",
+      "link": "https://habr.com/ru/companies/otus/articles/1124514/?utm_campaign=1124514&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-24T19:05:00.000Z"
+    },
+    {
+      "title": "OpenAI выяснила, почему её ИИ-агенты устроили свадьбу вместо работы — но вопросы остались",
+      "link": "https://3dnews.ru/1153061/openai-razobralas-pochemu-iiagenti-brosili-rabotu-radi-svadbi-i-tvorchestva-i-obnarugila-eshchyo-18-pohogih-sluchaev",
+      "source": "3DNews",
+      "pubDate": "2026-12-24T16:32:00.000Z"
+    },
+    {
+      "title": "Почему «LLM + FFmpeg» ломается на реальных видео — и как мы построили ИИ-агента монтажа с оплатой по факту",
+      "link": "https://habr.com/ru/articles/1124818/?utm_campaign=1124818&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-24T15:55:57.000Z"
+    },
+    {
+      "title": "Хотели, чтобы Mac не засыпал, пока работает ИИ-агент. Пришлось разобраться, как macOS решает, когда спать",
+      "link": "https://habr.com/ru/articles/1124844/?utm_campaign=1124844&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-24T15:30:45.000Z"
+    },
     {
       "title": "Вместо принцессы — прод: как я за 8 часов сделал браузерный платформер на локальном ИИ",
       "link": "https://habr.com/ru/companies/k2tech/articles/1124828/?utm_campaign=1124828&utm_source=habrahabr&utm_medium=rss",
@@ -67,12 +103,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-24_comind_vyvodit_na_rynok_uslugu",
       "source": "CNews",
       "pubDate": "2026-12-24T10:36:00.000Z"
-    },
-    {
-      "title": "OpenAI разобралась, почему ИИ-агенты бросили работу ради свадьбы и творчества, — и обнаружила ещё 18 похожих случаев",
-      "link": "https://3dnews.ru/1153061/openai-razobralas-pochemu-iiagenti-brosili-rabotu-radi-svadbi-i-tvorchestva-i-obnarugila-eshchyo-18-pohogih-sluchaev",
-      "source": "3DNews",
-      "pubDate": "2026-12-24T10:31:00.000Z"
     },
     {
       "title": "Агенты VK AI Space самостоятельно пишут и запускают код для большинства задач",
@@ -1771,36 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-14_ozonlaboratoriya_kasperskogo",
       "source": "CNews",
       "pubDate": "2026-12-14T07:44:00.000Z"
-    },
-    {
-      "title": "Ключевые риски использования ИИ в платформенных решениях в 2026 году",
-      "link": "https://www.cnews.ru/news/line/2026-12-14_klyuchevye_riski_ispolzovaniya",
-      "source": "CNews",
-      "pubDate": "2026-12-14T06:10:00.000Z"
-    },
-    {
-      "title": "Агенты ИИ не заменили разработчиков. Они создали новую роль уборщиков кода",
-      "link": "https://habr.com/ru/companies/codesrc_it/articles/1117924/?utm_campaign=1117924&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-14T05:00:27.000Z"
-    },
-    {
-      "title": "ИТ-компания KTS запустила платформу Agent Builder для внедрения ИИ-агентов в бизнес-процессы",
-      "link": "https://www.cnews.ru/news/line/2026-12-14_it-kompaniya_kts_zapustila",
-      "source": "CNews",
-      "pubDate": "2026-12-14T04:17:00.000Z"
-    },
-    {
-      "title": "Кибербез в эпоху ИИ: как случится кибергеддон",
-      "link": "https://habr.com/ru/articles/1119624/?utm_campaign=1119624&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-13T21:37:05.000Z"
-    },
-    {
-      "title": "ИИ перегрузили службы кибербезопасности по всему миру: компании экстренно нанимают специалистов и отказывают новым клиентам",
-      "link": "https://3dnews.ru/1152581/ii-peregruzili-slugbi-kiberbezopasnosti-po-vsemu-miru-kompanii-ekstrenno-nanimayut-spetsialistov-i-otkazivayut-novim-klientam",
-      "source": "3DNews",
-      "pubDate": "2026-12-13T16:19:00.000Z"
     }
   ]
 }
