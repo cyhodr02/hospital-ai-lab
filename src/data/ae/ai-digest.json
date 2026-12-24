@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-24T02:59:25.195Z",
-  "source": "Khaleej Times·Zawya·Arabian Business·Tahawul Tech·Arab News·Gulf News·Gulf Business·The National·Emirates 24|7·Fast Company Middle East·Tbreak UAE·WAM·Gulf Today",
+  "updatedAt": "2026-12-24T07:15:02.105Z",
+  "source": "Khaleej Times·Tahawul Tech·Zawya·Arabian Business·Arab News·Gulf News·Gulf Business·The National·Emirates 24|7·Fast Company Middle East·Tbreak UAE·WAM·Gulf Today",
   "items": [
+    {
+      "title": "AI and automation reshape cybersecurity risks for UAE businesses",
+      "link": "https://www.khaleejtimes.com/business/ai-and-automation-reshape-cybersecurity-risks-for-uae-businesses",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-24T04:00:00.000Z"
+    },
+    {
+      "title": "Commvault strengthens enterprise recovery against evolving AI threats",
+      "link": "https://www.tahawultech.com/home-slide/commvault-strengthens-enterprise-recovery-against-evolving-ai-threats/",
+      "source": "Tahawul Tech",
+      "pubDate": "2026-12-24T01:16:34.000Z"
+    },
     {
       "title": "Rising AI costs, governance pressures force UAE firms to rethink strategies",
       "link": "https://www.khaleejtimes.com/business/rising-ai-costs-governance-pressures-force-uae-firms-to-rethink-strategies",
@@ -46,7 +58,7 @@
     },
     {
       "title": "Commvault redefines cyber resilience for agentic AI era",
-      "link": "https://www.tahawultech.com/home-slide/commvault-redefines-cyber-resilience-for-agentic-ai-era/",
+      "link": "https://www.tahawultech.com/lifestyle/commvault-redefines-cyber-resilience-for-agentic-ai-era/",
       "source": "Tahawul Tech",
       "pubDate": "2026-12-22T14:15:05.000Z"
     },
@@ -771,12 +783,6 @@
       "pubDate": "2026-12-08T08:42:00.000Z"
     },
     {
-      "title": "UAE issues new rules for AI use in federal government",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLXZaeV9CY2xnaUw2VEZqdWM4LWJPSzdseEhFMm92U2Vxek1YQ3lqUUhpemZNNUhYY1JrSnYyb1phelV4YmxiaDllY1A1VEtuYWdMYzBybzNXTmJfLVNuS28xVVFlV1EtNjFhRUZhTXFLVjhXMDd5NlJDX3BzbkZ1bzlQNU1vaGhFa2UtRnkyekxSRE4xdzBrZHBKVWMyRXZrWkN6TW8xWmpFQQ?oc=5",
-      "source": "The National",
-      "pubDate": "2026-12-08T08:00:00.000Z"
-    },
-    {
       "title": "UAE Government issues Federal Decree-Law regulating use of artificial intelligence systems by federal entities",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZTlUMlAwWThFRjVZRGN1T1BoNmZMb3JhN3dtWjNsNUhhLWNZZktSaWV5Y3FKRllMYVltbzlzWHlHRkRoNnVjR1pRSmtmbFRiRlFBWkljYzVibV9YVXRGVWxrYzBHaFdjQS1kNnk1TmVFY2N3NnRGNi1fVFd1UmNKa0NkWUo?oc=5",
       "source": "WAM",
@@ -804,6 +810,12 @@
       "title": "UAE issues federal decree-law regulating use of AI in government entities",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdHl1N1hPVXlWb0liUlBtVllMcFM5cXJPWWJoZEpLX1hCeVRrZ2sxRnZPWm5HY25qQ3VoYzFEdmFPT1N5Y0FMMkVxN2FrWXpXWVRVR2U3LWc1N3dIX3BlVVlENXd4SXIxVnhrSFZ5R1VqVHg0NkJBd1BMY0xpcUZIU0hSSk9sT1ZnRXNrQkVvVGkyX0hheTBsZmo2UnlCUVhqMGF2ejN3R25YNFJCMlBoMEdtYTZ5d1pPOU1LbVdB0gHQAUFVX3lxTE9YaTNGLTlrVW5TQU9GUXZCcVN0WFBJR1Q5d1lQMFZYTWNpWGpra1NlN2pZMVJLTWRid1NkYmVNZzhhdjRjM2JsQ3VReVBuenZoSl9qcEZJQXprb2Uwc0VWc3JVNTAxV2FHU2J5eUJqNDc5eWlnLWdSdGZ2U2c0MXk0Q1JNcE1ZNzU3eTg2ODNHeGE2SE4xODVjWmUyaGpxNzZIUmY3ckZBcE03STd6Z2xXMG5aMnlQdHM4T2RucmpfaG9UNlZESjBxeXcxS2JFNTc?oc=5",
       "source": "Gulf News",
+      "pubDate": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "title": "UAE issues new rules for AI use in federal government",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLXZaeV9CY2xnaUw2VEZqdWM4LWJPSzdseEhFMm92U2Vxek1YQ3lqUUhpemZNNUhYY1JrSnYyb1phelV4YmxiaDllY1A1VEtuYWdMYzBybzNXTmJfLVNuS28xVVFlV1EtNjFhRUZhTXFLVjhXMDd5NlJDX3BzbkZ1bzlQNU1vaGhFa2UtRnkyekxSRE4xdzBrZHBKVWMyRXZrWkN6TW8xWmpFQQ?oc=5",
+      "source": "The National",
       "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
@@ -1788,18 +1800,6 @@
       "title": "Abu Dhabi healthcare shifts towards AI-powered preventive and personalised care",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcFlYTlNsV2RuTFV0QlhMLUlxS2VmclViT3JrQlZlalhWZnNpVTB2WTVsZHE0cGRMNlBHMW80Uzd3ODFleGNmMFRiUEJiWDBNUVlzRXFTTDVUc3l4N1VhMWdlTGtuSG53UWhqMVdmbmZ2T1JDVXBveDBKdERScTNnalBQcDlsc0lsTEJqb0JBYWN6R0pxbmpQaVRaZFB6NWN3SmhoQXVCNEJQb0hiMDRuS3NmSC1PdVN2blpN0gHWAUFVX3lxTE5YSzRxa2ZxR2prOGJlTWhkOTB6ajBmMTJ1ZjZCemdPVmNaQUlsaUxubVdFU2swNjZybWs2TGIxcUVaNFBvNzJFbzN6TmVucWV3RjNLMUI3ejJhTHlCZU1iNWYtMUpWRWFPNEhnTk5idjAxc0FQQVJEaWV3elNsYkVJdjFjRW9KX0FQOXJGV0tFWUYwMWNGVTdPbkRDaHoyb05wUkItc2dWaTFiRG5aRDZuTFgzMmlRcFpFWlhQUmVFcDRVUkR2Q29kMjdxYVRkeWt3QVNEQkE?oc=5",
       "source": "Emirates 24|7",
-      "pubDate": "2026-11-09T08:00:00.000Z"
-    },
-    {
-      "title": "Abu Dhabi and OpenAI launch Machine-Readable Government for permits",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE40SDhFSGVGY0RUV3EyaGNKM2x2ZGNQaFFxRDh4bkdpazdMM3ZaNTdNUUh3bGVlb0ZEdWIwcTRLM1NsZl9ualNhTUlLVkJYSzdES2RFS0p6cTJ1akxZYVdIZW1jNl90Y0FyYzYwZFVPX0hrQQ?oc=5",
-      "source": "Tbreak UAE",
-      "pubDate": "2026-11-09T08:00:00.000Z"
-    },
-    {
-      "title": "Ministerial Council for Artificial Intelligence & Development reviews national programmes, updates on government work",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQckNLcFlqa2NjRE1nb2xqd3JNX3NVSW1UbERTYjBVSzhxdVdJcDRqSldOeVU0Z3VHSUIyY1MzUV9NMmN3WVBKeUhmYjVGbW5TUm5MT0ZlNGtfd09QMVNWTHFjSU1wT0d1cGdzRkVHN3FobDl4ME9zM2t0T3Y4NXROS19MMGtNelMyMnRaZUdR?oc=5",
-      "source": "WAM",
       "pubDate": "2026-11-09T08:00:00.000Z"
     }
   ]

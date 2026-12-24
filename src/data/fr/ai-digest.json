@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-24T03:00:31.321Z",
-  "source": "Le Monde·France 24·Sud Ouest·ZDNet France·Libération·La Tribune·Numerama·Ouest-France·Les Échos·franceinfo·DSIH·20 Minutes·Silicon.fr·Challenges·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-24T07:16:07.313Z",
+  "source": "ZDNet France·Le Monde·France 24·Sud Ouest·Libération·La Tribune·Numerama·Ouest-France·Les Échos·franceinfo·DSIH·20 Minutes·Silicon.fr·Challenges·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "ZD Tech : Avec OpenAI GPT 6.3 Astra, vos documents déchiquetés ne sont plus en sécurité",
+      "link": "https://www.zdnet.fr/actualites/zd-tech-avec-openai-gpt-6-3-astra-vos-documents-dechiquetes-ne-sont-plus-en-securite-510791.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-24T08:12:46.000Z"
+    },
+    {
+      "title": "IA : un audit évoque des dérapages de plus en plus difficiles à détecter des modèles de pointe d’Anthropic",
+      "link": "https://www.lemonde.fr/pixels/article/2026/12/24/ia-un-audit-evoque-des-derapages-de-plus-en-plus-difficiles-a-detecter-des-modeles-de-pointe-d-anthropic_6825032_4408996.html",
+      "source": "Le Monde",
+      "pubDate": "2026-12-24T03:51:07.000Z"
+    },
     {
       "title": "Cyberattaques en série : derrière la flambée des fuites de données, des outils d’attaque par IA massivement utilisés",
       "link": "https://www.lemonde.fr/pixels/article/2026/12/23/cyberattaques-en-serie-derriere-la-flambee-des-fuites-de-donnees-des-outils-d-attaque-par-ia-massivement-utilises_6824871_4408996.html",
@@ -126,7 +138,7 @@
       "title": "Cybersécurité : comment des outils d’intelligence artificielle comme ARTEX sont détournés pour faciliter les cyberattaques",
       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNY252cVRqWTFiR3I4ZjJFMV9BNER6RVh5RFBMVGRWbnpGcGpzTUdmZmtiNkpETFVmZEQxdndra3R2VmtnRzFnN0hRdEdRbmhTWjlsQjdwSWwySDNXYlM2MnN2YVdUcTdYck52aGJsYm5HZzRvR1dyWHJXMS1JaEdkYjg4aGZkUlNNaXZZeS1OcDU1elNGNFgyNzRxRDVlcDRuUjVqODF0M2pLM1hyck40SW9aU2d2ZEROTVp0X2c0X1RJZ3JGUnFrUVhQaS1TNE1WNExWUk83akpMaU5wdVpSWWtwaG1kdEJjZTlacmNmVUpZcEhrZmEzeEtBcF9QVFlvNGRCYTJWSndUczlBRlE?oc=5",
       "source": "Sud Ouest",
-      "pubDate": "2026-12-21T05:47:08.000Z"
+      "pubDate": "2026-12-21T05:47:25.000Z"
     },
     {
       "title": "Google DeepMind tempère l'inquiétude sur l'auto-amélioration récursive de l'IA : « Les humains gardent l'idée et le contrôle »",
@@ -525,15 +537,15 @@
       "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
-      "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAyWEFWYlR2SzdVSUItSVBtR0ttOGJyX1M4MTk3LTBWMjBFTlQ0RzNZNVQ3dW90LVNRaHdseHV4MUt2NEk?oc=5",
-      "source": "CNIL",
-      "pubDate": "2026-12-08T08:00:00.000Z"
-    },
-    {
       "title": "IA : la Méditerranée à la conquête de sa souveraineté numérique",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNdjlmWVRNcWdWc2J3M3dBSTNUOHE3U2xTRmlPZmtsSW9sT296V1dLOVJhTmh3S1hzcjBqdlQydkxOWUI1OG5id0xzc0pHaER6dFpEQ2w4RnFlMmJid0NTWlRmblYySndFb0xoRG9oQ1hObFdidWVQSGFDUTJ6dGdDQkJKTFFNMEREUHh2TlpfcVljTE5ocHZDNW50Yk4tOTFHOV9WcEhxb0Q5ejkyelQ4VUtBT09ZYU53V1FjazJidXRHVDJkUk0wNFVKV3pVQTk1OVp0TTdpbGJIZw?oc=5",
       "source": "La Tribune",
+      "pubDate": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "title": "La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFAyWEFWYlR2SzdVSUItSVBtR0ttOGJyX1M4MTk3LTBWMjBFTlQ0RzNZNVQ3dW90LVNRaHdseHV4MUt2NEk?oc=5",
+      "source": "CNIL",
       "pubDate": "2026-12-08T08:00:00.000Z"
     },
     {
@@ -639,15 +651,15 @@
       "pubDate": "2026-12-04T09:50:09.000Z"
     },
     {
-      "title": "La cybersécurité en danger face à l'IA",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUNhQ3E2S3QtaEQtUF9UV3FFSGswNzF6Q0FBSVJ1dDRlRFA0eDNqaHRKQU5PNlRKZkpaVkF5YVpmbS1lUGFiR3U4RGE3Q1JrYzg5OElGUGdFWWU5TnRMY3owRkF2YVNqZWhFU0dSakZFQVFyVzBFSUswZ09peVI0dzhQS1BtQ2h2X1ZMRXNFNmljREY4ZWlfNTdZVUpfMWxHem44aUpoZmdrLTVSbC12bHJn?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-12-04T08:00:00.000Z"
-    },
-    {
       "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXFuM1NmWTl3WDktVmFnSnQ5Wi12dVNoS0VIeWc2UnJfM3c4OGxaUGl6T0JVTnhRbHJPRkRucHRnb0huVEJfdW5fWkRkdlVaV0tOX05rWWQ1YXRSQ0wxNGR5eWJOa1JmUVVyZHdpLW5yVHY4YjdGTEg0T0dheGVjMWFmd1JBTG9hUGFLbVdVUFVMU1hfT1kxekttdldDN0RmWEtuTm5qZVlvWjY30gGyAUFVX3lxTE9ocVhtc3NCSXlVRWRiQnBObjlGODlPZzdPMTBIVW1SZTAtUUtkdUs0Y3A1MmtaX3A3aGlnaGFlcmxpSmxZV2NuYkhBZXNBYmJIaEh4NGxiRUdGNUpiamVmOF95OU4zeGtGSXh0azJWLTNWLXhIMFNma3l1RjBWWDdTTjBETkN1ZlF0Rk1ESERNd192bmxkaFlEbG51TzNXbEk0VGxRUDJTODFOai1yN2tUWHc?oc=5",
       "source": "Silicon.fr",
+      "pubDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "title": "La cybersécurité en danger face à l'IA",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUNhQ3E2S3QtaEQtUF9UV3FFSGswNzF6Q0FBSVJ1dDRlRFA0eDNqaHRKQU5PNlRKZkpaVkF5YVpmbS1lUGFiR3U4RGE3Q1JrYzg5OElGUGdFWWU5TnRMY3owRkF2YVNqZWhFU0dSakZFQVFyVzBFSUswZ09peVI0dzhQS1BtQ2h2X1ZMRXNFNmljREY4ZWlfNTdZVUpfMWxHem44aUpoZmdrLTVSbC12bHJn?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-12-04T08:00:00.000Z"
     },
     {
@@ -1789,12 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQZG42dVhpN0pvb3BIVnhlUk1wc0lOTXNnbUY1VGVjNzRuSXZoVlR1V0VKNjNoNE5EU0FzYlZOU3JfVXN0UmdIYVo1UjVrVDlpYkdfT2VZR0hZbmV4Nk0tUzRXc3prMFZVSnRKUGVhdFpPRV9rS01lYURIRzVDWUpWVWFBeDRXSHFpYjh5WHFvUWZyOTlPUU5meC02QXQxRXduWUdSanhpLWtndHo5a1ZfWjZkd0lkdUJrWTVlMTZYdkpkcmZiSDc4VHVmQm1zOEpEdDJFcks1MTdhc3VKTF9OUlVXd3ZUT29TZ1JSVlJoWFJuQnllX2tVQ2Vkekl5SE42d2VsQnh3bHI2bXR5MlY4?oc=5",
       "source": "franceinfo",
       "pubDate": "2026-09-20T07:00:00.000Z"
-    },
-    {
-      "title": "Face à l’IA, les habitants des pays riches redoutent déjà une érosion de l’emploi",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPVFFnT2xGRnlmN0p1emFxWEM1eXlEWkxYangtWVg0ODdKeUd6aEVjbXhKWWtqdlRQQzBUa2I0NXJCYzlRaW9oVV9FMVV2OHM5d1hZaUQzV2xHOTcwbkFETmhnV0l0X3JxSkFrQUxEc1luZ2l3dmwyWVJCTEk2d2t2cTdVT2ZMdHNfZFRRWXFLYUo0QTVZY1ZmWlRsTHBoSFZxM0FtaGVuckl1dV94UXE2UkJTTlcyc1d3dHhVR1RmQWtrYS1JdGFxTjlhUnZGenBIeXdQaWpYQWFRc1hSbkVfbkdldnRUV3lkckhSdk5BcjA?oc=5",
-      "source": "La Tribune",
-      "pubDate": "2026-09-17T07:00:00.000Z"
     }
   ]
 }

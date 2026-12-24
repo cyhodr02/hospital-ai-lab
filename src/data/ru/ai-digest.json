@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-24T02:58:10.630Z",
+  "updatedAt": "2026-12-24T07:13:53.835Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Innostage AIDR 1.2 добавляет контроль обращений ИИ-агентов к MCP-инструментам",
+      "link": "https://www.cnews.ru/news/line/2026-12-24_innostage_aidr_12_dobavlyaet_kontrol",
+      "source": "CNews",
+      "pubDate": "2026-12-24T07:03:00.000Z"
+    },
+    {
+      "title": "В Тюменском медицинском университете ИИ переведет лекции на китайский язык",
+      "link": "https://www.cnews.ru/news/line/2026-12-24_v_tyumenskom_meditsinskom",
+      "source": "CNews",
+      "pubDate": "2026-12-24T06:31:00.000Z"
+    },
+    {
+      "title": "Обещали, что станет легче: итоги 2026 года в разработке с ИИ",
+      "link": "https://habr.com/ru/articles/1123312/?utm_campaign=1123312&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-24T05:30:00.000Z"
+    },
     {
       "title": "[Перевод] Мы хотели добавить ИИ в клиентский чат, а в итоге разработали собственный мессенджер и сократили расходы на 73%",
       "link": "https://habr.com/ru/articles/1124436/?utm_campaign=1124436&utm_source=habrahabr&utm_medium=rss",
@@ -1783,24 +1801,6 @@
       "link": "https://3dnews.ru/1152511/anthropic-obvinili-v-piratstve-kompaniya-skachivala-muziku-i-knigi-dlya-obucheniya-ii",
       "source": "3DNews",
       "pubDate": "2026-12-11T10:40:00.000Z"
-    },
-    {
-      "title": "Разработан MCP-сервер для подключения ИИ-агентов к платформе управления «Аврора Центр»",
-      "link": "https://www.cnews.ru/news/line/2026-12-11_razrabotan_mcp-server_dlya",
-      "source": "CNews",
-      "pubDate": "2026-12-11T10:24:00.000Z"
-    },
-    {
-      "title": "Минцифры предложило дать разработчикам ИИ доступ к госданным по заявке",
-      "link": "https://habr.com/ru/companies/infostart/articles/1118866/?utm_campaign=1118866&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-11T09:57:17.000Z"
-    },
-    {
-      "title": "Как ИИ-агент провалил задачу с 95,8% зелёных тестов",
-      "link": "https://habr.com/ru/articles/1118840/?utm_campaign=1118840&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-11T09:30:07.000Z"
     }
   ]
 }
