@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-19T09:51:54.783Z",
+  "updatedAt": "2026-12-24T02:15:12.547Z",
   "items": [
+    {
+      "title": "Medical Devices; General and Plastic Surgery Devices; Classification of the Anal Fistula Closure Device",
+      "link": "https://www.federalregister.gov/documents/2026/12/23/2026-26226/medical-devices-general-and-plastic-surgery-devices-classification-of-the-anal-fistula-closure",
+      "pubDate": "2026-12-23",
+      "kind": "HHS",
+      "status": "Final rule",
+      "source": "federalregister.gov",
+      "eoNumber": "2026-26226"
+    },
     {
       "title": "Medical Devices; Hematology and Pathology Devices; Classification of the ADAMTS13 (A Disintegrin and Metalloprotease With Thrombospondin Type 1 Motif, Member 13) Activity Test System",
       "link": "https://www.federalregister.gov/documents/2026/12/21/2026-25943/medical-devices-hematology-and-pathology-devices-classification-of-the-adamts13-a-disintegrin-and",
@@ -320,7 +329,7 @@
       "title": "Medicare Program; Hospital Inpatient Prospective Payment Systems for Acute Care Hospitals (IPPS) and the Long-Term Care Hospital Prospective Payment System and Policy Changes and Fiscal Year (FY) 2027 Rates; Requirements for Quality Programs; Other Policy Changes; and Adoption of Updated Versions of Certain Health Information Technology Standards; Correction",
       "link": "https://www.federalregister.gov/documents/2026/09/29/2026-19946/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-ipps-and",
       "pubDate": "2026-09-29",
-      "kind": "HHS",
+      "kind": "CMS",
       "status": "Final rule",
       "source": "federalregister.gov",
       "eoNumber": "2026-19946"
