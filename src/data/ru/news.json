@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T23:15:24.445Z",
-  "source": "Медвестник · Vademecum · CNews · iXBT · Ведомости · Фармвестник",
+  "updatedAt": "2026-12-25T07:43:11.090Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "В России создали первый отечественный медицинский 3D-биопринтер",
@@ -865,12 +865,6 @@
       "link": "https://www.cnews.ru/news/line/2026-11-25_uchenye_niu_vshe_sankt-peterburg",
       "source": "CNews",
       "pubDate": "2026-11-25T09:40:00.000Z"
-    },
-    {
-      "title": "Глава Novartis опроверг утверждения о победе ИИ над раком в ближайшие десять лет",
-      "link": "https://pharmvestnik.ru/content/news/glava-novartis-oproverg-utverjdeniya-o-pobede-ii-nad-rakom-blijaishie-desyat-let.html",
-      "source": "Фармвестник",
-      "pubDate": "2026-11-25T07:16:48.000Z"
     }
   ]
 }
