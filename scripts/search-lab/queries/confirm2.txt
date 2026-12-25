@@ -1,0 +1,76 @@
+# 확인용 문제(어려운 말투) — 틀린 문제를 들여다보지 않고 점수만 본다 (2026-12-25)
+행정 | 에둘러 | 하루에 얼마나 공부하면 되나 | blog:first-month-roadmap ; page:/guide/
+행정 | 에둘러 | 행정직도 인공지능 알아야 하나 | blog:why-study-ai ; faq:12
+간호 | 에둘러 | 경고음이 많아서 무시하게 돼요 | blog:alarm-fatigue ; faq:23 ; blog:ward-ai-monitoring
+간호 | 에둘러 | 베트남 환자에게 줄 설명서 번역 | blog:ai-translation-foreign
+행정 | 에둘러 | AI가 특정 환자를 차별할 수 있나 | blog:algorithmic-bias ; blog:ai-appointment-no-show
+간호 | 에둘러 | 환자가 기계 판단을 거부하면 | blog:automated-decision-rights
+행정 | 에둘러 | 통계표 더하기가 안 맞아요 | blog:ai-table-calculation ; tip:35
+행정 | 에둘러 | 제품 소개서의 퍼센트 숫자 보는 법 | blog:reading-ai-performance ; faq:2 ; faq:3
+행정 | 에둘러 | AI가 알려준 논문이 검색이 안 돼요 | blog:verifying-ai-generated-citations
+간호 | 에둘러 | 교대 근무 자동으로 짜 주는 프로그램 | blog:ai-nurse-schedule
+행정 | 에둘러 | 개인 아이디로 업무용 AI 써도 되나 | blog:ai-personal-enterprise-account
+간호 | 에둘러 | 뼈가 약해질 환자 예측 | blog:osteoporosis-risk
+행정 | 에둘러 | 의료정보 활용 동의 절차 논의 | blog:bioethics-committee ; faq:11
+행정 | 에둘러 | 인공지능 새 법 병원에 뭐가 달라지나 | blog:ai-basic-act-hospital ; blog:ai-basic-act-operator ; faq:28
+행정 | 에둘러 | 여러 회사 견적을 한눈에 정리 | blog:ai-compare-vendor
+행정 | 에둘러 | 내 기록은 연구에 쓰지 말라는 환자 | blog:pseudonymized-data-processing
+간호 | 에둘러 | 눈 사진으로 치매 알아내기 | blog:retinal-photo-dementia
+행정 | 에둘러 | 상담 로봇이랑 뭐가 다른 건지 | blog:hospital-ai-agent-vs-chatbot
+행정 | 에둘러 | 청구 영상 심사를 기계가 한다던데 | blog:hira-ai-imaging-claims ; blog:hira-realtime-ct-mri ; blog:hira-ai-review-plan ; faq:33
+행정 | 에둘러 | 새로 온 직원 교육용 책자 만들기 | blog:ai-draft-department-manual
+행정 | 에둘러 | 미국은 글 쓰는 AI 의료기기 어떻게 다루나 | blog:genai-medical-device-fda ; blog:fda-ai-model-disclosure
+간호 | 에둘러 | 여러 과 의사가 모여 정한 치료와 AI 답 비교 | blog:generative-ai-vs-multidisciplinary
+행정 | 에둘러 | 바뀐 법 직원들에게 알리는 자료 | blog:ai-drafting-staff-training
+행정 | 에둘러 | 차트는 환자 것인가 병원 것인가 | blog:medical-record-ownership
+행정 | 에둘러 | 대학병원이 실제로 AI에 시킨 일 | blog:staff-facing-ai-agent
+행정 | 에둘러 | 데이터를 모으지 않고 함께 학습 | blog:federated-learning
+간호 | 에둘러 | 우울하다고 챗봇에 털어놓는 환자 | blog:mental-health-generative-ai
+행정 | 에둘러 | 해외 허가 담당 직원이 줄었다 | blog:fda-staffing-gap
+간호 | 에둘러 | 다른 부위 찍다가 우연히 발견된 혹 | blog:neck-ct
+행정 | 에둘러 | 대기업이 병원 AI 만든다는데 믿을 만한가 | blog:general-it-firms
+간호 | 에둘러 | 퇴원 전에 불만 미리 알아채기 | blog:inpatient-feedback
+행정 | 에둘러 | 청구 도와주는 AI 정확도 | blog:claims-review-ai-856
+행정 | 에둘러 | 예측 프로그램 비용 청구했다가 점검 | blog:deterioration-ai-billing
+행정 | 에둘러 | 해킹 걱정돼서 보안 부서와 회의 | blog:hospital-security-meeting ; blog:nhis-ai-hacking
+행정 | 에둘러 | 시트 숨기기 해 둔 명단이 나가요 | blog:ai-upload-hidden-data ; faq:15
+행정 | 에둘러 | 블로그 광고 글 올리기 전에 | blog:hospital-ai-marketing ; faq:16
+행정 | 에둘러 | 클라우드에 환자 자료 올려도 되는 종류 | blog:generative-ai-patient-data-four ; faq:9
+간호 | 에둘러 | 인계 시간은 줄었는데 고칠 게 많아요 | blog:ai-nursing-handover-time ; faq:19
+간호 | 에둘러 | 야간에 알림 받으면 누가 가나 | blog:ward-ai-monitoring
+행정 | 에둘러 | 서버 다운됐을 때 병동 대응 | blog:hospital-ai-outage
+간호 | 에둘러 | 홈페이지 문의 답변 초안 | blog:ai-draft-reply
+간호 | 에둘러 | 집에 간 뒤에도 이어지는 간호 | blog:visiting-care-ai ; gov~퇴원환자 ; news~퇴원환자
+간호 | 에둘러 | 위험 신호를 놓친 비율 | blog:early-warning-ai-missed ; faq:27
+행정 | 에둘러 | 내년에 심평원 심사 어떻게 바뀌나 | blog:hira-ai-review-plan
+간호 | 에둘러 | 환자가 따지면 챗봇이 답을 바꿔요 | blog:ai-chatbot-patient-pushback ; faq:34
+처음 | 에둘러 | 왜 필요한지도 말해 줘야 하나 | tip:3
+처음 | 에둘러 | 유료 버전 뭐가 좋아요 | tip:9
+처음 | 에둘러 | 답이 너무 길어요 | tip:13
+처음 | 에둘러 | 대화가 길어지면 이상해져요 | tip:14
+처음 | 에둘러 | 내 말이 이해되는지 사람에게 먼저 확인 | tip:17
+처음 | 에둘러 | 출처 없는 문장은 비워 두기 | tip:18
+처음 | 에둘러 | 고치지 말고 조언만 | tip:19
+처음 | 에둘러 | 매번 소개 쓰기 귀찮아요 | tip:33
+처음 | 에둘러 | 날짜를 자꾸 틀려요 | tip:25
+처음 | 에둘러 | 진단이랑 처방에 챗GPT 쓰는 법이 있나 | faq:5
+행정 | 에둘러 | 병원에 AI가 몇 개 있는지 파악 | faq:14 ; blog:hospital-ai-inventory
+행정 | 에둘러 | 고장난 AI 멈추라고 할 사람 | faq:25 ; blog:hospital-ai-outage
+처음 | 에둘러 | 이름 지우고 누군지 모르게 | term:de-identification ; term:pseudonymization
+처음 | 에둘러 | 환자를 놓치지 않고 잡아내는 비율 | term:sensitivity
+처음 | 에둘러 | 의사 결정 도와주는 시스템 | term:cdss
+처음 | 에둘러 | 프로그램도 의료기기가 되나요 | term:samd
+처음 | 에둘러 | 강의만 보고 끝나요 | guide:2
+행정 | 에둘러 | 도입 심사할 때 볼 서류 목록 | page:/checklist/ ; series:proposal-review ; faq:1 ; check:main:2
+행정 | 에둘러 | 건강보험 안 되는 신기술 목록 | page:/portal/benefit/ ; pfaq:benefit:1
+행정 | 에둘러 | 새 사업 아이템 | page:/proposals/
+없음 | 없는주제 | 두통약 종류 | -
+없음 | 없는주제 | 간호조무사 자격증 | -
+없음 | 없는주제 | 피부과 레이저 가격 | -
+없음 | 없는주제 | 입원 준비물 | -
+없음 | 없는주제 | AI 작곡 프로그램 | -
+없음 | 없는주제 | 한의원 침 맞는 간격 | -
+없음 | 없는주제 | 진단서 발급 비용 | -
+없음 | 없는주제 | 변호사 상담 | -
+없음 | 없는주제 | 유아용 카시트 | -
+없음 | 없는주제 | 병원 이사장 월급 | -

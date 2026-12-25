@@ -1,0 +1,47 @@
+# 마지막 확인용 문제(어려운 말투) — 첫 버전과 마지막 버전에만 한 번씩 돌린다 (2026-12-25)
+행정 | 에둘러 | 의료 소프트웨어 관련 새 법 | blog:digital-medical-products-act
+행정 | 에둘러 | 이름 지운 자료를 업체에 넘길 때 | blog:sharing-data-with-ai-vendors
+간호 | 에둘러 | 광고에서는 잘 맞는다더니 우리 병원에선 안 맞아요 | blog:sepsis-ai-external ; faq:3
+행정 | 에둘러 | 그럴듯하게 틀리는 답 조심 | blog:generative-ai-hospital-work ; term:hallucination ; blog:verifying-ai-generated-citations
+행정 | 에둘러 | 예약해 놓고 안 오는 사람 | blog:ai-appointment-no-show
+행정 | 에둘러 | 설문에 적힌 글 요약 | blog:ai-patient-survey-free-text
+간호 | 에둘러 | 교육 자료 만들 때 넣으면 안 되는 내용 | blog:generative-ai-input-caution ; check:ai-draft-input
+간호 | 에둘러 | 뇌경색 환자 빨리 옮기기 | blog:stroke-ai-workflow
+간호 | 에둘러 | AI가 만든 교육 책자에 틀린 게 많아요 | blog:ai-education-material
+행정 | 에둘러 | 말로 하면 적어 주는 수술실 | blog:ai-voice-recognition
+행정 | 에둘러 | 국립병원은 언제부터 AI 쓰나 | blog:ai-basic-medicine-strategy
+행정 | 에둘러 | 공무원용 인공지능 사용 지침 | blog:public-sector-ai-guide
+행정 | 에둘러 | 우리 과 AI 약속 정하기 | blog:department-ai-usage-rules ; check:dept-ai-rules
+행정 | 에둘러 | 정부가 인정한 좋은 제조사 표시 | blog:ai-medical-device-excellent
+행정 | 에둘러 | 안전하다는 말의 근거 | blog:ai-safety-claim
+행정 | 에둘러 | 함수가 맞는지 어떻게 알아요 | blog:ai-excel-formula ; tip:35
+행정 | 에둘러 | 랜섬웨어 모의 훈련 | blog:nhis-ai-hacking-drill
+행정 | 에둘러 | 인공지능 담당 팀 새로 만들기 | blog:hospital-ai-tft
+간호 | 에둘러 | 남의 그림이나 글 안내문에 써도 되나 | blog:ai-patient-handout-source ; blog:ai-generated-images-copyright
+행정 | 에둘러 | 직원이 혼자 만든 프로그램 써도 되나 | blog:staff-built-ai-tools
+행정 | 에둘러 | 인력 몇 명분 절약했다는 보도 | blog:ai-time-saved
+간호 | 에둘러 | 119가 보낸 심장 검사 결과 | blog:ambulance
+간호 | 에둘러 | 다른 병원으로 보낼 때 쓰는 서류 | blog:ai-transfer-referral
+행정 | 에둘러 | 쓰고 있는 인공지능 목록 만들기 | blog:hospital-ai-inventory ; faq:14
+행정 | 에둘러 | 많이 쓰면 잘 쓰는 건가 | blog:ai-usage-count-target ; faq:22
+행정 | 에둘러 | 섬이나 시골 환자 원격 진료 | blog:underserved-area
+행정 | 에둘러 | 화상으로 진료하는 제도 시작 | blog:telemedicine-dec-24
+행정 | 에둘러 | 내 자료로 AI 훈련 안 시키게 설정 | blog:ai-training-off
+행정 | 에둘러 | 잘못되면 의사 책임인가 회사 책임인가 | faq:7
+처음 | 에둘러 | 보기 하나 보여 주면 잘해요 | tip:2
+처음 | 에둘러 | 순서대로 해 달라고 할 때 | tip:11
+처음 | 에둘러 | 대답이 별로면 어떻게 해요 | tip:26 ; faq:35 ; tip:20
+처음 | 에둘러 | 칭찬만 해서 평가가 안 돼요 | tip:36
+처음 | 에둘러 | 없는 병을 있다고 하는 실수 | term:false-positive
+처음 | 에둘러 | 누구 것인지 모르게 바꾼 정보 | term:pseudonymization ; term:de-identification
+처음 | 에둘러 | 남에게 설명해 보면 막혀요 | guide:3
+처음 | 에둘러 | 이 사이트에 연락하고 싶어요 | page:/contact/
+간호 | 에둘러 | 지친 간호사 쉬게 하는 프로그램 | proposal:burnout
+행정 | 에둘러 | 다음 달 학회 뭐 있나 | page:/events/
+없음 | 없는주제 | 무좀약 추천 | -
+없음 | 없는주제 | 요가 학원 | -
+없음 | 없는주제 | 산재 보상금 계산 | -
+없음 | 없는주제 | 라식 수술 후기 | -
+없음 | 없는주제 | 어린이집 대기 순번 | -
+없음 | 없는주제 | 세탁기 고장 | -
+없음 | 없는주제 | 치킨 배달 | -
