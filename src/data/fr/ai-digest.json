@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T07:17:46.180Z",
-  "source": "Le Monde·franceinfo·La Tribune·ZDNet France·France 24·Sud Ouest·Libération·Numerama·Ouest-France·Les Échos·DSIH·Silicon.fr·20 Minutes·Challenges·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-25T10:55:47.613Z",
+  "source": "Le Monde·franceinfo·La Tribune·ZDNet France·France 24·Sud Ouest·Challenges·Libération·Numerama·Ouest-France·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
       "title": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
@@ -73,6 +73,12 @@
       "link": "https://www.zdnet.fr/actualites/nouvelle-application-copilot-vous-avez-jusquau-31-decembre-pour-sauver-vos-donnees-et-ce-qui-va-disparaitre-510882.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-23T04:12:18.000Z"
+    },
+    {
+      "title": "Les jeunes diplômés frappés de plein fouet: l'IA bouleverse déjà le marché du travail, même les économistes en conviennent",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOeXB5TUtSVGRmN2FZcjRmeVZnX2lWRW50WWpjcllGUTg1cnhWYXlacWtLMjZxakg1VjNVeHp2UWZ4Z3BRWDlSSE40ZnlPSjVDLWRTT3MxWTI2WVd3Z01LNmZPSVdCVEpmRW9peVIxUmRoR00xUEVWVlNkeC1hRlhybDJuNG13NG11dktya1gzRXc2YkdmRE5sTk13R3JmUFdrdnBIRlg0MjMwQTdqQ1ZvWnIyV0FOMFZjUnNhYjhCcThDOTJ4R2k1US1LYnZQLUdmQWpKNS1OeHFIV1U2OEkyTHczendBY0RPVW5SbTVuU1FRYkE2S1VJUnlxQWp6dV9fOXFZWktldTE1Zw?oc=5",
+      "source": "Challenges",
+      "pubDate": "2026-12-22T17:26:00.000Z"
     },
     {
       "title": "Le géant allemand SAP veut racheter Pigment, pépite française de l’IA, pour renforcer la planification d’entreprise",
@@ -1335,15 +1341,15 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Recrutement, secrétariat, comptabilité : l'impact réel de l'IA sur l'emploi en France",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcElIZUp4eHNnR0JJZnd3RkhrNm9DOTBwZVhaRk1zVG0xdDVzenBMYzF2WUFhT3ZjUHVuWmRkMTFtNGNZT21hNVpCem1nR1FLcXBISEFjRk5LZWktelN0ZWRReWhqRmtFdmJTeEdDUXNaRVN4eTRrdFZBSWVuQy1XZjVSYjNnaFlXeUlKT2dHcnloa3RxZmJDNEhQRy1SN3NndWpMc2RKR3RSSEpLeHVHcjdzUWtTTFhEUXpoRXdFTWRWZFdZVW5NRXEzM3lHZw?oc=5",
-      "source": "La Tribune",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
       "source": "Ouest-France",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Recrutement, secrétariat, comptabilité : l'impact réel de l'IA sur l'emploi en France",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcElIZUp4eHNnR0JJZnd3RkhrNm9DOTBwZVhaRk1zVG0xdDVzenBMYzF2WUFhT3ZjUHVuWmRkMTFtNGNZT21hNVpCem1nR1FLcXBISEFjRk5LZWktelN0ZWRReWhqRmtFdmJTeEdDUXNaRVN4eTRrdFZBSWVuQy1XZjVSYjNnaFlXeUlKT2dHcnloa3RxZmJDNEhQRy1SN3NndWpMc2RKR3RSSEpLeHVHcjdzUWtTTFhEUXpoRXdFTWRWZFdZVW5NRXEzM3lHZw?oc=5",
+      "source": "La Tribune",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -1795,12 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNM2Q4NlhEQkNXbzRQanUycG9zNEVmb1ZuME9Uc0xveExSTTZCLUFaODV3dXF4aXZ4ZEdOZTYxd01sRThIMXhnWG5ScksydVFZeDZqeDBINS03UGxMVm1HeFM4UGxVNFlNRjBKd3ZHQ3FjZkk1XzdlSTlFNjdadmlKUkg1M2kxa1lINlZZX09DZ1NWbXBXRjBkY093YllzUFByazdwRFFUU3F3UXltWUF0TDdCZTNTNWlBbmRmeWxIaVZfMzBKbnVjZnpvZ3ZkMU5YTGdpSExETTFsRnNmbU1aOE53U1Y2WU1NMGNpSm1QM0JQYVhOd1NLVVpUQQ?oc=5",
       "source": "La Tribune",
       "pubDate": "2026-09-24T07:00:00.000Z"
-    },
-    {
-      "title": "La France veut préparer le monde du travail aux bouleversements de l’IA",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcFRlR2FoZWl2OEpvNVM5b3VLVzVQbVdfbXNCdm81aDBaR3VLeS1JeHNBa3ZPNWNDUjZJVG44ZU94TWdmMUcybmNXVEQxOFowNEQ0SXduZ3dQRjBDYUpGd0VON252NmtOYUN6SzRRMFhMdGpPWVQ1SzZlOEtTTUJZQ2d3M043Wjk5WjZaa0ExNVNMNTNsZ2M2R0o4Y3A5ZkItd2lNWUNjdkY0TjlEeDNITGVnaGZ6ZzlQcWFBYm1LczNKWDRPMjFCWHdwMFU1TXZTWXc?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-09-23T07:00:00.000Z"
     }
   ]
 }
