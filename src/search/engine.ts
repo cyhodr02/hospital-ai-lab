@@ -1,0 +1,478 @@
+// 사이트 검색 — 엔진 (2026-12-25)
+//
+// 서버 없이 브라우저 안에서 돈다. 새 라이브러리를 쓰지 않는다.
+//  1) add()로 글을 넣으면 낱말 색인을 만든다.
+//  2) search()가 검색어를 뜻 단위(개념)로 나눠 글마다 점수를 매긴다.
+// 말마다 다른 일(조사 떼기, 비슷한 말, 오타)은 언어 묶음(ko.ts)이 맡는다. 다른 언어판에 붙일 때는
+// 언어 묶음만 새로 만들면 된다.
+import type { DocType, SearchDoc } from './types.ts';
+
+export const FIELD = { title: 0, kw: 1, heads: 2, desc: 3, sum: 4, body: 5 } as const;
+const FIELDS = 6;
+/** 글 번호와 칸 번호를 한 수로 묶을 때 쓰는 자리 */
+const SLOT = 8;
+
+/** 낱말 사전. 낱말마다 '어느 글 어느 칸에 몇 번' 나오는지 적어 둔다. */
+export class Vocab {
+  words: string[] = [];
+  post: number[][] = [];
+  private ids = new Map<string, number>();
+  private blob = '\n';
+  private alt = '';
+  private starts: number[] = [];
+  private cache = new Map<string, { id: number; at: number }[]>();
+  private notes = new Map<string, unknown>();
+  private slow = new Map<string, { size: number; value: unknown }>();
+  private made = 0;
+  private toAlt: (s: string) => string;
+
+  constructor(toAlt: (s: string) => string) {
+    this.toAlt = toAlt;
+  }
+  id(word: string): number {
+    return this.ids.get(word) ?? -1;
+  }
+  has(word: string): boolean {
+    return this.ids.has(word);
+  }
+  put(word: string, code: number): number {
+    let id = this.ids.get(word);
+    if (id === undefined) {
+      id = this.words.length;
+      this.words.push(word);
+      this.post.push([]);
+      this.ids.set(word, id);
+    }
+    const p = this.post[id];
+    if (p.length && p[p.length - 2] === code) p[p.length - 1]++;
+    else p.push(code, 1);
+    return id;
+  }
+  /** 새로 들어온 낱말을 찾기용 긴 글자줄 뒤에 붙인다. */
+  private grow() {
+    if (this.made === this.words.length) return;
+    const add: string[] = [];
+    let at = this.blob.length;
+    for (let i = this.made; i < this.words.length; i++) {
+      this.starts.push(at);
+      add.push(this.words[i]);
+      at += this.words[i].length + 1;
+    }
+    const text = add.join('\n') + '\n';
+    this.blob += text;
+    this.alt = (this.alt || '\n') + this.toAlt(text);
+    this.made = this.words.length;
+    this.forget();
+  }
+  /** 낱말이 늘거나 시험에서 '처음 찾는 상태'로 되돌릴 때 */
+  forget() {
+    this.cache.clear();
+    this.notes.clear();
+  }
+  /** 같은 계산을 두 번 하지 않는다. keep이면 낱말 수가 바뀔 때까지 남긴다. */
+  remember<T>(key: string, make: () => T, keep = false): T {
+    this.grow();
+    if (keep) {
+      const had = this.slow.get(key);
+      if (had && had.size === this.words.length) return had.value as T;
+      const value = make();
+      this.slow.set(key, { size: this.words.length, value });
+      return value;
+    }
+    if (this.notes.has(key)) return this.notes.get(key) as T;
+    const value = make();
+    this.notes.set(key, value);
+    return value;
+  }
+  /** 이 글자들이 들어 있는 낱말을 모두 찾는다. at은 낱말 안에서의 위치. */
+  find(pattern: string, initials = false): { id: number; at: number }[] {
+    this.grow();
+    const key = (initials ? '~' : '') + pattern;
+    const hit = this.cache.get(key);
+    if (hit) return hit;
+    const out: { id: number; at: number }[] = [];
+    const src = initials ? this.alt : this.blob;
+    const s = this.starts;
+    let from = 0;
+    let last = -1;
+    for (;;) {
+      const p = src.indexOf(pattern, from);
+      if (p < 0) break;
+      from = p + 1;
+      let lo = 0;
+      let hi = s.length - 1;
+      while (lo < hi) {
+        const mid = (lo + hi + 1) >> 1;
+        if (s[mid] <= p) lo = mid;
+        else hi = mid - 1;
+      }
+      if (lo === last) continue;
+      last = lo;
+      out.push({ id: lo, at: p - s[lo] });
+    }
+    this.cache.set(key, out);
+    return out;
+  }
+}
+
+/** 찾을 말 하나. how: word = 낱말 규칙대로, start = 치다 만 말, initial = 초성 */
+export interface Alt {
+  p: string;
+  w: number;
+  how?: 'word' | 'start' | 'initial';
+}
+/** 검색어 속 뜻 하나와, 같은 뜻으로 볼 다른 말들 */
+export interface Concept {
+  label: string;
+  /** 순위에서의 무게(0이면 거의 무시) */
+  w: number;
+  alts: Alt[];
+  /** 여러 낱말이 모두 있어야 인정하는 다른 표현 */
+  all?: { w: number; of: Alt[][] }[];
+  /** '뉴스', '영상'처럼 종류를 가리키는 말 */
+  types?: DocType[];
+  /** 오타를 고쳐 찾은 말 */
+  fixed?: boolean;
+}
+export interface Analysis {
+  concepts: Concept[];
+  /** 자판이 바뀐 채 친 검색어를 되돌린 경우 */
+  retyped?: { from: string; to: string };
+  /** 글 종류별 가산 */
+  boost?: Partial<Record<DocType, number>>;
+  /** 이름이 딱 맞는지 볼 때 쓰는 붙여 쓴 검색어 */
+  exact: string[];
+}
+export interface Match {
+  q: number;
+  at: number;
+  len: number;
+}
+export interface LanguagePack {
+  normalize(s: string): string;
+  tokenize(s: string): string[];
+  /** 화면 강조용: 원래 글에서의 위치까지 함께 돌려준다 */
+  tokenizeWithPos(s: string): { w: string; map: number[] }[];
+  squeeze(s: string): string;
+  /** 색인용 두 번째 글자줄(한국어는 초성) */
+  shadow(s: string): string;
+  match(v: Vocab, alt: Alt): Map<number, Match>;
+  analyze(query: string, v: Vocab): Analysis;
+}
+
+export interface Params {
+  field: number[];
+  b: number[];
+  k: number;
+  gamma: number;
+  /** 본문에서만 나온 말의 믿음 정도 */
+  bodyTrust: number;
+  prior: Record<DocType, number>;
+  titleBonus: number;
+  exactBonus: number;
+  nearBonus: number;
+  typeBoost: number;
+  fresh: number;
+  absentIdf: number;
+  /** 이보다 낮으면 '딱 맞는 글을 찾지 못했습니다' */
+  good: number;
+  /** 이보다 낮으면 아예 보여 주지 않는다 */
+  floor: number;
+}
+export const DEFAULTS: Params = {
+  field: [5, 3, 2.5, 2, 1.8, 1],
+  b: [0.4, 0.2, 0.5, 0.4, 0.4, 0.7],
+  k: 3,
+  gamma: 1,
+  bodyTrust: 0.75,
+  prior: {
+    page: 1.1, blog: 1, tip: 1, faq: 1, term: 1.1, guide: 1, check: 1, series: 0.95, proposal: 1,
+    news: 0.6, event: 0.6, gov: 0.65, video: 0.6, paper: 0.6, benefit: 0.55,
+  },
+  titleBonus: 0.8,
+  exactBonus: 1.5,
+  nearBonus: 0.4,
+  typeBoost: 1.3,
+  fresh: 0.1,
+  absentIdf: 6,
+  good: 0.6,
+  floor: 0.3,
+};
+
+export interface Hit {
+  doc: SearchDoc;
+  score: number;
+  /** 검색어의 뜻이 얼마나 담겼는지(0~1) */
+  cover: number;
+}
+export interface SearchResult {
+  query: string;
+  hits: Hit[];
+  /** 딱 맞는 글이 있다고 볼 만한지 */
+  good: boolean;
+  counts: Partial<Record<DocType, number>>;
+  retyped?: { from: string; to: string };
+  fixed: { from: string; to: string }[];
+  /** 화면 강조용: 낱말 → 강조할 위치 */
+  marks: Map<string, Match>;
+}
+
+interface Evaluated {
+  c: Concept;
+  tf: Float32Array;
+  best: Float32Array;
+  title: Float32Array;
+  words: Map<number, Match>;
+  idf: number;
+  df: number;
+}
+
+export class SearchEngine {
+  docs: SearchDoc[] = [];
+  vocab: Vocab;
+  params: Params;
+  private pack: LanguagePack;
+  private at = new Map<string, number>();
+  private len: number[][] = Array.from({ length: FIELDS }, () => []);
+  private sum = new Array(FIELDS).fill(0);
+  private cnt = new Array(FIELDS).fill(0);
+  /** 제목·설명 등의 낱말 순서(가까이 붙어 나오는지 볼 때 쓴다) */
+  private seq: number[][][] = [];
+  private names = new Map<number, string[]>();
+
+  constructor(pack: LanguagePack, params: Params = DEFAULTS) {
+    this.pack = pack;
+    this.params = params;
+    this.vocab = new Vocab((s) => pack.shadow(s));
+  }
+
+  private index(i: number, field: number, text: string | undefined) {
+    if (!text) return;
+    const code = i * SLOT + field;
+    const seq: number[] = [];
+    for (const w of this.pack.tokenize(this.pack.normalize(text))) seq.push(this.vocab.put(w, code));
+    this.len[field][i] = (this.len[field][i] ?? 0) + seq.length;
+    this.sum[field] += seq.length;
+    this.cnt[field]++;
+    if (field !== FIELD.body) this.seq[i][field] = (this.seq[i][field] ?? []).concat(seq);
+  }
+
+  add(docs: SearchDoc[]) {
+    for (const d of docs) {
+      if (this.at.has(d.id)) continue;
+      const i = this.docs.length;
+      this.docs.push(d);
+      this.at.set(d.id, i);
+      this.seq.push([]);
+      this.index(i, FIELD.title, d.title);
+      this.index(i, FIELD.kw, [d.kw?.replace(/\|/g, ' '), d.src].filter(Boolean).join(' '));
+      this.index(i, FIELD.heads, d.heads?.join(' \n '));
+      this.index(i, FIELD.desc, d.desc);
+      this.index(i, FIELD.sum, d.sum);
+      if (d.body) this.index(i, FIELD.body, d.body.join(' \n '));
+    }
+  }
+  /** 본문은 나중에 따로 온다. 모르는 글의 본문은 버린다. */
+  addBody(id: string, body: string[]) {
+    const i = this.at.get(id);
+    if (i === undefined || this.docs[i].body) return;
+    this.docs[i].body = body;
+    this.index(i, FIELD.body, body.join(' \n '));
+  }
+
+  private tokensOf(alts: Alt[]): Map<number, Match> {
+    const out = new Map<number, Match>();
+    for (const a of alts) {
+      for (const [id, m] of this.pack.match(this.vocab, a)) {
+        const q = m.q * a.w;
+        const had = out.get(id);
+        if (!had || had.q < q) out.set(id, { q, at: m.at, len: m.len });
+      }
+    }
+    return out;
+  }
+
+  private spread(words: Map<number, Match>, scale: number, e: Evaluated) {
+    const p = this.params;
+    const n = this.docs.length;
+    const tf = new Float32Array(n);
+    for (const [id, m] of words) {
+      const post = this.vocab.post[id];
+      const q = m.q * scale;
+      for (let k = 0; k < post.length; k += 2) {
+        const i = Math.floor(post[k] / SLOT);
+        const f = post[k] % SLOT;
+        const avg = this.sum[f] / (this.cnt[f] || 1);
+        const norm = 1 - p.b[f] + (p.b[f] * (this.len[f][i] ?? 0)) / avg;
+        tf[i] += (p.field[f] * post[k + 1] * q) / norm;
+        const trust = q * (f === FIELD.body ? p.bodyTrust : 1);
+        if (trust > e.best[i]) e.best[i] = trust;
+        if (f <= FIELD.kw && q > e.title[i]) e.title[i] = q;
+      }
+    }
+    return tf;
+  }
+
+  private evaluate(c: Concept): Evaluated {
+    const n = this.docs.length;
+    const e: Evaluated = { c, tf: new Float32Array(n), best: new Float32Array(n), title: new Float32Array(n), words: new Map(), idf: 0, df: 0 };
+    e.words = this.tokensOf(c.alts);
+    e.tf = this.spread(e.words, 1, e) as Float32Array<ArrayBuffer>;
+    for (const group of c.all ?? []) {
+      const parts = group.of.map((alts) => {
+        const x: Evaluated = { c, tf: new Float32Array(n), best: new Float32Array(n), title: new Float32Array(n), words: this.tokensOf(alts), idf: 0, df: 0 };
+        x.tf = this.spread(x.words, group.w, x) as Float32Array<ArrayBuffer>;
+        return x;
+      });
+      let used = false;
+      for (let i = 0; i < n; i++) {
+        const t = Math.min(...parts.map((x) => x.tf[i]));
+        if (t <= 0) continue;
+        used = true;
+        if (t > e.tf[i]) e.tf[i] = t;
+        e.best[i] = Math.max(e.best[i], Math.min(...parts.map((x) => x.best[i])));
+        e.title[i] = Math.max(e.title[i], Math.min(...parts.map((x) => x.title[i])));
+      }
+      if (used) for (const x of parts) for (const [id, m] of x.words) if (!e.words.has(id)) e.words.set(id, m);
+    }
+    for (let i = 0; i < n; i++) if (e.best[i] >= 0.4) e.df++;
+    e.idf = e.df ? Math.log(1 + (n - e.df + 0.5) / (e.df + 0.5)) : this.params.absentIdf;
+    return e;
+  }
+
+  /** 이름이 딱 맞는지 볼 때 쓰는 다른 이름들 */
+  private namesOf(i: number): string[] {
+    let out = this.names.get(i);
+    if (!out) {
+      const d = this.docs[i];
+      const raw = [d.title];
+      if (d.type === 'page' || d.type === 'term') raw.push(...(d.kw ?? '').split('|'), ...d.title.split(/[()/]/));
+      out = [...new Set(raw.map((s) => this.pack.squeeze(s)).filter((s) => s.length > 1))];
+      this.names.set(i, out);
+    }
+    return out;
+  }
+
+  /** 검색어에서 나란히 있던 말이 글에서도 붙어 나오는 정도(0~1) */
+  private near(i: number, ev: Evaluated[]): number {
+    if (ev.length < 2) return 0;
+    let got = 0;
+    let all = 0;
+    for (let k = 0; k + 1 < ev.length; k++) {
+      const a = ev[k];
+      const b = ev[k + 1];
+      const w = a.idf * a.c.w + b.idf * b.c.w;
+      all += w;
+      if (!a.best[i] || !b.best[i]) continue;
+      let best = 0;
+      for (let f = 0; f < FIELD.body && best < 1; f++) {
+        const seq = this.seq[i][f];
+        if (!seq) continue;
+        let pa = -99;
+        let pb = -99;
+        for (let t = 0; t < seq.length; t++) {
+          if (a.words.has(seq[t])) pa = t;
+          if (b.words.has(seq[t])) pb = t;
+          const d = Math.abs(pa - pb);
+          if (pa >= 0 && pb >= 0 && d <= 3) best = Math.max(best, d <= 1 ? 1 : d === 2 ? 0.7 : 0.4);
+        }
+      }
+      got += w * best;
+    }
+    return all ? got / all : 0;
+  }
+
+  search(query: string, now = Date.now()): SearchResult {
+    const p = this.params;
+    const a = this.pack.analyze(query, this.vocab);
+    const empty: SearchResult = { query, hits: [], good: false, counts: {}, retyped: a.retyped, fixed: [], marks: new Map() };
+    if (!a.concepts.length) return empty;
+    const n = this.docs.length;
+    const ev = a.concepts.map((c) => this.evaluate(c));
+    const others = ev.some((e) => !e.c.types && e.c.w >= 0.5);
+
+    let total = 0;
+    for (const e of ev) total += e.idf * e.c.w;
+    if (!total) return empty;
+
+    const hits: { i: number; score: number; cover: number }[] = [];
+    for (let i = 0; i < n; i++) {
+      let base = 0;
+      let cover = 0;
+      let title = 0;
+      let typed = 1;
+      const d = this.docs[i];
+      for (const e of ev) {
+        const w = e.idf * e.c.w;
+        const kind = e.c.types && (e.c.types.includes(d.type) || (d.also && e.c.types.includes(d.also)));
+        if (kind && others) typed = p.typeBoost;
+        const best = kind ? Math.max(e.best[i], 0.9) : e.best[i];
+        if (e.tf[i]) base += (w * e.tf[i]) / (p.k + e.tf[i]);
+        cover += w * Math.min(1, best);
+        title += w * e.title[i];
+      }
+      if (!base) continue;
+      cover /= total;
+      title /= total;
+      let score = base * Math.pow(cover, p.gamma) * p.prior[d.type] * typed * (a.boost?.[d.type] ?? 1);
+      score *= 1 + p.titleBonus * title * title;
+      if (d.date && (d.type === 'news' || d.type === 'event' || d.type === 'gov')) {
+        const age = (now - Date.parse(d.date)) / 864e5;
+        score *= 1 + p.fresh * Math.max(0, 1 - age / 365);
+      }
+      hits.push({ i, score, cover });
+    }
+    hits.sort((x, y) => y.score - x.score);
+
+    // 앞선 후보만 더 꼼꼼히 본다: 이름이 딱 맞는지, 말이 붙어 나오는지.
+    const main = ev.filter((e) => e.c.w >= 0.3);
+    const top = hits.slice(0, 80);
+    for (const h of top) {
+      const names = this.namesOf(h.i);
+      if (a.exact.some((x) => names.includes(x))) {
+        h.score *= 1 + p.exactBonus;
+        h.cover = 1;
+      }
+      h.score *= 1 + p.nearBonus * this.near(h.i, main);
+    }
+    top.sort((x, y) => y.score - x.score || x.i - y.i);
+
+    const best = top.slice(0, 5).reduce((m, h) => Math.max(m, h.cover), 0);
+    const good = best >= p.good;
+    const cut = good ? Math.min(p.floor, best * 0.5) : p.floor;
+    const list = [...top, ...hits.slice(80)].filter((h) => h.cover >= cut);
+
+    const counts: SearchResult['counts'] = {};
+    for (const h of list) {
+      const t = this.docs[h.i].type;
+      counts[t] = (counts[t] ?? 0) + 1;
+    }
+    const marks = new Map<string, Match>();
+    for (const e of ev) for (const [id, m] of e.words) if (m.q >= 0.4 && e.c.w > 0.1) marks.set(this.vocab.words[id], m);
+    const fixed: SearchResult['fixed'] = [];
+    for (const e of ev) {
+      if (!e.c.fixed || !list.length) continue;
+      const i = list[0].i;
+      let pick = '';
+      let q = 0;
+      for (const alt of e.c.alts) {
+        for (const [id, m] of this.pack.match(this.vocab, alt)) {
+          if (m.q * alt.w > q && this.vocab.post[id].some((c, k) => k % 2 === 0 && Math.floor(c / SLOT) === i)) {
+            q = m.q * alt.w;
+            pick = alt.p;
+          }
+        }
+      }
+      if (pick) fixed.push({ from: e.c.label, to: pick });
+    }
+    return {
+      query,
+      hits: list.map((h) => ({ doc: this.docs[h.i], score: h.score, cover: h.cover })),
+      good: good && list.length > 0,
+      counts,
+      retyped: a.retyped,
+      fixed,
+      marks,
+    };
+  }
+}
