@@ -15,7 +15,7 @@ import { makeEngine, score, table } from './measure.mjs';
 
 const args = process.argv.slice(2);
 const opt = (n) => (args.includes(n) ? args[args.indexOf(n) + 1] : undefined);
-const sets = args.filter((a) => /^(auto-)?(tune|confirm|final)$|^(tune|confirm|final)2$|^tune3$/.test(a));
+const sets = args.filter((a) => /^(auto-)?(tune|confirm|final)$|^(tune|confirm|final)2$|^tune3$|^tune-none$/.test(a));
 const dir = path.resolve(opt('--engine') ?? path.join(ROOT, 'src/search'));
 if (args.includes('--show') && sets.some((s) => !s.includes('tune'))) throw new Error('확인용 문제는 하나씩 보지 않습니다. 점수만 봅니다.');
 

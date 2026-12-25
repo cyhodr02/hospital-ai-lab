@@ -4,7 +4,7 @@
 import type { DocType } from './types.ts';
 import type { Alt, Analysis, Concept, LanguagePack, Match, Sense, Vocab } from './engine.ts';
 import { distance, hangulToLatin, initials, isHangul, isSyllable, jongIndex, jungIndex, latinToHangul, parts, strokes, syllable } from './hangul.ts';
-import { ALSO, EMPTY_WORDS, KIND_WORDS, SPELLINGS, SYNONYMS, WEAK_VERBS, WEAK_WORDS } from './ko-words.ts';
+import { ALSO, EMPTY_WORDS, KIND_WORDS, REAL_WORDS, SPELLINGS, SYNONYMS, WEAK_VERBS, WEAK_WORDS } from './ko-words.ts';
 
 // ── 1. 같은 말의 다른 표기 ──
 const sameTo = new Map<string, string>();
@@ -394,6 +394,7 @@ const widen = (c: Concept, key: string) => {
 
 const EMPTY = new Set(EMPTY_WORDS.split(' '));
 const FAINT = new Set(WEAK_WORDS.split(' '));
+const REAL = new Set(REAL_WORDS.split(' '));
 const KIND = new Map(Object.entries(KIND_WORDS).map(([k, t]) => [k, t.split(' ') as DocType[]]));
 
 // ── 6. 붙여 쓴 말 나누기 ──
@@ -488,7 +489,7 @@ const known = (key: string) => nearby.has(key) || KIND.has(key);
 const CLEAR = /^(?:을|를|은|는|에서|에게|한테|으로|까지|부터|처럼|보다|마다|이라|라는|라고|입니|이다|이에|에는|에도|에만|에의|로는|로도|와는|과는|이나|이며|이란|들)/;
 
 /** 뜻이 옅은 한 글자 말에 조사가 붙은 꼴. 나이·내과·지도처럼 이름씨인 것과 가르려고 따로 적는다. */
-const HOLLOW = /^(?:것[이도과의]|때[도의]|수도|[제내]가|[나저그][도의와]|그가|법[이도의과]|다가|네가|거[가도의]|등[이의과도])$/;
+const HOLLOW = /^(?:것[이도과의]|때[도의]|수도|[제내]가|[나저그][도의와]|그가|다가|네가|거[가도의]|등[이의과도])$/;
 
 function hangulConcept(v: Vocab, w: string, last: boolean, alone: boolean): Concept[] {
   const stem = known(w) ? null : lemma(w);
@@ -508,6 +509,9 @@ function hangulConcept(v: Vocab, w: string, last: boolean, alone: boolean): Conc
   const cands = [w, ...strip(w).filter((s) => s.length > 1)];
   const clean = cands.slice(1).filter((x) => CLEAR.test(w.slice(x.length)) && JOSA.test(w.slice(x.length)) && nounness(v, x) >= 3).pop();
   if (clean && !known(w)) cands.unshift(clean);
+  // 바르게 쓴 말인데 사이트에 없으면, 비슷하게 생긴 다른 말로 바꾸지 않는다.
+  const real = cands.find((x) => REAL.has(x));
+  if (real && !known(real) && !evident(v, real)) return [{ label: real, w: 1, senses: [one(real)] }];
   const make = (label: string, senses: Sense[], weight = 1): Concept => {
     const c: Concept = { label, w: weight, senses };
     widen(c, label);
@@ -566,7 +570,7 @@ function hangulConcept(v: Vocab, w: string, last: boolean, alone: boolean): Conc
   // 앞부분만 아는 말(어미에 오타가 있거나 처음 보는 꼴)
   for (let k = w.length - 1; k >= 2 && w.length - k <= 3; k--) {
     const x = w.slice(0, k);
-    if (nounness(v, x) >= 3) return [make(x, [one(x)], 0.8)];
+    if (nounness(v, x) >= 3) return [make(x, [one(x, 0.6)], 0.8)];
   }
   // 끝내 모르는 말. 풀이말처럼 생겼으면 가볍게 본다.
   return [{ label: w, w: /(?:[요까다죠네]|는데|나요|니까|려고|해서|하면|으면|어서|아서)$/.test(w) && w.length > 2 ? 0.3 : 1, senses: [one(w)] }];
@@ -660,7 +664,9 @@ function analyze(query: string, v: Vocab): Analysis {
     }
     if (/^[ㅏ-ㅣ]+$/.test(w)) return;
     if (i > 0 && /^[\da-z]/.test(tokens[i - 1]) && JOSA.test(w)) return; // 3월+부터, 챗GPT+한테
-    if (EMPTY.has(w) || (i > 0 && helps(v, tokens[i - 1], w))) return push({ label: w, w: 0.05, senses: [one(w)], types: KIND.get(w) });
+    // '쓰는 법'의 법은 방법이고, 'AI 법'의 법은 법률이다.
+    const way = i > 0 && w[0] === '법' && tokens[i - 1].endsWith('는') && (w.length === 1 || JOSA.test(w.slice(1)));
+    if (EMPTY.has(w) || way || (i > 0 && helps(v, tokens[i - 1], w))) return push({ label: w, w: 0.05, senses: [one(w)], types: KIND.get(w) });
     if (FAINT.has(w)) return push({ label: w, w: 0.35, senses: [one(w)] });
     const bare = known(w) || pureNoun(v, w) ? undefined : strip(w).find((x) => x.length > 1 && JOSA.test(w.slice(x.length)) && (EMPTY.has(x) || FAINT.has(x)));
     if (bare) return push({ label: bare, w: EMPTY.has(bare) ? 0.05 : 0.35, senses: [one(bare)] });

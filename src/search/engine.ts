@@ -158,6 +158,11 @@ export interface Match {
   at: number;
   len: number;
 }
+/** 화면 강조용: 낱말의 어디를 칠할지, 검색어의 몇 번째 뜻인지, 그 뜻이 얼마나 무거운지 */
+export interface Mark extends Match {
+  c: number;
+  v: number;
+}
 export interface LanguagePack {
   normalize(s: string): string;
   tokenize(s: string): string[];
@@ -183,6 +188,8 @@ export interface Params {
   titleBonus: number;
   exactBonus: number;
   nearBonus: number;
+  /** 평소 부르는 말 한 줄에 검색어의 뜻이 함께 들어 있을 때 */
+  askBonus: number;
   typeBoost: number;
   fresh: number;
   absentIdf: number;
@@ -192,29 +199,33 @@ export interface Params {
   mix: number;
   /** 이보다 낮으면 '딱 맞는 글을 찾지 못했습니다' */
   good: number;
+  /** 검색어에 사이트 어디에도 없는 말이 섞여 있을 때의 기준 */
+  goodAbsent: number;
   /** 이보다 낮으면 아예 보여 주지 않는다 */
   floor: number;
 }
 export const DEFAULTS: Params = {
-  field: [6.66, 2.44, 1.95, 1.76, 1.43, 0.85, 2],
-  b: [0.39, 0.22, 0.49, 0.37, 0.39, 0.81, 0.2],
-  k: 3.79,
-  gamma: 0.68,
+  field: [8.1, 2.05, 1.74, 2.2, 1.24, 0.76, 2.12],
+  b: [0.39, 0.23, 0.49, 0.4, 0.39, 0.72, 0.21],
+  k: 3.48,
+  gamma: 0.72,
   bodyTrust: 0.69,
-  askTrust: 0.85,
+  askTrust: 0.97,
   prior: {
-    page: 1.21, blog: 1, tip: 1.22, faq: 1.12, term: 1.28, guide: 1, check: 0.84, series: 1.02, proposal: 1,
-    news: 0.62, event: 0.99, gov: 0.65, video: 0.71, paper: 0.56, benefit: 0.55,
+    page: 1.21, blog: 1, tip: 1.22, faq: 1.26, term: 1.25, guide: 1, check: 0.79, series: 1.2, proposal: 1,
+    news: 0.62, event: 0.74, gov: 0.91, video: 0.75, paper: 0.55, benefit: 0.55,
   },
-  titleBonus: 0.93,
+  titleBonus: 1.04,
   exactBonus: 1.5,
-  nearBonus: 0.39,
+  nearBonus: 0.45,
+  askBonus: 0.36,
   typeBoost: 1.06,
   fresh: 0.1,
   absentIdf: 5.9,
-  common: 0.52,
-  mix: 0.5,
+  common: 0.57,
+  mix: 0.46,
   good: 0.6,
+  goodAbsent: 0.7,
   floor: 0.3,
 };
 
@@ -232,8 +243,10 @@ export interface SearchResult {
   counts: Partial<Record<DocType, number>>;
   retyped?: { from: string; to: string };
   fixed: { from: string; to: string }[];
+  /** 사이트 어디에도 나오지 않는 말 */
+  absent: string[];
   /** 화면 강조용: 낱말 → 강조할 위치 */
-  marks: Map<string, Match>;
+  marks: Map<string, Mark>;
 }
 
 /** 뜻 하나를 모든 글에 대 본 결과 */
@@ -248,6 +261,8 @@ interface Evaluated {
   words: Map<number, Match>;
   /** 드문 정도 */
   idf: number;
+  /** 사이트 어디에도 없는 말 */
+  absent: boolean;
 }
 interface Slot {
   tf: Float32Array;
@@ -269,6 +284,8 @@ export class SearchEngine {
   private cnt = new Array(FIELDS).fill(0);
   /** 칸마다 낱말이 나온 순서(가까이 붙어 나오는지 볼 때 쓴다) */
   private seq: number[][][] = [];
+  /** 평소 부르는 말을 줄마다 나눈 것 */
+  private asks: number[][][] = [];
   private names = new Map<number, string[]>();
 
   constructor(pack: LanguagePack, params: Params = DEFAULTS) {
@@ -277,15 +294,17 @@ export class SearchEngine {
     this.vocab = new Vocab((s) => pack.shadow(s));
   }
 
-  private index(i: number, field: number, text: string | undefined) {
-    if (!text) return;
+  private index(i: number, field: number, text: string | undefined): number[] {
+    if (!text) return [];
     const code = i * SLOT + field;
     const seq: number[] = [];
     for (const w of this.pack.tokenize(this.pack.normalize(text))) seq.push(this.vocab.put(w, code));
     this.len[field][i] = (this.len[field][i] ?? 0) + seq.length;
     this.sum[field] += seq.length;
-    this.cnt[field]++;
-    this.seq[i][field] = (this.seq[i][field] ?? []).concat(seq);
+    const had = this.seq[i][field];
+    if (!had) this.cnt[field]++;
+    this.seq[i][field] = had ? [...had, -1, ...seq] : seq;
+    return seq;
   }
 
   add(docs: SearchDoc[]) {
@@ -300,7 +319,7 @@ export class SearchEngine {
       this.index(i, FIELD.heads, d.heads?.join(' \n '));
       this.index(i, FIELD.desc, d.desc);
       this.index(i, FIELD.sum, d.sum);
-      this.index(i, FIELD.ask, d.ask?.replace(/\|/g, ' \n '));
+      this.asks.push((d.ask?.split('|') ?? []).map((x) => this.index(i, FIELD.ask, x)));
       if (d.body) this.index(i, FIELD.body, d.body.join(' \n '));
     }
   }
@@ -397,8 +416,9 @@ export class SearchEngine {
   private evaluate(c: Concept): Evaluated {
     const p = this.params;
     const n = this.docs.length;
-    const e: Evaluated = { c, gain: new Float32Array(n), best: new Float32Array(n), title: new Float32Array(n), words: new Map(), idf: p.absentIdf };
+    const e: Evaluated = { c, gain: new Float32Array(n), best: new Float32Array(n), title: new Float32Array(n), words: new Map(), idf: p.absentIdf, absent: false };
     const got = c.senses.map((s) => ({ s, x: this.express(s) })).filter(({ x }) => x.df);
+    e.absent = !got.length;
     const idf = (df: number) => Math.log(1 + (n - df + 0.5) / (df + 0.5));
     // 검색어 그대로의 말이 사이트에 있으면 그 말의 드문 정도를, 없으면 비슷한 말 가운데 가장 드문 것을 기준으로 삼는다.
     const own = got.filter(({ s }) => s.w >= 0.99);
@@ -483,10 +503,21 @@ export class SearchEngine {
     return all ? got / all : 0;
   }
 
+  /** 평소 부르는 말 한 줄에 검색어의 뜻이 얼마나 함께 들어 있는지(0~1) */
+  private asked(i: number, ev: Evaluated[], total: number): number {
+    let best = 0;
+    for (const line of this.asks[i]) {
+      let got = 0;
+      for (const e of ev) got += e.idf * e.c.w * Math.max(0, ...line.map((id) => e.words.get(id)?.q ?? 0));
+      if (got > best) best = got;
+    }
+    return best / total;
+  }
+
   search(query: string, now = Date.now()): SearchResult {
     const p = this.params;
     const a = this.pack.analyze(query, this.vocab);
-    const empty: SearchResult = { query, hits: [], good: false, counts: {}, retyped: a.retyped, fixed: [], marks: new Map() };
+    const empty: SearchResult = { query, hits: [], good: false, counts: {}, retyped: a.retyped, fixed: [], absent: [], marks: new Map() };
     if (!a.concepts.length) return empty;
     const n = this.docs.length;
     const ev = a.concepts.map((c) => this.evaluate(c));
@@ -533,12 +564,14 @@ export class SearchEngine {
         h.score *= 1 + p.exactBonus;
         h.cover = 1;
       }
-      h.score *= 1 + p.nearBonus * this.near(h.i, main);
+      h.score *= (1 + p.nearBonus * this.near(h.i, main)) * (1 + p.askBonus * this.asked(h.i, ev, total) ** 2);
     }
     top.sort((x, y) => y.score - x.score || x.i - y.i);
 
     const best = top.slice(0, 5).reduce((m, h) => Math.max(m, h.cover), 0);
-    const good = best >= p.good;
+    // 뜻이 뚜렷한데 사이트 어디에도 없는 말
+    const absent = ev.filter((e) => e.absent && e.c.w >= 0.8 && !e.c.types).map((e) => e.c.label);
+    const good = best >= (absent.length ? p.goodAbsent : p.good);
     const cut = Math.min(p.floor, best * 0.5);
     const list = [...top, ...hits.slice(80)].filter((h) => h.cover >= cut);
 
@@ -547,8 +580,10 @@ export class SearchEngine {
       const t = this.docs[h.i].type;
       counts[t] = (counts[t] ?? 0) + 1;
     }
-    const marks = new Map<string, Match>();
-    for (const e of ev) for (const [id, m] of e.words) if (m.q >= 0.4 && e.c.w > 0.1) marks.set(this.vocab.words[id], m);
+    const marks = new Map<string, Mark>();
+    ev.forEach((e, c) => {
+      if (e.c.w > 0.1) for (const [id, m] of e.words) if (m.q >= 0.4) marks.set(this.vocab.words[id], { ...m, c, v: m.q * e.idf * e.c.w });
+    });
     const fixed: SearchResult['fixed'] = [];
     for (const e of ev) {
       if (!e.c.fixed || !list.length) continue;
@@ -564,6 +599,7 @@ export class SearchEngine {
       counts,
       retyped: a.retyped,
       fixed,
+      absent,
       marks,
     };
   }
