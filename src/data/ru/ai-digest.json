@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-24T22:50:59.430Z",
+  "updatedAt": "2026-12-25T07:15:23.260Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "От PostgreSQL до ИИ-агентов: что освоить разработчику, чтобы расти в профессии в новом году",
+      "link": "https://habr.com/ru/companies/otus/articles/1124866/?utm_campaign=1124866&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-25T07:06:47.000Z"
+    },
+    {
+      "title": "ИИ стал главным инструментом перемен в бизнесе: за год его доля выросла с 49% до 61%",
+      "link": "https://www.cnews.ru/news/line/2026-12-25_ii_stal_glavnym_instrumentom",
+      "source": "CNews",
+      "pubDate": "2026-12-25T07:03:00.000Z"
+    },
+    {
+      "title": "Документация для ИИ-агентов: llms.txt и Markdown-копии страниц на Docusaurus",
+      "link": "https://habr.com/ru/companies/tuna/articles/1124076/?utm_campaign=1124076&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-25T07:00:46.000Z"
+    },
+    {
+      "title": "Почему рендер Markdown от LLM в браузере ломает безопасность: URL-парсер, DOMPurify, утечка через картинки и стриминг",
+      "link": "https://habr.com/ru/articles/1124962/?utm_campaign=1124962&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-25T06:52:37.000Z"
+    },
+    {
+      "title": "«Алиса AI» научилась пользоваться «Яндекс Браузером» — от «Госуслуг» до оплаты счетов",
+      "link": "https://3dnews.ru/1153102/alisa-ai-nauchilas-upravlyat-yandeks-brauzerom",
+      "source": "3DNews",
+      "pubDate": "2026-12-25T06:50:00.000Z"
+    },
     {
       "title": "Илон Маск обещал выпустить «отличную игру, созданную ИИ» в этом году — у него осталась неделя",
       "link": "https://3dnews.ru/1153094/ilon-mask-obeshchal-vipustit-otlichnuyu-igru-sozdannuyu-ii-v-etom-godu-u-nego-ostalas-nedelya",
@@ -1771,36 +1801,6 @@
       "link": "https://3dnews.ru/1152600/openai-vzyala-revansh-posle-provala-gpt62-gpt63-astra-vorvalas-v-chislo-luchshih-iimodeley",
       "source": "3DNews",
       "pubDate": "2026-12-14T09:26:00.000Z"
-    },
-    {
-      "title": "Центр ИИ МГУ и компания «Сапран» заключили индустриальное партнёрство",
-      "link": "https://www.cnews.ru/news/line/2026-12-14_tsentr_ii_mgu_i_kompaniya_sapran",
-      "source": "CNews",
-      "pubDate": "2026-12-14T09:02:00.000Z"
-    },
-    {
-      "title": "HRlink расширяет применение ИИ в платформе управления опытом сотрудника",
-      "link": "https://www.cnews.ru/news/line/2026-12-14_hrlink_rasshiryaet_primenenie",
-      "source": "CNews",
-      "pubDate": "2026-12-14T08:20:00.000Z"
-    },
-    {
-      "title": "Полигон для ИИ-агента изнутри: изоляция, faketime, метрики и ночные прогоны",
-      "link": "https://habr.com/ru/companies/bitrix/articles/1119622/?utm_campaign=1119622&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-14T08:00:45.000Z"
-    },
-    {
-      "title": "Южноуральский бизнес в полтора раза чаще внедряет ИИ-инструменты в деловое общение",
-      "link": "https://www.cnews.ru/news/line/2026-12-14_yuzhnouralskij_biznes_v_poltora",
-      "source": "CNews",
-      "pubDate": "2026-12-14T07:57:00.000Z"
-    },
-    {
-      "title": "Ozon, «Лаборатория Касперского» и Positive Technologies рассказали, как ИИ изменил борьбу с киберугрозами в 2026 году",
-      "link": "https://www.cnews.ru/news/line/2026-12-14_ozonlaboratoriya_kasperskogo",
-      "source": "CNews",
-      "pubDate": "2026-12-14T07:44:00.000Z"
     }
   ]
 }
