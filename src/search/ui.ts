@@ -254,7 +254,7 @@ export function mount(form: HTMLFormElement, look: Look) {
       [text.all, ...look.groups.map((g) => g.name)].forEach((name, g) => {
         const c = g ? r.hits.filter((h) => within(h.doc, g)).length : n;
         if (!c) return;
-        const b = el('button', 'ss-group', name);
+        const b = el('button', 'ss-group', name + ' ');
         b.type = 'button';
         b.dataset.g = String(g);
         b.setAttribute('aria-pressed', String(g === group));

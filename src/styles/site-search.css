@@ -191,7 +191,7 @@ main.ss-on .hero {
   display: none;
 }
 .ss-group span {
-  margin-left: 0.4rem;
+  margin-left: 0.15rem;
   font-variant-numeric: tabular-nums;
   color: var(--color-muted);
 }
@@ -324,6 +324,20 @@ main.ss-on .hero {
   }
   .ss-try button:nth-of-type(n + 4) {
     display: none; /* 예시가 한 줄에 들어가게 */
+  }
+  /* 종류 단추는 한 줄에 두고 옆으로 밀어 본다. 자판이 올라와 있어도 첫 결과가 보이게. */
+  .ss-groups {
+    flex-wrap: nowrap;
+    margin-inline: -1.25rem;
+    padding: 3px 1.25rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .ss-groups::-webkit-scrollbar {
+    display: none;
+  }
+  .ss-group {
+    flex: none;
   }
 }
 /* 고대비 모드에서도 강조가 보이게 */
