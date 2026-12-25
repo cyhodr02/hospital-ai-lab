@@ -14,7 +14,8 @@ const sameRx = new RegExp(
     .map(([to, v]) => {
       sameTo.set(v.replace(/_/g, '').replace(/\?$/, ''), to);
       const body = v.replace(/_/g, '\\s?');
-      return /^[a-z]/.test(v) ? `(?<![a-z])${body}(?![a-z])` : body;
+      // 뒤돌아보기 (?<!)는 iOS 16.3 이하에서 검색 전체를 멈추게 하므로 쓰지 않는다.
+      return /^[a-z]/.test(v) ? `\\b${body}(?![a-z])` : body;
     })
     .join('|'),
   'g'

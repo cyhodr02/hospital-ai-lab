@@ -279,6 +279,9 @@ interface Slot {
   words: Map<number, Match>;
 }
 
+/** 다른 곳에서 제목과 링크만 모아 온 것 */
+const COLLECTED = new Set<DocType>(['news', 'event', 'gov', 'video', 'paper']);
+
 export class SearchEngine {
   docs: SearchDoc[] = [];
   vocab: Vocab;
@@ -467,12 +470,12 @@ export class SearchEngine {
     return false;
   }
 
-  /** 이름이 딱 맞는지 볼 때 쓰는 다른 이름들 */
+  /** 이름이 딱 맞는지 볼 때 쓰는 이름들. 모아 온 기사·영상은 뺀다(제목이 기관 이름뿐인 기사가 맨 앞에 서지 않게). */
   private namesOf(i: number): string[] {
     let out = this.names.get(i);
     if (!out) {
       const d = this.docs[i];
-      const raw = [d.title];
+      const raw = COLLECTED.has(d.type) ? [] : [d.title];
       if (d.type === 'page' || d.type === 'term') raw.push(...(d.kw ?? '').split('||')[0].split('|'), ...d.title.split(/[()/]/));
       out = [...new Set(raw.map((s) => this.pack.squeeze(s)).filter((s) => s.length > 1))];
       this.names.set(i, out);
