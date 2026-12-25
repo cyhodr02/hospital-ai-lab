@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T07:52:54.833Z",
-  "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · CBnews · デジタル庁 · 日経クロステック · 厚生労働省",
+  "updatedAt": "2026-12-25T10:28:42.992Z",
+  "source": "CBnews・厚生労働省・デジタル庁",
   "items": [
     {
       "title": "第7回先進的AI利活用アドバイザリーボードの開催情報や会議資料を掲載しました",
@@ -31,6 +31,12 @@
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
       "source": "ITmedia",
       "pubDate": "2026-12-25T03:00:00.000Z"
+    },
+    {
+      "title": "委託事業に係る不正アクセスによる個人情報の漏えいについて",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78392.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-12-25T00:00:00.000Z"
     },
     {
       "title": "令和８年度（令和７年度からの繰越分）医療提供体制施設整備交付金（３次募集）の交付額の内示について",
@@ -121,12 +127,6 @@
       "link": "https://www.mhlw.go.jp/stf/newpage_78150.html",
       "source": "厚生労働省",
       "pubDate": "2026-12-21T00:00:00.000Z"
-    },
-    {
-      "title": "委託事業に係る不正アクセスによる個人情報の漏えいについて",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78151.html",
-      "source": "厚生労働省",
-      "pubDate": "2026-12-18T00:00:00.000Z"
     },
     {
       "title": "介護サービス情報公表システム及び電子請求受付システムへの不正アクセス事案について",
@@ -559,13 +559,6 @@
       "link": "https://www.mhlw.go.jp/stf/shingi/0001210262_00106.html",
       "source": "厚生労働省",
       "pubDate": "2026-11-26T00:00:00.000Z"
-    },
-    {
-      "title": "医療機器の逆ザヤ「企業が認識するのは困難」-不採算要望につながらず ヒアリングで",
-      "link": "https://www.cbnews.jp/news/entry/20261125173440",
-      "source": "CBnews",
-      "pubDate": "2026-11-25T08:48:00.000Z",
-      "tier": "B"
     }
   ]
 }
