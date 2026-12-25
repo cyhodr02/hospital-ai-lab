@@ -255,11 +255,18 @@ function roots(w: string): string[] {
   }
   return [...out].filter((r) => conjugate(r).some(([f, e]) => w.startsWith(f) && AFTER[e].test(w.slice(f.length))));
 }
+/** 한 글자 줄기는 이름씨의 앞 글자와 헷갈리기 쉽다(아기 → 아다). 실제로 있는 것만 짐작한다. */
+const ONE_STEM = new Set(
+  '가 갈 감 갖 갚 걷 걸 겪 굳 굽 굶 긁 긋 길 깊 까 깎 깔 깨 꺼 꺾 꼬 꽂 꾸 끄 끊 끌 끓 끼 나 날 남 낫 낡 낮 낳 내 널 넓 넘 넣 녹 놀 놓 누 눕 늘 늙 늦 닦 달 닮 담 닿 대 덥 덮 데 돌 돋 돕 두 들 듣 따 떠 떨 떼 뚫 뛰 뜨 뜯 띄 막 말 맑 맞 맡 매 맵 맺 먹 멀 메 묶 묻 물 밀 믿 밝 밟 받 뱉 벌 벗 베 보 볶 부 불 붓 붙 비 빌 빗 빚 빠 빨 빼 뽑 뻗 사 살 삶 새 서 섞 세 솟 숨 쉬 쉽 싣 싫 심 싸 쌓 썩 썰 쏘 쏟 쓰 쓸 씹 씻 앉 알 앓 얇 얕 얹 얻 얼 엎 엮 열 오 옅 옮 울 웃 읊 읽 잃 입 잇 잊 자 작 잡 재 저 적 젊 접 젓 젖 졸 좁 주 죽 줄 줍 쥐 지 집 짓 짙 짜 짧 째 쪼 쫓 찌 찍 찢 차 찾 참 채 추 춥 취 치 켜 크 키 타 터 토 튀 트 파 팔 퍼 펴 푸 품 풀 피 해 헐 휘'.split(
+    ' '
+  )
+);
 /** 글에 가장 많이 나오는 줄기를 고른다. */
 function guessVerb(v: Vocab, w: string): string | null {
   let best: string | null = null;
   let most = 1;
   for (const r of roots(w)) {
+    if (r.length === 1 && !ONE_STEM.has(r)) continue;
     const n = match(v, { p: r, w: 1, how: 'verb' }).size;
     if (n > most || (n === most && n > 1 && best && r.length > best.length)) {
       best = r;

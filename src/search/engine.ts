@@ -201,6 +201,10 @@ export interface Params {
   good: number;
   /** 검색어에 사이트 어디에도 없는 말이 섞여 있을 때의 기준 */
   goodAbsent: number;
+  /** 그 글이 찾는 말을 이만큼은 비중 있게 다뤄야 한다(스치듯 적은 글은 빼려고) */
+  goodDepth: number;
+  /** 평소 부르는 말 한 줄에 뜻이 이만큼 모여 있으면 그것만으로 맞는 글로 본다 */
+  goodAsked: number;
   /** 이보다 낮으면 아예 보여 주지 않는다 */
   floor: number;
 }
@@ -226,6 +230,8 @@ export const DEFAULTS: Params = {
   mix: 0.46,
   good: 0.6,
   goodAbsent: 0.7,
+  goodDepth: 0.25,
+  goodAsked: 0.65,
   floor: 0.3,
 };
 
@@ -527,7 +533,7 @@ export class SearchEngine {
     for (const e of ev) total += e.idf * e.c.w;
     if (!total) return empty;
 
-    const hits: { i: number; score: number; cover: number }[] = [];
+    const hits: { i: number; score: number; cover: number; depth: number }[] = [];
     for (let i = 0; i < n; i++) {
       let base = 0;
       let cover = 0;
@@ -551,7 +557,7 @@ export class SearchEngine {
         const age = (now - Date.parse(d.date)) / 864e5;
         score *= 1 + p.fresh * Math.max(0, 1 - age / 365);
       }
-      hits.push({ i, score, cover });
+      hits.push({ i, score, cover, depth: base / total });
     }
     hits.sort((x, y) => y.score - x.score);
 
@@ -562,16 +568,21 @@ export class SearchEngine {
       const names = this.namesOf(h.i);
       if (a.exact.some((x) => names.includes(x))) {
         h.score *= 1 + p.exactBonus;
-        h.cover = 1;
+        h.cover = h.depth = 1;
       }
-      h.score *= (1 + p.nearBonus * this.near(h.i, main)) * (1 + p.askBonus * this.asked(h.i, ev, total) ** 2);
+      const asked = this.asked(h.i, ev, total);
+      if (asked >= p.goodAsked) h.depth = Infinity;
+      h.score *= (1 + p.nearBonus * this.near(h.i, main)) * (1 + p.askBonus * asked ** 2);
     }
     top.sort((x, y) => y.score - x.score || x.i - y.i);
 
-    const best = top.slice(0, 5).reduce((m, h) => Math.max(m, h.cover), 0);
+    const front = top.slice(0, 5);
+    const best = front.reduce((m, h) => Math.max(m, h.cover), 0);
     // 뜻이 뚜렷한데 사이트 어디에도 없는 말
     const absent = ev.filter((e) => e.absent && e.c.w >= 0.8 && !e.c.types).map((e) => e.c.label);
-    const good = best >= (absent.length ? p.goodAbsent : p.good);
+    // 앞선 글이 찾는 말을 고루 담고, 스치듯 적은 것이 아니라 어느 정도 다룬 글이어야 '딱 맞는 글이 있다'고 본다.
+    const need = absent.length ? p.goodAbsent : p.good;
+    const good = front.some((h) => h.depth === Infinity || (h.cover >= need && h.depth >= p.goodDepth));
     const cut = Math.min(p.floor, best * 0.5);
     const list = [...top, ...hits.slice(80)].filter((h) => h.cover >= cut);
 
