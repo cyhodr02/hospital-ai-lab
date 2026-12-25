@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-25T21:45:08.618Z",
+  "updatedAt": "2026-12-25T22:46:35.861Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 뉴시스 · 매일경제",
   "items": [
+    {
+      "title": "비아트리스 후원 '심혈관질환 헬스케어 생태계 포럼' 열려",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045834",
+      "source": "청년의사",
+      "pubDate": "2026-12-26T06:57:14.000Z"
+    },
+    {
+      "title": "\"GE 웃고 필립스 긴장\"…국산업체 '추격' 거셌다[의료기기 결산②]",
+      "link": "https://www.newsis.com/view/NISX20261225_0003923879",
+      "source": "뉴시스",
+      "pubDate": "2026-12-25T22:01:00.000Z"
+    },
     {
       "title": "\"인후염 아니였어?\"…AI, 타액으로 두경부암 진단[빠정예진]",
       "link": "https://www.newsis.com/view/NISX20261221_0003917689",
@@ -6375,20 +6387,6 @@
       "link": "https://www.newsis.com/view/NISX20261207_0003897954",
       "source": "뉴시스",
       "pubDate": "2026-12-06T23:47:30.000Z"
-    },
-    {
-      "title": "AI시대 변화하는 약국…약사의 새로운 역할 모색",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550788",
-      "source": "약사공론",
-      "pubDate": "2026-12-06T18:45:00.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "영국 MI6 국장 \"AI 전례 없는 위험 초래…중국과 위기 핫라인 구축해야\"",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218148",
-      "source": "AI타임스",
-      "pubDate": "2026-12-06T16:07:35.000Z"
     }
   ]
 }
