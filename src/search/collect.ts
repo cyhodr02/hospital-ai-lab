@@ -227,7 +227,7 @@ export function collectDocs(input: CollectInput): SearchDoc[] {
     add({ id: `faq:${i + 1}`, type: 'faq', title: f.question, url: `/faq/#q${i + 1}`, desc: lead(f.answer), body: [squeeze(f.answer)] })
   );
   (input.homeFaq ?? []).forEach((f, i) =>
-    add({ id: `homefaq:${i + 1}`, type: 'faq', title: f.q, url: '/#site-faq', desc: lead(f.a), body: [squeeze(f.a)] })
+    add({ id: `homefaq:${i + 1}`, type: 'faq', title: f.q, url: `/#site-faq-${i + 1}`, desc: lead(f.a), body: [squeeze(f.a)] })
   );
   for (const p of input.portalFaq) {
     p.faq.forEach((f, i) =>
@@ -235,9 +235,9 @@ export function collectDocs(input: CollectInput): SearchDoc[] {
         id: `pfaq:${p.path.replace(/^\/portal\/|\/$/g, '')}:${i + 1}`,
         type: 'faq',
         title: f.q,
-        url: p.path,
+        url: `${p.path}#pf-${i + 1}`,
         desc: lead(f.a),
-        kw: p.name,
+        src: p.name, // '자료의 출처는 어디인가요?'가 어느 화면 이야기인지 보이게
         body: [squeeze(f.a)],
       })
     );

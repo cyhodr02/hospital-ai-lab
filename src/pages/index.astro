@@ -22,6 +22,8 @@ import { tips } from '../data/tips';
 import { faqItems } from '../data/faq';
 import { homeFaq } from '../data/home-faq';
 import ViewCounts from '../components/ViewCounts.astro';
+import SiteSearchBox from '../components/SiteSearchBox.astro';
+import SiteSearchResults from '../components/SiteSearchResults.astro';
 
 // 마지막 업데이트일 = 마지막 커밋 날짜(빌드 시 자동 계산, 수동 갱신 불필요).
 // git 정보를 못 구하는 예외적 빌드 환경 대비 폴백만 둔다.
@@ -191,6 +193,8 @@ import '../styles/nt-home-ko.css';
           화려한 기술보다 근거가 분명하고 병원에서 실행할 수 있는지를 먼저 따져,
           행정·간호가 바로 읽을 수 있게 의료 AI를 기록합니다.
         </p>
+        <!-- 사이트 전체 검색(2026-12-25). 결과는 히어로 바로 아래 SiteSearchResults 자리에 나온다. -->
+        <SiteSearchBox />
         <div class="hero-actions">
           <a class="btn" href={withBase('/guide/')}>입문 가이드 시작하기</a>
           <a class="btn ghost" href={withBase('/about/')}>연구소 소개</a>
@@ -230,6 +234,8 @@ import '../styles/nt-home-ko.css';
       </div>
     </div>
   </section>
+
+  <SiteSearchResults />
 
     <!-- 입문 가이드 안내: 첫 방문자용 콘텐츠라 최상단에 배치 -->
   <section class="section">
@@ -380,8 +386,8 @@ import '../styles/nt-home-ko.css';
     )
   }
 
-  <!-- 사이트 자체에 대한 문답. /faq/ 의 제도 문답과 내용이 겹치지 않는다. -->
-  <section class="section">
+  <!-- 사이트 자체에 대한 문답. /faq/ 의 제도 문답과 내용이 겹치지 않는다. id는 검색 결과가 이 자리로 바로 오게 한다. -->
+  <section class="section" id="site-faq">
     <div class="container">
       <div class="section-head">
         <h2>이 사이트에 대해 자주 묻는 것</h2>
@@ -389,9 +395,9 @@ import '../styles/nt-home-ko.css';
       </div>
       <dl class="home-faq">
         {
-          homeFaq.map((f) => (
+          homeFaq.map((f, i) => (
             <>
-              <dt>{f.q}</dt>
+              <dt id={`site-faq-${i + 1}`}>{f.q}</dt>
               <dd>{f.a}</dd>
             </>
           ))
@@ -1240,6 +1246,7 @@ import '../styles/nt-home-ko.css';
     margin: 18px 0 0;
   }
   .home-faq dt {
+    scroll-margin-top: 5.5rem;
     font-weight: 700;
     color: var(--color-heading);
     margin-top: 22px;

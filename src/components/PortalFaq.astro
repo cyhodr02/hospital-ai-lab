@@ -13,9 +13,9 @@ const items = PORTAL_PAGES[page].faq;
   <h2 id="pf-h">자주 묻는 질문</h2>
   <dl>
     {
-      items.map((f) => (
+      items.map((f, i) => (
         <>
-          <dt>{f.q}</dt>
+          <dt id={`pf-${i + 1}`}>{f.q}</dt>
           <dd>{f.a}</dd>
         </>
       ))
@@ -23,12 +23,27 @@ const items = PORTAL_PAGES[page].faq;
   </dl>
 </section>
 
+<script is:inline>
+  // 검색 결과에서 온 주소(#pf-2)면 그 질문으로 간다. 위쪽 표가 나중에 채워지면서 질문이 아래로 밀려나므로,
+  // 사람이 화면을 움직이기 전까지(길어도 15초) 자리를 다시 맞춘다.
+  (function () {
+    var at = /^#pf-\d+$/.test(location.hash) && document.querySelector(location.hash);
+    if (!at || !window.ResizeObserver) return;
+    var watch = new ResizeObserver(function () { at.scrollIntoView({ behavior: 'instant' }); });
+    var stop = function () { watch.disconnect(); };
+    watch.observe(document.body);
+    ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(function (e) { addEventListener(e, stop, { once: true, passive: true }); });
+    setTimeout(stop, 15000);
+  })();
+</script>
+
 <style>
   .pf {
     max-width: 52rem;
     margin-top: 2rem;
   }
   .pf dt {
+    scroll-margin-top: 5.5rem;
     margin-top: 1rem;
     font-weight: 700;
     color: var(--color-heading);
