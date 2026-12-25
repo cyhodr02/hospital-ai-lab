@@ -143,5 +143,12 @@
     "sources": [
       "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
     ]
+  },
+  {
+    "question": "If an AI tool gives a wrong output on the ward, who is accountable for the patient’s care?",
+    "answer": "AIHGle 2.0 says healthcare professionals remain accountable for patient care and outcomes, while AI is a supportive tool (section 7.2.3). They should at least be able to recognise when the tool is not performing as expected (7.2.2). Organisations have duties too: they should train staff to detect adverse events, and contingency plans should include shutting the tool down and switching to a process without it (6.7.1). Check that your ward knows who can switch the tool off. This is general information, not legal advice.",
+    "sources": [
+      "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
+    ]
   }
 ]

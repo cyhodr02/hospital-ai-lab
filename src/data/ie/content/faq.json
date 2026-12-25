@@ -154,5 +154,13 @@
     "sources": [
       "https://publications.europa.eu/resource/celex/32016R0679"
     ]
+  },
+  {
+    "question": "If we receive patient data from another organisation for an AI tool, when must patients be told?",
+    "answer": "Article 14 of the GDPR covers personal data that did not come from the person directly. It asks for the information within a reasonable period, and at the latest within one month of obtaining the data. If the data is used to contact the person, or is to be disclosed to another recipient, the information is due by that first contact or disclosure if it comes earlier. There are exceptions, for example where the person already has the information. Ask your DPO which applies. This is general information, not legal advice.",
+    "sources": [
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
+      "https://www.dataprotection.ie/en/individuals/know-your-rights/right-be-informed-transparency-article-13-14-gdpr"
+    ]
   }
 ]

@@ -161,5 +161,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "If a data breach happens, does it matter what our hospital did afterwards?",
+    "answer": "Yes. Section 33(2) of the DPDP Act, 2023 lists what the Data Protection Board considers when it sets a penalty. The list includes the nature, gravity and duration of the breach, the type of personal data affected, whether it was repeated, and whether the organisation acted to mitigate the effects, and how timely and effective that action was. So keep a dated record of who did what, including your AI vendor. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]

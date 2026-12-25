@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-24T21:47:10.120Z",
+  "updatedAt": "2026-12-25T05:59:33.607Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 뉴시스 · 매일경제",
   "items": [
+    {
+      "title": "듣고 싶은 말 해주는 AI 의료상담…환자 안전은 뒷전?",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425131",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-25T10:30:03.000Z"
+    },
+    {
+      "title": "옥타브 CPO \"한국 산업 AI 경쟁력, 제조 현장에 있다\"",
+      "link": "https://zdnet.co.kr/view/?no=20261224223949",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-25T03:24:31.000Z"
+    },
+    {
+      "title": "월스트리트 출신 데이터 과학자의 도전…AI로 빅테크 뛰어넘었다",
+      "link": "https://zdnet.co.kr/view/?no=20261224183943",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-25T00:30:52.000Z"
+    },
     {
       "title": "심평원 약제조직 재편…소수미·김국희 전진배치, 관리·평가 연계 강화",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552144",
@@ -64,7 +82,7 @@
       "source": "e-의료정보",
       "pubDate": "2026-12-24T16:13:26.000Z",
       "popular": true,
-      "rank": 3
+      "rank": 2
     },
     {
       "title": "구글, '모델 스페셜라이저' 공개…비전문가도 자체 데이터로 LLM 조정",
@@ -82,7 +100,9 @@
       "title": "동아에스티, 릴리와 AI 신약개발 협업···'튠랩' 참여",
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416754",
       "source": "메디칼업저버",
-      "pubDate": "2026-12-24T13:53:11.000Z"
+      "pubDate": "2026-12-24T13:53:11.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "고대보건대학원, 헬스케어퓨처포럼 최고위 과정 5기 수료식 개최",
@@ -132,7 +152,9 @@
       "title": "루닛, MSCI ESG 평가에서 ‘AA’ 등급 획득…의료 AI 최고 레벨",
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416724",
       "source": "메디칼업저버",
-      "pubDate": "2026-12-24T11:18:53.000Z"
+      "pubDate": "2026-12-24T11:18:53.000Z",
+      "popular": true,
+      "rank": 8
     },
     {
       "title": "분당차병원, 첫 상급종병 진입…중증질환 진료 경쟁력 강화",
@@ -200,7 +222,9 @@
       "title": "루닛, MSCI ESG 평가서 리더기업 등급 ‘AA’ 획득",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244049",
       "source": "라포르시안",
-      "pubDate": "2026-12-24T09:17:30.000Z"
+      "pubDate": "2026-12-24T09:17:30.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "금보원, '금융보안 수준 진단' 확대...프레임워크 고도화",
@@ -6371,28 +6395,6 @@
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045243",
       "source": "청년의사",
       "pubDate": "2026-12-06T07:01:48.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "심평원, 제10회 보건의료 빅데이터 미래포럼 개최",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253717",
-      "source": "병원신문",
-      "pubDate": "2026-12-06T06:48:12.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "\"허가나면 뭐하나\"…'낮은수가' 울고싶은 의료AI",
-      "link": "https://www.newsis.com/view/NISX20261204_0003896142",
-      "source": "뉴시스",
-      "pubDate": "2026-12-06T02:01:00.000Z"
-    },
-    {
-      "title": "[한양대병원] AI 전문가 부트캠프 성과 발표회 개최",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253714",
-      "source": "병원신문",
-      "pubDate": "2026-12-05T21:27:00.000Z",
       "popular": true,
       "rank": 3
     }

@@ -153,5 +153,12 @@
     "sources": [
       "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
     ]
+  },
+  {
+    "question": "Faut-il vérifier l’assurance du fournisseur avant d’acheter un outil d’IA ?",
+    "answer": "Le guide HAS-CNIL de novembre 2026 le prévoit (fiche 2.2.1). L’établissement s’assure que le fournisseur dispose d’une assurance adaptée à ses activités et couvrant les risques liés à l’outil. Il peut lui demander une attestation en cours de validité et des informations sur l’étendue des garanties. Il s’assure aussi que les utilisateurs ont vérifié que leur propre assurance couvre l’utilisation de ces outils dans leur activité. Demandez l’attestation avant le début de l’essai. Il s’agit d’une information générale, pas d’un conseil juridique.",
+    "sources": [
+      "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
+    ]
   }
 ]
