@@ -71,7 +71,7 @@ const normalizeQuery = (s: string) =>
 // ── 2. 조사와 어미 ──
 /** 이름씨 뒤에 바로 붙는 조사 */
 const JOSA =
-  /^(?:에서|에게서|에게|한테|께|까지|부터|처럼|보다|마다|조차|마저|밖에|만큼|대로|로서|으로서|로써|으로써|라도|이라도|라는|이라는|라고|이라고|라면|이라면|라서|이라서|이란|란|이나|나|이랑|랑|이며|며|이고|고|이든|든|이자|인데|인지|인가|인|이다|이었다|였다|이었습니다|였습니다|입니다|입니까|이에요|예요|이죠|죠|이지만|지만|이므로|므로|으로|로|과|와|에|의|이|가|은|는|을|를|도|만)(?:은|는|도|만|의|을|를|이|가|에|로|으로|과|와|요|이다|입니다|에서|까지|부터)?$/;
+  /^(?:에서|에선|에게서|에게|에겐|한테|한텐|께서|께|엔|론|으론|까지|부터|처럼|보다|마다|조차|마저|밖에|만큼|대로|로서|으로서|로써|으로써|라도|이라도|라는|이라는|라고|이라고|라면|이라면|라서|이라서|이란|란|이나|나|이랑|랑|이며|며|이고|고|이든|든|이자|인데|인지|인가|인|이다|이었다|였다|이었습니다|였습니다|입니다|입니까|이에요|예요|이죠|죠|이지만|지만|이므로|므로|으로|로|과|와|에|의|이|가|은|는|을|를|도|만)(?:은|는|도|만|의|을|를|이|가|에|로|으로|과|와|요|이다|입니다|에서|까지|부터)?$/;
 /** 조사와, 이름씨 뒤에 붙는 짧은 뒷말(부서별, 병원용, 환자들) */
 const PARTICLE = new RegExp(`^(?:들)?(?:(?:일|뿐|별|용|상|간|등|측|당|씩|쯤|님)(?:은|는|도|만|의|을|를|이|가|에|로|으로|과|와|이다|입니다|에서|까지|부터)?|${JOSA.source.slice(1, -1)})?$`);
 const VERBAL = /^(?:하|한|할|함|합|해|했|하였|되|된|될|됨|됩|돼|됐|시키|시킨|시킬|시킴|시켜|시켰|받|드리|드린|드릴|드려|당하|당한|당해|스러|스럽|로운|적)[가-힣]{0,5}$/;
@@ -611,6 +611,17 @@ function retype(raw: string, v: Vocab): string | null {
   return changed ? out.join(' ') : null;
 }
 
+/** 앞말을 거들 뿐인 풀이말인지(보여 주기, 꺼 버려요, 믿을 만해). '갱신 주기'처럼 앞말이 이름씨면 아니다. */
+const HELPER = new Set(['주', '보', '두', '놓', '버리', '내', '드리', '가', '오', '있', '지']);
+function helps(v: Vocab, prev: string, w: string): boolean {
+  if (!isHangul(prev) || !isHangul(w)) return false;
+  const [, vowel, end] = parts(prev[prev.length - 1]);
+  if (end || ![...'ㅏㅓㅕㅐㅘㅝㅙ'].some((x) => jungIndex(x) === vowel)) return false;
+  const stem = lemma(w);
+  if (!stem || !HELPER.has(stem)) return false;
+  return prev.length === 1 ? lemma(prev) !== null : !known(prev) && !pureNoun(v, prev) && (lemma(prev) !== null || guessVerb(v, prev) !== null);
+}
+
 function analyze(query: string, v: Vocab): Analysis {
   let raw = query.normalize('NFC').trim().slice(0, 80);
   const out: Analysis = { concepts: [], exact: [] };
@@ -649,8 +660,10 @@ function analyze(query: string, v: Vocab): Analysis {
     }
     if (/^[ㅏ-ㅣ]+$/.test(w)) return;
     if (i > 0 && /^[\da-z]/.test(tokens[i - 1]) && JOSA.test(w)) return; // 3월+부터, 챗GPT+한테
-    if (EMPTY.has(w)) return push({ label: w, w: 0.05, senses: [one(w)], types: KIND.get(w) });
+    if (EMPTY.has(w) || (i > 0 && helps(v, tokens[i - 1], w))) return push({ label: w, w: 0.05, senses: [one(w)], types: KIND.get(w) });
     if (FAINT.has(w)) return push({ label: w, w: 0.35, senses: [one(w)] });
+    const bare = known(w) || pureNoun(v, w) ? undefined : strip(w).find((x) => x.length > 1 && JOSA.test(w.slice(x.length)) && (EMPTY.has(x) || FAINT.has(x)));
+    if (bare) return push({ label: bare, w: EMPTY.has(bare) ? 0.05 : 0.35, senses: [one(bare)] });
     if (isHangul(w)) {
       if (w.length > 1) return push(...hangulConcept(v, w, last, alone));
       const stem = nearby.has(w) ? null : lemma(w);

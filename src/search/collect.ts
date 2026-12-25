@@ -7,6 +7,7 @@
 // 넣지 않는 것: 초안(draft: true), 관리자·로그인·가입·수신거부 화면, 비공개·noindex 화면
 // (강의노트, AI로 만든 앱, 자료 수집 전인 비급여 비교). astro.config.mjs의 사이트맵 규칙과 같다.
 import type { DocType, SearchDoc } from './types.ts';
+import { ASKS } from './asks.ts';
 
 export interface PostInput {
   id: string;
@@ -179,6 +180,7 @@ const aliases = (reading?: string) =>
 export function collectDocs(input: CollectInput): SearchDoc[] {
   const docs: SearchDoc[] = [];
   const add = (d: SearchDoc) => {
+    d.ask = ASKS[d.id.replace(/^blog:\d{4}-\d\d-\d\d-/, 'blog:')];
     for (const k of Object.keys(d) as (keyof SearchDoc)[]) {
       const v = d[k];
       if (v === undefined || v === '' || (Array.isArray(v) && v.length === 0)) delete d[k];

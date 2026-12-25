@@ -7,8 +7,8 @@
 // 언어 묶음만 새로 만들면 된다.
 import type { DocType, SearchDoc } from './types.ts';
 
-export const FIELD = { title: 0, kw: 1, heads: 2, desc: 3, sum: 4, body: 5 } as const;
-const FIELDS = 6;
+export const FIELD = { title: 0, kw: 1, heads: 2, desc: 3, sum: 4, body: 5, ask: 6 } as const;
+const FIELDS = 7;
 /** 글 번호와 칸 번호를 한 수로 묶을 때 쓰는 자리 */
 const SLOT = 8;
 
@@ -177,6 +177,8 @@ export interface Params {
   gamma: number;
   /** 본문에서만 나온 말의 믿음 정도 */
   bodyTrust: number;
+  /** 평소 부르는 말(asks.ts)에서만 나온 말의 믿음 정도 */
+  askTrust: number;
   prior: Record<DocType, number>;
   titleBonus: number;
   exactBonus: number;
@@ -194,11 +196,12 @@ export interface Params {
   floor: number;
 }
 export const DEFAULTS: Params = {
-  field: [6.66, 2.44, 1.95, 1.76, 1.43, 0.85],
-  b: [0.39, 0.22, 0.49, 0.37, 0.39, 0.81],
+  field: [6.66, 2.44, 1.95, 1.76, 1.43, 0.85, 2],
+  b: [0.39, 0.22, 0.49, 0.37, 0.39, 0.81, 0.2],
   k: 3.79,
   gamma: 0.68,
   bodyTrust: 0.69,
+  askTrust: 0.85,
   prior: {
     page: 1.21, blog: 1, tip: 1.22, faq: 1.12, term: 1.28, guide: 1, check: 0.84, series: 1.02, proposal: 1,
     news: 0.62, event: 0.99, gov: 0.65, video: 0.71, paper: 0.56, benefit: 0.55,
@@ -297,6 +300,7 @@ export class SearchEngine {
       this.index(i, FIELD.heads, d.heads?.join(' \n '));
       this.index(i, FIELD.desc, d.desc);
       this.index(i, FIELD.sum, d.sum);
+      this.index(i, FIELD.ask, d.ask?.replace(/\|/g, ' \n '));
       if (d.body) this.index(i, FIELD.body, d.body.join(' \n '));
     }
   }
@@ -306,6 +310,10 @@ export class SearchEngine {
     if (i === undefined || this.docs[i].body) return;
     this.docs[i].body = body;
     this.index(i, FIELD.body, body.join(' \n '));
+  }
+
+  private trust(f: number): number {
+    return f === FIELD.body ? this.params.bodyTrust : f === FIELD.ask ? this.params.askTrust : 1;
   }
 
   /** 한 자리에 올 수 있는 꼴들을 모든 글에서 찾는다. */
@@ -329,7 +337,7 @@ export class SearchEngine {
         const avg = this.sum[f] / (this.cnt[f] || 1);
         const norm = 1 - p.b[f] + (p.b[f] * (this.len[f][i] ?? 0)) / avg;
         out.tf[i] += (p.field[f] * post[k + 1] * m.q) / norm;
-        const trust = m.q * (f === FIELD.body ? p.bodyTrust : 1);
+        const trust = m.q * this.trust(f);
         if (trust > out.best[i]) out.best[i] = trust;
         if (f <= FIELD.kw && m.q > out.title[i]) out.title[i] = m.q;
         out.where[i] |= 1 << f;
@@ -357,7 +365,7 @@ export class SearchEngine {
           if (!count) continue;
           const avg = this.sum[f] / (this.cnt[f] || 1);
           out.tf[i] += (p.field[f] * count * q) / (1 - p.b[f] + (p.b[f] * (this.len[f][i] ?? 0)) / avg);
-          out.best[i] = Math.max(out.best[i], q * (f === FIELD.body ? p.bodyTrust : 1));
+          out.best[i] = Math.max(out.best[i], q * this.trust(f));
           if (f <= FIELD.kw) out.title[i] = Math.max(out.title[i], q);
           out.where[i] |= 1 << f;
         }
@@ -458,8 +466,8 @@ export class SearchEngine {
       all += w;
       if (!a.best[i] || !b.best[i]) continue;
       let best = 0;
-      for (let f = 0; f < FIELD.body && best < 1; f++) {
-        const seq = this.seq[i][f];
+      for (let f = 0; f < FIELDS && best < 1; f++) {
+        const seq = f === FIELD.body ? undefined : this.seq[i][f];
         if (!seq) continue;
         let pa = -99;
         let pb = -99;
@@ -531,7 +539,7 @@ export class SearchEngine {
 
     const best = top.slice(0, 5).reduce((m, h) => Math.max(m, h.cover), 0);
     const good = best >= p.good;
-    const cut = good ? Math.min(p.floor, best * 0.5) : p.floor;
+    const cut = Math.min(p.floor, best * 0.5);
     const list = [...top, ...hits.slice(80)].filter((h) => h.cover >= cut);
 
     const counts: SearchResult['counts'] = {};

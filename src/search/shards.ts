@@ -38,6 +38,7 @@ function toRow(d: SearchDoc): Row {
     d.heads ?? null,
     d.also ? TYPES.indexOf(d.also) : null,
     d.id === plainId(d) ? null : d.id,
+    d.ask ?? null,
   ]);
 }
 
@@ -54,6 +55,7 @@ export function fromRows(rows: Row[]): SearchDoc[] {
     if (r[7]) d.sum = r[7] as string;
     if (r[8]) d.heads = r[8] as string[];
     if (r[9] !== undefined && r[9] !== null) d.also = TYPES[r[9] as number];
+    if (r[11]) d.ask = r[11] as string;
     return d;
   });
 }

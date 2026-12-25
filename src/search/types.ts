@@ -34,6 +34,8 @@ export interface SearchDoc {
   src?: string;
   /** 화면에 보이지 않는 찾기용 낱말. 메뉴와 용어에서는 다른 이름을 |로 나눠 적고, || 뒤에는 분류 이름을 적는다. */
   kw?: string;
+  /** 사람들이 평소에 부를 만한 말(asks.ts). 화면에 보이지 않는다. */
+  ask?: string;
   /** 글의 핵심 요약 */
   sum?: string;
   /** 본문 소제목 */

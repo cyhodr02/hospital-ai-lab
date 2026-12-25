@@ -1,8 +1,8 @@
 // 검색 시험용: 시험 문제를 돌려 점수를 낸다 (2026-12-25)
 //   node scripts/search-lab/run.mjs tune --show        틀린 문제를 하나씩 본다(조정용에만 쓴다)
 //   node scripts/search-lab/run.mjs confirm            점수만 본다
-//   묶음: tune tune2 auto-tune | confirm confirm2 auto-confirm | final final2 auto-final
-//   (이름만: 손으로 만든 문제, 2: 에둘러 묻는 어려운 문제, auto: 제목에서 자동으로 만든 변형)
+//   묶음: tune tune2 tune3 auto-tune | confirm confirm2 auto-confirm | final final2 auto-final
+//   (이름만: 손으로 만든 문제, 2·3: 에둘러 묻는 어려운 문제, auto: 제목에서 자동으로 만든 변형)
 //   --engine <폴더>   다른 버전의 엔진으로 잰다(그 폴더에 engine.ts, ko.ts 등이 있어야 한다)
 //   --log <메모>      점수를 scores.jsonl에 한 줄 남긴다
 import fs from 'node:fs';
@@ -15,7 +15,7 @@ import { makeEngine, score, table } from './measure.mjs';
 
 const args = process.argv.slice(2);
 const opt = (n) => (args.includes(n) ? args[args.indexOf(n) + 1] : undefined);
-const sets = args.filter((a) => /^(auto-)?(tune|confirm|final)$|^(tune|confirm|final)2$/.test(a));
+const sets = args.filter((a) => /^(auto-)?(tune|confirm|final)$|^(tune|confirm|final)2$|^tune3$/.test(a));
 const dir = path.resolve(opt('--engine') ?? path.join(ROOT, 'src/search'));
 if (args.includes('--show') && sets.some((s) => !s.includes('tune'))) throw new Error('확인용 문제는 하나씩 보지 않습니다. 점수만 봅니다.');
 
