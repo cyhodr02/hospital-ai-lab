@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-25T10:53:02.446Z",
+  "updatedAt": "2026-12-25T14:52:14.232Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Как связаны сжатие данных и обобщение в нейросетях",
+      "link": "https://habr.com/ru/articles/1125228/?utm_campaign=1125228&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-25T14:26:27.000Z"
+    },
+    {
+      "title": "Как мы посчитали, окупается ли ИИ-разработчик: методика DevCost на примере разработки ПО для тестирования",
+      "link": "https://habr.com/ru/articles/1125176/?utm_campaign=1125176&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-25T13:11:44.000Z"
+    },
+    {
+      "title": "Мониторинг кода «1С» с историей проверок стал доступен на всех тарифах Metrika42 Cloud для оперативной ИИ-диагностики",
+      "link": "https://www.cnews.ru/news/line/2026-12-25_monitoring_koda_1s_s_istoriej",
+      "source": "CNews",
+      "pubDate": "2026-12-25T12:25:00.000Z"
+    },
+    {
+      "title": "Акции Xerox пошли вверх ракетой. Мир возвращается к бумажным документам – за цифровыми шпионят нейросети",
+      "link": "https://www.cnews.ru/news/top/2026-12-25_elektronnyj_dokumentooborot",
+      "source": "CNews",
+      "pubDate": "2026-12-25T12:07:00.000Z"
+    },
+    {
+      "title": "Claude легко перекладывает JSON'ы, но плывёт на LLM-автоматизации: как AQVEN учит агента собирать AI workflow пачками",
+      "link": "https://habr.com/ru/articles/1125102/?utm_campaign=1125102&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-25T11:15:49.000Z"
+    },
     {
       "title": "Минцифры рассмотрит обнуление НДС на удалённый доступ к ИИ‑платформам",
       "link": "https://habr.com/ru/articles/1125048/?utm_campaign=1125048&utm_source=habrahabr&utm_medium=rss",
@@ -1771,36 +1801,6 @@
       "link": "https://habr.com/ru/articles/1119910/?utm_campaign=1119910&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-14T13:33:35.000Z"
-    },
-    {
-      "title": "Научные работы про ИИ, агентов и все такое. Октябрь-2026: память, модели и агенты",
-      "link": "https://habr.com/ru/companies/ru_mts/articles/1112342/?utm_campaign=1112342&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-14T13:12:14.000Z"
-    },
-    {
-      "title": "Google DeepMind разработала нейросети для снижения перегрузки электросетей за миллисекунды",
-      "link": "https://habr.com/ru/articles/1119888/?utm_campaign=1119888&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-14T13:07:14.000Z"
-    },
-    {
-      "title": "[Перевод] Создание оружия в Blender с помощью LLM-агентов",
-      "link": "https://habr.com/ru/companies/ruvds/articles/1118452/?utm_campaign=1118452&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-14T13:01:13.000Z"
-    },
-    {
-      "title": "Что ChatGPT ищет в интернете, когда его спрашивают про ваш бизнес: 106 прогонов и 922 поисковых запроса",
-      "link": "https://habr.com/ru/articles/1119884/?utm_campaign=1119884&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-14T12:54:12.000Z"
-    },
-    {
-      "title": "«Петрович» создал ИИ-агента, который помогает в выборе и покупке DIY-товаров",
-      "link": "https://www.cnews.ru/news/line/2026-12-14_petrovich_sozdal_ii-agenta",
-      "source": "CNews",
-      "pubDate": "2026-12-14T12:46:00.000Z"
     }
   ]
 }
