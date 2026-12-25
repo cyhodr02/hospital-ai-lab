@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T08:56:21.447Z",
+  "updatedAt": "2026-12-25T04:56:18.092Z",
   "items": [
     {
       "id": "a0WfQ000004BTqnUAG",
@@ -144,6 +144,30 @@
       "area": "東京都",
       "startDate": "2026-06-15T00:00:00.000Z",
       "endDate": "2027-02-26T14:59:00.000Z"
+    },
+    {
+      "id": "a0WfQ000004SP1BUAW",
+      "title": "【事前相談分】令和９年度病院診療情報デジタル推進事業（電子カルテシステムの整備）",
+      "link": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004SP1BUAW",
+      "usePurpose": "新たな事業を行いたい",
+      "catchPhrase": "",
+      "maxLimit": 0,
+      "rate": "200床以上の病院：1/2 200床未満の病院：3/4",
+      "area": "東京都",
+      "startDate": "2026-12-24T15:00:00.000Z",
+      "endDate": "2027-03-05T14:59:00.000Z"
+    },
+    {
+      "id": "a0WfQ000004kR2vUAE",
+      "title": "【事前相談分】令和９年度診療所診療情報デジタル推進事業（電子カルテシステムの整備）",
+      "link": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004kR2vUAE",
+      "usePurpose": "新たな事業を行いたい",
+      "catchPhrase": "",
+      "maxLimit": 0,
+      "rate": "3/4",
+      "area": "東京都",
+      "startDate": "2026-12-24T15:00:00.000Z",
+      "endDate": "2027-03-05T14:59:00.000Z"
     },
     {
       "id": "a0WfQ0000040nWHUAY",
