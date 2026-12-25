@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T07:46:59.613Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · Radiology Business · MIT Technology Review · The Guardian",
+  "updatedAt": "2026-12-25T09:22:50.428Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · NEJM AI · MIT Technology Review · The Guardian",
   "items": [
     {
       "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
@@ -1753,12 +1753,6 @@
       "link": "https://www.healthcaredive.com/news/inside-hlth-conference-2026/875665/",
       "source": "Healthcare Dive",
       "pubDate": "2026-11-25T13:54:48.000Z"
-    },
-    {
-      "title": "FDA clears RadNet AI tool for predicting five-year breast cancer risk from routine mammograms",
-      "link": "https://radiologybusiness.com/topics/artificial-intelligence/fda-clears-radnet-ai-tool-predicting-five-year-breast-cancer-risk-routine-mammograms",
-      "source": "Radiology Business",
-      "pubDate": "2026-11-25T08:43:26.000Z"
     }
   ]
 }
