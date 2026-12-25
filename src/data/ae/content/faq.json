@@ -155,5 +155,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/211226PrimaryCareStandardfor-publication.ashx"
     ]
+  },
+  {
+    "question": "Can an Abu Dhabi hospital use mental health records to train an AI model?",
+    "answer": "Not without a documented lawful basis. Section 3.1.5.9 of the revised DoH Standard of Care for Mental Health Services (December 2026) says mental health records shall not be used to train models without one, and that production data shall not be used for training. Section 3.1.5.1 also says mental health clinical data shall be classified as Sensitive. If a vendor asks for such records, ask your compliance team to review the request first. This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/DOHSTHQSSCMHSAMHIMCV1260000003141/161226Standard-of-Care-for-MH-across-MHICaM-for-Publication.ashx"
+    ]
   }
 ]
