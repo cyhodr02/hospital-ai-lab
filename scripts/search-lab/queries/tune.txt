@@ -1,0 +1,161 @@
+# 조정용 문제 — 엔진을 고칠 때 틀린 것을 하나씩 들여다보는 묶음 (2026-12-25)
+# 형식: 독자 | 모양 | 검색어 | 정답(여럿이면 ; 로 나눔, 없는 주제는 -)
+# 정답 표기: 종류:이름조각 또는 종류~제목정규식(모아 온 목록용). news~ 는 뉴스와 행사를 함께 본다.
+행정 | 낱말 | 저작권 | blog:ai-generated-images-copyright ; blog:ai-patient-handout-source-license
+행정 | 질문 | AI로 만든 그림을 병원 포스터에 써도 되나요 | blog:ai-generated-images-copyright
+행정 | 여러낱말 | 회의록 자동 작성 | blog:ai-meeting-minutes
+행정 | 띄어쓰기 | 회의록자동화 | blog:ai-meeting-minutes
+행정 | 질문 | 회의 녹음할 때 미리 알려야 하나요? | blog:ai-meeting-minutes
+행정 | 여러낱말 | 식약처 허가 건강보험 급여 차이 | blog:ai-approval-vs-reimbursement
+행정 | 질문 | 허가받은 의료 AI면 건강보험도 되나요 | blog:ai-approval-vs-reimbursement
+행정 | 여러낱말 | 도입 후 성능 저하 | blog:ai-performance-drift
+행정 | 비슷한말 | 모델 드리프트 | blog:ai-performance-drift ; term:post-market
+행정 | 여러낱말 | 공문 쓰는 프롬프트 | blog:prompt-basics-hospital-staff ; blog:public-sector-ai-guide-prompt
+행정 | 오타 | 챗지비티 프롬프트 | blog:prompt-basics-hospital-staff ; blog:public-sector-ai-guide-prompt
+행정 | 질문 | 원내 규정을 AI에게 물어보면 맞게 답하나요 | blog:ask-ai-about-hospital-policy
+행정 | 여러낱말 | 변경관리 계획서 | blog:ai-medical-device-change-management-plan ; term:change-control-plan ; faq:6
+행정 | 질문 | 의료기기 프로그램이 업데이트되면 허가를 다시 받나요 | blog:ai-medical-device-change-management-plan ; faq:6 ; term:change-control-plan
+행정 | 여러낱말 | 긴 문서 가운데 내용 누락 | blog:lost-in-the-middle
+행정 | 섞임 | lost in the middle | blog:lost-in-the-middle
+행정 | 비슷한말 | 컨텍스트 윈도우 | blog:lost-in-the-middle
+행정 | 여러낱말 | 도입 전 다섯 단계 평가 | blog:five-phase-evaluation
+행정 | 낱말 | 과징금 | blog:privacy-act-amendment
+행정 | 질문 | 개인정보 유출되면 과징금이 얼마나 나오나요 | blog:privacy-act-amendment
+행정 | 섞임 | CPO 의무 | blog:privacy-act-amendment
+행정 | 섞임 | FDA 모델 공개 | blog:fda-ai-model-disclosure
+행정 | 여러낱말 | CT MRI 촬영 이력 조회 | blog:hira-realtime-ct-mri
+행정 | 오타 | 심평언 AI 심사 | blog:hira-realtime-ct-mri ; blog:hira-ai-imaging-claims ; blog:hira-ai-review-plan ; faq:33 ; blog:machine-readable-review
+행정 | 질문 | 허가가 빨라지면 병원은 뭘 더 확인해야 하나 | blog:ai-device-approval-simplified
+행정 | 여러낱말 | 실패 0건 안전한가 | blog:ai-device-zero-failure
+행정 | 여러낱말 | 고영향 인공지능 판정 | blog:high-impact-ai ; blog:ai-basic-act-hospital
+행정 | 여러낱말 | 윤리 준수 마크 | blog:nia-ai-ethics-mark ; news~윤리 준수기관
+행정 | 질문 | 의료 AI 쓰면 수가를 더 받을 수 있나요 | blog:ai-institution-reimbursement ; blog:pathology-ai-reimbursement ; blog:ai-approval-vs-reimbursement
+행정 | 여러낱말 | 반도체 부족 장비 구매 | blog:memory-chip-shortage
+행정 | 여러낱말 | 디지털 병리 비용 | blog:pathology-ai-reimbursement
+행정 | 여러낱말 | 서버 납기 계약서 | blog:ai-server-supply-delay
+행정 | 여러낱말 | 논문에 AI 사용 표시 | blog:ai-paper-drafting ; faq:13
+행정 | 비슷한말 | 의료용어 표준화 | blog:health-data-standard
+행정 | 섞임 | LLM 의료기기 제안서 | blog:llm-medical-device-clinical
+행정 | 질문 | AI 요약에서 빠진 내용 찾는 법 | blog:ai-summary-omission
+행정 | 여러낱말 | 청구팀 심사기준 파일 | blog:machine-readable-review
+행정 | 여러낱말 | 식약처 공지 요약 놓침 | blog:ai-mfds-notice-summary ; faq:29
+행정 | 질문 | AI 비서가 전화로 예약하면 어떻게 응대하나요 | blog:ai-secretary-calls ; faq:31
+행정 | 조사 | 회의록을 | blog:ai-meeting-minutes
+행정 | 조사 | 과징금이나 벌금은 | blog:privacy-act-amendment
+행정 | 자판 | ghldmlfhr | blog:ai-meeting-minutes
+행정 | 초성 | ㅎㅇㄹ | blog:ai-meeting-minutes
+행정 | 초성 | ㄱㅈㄱ | blog:privacy-act-amendment
+행정 | 메뉴 | 정부 보조금 | page:/gov-support/
+행정 | 메뉴 | 지원사업 | page:/gov-support/
+행정 | 메뉴 | 체크리스트 | page:/checklist/
+행정 | 메뉴 | 개인정보처리방침 | page:/privacy/
+행정 | 여러낱말 | 계약 해지 위약금 | check:main:5
+행정 | 여러낱말 | 제안서 검토 기준 | series:proposal-review ; page:/checklist/ ; blog:ai-approval-vs-reimbursement
+행정 | 여러낱말 | 부서별 사용 횟수 성과 평가 | faq:22 ; blog:ai-usage-count-target
+행정 | 여러낱말 | AI기본법 개선안 의무 | faq:28 ; blog:ai-basic-act-operator
+행정 | 질문 | 업체가 준 성능 숫자 믿어도 되나요 | faq:3 ; blog:sepsis-ai-external ; blog:reading-ai-performance ; faq:2
+행정 | 질문 | 식약처 허가랑 신의료기술평가 뭐가 달라요 | faq:4
+행정 | 섞임 | DRB 심의 | faq:17 ; blog:generative-ai-patient-data-four
+행정 | 질문 | 병원 홍보에 AI 써도 되나요 | faq:16 ; blog:hospital-ai-marketing
+행정 | 여러낱말 | 병상 가동률 계산식 | pfaq:beds:1
+행정 | 메뉴 | 병원 규모 비교 | page:/portal/hospitals/ ; pfaq:hospitals:1
+행정 | 여러낱말 | 상급종합병원 지정 | gov~상급종합병원 ; news~상급종(합|병).*(지정|진입|재지정)
+행정 | 여러낱말 | 필수의료 간호사 양성 | gov~필수의료 간호사 양성
+행정 | 여러낱말 | 디지털헬스케어 리더십 아카데미 | news~리더십 아카데미
+행정 | 낱말 | 도수치료 | benefit~도수치료
+행정 | 띄어쓰기 | 비디오두부충동검사 | benefit~비디오 두부충동검사
+행정 | 여러낱말 | 복지부 2027년 예산 | gov~2027년 예산
+행정 | 치는중 | 회의ㄹ | blog:ai-meeting-minutes
+행정 | 치는중 | 체크리 | page:/checklist/
+간호 | 낱말 | 낙상 | blog:ai-fall-prediction
+간호 | 질문 | 낙상 위험 환자를 AI가 미리 알려 주나요 | blog:ai-fall-prediction
+간호 | 초성 | ㄴㅅ ㅇㅊ | blog:ai-fall-prediction
+간호 | 오타 | 낙싱 예측 | blog:ai-fall-prediction
+간호 | 여러낱말 | 사고보고서 AI 작성 | blog:ai-nursing-incident-report ; faq:20
+간호 | 비슷한말 | 환자안전사고 보고 | blog:ai-nursing-incident-report ; faq:20
+간호 | 질문 | PT 약어가 무슨 뜻인가요 | blog:ai-medical-abbreviation
+간호 | 여러낱말 | 의료 약어 풀이 | blog:ai-medical-abbreviation ; page:/glossary/
+간호 | 띄어쓰기 | 인수 인계 | blog:ai-nursing-handover-sbar ; blog:ai-handoff-summary ; blog:ai-nursing-handover-time ; faq:19 ; faq:26
+간호 | 자판 | dlstndlsrP | blog:ai-nursing-handover-sbar ; blog:ai-handoff-summary ; blog:ai-nursing-handover-time ; faq:19 ; faq:26
+간호 | 오타 | 인수인게 요약 | blog:ai-handoff-summary ; faq:26 ; blog:ai-nursing-handover-time
+간호 | 치는중 | 인수인 | blog:ai-nursing-handover-sbar ; blog:ai-handoff-summary ; blog:ai-nursing-handover-time ; faq:19 ; faq:26
+간호 | 여러낱말 | 조기경보 도입 효과 | blog:ai-early-warning-before-after ; blog:early-warning-ai-missed
+간호 | 비슷한말 | 전자차트 | term:emr
+간호 | 섞임 | EMR 뜻 | term:emr
+간호 | 여러낱말 | 쉬운 말 안내문 | blog:ai-plain-language
+간호 | 질문 | 환자가 챗GPT로 증상 보고 응급실에 와요 | blog:patient-ai-symptom-checkers
+간호 | 여러낱말 | 증상 체커 정확도 | blog:patient-ai-symptom-checkers
+간호 | 섞임 | AI scribe | blog:ai-scribe
+간호 | 질문 | 기록 시간이 정말 줄어드나요 | blog:ai-scribe ; blog:ai-nursing-handover-time ; blog:ai-time-saved
+간호 | 여러낱말 | 자동화 편향 | blog:automation-bias ; series:dont-overtrust
+간호 | 오타 | 자동화 펀향 | blog:automation-bias ; series:dont-overtrust
+간호 | 여러낱말 | 검사 기록 없어도 위험 예측 | blog:multimodal-ai-missing
+간호 | 여러낱말 | 병동 장비 위치 찾기 | proposal:ward-equipment
+간호 | 질문 | 병동에서 장비 찾느라 시간이 오래 걸려요 | proposal:ward-equipment
+간호 | 여러낱말 | 병동 알림 너무 많음 | faq:23 ; blog:alarm-fatigue ; blog:ward-ai-monitoring
+간호 | 여러낱말 | 웨어러블 실증사업 참여 | faq:24 ; blog:underserved-area
+간호 | 질문 | 비대면진료 초진이면 약 며칠까지 | faq:30
+간호 | 질문 | 직원이 처방전 사진을 챗GPT에 올렸어요 | faq:32 ; blog:ai-training-off
+간호 | 메뉴 | 응급실 빈 병상 | page:/portal/er/ ; pfaq:er:1
+간호 | 여러낱말 | 장애 시 수기 백업 | check:main:4 ; blog:hospital-ai-outage
+간호 | 여러낱말 | AI 입력 전 점검표 | check:ai-draft-input
+간호 | 조사 | 낙상을 예측하는 | blog:ai-fall-prediction
+간호 | 여러낱말 | 환자 안내문 그대로 배포 | faq:10 ; blog:ai-plain-language
+간호 | 여러낱말 | 간호사 AI 시대 살아남기 영상 | video~간호사
+간호 | 여러낱말 | 연명의료 사전돌봄계획 | news~사전돌봄계획
+처음 | 낱말 | 머신러닝 | term:machine-learning
+처음 | 비슷한말 | 기계학습 | term:machine-learning
+처음 | 질문 | 생성형 AI가 뭐예요 | term:generative-ai
+처음 | 낱말 | LLM | term:llm
+처음 | 비슷한말 | 거대언어모델 | term:llm
+처음 | 낱말 | 특이도 | term:specificity
+처음 | 질문 | 정밀도란? | term:precision
+처음 | 여러낱말 | 시판 후 관리 | term:post-market
+처음 | 질문 | 비개발자도 AI 공부할 수 있나요 | faq:12 ; blog:first-month-roadmap ; page:/guide/ ; blog:why-study-ai
+처음 | 질문 | 이 사이트는 누구를 위한 곳이에요? | homefaq:1 ; page:/about/
+처음 | 질문 | AI가 모르면 모른다고 말하게 하려면 | tip:1
+처음 | 여러낱말 | AI 말투 어조 정하기 | tip:22 ; tip:7
+처음 | 여러낱말 | 역할 정해 주기 | tip:7
+처음 | 여러낱말 | 초안 다시 고치게 하기 | tip:6
+처음 | 질문 | 긴 보고서 요약 잘 시키는 법 | tip:8
+처음 | 여러낱말 | 표 말고 문장으로 답 받기 | tip:12
+처음 | 여러낱말 | 한 단계씩 시키기 | tip:23 ; tip:11
+처음 | 여러낱말 | AI가 먼저 질문하게 하기 | tip:24
+처음 | 여러낱말 | 붙여 넣은 자료 안에서만 답변 | tip:29
+처음 | 질문 | 확실하냐고 물으면 답을 바꿔요 | tip:31 ; blog:ai-chatbot-patient-pushback ; faq:34
+처음 | 여러낱말 | 문의 글 분류 객관식 | tip:32
+처음 | 여러낱말 | 종이 문서 사진 찍기 | tip:34
+처음 | 여러낱말 | 같은 질문 두 번 하기 | tip:16
+처음 | 여러낱말 | 하지 마세요 대신 | tip:5
+처음 | 메뉴 | 연구소 소개 | page:/about/
+처음 | 메뉴 | 유튜브 | page:/youtube/
+처음 | 메뉴 | 블로그 글 모음 | page:/blog/
+처음 | 여러낱말 | 클로드 코드 입문 | video~클로드 ?코드.*(입문|초보|처음|시작)|(입문|초보|처음|시작).*클로드 ?코드
+처음 | 낱말 | 루닛 | news~루닛 ; video~루닛
+처음 | 여러낱말 | 개인정보 이어 읽기 | series:data-privacy
+처음 | 섞임 | machine learning | term:machine-learning
+처음 | 자판 | ㅣㅣㅡ | term:llm
+처음 | 치는중 | 머신러 | term:machine-learning
+처음 | 섞임 | lung cancer surgery | paper~Lung Cancer Surgery
+없음 | 없는주제 | 김치찌개 끓이는 법 | -
+없음 | 없는주제 | 비트코인 시세 | -
+없음 | 없는주제 | 제주도 항공권 | -
+없음 | 없는주제 | 축구 경기 일정 | -
+없음 | 없는주제 | 로또 당첨 번호 | -
+없음 | 없는주제 | 강아지 사료 추천 | -
+없음 | 없는주제 | 전세 대출 금리 | -
+없음 | 없는주제 | 영화 예매 | -
+없음 | 없는주제 | 운전면허 갱신 | -
+없음 | 없는주제 | 토익 시험 접수 | -
+없음 | 없는주제 | 캠핑장 예약 | -
+없음 | 없는주제 | 넷플릭스 드라마 추천 | -
+없음 | 없는주제 | 자동차 보험료 비교 | -
+없음 | 없는주제 | 간호사 연봉 | -
+없음 | 없는주제 | 임플란트 가격 | -
+없음 | 없는주제 | 독감 예방접종 시기 | -
+없음 | 없는주제 | 병원 주차 요금 | -
+없음 | 없는주제 | 탈모 치료 후기 | -
+없음 | 없는주제 | 허리디스크에 좋은 운동 | -
+없음 | 없는주제 | 실손보험 청구 방법 | -
+없음 | 없는주제 | asdfgh | -
+없음 | 없는주제 | best pizza recipe | -
