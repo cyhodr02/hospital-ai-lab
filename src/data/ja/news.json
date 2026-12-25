@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-25T01:47:52.936Z",
-  "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · CBnews · デジタル庁 · 日経クロステック · 厚生労働省",
+  "updatedAt": "2026-12-25T04:38:17.934Z",
+  "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · 日経クロステック · デジタル庁 · CBnews · 厚生労働省",
   "items": [
+    {
+      "title": "ガバメントAI 源内におけるAIエージェント等の利用状況を公表します",
+      "link": "https://www.digital.go.jp/policies/genai/6848cf95-150c-45fc-95f1-d0f73d000442",
+      "source": "デジタル庁",
+      "pubDate": "2026-12-25T04:27:19.000Z"
+    },
+    {
+      "title": "「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
+      "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
+      "source": "ITmedia",
+      "pubDate": "2026-12-25T03:00:00.000Z"
+    },
     {
       "title": "[ITmedia エグゼクティブ] 「小さな夢はかなわない」――東大病院を辞めた開業医が、内視鏡AIで世界に挑み続けられる理由",
       "link": "https://mag.executive.itmedia.co.jp/executive/article/2612/25/2000004305/",
@@ -536,12 +548,6 @@
       "link": "https://xtech.nikkei.com/atcl/nxt/news/24/03487/",
       "source": "日経クロステック",
       "pubDate": "2026-11-25T07:50:00.000Z"
-    },
-    {
-      "title": "SB OAI Japan、AIで侵入リスクを検証する「侵入可否診断」",
-      "link": "https://www.watch.impress.co.jp/docs/news/2159064.html",
-      "source": "Impress Watch",
-      "pubDate": "2026-11-25T03:59:44.000Z"
     }
   ]
 }
