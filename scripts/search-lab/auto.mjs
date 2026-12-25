@@ -15,7 +15,7 @@ function rng(seed) {
   };
 }
 const flat = (s) => s.normalize('NFKC').toLowerCase().replace(/[^0-9a-z가-힣]/g, '');
-const words = (t) => (t.match(/[가-힣]+|[A-Za-z][A-Za-z-]+|\d+(?:\.\d+)?%?/g) ?? []).filter((w) => w.length > 1);
+const words = (t) => (t.match(/(?<![\d가-힣])[가-힣]+|[A-Za-z][A-Za-z-]+|\d+(?:\.\d+)?%?/g) ?? []).filter((w) => w.length > 1);
 /** 홀로 쓰여도 뜻이 있는 낱말만(풀이말·흔한 말은 뺀다) */
 const DULL = /^(우리|병원|의료|환자|그대로|무엇|어떻게|먼저|확인|대한|위한|통한|통해|있는|없는|하는|되는|됩니다|합니다|주세요|하세요|때는|때|전에|해야|할까|있나|세|가지|및|등|관련|안내|모집|공고|개최|발표|the|of|and|in|for|with|to|on)$/i;
 const tailRx = /(에서|에게|으로|까지|부터|처럼|보다|이나|은|는|이|가|을|를|의|에|도|만|과|와|로)$/;

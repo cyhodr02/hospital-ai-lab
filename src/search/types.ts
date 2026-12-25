@@ -32,7 +32,7 @@ export interface SearchDoc {
   date?: string;
   /** 매체·기관·저널 이름 */
   src?: string;
-  /** 화면에 보이지 않는 찾기용 낱말(분류 이름, 다른 표기) */
+  /** 화면에 보이지 않는 찾기용 낱말. 메뉴와 용어에서는 다른 이름을 |로 나눠 적고, || 뒤에는 분류 이름을 적는다. */
   kw?: string;
   /** 글의 핵심 요약 */
   sum?: string;
