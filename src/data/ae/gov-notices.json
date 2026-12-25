@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-23T06:26:47.274Z",
+  "updatedAt": "2026-12-25T10:24:28.155Z",
   "items": [
+    {
+      "title": "Standard For School-Based Rehabilitation Services",
+      "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/231226SchoolBasedRehabilitationStandardfor-publication.ashx",
+      "pubDate": "2026-12-25",
+      "kind": "Other DoH standard",
+      "status": "DOH/ST/HQS/SSRS/V1/26/0000003186"
+    },
+    {
+      "title": "Guideline on Interfacility Transfer of Maternal and Neonatal Patients in Abu Dhabi",
+      "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Guideline-on-interfacility-transfer-of-maternal-and-neonatal-patients_for-publication.ashx",
+      "pubDate": "2026-12-25",
+      "kind": "Other DoH standard",
+      "status": "DOH/GL/EPRS/GITMNPAD/V1/26/0000003188"
+    },
     {
       "title": "Neurodevelopmental Delays Care Management Standard",
       "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/231226Neurodevelopmental-Care-Management-Standard-for-publication.ashx",
