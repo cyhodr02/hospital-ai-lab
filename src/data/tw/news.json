@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-25T04:41:40.308Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · 經濟日報 · 科技橘報 · 自由時報 · ETtoday · 醫療新聞網",
+  "updatedAt": "2026-12-25T07:55:49.071Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · 科技橘報 · iThome · ETtoday · 醫療新聞網",
   "items": [
+    {
+      "title": "AI 揭露最致命腦癌的弱點，有望將腫瘤細胞導向較溫和狀態",
+      "link": "https://technews.tw/2026/12/25/ai-reveals-a-hidden-weakness-in-the-deadliest-form-of-brain-cancer/",
+      "source": "科技新報",
+      "pubDate": "2026-12-25T07:30:25.000Z"
+    },
+    {
+      "title": "專家：AI問診恐迎合病人 重要醫療判斷回歸專業人員",
+      "link": "https://www.cna.com.tw/news/ahel/202612250134.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-25T04:00:00.000Z"
+    },
     {
       "title": "新加坡醫療集團疑遭AI駭客入侵 逾百萬居民個資恐外洩",
       "link": "https://www.cna.com.tw/news/aopl/202612250007.aspx",
@@ -1723,12 +1735,6 @@
       "link": "https://technews.tw/2026/11/25/asus-maestro-physical-ai/",
       "source": "科技新報",
       "pubDate": "2026-11-25T08:29:52.000Z"
-    },
-    {
-      "title": "「噬夢人」捷克文版發行 伊格言回應AI時代困境與挑戰",
-      "link": "https://www.cna.com.tw/news/acul/202611250160.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-25T06:48:48.000Z"
     }
   ]
 }
