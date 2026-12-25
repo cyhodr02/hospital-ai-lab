@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T14:54:35.490Z",
-  "source": "Le Monde·franceinfo·La Tribune·ZDNet France·France 24·Sud Ouest·Challenges·Libération·Numerama·Ouest-France·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-25T22:47:57.667Z",
+  "source": "Le Monde·franceinfo·La Tribune·ZDNet France·France 24·Sud Ouest·Challenges·Libération·Numerama·Ouest-France·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Le Figaro·Sciences et Avenir·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
       "title": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
@@ -621,6 +621,12 @@
       "pubDate": "2026-12-07T08:00:00.000Z"
     },
     {
+      "title": "Cybersécurité : l'Otan prend «très au sérieux» les menaces liées à l'IA, assure le chef de l'Alliance",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbkZZVExpdXRqZG1NYm10dDFWNXZ2Yl9JUElOcnZVODFiZy15MVFfbGZyZlpfdXcwN3hObS1VTWFCUHo4NDRpbFRkSWJrNDdtSGN5Y2hiT0VTc2VHUDJJN2oxNnNCa1ZheU9Ram9rY01WS3VPZFh5VlNpWWp2bU1PaTNzNE1nLThTdHhjUERNeXlRajJUaldOc1RCRHhMZXFjOXJlcTc3TmlxWnNuZTlkcUdtcFRua0doU1hKT3o4eWVjX2JRM2FJZHViOTZOclN4dkw3bDVB?oc=5",
+      "source": "Le Figaro",
+      "pubDate": "2026-12-07T08:00:00.000Z"
+    },
+    {
       "title": "L'intelligence artificielle g&#xE8;re d&#xE9;sormais les cyberattaques quasiment en autonomie, \"avec un pirate qui la regarde travailler\"",
       "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/enquete-l-intelligence-artificielle-gere-desormais-les-cyberattaques-quasiment-en-autonomie-avec-un-pirate-qui-la-regarde-travailler_8313006.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
@@ -849,15 +855,15 @@
       "pubDate": "2026-12-01T08:12:02.000Z"
     },
     {
-      "title": "Cyberattaque menée avec l'aide de l'IA au Canada : certaines données «compromises», selon Mark Carney",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORy1neWsxWWluT0l0bXgtUEVvZlJaMWhyTlpZcHJ5VU5INUZJcFBySE96blBrUERCaDNrTkUtNGl4SlJMbGhyaTJxa0UtTWhqamJiaXdSbmRjeDV4TE44RGZ1Z2FOOHlZVTVRY3ZZNUVpM2gtVmh2emQ2alBjSnpkbnhkTThaWTktQ0pDWDBqSy1JcHl1NDFHQ0ZZcE84WVZTQkdlcWZnbTF5eDJobVRBYzdmT1B3bEdSVklGUTcwWU94Y2NUWDNiVERYZjlEXy1ldzZSZVNB?oc=5",
-      "source": "Europe 1",
-      "pubDate": "2026-12-01T08:00:00.000Z"
-    },
-    {
       "title": "IA et cybersécurité : combler l’écart entre risque et remédiation",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNE1KWlBEbmhDLV9nb0tCbzhTZzdQY3pIaFN6bTJWdGJ0TXZidnJuTldqZ2dVNkFSZlFaV3Fqbk9YNVViNEpRSUJDcEhZMThJNXBMVEpPNVEzc2RkWm9BN25XbVlaQTJhSXN0YWRmNVlGOW9tS1R2SlhSYlFULVJKbEgyb2lKM2oyQ0dnYnA2RDZaRi00QWZweFBKSnlrZmdjdFVKdm1mY3Z2aFZmbVB6Wk1pWWppVElNYWRwVWp0VnU1Zw?oc=5",
       "source": "Les Échos",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "Cyberattaque menée avec l'aide de l'IA au Canada : certaines données «compromises», selon Mark Carney",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORy1neWsxWWluT0l0bXgtUEVvZlJaMWhyTlpZcHJ5VU5INUZJcFBySE96blBrUERCaDNrTkUtNGl4SlJMbGhyaTJxa0UtTWhqamJiaXdSbmRjeDV4TE44RGZ1Z2FOOHlZVTVRY3ZZNUVpM2gtVmh2emQ2alBjSnpkbnhkTThaWTktQ0pDWDBqSy1JcHl1NDFHQ0ZZcE84WVZTQkdlcWZnbTF5eDJobVRBYzdmT1B3bEdSVklGUTcwWU94Y2NUWDNiVERYZjlEXy1ldzZSZVNB?oc=5",
+      "source": "Europe 1",
       "pubDate": "2026-12-01T08:00:00.000Z"
     },
     {
@@ -1335,6 +1341,12 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
+      "title": "RH, compta… Ces métiers plombés par l’IA pour lesquels les offres d’emploi chutent",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzcyVWZFakFTUVRNMFFrUmR6WW5DQ28xMGdndGVRdWNsRjZVejlieHBWb0hTcUhwd3dpeGd5UUpWTi1rVmlvTktHMm4zZkFGc2t5b21NNXNmT0k5S3YtNld3RXZjdENtMlVQVFZ0Q0J2UFhfRm5scjVjY1RMNEpxUVMzZ1BKQmRlOVJGS2dUX2J5MEF0TmQxV2VxRms1SXVfMUltU1NHVC1ia0tNdlBJ?oc=5",
+      "source": "20 Minutes",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
       "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
       "source": "La Croix",
@@ -1362,12 +1374,6 @@
       "title": "IA : déjà des dizaines de milliers d’offres d’emploi en moins selon une étude, quels sont les métiers les plus exposés ?",
       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPRndSWjZSNVNlWlpQZE5CNjhpQkd3NzVmUlladmV1VmtBc1I2V2ROS1pLT1NQemExdG9xS3o0eUVPZTA3Y01abmNvelRzRlItUzhXVHRvYVoxT1laOWVhN1VMNnZVRzlmSFVNcjE4MlExOTVVekxKTlJ3ZHN0clI5WjNsR2Jtbm5oZzJTUVdjeWZBcEEwaFpqaUVoSTlPYTJSNWNxN1ZlN3ZlN285TlZrdkNPc1E0ZkVzU1p6MjMzZzFXWE9qSGVNemloRUVGSjRyc0ZZc3NiV2Jvd1dWdlVTV1QxQnBvVlVSY2pWb0VsSWsyUmtOMFVJNXNSbWFIX1paZkhJSm9VZDMxNlI2TmtKWWVDcVFGQWt1cGxCU09IUUpPZmdFX08xQllR?oc=5",
       "source": "Sud Ouest",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "title": "RH, compta… Ces métiers plombés par l’IA pour lesquels les offres d’emploi chutent",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzcyVWZFakFTUVRNMFFrUmR6WW5DQ28xMGdndGVRdWNsRjZVejlieHBWb0hTcUhwd3dpeGd5UUpWTi1rVmlvTktHMm4zZkFGc2t5b21NNXNmT0k5S3YtNld3RXZjdENtMlVQVFZ0Q0J2UFhfRm5scjVjY1RMNEpxUVMzZ1BKQmRlOVJGS2dUX2J5MEF0TmQxV2VxRms1SXVfMUltU1NHVC1ia0tNdlBJ?oc=5",
-      "source": "20 Minutes",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -1793,12 +1799,6 @@
     {
       "title": "Les salariés adoptent l’IA plus vite que leur entreprise et que leur patron",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaW5OdURDLXNlTTNrelBMekVVbl92ZHdJWndBSXB6QTZxSWxhZE1ZQVpPcV9BLUZWTUJjdFZDZHo1VGhxM1dNM1BCVWZBUTFnZzVaMzZvaEw0UmppbE45bDYtNVlnZmozdEpaSTJPNHBiSW9EN042X0Q1NWdQTHpQTXdFMzlBNDJzU1A1VFVTVlBsUzdxejRwTGd1Z0lHbDdWcXByazdBcVM5UWx0WFN1YTZfdEh4eHgwRDRvaGZPeHQwNzJhRVNv?oc=5",
-      "source": "La Tribune",
-      "pubDate": "2026-09-24T07:00:00.000Z"
-    },
-    {
-      "title": "« Les entreprises ont doublé leurs investissements IA en un an » : les leçons de l'étude du BCG",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNM2Q4NlhEQkNXbzRQanUycG9zNEVmb1ZuME9Uc0xveExSTTZCLUFaODV3dXF4aXZ4ZEdOZTYxd01sRThIMXhnWG5ScksydVFZeDZqeDBINS03UGxMVm1HeFM4UGxVNFlNRjBKd3ZHQ3FjZkk1XzdlSTlFNjdadmlKUkg1M2kxa1lINlZZX09DZ1NWbXBXRjBkY093YllzUFByazdwRFFUU3F3UXltWUF0TDdCZTNTNWlBbmRmeWxIaVZfMzBKbnVjZnpvZ3ZkMU5YTGdpSExETTFsRnNmbU1aOE53U1Y2WU1NMGNpSm1QM0JQYVhOd1NLVVpUQQ?oc=5",
       "source": "La Tribune",
       "pubDate": "2026-09-24T07:00:00.000Z"
     }

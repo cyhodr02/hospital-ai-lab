@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-25T14:52:14.232Z",
+  "updatedAt": "2026-12-25T22:45:40.906Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Маршрутизатор, который сам чинит сеть: как я встроил ИИ-агента в свой продукт и написал для него свой харнес",
+      "link": "https://habr.com/ru/articles/1125370/?utm_campaign=1125370&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-25T20:38:28.000Z"
+    },
+    {
+      "title": "Алеметрия. От исследования интерпретаций ИИ к контролю обоснованности выводов",
+      "link": "https://habr.com/ru/articles/1125356/?utm_campaign=1125356&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-25T19:09:23.000Z"
+    },
+    {
+      "title": "Не доверяй одному вызову LLM: кворум vision-моделей и автопроверка в ReAct-пайплайн",
+      "link": "https://habr.com/ru/articles/1125298/?utm_campaign=1125298&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-25T17:47:54.000Z"
+    },
+    {
+      "title": "OpenAI откроет свою академию для топ-менеджеров — компания хочет научить бизнес жить с ИИ",
+      "link": "https://3dnews.ru/1153127/openai-otkroet-svoyu-akademiyu-dlya-topmenedgerov-kompaniya-hochet-nauchit-biznes-git-s-ii",
+      "source": "3DNews",
+      "pubDate": "2026-12-25T17:47:00.000Z"
+    },
+    {
+      "title": "10 вопросов вендору на демо платформы ИИ-агентов",
+      "link": "https://habr.com/ru/articles/1125266/?utm_campaign=1125266&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-25T14:58:48.000Z"
+    },
     {
       "title": "Как связаны сжатие данных и обобщение в нейросетях",
       "link": "https://habr.com/ru/articles/1125228/?utm_campaign=1125228&utm_source=habrahabr&utm_medium=rss",
@@ -1771,36 +1801,6 @@
       "link": "https://3dnews.ru/1152626/google-peredelala-gemini-v-iiagenta-neyroset-nauchilas-rabotat-s-pochtoy-pokupkami-i-zvonkami",
       "source": "3DNews",
       "pubDate": "2026-12-14T19:22:00.000Z"
-    },
-    {
-      "title": "Гладко было в пулл-реквесте: тринадцать ловушек, в которые попадают ИИ-агенты, обосновывая свой код",
-      "link": "https://habr.com/ru/articles/1120046/?utm_campaign=1120046&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-14T18:18:39.000Z"
-    },
-    {
-      "title": "Гигантская госкомпания будет с помощью ИИ выявлять аномалии энергопотребления у россиян и направлять к ним проверки",
-      "link": "https://www.cnews.ru/news/top/2026-12-14_gigantskaya_goskompaniya_poruchit",
-      "source": "CNews",
-      "pubDate": "2026-12-14T15:35:00.000Z"
-    },
-    {
-      "title": "OSMI IT и «Академия ИТ-образования» будут совместно развивать программы обучения ИИ",
-      "link": "https://www.cnews.ru/news/line/2026-12-14_osmi_it_i_akademiya_it-obrazovaniya",
-      "source": "CNews",
-      "pubDate": "2026-12-14T13:45:00.000Z"
-    },
-    {
-      "title": "Код за 20 долларов, генерация техдолга и агентная экономика: каким стал бэкенд в эпоху ИИ",
-      "link": "https://habr.com/ru/companies/runity/articles/1119914/?utm_campaign=1119914&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-14T13:36:05.000Z"
-    },
-    {
-      "title": "Мы научили одну программу понимать 20 ИИ-агентов. У каждого свой способ сказать «я жду вас» — и половина врёт",
-      "link": "https://habr.com/ru/articles/1119910/?utm_campaign=1119910&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-14T13:33:35.000Z"
     }
   ]
 }
