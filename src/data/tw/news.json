@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-24T22:24:43.417Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · 經濟日報 · 科技橘報 · ETtoday · 中央廣播電臺 · 自由時報",
+  "updatedAt": "2026-12-25T01:48:54.300Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · 經濟日報 · 自由時報 · 醫療新聞網 · ETtoday · 科技橘報",
   "items": [
+    {
+      "title": "戴AI眼鏡上課 竹市五校率先試辦",
+      "link": "https://www.mdnkids.com/content.asp?Link_String_=24CP00000VTNXSO&utm_source=RSS&utm_campaign=RSS",
+      "source": "醫療新聞網",
+      "pubDate": "2026-12-25T00:00:00.000Z"
+    },
     {
       "title": "新加坡醫療集團疑遭AI駭客入侵 逾百萬居民個資恐外洩",
       "link": "https://news.ltn.com.tw/news/world/breakingnews/5683274",
@@ -1723,12 +1729,6 @@
       "link": "https://www.cna.com.tw/news/acul/202611250160.aspx",
       "source": "中央社",
       "pubDate": "2026-11-25T06:48:48.000Z"
-    },
-    {
-      "title": "AI影像難辨真假 專家授查證方法",
-      "link": "https://www.mdnkids.com/content.asp?Link_String_=24BP00000POQJFJ&utm_source=RSS&utm_campaign=RSS",
-      "source": "醫療新聞網",
-      "pubDate": "2026-11-25T00:00:00.000Z"
     }
   ]
 }
