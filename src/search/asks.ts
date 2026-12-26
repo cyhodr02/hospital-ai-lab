@@ -122,6 +122,7 @@ export const ASKS: Record<string, string> = {
   'blog:hira-ai-review-plan-2027-billing-team-checks': '내년 심사|삭감 대비|청구팀 할 일|집중 심사 항목|심평원 계획',
   'blog:ai-chatbot-patient-pushback-test-before-adoption': '말 바꾸는 챗봇|우기면 넘어감|위험한 답|챗봇 시험|틀렸다고 하면 사과|답이 오락가락',
   'blog:starting-hospital-ai-lab': '만든 이유|소개 글|첫 글|취지|운영자 인사',
+  'blog:ai-device-proposal-ask-for-records-not-procedures': '말로만 관리한다는 업체|증빙 자료 요구|실제로 했는지 확인|품질관리 점검|업체에 요청할 자료|로그 확인|사례집',
 
   // ── 실무 팁 ──
   'tip:1': '아는 척|거짓말 막기|지어내지 않게|확실하지 않으면|틀린 답 줄이기',
@@ -160,6 +161,7 @@ export const ASKS: Record<string, string> = {
   'tip:34': '글자 인식|종이 스캔|흐린 사진|글씨 못 읽음|사진 찍는 법|삐뚤어진 사진',
   'tip:35': '더하기 맡기기|합계 구하기|계산 맡기기|숫자 검산|총합',
   'tip:36': '칭찬만 함|솔직한 평가|냉정한 평가|내 글 봐 주기|아부|후한 점수',
+  'tip:37': '둘 중 뭐가 나은지|두 가지 비교|골라 달라|1안 2안|어느 쪽이 나은지|먼저 본 것을 고름',
 
   // ── 자주 묻는 질문 ──
   'faq:1': '사기 전에 볼 것|처음 확인|구매 전|새 장비 검토',
@@ -212,6 +214,7 @@ export const ASKS: Record<string, string> = {
   'pfaq:hospitals:3': '어디 자료|심평원 자료|공개 자료',
   'pfaq:benefit:1': '본인부담 검색|보험 항목 찾기|환자가 내는 비율',
   'pfaq:benefit:2': '고시 확인|그대로 써도|최신 기준인가',
+  'faq:36': '심사 통과한 업체|품질관리 인증|통과했는데 또 봐야 하나|최근 기록 요청|인증받은 회사 점검',
 
   // ── 용어 ──
   'term:sensitivity': '환자를 놓치지 않는 비율|아픈 사람을 찾아내는 능력|병 있는 사람을 맞히는 비율',

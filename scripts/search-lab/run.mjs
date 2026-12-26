@@ -19,7 +19,7 @@ const sets = args.filter((a) => /^(auto-)?(tune|confirm|final)$|^(tune|confirm|f
 const dir = path.resolve(opt('--engine') ?? path.join(ROOT, 'src/search'));
 if (args.includes('--show') && sets.some((s) => !s.includes('tune'))) throw new Error('확인용 문제는 하나씩 보지 않습니다. 점수만 봅니다.');
 
-const docs = await loadDocs();
+const docs = await loadDocs(dir);
 const { engine, build, sizes } = await makeEngine(dir, docs);
 for (const set of sets.length ? sets : ['tune']) {
   const { queries, missing } = set.startsWith('auto-') ? { queries: autoQueries(docs, set.slice(5)), missing: [] } : resolveAll(readQueries(set), docs);

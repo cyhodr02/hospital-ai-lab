@@ -68,8 +68,10 @@ export async function loadInput() {
   };
 }
 
-export async function loadDocs() {
-  const { collectDocs } = await mod('src/search/collect.ts');
+/** dir: 다른 버전의 엔진 폴더. 그 폴더에 collect.ts가 있으면 글을 모으는 방법도 그 버전의 것을 쓴다. */
+export async function loadDocs(dir = path.join(ROOT, 'src/search')) {
+  const own = path.join(dir, 'collect.ts');
+  const { collectDocs } = fs.existsSync(own) ? await import(pathToFileURL(own).href) : await mod('src/search/collect.ts');
   const { input } = await loadInput();
   return collectDocs(input);
 }

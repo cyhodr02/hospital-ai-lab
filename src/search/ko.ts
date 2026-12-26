@@ -377,27 +377,33 @@ function sense(term: string, w: number): Sense {
     }),
   };
 }
-const nearby = new Map<string, Sense[]>();
-const link = (key: string, s: Sense) => {
-  const k = squeeze(key);
-  const list = nearby.get(k) ?? [];
-  if (!list.some((x) => x.label === s.label)) nearby.set(k, [...list, s]);
+/** 찾는 말 → 비슷한 말과 가까운 정도. 찾을 꼴로 바꾸는 일은 실제로 찾을 때 한다(검색을 여는 시간을 줄이려고). */
+const nearby = new Map<string, Map<string, number>>();
+const link = (key: string, to: string, w: number) => {
+  let list = nearby.get(key);
+  if (!list) nearby.set(key, (list = new Map()));
+  if (!list.has(to)) list.set(to, w / 100);
 };
 for (const [w, line] of SYNONYMS) {
   const words = line.split(' = ');
-  for (const x of words) for (const y of words) if (x !== y) link(x, sense(y, w / 100));
+  for (const x of words) {
+    const key = squeeze(x);
+    for (const y of words) if (x !== y) link(key, y, w);
+  }
 }
 for (const [w, line] of ALSO) {
   const [from, to] = line.split(' > ');
-  for (const y of to.split(', ')) link(from, sense(y, w / 100));
+  const key = squeeze(from);
+  for (const y of to.split(', ')) link(key, y, w);
 }
+const similar = (key: string): Sense[] => [...(nearby.get(key) ?? [])].map(([to, w]) => sense(to, w));
 const weak = new Map<string, number>();
 for (const [w, line] of WEAK_VERBS) for (const x of line.split(' ')) if (x.endsWith('다')) weak.set(x.slice(0, -1), w);
 for (const k of [...nearby.keys()]) if (k.length > 1 && k.endsWith('다')) learn(k.slice(0, -1));
 for (const k of weak.keys()) if (k) learn(k);
 
 const widen = (c: Concept, key: string) => {
-  for (const s of nearby.get(key) ?? []) if (!c.senses.some((x) => x.label === s.label)) c.senses.push(s);
+  for (const s of similar(key)) if (!c.senses.some((x) => x.label === s.label)) c.senses.push(s);
 };
 
 const EMPTY = new Set(EMPTY_WORDS.split(' '));
@@ -544,7 +550,10 @@ function hangulConcept(v: Vocab, w: string, last: boolean, alone: boolean): Conc
     if (cut && cut.length > 1) {
       if (!evident(v, noun) && !nearby.has(noun)) return cut.map((p) => make(p, [one(p), one(w)]));
       c.senses.push({ w: 0.85, label: noun, of: cut.map((p) => [{ p, w: 1 }]) });
-      c.parts = cut;
+      // 조각이 다시 나뉘면 그렇게 띄어 쓴 글도 본다(환자+안전사고 → 환자+안전+사고).
+      const fine = cut.flatMap((p) => split(v, p) ?? [p]);
+      if (fine.length > cut.length) c.senses.push({ w: 0.8, label: noun, of: fine.map((p) => [{ p, w: 1 }]) });
+      c.parts = fine;
     }
     if (evident(v, noun) || nearby.has(noun)) return [c];
   }
@@ -706,12 +715,13 @@ function analyze(query: string, v: Vocab): Analysis {
     for (const size of [3, 2]) {
       if (i + size > tokens.length) continue;
       const front = tokens.slice(i, i + size - 1).join('');
-      const piece = size === 2 ? from[i].flatMap((c) => c.parts?.slice(-1) ?? []) : [];
+      // 붙여 쓴 말은 뒤쪽 조각과도 이어 본다(환자안전사고 보고 → 안전사고보고, 사고보고).
+      const piece = size === 2 ? from[i].flatMap((c) => (c.parts ?? []).slice(1).map((_, k, l) => l.slice(k).join(''))) : [];
       const after = names(i + size - 1);
       const join = after.map((x) => front + x);
       const cover = from.slice(i, i + size).flat();
       const key = [...join, ...piece.flatMap((a) => after.map((x) => a + x))].find((x) => nearby.has(x));
-      if (key) for (const c of cover) if (c.w >= 0.3) for (const s of nearby.get(key)!) c.senses.push(s);
+      if (key) for (const c of cover) if (c.w >= 0.3) for (const s of similar(key)) c.senses.push(s);
       const kind = join.find((x) => KIND.has(x));
       if (kind) for (const c of cover) c.types = KIND.get(kind);
       const word = isHangul(front) ? join.find((x) => x.length >= 3 && isHangul(x) && nounness(v, x) > 0) : undefined;
