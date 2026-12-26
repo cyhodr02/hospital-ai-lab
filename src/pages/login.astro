@@ -134,9 +134,13 @@ const signupUrl = withBase('/signup/');
     const notesUrl = new URL('../notes/', location.href).pathname;
     const loginUrl = new URL('../login/', location.href).href;
 
+    // 재설정 메일의 링크를 누르면 로그인된 상태로 들어온다. 이 표시가 없으면 아래
+    // '초기 상태 판별'이 새 비밀번호 화면을 "이미 로그인되어 있습니다"로 덮어 버린다.
+    let recovering = false;
     const show = (id) => {
+      const target = recovering ? 'recovery-form' : id;
       ['auth-loading', 'logged-in', 'login-area', 'recovery-form', 'oauth-consent'].forEach(
-        (x) => ($(x).hidden = x !== id)
+        (x) => ($(x).hidden = x !== target)
       );
     };
 
@@ -240,7 +244,10 @@ const signupUrl = withBase('/signup/');
 
     // 비밀번호 재설정 메일로 진입한 경우
     sb.auth.onAuthStateChange((event) => {
-      if (event === 'PASSWORD_RECOVERY') show('recovery-form');
+      if (event === 'PASSWORD_RECOVERY') {
+        recovering = true;
+        show('recovery-form');
+      }
     });
 
     // ── 이메일/비밀번호 로그인 ──

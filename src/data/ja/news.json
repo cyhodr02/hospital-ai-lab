@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-25T04:38:17.934Z",
-  "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · 日経クロステック · デジタル庁 · CBnews · 厚生労働省",
+  "updatedAt": "2026-12-26T01:43:27.939Z",
+  "source": "CBnews・厚生労働省・デジタル庁",
   "items": [
+    {
+      "title": "第7回先進的AI利活用アドバイザリーボードの開催情報や会議資料を掲載しました",
+      "link": "https://www.digital.go.jp/councils/ai-advisory-board/583047cd-baad-4e0d-811c-06f6c8f8f71b",
+      "source": "デジタル庁",
+      "pubDate": "2026-12-25T06:03:50.000Z"
+    },
+    {
+      "title": "ガバメントAI 源内に関するアプリ解説動画を掲載しました",
+      "link": "https://www.digital.go.jp/policies/genai",
+      "source": "デジタル庁",
+      "pubDate": "2026-12-25T06:00:00.000Z"
+    },
     {
       "title": "ガバメントAI 源内におけるAIエージェント等の利用状況を公表します",
       "link": "https://www.digital.go.jp/policies/genai/6848cf95-150c-45fc-95f1-d0f73d000442",
@@ -9,10 +21,28 @@
       "pubDate": "2026-12-25T04:27:19.000Z"
     },
     {
+      "title": "AI機器使った先端医療に3.4兆円投資 5年で-成長戦略実行計画を決定 政府",
+      "link": "https://www.cbnews.jp/news/entry/20261225124853",
+      "source": "CBnews",
+      "pubDate": "2026-12-25T04:00:00.000Z"
+    },
+    {
       "title": "「AIが鉄砲なら、データは火薬と鉛」 元経産省・和泉氏、みずほFG、日立ヴァンタラが語る「データ主導権」時代の勝ち筋",
       "link": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news027.html",
       "source": "ITmedia",
       "pubDate": "2026-12-25T03:00:00.000Z"
+    },
+    {
+      "title": "委託事業に係る不正アクセスによる個人情報の漏えいについて",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78392.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-12-25T00:00:00.000Z"
+    },
+    {
+      "title": "令和８年度（令和７年度からの繰越分）医療提供体制施設整備交付金（３次募集）の交付額の内示について",
+      "link": "https://www.mhlw.go.jp/stf/newpage_78362.html",
+      "source": "厚生労働省",
+      "pubDate": "2026-12-25T00:00:00.000Z"
     },
     {
       "title": "[ITmedia エグゼクティブ] 「小さな夢はかなわない」――東大病院を辞めた開業医が、内視鏡AIで世界に挑み続けられる理由",
@@ -97,12 +127,6 @@
       "link": "https://www.mhlw.go.jp/stf/newpage_78150.html",
       "source": "厚生労働省",
       "pubDate": "2026-12-21T00:00:00.000Z"
-    },
-    {
-      "title": "委託事業に係る不正アクセスによる個人情報の漏えいについて",
-      "link": "https://www.mhlw.go.jp/stf/newpage_78151.html",
-      "source": "厚生労働省",
-      "pubDate": "2026-12-18T00:00:00.000Z"
     },
     {
       "title": "介護サービス情報公表システム及び電子請求受付システムへの不正アクセス事案について",
@@ -529,25 +553,6 @@
       "link": "https://www.mhlw.go.jp/stf/newpage_77518.html",
       "source": "厚生労働省",
       "pubDate": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "title": "第36回 健康・医療・介護情報利活用検討会 医療等情報利活用ワーキンググループの開催案内",
-      "link": "https://www.mhlw.go.jp/stf/shingi/0001210262_00106.html",
-      "source": "厚生労働省",
-      "pubDate": "2026-11-26T00:00:00.000Z"
-    },
-    {
-      "title": "医療機器の逆ザヤ「企業が認識するのは困難」-不採算要望につながらず ヒアリングで",
-      "link": "https://www.cbnews.jp/news/entry/20261125173440",
-      "source": "CBnews",
-      "pubDate": "2026-11-25T08:48:00.000Z",
-      "tier": "B"
-    },
-    {
-      "title": "富士通がOpenAIのサイバー防御パートナーに参画、脆弱性診断の新サービス",
-      "link": "https://xtech.nikkei.com/atcl/nxt/news/24/03487/",
-      "source": "日経クロステック",
-      "pubDate": "2026-11-25T07:50:00.000Z"
     }
   ]
 }

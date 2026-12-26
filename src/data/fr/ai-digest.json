@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T02:59:59.404Z",
-  "source": "Le Monde·franceinfo·La Tribune·ZDNet France·France 24·Sud Ouest·Libération·Numerama·Ouest-France·Les Échos·DSIH·Silicon.fr·20 Minutes·Challenges·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Le Figaro·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-25T22:47:57.667Z",
+  "source": "Le Monde·franceinfo·La Tribune·ZDNet France·France 24·Sud Ouest·Challenges·Libération·Numerama·Ouest-France·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Le Figaro·Sciences et Avenir·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
       "title": "La difficulté de surveiller l’IA suscite une nouvelle vague d’inquiétudes : « La technologie va trop vite »",
@@ -73,6 +73,12 @@
       "link": "https://www.zdnet.fr/actualites/nouvelle-application-copilot-vous-avez-jusquau-31-decembre-pour-sauver-vos-donnees-et-ce-qui-va-disparaitre-510882.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-23T04:12:18.000Z"
+    },
+    {
+      "title": "Les jeunes diplômés frappés de plein fouet: l'IA bouleverse déjà le marché du travail, même les économistes en conviennent",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOeXB5TUtSVGRmN2FZcjRmeVZnX2lWRW50WWpjcllGUTg1cnhWYXlacWtLMjZxakg1VjNVeHp2UWZ4Z3BRWDlSSE40ZnlPSjVDLWRTT3MxWTI2WVd3Z01LNmZPSVdCVEpmRW9peVIxUmRoR00xUEVWVlNkeC1hRlhybDJuNG13NG11dktya1gzRXc2YkdmRE5sTk13R3JmUFdrdnBIRlg0MjMwQTdqQ1ZvWnIyV0FOMFZjUnNhYjhCcThDOTJ4R2k1US1LYnZQLUdmQWpKNS1OeHFIV1U2OEkyTHczendBY0RPVW5SbTVuU1FRYkE2S1VJUnlxQWp6dV9fOXFZWktldTE1Zw?oc=5",
+      "source": "Challenges",
+      "pubDate": "2026-12-22T17:26:00.000Z"
     },
     {
       "title": "Le géant allemand SAP veut racheter Pigment, pépite française de l’IA, pour renforcer la planification d’entreprise",
@@ -285,15 +291,15 @@
       "pubDate": "2026-12-15T09:21:41.000Z"
     },
     {
-      "title": "Trump ne veut pas entendre parler d’une régulation mondiale de l’IA",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOFc3X2xXU3h6a21oWWl6ZlM1OGlqWmM1UkxzLWl5ZTVRamJWLUFtdW9JNFhNaWRTT21NNGJVRzY2LVhScktKMVYzQmtVRTA0X3lLOHlIU2x5QWJNajk4TDQ1ZWh2V2s5UWZBOEY5bDhzSk1ySFhzRVBxQ3ZyeEhrTlpSbmFuNGpORjZ2REhhUG5zbXFfNW42SkdjdXItdE9jbHpWbWlGdE1WOGdtZm5LVjBTZS1mOFJTSFRjc2NDTVhkQVFDN2dobExR?oc=5",
-      "source": "20 Minutes",
-      "pubDate": "2026-12-15T08:00:00.000Z"
-    },
-    {
       "title": "Emploi : l’Union européenne veut interdire les licenciements par l’intelligence artificielle et consacrer le droit à la déconnexion",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSXA4NkpJMVFNUkdnTWFNVm02bEpfczEyZ0FndU9JZ1JqeWVFOFQtSy1hTUtjb0lyTEJNSGJDaWlPX3ZNbkRDQlNubUowamNoa2lUSDR4bmxLelhpUzBHUTgyQWJicEN1b1IyRGVLSUNTZTF0cGtVbUhuR3hXY1k0SjNybHlwVjNwc3M1RklqZkZyWHpYVGxZcktVMUFDMzlDcW1wTU1IdE5SX0hJNXMxYkhYZnRoUjk4Y0xZTHh2TlFLVHFjaGJKSlVEQjFTZklFXzU3YUR1N0Z2TlBkbGpnVFd2U09YVlNkcDhUMkFNczJPSmlCU0NfSFJ4YXMxYk13TzQzVl9Cc050SEtIeUpN?oc=5",
       "source": "Sud Ouest",
+      "pubDate": "2026-12-15T08:00:00.000Z"
+    },
+    {
+      "title": "Trump ne veut pas entendre parler d’une régulation mondiale de l’IA",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOFc3X2xXU3h6a21oWWl6ZlM1OGlqWmM1UkxzLWl5ZTVRamJWLUFtdW9JNFhNaWRTT21NNGJVRzY2LVhScktKMVYzQmtVRTA0X3lLOHlIU2x5QWJNajk4TDQ1ZWh2V2s5UWZBOEY5bDhzSk1ySFhzRVBxQ3ZyeEhrTlpSbmFuNGpORjZ2REhhUG5zbXFfNW42SkdjdXItdE9jbHpWbWlGdE1WOGdtZm5LVjBTZS1mOFJTSFRjc2NDTVhkQVFDN2dobExR?oc=5",
+      "source": "20 Minutes",
       "pubDate": "2026-12-15T08:00:00.000Z"
     },
     {
@@ -612,6 +618,12 @@
       "title": "\"Une estimation très prudente\" : l'IA menace plus de 40 % des emplois, selon l'ex-patron de Google en Chine",
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNejZaay05a1FuVllvWFBaRDFsV1ZZeC1TMGR0N3BubWpwQlpNRS1iLXFkQzRKWlhLTjNZcUtXQ09RQldkd1hvalptQ0lTMFI2MEJlZE0yTDdmODYwRVhDNzc0T3RzUXJIUU95ejRjb3VtUDhydUJCLUtlY29lMjBBMnVjTks1NnV3amgtMkktV1ZIZEpTX2JreFVWclJWSG9YaGtSdUhxVjhDMXJRdS1maXFiT3RHMkxyZVpwel8xcU1ta0hmdUJnTXMwdHQwcDV6NXlEdktpZ01oNlpXdS1BQVcxcjFNU3BzOHZEYjBBQy1WRlIxVnJBb19rQThxUQ?oc=5",
       "source": "Les Numériques",
+      "pubDate": "2026-12-07T08:00:00.000Z"
+    },
+    {
+      "title": "Cybersécurité : l'Otan prend «très au sérieux» les menaces liées à l'IA, assure le chef de l'Alliance",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbkZZVExpdXRqZG1NYm10dDFWNXZ2Yl9JUElOcnZVODFiZy15MVFfbGZyZlpfdXcwN3hObS1VTWFCUHo4NDRpbFRkSWJrNDdtSGN5Y2hiT0VTc2VHUDJJN2oxNnNCa1ZheU9Ram9rY01WS3VPZFh5VlNpWWp2bU1PaTNzNE1nLThTdHhjUERNeXlRajJUaldOc1RCRHhMZXFjOXJlcTc3TmlxWnNuZTlkcUdtcFRua0doU1hKT3o4eWVjX2JRM2FJZHViOTZOclN4dkw3bDVB?oc=5",
+      "source": "Le Figaro",
       "pubDate": "2026-12-07T08:00:00.000Z"
     },
     {
@@ -1329,6 +1341,12 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
+      "title": "RH, compta… Ces métiers plombés par l’IA pour lesquels les offres d’emploi chutent",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzcyVWZFakFTUVRNMFFrUmR6WW5DQ28xMGdndGVRdWNsRjZVejlieHBWb0hTcUhwd3dpeGd5UUpWTi1rVmlvTktHMm4zZkFGc2t5b21NNXNmT0k5S3YtNld3RXZjdENtMlVQVFZ0Q0J2UFhfRm5scjVjY1RMNEpxUVMzZ1BKQmRlOVJGS2dUX2J5MEF0TmQxV2VxRms1SXVfMUltU1NHVC1ia0tNdlBJ?oc=5",
+      "source": "20 Minutes",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
       "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
       "source": "La Croix",
@@ -1356,12 +1374,6 @@
       "title": "IA : déjà des dizaines de milliers d’offres d’emploi en moins selon une étude, quels sont les métiers les plus exposés ?",
       "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPRndSWjZSNVNlWlpQZE5CNjhpQkd3NzVmUlladmV1VmtBc1I2V2ROS1pLT1NQemExdG9xS3o0eUVPZTA3Y01abmNvelRzRlItUzhXVHRvYVoxT1laOWVhN1VMNnZVRzlmSFVNcjE4MlExOTVVekxKTlJ3ZHN0clI5WjNsR2Jtbm5oZzJTUVdjeWZBcEEwaFpqaUVoSTlPYTJSNWNxN1ZlN3ZlN285TlZrdkNPc1E0ZkVzU1p6MjMzZzFXWE9qSGVNemloRUVGSjRyc0ZZc3NiV2Jvd1dWdlVTV1QxQnBvVlVSY2pWb0VsSWsyUmtOMFVJNXNSbWFIX1paZkhJSm9VZDMxNlI2TmtKWWVDcVFGQWt1cGxCU09IUUpPZmdFX08xQllR?oc=5",
       "source": "Sud Ouest",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
-      "title": "RH, compta… Ces métiers plombés par l’IA pour lesquels les offres d’emploi chutent",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzcyVWZFakFTUVRNMFFrUmR6WW5DQ28xMGdndGVRdWNsRjZVejlieHBWb0hTcUhwd3dpeGd5UUpWTi1rVmlvTktHMm4zZkFGc2t5b21NNXNmT0k5S3YtNld3RXZjdENtMlVQVFZ0Q0J2UFhfRm5scjVjY1RMNEpxUVMzZ1BKQmRlOVJGS2dUX2J5MEF0TmQxV2VxRms1SXVfMUltU1NHVC1ia0tNdlBJ?oc=5",
-      "source": "20 Minutes",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -1789,18 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOaW5OdURDLXNlTTNrelBMekVVbl92ZHdJWndBSXB6QTZxSWxhZE1ZQVpPcV9BLUZWTUJjdFZDZHo1VGhxM1dNM1BCVWZBUTFnZzVaMzZvaEw0UmppbE45bDYtNVlnZmozdEpaSTJPNHBiSW9EN042X0Q1NWdQTHpQTXdFMzlBNDJzU1A1VFVTVlBsUzdxejRwTGd1Z0lHbDdWcXByazdBcVM5UWx0WFN1YTZfdEh4eHgwRDRvaGZPeHQwNzJhRVNv?oc=5",
       "source": "La Tribune",
       "pubDate": "2026-09-24T07:00:00.000Z"
-    },
-    {
-      "title": "« Les entreprises ont doublé leurs investissements IA en un an » : les leçons de l'étude du BCG",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNM2Q4NlhEQkNXbzRQanUycG9zNEVmb1ZuME9Uc0xveExSTTZCLUFaODV3dXF4aXZ4ZEdOZTYxd01sRThIMXhnWG5ScksydVFZeDZqeDBINS03UGxMVm1HeFM4UGxVNFlNRjBKd3ZHQ3FjZkk1XzdlSTlFNjdadmlKUkg1M2kxa1lINlZZX09DZ1NWbXBXRjBkY093YllzUFByazdwRFFUU3F3UXltWUF0TDdCZTNTNWlBbmRmeWxIaVZfMzBKbnVjZnpvZ3ZkMU5YTGdpSExETTFsRnNmbU1aOE53U1Y2WU1NMGNpSm1QM0JQYVhOd1NLVVpUQQ?oc=5",
-      "source": "La Tribune",
-      "pubDate": "2026-09-24T07:00:00.000Z"
-    },
-    {
-      "title": "La France veut préparer le monde du travail aux bouleversements de l’IA",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcFRlR2FoZWl2OEpvNVM5b3VLVzVQbVdfbXNCdm81aDBaR3VLeS1JeHNBa3ZPNWNDUjZJVG44ZU94TWdmMUcybmNXVEQxOFowNEQ0SXduZ3dQRjBDYUpGd0VON252NmtOYUN6SzRRMFhMdGpPWVQ1SzZlOEtTTUJZQ2d3M043Wjk5WjZaa0ExNVNMNTNsZ2M2R0o4Y3A5ZkItd2lNWUNjdkY0TjlEeDNITGVnaGZ6ZzlQcWFBYm1LczNKWDRPMjFCWHdwMFU1TXZTWXc?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-09-23T07:00:00.000Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-25T06:28:35.866Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · Radiology Business · MIT Technology Review · The Guardian",
+  "updatedAt": "2026-12-26T01:39:07.859Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · The Guardian · NEJM AI",
   "items": [
     {
       "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
@@ -1729,36 +1729,6 @@
       "link": "https://www.healthcarebusinesstoday.com/what-flexzo-ais-florida-deployment-revealed-about-moving-nhs-workforce-tech-into-us-primary-care/",
       "source": "Healthcare Business Today",
       "pubDate": "2026-11-26T03:42:18.000Z"
-    },
-    {
-      "title": "Leash Biosciences Raises $11M to Expand Automated Lab for AI Drug Discovery",
-      "link": "https://hitconsultant.net/2026/11/25/leash-biosciences-raises-11m-training-environments-scientific-ai/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-25T19:17:10.000Z"
-    },
-    {
-      "title": "Waystar to Bring Revenue Cycle Intelligence to Google Cloud’s Gemini for Healthcare",
-      "link": "https://hitconsultant.net/2026/11/25/waystar-brings-revenue-cycle-intelligence-google-cloud-gemini-for-healthcare/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-11-25T17:00:00.000Z"
-    },
-    {
-      "title": "Making AI spend predictable: 5 takeaways",
-      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/making-ai-spend-predictable-5-takeaways/",
-      "source": "Becker's Hospital Review",
-      "pubDate": "2026-11-25T16:38:26.000Z"
-    },
-    {
-      "title": "Inside HLTH 2026",
-      "link": "https://www.healthcaredive.com/news/inside-hlth-conference-2026/875665/",
-      "source": "Healthcare Dive",
-      "pubDate": "2026-11-25T13:54:48.000Z"
-    },
-    {
-      "title": "FDA clears RadNet AI tool for predicting five-year breast cancer risk from routine mammograms",
-      "link": "https://radiologybusiness.com/topics/artificial-intelligence/fda-clears-radnet-ai-tool-predicting-five-year-breast-cancer-risk-routine-mammograms",
-      "source": "Radiology Business",
-      "pubDate": "2026-11-25T08:43:26.000Z"
     }
   ]
 }

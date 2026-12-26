@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-24T19:46:15.651Z",
-  "total": 34,
-  "ok": 29,
+  "checkedAt": "2026-12-25T19:44:20.838Z",
+  "total": 35,
+  "ok": 30,
   "unknown": 5,
   "unknownList": [
     {
@@ -17,11 +17,11 @@
       "status": 403
     },
     {
-      "url": "https://isomer-user-content.by.gov.sg/409/4e8620d9-267f-41f5-adc3-cc35456d3731/gn-37-r1-guidance-on-change-management-program-(cmp",
+      "url": "https://isomer-user-content.by.gov.sg/7/1d84b66a-5625-49a2-8c0e-e06eea4ed9fd/FAQs%20on%20HCS%20(Advertisement",
       "status": 403
     },
     {
-      "url": "https://isomer-user-content.by.gov.sg/7/1d84b66a-5625-49a2-8c0e-e06eea4ed9fd/FAQs%20on%20HCS%20(Advertisement",
+      "url": "https://isomer-user-content.by.gov.sg/409/4e8620d9-267f-41f5-adc3-cc35456d3731/gn-37-r1-guidance-on-change-management-program-(cmp",
       "status": 403
     }
   ],

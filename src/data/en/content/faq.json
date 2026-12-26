@@ -169,5 +169,12 @@
     "sources": [
       "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
     ]
+  },
+  {
+    "question": "How long should we keep records showing staff were trained on a new privacy policy for AI tools?",
+    "answer": "If the training is part of your HIPAA privacy training, 45 CFR 164.530(b) says the covered entity must document that it was provided. Paragraph (j) sets the retention period at six years from the date the record was created or the date it last was in effect, whichever is later. A useful record shows who attended, the date and which version of the policy was covered. State law or your own policy may ask for more. This is general information, not legal advice, so check with your privacy officer.",
+    "sources": [
+      "https://www.ecfr.gov/current/title-45/section-164.530"
+    ]
   }
 ]

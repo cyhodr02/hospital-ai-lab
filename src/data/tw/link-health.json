@@ -1,122 +1,15 @@
 {
-  "checkedAt": "2026-12-24T19:28:18.661Z",
-  "total": 115,
-  "ok": 85,
-  "unknown": 26,
+  "checkedAt": "2026-12-25T19:28:28.117Z",
+  "total": 117,
+  "ok": 112,
+  "unknown": 1,
   "unknownList": [
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020121",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030106",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030120",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=H0160093",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020197",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020197&flno=18",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020197&flno=19",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&flno=6",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020021",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030304",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030305",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0030124",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=L0020021",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020121&flno=3",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020121&flno=5",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050022&flno=22",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&flno=12",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=32",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=34",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=N0030001&flno=36",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&flno=11",
-      "status": 0
-    },
     {
       "url": "https://www.nhi.gov.tw/ch/cp-5136-dd11f-2947-1.html",
       "status": 403
-    },
-    {
-      "url": "https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0020227",
-      "status": 0
-    },
-    {
-      "url": "https://law.moj.gov.tw/",
-      "status": 0
     }
   ],
   "dead": [
-    {
-      "url": "https://www.mohw.gov.tw/cp-18-88415-1.html",
-      "status": 404,
-      "files": [
-        "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
-      ]
-    },
     {
       "url": "https://www.mohw.gov.tw/cp-18-88416-1.html",
       "status": 404,
@@ -125,7 +18,7 @@
       ]
     },
     {
-      "url": "https://www.mohw.gov.tw/cp-18-88417-1.html",
+      "url": "https://www.mohw.gov.tw/cp-18-88415-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
@@ -133,6 +26,13 @@
     },
     {
       "url": "https://www.mohw.gov.tw/cp-18-88433-1.html",
+      "status": 404,
+      "files": [
+        "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
+      ]
+    },
+    {
+      "url": "https://www.mohw.gov.tw/cp-18-88417-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"

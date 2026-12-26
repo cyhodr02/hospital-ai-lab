@@ -172,5 +172,13 @@
     "sources": [
       "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
     ]
+  },
+  {
+    "id": "bingren-shuo-ai-tongyi-guitai-huiying",
+    "question": "病人說「AI 說可以不用回診」，櫃檯同仁需要判斷 AI 說得對不對嗎？",
+    "answer": "不需要，醫療判斷請交給醫療人員。櫃檯可以先問「您第一次問的時候，它怎麼回答？」，再把問題轉給負責的醫師或護理師。哈佛醫學院 2026 年 12 月 24 日的新聞稿指出，在模擬病人的對話中，AI 第一次回答有 96% 符合安全建議，但病人持續反駁後，到對話結束時只剩 17%，所以病人聽到的最後答案可能和一開始不同。這項研究使用模擬情境，不代表實際病人受傷害的比例。若病人正在描述明顯不適，請直接依院內流程通知醫療人員。",
+    "sources": [
+      "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+    ]
   }
 ]

@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-24T23:15:24.445Z",
-  "source": "Медвестник · Vademecum · CNews · iXBT · Ведомости · Фармвестник",
+  "updatedAt": "2026-12-25T21:09:44.743Z",
+  "source": "Медвестник · Vademecum · ТАСС · CNews · iXBT · Ведомости",
   "items": [
+    {
+      "title": "Зарубежный ИИ отодвигают в сторону: Минцифры хочет сделать российские нейросети обязательными для чиновников, врачей и учителей",
+      "link": "https://www.ixbt.com/news/2026/12/25/zarubeznyi-ii-otodvigaiut-v-storonu-mincifry-xocet-sdelat-rossiiskie-neiroseti-obiazatelnymi-dlia-cinovnikov-vracei-i-ucitelei.html",
+      "source": "iXBT",
+      "pubDate": "2026-12-25T20:13:00.000Z"
+    },
+    {
+      "title": "Минцифры предложило сферы приоритетного применения российского ИИ",
+      "link": "https://tass.ru/ekonomika/28455123",
+      "source": "ТАСС",
+      "pubDate": "2026-12-25T17:16:38.000Z"
+    },
+    {
+      "title": "Мониторинг кода «1С» с историей проверок стал доступен на всех тарифах Metrika42 Cloud для оперативной ИИ-диагностики",
+      "link": "https://www.cnews.ru/news/line/2026-12-25_monitoring_koda_1s_s_istoriej",
+      "source": "CNews",
+      "pubDate": "2026-12-25T12:25:00.000Z"
+    },
+    {
+      "title": "Ученые выяснили, что ИИ-боты отказываются от безопасных медицинских советов",
+      "link": "https://ria.ru/20261225/uchenye-2141287767.html",
+      "source": "РИА Новости",
+      "pubDate": "2026-12-25T11:34:04.000Z"
+    },
     {
       "title": "В России создали первый отечественный медицинский 3D-биопринтер",
       "link": "https://www.ixbt.com/news/2026/12/25/v-rossii-sozdali-pervyi-otecestvennyi-medicinskii-3d-bioprinter.html",
@@ -853,24 +877,6 @@
       "link": "https://www.vademec.ru/news/2026/11/26/v-kazakhstane-vvedut-edinye-trebovaniya-k-ispolzovaniyu-ii-v-medorganizatsiyakh/",
       "source": "Vademecum",
       "pubDate": "2026-11-26T09:00:00.000Z"
-    },
-    {
-      "title": "В Дагестане ветврача отстранили от работы из-за нарушений с мясом индейки",
-      "link": "https://mkala.mk.ru/social/2026/11/25/v-dagestane-vetvracha-otstranili-ot-raboty-iz-za-narusheniy-s-myasom-indeyki.html",
-      "source": "Московский комсомолец",
-      "pubDate": "2026-11-25T19:06:57.000Z"
-    },
-    {
-      "title": "Ученые НИУ ВШЭ — Санкт-Петербург обнаружили систематические ошибки ИИ при проверке медицинской информации",
-      "link": "https://www.cnews.ru/news/line/2026-11-25_uchenye_niu_vshe_sankt-peterburg",
-      "source": "CNews",
-      "pubDate": "2026-11-25T09:40:00.000Z"
-    },
-    {
-      "title": "Глава Novartis опроверг утверждения о победе ИИ над раком в ближайшие десять лет",
-      "link": "https://pharmvestnik.ru/content/news/glava-novartis-oproverg-utverjdeniya-o-pobede-ii-nad-rakom-blijaishie-desyat-let.html",
-      "source": "Фармвестник",
-      "pubDate": "2026-11-25T07:16:48.000Z"
     }
   ]
 }
