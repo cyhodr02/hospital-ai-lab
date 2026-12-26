@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T02:59:21.135Z",
+  "updatedAt": "2026-12-26T02:55:35.928Z",
   "source": "Irish Tech News·Business Post·TheJournal.ie·Irish Independent·Irish Examiner·The Irish Times·Silicon Republic·Irish Legal News·RTÉ·Irish Medical Times",
   "items": [
     {
@@ -75,12 +75,6 @@
       "pubDate": "2026-12-17T17:21:24.000Z"
     },
     {
-      "title": "Trust, training and regulation: The importance of adopting AI responsibly",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcG1hd1BTWUpzbE1DZG14ZFZXNURTTzRPM29aSEMzZ2w5OTRBMU9OOXdTWl9fOWIxVkxUbEtOU1hQZjVwLVJoREJsSkJWSW5Sb3FocXpEYTZMS3pFRk9lb1FNbGxRSjUxa1k1Zkk2aHNtdTBsT3U1UHp3b2hlZUthb25Sc0xXSWNtOTFtaFU5U0daeGc3bXJQY0NuUUpaQzY4ZjZHc204WEc?oc=5",
-      "source": "Silicon Republic",
-      "pubDate": "2026-12-17T13:01:26.000Z"
-    },
-    {
       "title": "Who s watching your AI agents? How to close the security gap",
       "link": "https://irishtechnews.ie/whos-watching-your-ai-agents-how-to-close-the-security-gap/",
       "source": "Irish Tech News",
@@ -91,6 +85,12 @@
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTGRKNkdaNlcxQm9PS3dmVFZsNGhiWnU1aTUtR0U4YndaWnk2dDBPY19xOHo5bXpnckZxekNNNVRPZXhCbUlyQ183TEk1ZURjWE5ra3h6NHF0T0hodzBJV0d2ckJGZk11WVVIZnlLdHZPZ2cwMnBvb0Ixek9CdXRuT25MTzRZRFA0Q2VXN9IBjAFBVV95cUxPTGRKNkdaNlcxQm9PS3dmVFZsNGhiWnU1aTUtR0U4YndaWnk2dDBPY19xOHo5bXpnckZxekNNNVRPZXhCbUlyQ183TEk1ZURjWE5ra3h6NHF0T0hodzBJV0d2ckJGZk11WVVIZnlLdHZPZ2cwMnBvb0Ixek9CdXRuT25MTzRZRFA0Q2VXNw?oc=5",
       "source": "Irish Tech News",
       "pubDate": "2026-12-17T10:30:14.000Z"
+    },
+    {
+      "title": "Trust, training and regulation: The importance of adopting AI responsibly",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcG1hd1BTWUpzbE1DZG14ZFZXNURTTzRPM29aSEMzZ2w5OTRBMU9OOXdTWl9fOWIxVkxUbEtOU1hQZjVwLVJoREJsSkJWSW5Sb3FocXpEYTZMS3pFRk9lb1FNbGxRSjUxa1k1Zkk2aHNtdTBsT3U1UHp3b2hlZUthb25Sc0xXSWNtOTFtaFU5U0daeGc3bXJQY0NuUUpaQzY4ZjZHc204WEc?oc=5",
+      "source": "Silicon Republic",
+      "pubDate": "2026-12-17T08:00:00.000Z"
     },
     {
       "title": "NI sellers urged to check AI in Christmas gifts against EU AI Act",
