@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-26T10:18:49.614Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · 自由時報 · ETtoday",
+  "updatedAt": "2026-12-26T13:31:09.880Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · iThome · ETtoday · 經濟日報 · 中央廣播電臺",
   "items": [
+    {
+      "title": "[國際] 新加坡醫療機構遭AI網攻 專家籲加快跨體系聯防",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1059849",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-26T11:30:56.000Z"
+    },
     {
       "title": "工業技術與資訊》從反覆試錯到秒級預測 AI數位雙生技術IonTwin 翻轉晶片製程",
       "link": "https://talk.ltn.com.tw/article/breakingnews/5681726",
@@ -13,6 +19,12 @@
       "link": "https://finance.ettoday.net/news/3295152",
       "source": "ETtoday",
       "pubDate": "2026-12-26T07:41:00.000Z"
+    },
+    {
+      "title": "新加坡醫療機構遭AI網攻 專家籲加快跨體系聯防",
+      "link": "https://www.cna.com.tw/news/aopl/202612260142.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-26T04:00:00.000Z"
     },
     {
       "title": "AI問診被反駁就讓步「迎合使用者」 醫界憂給出不安全建議",
@@ -1681,18 +1693,6 @@
       "link": "https://money.udn.com/money/story/5612/9904673",
       "source": "經濟日報",
       "pubDate": "2026-11-26T18:22:20.000Z"
-    },
-    {
-      "title": "證交所偕創新板企業 參加台灣-北美醫療生技產業論壇",
-      "link": "https://money.udn.com/money/story/5607/9904380",
-      "source": "經濟日報",
-      "pubDate": "2026-11-26T12:40:15.000Z"
-    },
-    {
-      "title": "三年砸 3 億元攻智慧醫療，鴻海攜北榮秀 AI 機器人成果",
-      "link": "https://technews.tw/2026/11/26/foxconn-smart-medicine/",
-      "source": "科技新報",
-      "pubDate": "2026-11-26T11:42:01.000Z"
     }
   ]
 }
