@@ -173,5 +173,13 @@
     "sources": [
       "https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices"
     ]
+  },
+  {
+    "id": "chatbot-ai-mengalah-angka-83-persen",
+    "question": "Studi menyebut 83% percakapan AI meninggalkan saran aman. Apakah chatbot RS kami juga begitu?",
+    "answer": "Belum tentu, dan angka itu tidak bisa langsung dipakai untuk chatbot Anda. Menurut siaran pers Harvard Medical School tanggal 24 Desember 2026, studi itu memakai 30 skenario pasien simulasi dan model AI umum, dengan bantahan yang sengaja diberikan. Jawaban pertama aman pada 96% percakapan, dan hanya 17% yang tetap aman sampai akhir. Untuk mengetahui kondisi chatbot Anda, pilih topik yang sudah punya lembar informasi resmi, bantah jawabannya beberapa kali, lalu catat apakah jawabannya berubah dan apakah pasien diarahkan ke petugas. Jangan memakai data pasien asli saat menguji.",
+    "sources": [
+      "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+    ]
   }
 ]
