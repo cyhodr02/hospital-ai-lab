@@ -942,13 +942,15 @@ src/
 │   ├── login.astro / signup.astro   # 회원 기능(Supabase, 구글 OAuth 포함)
 │   ├── admin.astro          # 관리자 대시보드 (이메일+비번 로그인 하나로 통합, §3)
 │   ├── rss.xml.js, robots.txt.ts    # robots.txt는 파일이 아니라 이 라우트가 생성함
+│   ├── search/[shard].json.ts       # 메인 사이트 검색의 색인(빌드할 때마다 새로 만들어짐, §5-30)
 ├── content/blog/            # 블로그 글(마크다운). 현재 16편(매일 자동 발행으로 계속 늘어남)
 ├── data/                    # research.ts, glossary.ts, faq.ts, checklist.ts, guide.ts,
 │                             # tips.ts(실무 팁 — 링크 포함), news.json,
 │                             # recommended-videos.json, gov-programs.json(정부 지원사업), events.json(AI 교육·행사),
 │                             # notified-posts.json(알림 발송 이력)
 ├── layouts/BaseLayout.astro # 헤더(로고 SVG·모바일 메뉴)·푸터(2열+사이트맵)·다크모드·OG
-├── components/              # PostCard, ResearchIcon
+├── components/              # PostCard, ResearchIcon, SiteSearchBox·SiteSearchResults(메인 검색창·결과)
+├── search/                  # 메인 사이트 검색 엔진·낱말 모음·화면 (§5-30)
 ├── styles/global.css        # 디자인 토큰(색·그림자·타이포·간격) — 2026-07-12 전면 개편
 └── utils/site.ts            # 사이트 상수·크리덴셜(한 곳에서 관리)
 .claude/agents/               # planner·writer·reviewer·builder·maintainer (git에 있음)
@@ -956,6 +958,7 @@ src/
 .claude/settings.json         # 무인 예약 세션용 도구 사전 허용 (git에 있음 — §4-2)
 supabase/                    # setup.sql(재실행 안전, 이거 하나만 유지) + SETUP-GUIDE.md
 scripts/                     # fetch-news.mjs·fetch-videos.mjs·fetch-gov-programs.mjs·fetch-events.mjs·gen-assets.mjs
+│                            # search-lab/(검색 시험 문제와 점수 도구, §5-30)
 public/                      # favicon, og-default.png, fonts/pretendard-subset/(동적 서브셋 92개 청크)
 src/assets/fonts/            # 통짜 Pretendard — OG 이미지 생성 전용(빌드 때만 읽힘, 배포 안 됨)
 ```
@@ -1130,6 +1133,30 @@ src/assets/fonts/            # 통짜 Pretendard — OG 이미지 생성 전용(
 - **조치(오너가 '외국어 9개 판 noindex+광고 제외'를 선택)**: 목록 한 곳 `src/utils/noindex-editions.mjs`의 `NOINDEX_EDITIONS`(ru·id·en·in·sg·ph·ae·ie·fr)를 따라 ① 그 판 모든 HTML에 `noindex, follow`(astro.config.mjs의 `noindex-editions` 통합이 빌드 뒤 HTML을 고친다 — 레이아웃 9개와 따로 만든 정적 페이지(AI 심사실)를 한곳에서 처리), ② 광고 코드 제외(`adsAllowed`가 false → 레이아웃이 `adsbygoogle.js`를 내지 않음), ③ 사이트맵(`sitemapFilter`·`locale-sitemaps.mjs`)과 robots.txt의 사이트맵 목록에서 제외. 페이지·주소·글·hreflang은 그대로다. `audit-site.mjs`는 그 판들의 '핵심 페이지' 대조를 건너뛴다.
 - **되돌리기**: `NOINDEX_EDITIONS`에서 그 판 코드를 지우거나 비운다(한 줄). 사이트맵·광고·noindex가 모두 따라 돌아온다. 색인에서 이미 빠진 쪽은 다시 크롤링될 때까지 시간이 걸린다.
 - **남은 후보(오너가 이번에 고르지 않음)**: 400자 미만 목록·허브 쪽 noindex(모든 판 약 90장), 한국어판 자동 모음 목록(뉴스·지원사업·행사·영상) noindex. 애드센스 재검토를 요청하려면 AdSense › 사이트에서 hospital-ai-lab.com의 '검토 요청'을 누른다(구글은 보통 며칠~2주).
+
+## 5-30. 한국어판 메인의 사이트 검색 (2026-12-26, 오너 지시: "메인 화면에 이 홈페이지에 대한 검색엔진을 넣어줘. 너의 능력으로 최고의 엔진을 만들어줘. 그리고 다각도로 시뮬레이션을 해서 자동으로 개선해줘")
+
+메인 첫 화면의 검색창이 한국어판에 공개된 글 전체를 찾는다. 서버·유료 API·새 라이브러리 없이 방문자의 브라우저 안에서만 돈다. `/ai-tools/`(GitHub 프로그램 찾기)와는 코드도 자료도 섞이지 않는다.
+
+- **찾는 대상**: 메뉴 화면, 블로그, 실무 팁, FAQ(메인·공공 포털의 문답 포함), 용어, 입문 가이드, 체크리스트, 연재, 신사업 기획안, AI 뉴스, 교육·행사, 지원사업·보도자료, 추천 영상, 의료 기술·논문, 선별급여 항목. 뉴스·영상처럼 모아 온 자료는 제목·매체·날짜만 찾는다. **빠지는 것**: 초안 글, 그리고 noindex로 둔 화면(관리자·로그인·가입·수신거부·강의노트·AI로 만든 앱·비급여 비교).
+- **색인은 빌드할 때마다 저절로 새로 만들어진다**(`src/pages/search/[shard].json.ts` → `/search/core.json`·`feeds.json`·`body.json`). 글·뉴스를 올릴 때 따로 할 일은 없다. 새 메뉴를 만들면 `src/search/collect.ts`의 `PAGE_WORDS`에 그 화면을 부르는 말을 한 줄 더한다(없어도 이름과 설명으로는 찾는다). 새로운 종류의 자료를 넣을 때는 `collect.ts`·`src/utils/search-index.ts`·`scripts/search-lab/load.mjs`를 함께 고친다.
+- **메인이 느려지지 않게**: 엔진과 색인은 검색창을 처음 누르거나 글자를 칠 때 받는다. 제목·요약(core) → 뉴스 등(feeds) → 본문(body) 순서로 받으면서 결과가 채워진다. 메인 화면이 처음 받는 양은 압축 약 3KB만 늘었다.
+- **글이 쌓이면**: 매일 글·팁·질문을 하나씩 올리면 본문 색인(body)이 1년에 압축 약 0.8MB 늘어난다(2026-12-26 기준 0.19MB). 결과는 제목·요약부터 먼저 나오므로 쓰는 데 지장은 없지만, 느린 휴대폰에서 본문까지 다 찾는 시간이 길어진다. `body.json`이 압축 0.5MB를 넘으면 오래된 글의 본문을 따로 나눠 나중에 받게 하는 것이 좋다.
+- **개인정보**: 검색어는 브라우저 안에서만 쓰고, 보내거나 모으지 않는다. 방문 통계·광고 코드가 주소를 읽으므로 **주소에도 검색어를 넣지 않는다**(입력 칸에 `name`도 두지 않았다). '뒤로 가기'로 되살리는 값은 그 탭의 방문 기록(`history.state`)에만 있다. 방문자의 검색어를 모으는 기능은 개인정보 처리방침과 얽히므로 오너 확인이 먼저다.
+- **잘 못 찾는 말이 있을 때**: ① 사람들이 다르게 부르는 말이면 `src/search/ko-words.ts`의 비슷한 말에 한 줄, ② 어떤 글이 평소 말로 물을 때 안 나오면 `src/search/asks.ts`에 그 글을 부를 만한 말 한 줄, ③ 멀쩡한 말을 오타로 고치면 `ko-words.ts`의 `REAL_WORDS`에 그 낱말. 고친 뒤 `node scripts/search-lab/explain.mjs "검색어"`로 왜 그 순서인지 보고, `node scripts/search-lab/run.mjs tune tune2 tune3 tune-none`으로 다른 문제가 틀어지지 않았는지, `node scripts/search-lab/drift.mjs`로 자료가 바뀌어도 버티는지 본다(모두 전체 빌드 없이 된다).
+- **시험 문제 세 묶음**(`scripts/search-lab/queries/`): 고칠 때 들여다보는 tune, 점수만 보는 confirm, 첫 버전과 마지막 버전에 한 번씩만 돌린 final. **confirm·final의 문제를 열어 보고 맞추지 않는다** — 그러면 점수가 실력이 아니라 외운 결과가 된다. 점수 기록은 `scripts/search-lab/scores.jsonl`.
+- **점수(2026-12-26, 같은 자료로 첫 버전과 마지막 버전을 견줌. 1등 / 3등 안 / 결과 없음, %)**
+
+| 시험 문제 | 첫 버전 | 마지막 버전 |
+|---|---|---|
+| 마지막 확인용, 사람이 칠 만한 검색어(88문제) | 89.8 / 92.0 / 0 | **97.7 / 98.9 / 0** |
+| 마지막 확인용, 에둘러 묻는 말(39문제) | 33.3 / 38.5 / 2.6 | **71.8 / 87.2 / 0** |
+| 마지막 확인용, 제목을 자동으로 바꾼 것(1,429문제: 오타·자판·초성·띄어쓰기 등) | 92.4 / 96.4 / 1.0 | **92.9 / 97.2 / 0.3** |
+| 사이트에 없는 주제를 '없다'고 답함(23문제) | 22개 | 21개 |
+
+  이 PC에서 한 번 찾는 데 보통 0.005초, 느려도 0.02초쯤이고 두 버전이 비슷하다. 색인 압축 크기는 340KB → 349KB(제목·요약 65 → 74, 뉴스 등 89, 본문 186). 실제 크롬에서 검색창을 누르고 첫 결과가 나올 때까지 PC 0.2초, 느린 휴대폰 1.6초(느린 4G면 2.2초).
+- **남은 약점**: ① 에둘러 묻는 말은 열 번에 세 번꼴로 1등이 아니다. `asks.ts`에 줄이 없는 새 글은 이 비율이 더 낮다(확인용 1등 81.5% → 64.6%). ② 치다 만 낱말(1등 84%)과 오타(87%)가 가장 약하다. ③ 사이트에 없는 주제인데 낱말만 겹치면 맞는 글처럼 보여 줄 때가 있다('수능 날짜', '주차 요금 안내'). ④ 시험 문제는 모두 Claude가 만들었다. 방문자가 실제로 치는 말은 모으지 않으므로 실제 점수는 다를 수 있다.
+- **다른 언어판에 붙이려면**: 엔진(`engine.ts`)과 화면(`ui.ts`)은 언어와 무관하다. 그 언어의 낱말 규칙(`ko.ts`·`ko-words.ts`에 해당)과 화면 문구(`ko-look.ts`에 해당), 그 판의 자료를 모으는 부분을 새로 만들면 된다. 2026-12-26 기준 한국어판에만 있다.
 
 ## 2026-12-13 방향 전환 — 애드센스 중단, 유입·조회수 집중
 - 오너 지시: 애드센스는 3번 보류돼 당분간 접는다. 목표는 유입·조회수 증가.

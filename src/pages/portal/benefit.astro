@@ -104,7 +104,7 @@ const schema = portalSchema('benefit', 'https://hospital-ai-lab.com', data.updat
               <tr
                 data-type={r.type}
                 data-state={r.ex ? 'off' : 'on'}
-                data-text={`${r.name} ${r.code} ${r.usage} ${r.reason} ${r.target} ${r.source}`.toLowerCase()}
+                data-text={`${r.name} ${r.code} ${r.usage} ${r.reason} ${r.target} ${r.source}`.toLowerCase().replace(/\s+/g, ' ')}
                 data-name={`${r.name} ${r.code}`}
                 data-start={r.startDate}
                 data-usage={r.usage}
@@ -187,6 +187,13 @@ const schema = portalSchema('benefit', 'https://hospital-ai-lab.com', data.updat
     selType.addEventListener('change', apply);
     selState.addEventListener('change', apply);
     q.addEventListener('input', apply);
+    // 사이트 검색에서 온 주소(#q=항목명)면 그 항목만 보여 준다.
+    var from = /^#q=(.+)/.exec(location.hash);
+    if (from) {
+      try { q.value = decodeURIComponent(from[1]); } catch (e) { q.value = ''; }
+      apply();
+      document.getElementById('bf-bar').scrollIntoView();
+    }
     document.getElementById('bf-reset').addEventListener('click', function () { selType.value = ''; selState.value = ''; q.value = ''; apply(); });
     Array.prototype.forEach.call(document.querySelectorAll('.bf-table th button'), function (b) {
       b.addEventListener('click', function () { sortBy(b.getAttribute('data-sort')); });
@@ -232,6 +239,7 @@ const schema = portalSchema('benefit', 'https://hospital-ai-lab.com', data.updat
     white-space: nowrap;
   }
   .bf-bar {
+    scroll-margin-top: 5.5rem;
     display: flex;
     flex-wrap: wrap;
     align-items: center;

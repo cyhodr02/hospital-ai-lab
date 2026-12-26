@@ -1,0 +1,105 @@
+# 마지막 확인용 문제 — 첫 버전과 마지막 버전에만 한 번씩 돌린다. 고치는 동안에는 열지 않는다 (2026-12-25)
+행정 | 낱말 | 디지털의료제품법 | blog:digital-medical-products-act
+행정 | 질문 | 업체에 환자 데이터를 줘도 되나요 | blog:sharing-data-with-ai-vendors ; faq:11 ; series:data-privacy
+행정 | 여러낱말 | 외부 검증 성적 차이 | blog:sepsis-ai-external ; faq:3
+행정 | 낱말 | 예약부도 | blog:ai-appointment-no-show
+행정 | 비슷한말 | 노쇼 환자 예측 | blog:ai-appointment-no-show
+행정 | 섞임 | no-show | blog:ai-appointment-no-show
+행정 | 여러낱말 | 만족도 조사 주관식 정리 | blog:ai-patient-survey-free-text
+행정 | 여러낱말 | 입력하면 안 되는 정보 | blog:generative-ai-input-caution ; check:ai-draft-input ; check:dept-ai-rules ; faq:9
+행정 | 여러낱말 | 음성인식 수술기록 | blog:ai-voice-recognition
+행정 | 여러낱말 | 공공병원 AI 전략 | blog:ai-basic-medicine-strategy
+행정 | 비슷한말 | 행안부 AI 가이드 | blog:public-sector-ai-guide
+행정 | 여러낱말 | 부서 AI 사용 규칙 | blog:department-ai-usage-rules ; check:dept-ai-rules
+행정 | 띄어쓰기 | 우수관리체계인증 | blog:ai-medical-device-excellent
+행정 | 질문 | 제안서에 안전하다고 써 있으면 뭘 물어보나요 | blog:ai-safety-claim
+행정 | 여러낱말 | 엑셀 수식 검증 | blog:ai-excel-formula ; tip:35
+행정 | 여러낱말 | 해킹 대비 훈련 | blog:nhis-ai-hacking-drill
+행정 | 섞임 | AI TFT | blog:hospital-ai-tft
+행정 | 비슷한말 | AI 전담 조직 꾸리기 | blog:hospital-ai-tft
+행정 | 여러낱말 | 직원이 만든 AI 도구 관리 | blog:staff-built-ai-tools
+행정 | 낱말 | 서울선언문 | blog:ai-healthcare-seoul-declaration
+행정 | 질문 | 몇 시간 줄었다는 발표 믿어도 되나 | blog:ai-time-saved
+행정 | 여러낱말 | AI 현황표 양식 | blog:hospital-ai-inventory ; faq:14
+행정 | 섞임 | AI 사용량 KPI | blog:ai-usage-count-target ; faq:22
+행정 | 여러낱말 | 취약지 협진 사업 | blog:underserved-area
+행정 | 여러낱말 | AI 운용자 의무 | blog:ai-basic-act-operator
+행정 | 여러낱말 | 비대면진료 시행 준비 | blog:telemedicine-dec-24
+행정 | 질문 | 학습 끄면 처방전 올려도 돼요? | blog:ai-training-off
+행정 | 여러낱말 | 요약 오류율 제안서 | faq:18
+행정 | 질문 | 민감도 특이도 숫자 어떻게 읽어요 | faq:2 ; blog:reading-ai-performance ; term:sensitivity ; term:specificity
+행정 | 메뉴 | 문의 메일 주소 | page:/contact/
+행정 | 메뉴 | 공공 자료 | page:/portal/
+행정 | 메뉴 | 세미나 일정 | page:/events/
+행정 | 여러낱말 | 병원 신사업 번아웃 검진 | proposal:burnout
+행정 | 조사 | 예약부도를 | blog:ai-appointment-no-show
+행정 | 초성 | ㅇㅇㅂㄷ | blog:ai-appointment-no-show
+행정 | 자판 | dPdirqneh | blog:ai-appointment-no-show
+행정 | 오타 | 디지털의료재품법 | blog:digital-medical-products-act
+행정 | 여러낱말 | 고령친화도시 모집 | gov~고령친화도시
+행정 | 여러낱말 | 혁신형 제약기업 인증 | gov~혁신형 제약기업
+행정 | 여러낱말 | 검체검사 위수탁 개편 | gov~검체검사 위
+행정 | 여러낱말 | 분당차병원 상급종합 | news~분당차병원.*상급종
+행정 | 낱말 | 맞춤형 압박스타킹 | benefit~압박스타킹
+행정 | 치는중 | 예약부 | blog:ai-appointment-no-show
+간호 | 여러낱말 | 패혈증 예측 AI | blog:sepsis-ai-external
+간호 | 오타 | 패혈중 예측 | blog:sepsis-ai-external
+간호 | 여러낱말 | 뇌졸중 AI 이송 | blog:stroke-ai-workflow
+간호 | 여러낱말 | 교육자료 오류율 | blog:ai-education-material
+간호 | 질문 | 환자 교육자료 AI로 만들면 틀린 내용이 있나요 | blog:ai-education-material ; faq:10
+간호 | 여러낱말 | 안내문 근거 자료 이용 조건 | blog:ai-patient-handout-source
+간호 | 여러낱말 | 구급차 심전도 | blog:ambulance
+간호 | 낱말 | 전원의뢰서 | blog:ai-transfer-referral
+간호 | 비슷한말 | 진료의뢰서 AI 작성 | blog:ai-transfer-referral
+간호 | 질문 | AI 결과가 틀리면 누구 책임이에요 | faq:7
+간호 | 메뉴 | 응급실 현황 | page:/portal/er/ ; pfaq:er:1 ; pfaq:er:2
+간호 | 낱말 | 위양성 | term:false-positive
+간호 | 비슷한말 | 거짓 양성 | term:false-positive
+간호 | 오타 | 할루시네이숀 | term:hallucination
+간호 | 비슷한말 | AI가 거짓말하는 현상 | term:hallucination ; blog:generative-ai-hospital-work ; blog:verifying-ai-generated-citations ; tip:1
+간호 | 초성 | ㅈㅇㅇㄹㅅ | blog:ai-transfer-referral
+간호 | 자판 | vogufwmd | blog:sepsis-ai-external
+간호 | 여러낱말 | 일반병동 교육전담간호사 공모 | gov~교육전담간호사
+간호 | 여러낱말 | AI 환자로 배우는 간호 수업 | video~AI 환자로 배우는
+간호 | 조사 | 뇌졸중에서 | blog:stroke-ai-workflow
+처음 | 낱말 | 환각 | term:hallucination
+처음 | 섞임 | AUC | term:auroc
+처음 | 낱말 | 가명정보 | term:pseudonymization ; blog:pseudonymized-data ; blog:sharing-data-with-ai
+처음 | 여러낱말 | 식약처 인증 신고 차이 | term:mfds-approval
+처음 | 낱말 | 임상적 유효성 | term:clinical-validity
+처음 | 메뉴 | 용어집 | page:/glossary/
+처음 | 메뉴 | Q&A | page:/faq/
+처음 | 메뉴 | 오늘의 뉴스 | page:/news/
+처음 | 메뉴 | 깃허브 도구 찾기 | page:/ai-tools/
+처음 | 질문 | AI 처음인데 어디서부터 시작해요 | page:/guide/ ; blog:first-month-roadmap ; series:getting-started ; faq:12 ; guide:1
+처음 | 여러낱말 | 예시 보여 주기 | tip:2 ; blog:prompt-basics-hospital-staff
+처음 | 여러낱말 | 번호 붙여 순서대로 | tip:11
+처음 | 여러낱말 | 충분히 생각하고 답하게 | tip:15
+처음 | 여러낱말 | 부탁 문장 바꿔 보기 | tip:26
+처음 | 여러낱말 | 첫 줄 써 주고 이어 쓰기 | tip:30
+처음 | 여러낱말 | 내 글 평가받기 | tip:36
+처음 | 여러낱말 | 합계는 수식으로 받기 | tip:35 ; blog:ai-table-calculation ; blog:ai-excel-formula
+처음 | 여러낱말 | 남에게 가르치며 복습 | guide:3
+처음 | 질문 | 정보는 어디서 가져오나요 | homefaq:2
+처음 | 여러낱말 | 업무에 쓰는 AI 도구 연재 | series:work-with-ai-tools
+처음 | 띄어쓰기 | 챗 GPT 주의할 점 | blog:generative-ai-hospital-work ; faq:8 ; faq:9
+처음 | 치는중 | 할루시 | term:hallucination
+처음 | 자판 | ㅁㅕㄱㅐㅊ | term:auroc
+처음 | 여러낱말 | 클로드 듀엣 사용법 | video~클로드 듀엣|Claude Duet
+처음 | 여러낱말 | 삼성서울병원 스마트 병원 | video~삼성서울병원
+없음 | 없는주제 | 파스타 만드는 법 | -
+없음 | 없는주제 | 환율 계산기 | -
+없음 | 없는주제 | 서울 맛집 | -
+없음 | 없는주제 | 월드컵 중계 | -
+없음 | 없는주제 | 중고차 시세 | -
+없음 | 없는주제 | 이사 업체 견적 | -
+없음 | 없는주제 | 공무원 시험 과목 | -
+없음 | 없는주제 | 피아노 학원 | -
+없음 | 없는주제 | 화장품 추천 | -
+없음 | 없는주제 | 연말정산 환급 | -
+없음 | 없는주제 | 산부인과 야간진료 | -
+없음 | 없는주제 | 치아 교정 기간 | -
+없음 | 없는주제 | 감기 빨리 낫는 법 | -
+없음 | 없는주제 | 병문안 선물 | -
+없음 | 없는주제 | 간호학과 입시 | -
+없음 | 없는주제 | zxcvbn | -

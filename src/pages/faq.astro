@@ -56,8 +56,8 @@ const faqPage = {
 
     <div class="faq-list">
       {
-        faqItems.map((item) => (
-          <details class="faq-item">
+        faqItems.map((item, i) => (
+          <details class="faq-item" id={`q${i + 1}`}>
             <summary>{item.question}</summary>
             <div class="answer">
               <p>{item.answer}</p>
@@ -78,6 +78,15 @@ const faqPage = {
   </div>
 </BaseLayout>
 
+<script>
+  // 검색 결과나 공유한 주소(/faq/#q3)로 들어오면 그 질문을 펼쳐 둔다.
+  const open = () => {
+    if (/^#q\d+$/.test(location.hash)) document.querySelector(location.hash)?.setAttribute('open', '');
+  };
+  open();
+  addEventListener('hashchange', open);
+</script>
+
 <style>
   .faq-list {
     margin-top: 2.5rem;
@@ -86,6 +95,7 @@ const faqPage = {
 
   .faq-item {
     border-bottom: 1px solid var(--color-border);
+    scroll-margin-top: 5.5rem; /* 위에 붙어 있는 메뉴에 가리지 않게 */
   }
 
   .faq-item:first-child {

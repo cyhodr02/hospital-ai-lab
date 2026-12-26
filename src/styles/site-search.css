@@ -1,0 +1,352 @@
+/* 메인 화면 검색 (2026-12-25)
+   결과 목록은 자바스크립트가 만들기 때문에 Astro의 범위 한정 스타일이 닿지 않는다. 그래서 따로 두고
+   이름을 모두 ss-로 시작한다. 색은 global.css의 변수를 따라 밝은·어두운 화면에 맞춰 바뀐다. */
+
+/* ── 검색창 ── */
+.ss {
+  margin-top: 1.6rem;
+  max-width: 34rem;
+}
+.ss-bar {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.35rem 0.35rem 1.1rem;
+  background: #fff;
+  color: #122238;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  box-shadow: 0 10px 30px rgba(2, 6, 23, 0.28);
+}
+.ss-bar:focus-within {
+  outline: 3px solid #7db4f5;
+  outline-offset: 2px;
+}
+.ss-icon {
+  flex: none;
+  color: #4b5a6e;
+}
+.ss-bar input {
+  flex: 1 1 0;
+  width: 0; /* 입력 칸의 기본 너비가 좁은 화면을 옆으로 밀어내지 않게 */
+  min-width: 0;
+  height: 2.9rem;
+  padding: 0 0.4rem;
+  border: 0;
+  outline: 0;
+  background: none;
+  color: inherit;
+  color-scheme: light;
+  font: inherit;
+  font-size: 1.0625rem; /* 16px보다 작으면 아이폰이 화면을 멋대로 키운다 */
+  -webkit-appearance: none;
+  appearance: none;
+}
+.ss-bar input::placeholder {
+  color: #5a6472;
+  opacity: 1;
+}
+.ss-bar input::-webkit-search-cancel-button {
+  display: none;
+}
+.ss-clear {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  color: #4b5a6e;
+  cursor: pointer;
+}
+.ss-clear:hover {
+  background: #eceff5;
+}
+.ss-go {
+  flex: none;
+  height: 2.75rem;
+  padding: 0 1.35rem;
+  border: 0;
+  border-radius: 999px;
+  background: linear-gradient(135deg, #2563eb 0%, #7c3aed 100%);
+  color: #fff;
+  font: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ss-go:hover {
+  filter: brightness(1.1);
+}
+.ss-clear:focus-visible,
+.ss-go:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: -4px;
+}
+.ss-go:focus-visible {
+  outline-color: #fff;
+}
+.ss-try {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.85rem;
+  font-size: 0.875rem;
+  color: var(--color-muted);
+}
+.ss-try button,
+.ss-group {
+  min-height: 2.1rem;
+  padding: 0.25rem 0.85rem;
+  border: 1px solid var(--color-border-strong);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--color-text);
+  font: inherit;
+  font-size: 0.875rem;
+  line-height: 1.4;
+  cursor: pointer;
+}
+.ss-try button:hover,
+.ss-group:hover {
+  border-color: var(--color-primary);
+}
+.ss-fail {
+  margin-top: 0.85rem;
+  font-size: 0.95rem;
+  color: var(--color-text);
+}
+.ss-retry {
+  min-height: 2rem;
+  margin-left: 0.35rem;
+  padding: 0.15rem 0.85rem;
+  border: 1px solid var(--color-primary);
+  border-radius: 999px;
+  background: none;
+  color: var(--color-primary);
+  font: inherit;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* ── 찾는 동안: 검색창 아래쪽과 다른 구역을 접고 결과만 보인다. 검색창 위쪽은 그대로 두어 자리가 튀지 않는다. ── */
+main.ss-on > :not(.hero):not(.ss-panel),
+main.ss-on .hero-feed-card,
+main.ss-on .hero-actions,
+main.ss-on .hero-facts,
+main.ss-on .hero-facts-note,
+main.ss-on .ss-try {
+  display: none;
+}
+main.ss-on .hero-grid {
+  grid-template-columns: 1fr;
+}
+main.ss-on .hero {
+  padding-bottom: 1.5rem;
+}
+
+/* ── 결과 ── */
+.ss-panel {
+  min-height: 100vh;
+  padding-block: 1.5rem 4rem;
+}
+.ss-head {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: var(--color-heading);
+}
+.ss-notes > * {
+  margin-top: 0.35rem;
+  font-size: 0.95rem;
+}
+.ss-weak {
+  font-size: 1.0625rem !important;
+  font-weight: 600;
+  color: var(--color-heading);
+}
+.ss-wait {
+  color: var(--color-muted);
+}
+.ss-help {
+  margin: 0.6rem 0 0;
+  padding-left: 1.2rem;
+  color: var(--color-muted);
+}
+.ss-help a {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.ss-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+.ss-groups:empty {
+  display: none;
+}
+.ss-group span {
+  margin-left: 0.15rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-muted);
+}
+.ss-group[aria-pressed='true'] {
+  border-color: var(--btn-bg);
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-weight: 600;
+}
+.ss-group[aria-pressed='true'] span {
+  color: inherit;
+}
+.ss-list {
+  max-width: 52rem;
+  margin: 1rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+.ss-list:empty {
+  display: none;
+}
+.ss-item {
+  position: relative;
+  padding: 1.1rem 0;
+  border-top: 1px solid var(--color-border);
+}
+.ss-item:last-child {
+  border-bottom: 1px solid var(--color-border);
+}
+.ss-kind {
+  display: inline-block;
+  padding: 0.1rem 0.65rem;
+  border-radius: 999px;
+  background: var(--color-primary-soft);
+  color: var(--color-primary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.ss-kind[data-kind='tip'],
+.ss-kind[data-kind='guide'],
+.ss-kind[data-kind='check'] {
+  background: var(--badge-app-bg);
+  color: var(--badge-app-fg);
+}
+.ss-kind[data-kind='faq'],
+.ss-kind[data-kind='term'] {
+  background: var(--badge-note-bg);
+  color: var(--badge-note-fg);
+}
+.ss-kind[data-kind='news'] {
+  background: var(--badge-news-bg);
+  color: var(--badge-news-fg);
+}
+.ss-kind[data-kind='video'] {
+  background: var(--badge-video-bg);
+  color: var(--badge-video-fg);
+}
+.ss-kind[data-kind='gov'],
+.ss-kind[data-kind='benefit'] {
+  background: var(--badge-gov-bg);
+  color: var(--badge-gov-fg);
+}
+.ss-kind[data-kind='event'],
+.ss-kind[data-kind='paper'] {
+  background: var(--badge-event-bg);
+  color: var(--badge-event-fg);
+}
+.ss-title {
+  margin-top: 0.4rem;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+.ss-link {
+  color: var(--color-heading);
+}
+/* 결과 한 칸 어디를 눌러도 열린다(휴대폰에서 누르기 쉽게). */
+.ss-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+}
+.ss-link:focus-visible {
+  outline: 0;
+}
+.ss-link:focus-visible::after {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+.ss-item:hover .ss-link {
+  color: var(--color-primary);
+}
+.ss-text {
+  margin-top: 0.35rem;
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+.ss-meta {
+  margin-top: 0.35rem;
+  font-size: 0.82rem;
+  color: var(--color-muted);
+}
+.ss-panel mark {
+  padding: 0 0.08em;
+  border-radius: 3px;
+  background: rgba(96, 165, 250, 0.3);
+  background: color-mix(in srgb, var(--color-primary) 28%, transparent);
+  color: inherit;
+}
+.ss-more {
+  margin-top: 1.25rem;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+.ss-privacy {
+  margin-top: 1.75rem;
+  font-size: 0.82rem;
+  color: var(--color-muted);
+}
+@media (max-width: 30rem) {
+  .ss-go {
+    padding: 0 1.1rem;
+  }
+  .ss-try button,
+  .ss-group {
+    padding-inline: 0.75rem;
+  }
+  .ss-try button:nth-of-type(n + 4) {
+    display: none; /* 예시가 한 줄에 들어가게 */
+  }
+  /* 종류 단추는 한 줄에 두고 옆으로 밀어 본다. 자판이 올라와 있어도 첫 결과가 보이게. */
+  .ss-groups {
+    flex-wrap: nowrap;
+    margin-inline: -1.25rem;
+    padding: 3px 1.25rem;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .ss-groups::-webkit-scrollbar {
+    display: none;
+  }
+  .ss-group {
+    flex: none;
+  }
+}
+/* 고대비 모드에서도 강조가 보이게 */
+@media (forced-colors: active) {
+  .ss-panel mark {
+    background: Mark;
+    color: MarkText;
+  }
+  .ss-group[aria-pressed='true'] {
+    border: 2px solid Highlight;
+  }
+}

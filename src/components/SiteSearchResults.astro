@@ -1,0 +1,16 @@
+---
+// 메인 화면 검색의 결과 자리 (2026-12-25). 내용은 src/search/ui.ts가 채운다.
+---
+
+<section class="ss-panel" id="search-results" aria-labelledby="ss-name" hidden>
+  <div class="container">
+    <h2 class="sr-only" id="ss-name">검색 결과</h2>
+    <p class="ss-head"></p>
+    <div class="ss-notes"></div>
+    <div class="ss-groups" role="group" aria-label="종류별로 보기"></div>
+    <ol class="ss-list"></ol>
+    <button type="button" class="btn ghost ss-more" hidden></button>
+    <p class="ss-privacy">검색어는 이 브라우저 안에서만 쓰이고 어디로도 보내지 않습니다.</p>
+    <p class="sr-only ss-live" role="status"></p>
+  </div>
+</section>

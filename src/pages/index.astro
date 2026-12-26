@@ -20,7 +20,10 @@ import { getResolvedSeries } from '../utils/series';
 import { siteNav, siteNavFlat } from '../data/site-nav';
 import { tips } from '../data/tips';
 import { faqItems } from '../data/faq';
+import { homeFaq } from '../data/home-faq';
 import ViewCounts from '../components/ViewCounts.astro';
+import SiteSearchBox from '../components/SiteSearchBox.astro';
+import SiteSearchResults from '../components/SiteSearchResults.astro';
 
 // 마지막 업데이트일 = 마지막 커밋 날짜(빌드 시 자동 계산, 수동 갱신 불필요).
 // git 정보를 못 구하는 예외적 빌드 환경 대비 폴백만 둔다.
@@ -151,37 +154,6 @@ const homeDescription =
 // 구조화 데이터(JSON-LD)는 2026-07-27부터 SchemaOrg 컴포넌트가 BaseLayout에서
 // 전 페이지에 넣는다(저자 Person + Organization + WebSite). 여기 있던 중복 정의는 제거했다.
 
-// ── AEO/GEO — 홈에서 바로 답이 되는 문답 (2026-09-07) ──────────
-// 답변 엔진은 "이 사이트는 무엇이고 누구를 위한 것인가"를 물었을 때
-// **그 답이 실제로 적혀 있는 페이지**를 인용한다. 홈이 소개 문단만
-// 있으면 인용할 문장이 없다. 그래서 사이트 자체에 대한 문답을 화면에
-// 그대로 싣고 FAQPage로 표시한다.
-//
-// ⚠️ 여기 답변은 /faq/ 의 제도 문답과 **내용이 겹치지 않는다.**
-//    저쪽은 "AI를 도입할 때 무엇을 확인하나", 여기는 "이 사이트는
-//    무엇인가"다. 같은 문답을 두 곳에 복사하면 안 된다.
-// ⚠️ 수집처는 CLAUDE.md 규정대로 **메디칼타임즈와 병원신문을 반드시
-//    함께** 적는다. 한쪽만 적으면 사실과 달라진다. (2026-11-14: 수집처가 국내 의료·IT 매체로
-//    넓어졌다 — scripts/wide-sources.mjs의 ko 목록과 이 문구를 함께 고칠 것)
-const homeFaq = [
-  {
-    q: '이 사이트는 누구를 위한 곳인가요?',
-    a: '병원 행정·간호 등 병원에서 일하는 분들을 주된 독자로 씁니다. 임상의 전용 사이트가 아닙니다. 도입 결정과 제안서 검토, 예산은 행정의 일이고 알림 대응과 업무 흐름 변화는 간호 현장의 일이라는 눈높이를 먼저 둡니다.',
-  },
-  {
-    q: '정보의 출처는 어디인가요?',
-    a: 'AI 뉴스는 메디칼타임즈의 의료기기·AI 지면과 병원신문을 비롯해 청년의사·의협신문·히트뉴스·의학신문 등 국내 의료·IT 매체의 공개 RSS에서 자동으로 모읍니다. 정부 지원사업은 보건복지부·한국보건산업진흥원·대한병원협회의 공고에서 모으고, 보건복지부 보도자료는 누리집의 본문과 원문 파일(PDF·hwpx)을 그대로 가져옵니다. 용어사전·FAQ·체크리스트에 적은 제도 설명에는 식약처·보건복지부·법령 원문 같은 일차 자료 링크를 함께 답니다. 출처를 확인하지 못한 문장은 싣지 않습니다.',
-  },
-  {
-    q: '얼마나 자주 갱신되나요?',
-    a: 'AI 뉴스는 매시간, 정부 지원사업과 교육·행사는 하루 세 번, 보건복지부 보도자료는 3시간마다 자동으로 확인합니다. 새로 올라온 것이 없으면 갱신하지 않습니다. 각 페이지 위쪽에 마지막 확인 날짜를 적어 둡니다.',
-  },
-  {
-    q: '일본어·러시아어·인도네시아어·대만어판은 번역본인가요?',
-    a: '아닙니다. 각 나라의 제도를 그 나라 자료로 새로 조사해 씁니다. 일본어판은 약기법과 보험 적용, 러시아어판은 152-FZ와 로스즈드라브나드조르 등록, 인도네시아어판은 전자의무기록 의무화와 SATUSEHAT, 대만어판은 의료기기관리법과 개인자료보호법을 다룹니다. 그래서 같은 메뉴라도 내용이 서로 다릅니다.',
-  },
-];
-
 const siteRootHome = Astro.site ? Astro.site.href.replace(/\/$/, '') : 'https://hospital-ai-lab.com';
 const homeUrl = `${siteRootHome}${withBase('/')}`;
 const homeFaqLd = {
@@ -221,6 +193,8 @@ import '../styles/nt-home-ko.css';
           화려한 기술보다 근거가 분명하고 병원에서 실행할 수 있는지를 먼저 따져,
           행정·간호가 바로 읽을 수 있게 의료 AI를 기록합니다.
         </p>
+        <!-- 사이트 전체 검색(2026-12-25). 결과는 히어로 바로 아래 SiteSearchResults 자리에 나온다. -->
+        <SiteSearchBox />
         <div class="hero-actions">
           <a class="btn" href={withBase('/guide/')}>입문 가이드 시작하기</a>
           <a class="btn ghost" href={withBase('/about/')}>연구소 소개</a>
@@ -260,6 +234,8 @@ import '../styles/nt-home-ko.css';
       </div>
     </div>
   </section>
+
+  <SiteSearchResults />
 
     <!-- 입문 가이드 안내: 첫 방문자용 콘텐츠라 최상단에 배치 -->
   <section class="section">
@@ -410,8 +386,8 @@ import '../styles/nt-home-ko.css';
     )
   }
 
-  <!-- 사이트 자체에 대한 문답. /faq/ 의 제도 문답과 내용이 겹치지 않는다. -->
-  <section class="section">
+  <!-- 사이트 자체에 대한 문답. /faq/ 의 제도 문답과 내용이 겹치지 않는다. id는 검색 결과가 이 자리로 바로 오게 한다. -->
+  <section class="section" id="site-faq">
     <div class="container">
       <div class="section-head">
         <h2>이 사이트에 대해 자주 묻는 것</h2>
@@ -419,9 +395,9 @@ import '../styles/nt-home-ko.css';
       </div>
       <dl class="home-faq">
         {
-          homeFaq.map((f) => (
+          homeFaq.map((f, i) => (
             <>
-              <dt>{f.q}</dt>
+              <dt id={`site-faq-${i + 1}`}>{f.q}</dt>
               <dd>{f.a}</dd>
             </>
           ))
@@ -1270,6 +1246,7 @@ import '../styles/nt-home-ko.css';
     margin: 18px 0 0;
   }
   .home-faq dt {
+    scroll-margin-top: 5.5rem;
     font-weight: 700;
     color: var(--color-heading);
     margin-top: 22px;
