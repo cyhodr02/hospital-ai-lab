@@ -10,7 +10,7 @@ draft: false
 
 ## SBAR, 이미 검증된 인수인계 틀
 
-SBAR는 상황(Situation)·배경(Background)·평가(Assessment)·권고(Recommendation) 네 항목 순서로 정보를 전달하는 의사소통 방식입니다. 국내에서도 500병상 이상 종합병원 간호사 1,175명을 대상으로 SBAR 기반 인수인계 표준항목의 타당도를 조사한 연구가 있습니다. 전문가 33명이 참여한 조사에서 표준항목의 내용타당도가 0.8 이상으로 나타나, 모든 항목이 타당성을 확보한 것으로 평가됐습니다([김은만·유미·고지운, 임상간호연구 21권 1호, 2015](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001988681)). 손으로 쓴 메모를 이 네 항목에 맞춰 다시 정리하기만 해도 빠뜨리는 정보를 줄일 수 있습니다.
+SBAR는 상황(Situation)·배경(Background)·평가(Assessment)·권고(Recommendation) 네 항목 순서로 정보를 전달하는 의사소통 방식입니다. 국내에서도 500병상 이상 종합병원 간호사 1,175명을 대상으로 SBAR 기반 인수인계 표준항목의 타당도를 조사한 연구가 있습니다. 전문가 33명이 참여한 조사에서 표준항목의 내용타당도가 0.8 이상으로 나타나, 모든 항목이 타당성을 확보한 것으로 평가됐습니다([김은만·유미·고지운, 임상간호연구 21권 1호, 2015](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001988681)). 손으로 쓴 메모를 이 네 항목에 맞춰 적으면 무엇이 비어 있는지 한눈에 볼 수 있습니다. 다만 SBAR를 쓰면 정보 전달이 실제로 나아지는지에 대한 연구 결과는 엇갈립니다([미국 AHRQ 환자안전 자료](https://psnet.ahrq.gov/primer/handoffs)).
 
 바로 인쇄해 쓸 메모지가 필요하면 [간호 인수인계 SBAR 양식](/forms/handover/)을 엑셀이나 한글 파일로 받아 병동에 맞게 고쳐 쓰세요. 네 항목을 적는 메모지와 인수인계 점검표가 들어 있습니다.
 
@@ -33,7 +33,7 @@ AI가 정리한 결과는 원래 메모와 한 줄씩 대조해야 합니다. �
 - 프롬프트에 "메모에 없는 내용은 채우지 말라"는 제약을 넣으면 AI가 정보를 지어내는 것을 줄일 수 있습니다.
 - AI가 정리한 결과는 원본과 대조하고, 구두 인수인계 절차는 그대로 유지해야 합니다.
 
-*출처: [김은만·유미·고지운, "SBAR를 이용한 간호단위간 인수인계 표준항목 개발에 관한 연구", 임상간호연구 21권 1호(2015)](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001988681) · [개인정보보호위원회, "생성형 인공지능(AI) 개발·활용을 위한 개인정보 처리 안내서"(2025.8.)](https://www.privacy.go.kr/front/bbs/bbsView.do?bbsNo=BBSMSTR_000000000049&bbscttNo=20836)*
+*출처: [김은만·유미·고지운, "SBAR를 이용한 간호단위간 인수인계 표준항목 개발에 관한 연구", 임상간호연구 21권 1호(2015)](https://www.kci.go.kr/kciportal/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART001988681) · [미국 보건의료연구품질청(AHRQ) PSNet, "Handoffs"](https://psnet.ahrq.gov/primer/handoffs) · [개인정보보호위원회, "생성형 인공지능(AI) 개발·활용을 위한 개인정보 처리 안내서"(2025.8.)](https://www.privacy.go.kr/front/bbs/bbsView.do?bbsNo=BBSMSTR_000000000049&bbscttNo=20836)*
 
 ---
 
