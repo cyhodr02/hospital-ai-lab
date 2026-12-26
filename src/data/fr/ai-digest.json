@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:44:26.271Z",
+  "updatedAt": "2026-12-26T14:45:19.413Z",
   "source": "Ouest-France·Le Monde·franceinfo·La Tribune·ZDNet France·France 24·Sud Ouest·Challenges·Libération·Numerama·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Le Figaro·Sciences et Avenir·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
@@ -213,16 +213,16 @@
       "pubDate": "2026-12-18T01:12:10.000Z"
     },
     {
-      "title": "IA et fausses offres d'emploi : comment un réseau russe recrutait des étrangers pour aller combattre en Ukraine",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQmctY3R6OWpWXzh4VmhReFRDNG1oRFpjSFVlN09kell2dEV3UXF3djJDSzNTbS1rbk0zeFpSNmliUnZkcUNId1U3REVUV1h3bzRsNW5ZekEtVUFiUF85TTl5RGFfNk5zc2dqMjljUDlVX2p5TFlXZkhvNzZ4bXdtV0EwdHBsUGNseGxjTW04RGdJckY0LUplbWU1dGsyRWQ5RU15YVg1RjNBLWZLRGhaSWxMUDVyR3J6SFJKYjJsWDF2TG10MFNVWDk1QldxWmdIS1AxN3NoWnpGWXZpanQ2TjloSVV1d21X?oc=5",
-      "source": "Les Échos",
-      "pubDate": "2026-12-17T18:34:03.000Z"
-    },
-    {
       "title": "Google dévoile Gemini Titanium, un modèle de cybersécurité qui débusque et corrige les failles",
       "link": "https://www.zdnet.fr/actualites/google-devoile-gemini-titanium-un-modele-de-cybersecurite-qui-debusque-et-corrige-les-failles-510365.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-17T08:12:13.000Z"
+    },
+    {
+      "title": "IA et fausses offres d'emploi : comment un réseau russe recrutait des étrangers pour aller combattre en Ukraine",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQmctY3R6OWpWXzh4VmhReFRDNG1oRFpjSFVlN09kell2dEV3UXF3djJDSzNTbS1rbk0zeFpSNmliUnZkcUNId1U3REVUV1h3bzRsNW5ZekEtVUFiUF85TTl5RGFfNk5zc2dqMjljUDlVX2p5TFlXZkhvNzZ4bXdtV0EwdHBsUGNseGxjTW04RGdJckY0LUplbWU1dGsyRWQ5RU15YVg1RjNBLWZLRGhaSWxMUDVyR3J6SFJKYjJsWDF2TG10MFNVWDk1QldxWmdIS1AxN3NoWnpGWXZpanQ2TjloSVV1d21X?oc=5",
+      "source": "Les Échos",
+      "pubDate": "2026-12-17T08:00:00.000Z"
     },
     {
       "title": "Travailler avec l'IA - Impact sur votre emploi, votre travail et comment maîtriser les outils de demain.",
@@ -867,15 +867,15 @@
       "pubDate": "2026-12-01T08:12:02.000Z"
     },
     {
-      "title": "Cyberattaque menée avec l'aide de l'IA au Canada : certaines données «compromises», selon Mark Carney",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORy1neWsxWWluT0l0bXgtUEVvZlJaMWhyTlpZcHJ5VU5INUZJcFBySE96blBrUERCaDNrTkUtNGl4SlJMbGhyaTJxa0UtTWhqamJiaXdSbmRjeDV4TE44RGZ1Z2FOOHlZVTVRY3ZZNUVpM2gtVmh2emQ2alBjSnpkbnhkTThaWTktQ0pDWDBqSy1JcHl1NDFHQ0ZZcE84WVZTQkdlcWZnbTF5eDJobVRBYzdmT1B3bEdSVklGUTcwWU94Y2NUWDNiVERYZjlEXy1ldzZSZVNB?oc=5",
-      "source": "Europe 1",
-      "pubDate": "2026-12-01T08:00:00.000Z"
-    },
-    {
       "title": "IA et cybersécurité : combler l’écart entre risque et remédiation",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQNE1KWlBEbmhDLV9nb0tCbzhTZzdQY3pIaFN6bTJWdGJ0TXZidnJuTldqZ2dVNkFSZlFaV3Fqbk9YNVViNEpRSUJDcEhZMThJNXBMVEpPNVEzc2RkWm9BN25XbVlaQTJhSXN0YWRmNVlGOW9tS1R2SlhSYlFULVJKbEgyb2lKM2oyQ0dnYnA2RDZaRi00QWZweFBKSnlrZmdjdFVKdm1mY3Z2aFZmbVB6Wk1pWWppVElNYWRwVWp0VnU1Zw?oc=5",
       "source": "Les Échos",
+      "pubDate": "2026-12-01T08:00:00.000Z"
+    },
+    {
+      "title": "Cyberattaque menée avec l'aide de l'IA au Canada : certaines données «compromises», selon Mark Carney",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORy1neWsxWWluT0l0bXgtUEVvZlJaMWhyTlpZcHJ5VU5INUZJcFBySE96blBrUERCaDNrTkUtNGl4SlJMbGhyaTJxa0UtTWhqamJiaXdSbmRjeDV4TE44RGZ1Z2FOOHlZVTVRY3ZZNUVpM2gtVmh2emQ2alBjSnpkbnhkTThaWTktQ0pDWDBqSy1JcHl1NDFHQ0ZZcE84WVZTQkdlcWZnbTF5eDJobVRBYzdmT1B3bEdSVklGUTcwWU94Y2NUWDNiVERYZjlEXy1ldzZSZVNB?oc=5",
+      "source": "Europe 1",
       "pubDate": "2026-12-01T08:00:00.000Z"
     },
     {

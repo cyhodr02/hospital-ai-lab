@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T10:43:17.555Z",
+  "updatedAt": "2026-12-26T14:44:02.473Z",
   "source": "The National·Gulf News·Khaleej Times·Arab News·Tahawul Tech·Gulf Business·Fast Company Middle East·Zawya·Arabian Business·Emirates 24|7·Tbreak UAE·WAM·Gulf Today",
   "items": [
     {
@@ -106,7 +106,7 @@
     },
     {
       "title": "Commvault strengthens enterprise recovery against evolving AI threats",
-      "link": "https://www.tahawultech.com/home-slide/commvault-strengthens-enterprise-recovery-against-evolving-ai-threats/",
+      "link": "https://www.tahawultech.com/news/security/commvault-strengthens-enterprise-recovery-against-evolving-ai-threats/",
       "source": "Tahawul Tech",
       "pubDate": "2026-12-24T01:16:34.000Z"
     },
@@ -297,12 +297,6 @@
       "pubDate": "2026-12-17T14:31:03.000Z"
     },
     {
-      "title": "Cleveland Clinic's 'Zero Keystrokes' Vision: AI revolutionises healthcare documentation",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY2syemFYZVlyTEE5ZEx6UGZJWEJGaHNMYkZQNTUtVWloY2ZvZmdPclBUd1paNVdIbDJMc0IwVVJoVEdmaTU0WkJ6TlM4eWFtbzdhakF5SXFLN2g5MVdWNjZDd29OclRNN2RxZUJUX2tDb1ZoMDlBeUN2UDZCT0JPWmRseHBrUVNXandQSXVLVHNfRHRBM2x4TVZrX3JNNHA2bHVkTTlwQ2N5QlNEOHNZWUFqaEs3LTlGWjcwYUpBbEk3R2PSAdMBQVVfeXFMTW4wcGtjcW9wX0NVU3haWWtfeU5iS2ZYUGlwalh4eXo5SjRnWGpQeGRVakpXd1NuVGs1NVpBSEF1YlZrZEs4SDE4dlVTU095NS1Bb0t5N19sWU5uZHNIa2xrdEZGeE9XdmZkVFRmZkprMGM1T1dGQ1VuV1pmZTdyMjJPTkYtRmZfdXN3YURhSmJmZGVYZ3F1Mm1uSXE5bzc2UTh0c3VlQlk5SFp5REpMNmpoNmhQWmRacEQzdmpqWGVEYnh3LVAwNEFCY0dLZ3d1bW8wQQ?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-12-17T13:44:02.000Z"
-    },
-    {
       "title": "Zoho: GCC Enterprises can scale AI investments by leveraging existing systems",
       "link": "https://gulfnews.com/gn-focus/company-news/zoho-gcc-enterprises-can-scale-ai-investments-by-leveraging-existing-systems-1.500787364",
       "source": "Gulf News",
@@ -337,6 +331,12 @@
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdXU0dks0MndHM2UwTjlPTXJUdFZudEtmSkprTF90azFsV0xDZTZaN2ZEUEM5Wm1zOUJ0dHhER2F1V2NJZi1fWDRoa3N1UHhkQ3c4eEVaamRPT0RGMkxteHhRM1ZlbUVaX0QtM2EwZlhzM1BXM3QzYm9lZTN3QVpKUzdUc3JsWDJSRWxBRVY3bUIzTHZZVm9zd2gwTnpHMGZCUEFGWG96eVo1aVhHX2dNd2JncUpGZGxVbmxFNUc2N0JkZ2RRZHhrUk9Ta2dyckhTS1QzZDBWMkx6ZlEwVmhvdmo5cXFmSkdia1Y2RmY2WQ?oc=5",
       "source": "Zawya",
       "pubDate": "2026-12-17T08:09:00.000Z"
+    },
+    {
+      "title": "Cleveland Clinic's 'Zero Keystrokes' Vision: AI revolutionises healthcare documentation",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPY2syemFYZVlyTEE5ZEx6UGZJWEJGaHNMYkZQNTUtVWloY2ZvZmdPclBUd1paNVdIbDJMc0IwVVJoVEdmaTU0WkJ6TlM4eWFtbzdhakF5SXFLN2g5MVdWNjZDd29OclRNN2RxZUJUX2tDb1ZoMDlBeUN2UDZCT0JPWmRseHBrUVNXandQSXVLVHNfRHRBM2x4TVZrX3JNNHA2bHVkTTlwQ2N5QlNEOHNZWUFqaEs3LTlGWjcwYUpBbEk3R2PSAdMBQVVfeXFMTW4wcGtjcW9wX0NVU3haWWtfeU5iS2ZYUGlwalh4eXo5SjRnWGpQeGRVakpXd1NuVGs1NVpBSEF1YlZrZEs4SDE4dlVTU095NS1Bb0t5N19sWU5uZHNIa2xrdEZGeE9XdmZkVFRmZkprMGM1T1dGQ1VuV1pmZTdyMjJPTkYtRmZfdXN3YURhSmJmZGVYZ3F1Mm1uSXE5bzc2UTh0c3VlQlk5SFp5REpMNmpoNmhQWmRacEQzdmpqWGVEYnh3LVAwNEFCY0dLZ3d1bW8wQQ?oc=5",
+      "source": "Gulf News",
+      "pubDate": "2026-12-17T08:00:00.000Z"
     },
     {
       "title": "Who will govern AI in the Philippines? Inside the proposed National AI Governance Act",
@@ -489,6 +489,12 @@
       "pubDate": "2026-12-13T08:00:00.000Z"
     },
     {
+      "title": "Dubai rental disputes to be transformed by AI with court translation in more than 80 languages",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTWRrSW0tdVhZM0haZDgyUHBhNzJsMmJMSlRJbmtscUszdy1fVnJVQjlzaTdNYmduLThXdmNOQU4zOHdMZlJoWm9nTjVSQk1zUlVaTUctZmFkaEV0T0V0OTdEVk5MRjZ3SXU0Y1VKczZ3VHdBaS1nWXlVY19YcnJGQjFHTVpqRU9PMG5OTjkxSVBHaUlBOWJOWVRuMm9pdTcxeHIzSmNZVEcxSnRZQ0xUWm1kem01Skkwa3RZQnJfQ0NPOWV3ei10QTZBUll4Zw?oc=5",
+      "source": "Arabian Business",
+      "pubDate": "2026-12-13T08:00:00.000Z"
+    },
+    {
       "title": "OpenAI Astra: cyber capabilities, safeguards and release plans",
       "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xam1hNzIxY2VrZHJvclc2am5aSS1CMFctMDl1bnRuVWRHSlo2aGNNdTFCSV9GYmMwSWxBZVZfOGdxdkZZM1JJdzdFQ3dPR3N4T2I5MkVRS3M0N3lQcGhyNklyTkhLZUtxZjQxeFlHb1A?oc=5",
       "source": "Tbreak UAE",
@@ -505,12 +511,6 @@
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNa0Rrd3pvQjdHRjlYbEVlbjRQemNRZVlXUU9WeXBGMWVuYlpzT2kzNTZPbUF0aV9yMUQySEdaeWxiYmpXLU95bVdTQVlhblM4UGZfVVFxT1VMS3RWbGctSUlqR1FmZ1BRUU85NF9JU0pwelRFWmVCSHRKS0RXQnVadndmdTdvV05BV1pHS0J0SmJqTTdscm5qT09OaVV4R09ZYVB0WHJlS05MSGppRXNmYmNYdE1EcmRVNjRMUTEyYnVsVkRhbzlj?oc=5",
       "source": "Fast Company Middle East",
       "pubDate": "2026-12-12T23:29:56.000Z"
-    },
-    {
-      "title": "Dubai rental disputes to be transformed by AI with court translation in more than 80 languages",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTWRrSW0tdVhZM0haZDgyUHBhNzJsMmJMSlRJbmtscUszdy1fVnJVQjlzaTdNYmduLThXdmNOQU4zOHdMZlJoWm9nTjVSQk1zUlVaTUctZmFkaEV0T0V0OTdEVk5MRjZ3SXU0Y1VKczZ3VHdBaS1nWXlVY19YcnJGQjFHTVpqRU9PMG5OTjkxSVBHaUlBOWJOWVRuMm9pdTcxeHIzSmNZVEcxSnRZQ0xUWm1kem01Skkwa3RZQnJfQ0NPOWV3ei10QTZBUll4Zw?oc=5",
-      "source": "Arabian Business",
-      "pubDate": "2026-12-12T20:41:22.000Z"
     },
     {
       "title": "Pressure to approve AI is outpacing security, firm warns",
@@ -795,15 +795,15 @@
       "pubDate": "2026-12-09T08:00:00.000Z"
     },
     {
-      "title": "TRENDS Group, Foreign Policy discuss leveraging AI for water security",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRjB1ZTJyRGljQnl3bmpOdG00TkJlU3RzUlNWTjE3QVA4d25BenlOYVZySnNmVUxPUUpMUmw5akFPYkd6ZzdPY2xXNTUwb1czcmVEOGNkalRDWndKZC1ZY1FZUkU2OGgxVjJsOWxFcUF6b1pXMmUwVUFxUE8zSkIxOGVqMEtCd1ExLUYxN0pSU1VKdw?oc=5",
-      "source": "WAM",
-      "pubDate": "2026-12-09T08:00:00.000Z"
-    },
-    {
       "title": "How Dubai uses AI to detect suspicious health insurance claims",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFhUbnNtNjh1TFBTeUtKM25qbG90TllGZVhRVW50dXNMMlY0RWdBUmJzdlo0cFNYMU0yak9OUlJGbTU3ZTIya25DVjdwT1dKUnZaQnpyVm5yVG9XZmR4WkZzdjZURU5neksyXzRBcjVNWWxOTmg5UkxKOTFIMFVsTjZ5d1dmUkJ0Z3A4MWY2VXRCbFQ2dUtjX01hWmJzdmtJamJIRE9GaDNTbkRkaldrS24tb2VtZw?oc=5",
       "source": "The National",
+      "pubDate": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "title": "TRENDS Group, Foreign Policy discuss leveraging AI for water security",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRjB1ZTJyRGljQnl3bmpOdG00TkJlU3RzUlNWTjE3QVA4d25BenlOYVZySnNmVUxPUUpMUmw5akFPYkd6ZzdPY2xXNTUwb1czcmVEOGNkalRDWndKZC1ZY1FZUkU2OGgxVjJsOWxFcUF6b1pXMmUwVUFxUE8zSkIxOGVqMEtCd1ExLUYxN0pSU1VKdw?oc=5",
+      "source": "WAM",
       "pubDate": "2026-12-09T08:00:00.000Z"
     },
     {
@@ -993,12 +993,6 @@
       "pubDate": "2026-12-07T14:40:00.000Z"
     },
     {
-      "title": "Alibaba Cloud, Emaar Properties announce strategic collaboration at GITEX GLOBAL 2026 to accelerate Cloud, AI and workplace transformation | Emirates News Agency",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRVRfUUNLSDhFT2ZHdlJQTC10NTEtSmF6WE02Z2s0Nk1fNDRhMnJ0WlBPZElpdTlHZ28zdWs2RGQ5cm5NS0o4aWJIanV5eTN6MEhrZm9lcTVSSVZZYU42THEwZll4S2FyOG5yRk95aFlLbzFJYmtzRG5yUXdINnJnUFItNTJqN0RhbTZMS3hiUzg?oc=5",
-      "source": "WAM",
-      "pubDate": "2026-12-07T14:27:15.000Z"
-    },
-    {
       "title": "Digital Okta drives enterprise transformation through cloud and AI, says Eqbal Ahmed",
       "link": "https://www.tahawultech.com/region/uae/digital-okta-drives-enterprise-transformation-through-cloud-and-ai-says-eqbal-ahmed/",
       "source": "Tahawul Tech",
@@ -1044,6 +1038,12 @@
       "title": "GITEX 2026: UAE accelerates quantum-proof cybersecurity as AI threats mount",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaXdDWC1PeGxhSjV0NlFCSVdXeUpOZnY1NjdGTjR4NFk5a1JtQTN3SFUtSWZCdmVCWVVwS01oN1Qzakt0RUVtN2g3Q2ZSNTR5RFI0SGF0bndqN3NLeGFoeWkyVHQ4ZHMzV0NBc0oyQ0RpNkZVajhiRm9GY0kwb0J4MTVMSDJxSHBPNmNSMl9PMWxQMTA1RXlxaUY1VnFEVDhrRlFCZjNLbTN5WW80eGxlcWlHVmktbHdySUHSAcoBQVVfeXFMTTYwNzJjSGJfVXY4VWxRRHpYWExXU1ZrUjMyQlNGMkVsNmVweUJhQ21qU29Yb2JqajExZWV4SnJ2TGRJVC1oYkJCQ0JnY05OWkhvb2FVV0phQ0NiYVpETEZPa2VYNnBNXzZxUkRILVhqb2JQcksxaU5uOEswRFlidEhicGlKVzN6bTlISFZDTUxwcHVqOVktUFFGbU5Rc0dVaHRLVWtSYXpnRVluQ25XZVdZSlc3Z21TamRINHV5aEE5OHVkRDUtcEc2dw?oc=5",
       "source": "Gulf News",
+      "pubDate": "2026-12-07T08:00:00.000Z"
+    },
+    {
+      "title": "Alibaba Cloud, Emaar Properties announce strategic collaboration at GITEX GLOBAL 2026 to accelerate Cloud, AI and workplace transformation | Emirates News Agency",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRVRfUUNLSDhFT2ZHdlJQTC10NTEtSmF6WE02Z2s0Nk1fNDRhMnJ0WlBPZElpdTlHZ28zdWs2RGQ5cm5NS0o4aWJIanV5eTN6MEhrZm9lcTVSSVZZYU42THEwZll4S2FyOG5yRk95aFlLbzFJYmtzRG5yUXdINnJnUFItNTJqN0RhbTZMS3hiUzg?oc=5",
+      "source": "WAM",
       "pubDate": "2026-12-07T08:00:00.000Z"
     },
     {

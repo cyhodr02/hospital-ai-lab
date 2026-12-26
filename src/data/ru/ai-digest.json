@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-26T02:53:46.778Z",
+  "updatedAt": "2026-12-26T14:42:52.452Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "K-Nets: нейросеть на законах Кирхгофа без Softmax, LayerNorm и backprop",
+      "link": "https://habr.com/ru/articles/1125484/?utm_campaign=1125484&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-26T14:22:04.000Z"
+    },
+    {
+      "title": "[Перевод] Я протестировал 17 локальных моделей с ИИ‑агентом для разработки кода. Оставил лишь две",
+      "link": "https://habr.com/ru/companies/otus/articles/1118060/?utm_campaign=1118060&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-26T13:05:57.000Z"
+    },
+    {
+      "title": "Китайские LLM с открытыми весами: почему бизнесу важна не только цена токена",
+      "link": "https://habr.com/ru/companies/bothub/articles/1125450/?utm_campaign=1125450&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-26T11:53:24.000Z"
+    },
     {
       "title": "Маршрутизатор, который сам чинит сеть: как я встроил ИИ-агента в свой продукт и написал для него свой харнес",
       "link": "https://habr.com/ru/articles/1125370/?utm_campaign=1125370&utm_source=habrahabr&utm_medium=rss",
@@ -15,7 +33,7 @@
       "pubDate": "2026-12-25T19:09:23.000Z"
     },
     {
-      "title": "Не доверяй одному вызову LLM: кворум vision-моделей и автопроверка в ReAct-пайплайн",
+      "title": "Не доверяй одному вызову LLM: кворум vision-моделей и автопроверки в ReAct-пайплайне",
       "link": "https://habr.com/ru/articles/1125298/?utm_campaign=1125298&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-25T17:47:54.000Z"
@@ -1783,24 +1801,6 @@
       "link": "https://3dnews.ru/1152638/glava-anthropic-priznalsya-chto-ne-znaet-kak-rabotayut-iimodeli-i-drugie-lideri-industrii-toge",
       "source": "3DNews",
       "pubDate": "2026-12-14T22:47:00.000Z"
-    },
-    {
-      "title": "OpenAI представила ИИ-агента Skydive, который управляет ПК со «скоростью мысли» — но стоит он дорого",
-      "link": "https://3dnews.ru/1152634/openai-predstavila-iiagenta-skydive-kotoriy-upravlyaet-pk-so-skorostyu-misli-no-stoit-on-dorogo",
-      "source": "3DNews",
-      "pubDate": "2026-12-14T20:45:00.000Z"
-    },
-    {
-      "title": "От чата с AI-финансовым аналитиком до сервиса",
-      "link": "https://habr.com/ru/articles/1120088/?utm_campaign=1120088&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-14T19:50:59.000Z"
-    },
-    {
-      "title": "Google переделала Gemini в ИИ-агента: нейросеть научилась работать с почтой, покупками и звонками",
-      "link": "https://3dnews.ru/1152626/google-peredelala-gemini-v-iiagenta-neyroset-nauchilas-rabotat-s-pochtoy-pokupkami-i-zvonkami",
-      "source": "3DNews",
-      "pubDate": "2026-12-14T19:22:00.000Z"
     }
   ]
 }
