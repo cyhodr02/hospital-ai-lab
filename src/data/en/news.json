@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-26T18:04:51.046Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · Radiology Business · The Guardian",
+  "updatedAt": "2026-12-26T19:17:01.284Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · NEJM AI · Radiology Business · The Guardian · TechCrunch",
   "items": [
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "pubDate": "2026-12-26T18:25:12.000Z"
+    },
     {
       "title": "Fear among doctors after AI found to abandon medical advice as patients push back",
       "link": "https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients",
