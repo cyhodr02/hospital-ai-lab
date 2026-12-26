@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25T19:31:45.781Z",
+  "checkedAt": "2026-12-26T19:25:49.749Z",
   "readOk": 10,
   "total": 10,
   "laws": [
@@ -12,7 +12,7 @@
       "current": "Wed, 13 Mar 2019 11:06:46 GMT | 276924 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-25T19:31:32.835Z",
+      "lastRead": "2026-12-26T19:25:12.244Z",
       "error": null
     },
     {
@@ -24,7 +24,7 @@
       "current": "Mon, 09 Sep 2024 08:09:45 GMT | 276863 | W/\"4397f-191d5d4e528\"",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-25T19:31:33.965Z",
+      "lastRead": "2026-12-26T19:25:13.361Z",
       "error": null
     },
     {
@@ -36,7 +36,7 @@
       "current": "Tue, 31 Mar 2026 09:23:34 GMT | 728557 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-25T19:31:35.251Z",
+      "lastRead": "2026-12-26T19:25:14.960Z",
       "error": null
     },
     {
@@ -48,7 +48,7 @@
       "current": "Tue, 20 Jan 2026 11:34:15 GMT | 834926 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-25T19:31:36.482Z",
+      "lastRead": "2026-12-26T19:25:16.899Z",
       "error": null
     },
     {
@@ -60,7 +60,7 @@
       "current": "Mon, 12 Jan 2026 09:18:15 GMT | 474047 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-25T19:31:38.583Z",
+      "lastRead": "2026-12-26T19:25:18.876Z",
       "error": null
     },
     {
@@ -72,7 +72,7 @@
       "current": "Mon, 29 Dec 2025 12:37:00 GMT | 615184 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-25T19:31:40.178Z",
+      "lastRead": "2026-12-26T19:25:20.792Z",
       "error": null
     },
     {
@@ -84,7 +84,7 @@
       "current": "Thu, 09 Apr 2026 08:15:15 GMT | 973011 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-25T19:31:41.444Z",
+      "lastRead": "2026-12-26T19:25:27.659Z",
       "error": null
     },
     {
@@ -96,7 +96,7 @@
       "current": "Thu, 27 Aug 2026 08:24:47 GMT | 869676 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-25T19:31:42.687Z",
+      "lastRead": "2026-12-26T19:25:29.419Z",
       "error": null
     },
     {
@@ -108,7 +108,7 @@
       "current": "Wed, 04 Nov 2026 12:01:04 GMT | 547901 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-25T19:31:43.974Z",
+      "lastRead": "2026-12-26T19:25:47.947Z",
       "error": null
     },
     {
@@ -120,7 +120,7 @@
       "current": "Mon, 20 Apr 2020 04:37:45 GMT | 1022559 | ",
       "pending": false,
       "changed": false,
-      "lastRead": "2026-12-25T19:31:45.781Z",
+      "lastRead": "2026-12-26T19:25:49.749Z",
       "error": null
     }
   ]
