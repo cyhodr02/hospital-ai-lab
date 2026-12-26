@@ -16,6 +16,7 @@ import { glossaryTerms } from '../data/glossary';
 import { guideHero, guideSteps } from '../data/guide';
 import { checklistIntro, checklistSections } from '../data/checklist';
 import { practicalChecklists } from '../data/checklists';
+import { forms } from './forms';
 import { siteNavFlat } from '../data/site-nav';
 import { proposals } from '../data/proposal-list';
 import news from '../data/news.json';
@@ -45,6 +46,7 @@ async function make(): Promise<{ v: string; shards: Record<ShardName, Shard> }> 
     guide: { hero: guideHero, steps: guideSteps },
     checklist: { intro: checklistIntro, sections: checklistSections },
     practicalChecklists,
+    forms,
     series: await getResolvedSeries('ko'),
     nav: siteNavFlat,
     proposals,

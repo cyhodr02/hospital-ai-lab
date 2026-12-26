@@ -31,6 +31,8 @@ export interface CollectInput {
   guide: { hero: any; steps: any[] };
   checklist: { intro: string; sections: { title: string; items: string[] }[] };
   practicalChecklists: any[];
+  /** 내려받는 서식(src/data/forms.json) */
+  forms?: any[];
   series: { slug: string; title: string; description: string }[];
   nav: { href: string; label: string; desc: string }[];
   proposals: { href: string; title: string; summary: string; date: string }[];
@@ -58,6 +60,7 @@ const PAGE_WORDS: Record<string, string> = {
   '/faq/': '자주 묻는 질문|FAQ|Q&A|질문 답변|문답|궁금한 점',
   '/ai-tools/': 'AI 도구 검색|AI 도구 추천|깃허브|GitHub|프로그램 찾기|오픈소스',
   '/checklist/': 'AI 도입 체크리스트|체크리스트|점검표|도입 검토|도입 절차|도입 전 확인|구매 전 확인|제안서 확인 항목',
+  '/forms/': '서식|양식|서식 내려받기|양식 다운로드|엑셀 양식|한글 양식|엑셀 파일|템플릿|문서 양식|hwp',
   '/ai-judge/': 'AI 심사실|AI 프로그램 심사|프로그램 평가|점검|채점|등급|코드 검사',
   '/proposals/': '신사업 기획안|신사업|기획안|사업 아이디어|새 사업|인포그래픽',
   '/portal/': '공공 포털|공공 자료|공공데이터|전국 현황',
@@ -279,6 +282,18 @@ export function collectDocs(input: CollectInput): SearchDoc[] {
       kw: '체크리스트',
       heads: c.sections.map((s: any) => s.title),
       body: [squeeze(c.intro), ...c.sections.map((s: any) => squeeze(s.items.join(' ')))],
+    });
+  }
+  for (const f of input.forms ?? []) {
+    add({
+      id: `form:${f.slug}`,
+      type: 'check',
+      title: `${f.name} 내려받기`,
+      url: `/forms/${f.slug}/`,
+      desc: f.lead,
+      kw: `서식 양식 엑셀 한글 다운로드 ${f.name}`,
+      heads: f.tables.map((t: any) => t.title),
+      body: [squeeze(f.inside.join(' ')), ...f.tables.map((t: any) => squeeze(t.rows.map((r: string[]) => r.join(' ')).join(' '))), ...f.faq.map((q: any) => squeeze(`${q.q} ${q.a}`))].filter(Boolean),
     });
   }
   for (const s of input.series) {

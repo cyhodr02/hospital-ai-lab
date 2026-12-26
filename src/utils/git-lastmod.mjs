@@ -20,6 +20,7 @@ import { dirname, join } from 'node:path/posix';
 // (글이 한 편 늘면 /blog/ 화면도 바뀐다). git log는 폴더 경로에도 동작한다.
 const DYNAMIC_ROUTE_SOURCES = [
   { pattern: /^\/tips\/\d+$/, file: 'src/data/tips.ts' },
+  { pattern: /^\/forms(\/[^/]+)?$/, file: 'src/data/forms.json' },
   { pattern: /^\/blog$/, file: 'src/content/blog' },
   { pattern: /^\/blog\/category(\/[^/]+)?$/, file: 'src/content/blog' },
 ];

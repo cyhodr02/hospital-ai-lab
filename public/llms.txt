@@ -23,6 +23,10 @@
 - [자주 묻는 질문](https://hospital-ai-lab.com/faq/): AI 의료기기 도입 시 확인 사항, 성능 수치 읽는 법, 식약처 허가와 신의료기술평가의 차이 등
 - [도입 체크리스트](https://hospital-ai-lab.com/checklist/): 도입 전 확인 항목(체크·인쇄 가능)
 - [부서 AI 사용 규칙 점검표](https://hospital-ai-lab.com/checklist/dept-ai-rules/) · [AI 초안 작성 전 입력 점검표](https://hospital-ai-lab.com/checklist/ai-draft-input/): 개인정보보호위원회·행정안전부 가이드를 실무 점검 항목으로 옮긴 것
+- [병원 서식 내려받기](https://hospital-ai-lab.com/forms/): 가입 없이 받는 엑셀·한글 서식
+  - [간호 인수인계 SBAR 양식](https://hospital-ai-lab.com/forms/handover/): SBAR 메모지와 인수인계 점검표 12항목(WHO 협력센터·AHRQ 자료 근거)
+  - [병원 전산장애 대응표](https://hospital-ai-lab.com/forms/downtime/): 비상연락망, 할 일 순서, 해킹·정보 유출 때 신고처와 기한(의료법·개인정보 보호법 조문), 종이 간호기록지
+  - [AI 도입 검토표](https://hospital-ai-lab.com/forms/ai-review/): 확인 항목 29개, 업체 3곳 비교, 한 장 요약
 - [연재 시리즈](https://hospital-ai-lab.com/series/): 발행한 글을 주제별 읽는 순서로 묶음(제안서 검토 기준, 환자정보·개인정보, AI 도구 활용, 제도 소식 등)
 - [AI 입문 가이드](https://hospital-ai-lab.com/guide/): 단계별 입문
 - [실무 팁](https://hospital-ai-lab.com/tips/): 병원 업무에 바로 쓰는 AI 활용법

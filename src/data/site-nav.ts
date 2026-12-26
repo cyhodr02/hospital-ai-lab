@@ -58,6 +58,7 @@ export const siteNav: SiteNavItem[] = [
     children: [
       { href: '/ai-tools/', label: 'AI 도구 검색', desc: '하고 싶은 일을 적어 깃허브의 AI 도구 찾기' },
       { href: '/checklist/', label: 'AI 도입 체크리스트', desc: '제안서·도입 검토 때 쓰는 점검표' },
+      { href: '/forms/', label: '서식 내려받기', desc: '인수인계·전산장애·AI 도입 검토 서식을 엑셀·한글로 받기' },
       { href: '/ai-judge/', label: 'AI 프로그램 심사', desc: 'AI 프로그램을 병원 눈높이로 점검해 보기' },
     ],
   },

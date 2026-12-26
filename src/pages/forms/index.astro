@@ -1,0 +1,52 @@
+---
+// 내려받는 서식 목록 (2026-12-26, 오너 승인: 방문 늘리기 3번). 내용은 src/data/forms.json.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { forms, filesOf } from '../../utils/forms';
+import { withBase } from '../../utils/site';
+import '../../styles/forms.css';
+
+const root = 'https://hospital-ai-lab.com';
+const schema = [{
+  '@type': 'ItemList',
+  '@id': `${root}/forms/#list`,
+  name: '병원 업무 서식',
+  numberOfItems: forms.length,
+  itemListElement: forms.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.name, url: `${root}/forms/${f.slug}/` })),
+}];
+---
+
+<BaseLayout
+  schema={schema}
+  title="병원 서식 내려받기: 인수인계·전산장애·AI 도입 검토"
+  description="병원 행정·간호 부서가 바로 고쳐 쓰는 서식 모음입니다. 간호 인수인계 SBAR 양식, 전산장애 대응표, AI 도입 검토표를 엑셀과 한글 파일로 가입 없이 받을 수 있습니다."
+>
+  <section class="container fm">
+    <h1>병원 서식 내려받기</h1>
+    <p class="lead">병원 행정·간호 부서에서 바로 고쳐 쓰는 서식입니다. 가입 없이 엑셀과 한글 파일로 받을 수 있습니다.</p>
+    <div class="fm-list">
+      {forms.map((f, i) => (
+        <article class="fm-card">
+          <a href={withBase(`/forms/${f.slug}/`)} tabindex="-1" aria-hidden="true">
+            <img src={withBase(`/forms/${f.slug}.webp`)} alt="" width="1200" height="849" loading={i ? 'lazy' : 'eager'} />
+          </a>
+          <div>
+            <h2><a href={withBase(`/forms/${f.slug}/`)}>{f.name}</a></h2>
+            <p>{f.lead}</p>
+            <div class="fm-btns">
+              {filesOf(f).map((x) => (
+                <a class:list={['btn', x.ext === 'hwpx' && 'ghost']} href={withBase(x.href)} download={x.download} aria-label={`${f.name} ${x.label} 파일 받기`}>{x.label} 받기</a>
+              ))}
+            </div>
+          </div>
+        </article>
+      ))}
+    </div>
+    <h2>쓰기 전에</h2>
+    <ul>
+      <li>병원 업무에 맞게 고쳐 쓰셔도 됩니다. 병원에 정해진 서식이나 규정이 있으면 그것이 먼저입니다.</li>
+      <li>환자 정보를 적은 파일은 병원 규정에 따라 보관하고, 외부 AI 서비스에 올리지 마세요.</li>
+      <li>일반 정보이며 의료·법률 자문이 아닙니다. 서식마다 근거와 한계를 함께 적었습니다.</li>
+    </ul>
+    <p>함께 쓰기: <a href={withBase('/portal/duties/')}>병원 법정 의무 일정표(엑셀용 표·달력)</a> · <a href={withBase('/checklist/')}>AI 도입 체크리스트</a></p>
+  </section>
+</BaseLayout>

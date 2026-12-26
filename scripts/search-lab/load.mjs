@@ -54,6 +54,7 @@ export async function loadInput() {
       guide: { hero: guide.guideHero, steps: guide.guideSteps },
       checklist: { intro: checklist.checklistIntro, sections: checklist.checklistSections },
       practicalChecklists: checklists.practicalChecklists,
+      forms: json('src/data/forms.json').forms,
       series: series.series,
       nav: nav.siteNavFlat,
       proposals: proposals.proposals,
