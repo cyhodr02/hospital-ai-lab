@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T15:15:49.494Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · 20 Minutes · Hospimedia · Egora · Le Parisien · Ouest-France · Les Échos · Libération · Europe 1 · France 24 · Sud Ouest · Le Figaro",
+  "updatedAt": "2026-12-26T16:15:57.414Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · 20 Minutes · Le Parisien · Ouest-France · Egora · Les Échos · Hospimedia · Libération · Europe 1 · France 24 · Sud Ouest · Le Figaro",
   "items": [
     {
       "title": "« J’ai terminé la soirée sur un brancard d’hôpital » : mordue par un chien le soir de Noël, cette Bretonne témoigne",
@@ -565,24 +565,6 @@
       "link": "https://dsih.fr/articles/6481/gaspard-desgeorge-vidal-lia-accelere-et-precise-notre-acces-a-la-connaissance-medicale",
       "source": "DSIH",
       "pubDate": "2026-11-27T00:00:00.000Z"
-    },
-    {
-      "title": "Les patients consultant l’intelligence artificielle sont de plus en plus nombreux à douter de leur médecin, selon une étude",
-      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQT2hYV2xzVWJjdXdnNUdMOVljWHRlS2YtQ2FGa0NGZEZhVTBBLXYyUmd6S0xLUWk4Z0tnTzg3Q0QzZi1XOGdiRWVSZlMza0ZfSGI1bElLQUxNU0UzRlFoSnU2YkZiTEZxN3ByR3lUWVZmeERtZFZ4ZURFNElNUWlZWXZHZFBxNW1xRC14QjhPMjY5eno3NHd3UTh0RVNvaG9JaTVEV21Yd1NPTF85Nm05N1Rid0EtakdweFNCNlBlTFdETXRfR0NNaUlDZGQyRnZPOENFanlKM1Q4Q1VkdjdqeXFJWVF2RktfWlUyeTdHU19YLUJubi13d210eGdWbk0wdy00c3hIVVJJa01YY0V5dEVBbWhfVXM0aW9KU3Fsa2NRd0ZvVUNnbDBPcnBlczJ4S2EyVlRoMWdLbnpSOFp0UlMtLXY?oc=5",
-      "source": "Ouest-France",
-      "pubDate": "2026-11-26T16:00:01.000Z"
-    },
-    {
-      "title": "Conseils de l'IA sur les médicaments, l'ANSM sonne l'alerte",
-      "link": "https://www.franceinfo.fr/sante/conseils-de-l-ia-sur-les-medicaments-l-ansm-sonne-l-alerte_8301597.html#xtor=RSS-3-%5Bsante%5D",
-      "source": "franceinfo",
-      "pubDate": "2026-11-26T15:21:59.000Z"
-    },
-    {
-      "title": "Une IA n'est pas un professionnel de santé",
-      "link": "http://www.lequotidiendupharmacien.fr/exercice-pro/une-ia-nest-pas-un-professionnel-de-sante",
-      "source": "Le Quotidien du Pharmacien",
-      "pubDate": "2026-11-26T15:18:23.000Z"
     }
   ]
 }
