@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-26T14:44:02.473Z",
-  "source": "The National·Gulf News·Khaleej Times·Arab News·Tahawul Tech·Gulf Business·Fast Company Middle East·Zawya·Arabian Business·Emirates 24|7·Tbreak UAE·WAM·Gulf Today",
+  "updatedAt": "2026-12-26T22:43:23.093Z",
+  "source": "Tahawul Tech·The National·Gulf News·Khaleej Times·Arab News·Gulf Business·Fast Company Middle East·Zawya·Arabian Business·Emirates 24|7·Tbreak UAE·WAM·Gulf Today",
   "items": [
+    {
+      "title": "Optro report reveals AI adoption gaps in internal audit ahead of 2027",
+      "link": "https://www.tahawultech.com/home-slide/optro-report-reveals-ai-adoption-gaps-in-internal-audit-ahead-of-2027/",
+      "source": "Tahawul Tech",
+      "pubDate": "2026-12-26T15:31:56.000Z"
+    },
     {
       "title": "From nuclear power to drones and space: Emiratis test limits of AI in governance",
       "link": "https://www.thenationalnews.com/news/uae/2026/12/26/from-nuclear-power-to-drones-and-space-emiratis-test-limits-of-ai-in-governance/",
@@ -52,7 +58,7 @@
     },
     {
       "title": "Bridging UAE’s AI skills gap for agentic enterprises in 2027",
-      "link": "https://www.tahawultech.com/home-slide/bridging-uaes-ai-skills-gap-for-agentic-enterprises-in-2027/",
+      "link": "https://www.tahawultech.com/news/bridging-uaes-ai-skills-gap-for-agentic-enterprises-in-2027/",
       "source": "Tahawul Tech",
       "pubDate": "2026-12-24T14:22:27.000Z"
     },
@@ -291,12 +297,6 @@
       "pubDate": "2026-12-17T15:22:58.000Z"
     },
     {
-      "title": "How SHEALTH AI is shaping the future of intelligent healthcare in the UAE",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeHhOcjR3V1loV09TMEJxaWs2d1ZXang0cm55Vm9KazFGR05tSlc3TDRWRWhKempjYTJtcTY0aEhCaVpsS29FblhSWGY1Snd0STZ1VGZrQ3BEQ3Y0c0hBdVAyLW5zT04xX1RIMWhTSFZBWi15MGtzTUl2MnV3Vy1VNXF2WXZkeVVIaVFNNjhlSlp0TGQ4SEdTbjZHYkp6czZTRmRBLVkyR3dkU0p2dlZoTUt6ZTNGQdIBxgFBVV95cUxNRnZoNHI5ZmIydDhsTVU3WEhjR3RRU0k5dlZ3S1BPWnBjM1A5Tjhxb2t5VnJBaU9qVzY4ZmgyV3lOR2x6SDdROXBsY3lfb3pFMFgyRm9kTFpDbmM4ZnJ6SHI2ZjVxcFFCZnJQTTNCRHBIM0lzTjZHdnFDb2I2VzhnTHY4dTR2b0I4U2M0UGdaYVZxN3RnVG1hUzBBVGY5ZktxU1BfYnRSamlJRTA1eHM5Mi03VXEyYkFyRlptcGdrUjhUb1FQX3c?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-12-17T14:31:03.000Z"
-    },
-    {
       "title": "Zoho: GCC Enterprises can scale AI investments by leveraging existing systems",
       "link": "https://gulfnews.com/gn-focus/company-news/zoho-gcc-enterprises-can-scale-ai-investments-by-leveraging-existing-systems-1.500787364",
       "source": "Gulf News",
@@ -331,6 +331,12 @@
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQdXU0dks0MndHM2UwTjlPTXJUdFZudEtmSkprTF90azFsV0xDZTZaN2ZEUEM5Wm1zOUJ0dHhER2F1V2NJZi1fWDRoa3N1UHhkQ3c4eEVaamRPT0RGMkxteHhRM1ZlbUVaX0QtM2EwZlhzM1BXM3QzYm9lZTN3QVpKUzdUc3JsWDJSRWxBRVY3bUIzTHZZVm9zd2gwTnpHMGZCUEFGWG96eVo1aVhHX2dNd2JncUpGZGxVbmxFNUc2N0JkZ2RRZHhrUk9Ta2dyckhTS1QzZDBWMkx6ZlEwVmhvdmo5cXFmSkdia1Y2RmY2WQ?oc=5",
       "source": "Zawya",
       "pubDate": "2026-12-17T08:09:00.000Z"
+    },
+    {
+      "title": "How SHEALTH AI is shaping the future of intelligent healthcare in the UAE",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNeHhOcjR3V1loV09TMEJxaWs2d1ZXang0cm55Vm9KazFGR05tSlc3TDRWRWhKempjYTJtcTY0aEhCaVpsS29FblhSWGY1Snd0STZ1VGZrQ3BEQ3Y0c0hBdVAyLW5zT04xX1RIMWhTSFZBWi15MGtzTUl2MnV3Vy1VNXF2WXZkeVVIaVFNNjhlSlp0TGQ4SEdTbjZHYkp6czZTRmRBLVkyR3dkU0p2dlZoTUt6ZTNGQdIBxgFBVV95cUxNRnZoNHI5ZmIydDhsTVU3WEhjR3RRU0k5dlZ3S1BPWnBjM1A5Tjhxb2t5VnJBaU9qVzY4ZmgyV3lOR2x6SDdROXBsY3lfb3pFMFgyRm9kTFpDbmM4ZnJ6SHI2ZjVxcFFCZnJQTTNCRHBIM0lzTjZHdnFDb2I2VzhnTHY4dTR2b0I4U2M0UGdaYVZxN3RnVG1hUzBBVGY5ZktxU1BfYnRSamlJRTA1eHM5Mi03VXEyYkFyRlptcGdrUjhUb1FQX3c?oc=5",
+      "source": "Gulf News",
+      "pubDate": "2026-12-17T08:00:00.000Z"
     },
     {
       "title": "Cleveland Clinic's 'Zero Keystrokes' Vision: AI revolutionises healthcare documentation",
@@ -663,12 +669,6 @@
       "pubDate": "2026-12-10T09:54:00.000Z"
     },
     {
-      "title": "UAE’s new AI law must ensure authorities still control the decisions",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWjZ6Zk9MVXUxUVdfajEyME9vOHE0enZOTTF3NW5ISnRpMjdZcUJNVkI4THdvVzczZldSZG1hRzZnenpxdUpEa21rZU91M21CY3RXb3I2NjNTX1J6dGZjUlh2V0p6VnMwRmVpNTAwVUVTR2w4ZFpmX3NraVFFMEhXNHYya21qcUJ2LS1yUHdCNEdFTGpuTjZOWXl6VG5QNGJHVlJ2UVpBa1hsNWdUX3IybnQtd0ZzZW5LSHc?oc=5",
-      "source": "Arabian Business",
-      "pubDate": "2026-12-10T08:23:10.000Z"
-    },
-    {
       "title": "UAE introduces new AI law: What federal entities can and cannot do under the rules",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTGI1MmpkdF9KWHpnUkc5N3FULVVlSlBqbHY3LWJaYmlWaXVGcmdnWF9ZRUJPR1ZNZkZwR2RMUF9tcUJOUFhEd05lQkd5WENXd0cxNnNvd0QxLWdrd3NRRGVCczBNMkhleGtEam91cDlPaHU2dDl2UUFqY2RmQ2xUUkRRR0R5aTJ0T2dTUW5uOGNaem5ESVN1SmV0MGozTm8wV3hJbDlnUUlYSTN6ZWdjdWZueTN5c2c?oc=5",
       "source": "Gulf Business",
@@ -684,6 +684,12 @@
       "title": "Capital Market Authority showcases AI and digital initiatives to advance capital market regulation at GITEX 2026",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNemFFNy1RRldCOXV4eWE1NG4yRkFMcWpPQ0JfVG93VUdiZjdEUkVpWXpYTkdWOEtmazhrSEFmaHRvVzJnMEVsQUdjdENqd210MmtKdDl3T3pSREpnMlZFQ2I3cnpabDdwUW5CQWFYTlhKR1VSbzBHd29nRnpEdWlYNFhuUXlMNUNwMDN6NVFlY0FFVDJwcWdmVzlPdDdYaVJuSUV0S05rZ0FjVk5wcDRnLXJ6ek9aSGppTEhUWFNMaDNLamxQcXJhMmI4NExoZW1TQlgzbXpBTVpwNnNIN1JjZnBNN0ppYU10NXNzdi0teFJEcDlGS3NXZlJWaXViNE9pRlA5a1pn?oc=5",
       "source": "Zawya",
+      "pubDate": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "title": "UAE’s new AI law must ensure authorities still control the decisions",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNWjZ6Zk9MVXUxUVdfajEyME9vOHE0enZOTTF3NW5ISnRpMjdZcUJNVkI4THdvVzczZldSZG1hRzZnenpxdUpEa21rZU91M21CY3RXb3I2NjNTX1J6dGZjUlh2V0p6VnMwRmVpNTAwVUVTR2w4ZFpmX3NraVFFMEhXNHYya21qcUJ2LS1yUHdCNEdFTGpuTjZOWXl6VG5QNGJHVlJ2UVpBa1hsNWdUX3IybnQtd0ZzZW5LSHc?oc=5",
+      "source": "Arabian Business",
       "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
@@ -795,15 +801,15 @@
       "pubDate": "2026-12-09T08:00:00.000Z"
     },
     {
-      "title": "How Dubai uses AI to detect suspicious health insurance claims",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFhUbnNtNjh1TFBTeUtKM25qbG90TllGZVhRVW50dXNMMlY0RWdBUmJzdlo0cFNYMU0yak9OUlJGbTU3ZTIya25DVjdwT1dKUnZaQnpyVm5yVG9XZmR4WkZzdjZURU5neksyXzRBcjVNWWxOTmg5UkxKOTFIMFVsTjZ5d1dmUkJ0Z3A4MWY2VXRCbFQ2dUtjX01hWmJzdmtJamJIRE9GaDNTbkRkaldrS24tb2VtZw?oc=5",
-      "source": "The National",
-      "pubDate": "2026-12-09T08:00:00.000Z"
-    },
-    {
       "title": "TRENDS Group, Foreign Policy discuss leveraging AI for water security",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNRjB1ZTJyRGljQnl3bmpOdG00TkJlU3RzUlNWTjE3QVA4d25BenlOYVZySnNmVUxPUUpMUmw5akFPYkd6ZzdPY2xXNTUwb1czcmVEOGNkalRDWndKZC1ZY1FZUkU2OGgxVjJsOWxFcUF6b1pXMmUwVUFxUE8zSkIxOGVqMEtCd1ExLUYxN0pSU1VKdw?oc=5",
       "source": "WAM",
+      "pubDate": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "title": "How Dubai uses AI to detect suspicious health insurance claims",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFhUbnNtNjh1TFBTeUtKM25qbG90TllGZVhRVW50dXNMMlY0RWdBUmJzdlo0cFNYMU0yak9OUlJGbTU3ZTIya25DVjdwT1dKUnZaQnpyVm5yVG9XZmR4WkZzdjZURU5neksyXzRBcjVNWWxOTmg5UkxKOTFIMFVsTjZ5d1dmUkJ0Z3A4MWY2VXRCbFQ2dUtjX01hWmJzdmtJamJIRE9GaDNTbkRkaldrS24tb2VtZw?oc=5",
+      "source": "The National",
       "pubDate": "2026-12-09T08:00:00.000Z"
     },
     {
@@ -1795,12 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObTNGUElCYy1lMzdTYy05X0ZzdmhjV2lRRnJzdjlKSFc2WmREX091RU5Xb0VfcjdZQnhiWG1WUXVZMjRqV3ZBeVRBMHZWNzFnVVJxMFBlQ3lIajJGY3FkUmV5eEUwaWhtOW1sQXA5TVRsemJzQnNNcmZEN3dRUFctMURteXo5YXJESWVyWl9paGhBTmpvUGRuZXdrU2loQ2JNMkR4VlhtZEhDY1ZzYWx6cWR2S3c4bi11M1BCenhiWlFhamN1SDl4WXozYng4Y0E?oc=5",
       "source": "Gulf Business",
       "pubDate": "2026-11-13T22:32:16.000Z"
-    },
-    {
-      "title": "International Affairs Office at Presidential Court hosts officials from 15 countries for AI weather forecasting training to support farmers globally",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNejFMbVlTTUNqb2VYZ3pISmdyekdGNnJWdjdkbFZ0Y0RDUDFLNXJJMVhacTctRVk0d01ZY3pGenVQcHY3R3daUFhZc08zMEdYN2t5NmRtanNuZTNDZExBdTFvbkpXNlZBcGhGUXNlb2hzZmxKM2MtR1BpTVdZOTExLUtXcXE2V3NaUU54TXd3?oc=5",
-      "source": "WAM",
-      "pubDate": "2026-11-12T11:30:22.000Z"
     }
   ]
 }

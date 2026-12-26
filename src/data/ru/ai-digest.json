@@ -1,9 +1,33 @@
 {
-  "updatedAt": "2026-12-26T14:42:52.452Z",
+  "updatedAt": "2026-12-26T22:42:01.255Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
     {
-      "title": "K-Nets: нейросеть на законах Кирхгофа без Softmax, LayerNorm и backprop",
+      "title": "Хватит хоронить профессию: почему ИИ‑агенты 2026 года — это просто новый компилятор",
+      "link": "https://habr.com/ru/articles/1125552/?utm_campaign=1125552&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-26T20:55:49.000Z"
+    },
+    {
+      "title": "Видимость в ответах LLM: как модель находит источники и что считать попаданием",
+      "link": "https://habr.com/ru/articles/1125512/?utm_campaign=1125512&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-26T17:12:37.000Z"
+    },
+    {
+      "title": "Нехилый hardening: зачем, что и как рефакторить силами ИИ-агентов",
+      "link": "https://habr.com/ru/articles/1125490/?utm_campaign=1125490&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-26T15:50:41.000Z"
+    },
+    {
+      "title": "Как проверить схему бизнес‑процесса после ИИ. Почему 100% покрытия мало",
+      "link": "https://habr.com/ru/articles/1123058/?utm_campaign=1123058&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-26T15:40:53.000Z"
+    },
+    {
+      "title": "K‑Nets: нейросеть на законах Кирхгофа без Softmax, LayerNorm и backprop",
       "link": "https://habr.com/ru/articles/1125484/?utm_campaign=1125484&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-26T14:22:04.000Z"
@@ -1777,30 +1801,6 @@
       "link": "https://habr.com/ru/companies/sberbank/articles/1112484/?utm_campaign=1112484&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-15T07:55:17.000Z"
-    },
-    {
-      "title": "Smart Engines представила ИИ для детекции дипфейков 2-НДФЛ, счетов и других финансовых документов",
-      "link": "https://www.cnews.ru/news/line/2026-12-15_smart_engines_predstavila_ii_dlya",
-      "source": "CNews",
-      "pubDate": "2026-12-15T07:38:00.000Z"
-    },
-    {
-      "title": "НТЦ АРГУС открыл WFM-систему для корпоративных ИИ-агентов",
-      "link": "https://www.cnews.ru/news/line/2026-12-15_ntts_argus_otkryl_wfm-sistemu",
-      "source": "CNews",
-      "pubDate": "2026-12-15T06:25:00.000Z"
-    },
-    {
-      "title": "От электромотора до ChatGPT: почему бизнес не сразу видит отдачу от ИИ",
-      "link": "https://habr.com/ru/companies/psb/articles/1118506/?utm_campaign=1118506&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-15T06:20:03.000Z"
-    },
-    {
-      "title": "Глава Anthropic признался, что не знает, как работают ИИ-модели — и другие лидеры индустрии тоже",
-      "link": "https://3dnews.ru/1152638/glava-anthropic-priznalsya-chto-ne-znaet-kak-rabotayut-iimodeli-i-drugie-lideri-industrii-toge",
-      "source": "3DNews",
-      "pubDate": "2026-12-14T22:47:00.000Z"
     }
   ]
 }
