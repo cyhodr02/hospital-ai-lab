@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-26T07:41:32.574Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome",
+  "updatedAt": "2026-12-26T10:18:49.614Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · 自由時報 · ETtoday",
   "items": [
+    {
+      "title": "工業技術與資訊》從反覆試錯到秒級預測 AI數位雙生技術IonTwin 翻轉晶片製程",
+      "link": "https://talk.ltn.com.tw/article/breakingnews/5681726",
+      "source": "自由時報",
+      "pubDate": "2026-12-26T09:00:00.000Z"
+    },
+    {
+      "title": "明年台灣形象展美國選定休士頓 聚焦智慧製造、工具機與智慧醫療等",
+      "link": "https://finance.ettoday.net/news/3295152",
+      "source": "ETtoday",
+      "pubDate": "2026-12-26T07:41:00.000Z"
+    },
     {
       "title": "AI問診被反駁就讓步「迎合使用者」 醫界憂給出不安全建議",
       "link": "https://news.ltn.com.tw/news/world/breakingnews/5684015",
@@ -1681,24 +1693,6 @@
       "link": "https://technews.tw/2026/11/26/foxconn-smart-medicine/",
       "source": "科技新報",
       "pubDate": "2026-11-26T11:42:01.000Z"
-    },
-    {
-      "title": "國泰、馬偕「減碳、AI照護」獲健康永續獎 兩院長奪個人獎",
-      "link": "https://health.ettoday.net/news/3279074",
-      "source": "ETtoday",
-      "pubDate": "2026-11-26T10:15:00.000Z"
-    },
-    {
-      "title": "紐約州長簽署禁止銷售AI聊天機器人玩具的5年禁令",
-      "link": "https://www.ithome.com.tw/news/180803",
-      "source": "iThome",
-      "pubDate": "2026-11-26T10:11:58.000Z"
-    },
-    {
-      "title": "北榮攜手鴻海推化療自動化 減輕醫護工作負擔",
-      "link": "https://www.cna.com.tw/news/ahel/202611260175.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-26T07:43:10.000Z"
     }
   ]
 }
