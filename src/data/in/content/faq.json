@@ -168,5 +168,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "Is it a data breach if a staff member sends a file to the wrong person by mistake?",
+    "answer": "It can be. Section 2(u) of the DPDP Act, 2023 defines a personal data breach to include accidental disclosure or sharing, as well as unauthorised processing, where it compromises the confidentiality, integrity or availability of personal data. It is not limited to hacking. Ask staff to report a misdirected file, including one produced by an AI tool, to the person who handles data matters straight away. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]

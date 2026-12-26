@@ -162,5 +162,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/DOHSTHQSSCMHSAMHIMCV1260000003141/161226Standard-of-Care-for-MH-across-MHICaM-for-Publication.ashx"
     ]
+  },
+  {
+    "question": "Should a parent consent talk for a child development service mention how data is used?",
+    "answer": "For the services it covers, yes in substance. The DoH Abu Dhabi standard for neurodevelopmental disorders care management (December 2026) defines informed consent as a documented voluntary agreement by a parent or legal guardian after clear information on the service, its benefits and risks, confidentiality, data use, alternatives and the right to withdraw (section 2.13). Check your form and your spoken explanation against that list before adding a new digital tool. This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/231226Neurodevelopmental-Care-Management-Standard-for-publication.ashx"
+    ]
   }
 ]

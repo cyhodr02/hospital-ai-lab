@@ -162,5 +162,12 @@
       "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679",
       "https://www.dataprotection.ie/en/individuals/know-your-rights/right-be-informed-transparency-article-13-14-gdpr"
     ]
+  },
+  {
+    "question": "Can a high-risk data breach ever be handled without writing to each patient?",
+    "answer": "In limited cases. The DPC’s quick guide lists three under Article 34(3) of the GDPR: the affected data was protected so that unauthorised people cannot understand it, for example by encryption; later measures mean the high risk is no longer likely; or individual contact would take disproportionate effort. In the last case people must still be informed by a public communication or similar measure. Record your reasoning and ask your DPO. This is general information, not legal advice.",
+    "sources": [
+      "https://www.dataprotection.ie/sites/default/files/uploads/2019-08/190812%20GDPR%20Breach%20Notification%20Quick%20Guide.pdf"
+    ]
   }
 ]

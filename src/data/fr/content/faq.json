@@ -160,5 +160,12 @@
     "sources": [
       "https://www.cnil.fr/sites/default/files/2026-11/guide_ia_en_contexte_de_soin.pdf"
     ]
+  },
+  {
+    "question": "Un score calculé par l’outil d’un prestataire peut-il être une décision automatisée ?",
+    "answer": "Oui, c’est possible. Selon la page publiée par la CNIL le 11 décembre 2026, une note ou une probabilité peut être une décision en soi si le tiers qui la reçoit s’y fie de manière déterminante, comme l’a jugé la Cour de justice de l’Union européenne dans l’affaire SCHUFA (C-634/21). Ne classez donc pas un score comme une simple aide sans regarder comment l’équipe l’utilise. Il s’agit d’une information générale, pas d’un conseil juridique.",
+    "sources": [
+      "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles"
+    ]
   }
 ]

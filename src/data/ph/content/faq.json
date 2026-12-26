@@ -181,5 +181,12 @@
     "sources": [
       "https://lawphil.net/statutes/repacts/ra2017/ra_10932_2017.html"
     ]
+  },
+  {
+    "question": "Kapag research ang gamit ng datos ng pasyente, wala na bang karapatan ang pasyente sa datos?",
+    "answer": "Hindi ganoon kasimple. Ayon sa Section 19 ng Republic Act No. 10173, hindi ilalapat ang Sections 16 hanggang 18 kung ang datos ay ginagamit para lang sa scientific at statistical research at, dahil doon, walang aktibidad na isinasagawa at walang desisyong ginagawa tungkol sa data subject; dapat din itong panatilihing lubos na kumpidensiyal at gamitin lang sa idineklarang layunin. May hiwalay ding probisyon sa Section 4(d) tungkol sa research, kaya ipasuri sa inyong Data Protection Officer ang partikular na proyekto. Pangkalahatang impormasyon ito at hindi legal advice.",
+    "sources": [
+      "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
+    ]
   }
 ]
