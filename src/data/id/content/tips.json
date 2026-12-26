@@ -7,6 +7,41 @@
   },
   "sections": [
     {
+      "heading": "TIP 38 — AI merapikan pengumuman? Periksa perubahannya dengan fitur Bandingkan di Word",
+      "body": "Anda tidak perlu membaca dua teks bergantian: Word menampilkan perbedaannya di dokumen baru.",
+      "items": []
+    },
+    {
+      "heading": "Hanya minta dirapikan — tetapi apa saja yang berubah?",
+      "body": "Anda memberikan pengumuman untuk keluarga pasien kepada AI agar lebih mudah dibaca, lalu menerima teks yang lancar. Namun apakah jam besuk, barang bawaan, dan nomor kontak masih sama baru terlihat jika dua versi dicocokkan. Makin panjang teksnya, makin mudah satu baris yang berubah terlewat. Fitur perbandingan di Word membandingkan dua dokumen dan menampilkan perubahannya dalam dokumen baru ketiga. Dokumen sumber yang dibandingkan tidak diubah.",
+      "items": []
+    },
+    {
+      "heading": "Caranya: tab Peninjauan, lalu Bandingkan",
+      "body": "Simpan teks asli sebagai berkas Word, lalu tempelkan teks hasil AI ke berkas Word lain dan simpan. Pada tab Peninjauan, di grup Bandingkan, pilih Bandingkan, lalu pilih «Bandingkan dua versi dokumen (garis hitam hukum)». Tentukan dokumen asli dan dokumen revisi. Pada hasilnya, periksa dulu tanggal, jam, angka, nomor telepon, dan tempat. Lihat juga apakah ada kata yang mengubah makna, misalnya «harus» menjadi «boleh».",
+      "items": []
+    },
+    {
+      "heading": "Satu lagi: tulis sejak awal apa yang tidak boleh diubah",
+      "body": "Kalimat di bawah adalah contoh yang disusun untuk pekerjaan sehari-hari. Ganti hanya bagian dalam kurung. Larangan itu tidak menjamin AI mematuhinya, jadi perbandingan tetap dilakukan.",
+      "items": [
+        "Rapikan (pengumuman untuk keluarga pasien) di bawah ini agar mudah dibaca. Tanggal, jam, angka, nomor telepon, tempat, dan nama unit biarkan seperti aslinya, dan jangan menambah isi baru. Setelah teks, tulis daftar singkat tentang apa yang Anda ubah dan alasannya. Teks asli: (tempel di sini)"
+      ]
+    },
+    {
+      "heading": "Yang perlu Anda ketahui",
+      "body": "Menu di sini mengikuti bantuan Microsoft untuk Word desktop di Windows. Pengolah kata lain, versi web, atau Mac bisa memiliki menu berbeda atau tidak memilikinya. Perbandingan hanya menunjukkan perbedaan dan tidak menilai benar tidaknya isi: kesalahan di teks asli akan tetap ada. Jangan menempelkan teks berisi nama atau nomor rekam medis pasien ke layanan AI, dan periksa dulu pedoman perlindungan informasi di rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Dukungan Microsoft, Membandingkan perbedaan dokumen menggunakan opsi garis hitam legal https://support.microsoft.com/id-id/word/compare-document-differences-using-the-legal-blackline-option",
+        "Tanggal pengecekan sumber: 27 Desember 2026"
+      ]
+    },
+    {
       "heading": "TIP 37 — Meminta AI membandingkan dua versi? Tukar urutannya, lalu tanya lagi",
       "body": "Isinya sama, tetapi AI bisa memilih versi yang lebih dulu dilihatnya. Periksa apakah jawabannya tetap saat urutannya ditukar.",
       "items": []
