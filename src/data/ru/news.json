@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T07:35:02.330Z",
-  "source": "Медвестник · Vademecum · ТАСС · CNews · iXBT · Ведомости",
+  "updatedAt": "2026-12-26T09:11:33.382Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "ИИ в здравоохранении. Дайджест Vademecum за 21–26 декабря 2026 года",
@@ -865,24 +865,6 @@
       "link": "https://www.vedomosti.ru/society/news/2026/11/26/1415552-testiruyut-ii",
       "source": "Ведомости",
       "pubDate": "2026-11-26T09:13:19.000Z"
-    },
-    {
-      "title": "Ученые: LLM хуже справляются с рекомендациями для онкоконсилиумов, чем с анализом данных",
-      "link": "https://www.vademec.ru/news/2026/11/26/uchenye-llm-khuzhe-spravlyayutsya-s-rekomendatsiyami-dlya-onkokonsiliumov-chem-s-analizom-dannykh/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-26T09:00:00.000Z"
-    },
-    {
-      "title": "Обзор: внедрение отечественных ИИ-систем для лечения коморбидных пациентов имеет ряд ограничений",
-      "link": "https://www.vademec.ru/news/2026/11/26/obzor-vnedrenie-otechestvennykh-ii-sistem-dlya-lecheniya-komorbidnykh-patsientov-imeet-ryad-ogranich/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-26T09:00:00.000Z"
-    },
-    {
-      "title": "В Казахстане введут единые требования к использованию ИИ в медорганизациях",
-      "link": "https://www.vademec.ru/news/2026/11/26/v-kazakhstane-vvedut-edinye-trebovaniya-k-ispolzovaniyu-ii-v-medorganizatsiyakh/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-26T09:00:00.000Z"
     }
   ]
 }
