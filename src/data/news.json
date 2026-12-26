@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T04:54:47.690Z",
+  "updatedAt": "2026-12-26T05:49:37.201Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 뉴시스 · 매일경제",
   "items": [
     {
@@ -7,6 +7,12 @@
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045834",
       "source": "청년의사",
       "pubDate": "2026-12-26T06:57:14.000Z"
+    },
+    {
+      "title": "내 AI가 네 AI에게 연락했다…약속도 에이전트가 알아서 잡는 시대",
+      "link": "https://www.newsis.com/view/NISX20261223_0003921758",
+      "source": "뉴시스",
+      "pubDate": "2026-12-26T05:00:00.000Z"
     },
     {
       "title": "\"GE 웃고 필립스 긴장\"…국산업체 '추격' 거셌다[의료기기 결산②]",
@@ -6383,12 +6389,6 @@
       "link": "https://www.newsis.com/view/NISX20261207_0003897939",
       "source": "뉴시스",
       "pubDate": "2026-12-06T23:50:46.000Z"
-    },
-    {
-      "title": "K-바이오 엄지척…'아시아 시상식'서 잇단 수상",
-      "link": "https://www.newsis.com/view/NISX20261207_0003897954",
-      "source": "뉴시스",
-      "pubDate": "2026-12-06T23:47:30.000Z"
     }
   ]
 }
