@@ -181,5 +181,13 @@
     "sources": [
       "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
     ]
+  },
+  {
+    "id": "vendor-ai-pakai-pihak-lain-izin",
+    "question": "Vendor AI kami memakai perusahaan lain untuk mengolah data. Apakah RS harus memberi izin?",
+    "answer": "Bila perusahaan itu ikut memproses data pribadi sebagai prosesor lain, ya. Pasal 51 ayat (4) dan (5) UU 27/2022 menyatakan prosesor boleh melibatkan prosesor lain, tetapi wajib mendapat persetujuan tertulis dari pengendali data lebih dulu. Tanggung jawab atas pemrosesan yang dilakukan sesuai perintah tetap ada pada pengendali. Minta daftar pihak tersebut kepada vendor, cari bukti persetujuan tertulis, dan tanyakan bagian hukum apakah klausul umum sudah memadai. Ini informasi umum, bukan nasihat hukum.",
+    "sources": [
+      "https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/undangundang+nomor+27+tahun+2022"
+    ]
   }
 ]

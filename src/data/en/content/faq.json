@@ -176,5 +176,12 @@
     "sources": [
       "https://www.ecfr.gov/current/title-45/section-164.530"
     ]
+  },
+  {
+    "question": "Can we require patients to put a record amendment request in writing?",
+    "answer": "Yes, with a condition. 45 CFR 164.526(b)(1) allows a covered entity to require written requests and a reason supporting the amendment, but only if it informs individuals of that requirement in advance. Once a request is received, the entity generally has 60 days to act, with one extension of up to 30 days. Check what your notice and forms already tell patients. This is general information, not legal advice, so confirm with your privacy officer.",
+    "sources": [
+      "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=164&section=164.526"
+    ]
   }
 ]

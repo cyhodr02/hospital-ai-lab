@@ -180,5 +180,13 @@
     "sources": [
       "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
     ]
+  },
+  {
+    "id": "weituo-ai-changshang-duojiu-queren",
+    "question": "AI 廠商合約簽好了，多久要確認一次他們有沒有照做？",
+    "answer": "個資法施行細則第 8 條要求委託機關對受託者為適當監督，並定期確認執行狀況、記錄確認結果，但條文沒有寫幾個月一次。建議由院內依資料的敏感程度自行訂出週期並寫下來，每次記錄確認日期、確認人和確認了什麼，例如複委託名單有沒有變、終止後如何刪除資料。這是一般資訊，不是法律意見，實際做法請與院內法務確認。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050022&flno=8"
+    ]
   }
 ]
