@@ -1,0 +1,31 @@
+/* 공공 포털의 목록형 조회 화면(고시 변경·의무 일정표)이 함께 쓴다 (2026-12-26). 표 대신 목록이라 휴대폰에서 옆으로 밀지 않아도 된다. */
+.pl { padding-block: 2rem 3rem; }
+.pl .lead { max-width: 48rem; color: var(--color-muted); line-height: 1.7; }
+.pl-asof { margin: 0.75rem 0; font-weight: 600; color: var(--color-heading); }
+.pl-soon { margin: 1rem 0 1.5rem; padding: 1rem 1.2rem; background: var(--color-surface); border-radius: var(--radius); }
+.pl-soon h2 { margin: 0 0 0.6rem; font-size: 1.1rem; }
+.pl-soon summary { cursor: pointer; font-weight: 700; color: var(--color-heading); }
+.pl-soon summary + ul { margin-top: 0.7rem; }
+.pl-soon ul { margin: 0; padding-left: 1.1rem; line-height: 1.7; }
+.pl-soon li { margin: 0.25rem 0; }
+.pl-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; margin: 0 0 0.8rem; }
+.pl-bar select, .pl-bar input { padding: 0.55rem 0.65rem; font: inherit; color: var(--color-text); background: var(--color-bg); border: 1px solid var(--color-border-strong); border-radius: 8px; max-width: 100%; }
+.pl-bar input { flex: 1; min-width: min(15rem, 100%); }
+.pl-btn { display: inline-block; padding: 0.45rem 1rem; font: inherit; font-size: 0.88rem; color: var(--color-text); background: var(--color-bg); border: 1px solid var(--color-border-strong); border-radius: 999px; cursor: pointer; text-decoration: none; }
+.pl-files { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0.9rem 0 0; }
+.pl-count { font-size: 0.88rem; color: var(--color-muted); }
+.pl-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--color-border); }
+.pl-list > li { padding: 0.85rem 0.2rem; border-bottom: 1px solid var(--color-border); overflow-wrap: anywhere; }
+.pl-list > li, .pl-soon { scroll-margin-top: 5.5rem; }
+.pl-list > li[hidden] { display: none; }
+.pl-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.7rem; font-size: 0.82rem; color: var(--color-muted); }
+.pl-tag { padding: 0.05rem 0.55rem; font-weight: 700; color: var(--color-heading); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: 10px; white-space: nowrap; }
+.pl-warn { padding: 0.05rem 0.55rem; font-weight: 700; color: #991b1b; background: rgba(239, 68, 68, 0.16); border-radius: 10px; }
+.pl-list h3 { margin: 0.3rem 0 0.2rem; font-size: 1rem; line-height: 1.5; }
+.pl-list p { margin: 0.2rem 0 0; font-size: 0.9rem; line-height: 1.65; color: var(--color-muted); }
+.pl-when { font-weight: 700; color: var(--color-heading); }
+.pl-none { margin: 1rem 0; color: var(--color-muted); }
+.pl-notes { max-width: 52rem; padding-left: 1.2rem; font-size: 0.92rem; line-height: 1.7; color: var(--color-muted); }
+.pl-notes li { margin: 0.35rem 0; }
+@media (prefers-color-scheme: dark) { .pl-warn { color: #fca5a5; } }
+@media print { .pl-bar, .pl-files { display: none; } .pl-list > li { break-inside: avoid; } }

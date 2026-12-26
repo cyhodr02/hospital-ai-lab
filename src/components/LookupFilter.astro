@@ -1,0 +1,55 @@
+---
+// 목록형 조회 화면의 거르기·검색(2026-12-26). 목록은 빌드 때 다 그려 두고, 여기서는 숨기고 보이기만 한다.
+// 쓰는 법: <LookupFilter list="목록 id" selects={[{ key: 'area', label: '구분 전체', options: [...] }]} placeholder="…" />
+// 목록의 li 에는 data-<key> 와 data-text(찾을 글자)를 둔다.
+interface Props {
+  list: string;
+  selects: { key: string; label: string; options: { value: string; label: string }[] }[];
+  placeholder: string;
+}
+const { list, selects, placeholder } = Astro.props;
+---
+
+<form class="pl-bar" data-lookup={list} onsubmit="return false" aria-label="목록 거르기">
+  {
+    selects.map((s) => (
+      <select data-key={s.key} aria-label={s.label}>
+        <option value="">{s.label}</option>
+        {s.options.map((o) => <option value={o.value}>{o.label}</option>)}
+      </select>
+    ))
+  }
+  <input type="search" placeholder={placeholder} aria-label="검색" autocomplete="off" />
+  <button type="reset" class="pl-btn">초기화</button>
+  <span class="pl-count" aria-live="polite"></span>
+</form>
+<p class="pl-none" data-none={list} hidden>조건에 맞는 항목이 없습니다. 검색어를 짧게 줄여 보세요.</p>
+
+<script is:inline>
+  // 목록이 이 스크립트보다 뒤에 있으므로 문서를 다 읽은 뒤 시작한다.
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('form[data-lookup]').forEach(function (f) {
+      var id = f.getAttribute('data-lookup');
+      var rows = Array.prototype.slice.call(document.querySelectorAll('#' + id + ' > li'));
+      var sels = Array.prototype.slice.call(f.querySelectorAll('select'));
+      var q = f.querySelector('input'), count = f.querySelector('.pl-count'), none = document.querySelector('[data-none="' + id + '"]');
+      function apply() {
+        // 띄어 쓴 낱말은 모두 들어 있어야 한다. 붙여 쓴 것과 띄어 쓴 것을 같게 본다.
+        var words = q.value.toLowerCase().split(/\s+/).filter(Boolean), n = 0;
+        rows.forEach(function (r) {
+          var t = r.getAttribute('data-text');
+          var ok = sels.every(function (s) { return !s.value || r.getAttribute('data-' + s.getAttribute('data-key')) === s.value; }) &&
+            words.every(function (w) { return t.indexOf(w) >= 0; });
+          r.hidden = !ok;
+          if (ok) n++;
+        });
+        count.textContent = n.toLocaleString('ko-KR') + '건';
+        none.hidden = n > 0;
+      }
+      f.addEventListener('input', apply);
+      f.addEventListener('change', apply);
+      f.addEventListener('reset', function () { setTimeout(apply); });
+      apply();
+    });
+  });
+</script>

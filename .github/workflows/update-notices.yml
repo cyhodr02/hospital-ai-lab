@@ -1,0 +1,53 @@
+name: Update Portal Notices
+
+on:
+  schedule:
+    # 하루 네 번(한국시간 10:26·13:26·16:26·19:26). RSS가 최신 30건만 주므로 며칠 멈추면 고시를 놓칠 수 있어 자주 돈다.
+    - cron: '26 1,4,7,10 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write # 커밋·푸시
+  actions: write # deploy.yml 수동 트리거(gh workflow run)
+
+# 자기 자신의 중복 실행만 직렬화한다(다른 update-*.yml·deploy.yml 그룹과 공유하지 않는다).
+concurrency:
+  group: update-notices
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 체크아웃
+        uses: actions/checkout@v4
+
+      - name: Node 설치
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 고시·급여기준 변경 수집
+        run: node scripts/fetch-notices.mjs || echo "수집 건너뜀(기존 목록 유지)"
+
+      - name: 커밋 (변경 있을 때만)
+        id: commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add src/data/portal/notices.json
+          if git diff --cached --quiet; then
+            echo "변경 없음 — 커밋·배포 생략"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "유지보수: 공공 포털 고시·급여기준 자동 업데이트"
+            git pull --rebase origin main
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: 배포 트리거 (deploy.yml)
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy.yml

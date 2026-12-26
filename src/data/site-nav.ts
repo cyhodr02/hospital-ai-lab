@@ -65,8 +65,10 @@ export const siteNav: SiteNavItem[] = [
   {
     href: '/portal/',
     label: '공공 포털',
-    desc: '전국 공공 자료를 한곳에서 — 병상가동현황·응급실 사용현황·규모·인력 비교·선별급여 등',
+    desc: '전국 공공 자료를 한곳에서 — 고시 변경·병원 의무 일정·병상가동현황·응급실 사용현황·선별급여 등',
     children: [
+      { href: '/portal/notices/', label: '고시·급여기준 변경', desc: '보건복지부 고시와 심평원 급여기준의 최근 1년 변경을 약·검사 이름으로 검색' },
+      { href: '/portal/duties/', label: '병원 의무 일정표', desc: '신고 마감·의무교육·검진·장비 검사·보존기간을 근거 조문과 함께 확인' },
       { href: '/portal/beds/', label: '병상가동현황', desc: '전국 응급의료기관의 병상수·재원·가동률을 지자체별로 보기' },
       { href: '/portal/er/', label: '응급실 사용현황', desc: '전국 응급실의 가용 병상·격리실·진료 불가 안내를 지자체별로 거의 실시간으로 보기' },
       { href: '/portal/hospitals/', label: '규모·인력 비교', desc: '전국 병원의 병상·의사·전문의·물리치료사·시설·장비를 지자체별로 비교' },

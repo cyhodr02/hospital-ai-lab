@@ -1,0 +1,73 @@
+---
+// 공공 포털 › 병원 법정 의무 일정표 (2026-12-26, 오너 지시).
+// 자료: src/data/portal/duties.json(조문을 직접 읽고 쓴 것). 근거 문구는 scripts/check-duty-laws.mjs 가 매주 현행 조문과 대조한다.
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LookupFilter from '../../components/LookupFilter.astro';
+import PortalFaq from '../../components/PortalFaq.astro';
+import { portalSchema } from '../../data/portal-faq';
+import { duties, changed, checkedAt, lawUrl, nextDue, kstToday } from '../../utils/duties';
+import { withBase } from '../../utils/site';
+import '../../styles/portal-lookup.css';
+
+const today = kstToday();
+const soon = duties
+  .map((d) => ({ d, day: nextDue(d, today) }))
+  .filter((x): x is { d: (typeof duties)[number]; day: string } => !!x.day)
+  .sort((a, b) => (a.day < b.day ? -1 : a.day > b.day ? 1 : 0));
+const kinds = [...new Set(duties.map((d) => d.kind))];
+const md = (s: string) => `${s.slice(0, 4)}년 ${Number(s.slice(5, 7))}월 ${Number(s.slice(8))}일`;
+const schema = portalSchema('duties', 'https://hospital-ai-lab.com', checkedAt);
+---
+
+<BaseLayout
+  schema={schema}
+  title="병원 법정 의무 일정표: 신고 기한·의무교육·검사 주기·보존기간"
+  description="병원이 해마다 챙겨야 하는 신고 마감, 법정 의무교육, 직원 검진, 장비 검사, 기록 보존기간을 한곳에서 찾습니다. 항목마다 근거 조문을 연결했고 엑셀용 표와 달력 파일로 받을 수 있습니다."
+>
+  <section class="container pl">
+    <h1>병원 법정 의무 일정표</h1>
+    <p class="lead">
+      신고 마감, 의무교육, 직원 검진, 장비 검사, 기록 보존기간을 한곳에 모았습니다. 항목마다 근거 조문으로 가는 링크가 있습니다.
+    </p>
+    <p class="pl-asof">{duties.length}개 항목 · 현행 조문과 대조한 날 {checkedAt.replace(/-/g, '.')}</p>
+
+    <div class="pl-soon">
+      <h2>다가오는 마감</h2>
+      <ul>
+        {soon.map(({ d, day }) => (
+          <li><b>{md(day)}</b> — <a href={`#${d.id}`}>{d.title}</a>{d.due?.every && ` (${d.due.every})`}</li>
+        ))}
+      </ul>
+      <p class="pl-files">
+        <a class="pl-btn" href={withBase('/portal/duties.csv')} download="병원-법정의무-일정표.csv">엑셀용 표 받기</a>
+        <a class="pl-btn" href={withBase('/portal/duties.ics')} download="병원-법정의무-일정.ics">내 달력에 넣기</a>
+      </p>
+    </div>
+
+    <LookupFilter list="duty-list" selects={[{ key: 'kind', label: '구분 전체', options: kinds.map((k) => ({ value: k, label: k })) }]} placeholder="할 일·대상·법령 검색 (예: 결핵, 마약류, 처방전)" />
+    <ul class="pl-list" id="duty-list">
+      {duties.map((d) => (
+        <li id={d.id} data-kind={d.kind} data-text={`${d.kind} ${d.title} ${d.title.replace(/\s/g, '')} ${d.when} ${d.who} ${d.detail} ${d.law} ${d.art}`.toLowerCase()}>
+          <div class="pl-meta">
+            <span class="pl-tag">{d.kind}</span>
+            <span class="pl-when">{d.when}</span>
+            {changed.has(d.id) && <span class="pl-warn">조문 변경 확인 중</span>}
+          </div>
+          <h3>{d.title}</h3>
+          <p>대상: {d.who}. {d.detail}</p>
+          <p>근거: <a href={lawUrl(d)} target="_blank" rel="noopener">{d.law} {d.art} ↗</a></p>
+        </li>
+      ))}
+    </ul>
+
+    <h2>읽는 법과 한계</h2>
+    <ul class="pl-notes">
+      <li>병원에서 자주 챙기는 의무를 추린 목록이며, 병원에 적용되는 모든 의무를 담은 것은 아닙니다.</li>
+      <li>근거는 <a href="https://www.law.go.kr" target="_blank" rel="noopener">국가법령정보센터</a>의 현행 조문입니다. 매주 자동으로 다시 대조하고, 근거 문구가 달라진 항목에는 ‘조문 변경 확인 중’이라고 표시합니다.</li>
+      <li>병원 종류와 규모에 따라 대상이 달라집니다. 마감일이 주말이나 공휴일이면 소관 기관에 접수 방법을 확인하세요.</li>
+      <li>일반 정보이며 법률 자문이 아닙니다. 실제 업무에는 조문 원문과 소관 기관의 안내를 따르세요.</li>
+    </ul>
+    <PortalFaq page="duties" />
+    <p><a href={withBase('/portal/notices/')}>고시·급여기준 변경 조회</a> · <a href={withBase('/portal/')}>공공 포털</a></p>
+  </section>
+</BaseLayout>

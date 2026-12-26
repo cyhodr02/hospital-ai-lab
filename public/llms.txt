@@ -35,6 +35,8 @@
 - [소개](https://hospital-ai-lab.com/about/): 운영자 이력과 연구 분야
 - [의료 기술·논문](https://hospital-ai-lab.com/research/): 저자 소속에 한국이 들어간 최근 1년 논문과 한국에 시험 장소가 있는 약물 임상시험의 제목·저널·날짜·링크 목록(PubMed·ClinicalTrials.gov 자동 수집, 매주 갱신). 연구 결과를 검증한 것이 아니며 진료 조언이 아닙니다. 언어판마다 `/<판>/research/`에 해당 나라 목록이 있습니다
 - [공공 포털](https://hospital-ai-lab.com/portal/): 공공 자료를 표로 모은 한국어판 전용 페이지
+  - [건강보험 고시·급여기준 변경 조회](https://hospital-ai-lab.com/portal/notices/): 심평원 보험인정기준의 최근 1년 변경과 2026-12-07 이후 보건복지부 고시. 시행일은 고시문 안내에 적힌 경우만 표시. 청구 전 원문 확인
+  - [병원 법정 의무 일정표](https://hospital-ai-lab.com/portal/duties/): 신고 기한·의무교육·직원 검진·장비 점검·기록 보존기간과 근거 조문. 매주 현행 조문과 대조. 법률 자문 아님
   - [전국 응급실 사용현황](https://hospital-ai-lab.com/portal/er/): 중앙응급의료센터 ‘내 손안의 응급실’ 공개 정보. 약 15분 간격 수집(늦어질 수 있음). 응급 상황은 119
   - [전국 병상가동현황](https://hospital-ai-lab.com/portal/beds/): 응급의료기관의 병상수·재원·가동률(공공데이터포털 OpenAPI). 중환자실 빈 병상은 반영하지 못해 가동률이 높게 나올 수 있음
   - [전국 병원 규모·인력 비교](https://hospital-ai-lab.com/portal/hospitals/): 건강보험심사평가원 신고 현황의 병상·의사·전문의·시설. 상세 항목은 며칠에 걸쳐 채워지는 중
