@@ -7,7 +7,42 @@
   },
   "sections": [
     {
-      "heading": "TIP 36 — Meminta AI menilai tulisan? Jangan bilang itu tulisan Anda",
+      "heading": "TIP 37 — Meminta AI membandingkan dua versi? Tukar urutannya, lalu tanya lagi",
+      "body": "Isinya sama, tetapi AI bisa memilih versi yang lebih dulu dilihatnya. Periksa apakah jawabannya tetap saat urutannya ditukar.",
+      "items": []
+    },
+    {
+      "heading": "Versi 1 lebih baik, atau hanya karena ditaruh di depan?",
+      "body": "Saat Anda menempelkan dua lembar informasi dan bertanya 'mana yang lebih baik?', AI memilih salah satu lengkap dengan alasannya. Namun ketika urutannya ditukar dan ditanya lagi, kadang ia memilih yang lain. Artinya, jawaban pertama mungkin dipengaruhi posisi, bukan isi teksnya. Makalah tahun 2023 menguji hal ini dengan meminta AI membandingkan dan menilai pasangan jawaban. Dua jawaban yang hampir sama ditampilkan dalam urutan berbeda, dan sebagian besar model yang diuji cenderung menilai lebih baik jawaban yang berada di depan. Model yang paling stabil pun hanya memberi putusan yang sama setelah ditukar pada 65% kasus.",
+      "items": []
+    },
+    {
+      "heading": "Solusi: percakapan baru, urutan ditukar",
+      "body": "Para peneliti bertanya dua kali dengan urutan ditukar, dan hanya menyatakan menang bila satu jawaban terpilih di kedua urutan. Bila hasilnya berbeda, dianggap seri. Cara ini bisa Anda coba dalam pekerjaan sehari-hari. Tanyakan dulu dengan kalimat di bawah, lalu buka percakapan baru, tukar posisi kedua teks, dan ajukan pertanyaan yang sama. Cukup ganti bagian dalam kurung.",
+      "items": [
+        "Berikut dua versi (lembar informasi persiapan pemeriksaan). Pembacanya adalah (pasien lansia yang baru pertama kali diperiksa). Bandingkan hanya dengan satu kriteria: (apakah pembaca bisa memahami semua yang harus disiapkan). Tuliskan dulu perbedaannya, baru kemudian versi mana yang lebih baik. Jika perbedaannya tidak besar, katakan keduanya setara. Teks yang satu: (tempel di sini). Teks yang lain: (tempel di sini)"
+      ]
+    },
+    {
+      "heading": "Satu lagi: lebih panjang belum tentu lebih baik",
+      "body": "Makalah yang sama melaporkan bahwa AI bisa menilai lebih tinggi jawaban yang menjadi lebih panjang tanpa tambahan isi. Bila panjang kedua versi jauh berbeda, Anda bisa mencoba menambahkan 'jangan masukkan panjang teks dalam penilaian'. Kalimat ini bukan resep dari makalah itu, melainkan contoh penerapannya.",
+      "items": []
+    },
+    {
+      "heading": "Yang perlu Anda ketahui",
+      "body": "Makalah itu menguji model tahun 2023, dan yang dibandingkan adalah jawaban atas pertanyaan umum, bukan lembar informasi rumah sakit. Pada layanan AI yang Anda pakai sekarang, besarnya pengaruh bisa berbeda. Terpilih dua kali juga tidak berarti isinya benar. Bila jawabannya berbeda, lebih baik tunjukkan kedua versi kepada rekan kerja atau calon pembacanya. Jangan menempelkan tulisan yang memuat nama atau nomor rekam medis pasien, dan periksa dulu aturan perlindungan informasi di rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Zheng dkk., 'Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena', bagian 3.3 dan 3.4 (arXiv 2306.05685) https://arxiv.org/abs/2306.05685",
+        "Tanggal pemeriksaan sumber: 26 Desember 2026"
+      ]
+    },
+    {
+      "heading": "TIP 36 —Meminta AI menilai tulisan? Jangan bilang itu tulisan Anda",
       "body": "Jika Anda lebih dulu menyebut siapa penulisnya atau apakah Anda menyukainya, penilaian AI bisa condong ke arah itu.",
       "items": []
     },
