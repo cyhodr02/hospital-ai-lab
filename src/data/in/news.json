@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:17:39.555Z",
+  "updatedAt": "2026-12-26T06:12:39.386Z",
   "source": "ET HealthWorld · Express Healthcare · Medical Dialogues · The Economic Times · The Hindu · The Indian Express",
   "items": [
     {
@@ -19,6 +19,20 @@
       "link": "https://yourstory.com/2026/12/gabit-launches-new-health-and-fitness-wearable-gabit-band",
       "source": "YourStory",
       "pubDate": "2026-12-23T06:43:11.000Z"
+    },
+    {
+      "title": "Healthcare gets ready for the DPDP Act",
+      "link": "https://www.expresshealthcare.in/news/healthcare-gets-ready-for-the-dpdp-act/456336/",
+      "source": "Express Healthcare",
+      "pubDate": "2026-12-23T05:46:29.000Z",
+      "tier": "B"
+    },
+    {
+      "title": "Centre attributes rise in medical device adverse events to better reporting",
+      "link": "https://health.economictimes.indiatimes.com/news/policy/centre-attributes-rise-in-medical-device-adverse-events-to-better-reporting/136966999",
+      "source": "ET HealthWorld",
+      "pubDate": "2026-12-23T02:09:37.000Z",
+      "tier": "B"
     },
     {
       "title": "5C Network launches Bionic Academy to train India’s next-generation AI-native healthcare workforce",
