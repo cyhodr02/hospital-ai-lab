@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T07:33:14.138Z",
-  "source": "Медвестник · Vademecum · Российская газета · CNews · Ведомости",
+  "updatedAt": "2026-12-27T09:12:31.513Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "Guardian: Нейросети меняют безопасные медицинские рекомендации на опасные",
@@ -811,12 +811,6 @@
       "link": "https://habr.com/ru/articles/1113422/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113422",
       "source": "Хабр",
       "pubDate": "2026-11-27T20:48:50.000Z"
-    },
-    {
-      "title": "ИИ-модель для диагностики фарингита может снизить частоту назначений антибиотиков",
-      "link": "https://www.vademec.ru/news/2026/11/27/ii-model-dlya-diagnostiki-faringita-mozhet-snizit-chastotu-naznacheniy-antibiotikov/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-27T09:00:00.000Z"
     }
   ]
 }
