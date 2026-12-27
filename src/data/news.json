@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2026-12-27T20:44:27.851Z",
-  "source": "메디칼타임즈·병원신문",
+  "updatedAt": "2026-12-27T21:41:57.990Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "심평원 2027년 조직개편, 무엇이 달라지나?…‘A to Z’",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=254730",
+      "source": "병원신문",
+      "pubDate": "2026-12-28T06:00:00.000Z",
+      "popular": true,
+      "rank": 5
+    },
+    {
+      "title": "의료혁신추진단, 국민 의제에 '의약품·의료기기 국산화' 심는다",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425172",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-28T05:59:00.000Z"
+    },
     {
       "title": "영토 넓힌 K의료 AI 글로벌 빅테크 공세에 진검승부 예고",
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172724",
@@ -6379,18 +6393,6 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550734",
       "source": "약사공론",
       "pubDate": "2026-12-07T05:49:00.000Z"
-    },
-    {
-      "title": "\"속도·효율성 쑥\"…AI기업과 손잡는 제약바이오",
-      "link": "https://www.newsis.com/view/NISX20261207_0003898679",
-      "source": "뉴시스",
-      "pubDate": "2026-12-07T05:30:00.000Z"
-    },
-    {
-      "title": "\"美 병실 공략\"…로킷헬스케어, 의료AI 확대한다",
-      "link": "https://www.newsis.com/view/NISX20261207_0003898222",
-      "source": "뉴시스",
-      "pubDate": "2026-12-07T04:34:00.000Z"
     }
   ]
 }
