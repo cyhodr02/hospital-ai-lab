@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-27T07:40:31.285Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · 自由時報 · 醫療新聞網 · ETtoday · 經濟日報",
+  "updatedAt": "2026-12-27T10:20:36.118Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · 自由時報 · ETtoday · 經濟日報 · 醫療新聞網",
   "items": [
+    {
+      "title": "慢性病患者「久病成良醫」，自己開發穿戴裝置 Juno Band 用語音記錄症狀",
+      "link": "https://technews.tw/2026/12/27/an-oxford-genomic-medicine-grad-couldnt-figure-out-his-own-disabling-illness-so-he-built-the-wearable-he-needed/",
+      "source": "科技新報",
+      "pubDate": "2026-12-27T08:30:00.000Z"
+    },
     {
       "title": "AI攻擊央行、減重藥衝擊食品業 Syz列2027年意外情境",
       "link": "https://news.ltn.com.tw/news/world/breakingnews/5685020",
@@ -1693,12 +1699,6 @@
       "link": "https://ec.ltn.com.tw/article/breakingnews/5655808",
       "source": "自由時報",
       "pubDate": "2026-11-27T13:11:03.000Z"
-    },
-    {
-      "title": "衛福部表揚115年社研卓越獲獎醫療財團法人 結合醫療創新、人才培育與社會公益守護民眾健康",
-      "link": "https://www.mohw.gov.tw/cp-16-88620-1.html",
-      "source": "衛生福利部",
-      "pubDate": "2026-11-27T08:18:00.000Z"
     }
   ]
 }
