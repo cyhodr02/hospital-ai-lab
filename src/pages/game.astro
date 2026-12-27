@@ -8,7 +8,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   title="알림 정리 대결 게임"
   description="쌓이는 병원 알림을 네 가지로 빠르게 분류하는 1분 30초 대결 게임입니다. 컴퓨터 또는 옆 사람과 겨뤄 보세요."
 >
-  <div class="nq">
+  <div class="container nq">
     <h1>알림 정리 대결</h1>
     <p>
       알림 카드가 계속 쌓입니다. <strong>맨 아래 카드</strong>와 같은 모양의 버튼을 눌러 치우세요.
@@ -16,7 +16,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       90초를 버티면 더 많이 치운 쪽이 이깁니다. 틀리면 내 카드가 한 장 늘어납니다.
     </p>
 
-    <div class="nq-setup">
+    <div class="nq-setup" id="nq-setup">
       <label>상대
         <select id="nq-mode">
           <option value="easy">컴퓨터 (쉬움)</option>
@@ -26,7 +26,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         </select>
       </label>
       <button type="button" id="nq-start">시작</button>
-      <span id="nq-time" aria-live="off">90초</span>
+      <span aria-live="off">남은 시간 <b id="nq-time">90초</b></span>
     </div>
 
     <p id="nq-msg" class="nq-msg" role="status">시작을 눌러 주세요.</p>
@@ -107,15 +107,18 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   }
 
   function finish(winner: number | null) {
+    cancelAnimationFrame(frame);
     running = false;
     startBtn.textContent = '다시 하기';
     mode.disabled = false;
     const second = isTwo() ? '2번' : '컴퓨터';
     const first = isTwo() ? '1번' : '나';
-    msg.textContent =
-      winner === null
-        ? `무승부입니다. ${sides[0].score} 대 ${sides[1].score}`
-        : `${winner === 0 ? first : second} 승리! ${sides[0].score} 대 ${sides[1].score}`;
+    // 점수만 적으면 '많이 치웠는데 왜 졌지'가 되므로 끝난 이유를 함께 알린다.
+    const names = [first, second];
+    const full = sides.findIndex((side) => side.queue.length > LIMIT);
+    const why = full < 0 ? '시간 종료' : `${names[full]}의 알림함이 넘쳤습니다`;
+    const result = winner === null ? '무승부' : `${names[winner]} 승리`;
+    msg.textContent = `${result}! ${why}. (치운 알림: ${first} ${sides[0].score}개, ${second} ${sides[1].score}개)`;
   }
 
   function add(p: number, n: number) {
@@ -177,7 +180,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       const [a, b] = sides.map((s) => s.score);
       finish(a === b ? null : a > b ? 0 : 1);
     }
-    if (running) requestAnimationFrame(tick);
+    if (running) frame = requestAnimationFrame(tick);
   }
 
   function reset() {
@@ -199,6 +202,8 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     startBtn.textContent = '처음부터';
     msg.textContent = '맨 아래 카드를 치우세요!';
     startBtn.blur();
+    // 상대 선택줄부터 버튼까지 한 화면에 들어오게 맞춘다.
+    $<HTMLElement>('#nq-setup').scrollIntoView({ block: 'start' });
     const first = [random(), random(), random()];
     sides.forEach((s, p) => {
       s.queue = [...first];
@@ -236,7 +241,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 </script>
 
 <style is:global>
-  .nq-setup { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin: 1rem 0; }
+  .nq-setup { scroll-margin-top: 5.5rem; display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin: 1rem 0; }
   .nq-setup select, .nq-setup button { font: inherit; padding: 0.45rem 0.9rem; border-radius: 8px; border: 1px solid var(--color-border-strong); }
   #nq-start { background: var(--color-primary); color: #fff; border-color: var(--color-primary); cursor: pointer; }
   #nq-time { font-weight: 700; font-variant-numeric: tabular-nums; }
@@ -246,9 +251,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   .nq-board.is-danger { border-color: #c0392b; box-shadow: 0 0 0 2px #c0392b inset; }
   .nq-board h2 { margin: 0; font-size: 1.1rem; }
   .nq-score { margin: 0.25rem 0 0.5rem; font-size: 0.875rem; color: var(--color-muted); }
-  /* 첫 카드가 맨 아래에 오도록 거꾸로 쌓는다. 높이는 11장 분량. */
-  .nq-queue { list-style: none; margin: 0; padding: 0; height: 22rem; display: flex; flex-direction: column-reverse; gap: 2px; overflow: hidden; }
-  .nq-queue li { margin: 0; flex: 0 0 calc(2rem - 2px); display: flex; align-items: center; justify-content: center; border-radius: 6px; color: #fff; font-weight: 700; opacity: 0.6; }
+  /* 첫 카드가 맨 아래에 오도록 거꾸로 쌓는다. 높이는 11장 분량이며, 화면이 낮으면 카드를 얇게 해 버튼이 밀려나지 않게 한다. */
+  .nq { --nq-card: clamp(1.15rem, calc((100vh - 24rem) / 11), 2rem); }
+  .nq-queue { list-style: none; margin: 0; padding: 0; height: calc(var(--nq-card) * 11); display: flex; flex-direction: column-reverse; gap: 2px; overflow: hidden; }
+  .nq-queue li { margin: 0; flex: 0 0 calc(var(--nq-card) - 2px); font-size: min(1rem, calc(var(--nq-card) * 0.62)); line-height: 1; display: flex; align-items: center; justify-content: center; border-radius: 6px; color: #fff; font-weight: 700; opacity: 0.6; }
   .nq-queue li:first-child { opacity: 1; outline: 3px solid var(--color-heading); outline-offset: -3px; }
   .nq-queue li[data-kind='0'], .nq-keys button[data-kind='0'] { background: #b0233a; }
   .nq-queue li[data-kind='1'], .nq-keys button[data-kind='1'] { background: #a15200; }
