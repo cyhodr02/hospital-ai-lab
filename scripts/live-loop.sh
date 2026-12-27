@@ -38,7 +38,7 @@ last_run_age_h() { # <워크플로 파일> → 가장 최근 실행이 몇 시�
   if [ -z "$ts" ]; then echo 999; else echo $(( ($(date +%s) - $(date -d "$ts" +%s)) / 3600 )); fi
 }
 progress_check() {
-  local j done_flag hc hu nc lastday today
+  local j done_flag hc hu lastday today
   j=$(node scripts/portal-progress.mjs 2>/dev/null) || { echo "진행 점검 실패"; return; }
   echo "진행: $j"
   done_flag=$(node -e "const j=JSON.parse(process.argv[1]);console.log(j.done?'1':'0')" "$j")
@@ -58,10 +58,16 @@ progress_check() {
       gh workflow run update-hospitals.yml --repo "$REPO" && echo "규모·인력 수집 실행"
     fi
   fi
-  # 비급여: 심평원 서버 지연으로 자료가 없거나 일부 쪽이 빠졌으면 3시간 간격으로 다시 받는다.
-  nc=$(node -e "const j=JSON.parse(process.argv[1]);console.log(j.npay.complete?'1':'0')" "$j")
-  if [ "$nc" = "0" ] && [ "$(last_run_age_h update-npay.yml)" -ge 3 ]; then
-    gh workflow run update-npay.yml --repo "$REPO" -f force=true && echo "비급여 수집 실행"
+}
+
+# 비급여 진료비: 매일 한국시간 0시에 한 번만 실행한다(2026-12-28, 오너 지시). 매 회차(15분) 확인해 오늘(한국시간) 실행이 없으면 깨운다.
+# 새로 받을지는 update-npay.yml 이 정한다(자료가 없거나 일부 쪽이 빠졌거나 6일이 지났을 때). 실행 기록 조회가 실패하면 중복 실행을 막으려고 건너뛴다.
+npay_daily() {
+  local ts lastday=""
+  ts=$(gh run list --repo "$REPO" --workflow update-npay.yml --limit 1 --json createdAt -q '.[0].createdAt') || return
+  [ -n "$ts" ] && lastday=$(TZ=Asia/Seoul date -d "$ts" +%F)
+  if [ "$lastday" != "$(TZ=Asia/Seoul date +%F)" ]; then
+    gh workflow run update-npay.yml --repo "$REPO" && echo "비급여 수집 실행"
   fi
 }
 
@@ -73,6 +79,7 @@ while true; do
     if node scripts/fetch-beds.mjs "$T/beds.json"; then publish portal-beds "$T/beds.json" "병상가동현황 자동 갱신" || echo "병상 게시 실패"; else echo "병상 수집 실패(이전 자료 유지)"; fi
   fi
   if [ $((n % 4)) -eq 0 ]; then progress_check || true; fi
+  npay_daily || true
   n=$((n + 1))
   now=$(date +%s)
   if [ $((now + INTERVAL)) -ge $((START + RUN_SECONDS)) ]; then break; fi
