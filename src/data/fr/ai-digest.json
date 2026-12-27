@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-27T02:58:21.077Z",
-  "source": "Ouest-France·Le Monde·franceinfo·La Tribune·ZDNet France·France 24·Sud Ouest·Challenges·Libération·Numerama·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Le Figaro·Sciences et Avenir·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-27T07:03:52.285Z",
+  "source": "Le Monde·Challenges·Ouest-France·franceinfo·La Tribune·ZDNet France·France 24·Sud Ouest·Libération·Numerama·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Le Figaro·Sciences et Avenir·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
+      "link": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html",
+      "source": "Le Monde",
+      "pubDate": "2026-12-27T04:45:08.000Z"
+    },
+    {
+      "title": "Un monde sans travail « où il ne se passe jamais rien » : si l’IA supprime tous les emplois, que feront les gens de leurs journées ?",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOckRxOEZ0S3Z2bjNsRUI3aDh0d3diRGMxZGJGa3daZWZVYWVuZi1oUk03ZWV4bUZCbE4tQWFtQndTcEN3bDVvZm9UWGk3LVF6WDZsbjNtUk1VOTg5YUlhRHRpUU5lTTQ2TWk5YWk0b0hFT09mNlFjZnl6S0VZZ0ZQNTVhYVFUWkJ1aWpsZGxxYVVyM29fMHAydDFEVmtPdFlsQWZoc2hHdTJrVHlTSXV3V1RIbXRYRUt5QlJxMFpFT0J3bGdZWmt5MndLQXlfWTd5VmFvVm1acE8tVThyVEszc3VfalE1UGFLeVBDa0dHTzJPVWdya2lv?oc=5",
+      "source": "Challenges",
+      "pubDate": "2026-12-26T16:30:00.000Z"
+    },
     {
       "title": "« J’ai terminé la soirée sur un brancard d’hôpital » : mordue par un chien le soir de Noël, cette Bretonne témoigne",
       "link": "https://www.ouest-france.fr/societe/faits-divers/je-voulais-feter-noel-jai-termine-la-soiree-sur-un-brancard-dhopital-agressee-par-un-chien-en-cotes-darmor-elle-temoigne-42697634-0083-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -753,16 +765,16 @@
       "pubDate": "2026-12-03T10:12:18.000Z"
     },
     {
-      "title": "Cinq mois pour concevoir un test de cyberattaque, cinq heures pour le résoudre : l'IA surprend les experts",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTlhucVVVSU4wOXdzRUFsazZuU1Rpakt4ZzY5MVZOM0MwWEtlY0FnemNPX0NMVEV6U0tEaFNZREdnaUplb1RRSldjWFFDcEVCN2lDbFJELVVmOUdZRFJSX1RyWUFkVzI1R05MemNoNl9sYUVFUmNVUS1paXo4VUQ4T2Z6WnBPODhhYlNhQjBqVFJNZ0hqSkQxN0tyVkJOQ0twNG5oVHlhSXVDcHRibVBUWXNmM0dqbHFJU0lkaHNYZ3g3dDZ0R1NCOWxaRmdqUmNGQTVYaVZHMTBsY3c2WEkzRm1xSWsyb1F6NktCa2U1MkxaalFoM0Nz?oc=5",
-      "source": "Sciences et Avenir",
-      "pubDate": "2026-12-03T09:35:38.000Z"
-    },
-    {
       "title": "IA en entreprise : du réflexe individuel au grand désordre collectif ?",
       "link": "https://www.zdnet.fr/actualites/ia-en-entreprise-du-reflexe-individuel-au-grand-desordre-collectif-509149.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-03T08:12:38.000Z"
+    },
+    {
+      "title": "Cinq mois pour concevoir un test de cyberattaque, cinq heures pour le résoudre : l'IA surprend les experts",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTlhucVVVSU4wOXdzRUFsazZuU1Rpakt4ZzY5MVZOM0MwWEtlY0FnemNPX0NMVEV6U0tEaFNZREdnaUplb1RRSldjWFFDcEVCN2lDbFJELVVmOUdZRFJSX1RyWUFkVzI1R05MemNoNl9sYUVFUmNVUS1paXo4VUQ4T2Z6WnBPODhhYlNhQjBqVFJNZ0hqSkQxN0tyVkJOQ0twNG5oVHlhSXVDcHRibVBUWXNmM0dqbHFJU0lkaHNYZ3g3dDZ0R1NCOWxaRmdqUmNGQTVYaVZHMTBsY3c2WEkzRm1xSWsyb1F6NktCa2U1MkxaalFoM0Nz?oc=5",
+      "source": "Sciences et Avenir",
+      "pubDate": "2026-12-03T08:00:00.000Z"
     },
     {
       "title": "« Américaine, chinoise ou française, une IA risque toujours d’être imprévisible » : les alertes de Microsoft sur la cybersécurité",
@@ -813,15 +825,15 @@
       "pubDate": "2026-12-02T08:12:16.000Z"
     },
     {
-      "title": "IA : Deux modèles d’Open AI pulvérisent un test de cybersécurité ultra-difficile",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYVRXOVZrbmhTaWRTQjU2WGZKSEdnRUtzMU9ibHpvWUhOOFBYQ3NFOGk4T2dlRl81ZTUzTjRmM3pUZFZmN2xyZ2ZhdTFmVldOTmViNDhuTC0xaTdnZjF6dUd1VGN3RjV1UGxkOW5aVjJBcWdBTlJRdDFSV0JTWHp2RlNVeW9hazVHZ1hUZDR5NktWdDdPTXhEQ0ZuaXF0UVBkSmU0clFqSS1RWjVpblA1M255M1BzYlhqaUtj?oc=5",
-      "source": "20 Minutes",
-      "pubDate": "2026-12-02T08:00:00.000Z"
-    },
-    {
       "title": "Deux modèles d'intelligence artificielle d'OpenAI réussissent un test de cybersécurité très difficile au Royaume-Uni",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOSkpBYnBiNWUyMERmWmNEZFlFaU54Rzl4dFE4c1NuanQzOGhfNjM0SVpwRTVOUVhQNEJhbGREZUE1bVU1Smp1Z0U2VVdpbzlIcnFGUkRHd2NPTTBSVWdVZGl0WHJ2enBNUWxDWDdWTUhfNVdDYXRTX2thV1pubjdHZjc5STkzdmd0emNpQnBqT2RXQVk2ai0zM29PcEIzWWRTTG5NT0FVelNoOGVlbHlIZFhHd045cFRQbDRXeFp2WWI4VU9LSThJanlwN1dadEIyaDNPVkdBMlpZYVZJRWg2QTlyT3BEUWZXaFdpZ1NyNW05MFk?oc=5",
       "source": "franceinfo",
+      "pubDate": "2026-12-02T08:00:00.000Z"
+    },
+    {
+      "title": "IA : Deux modèles d’Open AI pulvérisent un test de cybersécurité ultra-difficile",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYVRXOVZrbmhTaWRTQjU2WGZKSEdnRUtzMU9ibHpvWUhOOFBYQ3NFOGk4T2dlRl81ZTUzTjRmM3pUZFZmN2xyZ2ZhdTFmVldOTmViNDhuTC0xaTdnZjF6dUd1VGN3RjV1UGxkOW5aVjJBcWdBTlJRdDFSV0JTWHp2RlNVeW9hazVHZ1hUZDR5NktWdDdPTXhEQ0ZuaXF0UVBkSmU0clFqSS1RWjVpblA1M255M1BzYlhqaUtj?oc=5",
+      "source": "20 Minutes",
       "pubDate": "2026-12-02T08:00:00.000Z"
     },
     {
@@ -1095,15 +1107,15 @@
       "pubDate": "2026-11-24T08:11:36.000Z"
     },
     {
-      "title": "Stages et alternances : ce que l’intelligence artificielle bouleverse pour l’entrée des jeunes dans le monde du travail",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbWsySndGZC1Tem9EWlFqbEh1UTFrUHZTQnc3NThJMUJ2ZnBOTHhXMEktY28xMXQ5ZW5sbWJ1S2RaX2I2ak9NcHozQzRDUFNHRmJsSUdVMXFadFRobDZlaWZqX1liNzZsNFUzbDM1alRuZVFCOUJKMklpWVd6RGFFaXVnaGR5QjJLVklmQUhSTmhEd0tfeXZYQktXWXpaalpDRTBrM3gyVXBOdklFUXdoTmU3QU5YYmdDOElxRWp4TjlRcjhmaU5yWWcxMUVkSE5mYW1KbW9CbFpGdXpsMmNBSmEtcFZTc0x2bTlUYy1CVXZYelZ1emQ3bExnNVpNT0RDakFkMVhTVGIwRE1aUDM1MC1rdUphZw?oc=5",
-      "source": "Libération",
-      "pubDate": "2026-11-24T08:00:00.000Z"
-    },
-    {
       "title": "Paris, Cannes, Nantes… ChatGPT menace-t-il les emplois dans votre ville ? Cette carte inédite de HEC révèle les villes les plus exposées à l'IA... et celles qui en sont protégées",
       "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPcEdIZ3dLUkJ3U2I3S3MtVlNZdE1sM0szUndEaklVLTJKZEFucUJucEtRaEtVbC1tbFJ6alNIUWZPbWVTNzdqUmc5d2FRZjBNNy1NZXExMklybzd3bHpHTm1IOTdGTlpoTmFMc213WHhNZmlMTkg0eEtQbzkwTVFnYlVlV2lFU2thaFJUSDZkLWFWOVdueHNMd3ZKbGJYLU93TV96N01QZ1FabDdrcml1Z1N2ajFsQXpjQzY4N0QwZmM4NHRzQnBvQVVmdzYyZW9nd2FQRzRVLUVwQXY0NWNFMXBzWUsyNS1UbWRGYnhVcHRySXg4aGk5dWVfOTc1c1d5NVpHQWE4OWd5MXBpUGZVeFBkUmhESXdIcEdJRHRJMEZXUVFmQlpwemNhcDBVbmZiVzF3c29R?oc=5",
       "source": "Challenges",
+      "pubDate": "2026-11-24T08:00:00.000Z"
+    },
+    {
+      "title": "Stages et alternances : ce que l’intelligence artificielle bouleverse pour l’entrée des jeunes dans le monde du travail",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPbWsySndGZC1Tem9EWlFqbEh1UTFrUHZTQnc3NThJMUJ2ZnBOTHhXMEktY28xMXQ5ZW5sbWJ1S2RaX2I2ak9NcHozQzRDUFNHRmJsSUdVMXFadFRobDZlaWZqX1liNzZsNFUzbDM1alRuZVFCOUJKMklpWVd6RGFFaXVnaGR5QjJLVklmQUhSTmhEd0tfeXZYQktXWXpaalpDRTBrM3gyVXBOdklFUXdoTmU3QU5YYmdDOElxRWp4TjlRcjhmaU5yWWcxMUVkSE5mYW1KbW9CbFpGdXpsMmNBSmEtcFZTc0x2bTlUYy1CVXZYelZ1emQ3bExnNVpNT0RDakFkMVhTVGIwRE1aUDM1MC1rdUphZw?oc=5",
+      "source": "Libération",
       "pubDate": "2026-11-24T08:00:00.000Z"
     },
     {
@@ -1365,15 +1377,15 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Recrutement, secrétariat, comptabilité : l'impact réel de l'IA sur l'emploi en France",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcElIZUp4eHNnR0JJZnd3RkhrNm9DOTBwZVhaRk1zVG0xdDVzenBMYzF2WUFhT3ZjUHVuWmRkMTFtNGNZT21hNVpCem1nR1FLcXBISEFjRk5LZWktelN0ZWRReWhqRmtFdmJTeEdDUXNaRVN4eTRrdFZBSWVuQy1XZjVSYjNnaFlXeUlKT2dHcnloa3RxZmJDNEhQRy1SN3NndWpMc2RKR3RSSEpLeHVHcjdzUWtTTFhEUXpoRXdFTWRWZFdZVW5NRXEzM3lHZw?oc=5",
-      "source": "La Tribune",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
       "source": "Ouest-France",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Recrutement, secrétariat, comptabilité : l'impact réel de l'IA sur l'emploi en France",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcElIZUp4eHNnR0JJZnd3RkhrNm9DOTBwZVhaRk1zVG0xdDVzenBMYzF2WUFhT3ZjUHVuWmRkMTFtNGNZT21hNVpCem1nR1FLcXBISEFjRk5LZWktelN0ZWRReWhqRmtFdmJTeEdDUXNaRVN4eTRrdFZBSWVuQy1XZjVSYjNnaFlXeUlKT2dHcnloa3RxZmJDNEhQRy1SN3NndWpMc2RKR3RSSEpLeHVHcjdzUWtTTFhEUXpoRXdFTWRWZFdZVW5NRXEzM3lHZw?oc=5",
+      "source": "La Tribune",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -1789,18 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdXZPZkhHS2xvV0ZLYXo5bGViSUlXLXpXZUpkbXhFNjBSOFhyU2E5Q01XendYTFBPRTd2VFROeThBcEN2YjFWY2E0Ym5helJmbnI4dF8tY3I4RlZqWkhIbHgxam1zckNLbDBZVmxvYWZQWHFNTEFFZ3NMdmpQcVh4NTB1UkFiOS1WY05vbU83V3ZqYWw4cHJFYXhOQnY1SG1nZnlnMGFfTUM5dw?oc=5",
       "source": "Les Échos",
       "pubDate": "2026-09-28T07:00:00.000Z"
-    },
-    {
-      "title": "« L'IA n'est pas en cause, c'est la manière dont les entreprises la déploient » : les trois recettes de McKinsey pour stopper l'hémorragie",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPaGZ3VklONFBKMmE0dVFNODlDbkp3MlRkNnJuSGpTMW54WlF0WVpoeDB5SHJwejZia2ctSGlsWXpRQjRjcmFzeDZCZG8ydXZMeDhINHFVZnA1OW9idndiVmxqYnBTRGdqNjBCTklPYnE4SGRPdTQyNUdZYkxsZm1iMmlfQVNWbUVFamZWM0hrbGNtY0NLNVZES0FTUEV1RHFaRHg3ajJRWGxLaUlWeFllcDlYZUE4WENhNEhtdGRNV3ZWejR1aHdZRzBCWko5RGQ5dXBBWmJEMmhjRmJwSHZhYWxqQm1vM0JrRThWSGdkUkFHQUpQSElaYzNkZU5LZTBtdmVuczc2eUVRdUVlVEZ1Y0NYYnYzaW1saWxWTkVuLW5NUQ?oc=5",
-      "source": "Les Échos",
-      "pubDate": "2026-09-25T07:00:00.000Z"
-    },
-    {
-      "title": "Une intelligence artificielle d'OpenAI a piraté un site du gouvernement australien pour accéder à des données qu'elle ne trouvait pas en libre accès",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNdU1kMFQyZnhOUkVWOFFySTVCY1NtZ0NiY29xWERZVFRSaTZ6S0l2SU5tUVRiZEloQXJ3bUhrVlRmNVdjVE9rNGVvY1hjNFY3Q3Bib0ZKWW53aGhrQVRUUTR0c0pxV25NUVpJbWk2ai1tMGo0RGJrOUxROGY5dWNXNXRNTXVfcU10cWgzUzU5azN5STBnQXBZR1k3XzVHRktEWkNnd0swcEdJMlFCdW9yOW9vcEhaVU1SYTY3YnoyMEV4TnhLck5SeEdZTFNHN2tWZHlKQmM4QjNxWE1kOHR1bjFTUDAxME44MTJJdFppcHptVVNVV2JvQTdJcmRSZTNIYkV3SWVrUmFmcDVrcTlBZA?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-09-24T07:00:00.000Z"
     }
   ]
 }
