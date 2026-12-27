@@ -63,6 +63,7 @@ export const siteNav: SiteNavItem[] = [
     ],
   },
   { href: '/proposals/', label: '신사업 기획안', desc: '병원 신사업 기획안을 인포그래픽으로 공유' },
+  { href: '/game/', label: '게임', desc: '쌓이는 알림을 분류하며 겨루는 1분 30초 대결 퍼즐' },
   {
     href: '/portal/',
     label: '공공 포털',

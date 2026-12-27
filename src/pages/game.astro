@@ -1,0 +1,270 @@
+---
+// '알림 정리 대결' — 연구소 자체 제작 2인 대결 퍼즐(2026-12-27). 외부 게임의 이름·화면·블록·음악을 쓰지 않는다.
+// 점수·기록은 어디에도 저장하거나 보내지 않는다.
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout
+  title="알림 정리 대결 게임"
+  description="쌓이는 병원 알림을 네 가지로 빠르게 분류하는 1분 30초 대결 게임입니다. 컴퓨터 또는 옆 사람과 겨뤄 보세요."
+>
+  <div class="nq">
+    <h1>알림 정리 대결</h1>
+    <p>
+      알림 카드가 계속 쌓입니다. <strong>맨 아래 카드</strong>와 같은 모양의 버튼을 눌러 치우세요.
+      다섯 번 연속으로 맞히면 상대에게 카드 두 장이 넘어갑니다. 카드가 10장을 넘으면 지고,
+      90초를 버티면 더 많이 치운 쪽이 이깁니다. 틀리면 내 카드가 한 장 늘어납니다.
+    </p>
+
+    <div class="nq-setup">
+      <label>상대
+        <select id="nq-mode">
+          <option value="easy">컴퓨터 (쉬움)</option>
+          <option value="normal" selected>컴퓨터 (보통)</option>
+          <option value="hard">컴퓨터 (어려움)</option>
+          <option value="two">옆 사람 (키보드 2인)</option>
+        </select>
+      </label>
+      <button type="button" id="nq-start">시작</button>
+      <span id="nq-time" aria-live="off">90초</span>
+    </div>
+
+    <p id="nq-msg" class="nq-msg" role="status">시작을 눌러 주세요.</p>
+
+    <div class="nq-boards">
+      {[0, 1].map((p) => (
+        <section class="nq-board" data-player={p} aria-label={p === 0 ? '내 알림함' : '상대 알림함'}>
+          <h2 data-name>{p === 0 ? '나' : '컴퓨터'}</h2>
+          <p class="nq-score">치운 알림 <b data-score>0</b> · 연속 <b data-combo>0</b></p>
+          <ol class="nq-queue" data-queue></ol>
+          <div class="nq-keys">
+            <button type="button" data-kind="0"><i aria-hidden="true">●</i>호출<kbd>{p === 0 ? 'A' : 'J'}</kbd></button>
+            <button type="button" data-kind="1"><i aria-hidden="true">▲</i>전달<kbd>{p === 0 ? 'S' : 'K'}</kbd></button>
+            <button type="button" data-kind="2"><i aria-hidden="true">■</i>기록<kbd>{p === 0 ? 'D' : 'L'}</kbd></button>
+            <button type="button" data-kind="3"><i aria-hidden="true">◆</i>해제<kbd>{p === 0 ? 'F' : ';'}</kbd></button>
+          </div>
+        </section>
+      ))}
+    </div>
+
+    <p class="nq-note">놀이용 게임입니다. 실제 병원의 알림 처리 기준이나 업무 지침이 아닙니다.</p>
+  </div>
+</BaseLayout>
+
+<script>
+  const KINDS = [
+    { mark: '●', name: '호출' },
+    { mark: '▲', name: '전달' },
+    { mark: '■', name: '기록' },
+    { mark: '◆', name: '해제' },
+  ];
+  const LIMIT = 10;
+  const DURATION = 90;
+  // 컴퓨터가 카드 하나를 처리하는 간격(초)과 틀릴 확률
+  const CPU: Record<string, { pace: number; miss: number }> = {
+    easy: { pace: 1.3, miss: 0.1 },
+    normal: { pace: 0.95, miss: 0.06 },
+    hard: { pace: 0.7, miss: 0.03 },
+  };
+  const KEYS: Record<string, [number, number]> = {
+    KeyA: [0, 0], KeyS: [0, 1], KeyD: [0, 2], KeyF: [0, 3],
+    KeyJ: [1, 0], KeyK: [1, 1], KeyL: [1, 2], Semicolon: [1, 3],
+  };
+
+  const $ = <T extends Element>(s: string, root: ParentNode = document) => root.querySelector(s) as T;
+  const mode = $<HTMLSelectElement>('#nq-mode');
+  const startBtn = $<HTMLButtonElement>('#nq-start');
+  const timeEl = $<HTMLElement>('#nq-time');
+  const msg = $<HTMLElement>('#nq-msg');
+  const boards = Array.from(document.querySelectorAll<HTMLElement>('.nq-board'));
+
+  type Side = { queue: number[]; score: number; combo: number; lock: number };
+  let sides: Side[] = [];
+  let running = false;
+  let elapsed = 0;
+  let spawn = 0;
+  let cpuWait = 0;
+  let last = 0;
+
+  const random = () => Math.floor(Math.random() * KINDS.length);
+  const isTwo = () => mode.value === 'two';
+
+  function draw(p: number) {
+    const s = sides[p];
+    const board = boards[p];
+    const list = $<HTMLOListElement>('[data-queue]', board);
+    list.replaceChildren(
+      ...s.queue.map((k) => {
+        const li = document.createElement('li');
+        li.dataset.kind = String(k);
+        li.textContent = `${KINDS[k].mark} ${KINDS[k].name}`;
+        return li;
+      }),
+    );
+    $<HTMLElement>('[data-score]', board).textContent = String(s.score);
+    $<HTMLElement>('[data-combo]', board).textContent = String(s.combo);
+    board.classList.toggle('is-danger', s.queue.length >= LIMIT - 2);
+  }
+
+  function finish(winner: number | null) {
+    running = false;
+    startBtn.textContent = '다시 하기';
+    mode.disabled = false;
+    const second = isTwo() ? '2번' : '컴퓨터';
+    const first = isTwo() ? '1번' : '나';
+    msg.textContent =
+      winner === null
+        ? `무승부입니다. ${sides[0].score} 대 ${sides[1].score}`
+        : `${winner === 0 ? first : second} 승리! ${sides[0].score} 대 ${sides[1].score}`;
+  }
+
+  function add(p: number, n: number) {
+    for (let i = 0; i < n; i++) sides[p].queue.push(random());
+    draw(p);
+    if (running && sides[p].queue.length > LIMIT) finish(1 - p);
+  }
+
+  function act(p: number, kind: number) {
+    const s = sides[p];
+    if (!running || s.lock > 0 || !s.queue.length) return;
+    if (s.queue[0] === kind) {
+      s.queue.shift();
+      s.score += 1;
+      s.combo += 1;
+      draw(p);
+      if (s.combo % 5 === 0) add(1 - p, 2);
+    } else {
+      s.combo = 0;
+      s.lock = 0.4;
+      add(p, 1);
+    }
+  }
+
+  function tick(now: number) {
+    if (!running) return;
+    // 다른 탭에 갔다 오면 그동안의 시간은 세지 않는다.
+    const dt = Math.min((now - last) / 1000, 0.1);
+    last = now;
+    elapsed += dt;
+    sides.forEach((s) => (s.lock = Math.max(0, s.lock - dt)));
+
+    spawn -= dt;
+    if (spawn <= 0) {
+      // 시간이 갈수록 빨라진다: 1.5초 → 0.65초
+      spawn = 1.5 - 0.85 * Math.min(elapsed / DURATION, 1);
+      const kind = random();
+      sides.forEach((s, p) => {
+        s.queue.push(kind);
+        draw(p);
+      });
+      const over = sides.map((s) => s.queue.length > LIMIT);
+      if (over[0] || over[1]) finish(over[0] && over[1] ? null : over[0] ? 1 : 0);
+    }
+
+    const cpu = CPU[mode.value];
+    if (running && cpu) {
+      cpuWait -= dt;
+      if (cpuWait <= 0 && sides[1].queue.length) {
+        cpuWait = cpu.pace * (0.8 + Math.random() * 0.4);
+        const head = sides[1].queue[0];
+        act(1, Math.random() < cpu.miss ? (head + 1) % KINDS.length : head);
+      }
+    }
+
+    const left = Math.max(0, DURATION - elapsed);
+    timeEl.textContent = `${Math.ceil(left)}초`;
+    if (running && left === 0) {
+      const [a, b] = sides.map((s) => s.score);
+      finish(a === b ? null : a > b ? 0 : 1);
+    }
+    if (running) requestAnimationFrame(tick);
+  }
+
+  function reset() {
+    sides = [0, 1].map(() => ({ queue: [], score: 0, combo: 0, lock: 0 }));
+    elapsed = 0;
+    spawn = 0.6;
+    cpuWait = 1.2;
+    timeEl.textContent = `${DURATION}초`;
+    $<HTMLElement>('[data-name]', boards[0]).textContent = isTwo() ? '1번' : '나';
+    $<HTMLElement>('[data-name]', boards[1]).textContent = isTwo() ? '2번' : '컴퓨터';
+    boards[1].classList.toggle('is-cpu', !isTwo());
+    boards.forEach((_, p) => draw(p));
+  }
+
+  startBtn.addEventListener('click', () => {
+    reset();
+    running = true;
+    mode.disabled = true;
+    startBtn.textContent = '처음부터';
+    msg.textContent = '맨 아래 카드를 치우세요!';
+    startBtn.blur();
+    const first = [random(), random(), random()];
+    sides.forEach((s, p) => {
+      s.queue = [...first];
+      draw(p);
+    });
+    last = performance.now();
+    // 이전 판의 반복이 남아 있으면 겹치지 않게 한 프레임 뒤에 하나만 돌린다.
+    cancelAnimationFrame(frame);
+    frame = requestAnimationFrame(tick);
+  });
+  let frame = 0;
+
+  mode.addEventListener('change', reset);
+
+  boards.forEach((board, p) => {
+    board.querySelectorAll<HTMLButtonElement>('button[data-kind]').forEach((b) => {
+      b.addEventListener('click', () => {
+        if (p === 1 && !isTwo()) return;
+        act(p, Number(b.dataset.kind));
+      });
+    });
+  });
+
+  // e.code를 써서 한글 입력 상태에서도 같은 자리의 키가 동작한다.
+  document.addEventListener('keydown', (e) => {
+    const hit = KEYS[e.code];
+    if (!hit || !running || e.repeat || e.ctrlKey || e.metaKey || e.altKey) return;
+    const [p, kind] = hit;
+    if (p === 1 && !isTwo()) return;
+    e.preventDefault();
+    act(p, kind);
+  });
+
+  reset();
+</script>
+
+<style is:global>
+  .nq-setup { display: flex; flex-wrap: wrap; gap: 0.75rem; align-items: center; margin: 1rem 0; }
+  .nq-setup select, .nq-setup button { font: inherit; padding: 0.45rem 0.9rem; border-radius: 8px; border: 1px solid var(--color-border-strong); }
+  #nq-start { background: var(--color-primary); color: #fff; border-color: var(--color-primary); cursor: pointer; }
+  #nq-time { font-weight: 700; font-variant-numeric: tabular-nums; }
+  .nq-msg { font-weight: 700; font-size: 1.1rem; min-height: 1.6em; }
+  .nq-boards { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+  .nq-board { border: 1px solid var(--color-border); border-radius: 12px; padding: 0.75rem; background: var(--color-surface); min-width: 0; }
+  .nq-board.is-danger { border-color: #c0392b; box-shadow: 0 0 0 2px #c0392b inset; }
+  .nq-board h2 { margin: 0; font-size: 1.1rem; }
+  .nq-score { margin: 0.25rem 0 0.5rem; font-size: 0.875rem; color: var(--color-muted); }
+  /* 첫 카드가 맨 아래에 오도록 거꾸로 쌓는다. 높이는 11장 분량. */
+  .nq-queue { list-style: none; margin: 0; padding: 0; height: 22rem; display: flex; flex-direction: column-reverse; gap: 2px; overflow: hidden; }
+  .nq-queue li { margin: 0; flex: 0 0 calc(2rem - 2px); display: flex; align-items: center; justify-content: center; border-radius: 6px; color: #fff; font-weight: 700; opacity: 0.6; }
+  .nq-queue li:first-child { opacity: 1; outline: 3px solid var(--color-heading); outline-offset: -3px; }
+  .nq-queue li[data-kind='0'], .nq-keys button[data-kind='0'] { background: #b0233a; }
+  .nq-queue li[data-kind='1'], .nq-keys button[data-kind='1'] { background: #a15200; }
+  .nq-queue li[data-kind='2'], .nq-keys button[data-kind='2'] { background: #0b5394; }
+  .nq-queue li[data-kind='3'], .nq-keys button[data-kind='3'] { background: #0a6e4b; }
+  .nq-keys { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; margin-top: 0.5rem; }
+  .nq-keys button { font: inherit; font-size: 0.8rem; color: #fff; border: 0; border-radius: 8px; padding: 0.5rem 0; cursor: pointer; display: flex; flex-direction: column; align-items: center; touch-action: manipulation; user-select: none; }
+  .nq-keys button i { font-style: normal; font-size: 1.2rem; }
+  .nq-keys kbd { font-size: 0.7rem; opacity: 0.85; }
+  .nq-board.is-cpu .nq-keys { visibility: hidden; }
+  .nq-note { font-size: 0.875rem; color: var(--color-muted); }
+  @media (max-width: 600px) {
+    .nq-boards { grid-template-columns: 1fr 6rem; gap: 0.5rem; }
+    .nq-board { padding: 0.5rem; }
+    .nq-board.is-cpu .nq-keys { display: none; }
+    .nq-keys kbd { display: none; }
+    .nq-board:last-child .nq-keys { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
