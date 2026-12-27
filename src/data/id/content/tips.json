@@ -7,7 +7,38 @@
   },
   "sections": [
     {
-      "heading": "TIP 38 — AI merapikan pengumuman? Periksa perubahannya dengan fitur Bandingkan di Word",
+      "heading": "TIP 39 — Sebelum menekan 👍 atau 👎 pada jawaban AI, lihat lagi percakapan di atasnya",
+      "body": "Satu tombol bisa mengirim lebih dari sekadar jawaban terakhir.",
+      "items": []
+    },
+    {
+      "heading": "Saat ingin menekan tombol tidak suka",
+      "body": "Anda bolak-balik meminta AI merapikan pengumuman atau catatan kerja, lalu muncul jawaban yang keliru dan tombol tidak suka pun ditekan. Tombolnya melekat pada satu jawaban, tetapi yang terkirim bisa lebih banyak. Menurut Anthropic, pembuat Claude, saat Anda memberi umpan balik dengan jempol, seluruh percakapan terkait disimpan hingga 5 tahun, dipisahkan dari ID pengguna, dan dapat dipakai untuk melatih model sejauh diizinkan hukum. Google menjelaskan bahwa umpan balik di aplikasi Gemini mencakup lampiran dan percakapan terkait, ditinjau oleh tim terlatih, dan yang sudah ditinjau disimpan hingga 3 tahun terpisah dari akun Anda.",
+      "items": []
+    },
+    {
+      "heading": "Solusinya: gulir ke atas dulu",
+      "body": "Jika ada nama rekan atau pasien, isi rapat internal, atau dokumen yang tidak boleh keluar, jangan tekan tombolnya. Jika tujuan Anda hanya memperbaiki kesalahan, tuliskan saja di kolom percakapan. Kalimat berikut adalah contoh untuk pekerjaan sehari-hari; ganti bagian dalam kurung saja.",
+      "items": [
+        "Di jawaban terakhir, bagian (yang salah) keliru. Perbaiki bagian itu saja berdasarkan (informasi yang benar)."
+      ]
+    },
+    {
+      "heading": "Yang perlu diketahui",
+      "body": "Penjelasan ini berdasarkan layanan perorangan dari kedua perusahaan. Akun kerja yang dikontrak rumah sakit bisa memiliki ketentuan lain, dan masa simpan maupun syaratnya bisa berubah. Tidak menekan tombol bukan berarti percakapan tidak disimpan. Jangan memasukkan nama atau nomor rekam medis pasien ke AI, dan periksa dulu aturan perlindungan informasi di rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Anthropic Privacy Center, Is my data used for model training? (bahasa Inggris) https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training",
+        "Google, Pusat Privasi Aplikasi Gemini https://support.google.com/gemini/answer/13594961",
+        "Sumber diperiksa: 28 Desember 2026"
+      ]
+    },
+    {
+      "heading": "TIP 38 —AI merapikan pengumuman? Periksa perubahannya dengan fitur Bandingkan di Word",
       "body": "Anda tidak perlu membaca dua teks bergantian: Word menampilkan perbedaannya di dokumen baru.",
       "items": []
     },

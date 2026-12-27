@@ -2754,4 +2754,92 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 39,
+    title: 'AI 답에 👍👎를 누르기 전에, 위의 대화부터 훑어보세요',
+    hook: '버튼 하나로 마지막 답만 전해지는 것이 아닐 수 있습니다. 관련 대화가 함께 보관됩니다',
+    fullTitle: 'AI 답변에 좋아요·싫어요를 누르면 대화가 얼마나 보관되는지와 누르기 전에 확인할 점',
+    groups: [],
+    story: [
+      {
+        heading: '“이 답은 틀렸네” 하고 👎를 누르는 순간',
+        paragraphs: [
+          '회의 안내문이나 업무 메모를 AI와 몇 번 주고받다가 엉뚱한 답이 나오면 무심코 싫어요 버튼을 누르기 쉽습니다. 마음에 든 답에 좋아요를 누르는 것도 마찬가지입니다. 버튼은 답 하나에 붙어 있지만, 전해지는 것은 그 답 하나가 아닐 수 있습니다.',
+          'Claude를 만든 Anthropic의 개인정보 안내는, 좋아요·싫어요로 피드백을 보내면 관련 대화 전체를 최대 5년 동안 보관한다고 설명합니다. 사용자 ID와의 연결은 끊고 쓰며, 법이 허용하는 범위에서 AI 모델 훈련에도 쓸 수 있다고 적혀 있습니다.',
+          '구글의 Gemini 앱 개인정보 안내도 피드백에는 첨부한 내용과 관련 대화가 함께 담기고, 훈련받은 담당자가 검토하며, 검토한 피드백과 관련 대화는 계정과 분리해 최대 3년 보관한다고 설명합니다.',
+        ],
+      },
+      {
+        heading: '해법: 누르기 전에 위로 올려 보기',
+        paragraphs: [
+          '버튼을 누르기 전에 대화를 처음까지 올려 봅니다. 동료나 환자의 이름, 내부 회의 내용, 밖으로 나가면 안 되는 문서가 섞여 있으면 누르지 않습니다.',
+          '답이 틀렸다는 것을 알리고 고쳐 받는 것이 목적이라면, 버튼 대신 대화창에 그대로 적으면 됩니다. 아래 문장은 업무에 맞춰 만든 예시이니 괄호 안만 바꿔 쓰세요.',
+        ],
+        copy: '방금 답에서 (틀린 부분)이 잘못됐습니다. (맞는 내용)을 기준으로 그 부분만 고쳐서 다시 써 주세요.',
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '위 내용은 두 회사의 개인용 서비스 안내를 확인한 것입니다. 병원이 계약한 업무용 계정에는 다른 조건이 적용될 수 있고, 다른 AI 서비스는 각자의 안내를 따로 봐야 합니다. 보관 기간과 조건은 바뀔 수 있습니다.',
+          '버튼을 누르지 않았다고 대화가 남지 않는다는 뜻은 아닙니다. 환자 이름이나 등록번호 같은 정보는 처음부터 AI에 넣지 말고, AI 서비스를 쓰기 전에 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Anthropic 개인정보 센터, 내 데이터가 모델 훈련에 쓰이나요 (영어)', url: 'https://privacy.claude.com/en/articles/10023580-is-my-data-used-for-model-training' },
+      { label: 'Google, Gemini 앱 개인정보 보호 허브', url: 'https://support.google.com/gemini/answer/13594961' },
+    ],
+    checked: '2026-12-28',
+    webtoon: [
+      {
+        caption: '업무 메모를 AI와 여러 번 주고받던 토리 주임',
+        lines: [{ who: 'staff', text: '이번엔 요약해 줘.' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'chats' },
+      },
+      {
+        caption: '꾸며 낸 상황입니다.',
+        lines: [
+          { who: 'bot', text: '다 됐어요! 회의는 금요일이에요.' },
+          { who: 'staff', text: '목요일인데? 싫어요 누를래!' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'mismatch' },
+      },
+      {
+        caption: 'Anthropic(Claude를 만든 회사)은 좋아요·싫어요를 보내면 관련 대화 전체를 최대 5년 보관한다고 안내합니다.',
+        lines: [{ who: 'staff', text: '답 하나만 가는 게 아니었네?' }],
+        scene: { staff: 'surprised', bot: 'unsure', prop: 'longdoc' },
+      },
+      {
+        caption: '구글 Gemini 앱 안내: 피드백과 관련 대화를 담당자가 검토하며, 검토한 것은 최대 3년 보관합니다.',
+        lines: [{ who: 'staff', text: '사람이 볼 수도 있구나.' }],
+        scene: { staff: 'think', bot: 'ready', prop: 'magnify' },
+      },
+      {
+        caption: '누르기 전에 대화를 처음까지 올려 봅니다.',
+        lines: [{ who: 'staff', text: '위에 내부 회의 내용이 있네. 누르지 말자.' }],
+        scene: { staff: 'firm', prop: 'checklist' },
+      },
+      {
+        caption: '틀린 곳은 대화창에 적어 고쳐 받으면 됩니다. 괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '말로 알려 주자!' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: '회의 요일을 목요일로 고쳤습니다. 다른 부분은 그대로입니다.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'dateok' },
+      },
+      {
+        caption: '개인용 서비스 안내 기준입니다. 업무용 계정은 조건이 다를 수 있습니다.',
+        lines: [{ who: 'staff', text: '우리 병원 계정 조건도 확인해야지.' }],
+        scene: { staff: 'think', prop: 'plans' },
+      },
+      {
+        caption: '환자 이름이나 등록번호 같은 정보는 처음부터 넣지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];
