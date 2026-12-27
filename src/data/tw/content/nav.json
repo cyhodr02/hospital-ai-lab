@@ -110,6 +110,11 @@
     "enabled": true
   },
   {
+    "href": "/tw/forms/controlled-drug-report/",
+    "key": "forms",
+    "enabled": true
+  },
+  {
     "href": "/tw/ai-tools/",
     "key": "aiTools",
     "enabled": true

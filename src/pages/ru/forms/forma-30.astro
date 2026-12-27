@@ -1,0 +1,11 @@
+---
+import RuLayout from '../../../layouts/RuLayout.astro';
+import DeadlineForm from '../../../components/DeadlineForm.astro';
+import { deadlineForms } from '../../../data/deadline-forms';
+
+const f = deadlineForms.find((x) => x.slug === 'forma-30')!;
+---
+
+<RuLayout standalone crumb={f.labels.crumb} title={f.title} description={f.description}>
+  <DeadlineForm f={f} />
+</RuLayout>

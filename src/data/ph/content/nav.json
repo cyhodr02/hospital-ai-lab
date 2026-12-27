@@ -120,6 +120,11 @@
     "enabled": true
   },
   {
+    "href": "/ph/forms/philhealth-accreditation-2027/",
+    "key": "forms",
+    "enabled": true
+  },
+  {
     "href": "/ph/ai-tools/",
     "key": "aiTools",
     "enabled": true

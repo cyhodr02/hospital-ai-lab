@@ -115,6 +115,11 @@
     "enabled": true
   },
   {
+    "href": "/en/forms/year-end-osha-hipaa/",
+    "key": "forms",
+    "enabled": true
+  },
+  {
     "href": "/en/ai-tools/",
     "key": "aiTools",
     "enabled": true

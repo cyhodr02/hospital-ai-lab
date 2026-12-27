@@ -115,6 +115,11 @@
     "enabled": true
   },
   {
+    "href": "/ru/forms/forma-30/",
+    "key": "forms",
+    "enabled": true
+  },
+  {
     "href": "/ru/ai-tools/",
     "key": "aiTools",
     "enabled": true

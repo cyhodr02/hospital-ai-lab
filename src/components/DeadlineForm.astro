@@ -1,0 +1,32 @@
+---
+// 마감 서식 본문 (2026-12-27). 판별 틀(Layout)은 각 페이지가 고른다. 내용은 src/data/deadline-forms.ts.
+import XlsxDownload from './XlsxDownload.astro';
+const { f } = Astro.props;
+const l = f.labels;
+---
+
+<article class="container dlf">
+  <h1>{f.title}</h1>
+  <p class="dlf-due">{f.deadline}</p>
+  <p>{f.lead}</p>
+  <XlsxDownload lang={f.lang} slug={f.slug} label={l.download} hint={`${l.meta}${f.who}`} />
+  <p class="dlf-warn">{f.warning}</p>
+  <h2>{l.items}</h2>
+  <ol>
+    {f.tasks.map((t) => (
+      <li><strong>{t.when}</strong> — {t.what}<span>{l.basis}: {t.basis}</span></li>
+    ))}
+  </ol>
+  <h2>{l.sources}</h2>
+  <ul>{f.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.label} ↗</a></li>)}</ul>
+  <p class="dlf-small">{l.checked}: {f.checked}</p>
+</article>
+
+<style>
+  .dlf { padding-block: 1.5rem 3rem; max-width: 52rem; line-height: 1.75; }
+  .dlf li { margin: 0.5rem 0; overflow-wrap: anywhere; }
+  .dlf li span { display: block; font-size: 0.88rem; opacity: 0.75; }
+  .dlf-due { font-weight: 700; font-size: 1.05rem; }
+  .dlf-warn { padding: 0.8rem 1rem; border-left: 4px solid #b45309; }
+  .dlf-small { font-size: 0.85rem; opacity: 0.75; }
+</style>

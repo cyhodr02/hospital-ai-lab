@@ -3,15 +3,15 @@
 import { UI, fileName, sheetOf } from '../utils/checklist-xlsx';
 import { withBase } from '../utils/site';
 
-const { lang, slug } = Astro.props;
+const { lang, slug, label, hint } = Astro.props;
 const s = sheetOf(lang, slug);
 const ui = UI[s.lang];
 const file = fileName(lang, slug);
 ---
 
 <div class="xlsx-get no-print">
-  <a href={withBase(`/checklists/${file}.xlsx`)} download={`${file}.xlsx`}>{ui.button}</a>
-  <p>{ui.hint}</p>
+  <a href={withBase(`/checklists/${file}.xlsx`)} download={`${file}.xlsx`}>{label ?? ui.button}</a>
+  <p>{hint ?? ui.hint}</p>
 </div>
 
 <style>

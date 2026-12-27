@@ -1,0 +1,11 @@
+---
+import TwLayout from '../../../layouts/TwLayout.astro';
+import DeadlineForm from '../../../components/DeadlineForm.astro';
+import { deadlineForms } from '../../../data/deadline-forms';
+
+const f = deadlineForms.find((x) => x.slug === 'controlled-drug-report')!;
+---
+
+<TwLayout standalone crumb={f.labels.crumb} title={f.title} description={f.description}>
+  <DeadlineForm f={f} />
+</TwLayout>

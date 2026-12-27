@@ -1,0 +1,11 @@
+---
+import EnLayout from '../../../layouts/EnLayout.astro';
+import DeadlineForm from '../../../components/DeadlineForm.astro';
+import { deadlineForms } from '../../../data/deadline-forms';
+
+const f = deadlineForms.find((x) => x.slug === 'year-end-osha-hipaa')!;
+---
+
+<EnLayout standalone crumb={f.labels.crumb} title={f.title} description={f.description}>
+  <DeadlineForm f={f} />
+</EnLayout>

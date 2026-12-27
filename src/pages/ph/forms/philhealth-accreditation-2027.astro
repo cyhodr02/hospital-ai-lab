@@ -1,0 +1,11 @@
+---
+import PhLayout from '../../../layouts/PhLayout.astro';
+import DeadlineForm from '../../../components/DeadlineForm.astro';
+import { deadlineForms } from '../../../data/deadline-forms';
+
+const f = deadlineForms.find((x) => x.slug === 'philhealth-accreditation-2027')!;
+---
+
+<PhLayout standalone crumb={f.labels.crumb} title={f.title} description={f.description}>
+  <DeadlineForm f={f} />
+</PhLayout>

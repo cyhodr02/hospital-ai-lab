@@ -1,6 +1,7 @@
 // 언어판 점검표를 엑셀로 내려받게 한다 (2026-12-27, 오너 지시: 다른 언어판도 모두).
 // 내용은 새로 쓰지 않는다. 화면에 이미 있는 점검표(각 판의 *-checklist.astro 의 groups, content/checklist.json)를
 // 빌드할 때 그대로 읽어 파일을 만든다. 그래서 화면을 고치면 파일도 함께 바뀌고, 저장소에 엑셀 파일을 두지 않는다.
+// 1월 마감 서식(src/data/deadline-forms.ts)도 같은 장치로 만든다.
 // 라이브러리 없이 xlsx(XML을 담은 zip, 압축 없음)를 직접 쓴다. 배포 환경이 Node 20이라 CRC32도 직접 계산한다.
 
 type Lang = 'ja' | 'ru' | 'id' | 'tw' | 'en' | 'in' | 'sg' | 'ph' | 'ae' | 'ie' | 'fr';
@@ -80,7 +81,10 @@ export const UI: Record<Lang, Ui> = {
   },
 };
 
+import { deadlineForms } from '../data/deadline-forms';
+
 export interface Sheet {
+  url?: string; deadline?: string;
   lang: Lang; slug: string; title: string; checked?: string;
   third: 'basis' | 'ask' | null;
   rows: { section: string; item: string; third: string }[];
@@ -120,6 +124,11 @@ function fromJson(path: string, data: any): Sheet | null {
 export const sheets: Sheet[] = [
   ...Object.entries(pages).map(([p, s]) => fromPage(p, s)),
   ...Object.entries(adoption).map(([p, d]) => fromJson(p, d)),
+  ...deadlineForms.map((f): Sheet => ({
+    lang: f.lang, slug: f.slug, title: f.title, checked: f.checked, third: 'basis', deadline: f.deadline,
+    url: `https://hospital-ai-lab.com/${f.lang}/forms/${f.slug}/`,
+    rows: f.tasks.map((t) => ({ section: t.when, item: t.what, third: t.basis })),
+  })),
 ].filter((s): s is Sheet => !!s && s.rows.length > 0);
 
 export const fileName = (lang: string, slug: string) => `${lang}-${slug}`;
@@ -128,7 +137,7 @@ export const sheetOf = (lang: string, slug: string) => {
   if (!s) throw new Error(`[checklist-xlsx] ${lang}/${slug} 점검표가 없습니다.`);
   return s;
 };
-const pageUrl = (s: Sheet) => `https://hospital-ai-lab.com/${s.lang}/${s.slug}/`;
+const pageUrl = (s: Sheet) => s.url ?? `https://hospital-ai-lab.com/${s.lang}/${s.slug}/`;
 
 // ── xlsx ────────────────────────────────────────────────
 const esc = (s: string) => s.replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -173,6 +182,7 @@ function guideXml(s: Sheet, ui: Ui) {
   const w = 96;
   const list: [string, number][] = [
     [s.title, 1],
+    ...(s.deadline ? [[`${s.deadline}`, 6] as [string, number], [deadlineForms.find((f) => f.slug === s.slug)!.warning, 0] as [string, number]] : []),
     ...ui.steps.map((t, i): [string, number] => [`${i + 1}. ${t}`, 0]),
     [ui.disclaimer, 0],
     ...(s.checked ? [[`${ui.checked}: ${s.checked}`, 5] as [string, number]] : []),
@@ -191,7 +201,7 @@ function listXml(s: Sheet, ui: Ui) {
   const [done, , na] = ui.options;
   const rows = [
     rowXml(1, [[s.title, 1]], 30),
-    rowXml(2, [[ui.remaining, 6], ['', 6], [{ f: `${s.rows.length}-COUNTIF(${statusCol}${first}:${statusCol}${last},"${done}")-COUNTIF(${statusCol}${first}:${statusCol}${last},"${na}")` }, 6]], 20),
+    rowXml(2, [[ui.remaining, 6], ['', 6], [{ f: `${s.rows.length}-COUNTIF(${statusCol}${first}:${statusCol}${last},"${done}")-COUNTIF(${statusCol}${first}:${statusCol}${last},"${na}")` }, 6], ...(s.deadline ? [['', 0], [s.deadline, 6]] as [Cell, number][] : [])], 20),
     rowXml(3, head.map((h): [Cell, number] => [h, 2]), 26),
     ...s.rows.map((r, i) => {
       const n = Math.max(lines(r.item, 62), lines(r.section, 20), s.third ? lines(r.third, 26) : 1);
@@ -205,7 +215,7 @@ function listXml(s: Sheet, ui: Ui) {
   return sheetXml(
     `<sheetViews><sheetView workbookViewId="0" showGridLines="0" tabSelected="1"><pane ySplit="3" topLeftCell="A4" activePane="bottomLeft" state="frozen"/></sheetView></sheetViews>`
     + `${colsXml(widths)}<sheetData>${rows}</sheetData>`
-    + `<mergeCells count="2"><mergeCell ref="A1:${COLS[head.length - 1]}1"/><mergeCell ref="A2:B2"/></mergeCells>`
+    + `<mergeCells count="${s.deadline ? 3 : 2}"><mergeCell ref="A1:${COLS[head.length - 1]}1"/><mergeCell ref="A2:B2"/>${s.deadline ? `<mergeCell ref="E2:${COLS[head.length - 1]}2"/>` : ''}</mergeCells>`
     + `<dataValidations count="1"><dataValidation type="list" allowBlank="1" sqref="${statusCol}${first}:${statusCol}${last}"><formula1>${esc(`"${ui.options.join(',')}"`)}</formula1></dataValidation></dataValidations>`
     + pageXml(true),
   );
