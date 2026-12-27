@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-27T09:12:31.513Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-27T13:26:15.977Z",
+  "source": "Медвестник · Vademecum · Российская газета · CNews · iXBT · Ведомости",
   "items": [
+    {
+      "title": "В США предложили запретить страховым компаниям отказывать пациентам в лечении на основании решений ИИ",
+      "link": "https://www.ixbt.com/news/2026/12/27/v-ssa-predlozili-zapretit-straxovym-kompaniiam-otkazyvat-pacientam-v-lecenii-na-osnovanii-resenii-ii.html",
+      "source": "iXBT",
+      "pubDate": "2026-12-27T12:49:00.000Z"
+    },
+    {
+      "title": "ИИ повышает спрос не только на чипы: лабораторные макаки в Китае подорожали до $42 тыс.",
+      "link": "https://www.ixbt.com/news/2026/12/27/ii-povysaet-spros-ne-tolko-na-cipy-laboratornye-makaki-v-kitae-podorozali-do-42-tys.html",
+      "source": "iXBT",
+      "pubDate": "2026-12-27T12:31:00.000Z"
+    },
     {
       "title": "Guardian: Нейросети меняют безопасные медицинские рекомендации на опасные",
       "link": "https://rg.ru/2026/12/27/guardian-nejroseti-meniaiut-bezopasnye-medicinskie-rekomendacii-na-opasnye.html",
