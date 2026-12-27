@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T13:26:15.977Z",
-  "source": "Медвестник · Vademecum · Российская газета · CNews · iXBT · Ведомости",
+  "updatedAt": "2026-12-27T21:04:16.496Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "В США предложили запретить страховым компаниям отказывать пациентам в лечении на основании решений ИИ",
@@ -817,12 +817,6 @@
       "link": "https://vademec.ru/news/2026/11/28/ii-v-zdravookhranenii-daydzhest-vademecum-za-23-28-noyabrya-2026-goda/",
       "source": "Vademecum",
       "pubDate": "2026-11-28T05:00:00.000Z"
-    },
-    {
-      "title": "ИИ-стоматолог для Planmeca: от поиска патологий на всей панораме к анализу каждого зуба",
-      "link": "https://habr.com/ru/articles/1113422/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113422",
-      "source": "Хабр",
-      "pubDate": "2026-11-27T20:48:50.000Z"
     }
   ]
 }
