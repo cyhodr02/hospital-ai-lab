@@ -188,5 +188,13 @@
     "sources": [
       "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050022&flno=8"
     ]
+  },
+  {
+    "id": "bingren-bingli-fuben-wen-ai-neng-jujue-ma",
+    "question": "病人說要拿病歷複本去問 AI，醫院可以因此不給嗎？",
+    "answer": "不宜。《醫療法》第71條規定，醫療機構應依其診治之病人要求提供病歷複製本，必要時提供中文病歷摘要，不得無故拖延或拒絕，費用由病人負擔。交付時可以提醒病歷內容敏感，上傳到網路或 AI 服務前先了解該服務如何處理資料。申請人身分或代理權限有疑義時，請洽病歷室與法務。這是一般資訊，不是法律意見。",
+    "sources": [
+      "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020021&flno=71"
+    ]
   }
 ]

@@ -209,5 +209,12 @@
     "sources": [
       "https://www.mhlw.go.jp/stf/newpage_78392.html"
     ]
+  },
+  {
+    "question": "患者向けチャットボットの試験は、質問を一つずつ入れるだけで十分ですか。",
+    "answer": "一問一答だけでは足りないと考えられます。2026年12月にScienceに掲載された研究では、架空の患者を使った会話で、安全な助言が保たれた割合は最初の回答の96%から会話の終わりには17%に下がりました。実際の患者の被害の割合ではありません。承認済みの説明文書がある題材を選び、好みや事情を理由にした言い返しを続けて、どこで回答が変わるかを記録してください。",
+    "sources": [
+      "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
+    ]
   }
 ]

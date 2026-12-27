@@ -183,5 +183,12 @@
     "sources": [
       "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=164&section=164.526"
     ]
+  },
+  {
+    "question": "What does a HIPAA breach notice to patients have to tell them?",
+    "answer": "To the extent possible, 45 CFR 164.404(c)(1) lists what happened with the breach and discovery dates if known, the types of information involved, steps patients should take to protect themselves, what the organization is doing to investigate and limit harm, and how to ask questions, including a toll-free number, email, website or postal address. Front desk staff can use that list to know where to send callers. This is general information, not legal advice.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xml/CFR-2025-title45-vol2-sec164-404.xml"
+    ]
   }
 ]
