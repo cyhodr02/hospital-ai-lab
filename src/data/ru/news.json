@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-27T05:19:36.233Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-27T07:33:14.138Z",
+  "source": "Медвестник · Vademecum · Российская газета · CNews · Ведомости",
   "items": [
+    {
+      "title": "Guardian: Нейросети меняют безопасные медицинские рекомендации на опасные",
+      "link": "https://rg.ru/2026/12/27/guardian-nejroseti-meniaiut-bezopasnye-medicinskie-rekomendacii-na-opasnye.html",
+      "source": "Российская газета",
+      "pubDate": "2026-12-27T07:03:01.000Z"
+    },
     {
       "title": "ИИ в здравоохранении. Дайджест Vademecum за 21–26 декабря 2026 года",
       "link": "https://vademec.ru/news/2026/12/26/ii-v-zdravookhranenii-daydzhest-vademecum-za-21-26-dekabrya-2026-goda/",
@@ -811,12 +817,6 @@
       "link": "https://www.vademec.ru/news/2026/11/27/ii-model-dlya-diagnostiki-faringita-mozhet-snizit-chastotu-naznacheniy-antibiotikov/",
       "source": "Vademecum",
       "pubDate": "2026-11-27T09:00:00.000Z"
-    },
-    {
-      "title": "Созданные с помощью ИИ антительные молекулы для лекарства против Альцгеймера прошли первые лабораторные тесты",
-      "link": "https://www.cnews.ru/news/line/2026-11-27_sozdannye_s_pomoshchyu_ii_antitelnye",
-      "source": "CNews",
-      "pubDate": "2026-11-27T07:29:00.000Z"
     }
   ]
 }
