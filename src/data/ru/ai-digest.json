@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-26T22:42:01.255Z",
+  "updatedAt": "2026-12-27T10:43:37.229Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Самообразование и ИИ",
+      "link": "https://habr.com/ru/articles/1125636/?utm_campaign=1125636&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-27T10:09:05.000Z"
+    },
     {
       "title": "Хватит хоронить профессию: почему ИИ‑агенты 2026 года — это просто новый компилятор",
       "link": "https://habr.com/ru/articles/1125552/?utm_campaign=1125552&utm_source=habrahabr&utm_medium=rss",
@@ -1795,12 +1801,6 @@
       "link": "https://habr.com/ru/companies/pt/articles/1115712/?utm_campaign=1115712&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-15T08:30:17.000Z"
-    },
-    {
-      "title": "Viridian-8B: современная архитектура локальных LLM-моделей",
-      "link": "https://habr.com/ru/companies/sberbank/articles/1112484/?utm_campaign=1112484&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-15T07:55:17.000Z"
     }
   ]
 }
