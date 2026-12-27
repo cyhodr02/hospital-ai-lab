@@ -1,6 +1,6 @@
 ---
 title: "Staf cemas soal AI? Langkah kecil bagi manajemen RS"
-description: "Antara menulis tentang AI anxiety, kecemasan terhadap AI. Tiga langkah sederhana yang bisa dicoba manajemen dan kepala ruang sebelum AI masuk ke pekerjaan."
+description: "Antara menulis tentang AI anxiety, kecemasan terhadap AI. Tiga langkah sederhana bagi manajemen dan kepala ruang sebelum AI masuk ke pekerjaan."
 pubDate: 2026-11-23
 category: "Kabar"
 draft: true

@@ -1,6 +1,6 @@
 ---
-title: "Pasien Self-Diagnose via AI: Apa Dampaknya bagi Layanan di RS?"
-description: "Dokter menyoroti pasien yang datang dalam kondisi cemas berlebihan setelah bertanya ke AI, dan sikap sebagian orang yang justru menghindari pemeriksaan. Ini artinya bagi staf layanan pasien."
+title: "Pasien Self-Diagnose via AI: Apa Dampaknya bagi Layanan RS?"
+description: "Dokter menyoroti pasien yang datang sangat cemas setelah bertanya ke AI, dan ada yang justru menghindari pemeriksaan. Ini artinya bagi staf layanan."
 pubDate: 2026-09-27
 category: "Kolom"
 draft: false

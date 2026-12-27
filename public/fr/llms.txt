@@ -24,6 +24,7 @@ Profil de l’auteur : https://hospital-ai-lab.com/fr/about/
 - [Actualités CNIL](https://hospital-ai-lab.com/fr/calendar/) : nouvelles publications de la CNIL (automatique).
 - [Modèles](https://hospital-ai-lab.com/fr/templates/) · [Pour les patients](https://hospital-ai-lab.com/fr/patients/) · [Glossaire](https://hospital-ai-lab.com/fr/glossary/) · [FAQ](https://hospital-ai-lab.com/fr/faq/) · [Checklist d’adoption de l’IA](https://hospital-ai-lab.com/fr/checklist/).
 - [Blog](https://hospital-ai-lab.com/fr/blog/) et [Séries](https://hospital-ai-lab.com/fr/series/).
+- [Lectures](https://hospital-ai-lab.com/fr/books/) : livres pour lire, écrire et formuler ses demandes, destinés aux équipes administratives et soignantes ; notices vérifiées au catalogue de la Bibliothèque nationale de France, commentaires rédigés par ce site. Ni lien de vente ni commission.
 - [Actualités IA](https://hospital-ai-lab.com/fr/news/), [Ressources publiques](https://hospital-ai-lab.com/fr/gov-support/), [Vidéos](https://hospital-ai-lab.com/fr/videos/), [Mises à jour](https://hospital-ai-lab.com/fr/updates/).
 - [Revue de programmes IA](https://hospital-ai-lab.com/fr/ai-judge/) : outil gratuit, en français, qui contrôle en 14 points le code source d’un programme de travail créé avec l’IA et donne une note sur 100 et un niveau de S à C.
 

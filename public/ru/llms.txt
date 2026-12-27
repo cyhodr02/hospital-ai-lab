@@ -24,6 +24,8 @@
 - [Для пациентов](https://hospital-ai-lab.com/ru/patients/): общая информация для пациентов и близких (не диагноз и не рекомендация по лечению).
 - [Словарь](https://hospital-ai-lab.com/ru/glossary/), [Частые вопросы](https://hospital-ai-lab.com/ru/faq/), [Чек-лист внедрения ИИ](https://hospital-ai-lab.com/ru/checklist/).
 - [Статьи](https://hospital-ai-lab.com/ru/blog/) и [Серии](https://hospital-ai-lab.com/ru/series/).
+- [Книги](https://hospital-ai-lab.com/ru/books/): о чтении, письме и постановке задач, для администраторов и медсестёр; выходные данные проверены по странице издательства, пояснения написаны этим сайтом.
+- [Форма № 30: чек-лист подготовки (Excel)](https://hospital-ai-lab.com/ru/forms/forma-30/): на бланке формы указан срок до 20 января для государственных и муниципальных медорганизаций; без регистрации.
 - [Новости об ИИ](https://hospital-ai-lab.com/ru/news/), [Господдержка](https://hospital-ai-lab.com/ru/gov-support/), [Видео](https://hospital-ai-lab.com/ru/videos/), [Обновления](https://hospital-ai-lab.com/ru/updates/).
 - [Экспертиза ИИ-программ](https://hospital-ai-lab.com/ru/ai-judge/): бесплатный инструмент — по исходному коду рабочей программы, созданной с ИИ, проверяет 14 пунктов и даёт балл из 100 и уровень S–C. Правила оценки открыты, одинаковый код — одинаковый балл Код по ссылкам на GitHub, Gist и веб-страницы проверяется вместе с загруженными файлами.
 

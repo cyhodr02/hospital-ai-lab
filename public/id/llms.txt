@@ -24,6 +24,7 @@ Profil: https://hospital-ai-lab.com/id/about/
 - [Sudut pasien](https://hospital-ai-lab.com/id/patients/): informasi umum untuk pasien dan keluarga (bukan diagnosis atau saran terapi).
 - [Kamus istilah](https://hospital-ai-lab.com/id/glossary/), [Pertanyaan umum](https://hospital-ai-lab.com/id/faq/), [Daftar periksa penerapan AI](https://hospital-ai-lab.com/id/checklist/).
 - [Artikel](https://hospital-ai-lab.com/id/blog/) dan [Seri artikel](https://hospital-ai-lab.com/id/series/).
+- [Buku literasi](https://hospital-ai-lab.com/id/books/): buku untuk membaca, menulis, dan memberi tugas dengan jelas, bagi staf administrasi dan perawat; data bibliografi dicek pada halaman penerbit, alasan rekomendasi ditulis oleh situs ini.
 - [Berita AI](https://hospital-ai-lab.com/id/news/), [Pelatihan & acara](https://hospital-ai-lab.com/id/events/), [Program pemerintah](https://hospital-ai-lab.com/id/gov-support/), [Video](https://hospital-ai-lab.com/id/videos/), [Informasi pembaruan](https://hospital-ai-lab.com/id/updates/).
 - [Ruang Penilaian Program AI](https://hospital-ai-lab.com/id/ai-judge/): alat gratis yang memeriksa 14 butir pada kode sumber program kerja buatan AI dan memberi nilai dari 100 serta tingkat S–C. Aturan penilaian terbuka, kode sama nilai sama Kode dari tautan GitHub, Gist, dan halaman web ikut dinilai bersama berkas yang diunggah.
 

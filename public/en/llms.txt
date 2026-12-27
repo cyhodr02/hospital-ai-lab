@@ -24,6 +24,8 @@ Author profile: https://hospital-ai-lab.com/en/about/
 - [For patients](https://hospital-ai-lab.com/en/patients/): general information for patients and families (not a diagnosis or treatment advice).
 - [Glossary](https://hospital-ai-lab.com/en/glossary/), [FAQ](https://hospital-ai-lab.com/en/faq/), [AI adoption checklist](https://hospital-ai-lab.com/en/checklist/).
 - [Blog](https://hospital-ai-lab.com/en/blog/) and [Series](https://hospital-ai-lab.com/en/series/).
+- [Reading list](https://hospital-ai-lab.com/en/books/): books on reading, writing and briefing clearly, for hospital administrators and nurses. Bibliographic details are checked against a national library record or the publisher’s page; the reason for each book is written by this site. No sales links or commissions.
+- [OSHA 300A and HIPAA year-end checklist (Excel)](https://hospital-ai-lab.com/en/forms/year-end-osha-hipaa/): hospital dates for the 2026 records, with sources; no registration.
 - [AI news](https://hospital-ai-lab.com/en/news/), [Government resources](https://hospital-ai-lab.com/en/gov-support/), [Videos](https://hospital-ai-lab.com/en/videos/), [Updates](https://hospital-ai-lab.com/en/updates/).
 - [AI Program Review Room](https://hospital-ai-lab.com/en/ai-judge/): free tool that checks the source code of an AI-built work program on 14 points and gives a score out of 100 and a grade from S to C. All scoring rules are public; the same code always gets the same score Code behind GitHub, Gist and web-page links is reviewed together with the uploaded files.
 

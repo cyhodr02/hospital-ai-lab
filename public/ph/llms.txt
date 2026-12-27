@@ -26,6 +26,8 @@ Profile ng may-akda: https://hospital-ai-lab.com/ph/about/
 - [Para sa mga pasyente](https://hospital-ai-lab.com/ph/patients/): pangkalahatang impormasyon para sa mga pasyente at pamilya (hindi diagnosis o payo sa paggamot).
 - [Glosaryo](https://hospital-ai-lab.com/ph/glossary/), [Mga tanong](https://hospital-ai-lab.com/ph/faq/), [Checklist sa pag-aampon ng AI](https://hospital-ai-lab.com/ph/checklist/).
 - [Blog](https://hospital-ai-lab.com/ph/blog/) at [Serye](https://hospital-ai-lab.com/ph/series/).
+- [Mga aklat](https://hospital-ai-lab.com/ph/books/): mga aklat sa pagbasa, pagsulat at pagtatanong para sa admin at nurse; sinuri ang detalye sa talaan ng Library of Congress, at ang site na ito ang sumulat ng dahilan ng rekomendasyon.
+- [PhilHealth accreditation CY 2027 checklist (Excel)](https://hospital-ai-lab.com/ph/forms/philhealth-accreditation-2027/): pinalawig hanggang Enero 29, 2027 ang pag-file ng renewal; libre at walang rehistro.
 - [Balita sa AI](https://hospital-ai-lab.com/ph/news/), [Mga sanggunian ng gobyerno](https://hospital-ai-lab.com/ph/gov-support/), [Mga video](https://hospital-ai-lab.com/ph/videos/), [Mga update](https://hospital-ai-lab.com/ph/updates/).
 - [AI Program Review Room](https://hospital-ai-lab.com/ph/ai-judge/): libreng kasangkapan na sumusuri sa source code ng isang AI-built work program sa 14 na punto at nagbibigay ng iskor na 100 at grado mula S hanggang C (nasa Ingles ang interface).
 

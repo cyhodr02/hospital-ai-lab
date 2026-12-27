@@ -1,6 +1,6 @@
 ---
 title: "Staf Kirim Foto Wajah ke AI? Data Spesifik Menurut UU PDP"
-description: "Sebuah foto bisa memuat data pribadi lebih dari yang terlihat. UU PDP menggolongkan gambar wajah sebagai data biometrik spesifik yang dilindungi ketat."
+description: "Foto bisa memuat data pribadi lebih dari yang terlihat. UU PDP menggolongkan gambar wajah sebagai data biometrik spesifik yang dilindungi ketat."
 pubDate: 2026-09-18
 category: "Alat AI"
 draft: false

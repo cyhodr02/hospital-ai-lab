@@ -1,6 +1,6 @@
 ---
 title: "Skrining TBC dengan AI rontgen: yang perlu disiapkan faskes"
-description: "Pedoman skrining TBC WHO mencantumkan perangkat lunak CAD sebagai salah satu alat skrining. Yang menentukan hasilnya bukan kecepatan baca, melainkan alur tindak lanjutnya."
+description: "Pedoman skrining TBC WHO mencantumkan perangkat lunak CAD sebagai alat skrining. Penentu hasilnya bukan kecepatan baca, tetapi alur tindak lanjut."
 pubDate: 2026-09-10
 category: "Kolom"
 draft: false

@@ -1,6 +1,6 @@
 ---
 title: "Instruksi akun AI untuk staf RS: tulis sekali, cek tiga hal"
-description: "Lelah mengetik perkenalan yang sama di setiap obrolan AI? Cara memakai instruksi akun menurut pusat bantuan Claude, dan tiga hal yang perlu dicek staf RS."
+description: "Lelah mengulang perkenalan di tiap obrolan AI? Cara memakai instruksi akun menurut pusat bantuan Claude, dan tiga hal yang perlu dicek staf RS."
 pubDate: 2026-12-22
 category: "Alat AI"
 draft: false

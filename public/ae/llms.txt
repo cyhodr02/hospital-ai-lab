@@ -25,6 +25,7 @@ Author profile: https://hospital-ai-lab.com/ae/about/
 - [For patients](https://hospital-ai-lab.com/ae/patients/): general information for patients and families (not a diagnosis or treatment advice).
 - [Glossary](https://hospital-ai-lab.com/ae/glossary/), [FAQ](https://hospital-ai-lab.com/ae/faq/), [AI adoption checklist](https://hospital-ai-lab.com/ae/checklist/).
 - [Blog](https://hospital-ai-lab.com/ae/blog/) and [Series](https://hospital-ai-lab.com/ae/series/).
+- [Reading list](https://hospital-ai-lab.com/ae/books/): books on plain writing and clear instructions, for hospital teams. Bibliographic details are checked against a national library record or the publisher’s page; the reason for each book is written by this site. No sales links or commissions.
 - [AI news](https://hospital-ai-lab.com/ae/news/), [Government resources](https://hospital-ai-lab.com/ae/gov-support/), [Videos](https://hospital-ai-lab.com/ae/videos/), [Updates](https://hospital-ai-lab.com/ae/updates/).
 - [AI Program Review Room](https://hospital-ai-lab.com/ae/ai-judge/): free tool that checks the source code of an AI-built work program on 14 points and gives a score out of 100 and a grade from S to C. All scoring rules are public; the same code always gets the same score. Code read from GitHub, Gist and web-page links is reviewed together with the uploaded files.
 

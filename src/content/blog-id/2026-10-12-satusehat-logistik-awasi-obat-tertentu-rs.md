@@ -1,6 +1,6 @@
 ---
 title: "SATUSEHAT Logistik untuk awasi obat tertentu: catatan RS"
-description: "Kemenkes dan BPOM memakai SATUSEHAT Logistik untuk memantau obat tertentu dari produksi hingga distribusi. Apa artinya bagi farmasi dan administrasi RS."
+description: "Kemenkes dan BPOM memakai SATUSEHAT Logistik memantau obat tertentu dari produksi hingga distribusi. Apa artinya bagi farmasi dan administrasi RS."
 pubDate: 2026-10-12
 category: "Kabar"
 draft: false

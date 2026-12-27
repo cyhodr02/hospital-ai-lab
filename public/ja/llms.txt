@@ -17,6 +17,8 @@
 - [医療DX年表](https://hospital-ai-lab.com/ja/dx-roadmap/): 厚生労働省告示「医療情報化推進方針」などの一次資料に基づく年表（出典・確認日つき）
 - [制度カレンダー](https://hospital-ai-lab.com/ja/calendar/): 補助金の締切・年度の節目・検討会や公募の案内を近い順に
 - [実務ガイド](https://hospital-ai-lab.com/ja/practice/): マイナ保険証の窓口対応、サイバーセキュリティ自己点検、院内AI利用ルールの雛形
+- [様式ダウンロード](https://hospital-ai-lab.com/ja/forms/): ICU・HCU・SCU 経過措置の確認シート、2年に1度の届出とりまとめ表、G-MIS定期報告の準備チェック表（Excel、登録不要）
+- [おすすめ本](https://hospital-ai-lab.com/ja/books/): 病院の事務・看護の方向けの読解力・文章力の本。書誌は版元ドットコムで確認し、推薦の理由は当サイトが執筆
 - [患者さん向け](https://hospital-ai-lab.com/ja/patients/): 一般情報・公的資料に基づく案内（診断や治療の助言ではありません）
 - [更新情報](https://hospital-ai-lab.com/ja/updates/): 直近45日間に追加されたニュース・補助金・動画・記事
 - [AIプログラム審査室](https://hospital-ai-lab.com/ja/ai-judge/): 自作のAI業務プログラムのソースコードを14項目で自動点検し、100点満点とS〜C等級を示す無料ツール。採点規則はすべて公開。
