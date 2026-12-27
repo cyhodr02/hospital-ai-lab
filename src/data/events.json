@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-26T01:37:00.958Z",
+  "updatedAt": "2026-12-27T09:13:06.169Z",
   "items": [
+    {
+      "title": "AI 챗봇, 환자가 반박하자 의료 조언 번복...83%서 위험한 답변",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218892",
+      "source": "AI타임스",
+      "pubDate": "2026-12-27T17:11:23.000Z"
+    },
     {
       "title": "비아트리스 후원 '심혈관질환 헬스케어 생태계 포럼' 열려",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045834",
@@ -1892,13 +1898,7 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416067",
       "source": "메디칼업저버",
       "pubDate": "2026-12-03T09:30:50.000Z"
-    },
-    {
-      "title": "글로벌 제약사 수준의 AI 신약개발과 제조 혁신 역량 확보 위해 발전 방향 모색",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492782&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-12-03T05:05:00.000Z"
     }
   ],
-  "source": "청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 보건복지부 · 디지털투데이"
+  "source": "청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 보건복지부 · 디지털투데이 · AI타임스"
 }
