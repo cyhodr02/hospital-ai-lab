@@ -167,5 +167,12 @@
     "sources": [
       "https://www.cnil.fr/fr/decisions-automatisees-quelles-regles"
     ]
+  },
+  {
+    "question": "Combien de temps garder les traces d’accès d’un outil d’IA aux données des patients\u00a0?",
+    "answer": "La fiche de la CNIL sur la traçabilité (14 mars 2024) indique de conserver les événements de journalisation sur une période glissante comprise entre six mois et un an, avec des exceptions possibles, par exemple en cas d’obligation légale, de gestion d’un contentieux, de contrôle interne ou d’analyse après un incident. Notez la durée retenue et sa raison avec votre délégué à la protection des données. Il s’agit d’une information générale, pas d’un conseil juridique.",
+    "sources": [
+      "https://www.cnil.fr/fr/securite-tracer-les-operations"
+    ]
   }
 ]

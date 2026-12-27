@@ -188,5 +188,12 @@
     "sources": [
       "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
     ]
+  },
+  {
+    "question": "Kapag AI tool ang tumatanggap ng request sa tanggapan ng gobyerno, nagbabago ba ang takdang oras ng pag-aksyon?",
+    "answer": "Walang hiwalay na takdang oras para sa AI sa mga probisyong binasa namin. Ayon sa Section 9 ng Republic Act No. 11032, ang processing time sa Citizen’s Charter ay hindi dapat lumampas sa 3 working days para sa simpleng transaksiyon at 7 working days para sa komplikado, mula sa pagtanggap ng kumpletong aplikasyon; may ibang limitasyon para sa mga highly technical at may panganib sa kalusugan o kaligtasan. Kumpirmahin sa legal office kung aling serbisyo ng ospital ang sakop. Pangkalahatang impormasyon ito at hindi legal advice.",
+    "sources": [
+      "https://lawphil.net/statutes/repacts/ra2018/ra_11032_2018.html"
+    ]
   }
 ]

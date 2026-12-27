@@ -169,5 +169,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/231226Neurodevelopmental-Care-Management-Standard-for-publication.ashx"
     ]
+  },
+  {
+    "question": "In Dubai, does an AI tool’s disclosure have to mention its limitations?",
+    "answer": "Yes, according to the Dubai Health Authority’s AI policy (DHA/HISHD/PP-09). Section 4.3.2 says AI solutions for healthcare must contain disclosure that includes the limitations of the data used and algorithms deployed, along with items such as how the solution was validated and the role of the healthcare professional in the final decision. Ask the vendor for that text in writing and check it is in words ward staff understand. This is general information, not legal advice.",
+    "sources": [
+      "https://www.dha.gov.ae/uploads/082022/Artificial%20Intelligence%20Policy20228457.pdf"
+    ]
   }
 ]

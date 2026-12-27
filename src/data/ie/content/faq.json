@@ -169,5 +169,12 @@
     "sources": [
       "https://www.dataprotection.ie/sites/default/files/uploads/2019-08/190812%20GDPR%20Breach%20Notification%20Quick%20Guide.pdf"
     ]
+  },
+  {
+    "question": "If a vendor’s destination country has an adequacy decision, do we still need standard contractual clauses for the transfer?",
+    "answer": "The Data Protection Commission’s guidance says that where the European Commission has made an adequacy decision, data can flow without any further safeguard being necessary for the transfer. Without one, a safeguard such as standard contractual clauses is needed, or in exceptional cases a derogation. Adequacy deals with the transfer only, so your other GDPR duties still apply. Confirm the destination and the current decision with your Data Protection Officer. This is general information, not legal advice.",
+    "sources": [
+      "https://www.dataprotection.ie/en/organisations/international-transfers/transfers-personal-data-third-countries-or-international-organisations"
+    ]
   }
 ]

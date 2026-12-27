@@ -175,5 +175,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "Does the emergency route under the DPDP Act cover our AI vendor improving its product?",
+    "answer": "Do not assume it does. Section 7(f) of the DPDP Act, 2023 is worded around responding to a medical emergency involving a threat to life or an immediate threat to health. Product improvement is not mentioned there. The hospital also stays responsible under section 8(1) for processing done on its behalf. Write the vendor's purpose down separately and ask your data lead what basis it relies on. Provisions may come into force on different dates. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]
