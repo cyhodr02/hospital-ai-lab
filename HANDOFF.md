@@ -205,6 +205,13 @@ npm run build    # 배포본 생성(dist/)
 - 관리자 페이지에서 편집하는 기능은 **없다**(코드 직접 수정). 새 팁을 추가하려면 `tips.ts`에 항목을 넣으면 페이지가 자동 생성된다.
 - **웹툰(2026-11-28 발행, 한국어판만)**: 상세 페이지 제목 아래에 세로 웹툰이 붙는다(토끼 '토리 주임', 고양이 'AI 냥이'). 1~15번 컷은 `src/data/tip-webtoons.ts`, 16번부터는 `tips.ts`의 팁 항목 안 `webtoon` 배열이다. 그림은 `src/components/webtoon/`의 직접 그린 SVG라 이미지 비용이 없다. 2026-11-29부터 daily-update-digest 0단계가 새 팁과 함께 웹툰을 쓴다(오너 승인). 없는 표정·소품 이름을 쓰면 빌드가 실패한다.
 
+### 4-5. 문해력 추천도서 (2026-12-27, 오너 지시)
+
+- 메뉴 '문해력 추천도서': `/books/`와 `/{언어}/books/` 12개 판. 화면은 `src/components/BooksPage.astro` 하나, 문구는 `src/data/books/text.ts`, 책은 `src/data/books/{판}.json`.
+- **예약 작업 `weekly-literacy-books`(로컬, 매주 월 08:00)**: 판마다 책 1권을 더해 **자동 게시**한다(오너 선택). 기존 항목은 지우지 않는다. 지침은 `C:\Users\a\.claude\scheduled-tasks\weekly-literacy-books\SKILL.md`. 08:00에 도는 매일 작업과 빌드·커밋이 겹치지 않도록 전용 작업 폴더 `.claude/worktrees/books-weekly`를 쓴다.
+- 검사: `node scripts/check-books.mjs --online` — ISBN 검산·중복·허용 출처, 확인처에서 ISBN·제목·출간연도 대조. 통과 못 한 책은 싣지 않는다. 표지·소개문·목차·판매 링크는 넣지 않는다.
+- 확인처: 국립중앙도서관, 미국 의회도서관, 프랑스 국립도서관, 版元ドットコム(일본), 출판사(Альпина·Азбука·Эксмо·Gramedia·臺灣商務·天下文化). 자동 접속을 403으로 막는 곳은 우회하지 않는다.
+
 ## 5. 외부 서비스 · 크리덴셜 위치
 
 | 서비스 | 용도 | 크리덴셜 / 설정 위치 |

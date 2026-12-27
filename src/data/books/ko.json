@@ -1,0 +1,62 @@
+[
+  {
+    "isbn": "9791185152431",
+    "title": "내 문장이 그렇게 이상한가요?: 내가 쓴 글, 내가 다듬는 법",
+    "author": "김정선",
+    "publisher": "유유",
+    "year": "2016",
+    "topic": "write",
+    "why": "AI에게 보낼 요청문이나 직원 공지를 쓴 뒤 스스로 고쳐 보는 연습에 알맞습니다. 긴 문장을 덜어 내는 눈을 기르는 데 권합니다.",
+    "source": "https://www.nl.go.kr/NL/contents/search.do?kwd=9791185152431",
+    "verify": "https://www.nl.go.kr/NL/search/nl_detail_view.ajax?viewKey=267490908&viewType=AH1",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9788965133513",
+    "title": "유시민의 글쓰기 특강",
+    "author": "유시민",
+    "publisher": "생각의길",
+    "year": "2015",
+    "topic": "write",
+    "why": "글의 주장과 근거를 갖춰 쓰는 연습을 하고 싶을 때 권합니다. 도입 검토 의견서처럼 이유를 적어야 하는 글에 도움이 됩니다.",
+    "source": "https://www.nl.go.kr/NL/contents/search.do?kwd=9788965133513",
+    "verify": "https://www.nl.go.kr/NL/search/nl_detail_view.ajax?viewKey=239049312&viewType=AH1",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9791157063482",
+    "title": "대통령의 글쓰기: 김대중, 노무현 대통령에게 배우는 사람을 움직이는 글쓰기 비법 (개정판)",
+    "author": "강원국",
+    "publisher": "메디치",
+    "year": "2024",
+    "topic": "instruct",
+    "why": "윗사람의 뜻을 글로 옮기는 일을 해 본 분께 권합니다. 읽는 사람이 무엇을 해야 하는지 분명히 전하는 글을 생각해 보게 합니다.",
+    "source": "https://www.nl.go.kr/NL/contents/search.do?kwd=9791157063482",
+    "verify": "https://www.nl.go.kr/NL/search/nl_detail_view.ajax?viewKey=1024152695&viewType=AH1",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9791190030052",
+    "title": "다시, 책으로: 순간접속의 시대에 책을 읽는다는 것",
+    "author": "매리언 울프 지음, 전병근 옮김",
+    "publisher": "어크로스",
+    "year": "2019",
+    "topic": "read",
+    "why": "화면으로 훑어 읽는 일이 잦은 분께 권합니다. 깊이 읽기를 어떻게 지킬지 돌아보게 하는 책입니다.",
+    "source": "https://www.nl.go.kr/NL/contents/search.do?kwd=9791190030052",
+    "verify": "https://www.nl.go.kr/NL/search/nl_detail_view.ajax?viewKey=577102275&viewType=AH1",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9788954759335",
+    "title": "(EBS) 당신의 문해력: 공부의 기초체력을 키워주는 힘",
+    "author": "김윤정",
+    "publisher": "EBS Books",
+    "year": "2021",
+    "topic": "read",
+    "why": "문해력이 무엇인지 처음부터 살펴보고 싶은 분께 입문서로 권합니다.",
+    "source": "https://www.nl.go.kr/NL/contents/search.do?kwd=9788954759335",
+    "verify": "https://www.nl.go.kr/NL/search/nl_detail_view.ajax?viewKey=782065629&viewType=AH1",
+    "added": "2026-12-27"
+  }
+]

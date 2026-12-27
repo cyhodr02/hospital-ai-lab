@@ -15,6 +15,11 @@
     "enabled": true
   },
   {
+    "href": "/ie/books/",
+    "key": "books",
+    "enabled": true
+  },
+  {
     "href": "/ie/series/",
     "key": "series",
     "enabled": true

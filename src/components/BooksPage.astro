@@ -1,0 +1,95 @@
+---
+// /books/ 와 /{언어}/books/ — 문해력 추천도서 12개 판(2026-12-27 오너 지시).
+// 책은 src/data/books/{판}.json 에 쌓인다. 주간 예약 작업이 더하며 기존 항목은 지우지 않는다.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import JaLayout from '../layouts/JaLayout.astro';
+import RuLayout from '../layouts/RuLayout.astro';
+import IdLayout from '../layouts/IdLayout.astro';
+import TwLayout from '../layouts/TwLayout.astro';
+import EnLayout from '../layouts/EnLayout.astro';
+import InLayout from '../layouts/InLayout.astro';
+import SgLayout from '../layouts/SgLayout.astro';
+import PhLayout from '../layouts/PhLayout.astro';
+import AeLayout from '../layouts/AeLayout.astro';
+import IeLayout from '../layouts/IeLayout.astro';
+import FrLayout from '../layouts/FrLayout.astro';
+import { BOOKS_TEXT, type Book, type BookLang } from '../data/books/text';
+
+interface Props { loc: BookLang }
+const { loc } = Astro.props;
+const T = BOOKS_TEXT[loc];
+const files = import.meta.glob<Book[]>('../data/books/*.json', { eager: true, import: 'default' });
+// 새로 더한 책이 위로. 같은 날 더한 책은 파일에 적힌 순서.
+const books = [...files[`../data/books/${loc}.json`]].sort((a, b) => b.added.localeCompare(a.added));
+
+const LANGS: BookLang[] = ['ja', 'ru', 'id', 'tw', 'en', 'in', 'sg', 'ph', 'ae', 'ie', 'fr'];
+const pathOf = (l: BookLang) => (l === 'ko' ? '/books/' : `/${l}/books/`);
+const Layout = ({ ko: BaseLayout, ja: JaLayout, ru: RuLayout, id: IdLayout, tw: TwLayout, en: EnLayout, in: InLayout, sg: SgLayout, ph: PhLayout, ae: AeLayout, ie: IeLayout, fr: FrLayout } as const)[loc] as any;
+const layoutProps =
+  loc === 'ko'
+    ? { alternates: Object.fromEntries(LANGS.map((l) => [l, pathOf(l)])) }
+    : { crumb: T.crumb, koPath: '/books/', ...Object.fromEntries(LANGS.filter((l) => l !== loc).map((l) => [`${l}Path`, pathOf(l)])) };
+
+const ld = JSON.stringify({
+  '@context': 'https://schema.org',
+  '@type': 'ItemList',
+  itemListElement: books.map((b, i) => ({
+    '@type': 'ListItem',
+    position: i + 1,
+    item: {
+      '@type': 'Book',
+      name: b.title,
+      author: b.author,
+      publisher: { '@type': 'Organization', name: b.publisher },
+      datePublished: b.year,
+      isbn: b.isbn,
+      sameAs: b.source,
+    },
+  })),
+});
+---
+
+<Layout title={T.title} description={T.description} {...layoutProps}>
+  <script type="application/ld+json" is:inline set:html={ld}></script>
+  <div class:list={['books-page', { container: loc === 'ko' }]}>
+    <header class="page-head">
+      <h1>{T.h1}</h1>
+      <p>{T.intro}</p>
+      <p class="books-small">{T.how}</p>
+    </header>
+
+    <ul class="book-list">
+      {books.map((b) => (
+        <li>
+          <p class="book-topic">{T.topics[b.topic]}</p>
+          <h2>{b.title}</h2>
+          <dl>
+            <div><dt>{T.author}</dt><dd>{b.author}</dd></div>
+            <div><dt>{T.publisher}</dt><dd>{b.publisher}</dd></div>
+            <div><dt>{T.year}</dt><dd>{b.year}</dd></div>
+            <div><dt>ISBN</dt><dd>{b.isbn}</dd></div>
+          </dl>
+          <p>{b.why}</p>
+          <p class="books-small">
+            <a href={b.source} target="_blank" rel="noopener noreferrer nofollow">{T.source}</a>
+            · {T.added} <time datetime={b.added}>{b.added}</time>
+          </p>
+        </li>
+      ))}
+    </ul>
+    <p class="books-small">{T.note}</p>
+  </div>
+</Layout>
+
+<style is:global>
+  .books-page { line-height: 1.75; }
+  .books-page .book-list { list-style: none; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; margin: 1.5rem 0; max-width: 52rem; }
+  .books-page .book-list li { border: 1px solid rgba(128, 128, 128, 0.35); border-radius: 12px; padding: 1.25rem 1.5rem; min-width: 0; overflow-wrap: anywhere; }
+  .books-page .book-list h2 { margin: 0.15rem 0 0.5rem; font-size: 1.2rem; overflow-wrap: anywhere; }
+  .books-page .book-topic { margin: 0; font-size: 0.85rem; font-weight: 700; opacity: 0.75; }
+  .books-page dl { margin: 0 0 0.5rem; font-size: 0.95rem; }
+  .books-page dl div { display: flex; gap: 0.6rem; }
+  .books-page dt { min-width: 7.5rem; opacity: 0.75; }
+  .books-page dd { margin: 0; }
+  .books-page .books-small { font-size: 0.9rem; opacity: 0.8; }
+</style>

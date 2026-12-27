@@ -1,6 +1,7 @@
 {
   "_comment": "UI strings for the English (India) edition (2026-11-07). The content is NOT a translation of the Korean site or a copy of the U.S. edition: it is written from Indian primary documents that were actually opened (CDSCO's Medical Devices Rules 2017 and Guidance Document on Medical Device Software, the Gazette of India text of the DPDP Act 2023, ICMR's 2023 AI ethics guidelines). Style: plain, polite Indian-international English; second person is fine; no hype; use 'AI' after the first mention; write rupee amounts as ₹ with crore/lakh in the Indian style; spell 'organisation', 'licence' (noun) the way the source documents do. Government sites that blocked automated requests (MeitY, PIB, India Code, ABDM, MoHFW) are not cited; do not state facts that rest only on them.",
   "nav": {
+    "books": "Literacy reading list",
     "home": "Home",
     "about": "About",
     "glossary": "Glossary",

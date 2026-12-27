@@ -15,6 +15,11 @@
     "enabled": true
   },
   {
+    "href": "/en/books/",
+    "key": "books",
+    "enabled": true
+  },
+  {
     "href": "/en/news/",
     "key": "news",
     "enabled": true

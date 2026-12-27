@@ -15,6 +15,11 @@
     "enabled": true
   },
   {
+    "href": "/sg/books/",
+    "key": "books",
+    "enabled": true
+  },
+  {
     "href": "/sg/series/",
     "key": "series",
     "enabled": true

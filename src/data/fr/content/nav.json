@@ -15,6 +15,11 @@
     "enabled": true
   },
   {
+    "href": "/fr/books/",
+    "key": "books",
+    "enabled": true
+  },
+  {
     "href": "/fr/series/",
     "key": "series",
     "enabled": true

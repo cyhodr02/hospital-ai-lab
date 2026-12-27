@@ -1,0 +1,50 @@
+[
+  {
+    "isbn": "9780805091748",
+    "title": "The Checklist Manifesto: How to Get Things Right",
+    "author": "Atul Gawande",
+    "publisher": "Metropolitan Books",
+    "year": "2010",
+    "topic": "instruct",
+    "why": "Shows how a short, clear list can support complex work. Worth reading before you write a handover or downtime checklist.",
+    "source": "https://lccn.loc.gov/2009046888",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780805091748",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9780060891541",
+    "title": "On Writing Well: The Classic Guide to Writing Nonfiction",
+    "author": "William Zinsser",
+    "publisher": "HarperCollins",
+    "year": "2006",
+    "topic": "write",
+    "why": "Read it to cut clutter from circulars and requests to AI tools.",
+    "source": "https://lccn.loc.gov/2005055037",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780060891541",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9780273710516",
+    "title": "The Pyramid Principle: Logic in Writing and Thinking",
+    "author": "Barbara Minto",
+    "publisher": "Financial Times Prentice Hall",
+    "year": "2009",
+    "topic": "instruct",
+    "why": "For anyone who writes notes to management: it practises putting the conclusion first and the reasons under it.",
+    "source": "https://lccn.loc.gov/2009396730",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780273710516",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9780062388780",
+    "title": "Reader, Come Home: The Reading Brain in a Digital World",
+    "author": "Maryanne Wolf",
+    "publisher": "Harper",
+    "year": "2018",
+    "topic": "read",
+    "why": "A thoughtful look at how screen reading affects attention, useful for teams that read everything on a phone.",
+    "source": "https://lccn.loc.gov/2017279894",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780062388780",
+    "added": "2026-12-27"
+  }
+]

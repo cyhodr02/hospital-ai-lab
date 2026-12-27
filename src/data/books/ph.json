@@ -1,0 +1,50 @@
+[
+  {
+    "isbn": "9789710197347",
+    "title": "KWF Manwal sa Masinop na Pagsulat",
+    "author": "Komisyon sa Wikang Filipino",
+    "publisher": "Komisyon sa Wikang Filipino",
+    "year": "2015",
+    "topic": "write",
+    "why": "Sanggunian para sa maayos na pagsulat sa Filipino. Magagamit sa paggawa ng abiso at tagubilin para sa mga kasamahan at pasyente.",
+    "source": "https://lccn.loc.gov/2023353061",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9789710197347",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9780060891541",
+    "title": "On Writing Well: The Classic Guide to Writing Nonfiction",
+    "author": "William Zinsser",
+    "publisher": "HarperCollins",
+    "year": "2006",
+    "topic": "write",
+    "why": "Aklat sa Ingles tungkol sa malinaw na pagsulat. Makatutulong sa pag-aalis ng sobrang salita sa mga memo at sa mga utos sa AI.",
+    "source": "https://lccn.loc.gov/2005055037",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780060891541",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9780805091748",
+    "title": "The Checklist Manifesto: How to Get Things Right",
+    "author": "Atul Gawande",
+    "publisher": "Metropolitan Books",
+    "year": "2010",
+    "topic": "instruct",
+    "why": "Aklat sa Ingles tungkol sa checklist. Basahin bago gumawa ng maikling listahan para sa endorsement o karaniwang gawain.",
+    "source": "https://lccn.loc.gov/2009046888",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780805091748",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9780062388780",
+    "title": "Reader, Come Home: The Reading Brain in a Digital World",
+    "author": "Maryanne Wolf",
+    "publisher": "Harper",
+    "year": "2018",
+    "topic": "read",
+    "why": "Aklat sa Ingles tungkol sa pagbabasa sa panahon ng screen. Para sa mga gustong balikan ang malalim na pagbasa.",
+    "source": "https://lccn.loc.gov/2017279894",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780062388780",
+    "added": "2026-12-27"
+  }
+]

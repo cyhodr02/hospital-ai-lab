@@ -1,0 +1,62 @@
+[
+  {
+    "isbn": "9784022618450",
+    "title": "日本語の作文技術",
+    "author": "本多勝一",
+    "publisher": "朝日新聞出版",
+    "year": "2015",
+    "topic": "write",
+    "why": "語の並べ方や読点の打ち方を見直したい方に。AIへの指示文や院内のお知らせを書き直す練習に向いています。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784022618450",
+    "verify": "https://www.hanmoto.com/bd/isbn/9784022618450",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9784121006240",
+    "title": "理科系の作文技術",
+    "author": "木下是雄",
+    "publisher": "中央公論新社",
+    "year": "1981",
+    "topic": "write",
+    "why": "事実と意見を分けて、要点から書く練習をしたい方に。報告書や提案書の下書きを整えるときに役立ちます。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784121006240",
+    "verify": "https://www.hanmoto.com/bd/isbn/9784121006240",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9784062572453",
+    "title": "「分かりやすい表現」の技術: 意図を正しく伝えるための16のルール",
+    "author": "藤沢晃治",
+    "publisher": "講談社",
+    "year": "1999",
+    "topic": "instruct",
+    "why": "相手に伝わる案内や指示を作りたい方に。掲示物やマニュアルを見直す視点が得られます。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784062572453",
+    "verify": "https://www.hanmoto.com/bd/isbn/9784062572453",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9784062577939",
+    "title": "論理が伝わる 世界標準の「書く技術」",
+    "author": "倉島保美",
+    "publisher": "講談社",
+    "year": "2012",
+    "topic": "instruct",
+    "why": "段落の組み立てを学びたい方に。長いメールや依頼文を、読み手が迷わない順に並べ直す練習ができます。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784062577939",
+    "verify": "https://www.hanmoto.com/bd/isbn/9784062577939",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9784492762394",
+    "title": "AI vs. 教科書が読めない子どもたち",
+    "author": "新井紀子",
+    "publisher": "東洋経済新報社",
+    "year": "2018",
+    "topic": "read",
+    "why": "AIが得意なことと、人が文章を読んで理解する力との関係を考えたい方に。",
+    "source": "https://www.hanmoto.com/bd/isbn/9784492762394",
+    "verify": "https://www.hanmoto.com/bd/isbn/9784492762394",
+    "added": "2026-12-27"
+  }
+]

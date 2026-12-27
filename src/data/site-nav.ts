@@ -22,6 +22,7 @@ export const siteNav: SiteNavItem[] = [
     desc: '',
     children: [
       { href: '/blog/', label: '블로그', desc: '논문 리뷰·AI 도구·칼럼·소식' },
+      { href: '/books/', label: '문해력 추천도서', desc: 'AI에게 일을 잘 시키는 읽기·쓰기·지시 관련 책' },
       { href: '/series/', label: '연재 시리즈', desc: '주제별로 이어 읽는 글 묶음' },
       { href: '/tips/', label: '실무 팁', desc: '오늘 바로 써 보는 AI 활용 요령' },
       { href: '/research/', label: '의료 기술·논문', desc: '한국 의료진의 최근 1년 수술 술기·신약·질환 논문과 임상시험' },

@@ -1,0 +1,50 @@
+[
+  {
+    "isbn": "9780670025855",
+    "title": "The Sense of Style: The Thinking Person's Guide to Writing in the 21st Century",
+    "author": "Steven Pinker",
+    "publisher": "Viking",
+    "year": "2014",
+    "topic": "write",
+    "why": "A good choice if you want to understand why official writing becomes hard to read, and how to avoid it.",
+    "source": "https://lccn.loc.gov/2014004509",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780670025855",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9780812995701",
+    "title": "Dreyer's English: An Utterly Correct Guide to Clarity and Style",
+    "author": "Benjamin Dreyer",
+    "publisher": "Random House",
+    "year": "2019",
+    "topic": "write",
+    "why": "Keep it at hand when you tidy the wording of a policy or a patient information draft.",
+    "source": "https://lccn.loc.gov/2018027979",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780812995701",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9780805091748",
+    "title": "The Checklist Manifesto: How to Get Things Right",
+    "author": "Atul Gawande",
+    "publisher": "Metropolitan Books",
+    "year": "2010",
+    "topic": "instruct",
+    "why": "Relevant for anyone designing checklists for ward or office routines.",
+    "source": "https://lccn.loc.gov/2009046888",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780805091748",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9780062388780",
+    "title": "Reader, Come Home: The Reading Brain in a Digital World",
+    "author": "Maryanne Wolf",
+    "publisher": "Harper",
+    "year": "2018",
+    "topic": "read",
+    "why": "Asks what we lose when reading becomes scanning, a fair question for people who review long documents.",
+    "source": "https://lccn.loc.gov/2017279894",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780062388780",
+    "added": "2026-12-27"
+  }
+]

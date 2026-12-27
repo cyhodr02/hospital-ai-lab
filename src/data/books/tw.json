@@ -1,0 +1,38 @@
+[
+  {
+    "isbn": "9789570530629",
+    "title": "如何閱讀一本書（臺灣商務70週年典藏紀念版）",
+    "author": "莫提默‧艾德勒、查理‧范多倫",
+    "publisher": "臺灣商務印書館",
+    "year": "2016",
+    "topic": "read",
+    "why": "想練習有目的地閱讀時可以參考。面對厚厚的提案書或指引時，先想清楚自己要找什麼。",
+    "source": "https://cptw.com.tw/book/00050018/71",
+    "verify": "https://cptw.com.tw/book/00050018/71",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9789570530643",
+    "title": "閱讀地圖──人類為書癡狂的歷史（臺灣商務70週年典藏紀念版）",
+    "author": "曼古埃爾",
+    "publisher": "臺灣商務印書館",
+    "year": "2016",
+    "topic": "read",
+    "why": "從歷史的角度認識人們怎麼閱讀，適合想重新思考閱讀這件事的讀者。",
+    "source": "https://cptw.com.tw/book/00050019",
+    "verify": "https://cptw.com.tw/book/00050019",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9789865253097",
+    "title": "溝通的方法",
+    "author": "脫不花",
+    "publisher": "天下文化",
+    "year": "2021",
+    "topic": "instruct",
+    "why": "想改善交辦事情和提出請求的方式時可以參考，也有助於思考怎麼向 AI 工具說清楚需求。",
+    "source": "https://bookzone.cwgv.com.tw/book/BCB743",
+    "verify": "https://bookzone.cwgv.com.tw/book/BCB743",
+    "added": "2026-12-27"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "isbn": "9785961487145",
+    "title": "Пиши, сокращай 2025: Как создавать сильный текст",
+    "author": "Максим Ильяхов, Людмила Сарычева",
+    "publisher": "Альпина Паблишер",
+    "year": "2025",
+    "topic": "write",
+    "why": "Помогает убирать лишние слова из объявлений, служебных записок и запросов к ИИ.",
+    "source": "https://alpinabook.ru/catalog/book-pishi-sokrashchay-2025/",
+    "verify": "https://alpinabook.ru/catalog/book-pishi-sokrashchay-2025/",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9785961410341",
+    "title": "Новые правила деловой переписки",
+    "author": "Максим Ильяхов, Людмила Сарычева",
+    "publisher": "Альпина Паблишер",
+    "year": "2025",
+    "topic": "instruct",
+    "why": "Пригодится тем, кто каждый день пишет поручения и просьбы и хочет, чтобы адресат сразу понял, что от него нужно.",
+    "source": "https://alpinabook.ru/catalog/marketing/469181",
+    "verify": "https://alpinabook.ru/catalog/marketing/469181",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9785389207639",
+    "title": "Слово живое и мертвое",
+    "author": "Нора Галь",
+    "publisher": "КоЛибри",
+    "year": "2022",
+    "topic": "write",
+    "why": "Для тех, кто хочет заменить канцелярские обороты живой и ясной речью.",
+    "source": "https://azbooka.ru/books/slovo-zhivoe-i-mertvoe",
+    "verify": "https://azbooka.ru/books/slovo-zhivoe-i-mertvoe",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9785042312502",
+    "title": "Как читать книги: Классическое пособие по культуре чтения",
+    "author": "Сергей Поварнин",
+    "publisher": "Эксмо",
+    "year": "2026",
+    "topic": "read",
+    "why": "Короткое пособие о том, как читать вдумчиво. Полезно перед работой с длинными инструкциями и предложениями поставщиков.",
+    "source": "https://eksmo.ru/book/kak-chitat-knigi-ITD1469210/",
+    "verify": "https://eksmo.ru/book/kak-chitat-knigi-ITD1469210/",
+    "added": "2026-12-27"
+  }
+]

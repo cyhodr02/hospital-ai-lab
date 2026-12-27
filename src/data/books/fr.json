@@ -1,0 +1,50 @@
+[
+  {
+    "isbn": "9782738119742",
+    "title": "Les neurones de la lecture",
+    "author": "Stanislas Dehaene",
+    "publisher": "Odile Jacob",
+    "year": "2007",
+    "topic": "read",
+    "why": "Pour comprendre ce qui se passe quand nous lisons, avant de parler de compréhension des consignes ou de formation.",
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb411229721",
+    "verify": "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=2&query=bib.isbn%20adj%20%229782738119742%22",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9782889730414",
+    "title": "Lecteur, reste avec nous !",
+    "author": "Maryanne Wolf",
+    "publisher": "Rosie & Wolfe",
+    "year": "2023",
+    "topic": "read",
+    "why": "Une réflexion sur la lecture attentive à l’heure des écrans, utile à qui lit surtout en diagonale.",
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb473419115",
+    "verify": "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=2&query=bib.isbn%20adj%20%229782889730414%22",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9782212570168",
+    "title": "Le principe de la pyramide : écrire, penser et résoudre les problèmes de manière logique",
+    "author": "Barbara Minto",
+    "publisher": "Eyrolles",
+    "year": "2018",
+    "topic": "instruct",
+    "why": "Pour placer la conclusion d’abord dans une note, une demande à la direction ou une consigne donnée à un outil d’IA.",
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb45654663r",
+    "verify": "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=2&query=bib.isbn%20adj%20%229782212570168%22",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9782035971845",
+    "title": "Savoir rédiger",
+    "author": "Yann Le Lay",
+    "publisher": "Larousse",
+    "year": "2022",
+    "topic": "write",
+    "why": "Un point d’appui pour reprendre les bases de la rédaction avant d’écrire un compte rendu ou une information au personnel.",
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb471527738",
+    "verify": "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=2&query=bib.isbn%20adj%20%229782035971845%22",
+    "added": "2026-12-27"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "isbn": "9780060891541",
+    "title": "On Writing Well: The Classic Guide to Writing Nonfiction",
+    "author": "William Zinsser",
+    "publisher": "HarperCollins",
+    "year": "2006",
+    "topic": "write",
+    "why": "For teams who write in English as a working language and want shorter, plainer sentences.",
+    "source": "https://lccn.loc.gov/2005055037",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780060891541",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9780805091748",
+    "title": "The Checklist Manifesto: How to Get Things Right",
+    "author": "Atul Gawande",
+    "publisher": "Metropolitan Books",
+    "year": "2010",
+    "topic": "instruct",
+    "why": "Helpful when you need to turn a long procedure into steps that a colleague can follow under pressure.",
+    "source": "https://lccn.loc.gov/2009046888",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780805091748",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9781400064281",
+    "title": "Made to Stick: Why Some Ideas Survive and Others Die",
+    "author": "Chip Heath, Dan Heath",
+    "publisher": "Random House",
+    "year": "2007",
+    "topic": "instruct",
+    "why": "Offers a way to think about which message will still be remembered after a briefing.",
+    "source": "https://lccn.loc.gov/2006046467",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9781400064281",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9781620401453",
+    "title": "A More Beautiful Question: The Power of Inquiry to Spark Breakthrough Ideas",
+    "author": "Warren Berger",
+    "publisher": "Bloomsbury",
+    "year": "2014",
+    "topic": "ask",
+    "why": "Use it to prepare better questions before meeting a vendor or writing a request to an AI tool.",
+    "source": "https://lccn.loc.gov/2013036021",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9781620401453",
+    "added": "2026-12-27"
+  }
+]

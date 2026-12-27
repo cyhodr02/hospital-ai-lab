@@ -1,0 +1,50 @@
+[
+  {
+    "isbn": "9780273710516",
+    "title": "The Pyramid Principle: Logic in Writing and Thinking",
+    "author": "Barbara Minto",
+    "publisher": "Financial Times Prentice Hall",
+    "year": "2009",
+    "topic": "instruct",
+    "why": "Helps you structure a proposal review so that the recommendation comes first and the reasons follow.",
+    "source": "https://lccn.loc.gov/2009396730",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780273710516",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9781400064281",
+    "title": "Made to Stick: Why Some Ideas Survive and Others Die",
+    "author": "Chip Heath, Dan Heath",
+    "publisher": "Random House",
+    "year": "2007",
+    "topic": "instruct",
+    "why": "Read it when a new procedure has to be remembered by staff across shifts.",
+    "source": "https://lccn.loc.gov/2006046467",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9781400064281",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9780670025855",
+    "title": "The Sense of Style: The Thinking Person's Guide to Writing in the 21st Century",
+    "author": "Steven Pinker",
+    "publisher": "Viking",
+    "year": "2014",
+    "topic": "write",
+    "why": "A guide to writing that respects the reader. Useful for patient-facing notices and internal instructions.",
+    "source": "https://lccn.loc.gov/2014004509",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780670025855",
+    "added": "2026-12-27"
+  },
+  {
+    "isbn": "9780805091748",
+    "title": "The Checklist Manifesto: How to Get Things Right",
+    "author": "Atul Gawande",
+    "publisher": "Metropolitan Books",
+    "year": "2010",
+    "topic": "instruct",
+    "why": "A practical starting point for turning a routine task into a short list that people will actually use.",
+    "source": "https://lccn.loc.gov/2009046888",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780805091748",
+    "added": "2026-12-27"
+  }
+]
