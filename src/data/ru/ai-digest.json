@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-27T14:43:51.419Z",
+  "updatedAt": "2026-12-27T22:43:53.639Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Sony разрешила себе обучать ИИ на персональных данных игроков PlayStation — отказаться нельзя",
+      "link": "https://3dnews.ru/1153165/sony-razreshila-sebe-obuchat-ii-na-personalnih-dannih-igrokov-playstation-otkazatsya-nelzya",
+      "source": "3DNews",
+      "pubDate": "2026-12-27T22:09:00.000Z"
+    },
+    {
+      "title": "LLM Wiki + Beads — что агент знает и что он делает",
+      "link": "https://habr.com/ru/articles/1125836/?utm_campaign=1125836&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-27T19:57:45.000Z"
+    },
     {
       "title": "Как я хотела построить автономную AI‑команду разработчиков. Paperclip, Codex + Harness",
       "link": "https://habr.com/ru/articles/1125646/?utm_campaign=1125646&utm_source=habrahabr&utm_medium=rss",
@@ -1789,18 +1801,6 @@
       "link": "https://habr.com/ru/articles/1120304/?utm_campaign=1120304&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-15T10:47:27.000Z"
-    },
-    {
-      "title": "LLM генерирует гипотезы по диалектической модели. Реализация на n8n",
-      "link": "https://habr.com/ru/companies/bothub/articles/1120102/?utm_campaign=1120102&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-15T08:46:10.000Z"
-    },
-    {
-      "title": "ГК Luxms выпустила продукт для защиты данных при работе с ИИ",
-      "link": "https://www.cnews.ru/news/line/2026-12-15_gk_luxms_vypustila_produkt",
-      "source": "CNews",
-      "pubDate": "2026-12-15T08:39:00.000Z"
     }
   ]
 }
