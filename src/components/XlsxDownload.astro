@@ -1,0 +1,21 @@
+---
+// 점검표 화면의 '엑셀로 받기' 상자 (2026-12-27).
+import { UI, fileName, sheetOf } from '../utils/checklist-xlsx';
+import { withBase } from '../utils/site';
+
+const { lang, slug } = Astro.props;
+const s = sheetOf(lang, slug);
+const ui = UI[s.lang];
+const file = fileName(lang, slug);
+---
+
+<div class="xlsx-get no-print">
+  <a href={withBase(`/checklists/${file}.xlsx`)} download={`${file}.xlsx`}>{ui.button}</a>
+  <p>{ui.hint}</p>
+</div>
+
+<style>
+  .xlsx-get { margin: 1.2rem 0; display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1rem; }
+  .xlsx-get a { display: inline-block; padding: 0.65rem 1.2rem; border: 2px solid currentColor; border-radius: 8px; font-weight: 700; text-decoration: none; }
+  .xlsx-get p { margin: 0; font-size: 0.88rem; opacity: 0.8; }
+</style>

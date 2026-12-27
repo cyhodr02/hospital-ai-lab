@@ -11,6 +11,7 @@ import RuFaq from '../../components/RuFaq.astro';
 import { guideSchema } from '../../utils/ru-guide';
 import { SRC } from '../../data/ru/guides/milestones';
 import { withBase } from '../../utils/site';
+import XlsxDownload from '../../components/XlsxDownload.astro';
 
 const CHECKED = '31 октября 2026 г.';
 const title = 'Чек-лист защиты данных пациентов: 152-ФЗ, 323-ФЗ, КИИ, ФСТЭК';
@@ -124,6 +125,8 @@ const guide = guideSchema({
       <li>Пункты, помеченные «Рекомендация автора», не являются требованием закона.</li>
     </ul>
   </div>
+
+  <XlsxDownload lang="ru" slug="data-checklist" />
 
   {
     groups.map((g) => (

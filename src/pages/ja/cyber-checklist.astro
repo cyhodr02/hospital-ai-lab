@@ -9,6 +9,7 @@ import JaFaq from '../../components/JaFaq.astro';
 import { guideSchema } from '../../utils/ja-guide';
 import { SRC } from '../../data/ja/guides/milestones';
 import { withBase } from '../../utils/site';
+import XlsxDownload from '../../components/XlsxDownload.astro';
 
 const CHECKED = '2026年10月31日';
 const title = '病院のサイバーセキュリティ自己点検｜令和8年度チェックリスト';
@@ -132,6 +133,8 @@ const guide = guideSchema({
   <p>
     法的な位置づけ（管理者の義務、立入検査）は、<a href={withBase('/ja/blog/2026-10-01-iryoho-cybersecurity-tachiiri-kensa/')}>サイバーセキュリティは管理者の義務、立入検査でも確認</a>で整理しています。ガイドライン本体の改訂は、<a href={withBase('/ja/blog/2026-10-22-anzen-kanri-guideline-7-0-kakunin/')}>安全管理ガイドラインが第7.0版に</a>をご覧ください。
   </p>
+
+  <XlsxDownload lang="ja" slug="cyber-checklist" />
 
   {
     groups.map((g) => (

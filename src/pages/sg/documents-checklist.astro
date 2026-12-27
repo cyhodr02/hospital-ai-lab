@@ -9,6 +9,7 @@ import SgFaq from '../../components/SgFaq.astro';
 import { guideSchema } from '../../utils/sg-guide';
 import { SRC } from '../../data/sg/guides/milestones';
 import { withBase } from '../../utils/site';
+import XlsxDownload from '../../components/XlsxDownload.astro';
 
 const CHECKED = 'November 14, 2026';
 const title = "Checklist: device status and AI vendors in Singapore";
@@ -176,6 +177,8 @@ const guide = guideSchema({
       <li>Items marked “author’s recommendation” are not legal requirements.</li>
     </ul>
   </div>
+
+  <XlsxDownload lang="sg" slug="documents-checklist" />
 
   {
     groups.map((g) => (

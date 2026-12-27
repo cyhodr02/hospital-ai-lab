@@ -11,6 +11,7 @@ import AeFaq from '../../components/AeFaq.astro';
 import { guideSchema } from '../../utils/ae-guide';
 import { SRC } from '../../data/ae/guides/milestones';
 import { withBase } from '../../utils/site';
+import XlsxDownload from '../../components/XlsxDownload.astro';
 
 const CHECKED = 'November 15, 2026';
 const title = "Checklist: AI vendors, device status and documents in the UAE";
@@ -185,6 +186,8 @@ const guide = guideSchema({
       <li>Items marked “author’s recommendation” are not requirements.</li>
     </ul>
   </div>
+
+  <XlsxDownload lang="ae" slug="documents-checklist" />
 
   {
     groups.map((g) => (

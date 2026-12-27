@@ -9,6 +9,7 @@ import EnFaq from '../../components/EnFaq.astro';
 import { guideSchema } from '../../utils/en-guide';
 import { SRC } from '../../data/en/guides/milestones';
 import { withBase } from '../../utils/site';
+import XlsxDownload from '../../components/XlsxDownload.astro';
 
 const CHECKED = 'November 6, 2026';
 const title = 'Checklist: patient records access and AI vendors';
@@ -96,6 +97,8 @@ const guide = guideSchema({
       <li>The rules cited say nothing about AI documentation tools as such. Section B items are the author’s conclusions and recommendations, and say so in the basis column.</li>
     </ul>
   </div>
+
+  <XlsxDownload lang="en" slug="documents-checklist" />
 
   {
     groups.map((g) => (

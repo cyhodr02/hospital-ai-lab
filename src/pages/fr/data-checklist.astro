@@ -11,6 +11,7 @@ import FrFaq from '../../components/FrFaq.astro';
 import { guideSchema } from '../../utils/fr-guide';
 import { SRC } from '../../data/fr/guides/milestones';
 import { withBase } from '../../utils/site';
+import XlsxDownload from '../../components/XlsxDownload.astro';
 
 const CHECKED = '15 novembre 2026';
 const title = 'Liste « données des patients » : IA, fournisseurs et violations';
@@ -176,6 +177,8 @@ const guide = guideSchema({
       <li>Les points marqués « recommandation de l’auteur » ne sont pas des obligations.</li>
     </ul>
   </div>
+
+  <XlsxDownload lang="fr" slug="data-checklist" />
 
   {
     groups.map((g) => (

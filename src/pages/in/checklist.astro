@@ -8,6 +8,7 @@ import { COLLECTION, postHref } from '../../utils/locale';
 import { checklistEn } from '../../data/in/pages';
 import en from '../../i18n/in.json';
 import { withBase } from '../../utils/site';
+import XlsxDownload from '../../components/XlsxDownload.astro';
 
 const p = checklistEn;
 
@@ -62,6 +63,8 @@ const schema = [
 >
   <h1>{p.meta.pageTitle}</h1>
   <p class="en-lead">{p.meta.lead}</p>
+
+  <XlsxDownload lang="in" slug="checklist" />
 
   <InteractiveChecklist id="ai-adoption-in" loc="in" sections={sections} related={relatedByTitle} />
 

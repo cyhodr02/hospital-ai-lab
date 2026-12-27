@@ -7,6 +7,7 @@ import PhFaq from '../../components/PhFaq.astro';
 import { guideSchema } from '../../utils/ph-guide';
 import { SRC } from '../../data/ph/guides/milestones';
 import { withBase } from '../../utils/site';
+import XlsxDownload from '../../components/XlsxDownload.astro';
 
 const CHECKED = 'Nobyembre 14, 2026';
 const title = "Checklist ng datos ng pasyente: Data Privacy Act, vendor, breach";
@@ -188,6 +189,8 @@ const guide = guideSchema({
       <li>Ang mga aytem na may markang “mungkahi ng may-akda” ay hindi legal na kinakailangan.</li>
     </ul>
   </div>
+
+  <XlsxDownload lang="ph" slug="data-checklist" />
 
   {
     groups.map((g) => (

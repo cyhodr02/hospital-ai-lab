@@ -9,6 +9,7 @@ import IdFaq from '../../components/IdFaq.astro';
 import { guideSchema } from '../../utils/id-guide';
 import { SRC } from '../../data/id/guides/milestones';
 import { withBase } from '../../utils/site';
+import XlsxDownload from '../../components/XlsxDownload.astro';
 
 const CHECKED = '31 Oktober 2026';
 const title = 'Daftar periksa RME dan vendor AI untuk rumah sakit';
@@ -104,6 +105,8 @@ const guide = guideSchema({
       <li>Keputusan apakah suatu produk adalah alat kesehatan ada pada naskah pedoman dan otoritas yang berwenang; halaman ini tidak membuat penentuan untuk produk tertentu.</li>
     </ul>
   </div>
+
+  <XlsxDownload lang="id" slug="rme-checklist" />
 
   {
     groups.map((g) => (

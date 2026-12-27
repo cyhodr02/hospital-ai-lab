@@ -13,6 +13,7 @@ import TwFaq from '../../components/TwFaq.astro';
 import { guideSchema } from '../../utils/tw-guide';
 import { SRC } from '../../data/tw/guides/milestones';
 import { withBase } from '../../utils/site';
+import XlsxDownload from '../../components/XlsxDownload.astro';
 
 const CHECKED = '2026 年 10 月 31 日';
 const title = '醫院資安自我檢核｜依資通安全管理法與電子病歷辦法整理';
@@ -144,6 +145,8 @@ const guide = guideSchema({
       <li>責任等級分級辦法規定，公立醫學中心為 A 級、公立區域醫院或地區醫院為 B 級。各等級的「應辦事項」（資安長、專職人員、驗證、健診等的頻率）在辦法附表，本頁沒有逐項列出，請查閱附表。</li>
     </ul>
   </div>
+
+  <XlsxDownload lang="tw" slug="cyber-checklist" />
 
   {
     groups.map((g) => (

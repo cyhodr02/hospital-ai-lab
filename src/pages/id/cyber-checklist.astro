@@ -11,6 +11,7 @@ import IdFaq from '../../components/IdFaq.astro';
 import { guideSchema } from '../../utils/id-guide';
 import { SRC } from '../../data/id/guides/milestones';
 import { withBase } from '../../utils/site';
+import XlsxDownload from '../../components/XlsxDownload.astro';
 
 const CHECKED = '31 Oktober 2026';
 const title = 'Daftar periksa keamanan data pasien rumah sakit';
@@ -121,6 +122,8 @@ const guide = guideSchema({
       <li>Kewajiban rinci bergantung pada jenis dan kewenangan fasilitas Anda. Rujuk bagian hukum untuk keputusan pada kasus tertentu.</li>
     </ul>
   </div>
+
+  <XlsxDownload lang="id" slug="cyber-checklist" />
 
   {
     groups.map((g) => (

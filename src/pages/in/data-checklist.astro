@@ -9,6 +9,7 @@ import InFaq from '../../components/InFaq.astro';
 import { guideSchema } from '../../utils/in-guide';
 import { SRC } from '../../data/in/guides/milestones';
 import { withBase } from '../../utils/site';
+import XlsxDownload from '../../components/XlsxDownload.astro';
 
 const CHECKED = 'November 7, 2026';
 const title = "Patient data checklist: DPDP Act, vendors, security, breaches";
@@ -177,6 +178,8 @@ const guide = guideSchema({
       <li>Items marked “author’s recommendation” are not legal requirements.</li>
     </ul>
   </div>
+
+  <XlsxDownload lang="in" slug="data-checklist" />
 
   {
     groups.map((g) => (

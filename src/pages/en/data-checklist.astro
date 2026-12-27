@@ -11,6 +11,7 @@ import EnFaq from '../../components/EnFaq.astro';
 import { guideSchema } from '../../utils/en-guide';
 import { SRC } from '../../data/en/guides/milestones';
 import { withBase } from '../../utils/site';
+import XlsxDownload from '../../components/XlsxDownload.astro';
 
 const CHECKED = 'November 6, 2026';
 const title = 'Patient data checklist: HIPAA, vendors, security, breaches';
@@ -127,6 +128,8 @@ const guide = guideSchema({
       <li>Items marked “author’s recommendation” are not legal requirements.</li>
     </ul>
   </div>
+
+  <XlsxDownload lang="en" slug="data-checklist" />
 
   {
     groups.map((g) => (

@@ -10,6 +10,7 @@ import IeFaq from '../../components/IeFaq.astro';
 import { guideSchema } from '../../utils/ie-guide';
 import { SRC } from '../../data/ie/guides/milestones';
 import { withBase } from '../../utils/site';
+import XlsxDownload from '../../components/XlsxDownload.astro';
 
 const CHECKED = 'November 15, 2026';
 const title = "Checklist: AI vendors, device status and documents in Ireland";
@@ -185,6 +186,8 @@ const guide = guideSchema({
       <li>Items marked “author’s recommendation” are not requirements.</li>
     </ul>
   </div>
+
+  <XlsxDownload lang="ie" slug="documents-checklist" />
 
   {
     groups.map((g) => (

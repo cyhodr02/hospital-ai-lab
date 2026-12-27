@@ -9,6 +9,7 @@ import RuFaq from '../../components/RuFaq.astro';
 import { guideSchema } from '../../utils/ru-guide';
 import { SRC } from '../../data/ru/guides/milestones';
 import { withBase } from '../../utils/site';
+import XlsxDownload from '../../components/XlsxDownload.astro';
 
 const CHECKED = '31 октября 2026 г.';
 const title = 'Чек-лист: электронные медицинские документы и ИИ-поставщик';
@@ -93,6 +94,8 @@ const guide = guideSchema({
       <li>Об ИИ в тексте приказа № 209н ничего не сказано; пункты раздела Б — наши выводы и рекомендации.</li>
     </ul>
   </div>
+
+  <XlsxDownload lang="ru" slug="documents-checklist" />
 
   {
     groups.map((g) => (
