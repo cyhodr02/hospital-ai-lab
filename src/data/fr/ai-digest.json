@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T07:03:52.285Z",
+  "updatedAt": "2026-12-27T14:46:32.644Z",
   "source": "Le Monde·Challenges·Ouest-France·franceinfo·La Tribune·ZDNet France·France 24·Sud Ouest·Libération·Numerama·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Le Figaro·Sciences et Avenir·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
-      "title": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats bientôt remplacée par une IA",
+      "title": "« On ne remplacera jamais les mains d’une sténotypiste » : à l’Assemblée de Corse, la dernière transcriptrice des débats laissera bientôt sa place à une IA",
       "link": "https://www.lemonde.fr/politique/article/2026/12/27/on-ne-remplacera-jamais-les-mains-d-une-stenotypiste-a-l-assemblee-de-corse-la-derniere-transcriptrice-des-debats-bientot-remplacee-par-une-ia_6825625_823448.html",
       "source": "Le Monde",
-      "pubDate": "2026-12-27T04:45:08.000Z"
+      "pubDate": "2026-12-27T04:45:06.000Z"
     },
     {
       "title": "Un monde sans travail « où il ne se passe jamais rien » : si l’IA supprime tous les emplois, que feront les gens de leurs journées ?",
@@ -525,16 +525,16 @@
       "pubDate": "2026-12-09T08:12:30.000Z"
     },
     {
+      "title": "IA au travail : 5 règles pour l’utiliser sans exposer les données de vos clients",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOX0ZyN1BxQlk2NllDSEZ4RDBvZ09Ed3FJR0UxSk43UFlOVG1leHNHZlo5cDRYbVN4ejU1czBISVRWbHJnbzVxQjF5U2lfcmxBUXRRQkp1QnVwdUN5LWI0SUFwRmRON243NWZ3Nm13MHhEeWdtb250MjJMdlhyeUNaVGQxU21iNXpXejRoSlpUUDYxLUtneXdsTG9GVVoxakZpMElfY0ZSQkM1RXJBS1lJVG5wdlBVbEp3a053NWxVal90YUtMVDREMXdZdy1jbmFKYV9ob0J5d3N5eHZaY0hNYWJETzRVR1dyWTdQUzJUUHFRUQ?oc=5",
+      "source": "Ouest-France",
+      "pubDate": "2026-12-09T08:00:00.000Z"
+    },
+    {
       "title": "Cybersécurité : Anthropic bride son IA face aux craintes pour le chiffrement sur internet",
       "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdWdRbkd4RkFVbjA5bThXamJPQjhvaTVadzMxVTNPU20xUDFFZGlrXzNSVkQ4emFNTHBhbTBNZGpvT0VPV1ZtWlhPUUNmRHhWTmNUbUg3cDFndkpwSUlDSnFidHJXb3plcGo4aTR1WUd3N2MzY1VVRDNqaUJRRUVlNzNBQWItdFNSNFpJZkdndS1lX1U2SVdQdnN1YU1pR1pWTVd3Zld2Mlh1MVlfUndXUnRlZm5kXzNEcFMwb2FKMXdnWlRqZmh2OHZUY1FRdVdVWElodGpSV2d2TVVnc1JGaFRR?oc=5",
       "source": "Sud Ouest",
       "pubDate": "2026-12-09T08:00:00.000Z"
-    },
-    {
-      "title": "IA au travail : 5 règles pour l’utiliser sans exposer les données de vos clients",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOX0ZyN1BxQlk2NllDSEZ4RDBvZ09Ed3FJR0UxSk43UFlOVG1leHNHZlo5cDRYbVN4ejU1czBISVRWbHJnbzVxQjF5U2lfcmxBUXRRQkp1QnVwdUN5LWI0SUFwRmRON243NWZ3Nm13MHhEeWdtb250MjJMdlhyeUNaVGQxU21iNXpXejRoSlpUUDYxLUtneXdsTG9GVVoxakZpMElfY0ZSQkM1RXJBS1lJVG5wdlBVbEp3a053NWxVal90YUtMVDREMXdZdy1jbmFKYV9ob0J5d3N5eHZaY0hNYWJETzRVR1dyWTdQUzJUUHFRUQ?oc=5",
-      "source": "Ouest-France",
-      "pubDate": "2026-12-09T06:23:02.000Z"
     },
     {
       "title": "Agents IA compromis, près de 50 % des entreprises mettent jusqu’à 24 h à réagir",
@@ -705,15 +705,15 @@
       "pubDate": "2026-12-04T09:50:09.000Z"
     },
     {
-      "title": "La cybersécurité en danger face à l'IA",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUNhQ3E2S3QtaEQtUF9UV3FFSGswNzF6Q0FBSVJ1dDRlRFA0eDNqaHRKQU5PNlRKZkpaVkF5YVpmbS1lUGFiR3U4RGE3Q1JrYzg5OElGUGdFWWU5TnRMY3owRkF2YVNqZWhFU0dSakZFQVFyVzBFSUswZ09peVI0dzhQS1BtQ2h2X1ZMRXNFNmljREY4ZWlfNTdZVUpfMWxHem44aUpoZmdrLTVSbC12bHJn?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-12-04T08:00:00.000Z"
-    },
-    {
       "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXFuM1NmWTl3WDktVmFnSnQ5Wi12dVNoS0VIeWc2UnJfM3c4OGxaUGl6T0JVTnhRbHJPRkRucHRnb0huVEJfdW5fWkRkdlVaV0tOX05rWWQ1YXRSQ0wxNGR5eWJOa1JmUVVyZHdpLW5yVHY4YjdGTEg0T0dheGVjMWFmd1JBTG9hUGFLbVdVUFVMU1hfT1kxekttdldDN0RmWEtuTm5qZVlvWjY30gGyAUFVX3lxTE9ocVhtc3NCSXlVRWRiQnBObjlGODlPZzdPMTBIVW1SZTAtUUtkdUs0Y3A1MmtaX3A3aGlnaGFlcmxpSmxZV2NuYkhBZXNBYmJIaEh4NGxiRUdGNUpiamVmOF95OU4zeGtGSXh0azJWLTNWLXhIMFNma3l1RjBWWDdTTjBETkN1ZlF0Rk1ESERNd192bmxkaFlEbG51TzNXbEk0VGxRUDJTODFOai1yN2tUWHc?oc=5",
       "source": "Silicon.fr",
+      "pubDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "title": "La cybersécurité en danger face à l'IA",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUNhQ3E2S3QtaEQtUF9UV3FFSGswNzF6Q0FBSVJ1dDRlRFA0eDNqaHRKQU5PNlRKZkpaVkF5YVpmbS1lUGFiR3U4RGE3Q1JrYzg5OElGUGdFWWU5TnRMY3owRkF2YVNqZWhFU0dSakZFQVFyVzBFSUswZ09peVI0dzhQS1BtQ2h2X1ZMRXNFNmljREY4ZWlfNTdZVUpfMWxHem44aUpoZmdrLTVSbC12bHJn?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-12-04T08:00:00.000Z"
     },
     {

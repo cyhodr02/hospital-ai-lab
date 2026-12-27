@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-27T10:44:49.432Z",
-  "source": "Tahawul Tech·The National·Gulf News·Khaleej Times·Arab News·Gulf Business·Fast Company Middle East·Zawya·Arabian Business·Emirates 24|7·Tbreak UAE·WAM·Gulf Today",
+  "updatedAt": "2026-12-27T14:45:16.171Z",
+  "source": "Gulf News·Tahawul Tech·The National·Khaleej Times·Arab News·Gulf Business·Fast Company Middle East·Zawya·Arabian Business·Emirates 24|7·Tbreak UAE·WAM·Gulf Today",
   "items": [
+    {
+      "title": "Techie Tonic: How AI is changing cyber threats and putting businesses at risk",
+      "link": "https://gulfnews.com/technology/techie-tonic-how-ai-is-changing-cyber-threats-and-putting-businesses-at-risk-1.500797360",
+      "source": "Gulf News",
+      "pubDate": "2026-12-27T11:00:56.000Z"
+    },
     {
       "title": "Optro report reveals AI adoption gaps in internal audit ahead of 2027",
       "link": "https://www.tahawultech.com/home-slide/optro-report-reveals-ai-adoption-gaps-in-internal-audit-ahead-of-2027/",
@@ -1795,12 +1801,6 @@
       "link": "https://www.khaleejtimes.com/business/tech/trump-xi-discuss-ai-safety-rogue-bots-nvidia-scandal-apec-2026-summit",
       "source": "Khaleej Times",
       "pubDate": "2026-11-14T06:47:05.000Z"
-    },
-    {
-      "title": "OpenAI launches GPT-6 Cyber with ‘Critical’ cybersecurity rating, uncovers 81 Firefox vulnerabilities",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxObTNGUElCYy1lMzdTYy05X0ZzdmhjV2lRRnJzdjlKSFc2WmREX091RU5Xb0VfcjdZQnhiWG1WUXVZMjRqV3ZBeVRBMHZWNzFnVVJxMFBlQ3lIajJGY3FkUmV5eEUwaWhtOW1sQXA5TVRsemJzQnNNcmZEN3dRUFctMURteXo5YXJESWVyWl9paGhBTmpvUGRuZXdrU2loQ2JNMkR4VlhtZEhDY1ZzYWx6cWR2S3c4bi11M1BCenhiWlFhamN1SDl4WXozYng4Y0E?oc=5",
-      "source": "Gulf Business",
-      "pubDate": "2026-11-13T22:32:16.000Z"
     }
   ]
 }

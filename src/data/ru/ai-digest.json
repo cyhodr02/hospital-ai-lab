@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-27T10:43:37.229Z",
+  "updatedAt": "2026-12-27T14:43:51.419Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Как я хотела построить автономную AI‑команду разработчиков. Paperclip, Codex + Harness",
+      "link": "https://habr.com/ru/articles/1125646/?utm_campaign=1125646&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-27T11:09:50.000Z"
+    },
     {
       "title": "Самообразование и ИИ",
       "link": "https://habr.com/ru/articles/1125636/?utm_campaign=1125636&utm_source=habrahabr&utm_medium=rss",
@@ -1795,12 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-15_gk_luxms_vypustila_produkt",
       "source": "CNews",
       "pubDate": "2026-12-15T08:39:00.000Z"
-    },
-    {
-      "title": "ИИ‑агенты в багбаунти: Claude Code, Codex и Gemini CLI",
-      "link": "https://habr.com/ru/companies/pt/articles/1115712/?utm_campaign=1115712&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-15T08:30:17.000Z"
     }
   ]
 }
