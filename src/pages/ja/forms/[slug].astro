@@ -1,0 +1,81 @@
+---
+// 일본어판 내려받는 서식 상세 (2026-12-27). 내용은 src/data/forms-ja.json.
+import JaLayout from '../../../layouts/JaLayout.astro';
+import { forms, fileOf, checked, disclaimer } from '../../../utils/forms-ja';
+import { withBase } from '../../../utils/site';
+import '../../../styles/ja-guide.css';
+import '../../../styles/forms-ja.css';
+
+export function getStaticPaths() {
+  return forms.map((f) => ({ params: { slug: f.slug }, props: { f } }));
+}
+const { f } = Astro.props;
+const file = fileOf(f);
+const root = 'https://hospital-ai-lab.com';
+const url = `${root}/ja/forms/${f.slug}/`;
+const schema = [{
+  '@type': 'DigitalDocument',
+  '@id': `${url}#form`,
+  name: f.name,
+  description: f.description,
+  url,
+  inLanguage: 'ja-JP',
+  isAccessibleForFree: true,
+  image: `${root}/ja/forms/${f.slug}.webp`,
+  dateModified: checked,
+  publisher: { '@id': `${root}/#organization` },
+  encoding: [{ '@type': 'MediaObject', name: file.download, contentUrl: `${root}${file.href}`, encodingFormat: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' }],
+}];
+---
+
+<JaLayout standalone schema={schema} crumb={f.name} title={f.title} description={f.description}>
+  <article class="container fmj">
+    <p class="jg-meta"><a href={withBase('/ja/forms/')}>← 様式ダウンロード一覧</a></p>
+    <h1>{f.name}</h1>
+    <p class="fmj-due">{f.deadlineLabel}</p>
+    <p class="jg-lead">{f.lead}</p>
+    <p><a class="fmj-btn" href={withBase(file.href)} download={file.download}>Excelをダウンロード（{file.kb}KB）</a></p>
+    <p class="jg-meta">登録は不要です。自院に合わせて書き換えて使えます。使う人：{f.who}</p>
+    <p class="jg-box jg-warn">{f.warning}</p>
+
+    <img class="fmj-prev" src={withBase(`/ja/forms/${f.slug}.webp`)} alt={`${f.name}のExcelのプレビュー`} width="1200" height="849" />
+
+    <section class="jg-sec">
+      <h2>入っているもの</h2>
+      <ul>{f.inside.map((s) => <li>{s}</li>)}</ul>
+      <h2>使う順番</h2>
+      <ol>{f.howto.map((s) => <li>{s}</li>)}</ol>
+    </section>
+
+    {f.criteria && (
+      <section class="jg-sec">
+        <h2>区分ごとの内容</h2>
+        <ul>{f.criteria.map((c) => <li><strong>{c.name}</strong>：{c.rule}</li>)}</ul>
+      </section>
+    )}
+    {f.tasks && (
+      <section class="jg-sec">
+        <h2>チェックする項目</h2>
+        <ol>{f.tasks.map(([when, what]) => <li>【{when}】{what}</li>)}</ol>
+      </section>
+    )}
+    {f.deadlines && (
+      <section class="jg-sec">
+        <h2>締切の例（2027年の報告）</h2>
+        <ul>{f.deadlines.map(([p, kind, term]) => <li>{p}（{kind}）：{term}</li>)}</ul>
+      </section>
+    )}
+
+    <section class="jg-sec">
+      <h2>根拠と限界</h2>
+      <p>{f.basis}</p>
+      <ul>{f.sources.map((s) => <li><a href={s.url} target="_blank" rel="noopener">{s.label} ↗</a></li>)}</ul>
+      <p class="jg-meta">内容の確認日 {checked}。{disclaimer}</p>
+      <h2>あわせて読む</h2>
+      <ul>
+        {f.related.map((r) => <li><a href={withBase(r.href)}>{r.label}</a></li>)}
+        {forms.filter((x) => x.slug !== f.slug).map((x) => <li><a href={withBase(`/ja/forms/${x.slug}/`)}>{x.name}</a></li>)}
+      </ul>
+    </section>
+  </article>
+</JaLayout>

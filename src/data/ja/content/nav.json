@@ -110,6 +110,11 @@
     "enabled": true
   },
   {
+    "href": "/ja/forms/",
+    "key": "forms",
+    "enabled": true
+  },
+  {
     "href": "/ja/ai-tools/",
     "key": "aiTools",
     "enabled": true

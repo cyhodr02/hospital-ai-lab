@@ -59,6 +59,7 @@
 - [医療DX年表](https://hospital-ai-lab.com/ja/dx-roadmap/): 厚生労働省告示「医療情報化推進方針」などの一次資料に基づく、病院が備える節目の年表(出典・確認日つき)
 - [制度カレンダー](https://hospital-ai-lab.com/ja/calendar/): 補助金の締切・年度の節目・検討会や公募の案内を近い順に
 - [実務ガイド](https://hospital-ai-lab.com/ja/practice/): マイナ保険証の窓口対応、サイバーセキュリティ自己点検(令和8年度チェックリスト)、院内AI利用ルールの雛形
+- [様式ダウンロード](https://hospital-ai-lab.com/ja/forms/): ICU・HCU・SCU 経過措置の確認シート、2年に1度の届出とりまとめ表、G-MIS定期報告の準備チェック表(Excel, 登録不要)
 - [患者さん向け](https://hospital-ai-lab.com/ja/patients/): AIに健康相談をする前に知っておきたいこと、病院でAIが使われるとき、マイナ保険証と医療情報ネット(一般情報・公的資料に基づく)
 - 일본어 전용 안내문: [llms.txt (日本語)](https://hospital-ai-lab.com/ja/llms.txt) · [llms-full.txt](https://hospital-ai-lab.com/ja/llms-full.txt)
 - [更新情報](https://hospital-ai-lab.com/ja/updates/): 최근 45일간 일본어판에 추가된 뉴스·보조금·동영상·글(날짜는 실제 발행일·모집 시작일·추가일)

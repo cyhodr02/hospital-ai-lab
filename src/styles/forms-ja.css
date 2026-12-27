@@ -1,0 +1,11 @@
+/* 일본어판 내려받는 서식(/ja/forms/) (2026-12-27). ja-guide.css 와 함께 쓴다. */
+[data-locale='ja'] .fmj { padding-block: 24px 48px; max-width: 52rem; }
+[data-locale='ja'] .fmj ul, [data-locale='ja'] .fmj ol { padding-left: 1.4rem; line-height: 1.85; }
+[data-locale='ja'] .fmj li { margin: 4px 0; overflow-wrap: anywhere; }
+[data-locale='ja'] .fmj-due { font-weight: 700; color: color-mix(in srgb, #d92d20 65%, var(--ja-text)); }
+[data-locale='ja'] .fmj-btn { display: inline-block; padding: 11px 22px; border-radius: 8px; background: var(--ja-primary); color: var(--ja-surface); font-weight: 700; text-decoration: none; }
+[data-locale='ja'] .fmj-list { display: grid; gap: 16px; margin: 20px 0; }
+[data-locale='ja'] .fmj-card { border: 1px solid var(--ja-border); background: var(--ja-surface); border-radius: 10px; padding: 18px; }
+[data-locale='ja'] .fmj-card h2 { margin: 0; font-size: 18px; line-height: 1.5; }
+[data-locale='ja'] .fmj-card p { line-height: 1.8; }
+[data-locale='ja'] .fmj-prev { display: block; width: 100%; height: auto; margin: 16px 0; border: 1px solid var(--ja-border); border-radius: 8px; background: #fff; }

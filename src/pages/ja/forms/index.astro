@@ -1,0 +1,40 @@
+---
+// 일본어판 내려받는 서식 목록 (2026-12-27, 오너 승인). 내용은 src/data/forms-ja.json.
+import JaLayout from '../../../layouts/JaLayout.astro';
+import { forms, fileOf, disclaimer } from '../../../utils/forms-ja';
+import { withBase } from '../../../utils/site';
+import '../../../styles/ja-guide.css';
+import '../../../styles/forms-ja.css';
+
+const root = 'https://hospital-ai-lab.com';
+const schema = [{
+  '@type': 'ItemList',
+  '@id': `${root}/ja/forms/#list`,
+  numberOfItems: forms.length,
+  itemListElement: forms.map((f, i) => ({ '@type': 'ListItem', position: i + 1, name: f.name, url: `${root}/ja/forms/${f.slug}/` })),
+}];
+---
+
+<JaLayout
+  schema={schema}
+  standalone
+  crumb="様式ダウンロード"
+  title="病院事務の様式ダウンロード（Excel・無料）"
+  description="ICU・HCUの経過措置の確認シート、三師届・業務従事者届のとりまとめ表、G-MIS定期報告の準備チェック表を、登録なしで無料でダウンロードできます。"
+>
+  <div class="container fmj">
+    <h1>病院事務の様式ダウンロード</h1>
+    <p class="jg-lead">締切のある届出を、医事課や看護部で手分けするためのExcelです。登録なしで使えます。</p>
+    <div class="fmj-list">
+      {forms.map((f) => (
+        <article class="fmj-card">
+          <h2><a href={withBase(`/ja/forms/${f.slug}/`)}>{f.name}</a></h2>
+          <p class="fmj-due">{f.deadlineLabel}</p>
+          <p>{f.lead}</p>
+          <a class="fmj-btn" href={withBase(fileOf(f).href)} download={fileOf(f).download} aria-label={`${f.name}（Excel）をダウンロード`}>Excelをダウンロード</a>
+        </article>
+      ))}
+    </div>
+    <p class="jg-meta">{disclaimer}</p>
+  </div>
+</JaLayout>
