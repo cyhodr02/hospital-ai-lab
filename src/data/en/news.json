@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-28T13:44:35.298Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · TechCrunch · NEJM AI · The Guardian · Radiology Business",
+  "updatedAt": "2026-12-28T15:24:18.833Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · TechCrunch · NEJM AI · The Guardian",
   "items": [
+    {
+      "title": "UC San Diego Health physicians, nurses object to AI cameras in ORs",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/uc-san-diego-health-physicians-nurses-object-to-ai-cameras-in-ors/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-28T15:21:23.000Z"
+    },
+    {
+      "title": "ONC’s HTI-5 rule takes effect: 8 things to know",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/oncs-hti-5-rule-takes-effect-8-things-to-know/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-28T15:02:59.000Z"
+    },
+    {
+      "title": "Orlando Health restoring EHR after AI-enabled cyberattack",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-restoring-epic-after-ai-enabled-cyberattack/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-28T14:57:58.000Z"
+    },
+    {
+      "title": "What did Epic actually launch in 2026?",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/what-did-epic-actually-launch-in-2026/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-28T14:48:56.000Z"
+    },
     {
       "title": "STAT+: 3 major trends to watch in telehealth",
       "link": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
