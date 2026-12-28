@@ -1,7 +1,67 @@
 {
-  "updatedAt": "2026-12-28T11:00:12.442Z",
+  "updatedAt": "2026-12-28T14:58:34.981Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Созданная Сбербанком компания скупает доступ к чужим специалистам по нейросетям, играм, «1С», Frontend и Backend",
+      "link": "https://www.cnews.ru/news/top/2026-12-25_dochka_sberbanka_kupit",
+      "source": "CNews",
+      "pubDate": "2026-12-28T14:28:00.000Z"
+    },
+    {
+      "title": "SYNTX.AI MCP: 32 видеомодели и 13 моделей картинок прямо из вашего агента",
+      "link": "https://habr.com/ru/companies/syntx_ai/articles/1126210/?utm_campaign=1126210&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T13:46:51.000Z"
+    },
+    {
+      "title": "Разработчик запустил ИИ USTM-1 на калькуляторе Casio fx-9750GIII",
+      "link": "https://habr.com/ru/articles/1126216/?utm_campaign=1126216&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T13:08:21.000Z"
+    },
+    {
+      "title": "Трепещите! ИИ-агенты идут… косячить",
+      "link": "https://habr.com/ru/companies/garda/articles/1126044/?utm_campaign=1126044&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T13:00:56.000Z"
+    },
+    {
+      "title": "«Почта России» завершила второй этап проекта по киберустойчивости с учетом ИИ-угроз",
+      "link": "https://www.cnews.ru/news/line/2026-12-28_pochta_rossii_zavershila",
+      "source": "CNews",
+      "pubDate": "2026-12-28T12:49:00.000Z"
+    },
+    {
+      "title": "Нейросеть построила 3D-модель породы вокруг скважины почти без размеченных данных и в четыре раза снизила ошибку оценки проницаемости",
+      "link": "https://www.cnews.ru/news/line/2026-12-28_nejroset_postroila_3d-model",
+      "source": "CNews",
+      "pubDate": "2026-12-28T12:35:00.000Z"
+    },
+    {
+      "title": "Что доверить ИИ‑агентам в крупной компании?",
+      "link": "https://habr.com/ru/companies/pgkdigital/articles/1126136/?utm_campaign=1126136&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T12:32:35.000Z"
+    },
+    {
+      "title": "Исследование: пользователи ИИ чаще называли покупку автомобиля лёгкой",
+      "link": "https://www.cnews.ru/news/top/2026-12-25_issledovanie_polzovateli",
+      "source": "CNews",
+      "pubDate": "2026-12-28T12:01:00.000Z"
+    },
+    {
+      "title": "Российский бизнес инвестирует в обучение ИИ-навыкам",
+      "link": "https://www.cnews.ru/news/line/2026-12-28_rossijskij_biznes_investiruet",
+      "source": "CNews",
+      "pubDate": "2026-12-28T11:29:00.000Z"
+    },
+    {
+      "title": "Пять ИИ-агентов вместо аниматоров: новые технологии по-новогоднему",
+      "link": "https://habr.com/ru/companies/datasapience/articles/1126132/?utm_campaign=1126132&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T11:25:47.000Z"
+    },
     {
       "title": "Взрываем веса! Как заставить маленькую LLM ломаться от любой правки весов (FCP) (исследование)",
       "link": "https://habr.com/ru/articles/1126078/?utm_campaign=1126078&utm_source=habrahabr&utm_medium=rss",
@@ -1741,66 +1801,6 @@
       "link": "https://habr.com/ru/articles/1120762/?utm_campaign=1120762&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-16T11:28:18.000Z"
-    },
-    {
-      "title": "100 лучших исследований ИИ за 2026 год от alphaXiv",
-      "link": "https://habr.com/ru/companies/bothub/articles/1120744/?utm_campaign=1120744&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-16T10:50:12.000Z"
-    },
-    {
-      "title": "ТПП Пензенской области внедрила ИИ-сервис: валидация бизнес-идеи за 12 минут вместо четырёх недель и в 20–60 раз дешевле агентского исследования",
-      "link": "https://www.cnews.ru/news/line/2026-12-16_tpp_penzenskoj_oblasti_vnedrila",
-      "source": "CNews",
-      "pubDate": "2026-12-16T10:34:00.000Z"
-    },
-    {
-      "title": "«Соцтех» своими силами разработал ИИ-подсказки для техподдержки на платформе SimpleOne",
-      "link": "https://www.cnews.ru/news/line/2026-12-16_sotsteh_svoimi_silami_razrabotal",
-      "source": "CNews",
-      "pubDate": "2026-12-16T10:27:00.000Z"
-    },
-    {
-      "title": "Появился компьютерный червь, который охотится на ИИ-агентов — AI-Hulud заражает инструкции для нейросетей",
-      "link": "https://3dnews.ru/1152715/poyavilsya-kompyuterniy-cherv-kotoriy-ohotitsya-na-iiagentov-aihulud-zaragaet-instruktsii-dlya-neyrosetey",
-      "source": "3DNews",
-      "pubDate": "2026-12-16T10:26:00.000Z"
-    },
-    {
-      "title": "«Аксиома ИскИн» в Едином реестре российского ПО: платформа корпоративного ИИ с отраслевыми базами знаний",
-      "link": "https://www.cnews.ru/news/line/2026-12-16_aksioma_iskin_v_edinom",
-      "source": "CNews",
-      "pubDate": "2026-12-16T09:54:00.000Z"
-    },
-    {
-      "title": "УЦСБ и «Солар»: треть российских компаний рассматривает возможность делегирования решений ИИ",
-      "link": "https://www.cnews.ru/news/line/2026-12-16_utssb_i_solar_tret_rossijskih",
-      "source": "CNews",
-      "pubDate": "2026-12-16T09:40:00.000Z"
-    },
-    {
-      "title": "«Лаборатория Касперского» обнаружила вредоносные ИИ-модели на открытой платформе для разработчиков Hugging Face",
-      "link": "https://www.cnews.ru/news/line/2026-12-16_laboratoriya_kasperskogo",
-      "source": "CNews",
-      "pubDate": "2026-12-16T08:30:00.000Z"
-    },
-    {
-      "title": "Google представила лучшую ИИ-модель принятия решений Gemini Decision 2",
-      "link": "https://3dnews.ru/1152708/google-predstavila-luchshuyu-iimodel-prinyatiya-resheniy-gemini-decision-2",
-      "source": "3DNews",
-      "pubDate": "2026-12-16T08:02:00.000Z"
-    },
-    {
-      "title": "«Блазар» представила платформу Blazar AI VA для защиты корпоративного ИИ",
-      "link": "https://www.cnews.ru/news/line/2026-12-16_blazar_predstavila_platformu",
-      "source": "CNews",
-      "pubDate": "2026-12-16T07:34:00.000Z"
-    },
-    {
-      "title": "Как мы заставили ИИ писать документацию интерфейса вместо нас",
-      "link": "https://habr.com/ru/articles/1119772/?utm_campaign=1119772&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-16T06:09:29.000Z"
     }
   ]
 }
