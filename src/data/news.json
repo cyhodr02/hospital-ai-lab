@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-28T04:06:32.460Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · ZDNet Korea · 뉴시스 · 디지털투데이 · 연합뉴스",
+  "updatedAt": "2026-12-28T05:18:17.964Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · ZDNet Korea · 뉴시스 · 디지털투데이 · 연합뉴스 · 매일경제 · 보건복지부",
   "items": [
+    {
+      "title": "AI한테 의료 상담 받아도 될까…대화 길어질수록 안전성 '뚝'",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725665",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-28T13:45:27.000Z"
+    },
+    {
+      "title": "메타 AI '뮤즈', 암호화 메시지 무단 열람 의혹...집단소송 제기",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218920",
+      "source": "AI타임스",
+      "pubDate": "2026-12-28T13:32:51.000Z"
+    },
+    {
+      "title": "한국인 21만 명 건강데이터 연결…신약개발 지평 넓어진다",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425236",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-28T13:27:48.000Z"
+    },
+    {
+      "title": "차AI헬스케어, 일본 닛쇼메디컬에 ‘ 셀터미 HS’ 첫 공급",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019864",
+      "source": "의학신문",
+      "pubDate": "2026-12-28T13:01:52.000Z"
+    },
     {
       "title": "카르나AI, CES 2027서 AI 웰니스 솔루션 ‘헬스뷰어’ 공개",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244151",
@@ -159,10 +183,40 @@
       "pubDate": "2026-12-28T05:59:00.000Z"
     },
     {
+      "title": "\"신약 발굴 속도\"…'릴리 튠랩' 참여하는 K바이오",
+      "link": "https://www.newsis.com/view/NISX20261228_0003925923",
+      "source": "뉴시스",
+      "pubDate": "2026-12-28T05:02:16.000Z"
+    },
+    {
+      "title": "경과원, 바이오산업 AI 전환 밑그림…5개년 육성 전략 마련",
+      "link": "https://www.mk.co.kr/news/society/12244088",
+      "source": "매일경제",
+      "pubDate": "2026-12-28T04:57:03.000Z"
+    },
+    {
+      "title": "\"의료AI 美진출\"…퍼즐에이아이, '이 병원'과 계약",
+      "link": "https://www.newsis.com/view/NISX20261228_0003925840",
+      "source": "뉴시스",
+      "pubDate": "2026-12-28T04:43:00.000Z"
+    },
+    {
+      "title": "아이티센엔텍, 공군 지휘통제체계에 AI 입힌다…380억 사업 계약",
+      "link": "https://www.newsis.com/view/NISX20261228_0003925745",
+      "source": "뉴시스",
+      "pubDate": "2026-12-28T04:32:15.000Z"
+    },
+    {
       "title": "보건의료 AI 확산, 기술혁신 넘어 ‘건강 형평성’ 확보가 관건",
       "link": "https://www.khanews.com/news/articleView.html?idxno=254739",
       "source": "병원신문",
       "pubDate": "2026-12-28T03:00:00.000Z"
+    },
+    {
+      "title": "히츠·써모 피셔, AI ‘자율실험실’ 공동 공략 나선다",
+      "link": "https://zdnet.co.kr/view/?no=20261228104710",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-28T02:01:39.000Z"
     },
     {
       "title": "AI 비서에 숙소 예약 맡길 때 '개인정보 동의' 매번 안 눌러도 된다",
@@ -6335,62 +6389,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423532",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-07T12:52:54.000Z"
-    },
-    {
-      "title": "대웅제약, AI 헬스케어 사업 확대ㆍ검진 전주기 관리로",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259763",
-      "source": "의약뉴스",
-      "pubDate": "2026-12-07T12:32:08.000Z"
-    },
-    {
-      "title": "의협 “디지털헬스케어법, 건강정보 보호 안전장치 보완 시급”",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259764",
-      "source": "의약뉴스",
-      "pubDate": "2026-12-07T12:30:04.000Z"
-    },
-    {
-      "title": "수술실 들어간 제주 환자, 의사는 서울 있었다…450㎞ 뛰어넘은 마법은",
-      "link": "https://www.mk.co.kr/news/business/12228224",
-      "source": "매일경제",
-      "pubDate": "2026-12-07T12:04:48.000Z"
-    },
-    {
-      "title": "길병원, 2026 가천의과학심포지엄 개최",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416204",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-07T12:01:07.000Z"
-    },
-    {
-      "title": "휴이노, 사이버 위기 대응 모의훈련 ‘상위 1.4%’ 우수기업 선정",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018241",
-      "source": "의학신문",
-      "pubDate": "2026-12-07T11:45:31.000Z"
-    },
-    {
-      "title": "척추수술 후 감염 예측하는 머신러닝 모델 개발",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416194",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-07T11:40:26.000Z"
-    },
-    {
-      "title": "코어라인소프트, 국제표준 AI 신뢰성 인증 14개 항목 ‘모두 통과’",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018235",
-      "source": "의학신문",
-      "pubDate": "2026-12-07T11:34:50.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "건보공단 공익캠페인, ‘대한민국 공공브랜드 대상’ 등 2관왕 수상",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243343",
-      "source": "라포르시안",
-      "pubDate": "2026-12-07T11:30:00.000Z"
-    },
-    {
-      "title": "코어라인소프트, 국제표준 기반 AI 신뢰성 인증 획득",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243332",
-      "source": "라포르시안",
-      "pubDate": "2026-12-07T11:05:00.000Z"
     }
   ]
 }
