@@ -1,6 +1,30 @@
 {
-  "updatedAt": "2026-12-28T01:47:38.807Z",
+  "updatedAt": "2026-12-28T05:36:33.375Z",
   "items": [
+    {
+      "title": "AI한테 의료 상담 받아도 될까…대화 길어질수록 안전성 '뚝'",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725665",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-28T13:45:27.000Z"
+    },
+    {
+      "title": "다쏘시스템, CES 2027서 버추얼 트윈 기반 스킨케어 개발 과정 공개",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725656",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-28T12:55:55.000Z"
+    },
+    {
+      "title": "카르나AI, CES 2027서 AI 웰니스 솔루션 ‘헬스뷰어’ 공개",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244151",
+      "source": "라포르시안",
+      "pubDate": "2026-12-28T12:00:45.000Z"
+    },
+    {
+      "title": "AI도 약을 아는 시대, 약사의 전문성은 어디로 향해야 하나",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551783",
+      "source": "약사공론",
+      "pubDate": "2026-12-28T12:00:00.000Z"
+    },
     {
       "title": "을지대 제14대 총장에 박준영 이사장 선임",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99770",
@@ -1876,32 +1900,6 @@
       "link": "http://www.newsmp.com/news/articleView.html?idxno=259696",
       "source": "의약뉴스",
       "pubDate": "2026-12-03T19:57:17.000Z"
-    },
-    {
-      "title": "AI 신약개발·제조 혁신 속도 낸다…정부, 전주기 지원 검토",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81345",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-03T14:00:00.000Z"
-    },
-    {
-      "title": "광주 GPU 지원받은 고려대, 맥파 분석 AI 개발…비교 평가 18개 중 12개 최고점",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218046",
-      "source": "AI타임스",
-      "pubDate": "2026-12-03T11:58:40.000Z"
-    },
-    {
-      "title": "상온 보관 백신·우주 신약개발·AI 응급이송…한국형 ARPA-H 중간 성과 공개",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243221",
-      "source": "라포르시안",
-      "pubDate": "2026-12-03T11:50:00.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "ASCO, 2027년 아시아 종양학 학술대회 초록 모집 시작",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550597",
-      "source": "약사공론",
-      "pubDate": "2026-12-03T11:24:14.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 보건복지부 · 디지털투데이 · AI타임스"
