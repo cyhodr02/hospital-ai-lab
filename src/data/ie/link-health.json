@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-27T19:53:55.766Z",
-  "total": 32,
-  "ok": 24,
+  "checkedAt": "2026-12-28T20:00:14.931Z",
+  "total": 33,
+  "ok": 25,
   "unknown": 8,
   "unknownList": [
     {
@@ -13,11 +13,11 @@
       "status": 503
     },
     {
-      "url": "https://www.hiqa.ie/areas-we-work/health-information/healthdataie",
+      "url": "https://www.hiqa.ie/hiqa-news-updates/hiqa-begins-rollout-new-national-health-dataset-catalogue-health-data-holders",
       "status": 503
     },
     {
-      "url": "https://www.hiqa.ie/hiqa-news-updates/hiqa-begins-rollout-new-national-health-dataset-catalogue-health-data-holders",
+      "url": "https://www.hiqa.ie/areas-we-work/health-information/healthdataie",
       "status": 503
     },
     {
