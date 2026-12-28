@@ -54,6 +54,8 @@ export async function GET(context) {
     // 하루에도 여러 번 배포되는 사이트라 실제로 문제가 된다).
     xmlns: { atom: 'http://www.w3.org/2005/Atom' },
     customData: [
+      // 브라우저에서 열었을 때 안내 화면을 그리는 스크립트(RSS 리더는 무시한다).
+      `<script xmlns="http://www.w3.org/1999/xhtml" src="${BASE}/rss-view.js"></script>`,
       '<language>fr</language>',
       `<atom:link href="${new URL(`${BASE}/fr/rss.xml`, context.site).href}" rel="self" type="application/rss+xml"/>`,
       posts.length ? `<lastBuildDate>${posts[0].data.pubDate.toUTCString()}</lastBuildDate>` : '',
