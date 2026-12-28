@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-28T22:50:31.766Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 한국경제 · 디지털투데이 · 보건복지부",
+  "updatedAt": "2026-12-28T23:49:14.258Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "한미사이언스 투자사, 췌장암 치료기기 세계 첫 허가",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425304",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-29T08:25:01.000Z"
+    },
     {
       "title": "AI 키우고 R&D 살린 과기정통부…사이버 보안은 숙제로",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725678",
@@ -43,6 +49,18 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551923",
       "source": "약사공론",
       "pubDate": "2026-12-29T05:47:00.000Z"
+    },
+    {
+      "title": "의료 AI 혁신의료기술 평가 사례 한눈에",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254821",
+      "source": "병원신문",
+      "pubDate": "2026-12-28T23:27:00.000Z"
+    },
+    {
+      "title": "진학사 캐치, 실무형 AI 검사 도입처 확대…대학 교육·기업 채용 활용",
+      "link": "https://zdnet.co.kr/view/?no=20261229082422",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-28T23:24:22.000Z"
     },
     {
       "title": "약국에 스며드는 AI '처방 분석부터 복약지도까지'",
@@ -6367,24 +6385,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423585",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-07T20:07:03.000Z"
-    },
-    {
-      "title": "건보공단, 국민 신뢰 기반 AI 공공서비스 구축 속도",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99403",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-07T20:04:32.000Z"
-    },
-    {
-      "title": "반도체·검색·챗봇 기업이 신약개발에 뛰어든 이유",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423583",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-07T19:54:13.000Z"
-    },
-    {
-      "title": "환자 진단하며 쌓은 데이터…빅파마의 새로운 신약개발 자산",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423582",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-07T19:42:36.000Z"
     }
   ]
 }
