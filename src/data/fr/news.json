@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-28T12:31:37.915Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · 20 Minutes · Le Parisien · Ouest-France · Hospimedia · Egora · Libération · Europe 1 · France 24 · Sud Ouest · Le Figaro · Les Échos · ZDNet France",
+  "updatedAt": "2026-12-28T13:48:53.558Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · 20 Minutes · Le Parisien · Ouest-France · Hospimedia · Egora · Libération · Europe 1 · France 24 · Sud Ouest · Le Figaro · Les Échos · ZDNet France · Les Numériques",
   "items": [
+    {
+      "title": "IA et conseils médicaux : pourquoi ChatGPT, Gemini et Claude cèdent quand un patient conteste leurs avis",
+      "link": "https://www.lesnumeriques.com/intelligence-artificielle/ia-et-conseils-medicaux-pourquoi-chatgpt-gemini-et-claude-cedent-quand-un-patient-conteste-leurs-avis-n270094.html",
+      "source": "Les Numériques",
+      "pubDate": "2026-12-28T13:43:00.000Z"
+    },
     {
       "title": "Santé : Whoop souhaite que son assistant IA communique avec votre médecin",
       "link": "https://www.zdnet.fr/actualites/sante-whoop-souhaite-que-son-assistant-ia-communique-avec-votre-medecin-511015.htm#xtor=RSS-1",
@@ -13,6 +19,12 @@
       "link": "http://www.lequotidiendumedecin.fr/innovation-agir-plutot-que-subir",
       "source": "Le Quotidien du Médecin",
       "pubDate": "2026-12-28T05:00:00.000Z"
+    },
+    {
+      "title": "Bilan CYBER de l'année 2026",
+      "link": "https://dsih.fr/articles/6519/bilan-cyber-de-lannee-2026",
+      "source": "DSIH",
+      "pubDate": "2026-12-28T00:00:00.000Z"
     },
     {
       "title": "« J’ai terminé la soirée sur un brancard d’hôpital » : mordue par un chien le soir de Noël, cette Bretonne témoigne",
