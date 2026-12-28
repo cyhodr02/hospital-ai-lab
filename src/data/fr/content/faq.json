@@ -174,5 +174,12 @@
     "sources": [
       "https://www.cnil.fr/fr/securite-tracer-les-operations"
     ]
+  },
+  {
+    "question": "Que prévoir dans le contrat quand un prestataire d’IA assure la télémaintenance ?",
+    "answer": "La CNIL recommande d’insérer une clause de sécurité dans les contrats de maintenance pour encadrer l’accès des prestataires aux systèmes d’information. Son exemple de clause prévoit une autorisation d’accès (ou une information préalable), la fermeture de l’accès au terme de chaque intervention et la tenue de registres. Il se combine avec la clause de confidentialité de sous-traitance. Il s’agit d’une information générale, pas d’un conseil juridique.",
+    "sources": [
+      "https://www.cnil.fr/fr/securite-encadrer-la-maintenance-et-la-fin-de-vie-des-materiels-et-logiciels"
+    ]
   }
 ]

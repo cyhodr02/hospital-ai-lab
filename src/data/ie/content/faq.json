@@ -176,5 +176,12 @@
     "sources": [
       "https://www.dataprotection.ie/en/organisations/international-transfers/transfers-personal-data-third-countries-or-international-organisations"
     ]
+  },
+  {
+    "question": "Do the UDI and implant card checks apply to older, legacy medical devices?",
+    "answer": "No, according to the HPRA guide to verifying device compliance information (SUR-G0054-1, 28 October 2026). It says the other checks in the guide apply to legacy devices, meaning those certified under the previous EU directives, but UDI and implant card requirements do not. Note which of your devices are legacy ones, so a gap in a UDI field is not mistaken for a recording error. This is general information, not legal advice.",
+    "sources": [
+      "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/sur-g0054-guide-to-verifying-device-compliance-information-v1.pdf?sfvrsn=c7ca4745_10"
+    ]
   }
 ]

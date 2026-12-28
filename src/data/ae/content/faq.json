@@ -176,5 +176,12 @@
     "sources": [
       "https://www.dha.gov.ae/uploads/082022/Artificial%20Intelligence%20Policy20228457.pdf"
     ]
+  },
+  {
+    "question": "What quality checks should data pass before an Abu Dhabi hospital shares it?",
+    "answer": "The DoH Data Sharing, Integration and Interoperability Standard (section 2.4.2) says all data must be validated and quality checked for accuracy, completeness, consistency, uniqueness, timeliness and validity before it is shared or exchanged, including metadata validation. Ask who ran the checks on a dataset and when before it goes to an AI vendor. This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Data-Sharing-Integration-and-Interoperability-Standard.ashx"
+    ]
   }
 ]

@@ -182,5 +182,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "If one line in our consent form breaks the law, is the whole consent invalid?",
+    "answer": "Section 6(2) of the DPDP Act, 2023 says any part of the consent that infringes the Act, its rules or another law is invalid to the extent of that infringement. The Act's illustration keeps consent for an insurance policy apart from a waiver of the right to complain, and treats the waiver as invalid. Have your data or legal lead review the whole form anyway. Provisions may come into force on different dates. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]

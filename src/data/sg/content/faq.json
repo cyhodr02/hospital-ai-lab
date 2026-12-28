@@ -164,5 +164,12 @@
     "sources": [
       "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
     ]
+  },
+  {
+    "question": "What should happen to data and models when a hospital AI tool is retired?",
+    "answer": "AIHGle 2.0 (section 5.6.1) says there should be secure disposal or destruction of all data and models in accordance with data protection standards and any rules that apply to the organisation, with data sanitisation, software de-activation and physical destruction as examples. The exit plan should also cover data transfer, archival and alternative clinical processes. Ask for written confirmation of what was destroyed. This is general information, not legal advice.",
+    "sources": [
+      "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
+    ]
   }
 ]
