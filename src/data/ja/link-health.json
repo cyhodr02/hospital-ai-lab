@@ -1,16 +1,52 @@
 {
-  "checkedAt": "2026-12-27T19:10:37.678Z",
-  "total": 215,
-  "ok": 211,
-  "unknown": 4,
+  "checkedAt": "2026-12-28T19:19:31.308Z",
+  "total": 219,
+  "ok": 206,
+  "unknown": 13,
   "unknownList": [
+    {
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY6tMAH",
+      "status": 503
+    },
+    {
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXuqMAH",
+      "status": 503
+    },
+    {
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY6uMAH",
+      "status": 503
+    },
+    {
+      "url": "https://www.jgrants-portal.go.jp/",
+      "status": 503
+    },
+    {
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXvUMAX",
+      "status": 503
+    },
+    {
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDbHxMAL",
+      "status": 503
+    },
     {
       "url": "https://shirobon.net/doubt/r06/007-q023-00-00-i/",
       "status": 403
     },
     {
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003l6UrUAI",
+      "status": 503
+    },
+    {
       "url": "https://janis.mhlw.go.jp/",
       "status": 403
+    },
+    {
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000004SNKLUA4",
+      "status": 503
+    },
+    {
+      "url": "https://work-holiday.mhlw.go.jp/interval/",
+      "status": 503
     },
     {
       "url": "https://www.iryou.teikyouseido.mhlw.go.jp/",
