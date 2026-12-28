@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-28T21:49:14.896Z",
+  "updatedAt": "2026-12-28T22:50:31.766Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 한국경제 · 디지털투데이 · 보건복지부",
   "items": [
+    {
+      "title": "AI 키우고 R&D 살린 과기정통부…사이버 보안은 숙제로",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725678",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-29T07:30:00.000Z"
+    },
     {
       "title": "AI가 의사 역할 얼마나 대체하나…의료 AI 수가 논의 핵심 쟁점",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045888",
@@ -74,7 +80,9 @@
       "title": "'정식등재' 앞둔 의료AI…산업계 \"유연한 보상체계 필요\"",
       "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200778",
       "source": "의협신문",
-      "pubDate": "2026-12-28T18:58:00.000Z"
+      "pubDate": "2026-12-28T18:58:00.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "\"2027년 한의약 발전 체감하는 실질적 변화 만들겠다\"",
@@ -148,7 +156,7 @@
       "source": "의협신문",
       "pubDate": "2026-12-28T15:09:00.000Z",
       "popular": true,
-      "rank": 5
+      "rank": 1
     },
     {
       "title": "히츠-써모피셔, 자율실험실 국내 공동 영업",
@@ -6377,12 +6385,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423582",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-07T19:42:36.000Z"
-    },
-    {
-      "title": "70만 병상에 열린 AI 시장…설치보다 중요한 '가동률'",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423581",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-07T19:33:27.000Z"
     }
   ]
 }
