@@ -1,12 +1,24 @@
 {
-  "updatedAt": "2026-12-27T22:18:00.897Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · iThome · 自由時報 · ETtoday · 醫療新聞網",
+  "updatedAt": "2026-12-28T01:55:17.346Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 醫療新聞網 · 中央廣播電臺",
   "items": [
+    {
+      "title": "AI時代的基礎教育",
+      "link": "https://www.mdnkids.com/content.asp?Link_String_=24CS00000GRYFWE&utm_source=RSS&utm_campaign=RSS",
+      "source": "醫療新聞網",
+      "pubDate": "2026-12-28T00:00:00.000Z"
+    },
     {
       "title": "慢性病患者「久病成良醫」，自己開發穿戴裝置 Juno Band 用語音記錄症狀",
       "link": "https://technews.tw/2026/12/27/an-oxford-genomic-medicine-grad-couldnt-figure-out-his-own-disabling-illness-so-he-built-the-wearable-he-needed/",
       "source": "科技新報",
       "pubDate": "2026-12-27T08:30:00.000Z"
+    },
+    {
+      "title": "[國際] AI攻擊央行、減重藥衝擊食品業 Syz列2027年意外情境",
+      "link": "https://www.rti.org.tw/news?uid=3&pid=1059912",
+      "source": "中央廣播電臺",
+      "pubDate": "2026-12-27T05:54:32.000Z"
     },
     {
       "title": "AI攻擊央行、減重藥衝擊食品業 Syz列2027年意外情境",
@@ -1681,12 +1693,6 @@
       "link": "https://www.cna.com.tw/news/ahel/202611280067.aspx",
       "source": "中央社",
       "pubDate": "2026-11-28T06:11:08.000Z"
-    },
-    {
-      "title": "從南韓看AI時代的考試",
-      "link": "https://www.mdnkids.com/content.asp?Link_String_=24BS00000HFQBOR&utm_source=RSS&utm_campaign=RSS",
-      "source": "醫療新聞網",
-      "pubDate": "2026-11-28T00:00:00.000Z"
     }
   ]
 }
