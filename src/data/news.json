@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-28T07:38:09.699Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · ZDNet Korea · 뉴시스 · 디지털투데이 · 연합뉴스 · 매일경제 · 보건복지부 · 의협신문 · 한국경제",
+  "updatedAt": "2026-12-28T09:13:32.599Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스",
   "items": [
+    {
+      "title": "\"2027년 한의약 발전 체감하는 실질적 변화 만들겠다\"",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425275",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-28T17:43:34.000Z"
+    },
+    {
+      "title": "이화의료아카데미, 실제 수술 데이터 활용 ‘이화 메디컬 랄프톤’ 개최",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244174",
+      "source": "라포르시안",
+      "pubDate": "2026-12-28T17:40:00.000Z"
+    },
+    {
+      "title": "타임X AI “알츠온 플러스, 美 메디케어 신속 급여 추진 탄력”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244172",
+      "source": "라포르시안",
+      "pubDate": "2026-12-28T17:33:12.000Z"
+    },
+    {
+      "title": "DRxS, '약사보조AI' 베타 테스트 참여 약국 100곳 모집",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425267",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-28T16:38:57.000Z"
+    },
+    {
+      "title": "쓰러지기 전에 '펜스'를…의료 AI가 넓힌 일차의료",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425261",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-28T16:38:57.000Z"
+    },
     {
       "title": "차AI헬스케어, 日 닛쇼메디컬에 '셀터미 HS' 첫 공급",
       "link": "https://www.medipana.com/news/articleView.html?idxno=425262",
@@ -221,12 +251,30 @@
       "pubDate": "2026-12-28T08:49:51.000Z"
     },
     {
+      "title": "3명 중 1명, 생성형 AI 활용해 건강정보 검색",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254796",
+      "source": "병원신문",
+      "pubDate": "2026-12-28T08:46:00.000Z"
+    },
+    {
       "title": "루닛, 이집트 국가 유방암 검진사업 수주…“영상 판독 지원”",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244115",
       "source": "라포르시안",
       "pubDate": "2026-12-28T08:45:00.000Z",
       "popular": true,
       "rank": 5
+    },
+    {
+      "title": "의료 AI 잘 쓰면 병원 보상 커진다…내년 초 수가안 윤곽",
+      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172760",
+      "source": "메디칼타임즈",
+      "pubDate": "2026-12-28T08:12:03.000Z"
+    },
+    {
+      "title": "강스템 \"AI 융합 오가노이드 NAMs 플랫폼 구축\"",
+      "link": "https://www.newsis.com/view/NISX20261228_0003926316",
+      "source": "뉴시스",
+      "pubDate": "2026-12-28T07:53:05.000Z"
     },
     {
       "title": "건강정보 찾는 3명 중 1명, AI 쓴다…20대선 40.7% 달해",
@@ -288,7 +336,9 @@
       "title": "보건의료 AI 확산, 기술혁신 넘어 ‘건강 형평성’ 확보가 관건",
       "link": "https://www.khanews.com/news/articleView.html?idxno=254739",
       "source": "병원신문",
-      "pubDate": "2026-12-28T03:00:00.000Z"
+      "pubDate": "2026-12-28T03:00:00.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "히츠·써모 피셔, AI ‘자율실험실’ 공동 공략 나선다",
@@ -6329,58 +6379,6 @@
       "pubDate": "2026-12-07T16:55:50.000Z",
       "popular": true,
       "rank": 9
-    },
-    {
-      "title": "진세호 인벤티지랩 진세호 상무 원료의약품연구회장 선임",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018286",
-      "source": "의학신문",
-      "pubDate": "2026-12-07T16:22:59.000Z"
-    },
-    {
-      "title": "동아ST, 도우 AI 솔루션 독점판매…디지털 헬스케어 확장",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018279",
-      "source": "의학신문",
-      "pubDate": "2026-12-07T16:11:47.000Z"
-    },
-    {
-      "title": "혈액검사 보고 답한다…신부전 고양이 보호자용 AI '올리버' 출시",
-      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045273",
-      "source": "청년의사",
-      "pubDate": "2026-12-07T16:04:41.000Z"
-    },
-    {
-      "title": "건보공단, 임직원 1만여명 AI 윤리교육…'인공지능 윤리 준수기관' 인증",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541269",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-12-07T15:47:04.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "가천대 길병원, ‘한국형 ARPA-H·오픈 이노베이션’ 융합 연구 가속",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018272",
-      "source": "의학신문",
-      "pubDate": "2026-12-07T15:41:38.000Z"
-    },
-    {
-      "title": "동아ST, 의료 AI 솔루션 시장 공략···디지털 헬스케어 사업 확대",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416212",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-07T15:24:22.000Z"
-    },
-    {
-      "title": "동아ST, 도우 AI 솔루션 3종 독점판매…디지털헬스 확대",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423553",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-07T15:21:11.000Z"
-    },
-    {
-      "title": "동아에스티, 도우 AI 솔루션 3종 국내 독점 판매…디지털 헬스케어 확장",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541265",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-12-07T15:09:30.000Z",
-      "popular": true,
-      "rank": 7
     }
   ]
 }
