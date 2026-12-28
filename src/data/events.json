@@ -1,11 +1,33 @@
 {
-  "updatedAt": "2026-12-27T09:13:06.169Z",
+  "updatedAt": "2026-12-28T01:47:38.807Z",
   "items": [
+    {
+      "title": "을지대 제14대 총장에 박준영 이사장 선임",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99770",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-28T09:42:46.000Z",
+      "popular": true,
+      "rank": 5
+    },
+    {
+      "title": "아이티센엔텍, 380억원 규모 공군 지휘통제체계 성능개량 착수",
+      "link": "https://zdnet.co.kr/view/?no=20261228101803",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-28T01:20:50.000Z"
+    },
+    {
+      "title": "에쓰오일, 샤힌 가동 앞두고 구매 업무에 AI 도입",
+      "link": "https://zdnet.co.kr/view/?no=20261228100043",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-28T01:00:43.000Z"
+    },
     {
       "title": "AI 챗봇, 환자가 반박하자 의료 조언 번복...83%서 위험한 답변",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218892",
       "source": "AI타임스",
-      "pubDate": "2026-12-27T17:11:23.000Z"
+      "pubDate": "2026-12-27T17:11:23.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "비아트리스 후원 '심혈관질환 헬스케어 생태계 포럼' 열려",
@@ -1880,24 +1902,6 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550597",
       "source": "약사공론",
       "pubDate": "2026-12-03T11:24:14.000Z"
-    },
-    {
-      "title": "쓰리빌리언, 뉴립스서 신약 표적 탐색 AI 에이전트 공개",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243212",
-      "source": "라포르시안",
-      "pubDate": "2026-12-03T11:20:00.000Z"
-    },
-    {
-      "title": "메디인테크 “AI 로봇 내시경 아시아 시장 접점 확대”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243204",
-      "source": "라포르시안",
-      "pubDate": "2026-12-03T10:20:00.000Z"
-    },
-    {
-      "title": "휴이노, 인접 심박 활용 부정맥 AI 보정 기술 유효성 입증",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416067",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-03T09:30:50.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 보건복지부 · 디지털투데이 · AI타임스"
