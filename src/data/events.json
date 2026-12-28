@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-28T05:36:33.375Z",
+  "updatedAt": "2026-12-28T09:36:00.309Z",
   "items": [
+    {
+      "title": "이화의료아카데미, 실제 수술 데이터 활용 ‘이화 메디컬 랄프톤’ 개최",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244174",
+      "source": "라포르시안",
+      "pubDate": "2026-12-28T17:40:00.000Z"
+    },
+    {
+      "title": "전북대병원, ‘2026 의사과학자-기업 기술매칭 데이’ 개최",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019889",
+      "source": "의학신문",
+      "pubDate": "2026-12-28T15:47:03.000Z"
+    },
+    {
+      "title": "시스루얼라이너, 올해 마지막 오프라인 세미나 성료…\"AI·생역학 기술로 치과 진료 시스템화\"",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244161",
+      "source": "라포르시안",
+      "pubDate": "2026-12-28T13:58:52.000Z"
+    },
     {
       "title": "AI한테 의료 상담 받아도 될까…대화 길어질수록 안전성 '뚝'",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725665",
@@ -1882,24 +1900,6 @@
       "link": "https://zdnet.co.kr/view/?no=20261204091005",
       "source": "ZDNet Korea",
       "pubDate": "2026-12-04T00:10:05.000Z"
-    },
-    {
-      "title": "가온아이, 공공 전자문서 통합관리 공로로 KISA 원장상 수상",
-      "link": "https://zdnet.co.kr/view/?no=20261203175149",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-12-03T23:30:01.000Z"
-    },
-    {
-      "title": "\"최신 AI 모델도 10분 만에 뚫렸다\"…로봇·자율주행 '현실 해킹' 경고",
-      "link": "https://www.newsis.com/view/NISX20261203_0003895054",
-      "source": "뉴시스",
-      "pubDate": "2026-12-03T21:00:00.000Z"
-    },
-    {
-      "title": "복지부, 제약산업 혁신 민ㆍ관협의체에서 AI 신약개발ㆍ제조 혁신 방안 논의 外",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259696",
-      "source": "의약뉴스",
-      "pubDate": "2026-12-03T19:57:17.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 보건복지부 · 디지털투데이 · AI타임스"
