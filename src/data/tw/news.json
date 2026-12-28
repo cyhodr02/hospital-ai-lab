@@ -1,12 +1,36 @@
 {
-  "updatedAt": "2026-12-28T04:52:27.897Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 醫療新聞網 · 中央廣播電臺",
+  "updatedAt": "2026-12-28T08:12:23.388Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · iThome · ETtoday · 經濟日報 · 醫療新聞網 · 新頭殼",
   "items": [
+    {
+      "title": "亞馬遜 AI 健康助理遭誘導，自曝程式碼潛在漏洞",
+      "link": "https://infosecu.technews.tw/2026/12/28/amazon-ai-health-assistant-duped-into-helping-list-own-bugs-and-errors/",
+      "source": "科技新報",
+      "pubDate": "2026-12-28T08:00:32.000Z"
+    },
+    {
+      "title": "購買ETF慘賠1億港元 疑資金周轉困難想不開 香港AI公司創辦人墜樓身亡",
+      "link": "https://newtalk.tw/news/view/2026-12-28/1079115",
+      "source": "新頭殼",
+      "pubDate": "2026-12-28T07:59:40.000Z"
+    },
+    {
+      "title": "AI教父辛頓警告：AI失控恐釀災 籲比照藥品加強監管",
+      "link": "https://news.ltn.com.tw/news/life/breakingnews/5685828",
+      "source": "自由時報",
+      "pubDate": "2026-12-28T06:36:03.000Z"
+    },
     {
       "title": "研究：病患一再反駁 AI 就放棄安全醫療建議，僅 16.7% 對話全程安全",
       "link": "https://infosecu.technews.tw/2026/12/28/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
       "source": "科技新報",
       "pubDate": "2026-12-28T02:40:13.000Z"
+    },
+    {
+      "title": "Orlando Health遭AI駭客工具ARTEX攻擊，緊急關閉部分IT系統逾一週，醫療紀錄系統仍在復原",
+      "link": "https://www.ithome.com.tw/news/181708",
+      "source": "iThome",
+      "pubDate": "2026-12-28T02:12:15.000Z"
     },
     {
       "title": "AI時代的基礎教育",
@@ -1693,12 +1717,6 @@
       "link": "https://money.udn.com/money/story/122381/9908358",
       "source": "經濟日報",
       "pubDate": "2026-11-28T16:01:53.000Z"
-    },
-    {
-      "title": "諾貝爾生醫獎得主台大開講 坂口志文說免疫也談AI",
-      "link": "https://www.cna.com.tw/news/ahel/202611280067.aspx",
-      "source": "中央社",
-      "pubDate": "2026-11-28T06:11:08.000Z"
     }
   ]
 }
