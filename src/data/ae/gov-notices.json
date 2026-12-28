@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-25T10:24:28.155Z",
+  "updatedAt": "2026-12-28T10:28:47.170Z",
   "items": [
+    {
+      "title": "Midwifery Standard of Care",
+      "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/231226Midwifery-Standard-of-Carefor-publication.ashx",
+      "pubDate": "2026-12-28",
+      "kind": "Other DoH standard",
+      "status": "DOH/ST/HQS/MSC/V1/26/0000003230"
+    },
     {
       "title": "Standard For School-Based Rehabilitation Services",
       "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/231226SchoolBasedRehabilitationStandardfor-publication.ashx",
@@ -14,6 +21,13 @@
       "pubDate": "2026-12-25",
       "kind": "Other DoH standard",
       "status": "DOH/GL/EPRS/GITMNPAD/V1/26/0000003188"
+    },
+    {
+      "title": "Standard for Provision of Tiered Maternal and Neonatal Care Services",
+      "link": "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/231226TMF-Standardfor-publication.ashx",
+      "pubDate": "2026-12-23",
+      "kind": "Other DoH standard",
+      "status": "DOH/ST/HQS/SPMNCS/V2/26/0000003004"
     },
     {
       "title": "Neurodevelopmental Delays Care Management Standard",
