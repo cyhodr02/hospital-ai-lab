@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-28T21:11:24.409Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-28T22:12:45.565Z",
+  "source": "Медвестник · Vademecum · Хабр · CNews · Ведомости · iXBT · Фармвестник · Коммерсантъ",
   "items": [
+    {
+      "title": "ИИ-стоматолог финал MVP. Часть 4: шесть моделей, реальные снимки Genoray и пределы повторного обучения",
+      "link": "https://habr.com/ru/articles/1126376/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126376",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T21:10:12.000Z"
+    },
     {
       "title": "Джеффри Хинтон предупредил о возможном «ИИ-Чернобыле» в 2027 году и предложил запретить открытые веса мощных моделей",
       "link": "https://www.ixbt.com/news/2026/12/28/dzeffri-xinton-predupredil-o-vozmoznom-ii-cernobyle-v-2027-godu-i-predlozil-zapretit-otkrytye-vesa-moshhnyx-modelei.html",
