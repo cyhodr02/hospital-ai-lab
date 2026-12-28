@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-28T14:58:34.981Z",
+  "updatedAt": "2026-12-28T22:49:54.777Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "ИИ-стоматолог финал MVP. Часть 4: шесть моделей, реальные снимки Genoray и пределы повторного обучения",
+      "link": "https://habr.com/ru/articles/1126376/?utm_campaign=1126376&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T21:10:12.000Z"
+    },
+    {
+      "title": "Одного внедрения ИИ для успеха бизнеса оказалось недостаточно — нужно менять рабочие процессы",
+      "link": "https://3dnews.ru/1153193/odnogo-vnedreniya-ii-dlya-uspeha-biznesa-okazalos-nedostatochno-nugno-menyat-rabochie-protsessi",
+      "source": "3DNews",
+      "pubDate": "2026-12-28T15:27:00.000Z"
+    },
+    {
+      "title": "«Сегежа Групп» запустила свою ИИ-платформу",
+      "link": "https://www.cnews.ru/news/line/2026-12-28_segezha_grupp_zapustila",
+      "source": "CNews",
+      "pubDate": "2026-12-28T14:59:00.000Z"
+    },
     {
       "title": "Созданная Сбербанком компания скупает доступ к чужим специалистам по нейросетям, играм, «1С», Frontend и Backend",
       "link": "https://www.cnews.ru/news/top/2026-12-25_dochka_sberbanka_kupit",
@@ -15,7 +33,7 @@
       "pubDate": "2026-12-28T13:46:51.000Z"
     },
     {
-      "title": "Разработчик запустил ИИ USTM-1 на калькуляторе Casio fx-9750GIII",
+      "title": "Разработчик запустил ИИ на калькуляторе Casio",
       "link": "https://habr.com/ru/articles/1126216/?utm_campaign=1126216&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-28T13:08:21.000Z"
@@ -57,7 +75,7 @@
       "pubDate": "2026-12-28T11:29:00.000Z"
     },
     {
-      "title": "Пять ИИ-агентов вместо аниматоров: новые технологии по-новогоднему",
+      "title": "Пять ИИ‑агентов вместо аниматоров: новые технологии по‑новогоднему",
       "link": "https://habr.com/ru/companies/datasapience/articles/1126132/?utm_campaign=1126132&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-28T11:25:47.000Z"
@@ -1783,24 +1801,6 @@
       "link": "https://3dnews.ru/1152719/ii-nauchilsya-zametat-sledi-issledovanie-pokazalo-kak-neyroseti-skrivayutsya-ot-sistem-kontrolya",
       "source": "3DNews",
       "pubDate": "2026-12-16T12:32:00.000Z"
-    },
-    {
-      "title": "Nvidia представила открытую ИИ-модель принятия решений Nemotron 3.5 Decision",
-      "link": "https://3dnews.ru/1152716/nvidia-predstavila-otkrituyu-iimodel-prinyatiya-resheniy-nemotron-35-decision",
-      "source": "3DNews",
-      "pubDate": "2026-12-16T12:05:30.000Z"
-    },
-    {
-      "title": "В Токио появился первый в мире отдел из ИИ‑сотрудников",
-      "link": "https://habr.com/ru/articles/1120766/?utm_campaign=1120766&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-16T11:37:43.000Z"
-    },
-    {
-      "title": "Персональный ИИ‑агент «Яндекса» станет бесплатным для всех россиян на месяц",
-      "link": "https://habr.com/ru/articles/1120762/?utm_campaign=1120762&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-16T11:28:18.000Z"
     }
   ]
 }
