@@ -7,6 +7,36 @@
   },
   "sections": [
     {
+      "heading": "TIP 40 — Mengunggah PDF lebih dari 100 halaman? AI mungkin tidak melihat grafiknya",
+      "body": "File yang berhasil terunggah belum tentu gambarnya ikut dibaca.",
+      "items": []
+    },
+    {
+      "heading": "Sudah dikirim, tetapi jawabannya tidak cocok dengan grafik",
+      "body": "Anda mengunggah laporan tahunan atau pedoman yang jauh lebih dari 100 halaman, lalu meminta AI merangkum grafik di bagian belakang, tetapi yang muncul hanya ulangan isi teks. Cobalah periksa jumlah halamannya. Pusat bantuan Anthropic, pembuat Claude, menjelaskan bahwa PDF 100 halaman atau kurang yang diunggah di percakapan dianalisis teks maupun unsur visualnya, seperti gambar dan diagram. PDF 101 sampai 1000 halaman hanya diproses teksnya dan unsur visualnya tidak dianalisis. PDF lebih dari 1000 halaman tidak bisa diunggah.",
+      "items": []
+    },
+    {
+      "heading": "Solusi: simpan terpisah hanya halaman yang diperlukan",
+      "body": "Jika Anda perlu grafik atau gambar dibaca, simpan halaman yang diperlukan sebagai PDF tersendiri yang tidak lebih dari 100 halaman, lalu unggah. Saat menyebut halaman, pakai nomor yang tampil di pembaca PDF, bukan nomor yang tercetak di lembarnya. Kalimat di bawah ini contoh untuk pekerjaan; ganti bagian dalam kurung. AI tetap bisa salah membaca grafik, jadi cocokkan angkanya dengan dokumen asli.",
+      "items": [
+        "Baca grafik pada halaman (3–5 menurut pembaca PDF) dari PDF terlampir. Tulis dahulu judul, nama sumbu, satuan, dan nilai utamanya, lalu rangkum. Jika ada bagian yang tidak terbaca atau tidak jelas, tulis 'belum terkonfirmasi'."
+      ]
+    },
+    {
+      "heading": "Yang perlu diketahui",
+      "body": "Batas halaman ini berasal dari bantuan tentang unggahan file di percakapan Claude. Layanan AI lain, file proyek, atau API untuk pengembang bisa memiliki ketentuan berbeda, dan batasnya dapat berubah. Jangan unggah dokumen berisi nama atau nomor rekam medis pasien, sekalipun hanya beberapa halaman, dan periksa dahulu pedoman perlindungan informasi rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Claude Help Center, 'Upload files to Claude' (bahasa Inggris) https://support.claude.com/en/articles/8241126-uploading-files-to-claude",
+        "Tanggal pemeriksaan sumber: 29 Desember 2026"
+      ]
+    },
+    {
       "heading": "TIP 39 — Sebelum menekan 👍 atau 👎 pada jawaban AI, lihat lagi percakapan di atasnya",
       "body": "Satu tombol bisa mengirim lebih dari sekadar jawaban terakhir.",
       "items": []

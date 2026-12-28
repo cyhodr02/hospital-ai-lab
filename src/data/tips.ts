@@ -2842,4 +2842,90 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 40,
+    title: '100쪽이 넘는 PDF를 올렸다면, AI가 그래프는 안 봤을 수 있습니다',
+    hook: '파일이 올라갔다고 그림까지 읽었다는 뜻은 아닙니다. 필요한 쪽만 잘라 올려 보세요',
+    fullTitle: '긴 PDF의 그래프와 그림을 AI에게 제대로 읽히려면 쪽수부터 확인하는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '분명히 올렸는데 그래프 이야기가 어긋날 때',
+        paragraphs: [
+          '백 쪽이 훌쩍 넘는 연간 보고서나 지침서를 AI에 올리고 “뒤쪽 그래프를 정리해 줘”라고 부탁합니다. 파일은 문제없이 올라갔는데 답이 그래프와 어긋나거나 본문 글만 되풀이한다면, 쪽수를 먼저 확인해 볼 만합니다.',
+          'Claude를 만든 Anthropic의 도움말은, 대화에 올린 PDF가 100쪽 이하이면 글과 함께 그림·차트 같은 시각 요소도 분석한다고 설명합니다. 101쪽부터 1000쪽까지의 PDF는 글만 처리하고 시각 요소는 분석하지 않는다고 적혀 있습니다. 1000쪽이 넘는 PDF는 올릴 수 없습니다.',
+        ],
+      },
+      {
+        heading: '해법: 필요한 쪽만 따로 저장해 올리기',
+        paragraphs: [
+          '그래프나 그림을 봐야 하는 부탁이라면, 필요한 쪽만 따로 저장해 100쪽 이하의 PDF로 만들어 올립니다. 쪽을 말할 때는 종이에 인쇄된 번호가 아니라 PDF 뷰어에 표시되는 번호를 씁니다. 도움말도 그렇게 권합니다.',
+          '아래 문장은 업무에 맞춰 만든 예시이니 괄호 안만 바꿔 쓰세요. 이렇게 적어도 AI가 그림을 잘못 읽을 수 있으므로 숫자는 원문과 맞춰 봅니다.',
+        ],
+        copy: '첨부한 PDF의 (뷰어 기준 3~5)쪽 그래프를 읽고, 제목과 축 이름, 단위, 주요 값을 먼저 적은 뒤 요약해 주세요. 읽지 못했거나 분명하지 않은 부분은 “확인 안 됨”이라고 적어 주세요.',
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '위 쪽수 기준은 Claude 대화창에 파일을 올리는 경우의 도움말을 확인한 것입니다. 다른 AI 서비스나 프로젝트 파일, 개발자용 API는 조건이 다를 수 있고, 기준은 바뀔 수 있으니 쓰는 서비스의 안내를 따로 확인하세요.',
+          '환자 이름이나 등록번호가 든 문서는 잘라낸 쪽이라도 올리지 말고, AI 서비스를 쓰기 전에 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Claude 도움말 센터, Upload files to Claude (영어)', url: 'https://support.claude.com/en/articles/8241126-uploading-files-to-claude' },
+    ],
+    checked: '2026-12-29',
+    webtoon: [
+      {
+        caption: '긴 연간 보고서를 AI에 올린 토리 주임',
+        lines: [{ who: 'staff', text: '뒤쪽 그래프를 정리해 줘.' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'upload' },
+      },
+      {
+        caption: '꾸며 낸 상황입니다.',
+        lines: [
+          { who: 'bot', text: '정리했어요! 본문에 적힌 내용이에요.' },
+          { who: 'staff', text: '내가 물은 건 그래프인데?' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'mismatch' },
+      },
+      {
+        caption: 'Anthropic(Claude를 만든 회사)의 도움말: 101~1000쪽 PDF는 글만 처리하고 그림·차트는 분석하지 않습니다.',
+        lines: [{ who: 'staff', text: '쪽수 때문이었구나!' }],
+        scene: { staff: 'think', bot: 'unsure', prop: 'longdoc' },
+      },
+      {
+        caption: '100쪽 이하 PDF는 글과 시각 요소를 함께 분석한다고 안내합니다. 필요한 쪽만 따로 저장해 올립니다.',
+        lines: [{ who: 'staff', text: '그래프가 있는 쪽만 올리자.' }],
+        scene: { staff: 'firm', bot: 'ready', prop: 'upload' },
+      },
+      {
+        caption: '쪽 번호는 PDF 뷰어에 보이는 번호로 말합니다. 괄호 안만 바꿔 쓰세요.',
+        lines: [{ who: 'staff', text: '이렇게 부탁해 보자!' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: '4쪽 그래프의 제목과 단위를 적었습니다. 값 하나는 확인 안 됨입니다.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'chart' },
+      },
+      {
+        caption: '그래프에서 읽은 숫자는 원문과 맞춰 봅니다.',
+        lines: [{ who: 'staff', text: '숫자는 직접 확인!' }],
+        scene: { staff: 'firm', prop: 'checklist' },
+      },
+      {
+        caption: '꼭 알아 둘 점: 다른 서비스나 API는 조건이 다를 수 있고, 기준은 바뀔 수 있습니다.',
+        lines: [{ who: 'staff', text: '우리가 쓰는 서비스 안내도 볼게.' }],
+        scene: { staff: 'think', prop: 'plans' },
+      },
+      {
+        caption: '환자 이름이나 등록번호가 든 문서는 올리지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];
