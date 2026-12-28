@@ -1,6 +1,7 @@
 ---
 import { growth } from '../i18n/growth';
-import { withBase, EMAIL_NEWSLETTER_LIVE } from '../utils/site';
+import { withBase, EMAIL_NEWSLETTER_LIVE, NEWSLETTER_FORM_LIVE } from '../utils/site';
+import NewsletterForm from './NewsletterForm.astro';
 import { rssHref, tokenStyle, type Loc } from '../utils/locale';
 
 // 글·연재·점검표 하단의 구독 안내 (2026-09-20 신설). 다섯 언어판 공용.
@@ -18,13 +19,16 @@ interface Props {
 const { context, loc = 'ko' } = Astro.props;
 const t = growth[loc].subscribe;
 const isKo = loc === 'ko';
+const showForm = isKo && NEWSLETTER_FORM_LIVE;
 ---
 
-<aside class="gx-cta" style={tokenStyle(loc)} aria-labelledby="gx-cta-title">
+<aside class:list={["gx-cta", { "has-form": showForm }]} style={tokenStyle(loc)} aria-labelledby="gx-cta-title">
   <div class="text">
     <h2 id="gx-cta-title">{t.title(context)}</h2>
     {
-      isKo && EMAIL_NEWSLETTER_LIVE ? (
+      showForm ? (
+        <p>병원 행정·간호 실무자를 위한 새 글을 메일로 알려 드립니다. 이메일 주소만 넣으면 됩니다.</p>
+      ) : isKo && EMAIL_NEWSLETTER_LIVE ? (
         <p>
           병원 행정·간호 실무자를 위한 의료 AI 글을 새로 올릴 때마다 메일로 알려 드립니다.
           회원가입 때 알림 수신을 선택해 주세요. 메일 하단 링크로 언제든 끊을 수 있습니다.
@@ -34,9 +38,10 @@ const isKo = loc === 'ko';
       )
     }
   </div>
+  {showForm && <NewsletterForm />}
   <div class="actions">
     {
-      isKo && (
+      isKo && !showForm && (
         <a class="gx-btn" href={withBase('/signup/')}>
           {EMAIL_NEWSLETTER_LIVE ? '새 글 알림 신청' : '회원가입'}
         </a>
@@ -58,6 +63,10 @@ const isKo = loc === 'ko';
     border: 1px solid var(--c-ring);
     border-radius: var(--c-radius);
     color: var(--c-text);
+  }
+  .gx-cta.has-form {
+    flex-direction: column;
+    align-items: stretch;
   }
   .gx-cta h2 {
     margin: 0 0 0.35rem;

@@ -55,7 +55,7 @@ async function loadPublishedPosts() {
     const raw = await readFile(new URL(file, BLOG_DIR), 'utf8');
     const fm = parseFrontmatter(raw);
     if (!fm || fm.draft === true) continue;
-    posts.push({ slug: file.replace(/\.md$/, ''), title: fm.title, description: fm.description || '' });
+    posts.push({ slug: file.replace(/\.md$/, ''), title: fm.title, description: fm.description || '', pubDate: fm.pubDate });
   }
   return posts;
 }
@@ -72,6 +72,16 @@ async function loadNotifiedSlugs() {
   }
 }
 
+// 이메일만 넣은 구독자(확인을 마친 사람). 표를 아직 만들지 않았으면 빈 목록.
+async function fetchEmailOnly() {
+  const res = await fetch(`${SUPABASE_URL}/rest/v1/newsletter_subscribers?select=email,token&confirmed_at=not.is.null`, {
+    headers: { apikey: SERVICE_ROLE_KEY, Authorization: `Bearer ${SERVICE_ROLE_KEY}` },
+  });
+  if (res.status === 404) return [];
+  if (!res.ok) throw new Error(`Supabase 구독자 조회 실패: HTTP ${res.status} ${await res.text()}`);
+  return (await res.json()).map((r) => ({ email: r.email, unsub: `${SITE_URL}/newsletter/?stop=${r.token}` }));
+}
+
 async function fetchSubscribers() {
   const url =
     `${SUPABASE_URL}/rest/v1/profiles` +
@@ -83,15 +93,19 @@ async function fetchSubscribers() {
   return res.json();
 }
 
-function emailHtml(post, unsubToken) {
-  const link = `${SITE_URL}/blog/${post.slug}/`;
-  const unsubLink = `${SITE_URL}/unsubscribe/?token=${unsubToken}`;
+// 새 글이 여러 편이면 한 통에 묶는다(무료 하루 100통).
+function emailHtml(posts, unsubLink) {
+  const items = posts
+    .map(
+      (post) => `
+      <h2 style="font-size: 19px; line-height: 1.4; margin: 28px 0 6px;">${escapeHtml(post.title)}</h2>
+      <p style="font-size: 15px; line-height: 1.6; color: #444; margin: 0;">${escapeHtml(post.description)}</p>
+      <p><a href="${SITE_URL}/blog/${post.slug}/" style="display:inline-block; margin-top:8px; padding:10px 18px; background:#1a56db; color:#fff; text-decoration:none; border-radius:8px;">이어 읽기</a></p>`
+    )
+    .join('');
   return `
     <div style="font-family: -apple-system, sans-serif; max-width: 560px; margin: 0 auto; color: #1a1a1a;">
-      <p style="font-size: 13px; color: #888;">${SITE_TITLE} 새 글 알림</p>
-      <h2 style="font-size: 20px; line-height: 1.4;">${escapeHtml(post.title)}</h2>
-      <p style="font-size: 15px; line-height: 1.6; color: #444;">${escapeHtml(post.description)}</p>
-      <p><a href="${link}" style="display:inline-block; margin-top:8px; padding:10px 18px; background:#1a56db; color:#fff; text-decoration:none; border-radius:8px;">이어 읽기</a></p>
+      <p style="font-size: 13px; color: #888;">${SITE_TITLE} 새 글 알림</p>${items}
       <hr style="margin:32px 0; border:none; border-top:1px solid #eee;" />
       <p style="font-size: 12px; color: #999; line-height: 1.6;">${escapeHtml(DISCLAIMER)}</p>
       <p style="font-size: 12px; color: #999;"><a href="${unsubLink}" style="color:#999;">이메일 수신거부</a></p>
@@ -141,32 +155,35 @@ async function main() {
     return;
   }
 
-  const subscribers = await fetchSubscribers();
-  console.log(`새 글 ${fresh.length}건, 구독자 ${subscribers.length}명.`);
+  // 최근 3일 글만 보낸다. 발송을 처음 켜거나 한참 끊겼을 때 지난 글이 한꺼번에 나가지 않게.
+  const since = new Date(Date.now() - 3 * 86_400_000).toISOString().slice(0, 10);
+  const recent = fresh.filter((p) => String(p.pubDate).slice(0, 10) >= since);
+  const sentSlugs = fresh.filter((p) => !recent.includes(p)).map((p) => p.slug);
 
-  const sentSlugs = [];
-  for (const post of fresh) {
-    if (subscribers.length === 0) {
-      console.log(`- ${post.slug}: 구독자가 없어 발송을 건너뛰고 발송완료로 기록합니다.`);
-      sentSlugs.push(post.slug);
-      continue;
+  if (recent.length) {
+    const byEmail = new Map();
+    for (const r of await fetchEmailOnly()) byEmail.set(r.email.toLowerCase(), r);
+    for (const m of await fetchSubscribers()) {
+      byEmail.set(m.email.toLowerCase(), { email: m.email, unsub: `${SITE_URL}/unsubscribe/?token=${m.email_unsub_token}` });
     }
+    const subscribers = [...byEmail.values()];
+    console.log(`새 글 ${recent.length}건, 구독자 ${subscribers.length}명.`);
+    const subject =
+      `[${SITE_TITLE}] ${recent[0].title}` + (recent.length > 1 ? ` 외 ${recent.length - 1}편` : '');
     try {
       for (let i = 0; i < subscribers.length; i += BATCH_SIZE) {
-        const chunk = subscribers.slice(i, i + BATCH_SIZE);
-        const items = chunk.map((s) => ({
+        const items = subscribers.slice(i, i + BATCH_SIZE).map((s) => ({
           from: FROM,
           to: [s.email],
-          subject: `[${SITE_TITLE}] ${post.title}`,
-          html: emailHtml(post, s.email_unsub_token),
+          subject,
+          html: emailHtml(recent, s.unsub),
         }));
         await sendBatch(items);
         if (i + BATCH_SIZE < subscribers.length) await sleep(500);
       }
-      console.log(`- ${post.slug}: ${subscribers.length}명에게 발송 요청 완료.`);
-      sentSlugs.push(post.slug);
+      sentSlugs.push(...recent.map((p) => p.slug));
     } catch (e) {
-      console.error(`- ${post.slug}: 발송 실패, 이 글은 다음 실행에서 재시도합니다. (${e.message})`);
+      console.error(`발송 실패, 다음 실행에서 재시도합니다. (${e.message})`);
     }
   }
 

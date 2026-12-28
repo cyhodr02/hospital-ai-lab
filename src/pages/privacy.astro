@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { CONTACT_EMAIL, PRIVACY_POLICY_VERSION, withBase } from '../utils/site';
+import { CONTACT_EMAIL, PRIVACY_POLICY_VERSION, NEWSLETTER_FORM_LIVE, withBase } from '../utils/site';
 ---
 
 <BaseLayout
@@ -26,6 +26,7 @@ import { CONTACT_EMAIL, PRIVACY_POLICY_VERSION, withBase } from '../utils/site';
         <li>서비스 관련 중요 안내·알림 전달 (휴대폰번호를 입력하고 선택 항목 수집에 동의한 회원에 한함 — 광고성 문자는 보내지 않습니다)</li>
         <li>회원 전용 콘텐츠(강의노트) 제공</li>
         <li>새 글 발행 이메일 알림 발송 (별도 동의한 회원에 한함, 이메일 하단 링크로 언제든 수신거부 가능)</li>
+        {NEWSLETTER_FORM_LIVE && <li>이메일 구독(회원가입 불필요): 구독 확인 메일과 새 글 알림 메일 발송</li>}
       </ul>
 
       <h2>2. 수집하는 개인정보의 항목과 방법</h2>
@@ -34,6 +35,7 @@ import { CONTACT_EMAIL, PRIVACY_POLICY_VERSION, withBase } from '../utils/site';
         <li><strong>선택</strong>: 성별, 생년월일, 휴대폰번호, 소속 기관 이메일 — 방문자 통계 파악에 사용되며, 휴대폰번호는 서비스 관련 중요 안내·알림 전달에도 사용될 수 있습니다(광고성 문자는 보내지 않습니다). 입력하지 않아도 가입과 서비스 이용에 제한이 없습니다. 선택 항목 수집에는 별도 동의를 받으며, 동의하지 않으면 저장하지 않습니다. 소속 기관 이메일은 로그인용 이메일과 다른 주소를 입력해도 됩니다.</li>
         <li><strong>선택</strong>: 새 글 발행 이메일 알림 수신 동의 — 동의한 회원의 가입 이메일 주소로 새 글이 올라올 때마다 알림을 보냅니다. 가입 시 또는 로그인 후 강의노트 페이지에서 언제든 켜고 끌 수 있으며, 각 알림 메일 하단의 링크로도 즉시 수신거부할 수 있습니다.</li>
         <li>수집 방법: 회원가입 화면에서 이용자가 직접 입력</li>
+        {NEWSLETTER_FORM_LIVE && <li><strong>이메일 구독(회원가입 불필요)</strong>: 이메일 주소(필수), 동의·확인 일시. 구독칸에서 직접 입력받습니다. 만 14세 미만은 신청할 수 없습니다.</li>}
         <li><strong>AI 프로그램 심사실(/ai-judge/ 및 모든 언어판의 ai-judge 페이지) 이용 시(회원가입 불필요)</strong>: 이용자가 입력한 프로그램명·제출자(소속)와 올린 파일, 등급·평균 점수. 제출 동의에 체크한 경우에만 운영자에게 전달·보관되며, 심사 결과 화면과 PDF는 저장하지 않습니다. 삭제를 원하면 문의 페이지로 요청하세요.</li>
         <li>
           구글(Google LLC) 계정으로 로그인하는 경우, 구글로부터 이름과 이메일
@@ -46,6 +48,7 @@ import { CONTACT_EMAIL, PRIVACY_POLICY_VERSION, withBase } from '../utils/site';
       <h2>3. 개인정보의 처리 및 보유 기간</h2>
       <ul>
         <li>회원 탈퇴 시까지 보유하며, 탈퇴 시 지체 없이 파기합니다.</li>
+        {NEWSLETTER_FORM_LIVE && <li>이메일 구독 주소는 수신거부할 때까지 보관하고 수신거부 즉시 삭제합니다. 확인하지 않은 신청은 7일이 지나면 삭제합니다.</li>}
         <li>AI 프로그램 심사실 제출 파일은 제출일로부터 1개월 동안 보관한 뒤 삭제하며, 이용자가 요청하면 그 전에라도 지체 없이 삭제합니다.</li>
         <li>단, 관계 법령에 따라 보존할 필요가 있는 경우 해당 법령에서 정한 기간 동안 보존합니다.</li>
       </ul>
@@ -69,6 +72,15 @@ import { CONTACT_EMAIL, PRIVACY_POLICY_VERSION, withBase } from '../utils/site';
           알림에 동의한 회원의 이메일 주소만 전달됩니다)
         </li>
       </ul>
+      {NEWSLETTER_FORM_LIVE && (
+        <p>
+          이메일 구독: 구독자 목록은 Supabase(서울)에 저장합니다. 메일 발송을 위해 이메일 주소와 메일 내용을
+          Resend, Inc.(미국)에 맡기며, 주소는 메일을 보낼 때 인터넷(암호화 통신)으로 미국에 전송되어 처리·보관됩니다.
+          보관 기간과 연락처는 <a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener">Resend 개인정보처리방침</a>과
+          <a href="https://resend.com/legal/dpa" target="_blank" rel="noopener">처리 위탁 계약(DPA)</a>에 따릅니다.
+          국외 이전을 원하지 않으면 구독을 신청하지 않거나 수신거부하면 되며, 이 경우 메일 알림만 받을 수 없습니다.
+        </p>
+      )}
 
       <h2>6. 정보주체의 권리와 행사 방법</h2>
       <ul>
@@ -146,6 +158,7 @@ import { CONTACT_EMAIL, PRIVACY_POLICY_VERSION, withBase } from '../utils/site';
       </div>
 
       <h2>12. 처리방침의 변경</h2>
+      {NEWSLETTER_FORM_LIVE && <p>2026년 12월 29일: 이메일 구독(회원가입 불필요) 항목을 추가했습니다.</p>}
       <p>이 처리방침은 {PRIVACY_POLICY_VERSION}부터 적용됩니다. 내용이 변경되는 경우 시행 7일 전부터 사이트를 통해 고지합니다.</p>
     </div>
   </div>

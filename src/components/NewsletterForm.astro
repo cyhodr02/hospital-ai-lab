@@ -1,0 +1,75 @@
+---
+import { SUPABASE_URL, SUPABASE_ANON_KEY, withBase } from '../utils/site';
+---
+
+<form class="nl-form" data-endpoint={`${SUPABASE_URL}/functions/v1/subscribe`} data-key={SUPABASE_ANON_KEY}>
+  <div class="row">
+    <input type="email" name="email" required maxlength="254" autocomplete="email" placeholder="이메일 주소" aria-label="이메일 주소" />
+    <button type="submit">구독</button>
+  </div>
+  <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+  <label class="agree">
+    <input type="checkbox" name="agree" required />
+    <span>[필수] 만 14세 이상이며, 이메일 주소 수집·이용에 동의합니다.</span>
+  </label>
+  <p class="notice">
+    수집 항목: 이메일 주소 · 목적: 새 글 알림 메일 발송 · 보관: 수신거부할 때까지(확인하지 않은 신청은 7일 뒤 삭제) ·
+    동의하지 않을 수 있으며, 그 경우 알림을 받을 수 없습니다. 발송은 미국의 Resend가 맡습니다.
+    <a href={withBase('/privacy/')}>개인정보 처리방침</a>
+  </p>
+  <p class="result" role="status"></p>
+</form>
+
+<script>
+  document.querySelectorAll<HTMLFormElement>('.nl-form').forEach((form) => {
+    form.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      const button = form.querySelector('button')!;
+      const result = form.querySelector('.result')!;
+      const data = new FormData(form);
+      button.disabled = true;
+      result.textContent = '보내는 중입니다…';
+      try {
+        const res = await fetch(form.dataset.endpoint!, {
+          method: 'POST',
+          headers: {
+            apikey: form.dataset.key!,
+            Authorization: `Bearer ${form.dataset.key}`,
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({
+            action: 'subscribe',
+            email: data.get('email'),
+            agree: data.get('agree') === 'on',
+            website: data.get('website'),
+          }),
+        });
+        if (!res.ok) throw new Error(String(res.status));
+        result.textContent = '확인 메일을 보냈습니다. 메일의 "구독 확인하기"를 눌러야 신청이 끝납니다. 안 보이면 스팸함을 확인해 주세요. (이미 구독 중이면 메일이 다시 가지 않습니다.)';
+        form.reset();
+      } catch {
+        result.textContent = '신청하지 못했습니다. 잠시 후 다시 시도해 주세요.';
+      }
+      button.disabled = false;
+    });
+  });
+</script>
+
+<style>
+  .nl-form { width: 100%; }
+  .row { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+  .row input {
+    flex: 1 1 14rem; min-width: 0; padding: 0.55rem 0.75rem; font: inherit;
+    border: 1px solid #b8c2cc; border-radius: 8px; background: #fff; color: #222;
+  }
+  button {
+    padding: 0.55rem 1.25rem; font: inherit; font-weight: 600; cursor: pointer;
+    border: 0; border-radius: 8px; background: #0b5394; color: #fff;
+  }
+  button:disabled { opacity: 0.6; cursor: default; }
+  .hp { position: absolute; left: -9999px; width: 1px; height: 1px; }
+  .agree { display: flex; gap: 0.45rem; align-items: flex-start; margin-top: 0.7rem; font-size: 0.92rem; }
+  .agree input { margin-top: 0.3rem; }
+  .notice { margin: 0.4rem 0 0; font-size: 0.8rem; line-height: 1.6; opacity: 0.8; }
+  .result { margin: 0.5rem 0 0; font-size: 0.92rem; font-weight: 600; }
+</style>

@@ -92,6 +92,9 @@ export const DISCLAIMER =
 //    false인 지금은 발송이 한 번도 된 적 없으므로 메일 알림을 약속하지 않고
 //    RSS·회원가입(강의노트)만 안내한다. (HANDOFF §8 참고)
 export const EMAIL_NEWSLETTER_LIVE = false;
+// 이메일만 넣는 구독칸(2026-12-29). supabase/NEWSLETTER-GUIDE.md의 설치를 마치고
+// 실제 메일이 오는 것을 확인할 수 있을 때 true로 바꾼다. false면 입력칸과 처리방침의 구독 항목이 숨는다.
+export const NEWSLETTER_FORM_LIVE = false;
 
 // ── 콘텐츠 보안 정책(CSP, 2026-10-24) ─────────────────────────────
 // GitHub Pages는 응답 헤더를 못 바꿔서 <meta http-equiv>로 넣는다(frame-ancestors는 메타로 불가).
