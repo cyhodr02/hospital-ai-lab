@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-28T10:30:10.179Z",
-  "source": "PERSI·ANTARA",
+  "updatedAt": "2026-12-28T13:46:55.673Z",
+  "source": "PERSI · ANTARA · CNBC Indonesia · detikHealth · The Conversation Indonesia · PORMIKI",
   "items": [
+    {
+      "title": "AI Tolak Bayar Klaim Asuransi Pasien, Wakil Rakyat Turun Tangan",
+      "link": "https://www.cnbcindonesia.com/tech/20261228121448-37-797693/ai-tolak-bayar-klaim-asuransi-pasien-wakil-rakyat-turun-tangan",
+      "source": "CNBC Indonesia",
+      "pubDate": "2026-12-28T12:45:00.000Z"
+    },
     {
       "title": "Aturan Baru BPJS: JKN KRIS Resmi Berlaku - Bank Siaga Ancaman AI",
       "link": "https://www.cnbcindonesia.com/news/20261228141152-8-797743/aturan-baru-bpjs-jkn-kris-resmi-berlaku--bank-siaga-ancaman-ai",
@@ -380,18 +386,6 @@
       "link": "https://health.detik.com/berita-detikhealth/d-8774408/marak-kecanduan-chatgpt-banyak-orang-pilih-curhat-ke-ai",
       "source": "detikHealth",
       "pubDate": "2026-11-28T23:08:15.000Z"
-    },
-    {
-      "title": "Resmikan Gedung RS Kerja Sama RI-Jepang, Prabowo Soroti Bedah Robotik",
-      "link": "https://www.cnnindonesia.com/nasional/20261128165049-20-1432724/resmikan-gedung-rs-kerja-sama-ri-jepang-prabowo-soroti-bedah-robotik",
-      "source": "CNN Indonesia",
-      "pubDate": "2026-11-28T11:20:24.000Z"
-    },
-    {
-      "title": "Sugiono Dampingi Prabowo Resmikan RS Harapan Kita-Tokushukai",
-      "link": "https://wartaekonomi.co.id/read651100/sugiono-dampingi-prabowo-resmikan-rs-harapan-kita-tokushukai",
-      "source": "Warta Ekonomi",
-      "pubDate": "2026-11-28T11:06:00.000Z"
     }
   ]
 }
