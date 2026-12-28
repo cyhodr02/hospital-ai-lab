@@ -64,7 +64,8 @@ const NO_AD_PAGES = /\/(news|events|gov-support|subsidies|ai-digest|videos|youtu
 // 애드센스 심사 대비(2026-11-26): 게시자 콘텐츠가 중심이 아닌 화면 — 목록·메뉴 허브, 자동 모음, 자료 조회 화면,
 // 회원 전용 안내, 문의·개인정보 쪽 — 에도 광고를 싣지 않는다. 글·가이드·점검표·용어·문답에는 싣는다.
 const NO_AD_HUBS = /\/(blog|series|tips|practice|patients|calendar|updates|notes|contact|privacy)\/?$/;
-const NO_AD_SECTIONS = /^(\/[a-z]{2})?\/(portal|series|blog\/category)(\/|$)/;
+// 비행기 지도(/flights/, 2026-12-27)는 외부 공개 자료를 보여 주는 조회 화면이라 같은 규칙.
+const NO_AD_SECTIONS = /^(\/[a-z]{2})?\/(portal|series|flights|blog\/category)(\/|$)/;
 // 색인에서 뺀 언어판(src/utils/noindex-editions.mjs)에도 광고를 싣지 않는다(2026-12-02, 애드센스 '가치가 별로 없는 콘텐츠' 대응).
 export const adsAllowed = (pathname: string) =>
   !isNoindexEdition(pathname) && !NO_AD_PAGES.test(pathname) && !NO_AD_HUBS.test(pathname) && !NO_AD_SECTIONS.test(pathname);
