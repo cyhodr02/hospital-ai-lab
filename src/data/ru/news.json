@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-28T11:19:26.166Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-28T15:19:25.478Z",
+  "source": "Медвестник · Vademecum · CNews · Фармвестник · Ведомости · Коммерсантъ",
   "items": [
+    {
+      "title": "Искусственный интеллект взвинтил акции западных производителей лабораторных приборов",
+      "link": "https://pharmvestnik.ru/content/news/iskusstvennyi-intellekt-vzvintil-akcii-zapadnyh-proizvoditelei-laboratornyh-priborov.html",
+      "source": "Фармвестник",
+      "pubDate": "2026-12-28T15:10:02.000Z"
+    },
     {
       "title": "Чемезов: инженер или врач, умеющий пользоваться ИИ, сможет гораздо больше",
       "link": "https://tass.ru/obschestvo/28459717",
@@ -13,6 +19,12 @@
       "link": "https://habr.com/ru/articles/1126062/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1126062",
       "source": "Хабр",
       "pubDate": "2026-12-28T09:40:21.000Z"
+    },
+    {
+      "title": "Минцифры РФ введет ограничения на использование иностранных нейросетей в медицине",
+      "link": "https://medvestnik.ru/content/news/mincifry-vvedet-ogranicheniya-na-ispolzovanie-inostrannyh-neirosetei-v-medicine.html",
+      "source": "Медвестник",
+      "pubDate": "2026-12-28T09:00:00.000Z"
     },
     {
       "title": "ИИсцели себя сам // Граждане все чаще обращались к нейросетям за медицинскими консультациями",
@@ -811,18 +823,6 @@
       "link": "https://www.ixbt.com/news/2026/11/28/ii-sistema-polucila-razresenie-fda-ocenivat-risk-raka-grudi-na-piat-let-vpered.html",
       "source": "iXBT",
       "pubDate": "2026-11-28T20:59:00.000Z"
-    },
-    {
-      "title": "Российский ИИ-сервис для экспресс-оценки здоровья GigaDoc масштабируется в Индии",
-      "link": "https://www.ng.ru/news/851836.html",
-      "source": "Независимая газета",
-      "pubDate": "2026-11-28T15:19:00.000Z"
-    },
-    {
-      "title": "ИИ поможет врачам выявлять риски заболеваний ещё до появления симптомов",
-      "link": "https://www.ng.ru/news/851835.html",
-      "source": "Независимая газета",
-      "pubDate": "2026-11-28T15:18:00.000Z"
     }
   ]
 }
