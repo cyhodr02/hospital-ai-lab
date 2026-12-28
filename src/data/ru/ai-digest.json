@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-27T22:43:53.639Z",
+  "updatedAt": "2026-12-28T07:36:16.526Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Группа компаний X-Com поставляет ПО Content AI для девелоперской компании Hutton",
+      "link": "https://www.cnews.ru/news/line/2026-12-28_gruppa_kompanij_x-com_postavlyaet",
+      "source": "CNews",
+      "pubDate": "2026-12-28T07:30:00.000Z"
+    },
+    {
+      "title": "ИИ-агенты стали популярнее: за год доля компаний, где они работают, выросла с 40% до 58%",
+      "link": "https://www.cnews.ru/news/line/2026-12-28_ii-agenty_stali_populyarnee",
+      "source": "CNews",
+      "pubDate": "2026-12-28T07:17:00.000Z"
+    },
+    {
+      "title": "Вышла система интеллектуальной обработки данных на базе ИИ для госсектора",
+      "link": "https://www.cnews.ru/news/top/2026-12-25_vyshla_sistema_intellektualnoj",
+      "source": "CNews",
+      "pubDate": "2026-12-28T07:00:00.000Z"
+    },
+    {
+      "title": "ИИ в реальной разработке: от собственного агента до продакшена – итоги «Нейродня»",
+      "link": "https://habr.com/ru/companies/psb/articles/1125374/?utm_campaign=1125374&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T06:20:42.000Z"
+    },
+    {
+      "title": "AI-агент как ненадёжная программа: чему нас научили полторы тысячи запусков в своём Kubernetes",
+      "link": "https://habr.com/ru/articles/1125486/?utm_campaign=1125486&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T04:55:53.000Z"
+    },
+    {
+      "title": "CleanPDF научил ИИ-агентов убирать из свойств PDF названия программ и даты правок",
+      "link": "https://www.cnews.ru/news/line/2026-12-28_cleanpdf_nauchil_ii-agentov_ubirat",
+      "source": "CNews",
+      "pubDate": "2026-12-28T04:20:00.000Z"
+    },
     {
       "title": "Sony разрешила себе обучать ИИ на персональных данных игроков PlayStation — отказаться нельзя",
       "link": "https://3dnews.ru/1153165/sony-razreshila-sebe-obuchat-ii-na-personalnih-dannih-igrokov-playstation-otkazatsya-nelzya",
@@ -1765,42 +1801,6 @@
       "link": "https://habr.com/ru/companies/selectel/articles/1120424/?utm_campaign=1120424&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-15T15:30:57.000Z"
-    },
-    {
-      "title": "Как поделить один GPU между несколькими LLM в Kubernetes и что получает каждая модель",
-      "link": "https://habr.com/ru/companies/vktech/articles/1120432/?utm_campaign=1120432&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-15T14:57:26.000Z"
-    },
-    {
-      "title": "AI-харнессы для локальных LLM: от Pi и Oh My Pi до FreeHand с субагентами",
-      "link": "https://habr.com/ru/articles/1120422/?utm_campaign=1120422&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-15T14:09:09.000Z"
-    },
-    {
-      "title": "424 названия одной пломбы: разберет ли нейросеть прайсы клиник и сколько токенов на это уйдет",
-      "link": "https://habr.com/ru/articles/1120420/?utm_campaign=1120420&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-15T14:08:29.000Z"
-    },
-    {
-      "title": "[Перевод] Когда ИИ-агентам действительно стоит общаться друг с другом",
-      "link": "https://habr.com/ru/companies/hexlet/articles/1120400/?utm_campaign=1120400&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-15T13:41:26.000Z"
-    },
-    {
-      "title": "«Кросстех»: хакеры усилят атаки на цепочки поставок через ИИ-провайдеров и open source-модели",
-      "link": "https://www.cnews.ru/news/line/2026-12-15_krossteh_hakery_usilyat",
-      "source": "CNews",
-      "pubDate": "2026-12-15T13:31:00.000Z"
-    },
-    {
-      "title": "Как я сделала свой AI-агент — от идеи до v0.9.0: устройство памяти, Prompt Caching, MCP и подводные камни разработки",
-      "link": "https://habr.com/ru/articles/1120304/?utm_campaign=1120304&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-15T10:47:27.000Z"
     }
   ]
 }

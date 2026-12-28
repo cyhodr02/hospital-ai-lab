@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-28T02:59:43.676Z",
-  "source": "Ouest-France·franceinfo·Le Monde·Challenges·La Tribune·ZDNet France·France 24·Sud Ouest·Libération·Numerama·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Le Figaro·Sciences et Avenir·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-28T07:38:39.451Z",
+  "source": "ZDNet France·Le Figaro·Ouest-France·franceinfo·Le Monde·Challenges·La Tribune·France 24·Sud Ouest·Libération·Numerama·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Cyberattaque chez Mistral AI : ce que l’on sait de la faille dans les sandbox de Vibe",
+      "link": "https://www.zdnet.fr/actualites/mistral-pirate-les-utilisateurs-de-vibe-invites-a-changer-leurs-cles-510998.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-28T08:12:01.000Z"
+    },
+    {
+      "title": "IA, transparence des salaires, réglementation : ce qui attend exactement les DRH en 2027",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMnF6cU5WVlJxdlNIOHJtNHo4UjJmd0lTN3k1UWxjSnd4anhtOTNNTnlBNGFZX2lKTF94a3ZHVkZiYXU4UXEwcF93NHVPSHJ5Y1Z4ejZkQ0FqRHJPQTZqRlo0bW9abHdlUVhDTDBzYzAyZzBVdFhsQVI5dC1DUE13a2hwSGI5NEFEQWFINjluM3A3MHRlTHNqX1poUmVlQVRoOEJwSVdFS21veWphMlByWXc0ZGpJcTY1Y0xCQ3d6aWtDRW5qSkpWMENSNlAxNlI3LWQwYg?oc=5",
+      "source": "Le Figaro",
+      "pubDate": "2026-12-28T07:27:54.000Z"
+    },
     {
       "title": "Donald Trump annonce que la loi limitant les ventes de puces d’IA entrera en vigueur sans sa signature",
       "link": "https://www.ouest-france.fr/monde/etats-unis/donald-trump-annonce-que-la-loi-limitant-les-ventes-de-puces-dia-entrera-en-vigueur-sans-sa-signature-d3bbeb2c-0249-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
@@ -1789,18 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0ZTRFJJM2xKVmlCdWhnTlRTWGw1YWVJeDlWc25XWktrZE5FQ2NWbnNrbzU5VTZVQURucW1fR2JCdWx0LXd6eUpQMUMtczhSamtHWW1HZDlfOXZENkpUNDRLM1FjZjZ6ZzFmRGZyRS1HUkQ1azFWNGk1dVMzcVVLY2J6UWxGWDA1dDhFTTJTRjdEeTFTTFdHRktmWm5SLWxtbXJqOXZaQ1p5dG1UNnY1ZWhfcw?oc=5",
       "source": "Challenges",
       "pubDate": "2026-10-05T07:00:00.000Z"
-    },
-    {
-      "title": "Intelligence artificielle : le directeur du renseignement américain missionné sur les menaces mais aussi contre « la surrégulation »",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNU24wMzA3cTZEcGl1aGJKM0VMTkdGWGQtXzhxVERpY0VlbWJQT3V6V19KRklFR29OcWtxMVIybk1jOTd1SDR2UGVnRXdfYVlyVHU4dHZWTnhoQ05JN0Rpa2lMWl9pekMxeUZHQWVEak1ZVG9wVlZEeXl2OVFnbHl6cjBpM2ZkYWFpZUYxYnUxa3JlRHpUZENsUFRzNU5FTjZRdkZQcDN6SVF0ZVJ6MW5GdEZycnlDVzIyWEQ5V25COWhMSGo2WTNfNGZVMDVDSTB2cndid1BpcUVwZWJkZWhKX1pHTF92aDhkazZMMkJxbWRNLXZCZVhhSkZiQVNKbE9KejBpT0dkZGo?oc=5",
-      "source": "Sud Ouest",
-      "pubDate": "2026-10-04T07:00:00.000Z"
-    },
-    {
-      "title": "Intelligence artificielle : pourquoi l’idée d’une régulation mondiale demeure un mirage",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZDlEVG9yVHNWSFNaY0syRkU1RUFrcXlET1daNGpycWxQUndBbF84MWNRZHdnT1dVajVfcmhNTVkxSmRWQ1BISnRmdnJTNEVRZHZFaFNHWl95WHJIM1VqMzhpQk9ZQ21fbDNfNkNHeXVrTE5BTVhha0ZRZjYyVzY3OEgwZTBiN3Z0eWZJcWZ3Z25BV01CVlgzM3RsaDZQY1VFbjVqSjNtZ0I0R3BQc2VycEkwMzRoaHlYbFROZkIxSkdoWHcz?oc=5",
-      "source": "La Croix",
-      "pubDate": "2026-10-03T07:00:00.000Z"
     }
   ]
 }
