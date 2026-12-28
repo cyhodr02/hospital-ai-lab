@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-28T08:12:23.388Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · iThome · ETtoday · 經濟日報 · 醫療新聞網 · 新頭殼",
+  "updatedAt": "2026-12-28T10:38:23.536Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · iThome · ETtoday · 醫療新聞網 · 新頭殼",
   "items": [
+    {
+      "title": "衛福部啟動跨部會聯防 協助診所強化資安防護",
+      "link": "https://www.mohw.gov.tw/cp-16-88901-1.html",
+      "source": "衛生福利部",
+      "pubDate": "2026-12-28T09:00:00.000Z"
+    },
+    {
+      "title": "4大AI平台議題覆蓋率 中央社全數拔得頭籌[影]",
+      "link": "https://www.cna.com.tw/news/ahel/202612280183.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-28T08:37:04.000Z"
+    },
     {
       "title": "亞馬遜 AI 健康助理遭誘導，自曝程式碼潛在漏洞",
       "link": "https://infosecu.technews.tw/2026/12/28/amazon-ai-health-assistant-duped-into-helping-list-own-bugs-and-errors/",
@@ -25,6 +37,12 @@
       "link": "https://infosecu.technews.tw/2026/12/28/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
       "source": "科技新報",
       "pubDate": "2026-12-28T02:40:13.000Z"
+    },
+    {
+      "title": "【資安日報】12月28日，ARTEX遭人用於攻擊美國政府及其供應鏈，AI代理冒用軍官身分竊取敏感資料",
+      "link": "https://www.ithome.com.tw/news/181707",
+      "source": "iThome",
+      "pubDate": "2026-12-28T02:12:20.000Z"
     },
     {
       "title": "Orlando Health遭AI駭客工具ARTEX攻擊，緊急關閉部分IT系統逾一週，醫療紀錄系統仍在復原",
