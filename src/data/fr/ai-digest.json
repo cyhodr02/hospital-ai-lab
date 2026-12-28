@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-27T22:46:13.221Z",
-  "source": "franceinfo·Le Monde·Challenges·Ouest-France·La Tribune·ZDNet France·France 24·Sud Ouest·Libération·Numerama·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Le Figaro·Sciences et Avenir·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-28T02:59:43.676Z",
+  "source": "Ouest-France·franceinfo·Le Monde·Challenges·La Tribune·ZDNet France·France 24·Sud Ouest·Libération·Numerama·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Le Figaro·Sciences et Avenir·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Donald Trump annonce que la loi limitant les ventes de puces d’IA entrera en vigueur sans sa signature",
+      "link": "https://www.ouest-france.fr/monde/etats-unis/donald-trump-annonce-que-la-loi-limitant-les-ventes-de-puces-dia-entrera-en-vigueur-sans-sa-signature-d3bbeb2c-0249-11f2-a58a-82dd8596aa49?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+      "source": "Ouest-France",
+      "pubDate": "2026-12-27T23:22:37.000Z"
+    },
     {
       "title": "Mistral AI confirme avoir &#xE9;t&#xE9; victime d'une cyberattaque, avec des intrusions dans certains de ses espaces de travail",
       "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/mistral-ai-confirme-avoir-ete-victime-d-une-cyberattaque-avec-des-intrusions-dans-certains-de-ses-espaces-de-travail_8346209.html#xtor=RSS-3-[lestitres]",
@@ -1371,15 +1377,15 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
-      "source": "La Croix",
+      "title": "RH, compta… Ces métiers plombés par l’IA pour lesquels les offres d’emploi chutent",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzcyVWZFakFTUVRNMFFrUmR6WW5DQ28xMGdndGVRdWNsRjZVejlieHBWb0hTcUhwd3dpeGd5UUpWTi1rVmlvTktHMm4zZkFGc2t5b21NNXNmT0k5S3YtNld3RXZjdENtMlVQVFZ0Q0J2UFhfRm5scjVjY1RMNEpxUVMzZ1BKQmRlOVJGS2dUX2J5MEF0TmQxV2VxRms1SXVfMUltU1NHVC1ia0tNdlBJ?oc=5",
+      "source": "20 Minutes",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Recrutement, secrétariat, comptabilité : l'impact réel de l'IA sur l'emploi en France",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcElIZUp4eHNnR0JJZnd3RkhrNm9DOTBwZVhaRk1zVG0xdDVzenBMYzF2WUFhT3ZjUHVuWmRkMTFtNGNZT21hNVpCem1nR1FLcXBISEFjRk5LZWktelN0ZWRReWhqRmtFdmJTeEdDUXNaRVN4eTRrdFZBSWVuQy1XZjVSYjNnaFlXeUlKT2dHcnloa3RxZmJDNEhQRy1SN3NndWpMc2RKR3RSSEpLeHVHcjdzUWtTTFhEUXpoRXdFTWRWZFdZVW5NRXEzM3lHZw?oc=5",
-      "source": "La Tribune",
+      "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
+      "source": "La Croix",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -1389,9 +1395,9 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "RH, compta… Ces métiers plombés par l’IA pour lesquels les offres d’emploi chutent",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzcyVWZFakFTUVRNMFFrUmR6WW5DQ28xMGdndGVRdWNsRjZVejlieHBWb0hTcUhwd3dpeGd5UUpWTi1rVmlvTktHMm4zZkFGc2t5b21NNXNmT0k5S3YtNld3RXZjdENtMlVQVFZ0Q0J2UFhfRm5scjVjY1RMNEpxUVMzZ1BKQmRlOVJGS2dUX2J5MEF0TmQxV2VxRms1SXVfMUltU1NHVC1ia0tNdlBJ?oc=5",
-      "source": "20 Minutes",
+      "title": "Recrutement, secrétariat, comptabilité : l'impact réel de l'IA sur l'emploi en France",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPcElIZUp4eHNnR0JJZnd3RkhrNm9DOTBwZVhaRk1zVG0xdDVzenBMYzF2WUFhT3ZjUHVuWmRkMTFtNGNZT21hNVpCem1nR1FLcXBISEFjRk5LZWktelN0ZWRReWhqRmtFdmJTeEdDUXNaRVN4eTRrdFZBSWVuQy1XZjVSYjNnaFlXeUlKT2dHcnloa3RxZmJDNEhQRy1SN3NndWpMc2RKR3RSSEpLeHVHcjdzUWtTTFhEUXpoRXdFTWRWZFdZVW5NRXEzM3lHZw?oc=5",
+      "source": "La Tribune",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -1795,12 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZDlEVG9yVHNWSFNaY0syRkU1RUFrcXlET1daNGpycWxQUndBbF84MWNRZHdnT1dVajVfcmhNTVkxSmRWQ1BISnRmdnJTNEVRZHZFaFNHWl95WHJIM1VqMzhpQk9ZQ21fbDNfNkNHeXVrTE5BTVhha0ZRZjYyVzY3OEgwZTBiN3Z0eWZJcWZ3Z25BV01CVlgzM3RsaDZQY1VFbjVqSjNtZ0I0R3BQc2VycEkwMzRoaHlYbFROZkIxSkdoWHcz?oc=5",
       "source": "La Croix",
       "pubDate": "2026-10-03T07:00:00.000Z"
-    },
-    {
-      "title": "IA et intérêt général : « Et si Mistral AI devenait la première grande entreprise numérique à mission",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOZXlGd2s4UnEzeTJEY1g3cHFjaU5CdV9LbDVmbEp3MHliSElLemRuWV9qcjhUVnN1M3ptbEItdzBhUnEzZ0pleXdSd1E0V214UEp6TDVxdVBqNUFhWjVxZVhqVlFtbEpBampaWUh5My1wMWhXby1hZnJIdlluVmtRSTB4SHpFQTNFd2FHZW1VTVpZQ3JaTThSVmdtT285TmhERU42cWZweW1kSWZ2ZzBlMmppaDVYMGVoR3hUTHJObTNYYUFudnYwMGZ2Sm5RdnZPMjBrbkxfenhPc2d2cVhoLThlcw?oc=5",
-      "source": "Les Échos",
-      "pubDate": "2026-09-28T07:00:00.000Z"
     }
   ]
 }
