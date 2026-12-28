@@ -22,6 +22,10 @@ const files = import.meta.glob<Book[]>('../data/books/*.json', { eager: true, im
 // 새로 더한 책이 위로. 같은 날 더한 책은 파일에 적힌 순서.
 const books = [...files[`../data/books/${loc}.json`]].sort((a, b) => b.added.localeCompare(a.added));
 
+// 표지 모양 그림(2026-12-29 오너 선택): 실제 표지는 저작권 때문에 쓰지 않고, 제목·저자 글자로 직접 그린다.
+// 색은 주제, 무늬는 ISBN 끝자리로 정해 새로 더한 책에도 저절로 생긴다.
+const shortTitle = (t: string) => t.split(/[:：(（]|──/)[0].trim();
+
 const LANGS: BookLang[] = ['ja', 'ru', 'id', 'tw', 'en', 'in', 'sg', 'ph', 'ae', 'ie', 'fr'];
 const pathOf = (l: BookLang) => (l === 'ko' ? '/books/' : `/${l}/books/`);
 const Layout = ({ ko: BaseLayout, ja: JaLayout, ru: RuLayout, id: IdLayout, tw: TwLayout, en: EnLayout, in: InLayout, sg: SgLayout, ph: PhLayout, ae: AeLayout, ie: IeLayout, fr: FrLayout } as const)[loc] as any;
@@ -61,6 +65,11 @@ const ld = JSON.stringify({
     <ul class="book-list">
       {books.map((b) => (
         <li>
+          <div class:list={['book-art', `art-${b.topic}`, `shape-${Number(b.isbn.at(-1)) % 3}`]} aria-hidden="true">
+            <span class:list={['art-title', { long: shortTitle(b.title).length > 24 }]}>{shortTitle(b.title)}</span>
+            <span class="art-author">{b.author}</span>
+          </div>
+          <div class="book-body">
           <p class="book-topic">{T.topics[b.topic]}</p>
           <h2>{b.title}</h2>
           <dl>
@@ -74,6 +83,7 @@ const ld = JSON.stringify({
             <a href={b.source} target="_blank" rel="noopener noreferrer nofollow">{T.source}</a>
             · {T.added} <time datetime={b.added}>{b.added}</time>
           </p>
+          </div>
         </li>
       ))}
     </ul>
@@ -84,9 +94,28 @@ const ld = JSON.stringify({
 <style is:global>
   .books-page { line-height: 1.75; }
   .books-page .book-list { list-style: none; padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; margin: 1.5rem 0; max-width: 52rem; }
-  .books-page .book-list li { border: 1px solid rgba(128, 128, 128, 0.35); border-radius: 12px; padding: 1.25rem 1.5rem; min-width: 0; overflow-wrap: anywhere; }
+  .books-page .book-list li { border: 1px solid rgba(128, 128, 128, 0.35); border-radius: 12px; padding: 1.25rem 1.5rem; min-width: 0; overflow-wrap: anywhere; display: flex; align-items: flex-start; gap: 1.25rem; }
   .books-page .book-list h2 { margin: 0.15rem 0 0.5rem; font-size: 1.2rem; overflow-wrap: anywhere; }
   .books-page .book-topic { margin: 0; font-size: 0.85rem; font-weight: 700; opacity: 0.75; }
+  .books-page .book-body { flex: 1; min-width: 0; }
+  .books-page .book-art { position: relative; flex: 0 0 8rem; aspect-ratio: 2 / 3; display: flex; flex-direction: column; justify-content: space-between; gap: 0.4rem; padding: 0.8rem 0.6rem 0.7rem 1rem; border-radius: 3px 8px 8px 3px; overflow: hidden; color: #fff; line-height: 1.35; box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3); }
+  .books-page .book-art::before { content: ''; position: absolute; inset: 0 auto 0 0; width: 0.4rem; background: rgba(0, 0, 0, 0.28); }
+  .books-page .book-art::after { content: ''; position: absolute; pointer-events: none; background: rgba(255, 255, 255, 0.14); }
+  .books-page .shape-0::after { width: 6rem; height: 6rem; right: -2rem; bottom: 1.2rem; border-radius: 50%; }
+  .books-page .shape-1::after { left: 0; right: 0; bottom: 2.8rem; height: 1.4rem; }
+  .books-page .shape-2::after { width: 5rem; height: 5rem; right: -2.5rem; bottom: 1.5rem; transform: rotate(45deg); }
+  .books-page .art-read { background: #1f5f8b; }
+  .books-page .art-write { background: #7a3e5c; }
+  .books-page .art-ask { background: #8a5a14; }
+  .books-page .art-instruct { background: #2f6b4f; }
+  .books-page .art-title { font-size: 0.9rem; font-weight: 700; display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical; overflow: hidden; }
+  .books-page .art-title.long { font-size: 0.75rem; -webkit-line-clamp: 6; }
+  .books-page .art-author { position: relative; z-index: 1; font-size: 0.65rem; opacity: 0.9; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  @media (max-width: 34rem) {
+    .books-page .book-list li { flex-direction: column; }
+    .books-page .book-art { flex: none; width: 8rem; }
+    .books-page .book-body { align-self: stretch; }
+  }
   .books-page dl { margin: 0 0 0.5rem; font-size: 0.95rem; }
   .books-page dl div { display: flex; gap: 0.6rem; }
   .books-page dt { min-width: 7.5rem; opacity: 0.75; }
