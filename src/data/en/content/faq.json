@@ -190,5 +190,13 @@
     "sources": [
       "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xml/CFR-2025-title45-vol2-sec164-404.xml"
     ]
+  },
+  {
+    "question": "After HTI-5, can we still ask our EHR vendor for model card information?",
+    "answer": "Yes, you can ask. HTI-5 removed the source attribute requirements from the certification criterion at 45 CFR 170.315(b)(11), effective December 28, 2026, but it does not bar a hospital from requesting the same details. The earlier list covered purpose, out-of-scope use, training data, fairness, external validation, performance, monitoring and updates. Ask for written answers and check with compliance how they fit your contracts. This is general information, not legal advice.",
+    "sources": [
+      "https://www.federalregister.gov/documents/2026/10/28/2026-21943/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
+      "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=170&section=170.315"
+    ]
   }
 ]

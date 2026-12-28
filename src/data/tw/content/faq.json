@@ -196,5 +196,13 @@
     "sources": [
       "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020021&flno=71"
     ]
+  },
+  {
+    "id": "zhensuo-bingli-yisi-waixie-benyuan-xuyao-queren-shenme",
+    "question": "聽說診所病歷疑似外洩，我們醫院現在該先確認什麼？",
+    "answer": "衛福部2026年12月28日表示，相關資料的真偽與範圍仍在查證，並要求電子病歷與醫療資訊系統廠商檢視異常存取紀錄及資料傳輸機制、修補漏洞。院方可請廠商書面回覆檢查範圍與日期，並盤點可從院外存取病歷的系統與帳號。是否需依《個人資料保護法》通報，請與法務確認。這是一般資訊，不是法律意見。",
+    "sources": [
+      "https://www.mohw.gov.tw/cp-16-88901-1.html"
+    ]
   }
 ]

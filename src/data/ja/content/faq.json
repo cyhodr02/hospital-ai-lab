@@ -216,5 +216,12 @@
     "sources": [
       "https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance"
     ]
+  },
+  {
+    "question": "年末年始に異常が起きたら、IPAの相談窓口に連絡できますか？",
+    "answer": "IPAの2026年度の注意喚起によると、サイバーセキュリティ相談窓口と不正アクセス特別相談窓口は2026年12月29日から2027年1月3日まで休止します。同じ注意喚起は、委託先を含めた緊急連絡体制と対応手順の確認を求めています。院内の当直と委託先の緊急番号、最初に判断する人を、すぐ見える場所に置いてください。",
+    "sources": [
+      "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"
+    ]
   }
 ]

@@ -197,5 +197,13 @@
     "sources": [
       "https://jdih.komdigi.go.id/produk_hukum/view/id/832/t/undangundang+nomor+27+tahun+2022"
     ]
+  },
+  {
+    "id": "ai-edukasi-pasien-apakah-pengawasan-perawat-berkurang",
+    "question": "Kalau edukasi pasien dibantu AI, apakah perawat tidak perlu mengawasi lagi?",
+    "answer": "Tidak demikian. Studi wawancara 2026 di JMIR terhadap 16 perawat hematologi di satu rumah sakit di Tiongkok menemukan alur berbantuan LLM membuat informasi tersampaikan lebih efisien dan seragam, tetapi butuh pengawasan tambahan. Karena studinya kecil, sepakati di ruangan Anda siapa yang memeriksa jawaban AI sebelum sampai ke pasien dan kapan pertanyaan dialihkan ke perawat atau dokter.",
+    "sources": [
+      "https://europepmc.org/article/MED/43019552"
+    ]
   }
 ]
