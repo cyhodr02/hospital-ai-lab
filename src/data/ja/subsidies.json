@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T05:08:35.758Z",
+  "updatedAt": "2026-12-28T09:00:43.921Z",
   "items": [
     {
       "id": "a0WJ200000CDKBZMA5",
@@ -179,18 +179,6 @@
       "rate": "1/4",
       "area": "東京都",
       "startDate": "2025-07-25T00:00:00.000Z",
-      "endDate": "2027-03-31T14:59:00.000Z"
-    },
-    {
-      "id": "a0WJ200000CDVm7MAH",
-      "title": "令和７年度病院勤務者勤務環境改善事業・救急医療体制強化事業",
-      "link": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDVm7MAH",
-      "usePurpose": "雇用・職場環境を改善したい / 設備整備・IT導入をしたい",
-      "catchPhrase": "",
-      "maxLimit": 0,
-      "rate": "1/2（施設・設備整備事業は2/3）",
-      "area": "東京都",
-      "startDate": "2025-10-29T00:00:00.000Z",
       "endDate": "2027-03-31T14:59:00.000Z"
     },
     {
