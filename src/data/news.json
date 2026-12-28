@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-28T02:58:40.117Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 히트뉴스",
+  "updatedAt": "2026-12-28T04:06:32.460Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · ZDNet Korea · 뉴시스 · 디지털투데이 · 연합뉴스",
   "items": [
+    {
+      "title": "카르나AI, CES 2027서 AI 웰니스 솔루션 ‘헬스뷰어’ 공개",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244151",
+      "source": "라포르시안",
+      "pubDate": "2026-12-28T12:00:45.000Z"
+    },
+    {
+      "title": "최태원의 30년 바이오 뚝심, 장녀 최윤정이 AI로 꽃피울까",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82048",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-28T12:00:00.000Z"
+    },
+    {
+      "title": "AI도 약을 아는 시대, 약사의 전문성은 어디로 향해야 하나",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551783",
+      "source": "약사공론",
+      "pubDate": "2026-12-28T12:00:00.000Z"
+    },
+    {
+      "title": "[AI 넥스트 ㊤] AI 신약개발 시장 3.7배 성장…K바이오의 선택은",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425143",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-28T12:00:00.000Z"
+    },
     {
       "title": "써모 피셔·히츠, AI 연구와 실험 자동화 잇는다",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552185",
@@ -78,7 +102,9 @@
       "title": "루닛, 2,800만 명 규모 이집트 국가 유방암 검진 뚫었다",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019839",
       "source": "의학신문",
-      "pubDate": "2026-12-28T09:40:34.000Z"
+      "pubDate": "2026-12-28T09:40:34.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "써모 피셔, 히츠와 AI 기반 연구·실험 자동화 협력 확대",
@@ -131,6 +157,12 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=425172",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-28T05:59:00.000Z"
+    },
+    {
+      "title": "보건의료 AI 확산, 기술혁신 넘어 ‘건강 형평성’ 확보가 관건",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254739",
+      "source": "병원신문",
+      "pubDate": "2026-12-28T03:00:00.000Z"
     },
     {
       "title": "AI 비서에 숙소 예약 맡길 때 '개인정보 동의' 매번 안 눌러도 된다",
@@ -6359,38 +6391,6 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243332",
       "source": "라포르시안",
       "pubDate": "2026-12-07T11:05:00.000Z"
-    },
-    {
-      "title": "한국보건의료윤리학회, ‘2026년 하반기 심포지엄’ 개최",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018217",
-      "source": "의학신문",
-      "pubDate": "2026-12-07T10:45:44.000Z"
-    },
-    {
-      "title": "지씨지놈 ‘아이캔서치’ 15종 암 검사로 확대",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99380",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-07T10:39:52.000Z",
-      "popular": true,
-      "rank": 6
-    },
-    {
-      "title": "지씨지놈, 한 번의 채혈로 암 15종 위험 신호 확인…'아이캔서치' 확대",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550843",
-      "source": "약사공론",
-      "pubDate": "2026-12-07T10:21:32.000Z"
-    },
-    {
-      "title": "순천향대천안병원, 전공의 AI 실무역량 강화 워크숍 개최",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018211",
-      "source": "의학신문",
-      "pubDate": "2026-12-07T10:16:33.000Z"
-    },
-    {
-      "title": "성차의과학회·분당서울대병원, 국제학술대회 성료",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243328",
-      "source": "라포르시안",
-      "pubDate": "2026-12-07T10:15:29.000Z"
     }
   ]
 }
