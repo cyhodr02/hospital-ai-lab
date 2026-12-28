@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-28T07:38:39.451Z",
+  "updatedAt": "2026-12-28T11:03:37.200Z",
   "source": "ZDNet France·Le Figaro·Ouest-France·franceinfo·Le Monde·Challenges·La Tribune·France 24·Sud Ouest·Libération·Numerama·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Santé : Whoop souhaite que son assistant IA communique avec votre médecin",
+      "link": "https://www.zdnet.fr/actualites/sante-whoop-souhaite-que-son-assistant-ia-communique-avec-votre-medecin-511015.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-28T11:12:52.000Z"
+    },
     {
       "title": "Cyberattaque chez Mistral AI : ce que l’on sait de la faille dans les sandbox de Vibe",
       "link": "https://www.zdnet.fr/actualites/mistral-pirate-les-utilisateurs-de-vibe-invites-a-changer-leurs-cles-510998.htm#xtor=RSS-1",
@@ -12,7 +18,7 @@
       "title": "IA, transparence des salaires, réglementation : ce qui attend exactement les DRH en 2027",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMnF6cU5WVlJxdlNIOHJtNHo4UjJmd0lTN3k1UWxjSnd4anhtOTNNTnlBNGFZX2lKTF94a3ZHVkZiYXU4UXEwcF93NHVPSHJ5Y1Z4ejZkQ0FqRHJPQTZqRlo0bW9abHdlUVhDTDBzYzAyZzBVdFhsQVI5dC1DUE13a2hwSGI5NEFEQWFINjluM3A3MHRlTHNqX1poUmVlQVRoOEJwSVdFS21veWphMlByWXc0ZGpJcTY1Y0xCQ3d6aWtDRW5qSkpWMENSNlAxNlI3LWQwYg?oc=5",
       "source": "Le Figaro",
-      "pubDate": "2026-12-28T07:27:54.000Z"
+      "pubDate": "2026-12-28T06:00:03.000Z"
     },
     {
       "title": "Donald Trump annonce que la loi limitant les ventes de puces d’IA entrera en vigueur sans sa signature",
@@ -157,6 +163,12 @@
       "link": "https://www.lemonde.fr/idees/article/2026/12/22/de-kant-au-code-que-font-des-philosophes-dans-les-entreprises-d-ia_6824473_3232.html",
       "source": "Le Monde",
       "pubDate": "2026-12-22T07:00:08.000Z"
+    },
+    {
+      "title": "Manque de régulation, risque de «crise majeure»… : le scepticisme à l’égard de l’IA gagne les Américains, selon un sondage",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY055blZ2Y2pqdGlmWWhFUHJYMzNFMXFuQUpEa0NDSmdsRkhxWHZ0S3VtUmtJQUlIVUZoQl9CclFfN1prRHFzZXhvMldVTzNqSElGRTdrTm16c2tNZ00xbHlMOTVWd1Q1VVpNNkprTkktUE1odkdZQ05PSHY2UTBPaVRsbEplcWRaMkVZMHExcS1Cd3VIM0dfUG44QkxPdTIwUV9WakNaV29kSWVzc193OTN2SGdIaGM5RUJZT3ZNVWFoN2h1LUU5a005N1NRTG9Ud2VtWmxFWjMyVkVEbnlUZm9nMXlnQThNanI1OHdzSGNrb2JzTEg5WmN3?oc=5",
+      "source": "Le Figaro",
+      "pubDate": "2026-12-21T21:08:43.000Z"
     },
     {
       "title": "Ministères français ciblés, chaos dans les supermarchés australiens, FBI en alerte… L’IA fait-elle buguer la cybersécurité",
@@ -1789,18 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTm9KeEhiNExVcjlNOG9CR1d6QWdrX3BoVXp6ZnIyVGN0WHZLc3BRcjZMZ2N1bnF6Y2dzVTNiMWFUVERDQ2ZaNXczRHFaTElRLXpDLWgyUkhrQlFSa05hcFU1aE1qSUZ5bmdYX1Zhel8wLWRpU2NmcDBkdXVIM2tMcGE1MlhBX3FPaU9TYjMxR3M3MW1ha1QwLW02S1AtdHJGNWRwVnNESlEzUWZrVE9DeW8yUF9Xdk5yX2MwX3hRR2dqWXd0SGtJaThidDM?oc=5",
       "source": "Les Échos",
       "pubDate": "2026-10-08T07:00:00.000Z"
-    },
-    {
-      "title": "« Qu'on l'aime ou qu'on la déteste, l'IA s'impose comme le moteur essentiel de la prospérité » : le FMI appelle à plus de régulation",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQQmI3enBwTk5KaW5HUW0yOENLV0ppYUc4UTIzRzctWklOQ3pBVjJBV0hZMlE4SWdWckNPbWlTMVJqTGR3Wl9EaWtPZHY2TlBVRHZUWHZVbV9uWEl0SW0yY0IwMzhNdDlncWlFYVZMc2hQMFRBNFBKOVNDdUxxUlotamZKS19DSnp3WnlfSDByWUw4aExfVzZJZ2oxTi1QZVlLMVN5TXB2clY4bHFzS0Q1YUYwbTAxeG5Yb2s3SVJPdDB6TmZzNHZoVUNuNHNjSTFPZVhZOTdCbDJNLWVMUWp1VWxwSFFXcHBGVTYtZnNvYUVveXBDRDQ5UVQzekZmYXdrNGtIdDM5a21TZ1Zi?oc=5",
-      "source": "Les Échos",
-      "pubDate": "2026-10-07T07:00:00.000Z"
-    },
-    {
-      "title": "BULDEE fait des agents IA de nouveaux collaborateurs des entreprises",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNY0ZTRFJJM2xKVmlCdWhnTlRTWGw1YWVJeDlWc25XWktrZE5FQ2NWbnNrbzU5VTZVQURucW1fR2JCdWx0LXd6eUpQMUMtczhSamtHWW1HZDlfOXZENkpUNDRLM1FjZjZ6ZzFmRGZyRS1HUkQ1azFWNGk1dVMzcVVLY2J6UWxGWDA1dDhFTTJTRjdEeTFTTFdHRktmWm5SLWxtbXJqOXZaQ1p5dG1UNnY1ZWhfcw?oc=5",
-      "source": "Challenges",
-      "pubDate": "2026-10-05T07:00:00.000Z"
     }
   ]
 }

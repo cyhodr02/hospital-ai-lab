@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-28T07:36:16.526Z",
+  "updatedAt": "2026-12-28T11:00:12.442Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Взрываем веса! Как заставить маленькую LLM ломаться от любой правки весов (FCP) (исследование)",
+      "link": "https://habr.com/ru/articles/1126078/?utm_campaign=1126078&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T09:59:35.000Z"
+    },
+    {
+      "title": "ЦКИТ оценил рынок офисного ПО: разрыв с Microsoft Office сокращается, растет значение ИИ",
+      "link": "https://www.cnews.ru/news/line/2026-12-28_tskit_otsenil_rynok_ofisnogo",
+      "source": "CNews",
+      "pubDate": "2026-12-28T09:45:00.000Z"
+    },
+    {
+      "title": "Как я дал ИИ-агенту шелл и Telegram и сделал это безопасно (личный Джарвис в кармане)",
+      "link": "https://habr.com/ru/articles/1125906/?utm_campaign=1125906&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T09:44:53.000Z"
+    },
+    {
+      "title": "Цена на живых обезьян резко выросла благодаря разработке биологических гипотез с помощью ИИ",
+      "link": "https://habr.com/ru/articles/1126062/?utm_campaign=1126062&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T09:40:21.000Z"
+    },
+    {
+      "title": "Компания Smartis презентовала ИИ-помощника для работы с данными застройщиков",
+      "link": "https://www.cnews.ru/news/line/2026-12-28_kompaniya_smartis_prezentovala",
+      "source": "CNews",
+      "pubDate": "2026-12-28T09:21:00.000Z"
+    },
+    {
+      "title": "ИИ не заменил разработчиков. Он сломал процессы вокруг них",
+      "link": "https://habr.com/ru/companies/timeweb/articles/1125794/?utm_campaign=1125794&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T09:05:12.000Z"
+    },
+    {
+      "title": "Аутентификация и авторизация ИИ-агентов",
+      "link": "https://habr.com/ru/articles/1126018/?utm_campaign=1126018&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T08:59:51.000Z"
+    },
+    {
+      "title": "MWS AI выпустила более 15 корпоративных ИИ-моделей в 2026 году",
+      "link": "https://www.cnews.ru/news/line/2026-12-28_mws_ai_vypustila_bolee_15_korporativnyh",
+      "source": "CNews",
+      "pubDate": "2026-12-28T08:45:00.000Z"
+    },
+    {
+      "title": "Почему мода на «полную автономию AI-агентов» сломает ваш бизнес и выжжет кадровый резерв",
+      "link": "https://habr.com/ru/articles/1125940/?utm_campaign=1125940&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T07:47:08.000Z"
+    },
     {
       "title": "Группа компаний X-Com поставляет ПО Content AI для девелоперской компании Hutton",
       "link": "https://www.cnews.ru/news/line/2026-12-28_gruppa_kompanij_x-com_postavlyaet",
@@ -1747,60 +1801,6 @@
       "link": "https://habr.com/ru/articles/1119772/?utm_campaign=1119772&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-16T06:09:29.000Z"
-    },
-    {
-      "title": "ИИ-агент M**a Muse наконец может управлять компьютерами на Windows",
-      "link": "https://3dnews.ru/1152697/iiagent-meta-muse-nakonets-moget-upravlyat-kompyuterami-na-windows",
-      "source": "3DNews",
-      "pubDate": "2026-12-15T22:38:00.000Z"
-    },
-    {
-      "title": "Глава Anthropic почти поселился в ИИ-биолаборатории — компания учит нейросети создавать лекарства",
-      "link": "https://3dnews.ru/1152683/glava-anthropic-pochti-poselilsya-v-iibiolaboratorii-kompaniya-uchit-neyroseti-sozdavat-lekarstva",
-      "source": "3DNews",
-      "pubDate": "2026-12-15T19:03:00.000Z"
-    },
-    {
-      "title": "ИИ ускоряет код – но ускоряет ли проект? Методика замера для заказной разработки",
-      "link": "https://habr.com/ru/companies/amiga_ru/articles/1120534/?utm_campaign=1120534&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-15T18:06:46.000Z"
-    },
-    {
-      "title": "В Anthropic одновременно работают 43 000 ИИ-агентов",
-      "link": "https://habr.com/ru/companies/bothub/articles/1120530/?utm_campaign=1120530&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-15T17:49:06.000Z"
-    },
-    {
-      "title": "8 слабых мест ИИ‑агента в роли руководителя проекта: разбор на реальных примерах",
-      "link": "https://habr.com/ru/companies/shtab/articles/1120390/?utm_campaign=1120390&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-15T17:01:03.000Z"
-    },
-    {
-      "title": "«Тетрис» оказался хорошей защитой от ИИ-атак — ИИ-агенты легко отвлекаются на старые добрые игры",
-      "link": "https://3dnews.ru/1152676/tetris-okazalsya-horoshey-zashchitoy-ot-iiatak-iiagenti-legko-otvlekayutsya-na-starie-dobrie-igri",
-      "source": "3DNews",
-      "pubDate": "2026-12-15T16:55:00.000Z"
-    },
-    {
-      "title": "Чат-бот на локальных моделях: свой RAG на ноутбуке",
-      "link": "https://habr.com/ru/articles/1119560/?utm_campaign=1119560&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-15T16:00:59.000Z"
-    },
-    {
-      "title": "Представлен проект Dictator Liberated — это открытая версия ИИ‑агента Dictator от Telegram для Windows и Linux",
-      "link": "https://habr.com/ru/articles/1120474/?utm_campaign=1120474&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-15T15:54:36.000Z"
-    },
-    {
-      "title": "Релиз DeepSeek-V4.1-Flash-1214: открытая модель сравнялась с GPT-6.2 Sol в агентных бенчмарках",
-      "link": "https://habr.com/ru/companies/selectel/articles/1120424/?utm_campaign=1120424&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-15T15:30:57.000Z"
     }
   ]
 }
