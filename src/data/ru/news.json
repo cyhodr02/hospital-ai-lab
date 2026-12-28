@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T23:05:05.242Z",
-  "source": "Медвестник · Vademecum · CNews · iXBT · Ведомости · Коммерсантъ",
+  "updatedAt": "2026-12-28T06:25:56.870Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "ИИсцели себя сам // Граждане все чаще обращались к нейросетям за медицинскими консультациями",
@@ -817,12 +817,6 @@
       "link": "https://habr.com/ru/articles/1113522/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113522",
       "source": "Хабр",
       "pubDate": "2026-11-28T11:03:12.000Z"
-    },
-    {
-      "title": "ИИ в здравоохранении. Дайджест Vademecum за 23–28 ноября 2026 года",
-      "link": "https://vademec.ru/news/2026/11/28/ii-v-zdravookhranenii-daydzhest-vademecum-za-23-28-noyabrya-2026-goda/",
-      "source": "Vademecum",
-      "pubDate": "2026-11-28T05:00:00.000Z"
     }
   ]
 }
