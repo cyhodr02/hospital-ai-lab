@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-28T11:55:43.132Z",
+  "updatedAt": "2026-12-28T13:12:07.465Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 한국경제 · 디지털투데이 · 보건복지부",
   "items": [
+    {
+      "title": "이화의료아카데미·데이터사업단, ‘이화 메디컬 랄프톤’ 개최",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=254820",
+      "source": "병원신문",
+      "pubDate": "2026-12-28T21:13:20.000Z"
+    },
     {
       "title": "바이오 AI 기업 10곳 중 7곳 \"양질의 데이터 확보 어렵다\"",
       "link": "https://www.medipana.com/news/articleView.html?idxno=425293",
@@ -90,7 +96,9 @@
       "title": "대구 의료계 \"국시원·인증원 대구 이전 환영\"",
       "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200777",
       "source": "의협신문",
-      "pubDate": "2026-12-28T15:09:00.000Z"
+      "pubDate": "2026-12-28T15:09:00.000Z",
+      "popular": true,
+      "rank": 5
     },
     {
       "title": "히츠-써모피셔, 자율실험실 국내 공동 영업",
@@ -356,7 +364,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-28T03:00:00.000Z",
       "popular": true,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "히츠·써모 피셔, AI ‘자율실험실’ 공동 공략 나선다",
@@ -6369,14 +6377,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423567",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-07T17:48:12.000Z"
-    },
-    {
-      "title": "\"초음파, AI 시대에 정밀의학과 맞춤형 치료 위한 필수 도구\"",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243370",
-      "source": "라포르시안",
-      "pubDate": "2026-12-07T17:25:33.000Z",
-      "popular": true,
-      "rank": 8
     }
   ]
 }
