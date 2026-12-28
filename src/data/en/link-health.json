@@ -1,9 +1,17 @@
 {
-  "checkedAt": "2026-12-27T19:25:16.052Z",
-  "total": 73,
-  "ok": 69,
-  "unknown": 4,
+  "checkedAt": "2026-12-28T19:32:52.404Z",
+  "total": 75,
+  "ok": 65,
+  "unknown": 10,
   "unknownList": [
+    {
+      "url": "https://www.ecfr.gov/current/title-45/section-164.504",
+      "status": 503
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-45/section-164.410",
+      "status": 503
+    },
     {
       "url": "https://www.healthcaredive.com/news/healthcare-struggles-to-scale-ai-past-pilot-stage-google-report/874609/",
       "status": 403
@@ -18,6 +26,22 @@
     },
     {
       "url": "https://www.ecfr.gov/current/title-45/section-164.528",
+      "status": 429
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-45/section-171.103",
+      "status": 429
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-45/section-164.524",
+      "status": 429
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-45/section-164.506",
+      "status": 429
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-45/section-164.520",
       "status": 429
     }
   ],
