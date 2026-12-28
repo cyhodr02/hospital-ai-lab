@@ -46,5 +46,17 @@
     "source": "https://lccn.loc.gov/2013036021",
     "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9781620401453",
     "added": "2026-12-27"
+  },
+  {
+    "isbn": "9780062388780",
+    "title": "Reader, Come Home: The Reading Brain in a Digital World",
+    "author": "Maryanne Wolf",
+    "publisher": "Harper",
+    "year": "2018",
+    "topic": "read",
+    "why": "For readers who mostly skim on screens and want to think about how to keep reading closely.",
+    "source": "https://lccn.loc.gov/2017279894",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780062388780",
+    "added": "2026-12-28"
   }
 ]

@@ -46,5 +46,17 @@
     "source": "https://catalogue.bnf.fr/ark:/12148/cb471527738",
     "verify": "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=2&query=bib.isbn%20adj%20%229782035971845%22",
     "added": "2026-12-27"
+  },
+  {
+    "isbn": "9782354563523",
+    "title": "10 minutes pour coacher ses collaborateurs : l’art de poser les bonnes questions pour être réellement efficace",
+    "author": "Michael Bungay Stanier, traduit par Florence Meyer",
+    "publisher": "Diateino",
+    "year": "2019",
+    "topic": "ask",
+    "why": "Pour les encadrants qui veulent questionner avant de donner la solution, lors d’un court échange avec un membre de l’équipe.",
+    "source": "https://catalogue.bnf.fr/ark:/12148/cb45745325k",
+    "verify": "https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=2&query=bib.isbn%20adj%20%229782354563523%22",
+    "added": "2026-12-28"
   }
 ]

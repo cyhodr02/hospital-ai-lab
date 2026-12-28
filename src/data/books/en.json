@@ -58,5 +58,17 @@
     "source": "https://lccn.loc.gov/2017279894",
     "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780062388780",
     "added": "2026-12-27"
+  },
+  {
+    "isbn": "9781400064281",
+    "title": "Made to Stick: Why Some Ideas Survive and Others Die",
+    "author": "Chip Heath, Dan Heath",
+    "publisher": "Random House",
+    "year": "2007",
+    "topic": "instruct",
+    "why": "For anyone who has to get a message across once and have staff remember it on the next shift.",
+    "source": "https://lccn.loc.gov/2006046467",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9781400064281",
+    "added": "2026-12-28"
   }
 ]

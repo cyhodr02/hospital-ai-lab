@@ -46,5 +46,17 @@
     "source": "https://lccn.loc.gov/2017279894",
     "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9780062388780",
     "added": "2026-12-27"
+  },
+  {
+    "isbn": "9781609949815",
+    "title": "Humble Inquiry: The Gentle Art of Asking Instead of Telling",
+    "author": "Edgar H. Schein",
+    "publisher": "Berrett-Koehler",
+    "year": "2013",
+    "topic": "ask",
+    "why": "Aklat sa Ingles tungkol sa pagtatanong bago mag-utos. Makatutulong sa paghahanda ng tanong sa endorsement o sa pulong kasama ang supplier.",
+    "source": "https://lccn.loc.gov/2013016855",
+    "verify": "http://lx2.loc.gov:210/lcdb?version=1.1&operation=searchRetrieve&maximumRecords=3&recordSchema=mods&query=bath.isbn%3D9781609949815",
+    "added": "2026-12-28"
   }
 ]

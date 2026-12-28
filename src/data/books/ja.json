@@ -58,5 +58,17 @@
     "source": "https://www.hanmoto.com/bd/isbn/9784492762394",
     "verify": "https://www.hanmoto.com/bd/isbn/9784492762394",
     "added": "2026-12-27"
+  },
+  {
+    "isbn": "9784862761712",
+    "title": "問いかける技術: 確かな人間関係と優れた組織をつくる",
+    "author": "エドガー・H・シャイン著、金井壽宏監訳、原賀真紀子訳",
+    "publisher": "英治出版",
+    "year": "2014",
+    "topic": "ask",
+    "why": "指示を出す前に、まず相手に尋ねる姿勢を身につけたい方に。申し送りや業者との打ち合わせで何を聞くかを考えるきっかけになります。",
+    "source": "https://ndlsearch.ndl.go.jp/books/R100000002-I025907418",
+    "verify": "https://ndlsearch.ndl.go.jp/api/sru?operation=searchRetrieve&version=1.2&recordSchema=dcndl&maximumRecords=5&recordPacking=string&query=title%3D%22%E5%95%8F%E3%81%84%E3%81%8B%E3%81%91%E3%82%8B%E6%8A%80%E8%A1%93%22%20AND%20creator%3D%22%E3%82%B7%E3%83%A3%E3%82%A4%E3%83%B3%22",
+    "added": "2026-12-28"
   }
 ]

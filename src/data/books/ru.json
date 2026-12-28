@@ -46,5 +46,17 @@
     "source": "https://eksmo.ru/book/kak-chitat-knigi-ITD1469210/",
     "verify": "https://eksmo.ru/book/kak-chitat-knigi-ITD1469210/",
     "added": "2026-12-27"
+  },
+  {
+    "isbn": "9785002230662",
+    "title": "Метод Сократа: Искусство задавать вопросы о мире и о себе",
+    "author": "Уорд Фарнсворт",
+    "publisher": "Альпина нон-фикшн",
+    "year": "2026",
+    "topic": "ask",
+    "why": "Для тех, кто хочет научиться задавать уточняющие вопросы, прежде чем соглашаться с выводом, будь то предложение поставщика или ответ ИИ.",
+    "source": "https://alpinabook.ru/catalog/book-metod-sokrata/",
+    "verify": "https://alpinabook.ru/catalog/book-metod-sokrata/",
+    "added": "2026-12-28"
   }
 ]
