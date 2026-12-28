@@ -1,18 +1,48 @@
 {
-  "updatedAt": "2026-12-21T04:16:53.745Z",
+  "updatedAt": "2026-12-28T04:23:43.250Z",
   "country": "Ireland",
   "window": {
-    "from": "2025-12-21",
-    "to": "2026-12-21"
+    "from": "2025-12-28",
+    "to": "2026-12-28"
   },
   "totals": {
-    "surgery": 454,
-    "drug": 132,
-    "disease": 1533,
-    "trials": 41
+    "surgery": 453,
+    "drug": 125,
+    "disease": 1535,
+    "trials": 40
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43243465",
+        "title": "Widespread tourniquet use in lower limb orthopaedic surgery but poor compliance with the British Orthopaedic Association guidance: The Tourniquet Reliance Evaluation Across T&O (TREAT) Surgery Study",
+        "source": "Surgeon",
+        "date": "2026-12-26",
+        "authors": "Farhan-Alanie MM, Gass J, Kumar PR et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43243465/",
+        "doi": "10.1016/j.surge.2026.09.004"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43241448",
+        "title": "Outcomes after resection of oslo score 0-2 colorectal liver metastases: Ten or more metastases identify a high-risk subgroup - a single-center retrospective cohort study",
+        "source": "Liver Transpl",
+        "date": "2026-12-25",
+        "authors": "Podrascanin V, Ammann M, Pereyra D et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43241448/",
+        "doi": "10.1097/LVT.0000000000001081"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43226228",
+        "title": "Wireless Electrical Stimulation: Mechanisms, Applications, and Translational Challenges",
+        "source": "Langmuir",
+        "date": "2026-12-22",
+        "authors": "Borrás MLC, Tran CM, Yue Z et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43226228/",
+        "doi": "10.1021/acs.langmuir.6c06329"
+      },
       {
         "kind": "paper",
         "id": "PMID 43154196",
@@ -85,26 +115,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43155367",
-        "title": "Reassessing the necessity of routine 6-week postoperative x-rays following primary total hip and knee arthroplasty: an observational retrospective cohort study",
-        "source": "Ir J Med Sci",
-        "date": "2026-12-09",
-        "authors": "Imran A, Ethan G, Patrick K et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43155367/",
-        "doi": "10.1007/s11845-026-04682-8"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42964834",
-        "title": "Psychobiotics in pediatric autism spectrum disorder: A systematic review of efficacy, mechanisms, and clinical translation",
-        "source": "World J Clin Pediatr",
-        "date": "2026-12-09",
-        "authors": "Al-Beltagi M, Saeed NK, Elbeltagi YM",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42964834/",
-        "doi": "10.5409/wjcp.121115"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 43198259",
         "title": "Enhancing orthopedic implant analytics with machine learning: predictive modeling and subgroup discovery from EBRA migration data",
         "source": "Comput Methods Programs Biomed",
@@ -115,86 +125,16 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43142812",
-        "title": "Instruments used in intracranial neurosurgery - Narrative review",
-        "source": "J Clin Neurosci",
-        "date": "2026-12-05",
-        "authors": "Bradley A, Sheen Kweh BT, Silva R et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43142812/",
-        "doi": "10.1016/j.jocn.2026.112409"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43138614",
-        "title": "Establishing Consensus on the Optimal Applications of Exoskeleton-Assisted Walking in Clinical Practice: Delphi Study",
-        "source": "JMIR Rehabil Assist Technol",
-        "date": "2026-12-04",
-        "authors": "Langan R, Whyte E, O'Keeffe S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43138614/",
-        "doi": "10.2196/96082"
+        "id": "PMID 43163761",
+        "title": "ISO10993-Compliant Injectable Anti-Inflammatory Hyaluronic Acid/Collagen-Based Hydrogel for Intervertebral Disc Repair: Preclinical Safety and Efficacy Studies",
+        "source": "JOR Spine",
+        "date": "2026-12-01",
+        "authors": "Kmail M, Zulkiflee I, Za'aba NF et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43163761/",
+        "doi": "10.1002/jsp2.70232"
       }
     ],
     "drug": [
-      {
-        "kind": "paper",
-        "id": "PMID 43193415",
-        "title": "Efficacy and safety of Lebrikizumab is maintained up to 4 years in patients with moderate-to-severe atopic dermatitis: first year of ADlong long-term extension trial",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Weidinger S, Irvine A, Thaçi D et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193415/",
-        "doi": "10.1093/bjd/ljag444.005"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43193406",
-        "title": "Continuous Lebrikizumab treatment improves absolute skin and itch measures in patients who did not achieve protocol-defined response criteria at week 16",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Issa N, Haque A, Hoover W et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193406/",
-        "doi": "10.1093/bjd/ljag444.015"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43193400",
-        "title": "Long-term skin clearance and itch outcomes with upadacitinib in moderate-to-severe atopic dermatitis: week 260 results from the measure up 1 and measure up 2 phase 3 trials",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Irvine AD, Silverberg JI, Bunick CG et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193400/",
-        "doi": "10.1093/bjd/ljag444.001"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43193386",
-        "title": "Achieving low disease activity with Lebrikizumab in patients with moderate-to-severe atopic dermatitis: results from the ADvocate trials at weeks 16 and 52",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Merola JF, Simpson E, Guttman-Yassky E et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193386/",
-        "doi": "10.1093/bjd/ljag444.013"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43193378",
-        "title": "Camoteskimab, a novel anti-IL-18 monoclonal antibody, demonstrates proof-of-concept in atopic dermatitis (AD) in a phase 2a clinical trial",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Silverberg JI, Cardinal M, Ziemba S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193378/",
-        "doi": "10.1093/bjd/ljag444.004"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43193375",
-        "title": "Lebrikizumab dosed every 8 weeks as maintenance provides long-lasting response in patients with moderate-to-severe atopic dermatitis",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Silverberg J, Laquer V, Lio P et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193375/",
-        "doi": "10.1093/bjd/ljag444.006"
-      },
       {
         "kind": "paper",
         "id": "PMID 43138537",
@@ -204,16 +144,6 @@
         "authors": "Kelly PJ, Price C, Lemmens R et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43138537/",
         "doi": "10.1212/WNL.0000000000218827"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43210473",
-        "title": "Abstract Supplement: Dementia Care and Psychosocial Factors",
-        "source": "Alzheimers Dement",
-        "date": "2026-12-01",
-        "authors": "Nguyen TA, e‐DiVA team",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43210473/",
-        "doi": "10.1002/alz71968_004991"
       },
       {
         "kind": "paper",
@@ -254,9 +184,89 @@
         "authors": "Bozkurt B, le Roux CW, Wharton S et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43003106/",
         "doi": "10.1016/S0140-6736(26)02140-9"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42663536",
+        "title": "Extended Follow-up of Botensilimab plus Balstilimab in an Expanded Cohort of Microsatellite-Stable Metastatic Colorectal Cancer without Active Liver Metastases",
+        "source": "Clin Cancer Res",
+        "date": "2026-11-02",
+        "authors": "Schlechter BL, Fakih MG, Tsimberidou AM et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42663536/",
+        "doi": "10.1158/1078-0432.CCR-26-1610"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42752531",
+        "title": "PDS0101 With Pembrolizumab in HPV16-Positive Recurrent/Metastatic Head and Neck Squamous Cell Carcinoma: A Phase 2 Nonrandomized Clinical Trial",
+        "source": "JAMA Oncol",
+        "date": "2026-11-01",
+        "authors": "Weiss J, Kaczmar J, Chintakuntlawar A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42752531/",
+        "doi": "10.1001/jamaoncol.2026.3492"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42528312",
+        "title": "An Internet-Based Cognitive-Behavioral Program, With Telephone Support, Improves Pain, Disability and Emotional Well-Being in Adults With Chronic Pain: Randomized Controlled Trial of the Pain Course With 2-Year Follow-Up",
+        "source": "Clin J Pain",
+        "date": "2026-11-01",
+        "authors": "Navin C, Dear BF, Bisby MA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42528312/",
+        "doi": "10.1097/AJP.0000000000001409"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42933458",
+        "title": "First-line pembrolizumab versus carboplatin plus paclitaxel in participants with mismatch repair-deficient advanced or recurrent endometrial cancer (KEYNOTE-C93/GOG-3064/ENGOT-en15): interim analysis of a multicentre, open-label, randomised, active-comparator controlled, phase 3 trial",
+        "source": "Lancet",
+        "date": "2026-10-26",
+        "authors": "Slomovitz BM, Zhu J, Yin R et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42933458/",
+        "doi": "10.1016/S0140-6736(26)02095-7"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42918419",
+        "title": "Nivolumab plus relatlimab with platinum-doublet chemotherapy versus nivolumab with platinum-doublet chemotherapy in stage IV or recurrent non-small-cell lung cancer: clinical, translational, and patient-reported outcomes results from the phase II RELATIVITY-104 study",
+        "source": "Ann Oncol",
+        "date": "2026-10-23",
+        "authors": "Girard N, Burotto M, Paz-Ares LG et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42918419/",
+        "doi": "10.1016/j.annonc.2026.10.103"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42915009",
+        "title": "Remibrutinib versus teriflunomide in relapsing multiple sclerosis (REMODEL-1 and REMODEL-2): two randomised, phase 3 trials",
+        "source": "Lancet",
+        "date": "2026-10-23",
+        "authors": "Wiendl H, Bermel R, Airas L et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42915009/",
+        "doi": "10.1016/S0140-6736(26)02058-1"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42911185",
+        "title": "Sibeprenlimab in IgA Nephropathy - Final Phase 3 Trial Analysis",
+        "source": "N Engl J Med",
+        "date": "2026-10-22",
+        "authors": "Rizk DV, Barratt J, Suzuki Y et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42911185/",
+        "doi": "10.1056/NEJMoa2609127"
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43148590",
+        "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023",
+        "source": "Lancet Rheumatol",
+        "date": "2026-12-07",
+        "authors": "GBD 2023 Low Back Pain Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148590/",
+        "doi": "10.1016/S2665-9913(26)00281-X"
+      },
       {
         "kind": "paper",
         "id": "PMID 43148112",
@@ -349,6 +359,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 42976683",
+        "title": "Assessing the perspectives of radiation therapists on managing dementia in radiotherapy: An international qualitative study",
+        "source": "J Med Imaging Radiat Sci",
+        "date": "2026-11-03",
+        "authors": "Maher A, England A, McEntee M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42976683/",
+        "doi": "10.1016/j.jmir.2026.102611"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42970911",
         "title": "Artificial intelligence-enabled interventions for smoking cessation: a systematic review and meta-analysis of randomised controlled trials",
         "source": "Int J Med Inform",
@@ -356,26 +376,6 @@
         "authors": "Adebisi YA, Alhur AA, Ogunkola IO et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42970911/",
         "doi": "10.1016/j.ijmedinf.2026.106788"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42945505",
-        "title": "Modeling the U.S. National Burden of Severe Hemolytic Disease of the Fetus and Newborn",
-        "source": "Obstet Gynecol",
-        "date": "2026-10-27",
-        "authors": "Abels EA, Louie JZ, Jacobs JW et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42945505/",
-        "doi": "10.1097/AOG.0000000000006447"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42990948",
-        "title": "Incidence of medically attended Lyme borreliosis across endemic regions of six European countries (BOLD): a prospective multicentre active surveillance study",
-        "source": "Lancet Reg Health Eur",
-        "date": "2026-10-26",
-        "authors": "Halsby K, Loew-Baselli A, Moniuszko-Malinowska A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42990948/",
-        "doi": "10.1016/j.lanepe.2026.101907"
       }
     ],
     "trials": [
@@ -429,7 +429,7 @@
         "title": "Study to Test Effects and Safety of RO7568282 in Early Parkinson's Disease",
         "source": "Hoffmann-La Roche",
         "date": "2026-11-11",
-        "phase": "Phase 2",
+        "phase": "Phase 1 / Phase 2",
         "conditions": "Parkinson's Disease",
         "intervention": "RO7568282, Placebo",
         "url": "https://clinicaltrials.gov/study/NCT07781644"
@@ -469,6 +469,17 @@
       },
       {
         "kind": "trial",
+        "id": "NCT07636811",
+        "title": "A Study to Evaluate Mivelsiran in Adult Participants With Early-Stage Down Syndrome-Associated Alzheimer's Disease (DS-AD)",
+        "source": "Alnylam Pharmaceuticals",
+        "date": "2026-08-17",
+        "phase": "Phase 2",
+        "conditions": "Down Syndrome-Associated Alzheimer's Disease (DS-AD)",
+        "intervention": "Mivelsiran, Placebo",
+        "url": "https://clinicaltrials.gov/study/NCT07636811"
+      },
+      {
+        "kind": "trial",
         "id": "NCT07559643",
         "title": "The OAT Trail: The Obesity Anti-Coagulation Thromboprophylaxis Trial.",
         "source": "University College Dublin",
@@ -499,17 +510,6 @@
         "conditions": "Sickle Cell Disease",
         "intervention": "Mitapivat Matched Placebo, Mitapivat",
         "url": "https://clinicaltrials.gov/study/NCT07656415"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07489066",
-        "title": "Symbiotic-Lung-10: A Study to Learn About PF-08634404 Alone or in Combination in Early-stage or Locally Advanced NSCLC",
-        "source": "Pfizer",
-        "date": "2026-06-30",
-        "phase": "Phase 2",
-        "conditions": "Carcinoma, Non-Small-Cell Lung, Lung Cancer (NSCLC)",
-        "intervention": "PF-08634404, Chemotherapy Regimen 1",
-        "url": "https://clinicaltrials.gov/study/NCT07489066"
       }
     ]
   }

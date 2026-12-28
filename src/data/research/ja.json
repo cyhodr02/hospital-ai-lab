@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-21T04:16:53.745Z",
+  "updatedAt": "2026-12-28T04:23:43.250Z",
   "country": "Japan",
   "window": {
-    "from": "2025-12-21",
-    "to": "2026-12-21"
+    "from": "2025-12-28",
+    "to": "2026-12-28"
   },
   "totals": {
-    "surgery": 4577,
-    "drug": 790,
-    "disease": 8851,
+    "surgery": 4573,
+    "drug": 796,
+    "disease": 8912,
     "trials": 422
   },
   "sections": {
@@ -22,6 +22,16 @@
         "authors": "Haga Y, Fukutomi S, Takayanagi R et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43195379/",
         "doi": "10.1002/deo2.70486"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43219732",
+        "title": "Live birth following therapeutic laparoscopic hemihysterectomy for unilateral adenomyosis in a unicervical bicornuate uterus: A case report",
+        "source": "Case Rep Womens Health",
+        "date": "2026-12-10",
+        "authors": "Sekine M, Hata K, Rai E et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43219732/",
+        "doi": "10.1016/j.crwh.2026.e00879"
       },
       {
         "kind": "paper",
@@ -85,16 +95,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43019931",
-        "title": "OSS: Open suturing skills vision-based assessment challenge 2024-2025",
-        "source": "Med Image Anal",
-        "date": "2026-11-05",
-        "authors": "Hoffmann H, Bady S, Boer C et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43019931/",
-        "doi": "10.1016/j.media.2026.104359"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42985707",
         "title": "Improved Visualization of the Internal Branch of the Superior Laryngeal Nerve during Pharyngeal Endoscopic Subepithelial Dissection with Use of Red Dichromatic Imaging",
         "source": "DEN Open",
@@ -137,6 +137,46 @@
     "drug": [
       {
         "kind": "paper",
+        "id": "PMID 42821736",
+        "title": "Efficacy and safety of tirabrutinib monotherapy for relapsed/refractory primary CNS lymphoma: PROSPECT phase 2 trial",
+        "source": "Blood",
+        "date": "2026-12-24",
+        "authors": "Grommes C, Nayak L, Kallam A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42821736/",
+        "doi": "10.1182/blood.2026034926"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 41365638",
+        "title": "Transforming provider-patient vaccine conversations: a randomised trial on presumptive communication training",
+        "source": "BMJ Lead",
+        "date": "2026-12-24",
+        "authors": "Bartmann N, Lindemans JW, Sloan CE et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41365638/",
+        "doi": "10.1136/leader-2025-001350"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43233481",
+        "title": "Postdischarge Nurse-Led Rehabilitation to Improve Functional Activity and Community Participation Among Patients With Stroke in Bangladesh: Protocol for a Randomized Controlled Trial",
+        "source": "JMIR Res Protoc",
+        "date": "2026-12-23",
+        "authors": "Akhter S, Huq KATME, Date S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43233481/",
+        "doi": "10.2196/96815"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42791206",
+        "title": "Efficacy and safety of risankizumab in paediatric patients with psoriasis in the OptIMMize-1 phase III study",
+        "source": "Br J Dermatol",
+        "date": "2026-12-23",
+        "authors": "Magnolo N, Wine Lee L, Reich A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42791206/",
+        "doi": "10.1093/bjd/ljag403"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42361317",
         "title": "Consistent efficacy of vutrisiran across sexes in transthyretin cardiac amyloidosis: evidence from the HELIOS-B trial",
         "source": "Eur J Heart Fail",
@@ -157,86 +197,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43193453",
-        "title": "Efficacy and safety of amlitelimab, a nondepleting anti-OX40 ligand antibody, in combination with topical therapy in participants with moderate-to-severe atopic dermatitis: 24-week results from the SHORE phase 3 trial",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Simpson E, Weidinger S, Cameron M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193453/",
-        "doi": "10.1093/bjd/ljag444.067"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43193450",
-        "title": "Amlitelimab monotherapy improves clinician-reported outcomes and patient-reported outcomes in moderate-to-severe atopic dermatitis: pooled post hoc results from the phase 3 COAST 1 and COAST 2 trials",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Hong HC, Simpson E, Song EJ et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193450/",
-        "doi": "10.1093/bjd/ljag444.081"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43193446",
-        "title": "Efficacy of amlitelimab in improving hand eczema in moderate-to-severe atopic dermatitis: results from COAST-1, COAST-2, and SHORE phase 3 trials",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Stein Gold L, Merola JF, Bunick CG et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193446/",
-        "doi": "10.1093/bjd/ljag444.070"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43193443",
-        "title": "Dupilumab provides sustained improvements in itch, lesions, and quality of life in patients with prurigo nodularis",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Kim BS, Ständer S, Ferrucci SM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193443/",
-        "doi": "10.1093/bjd/ljag444.049"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43193410",
-        "title": "Responders to zumilokibart (APG777) show durable maintenance and deepening of response beyond week 16: results from the phase 2 APEX part A study in atopic dermatitis",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Guttman-Yassky E, Blauvelt A, Gooderham M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193410/",
-        "doi": "10.1093/bjd/ljag444.008"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43193406",
-        "title": "Continuous Lebrikizumab treatment improves absolute skin and itch measures in patients who did not achieve protocol-defined response criteria at week 16",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Issa N, Haque A, Hoover W et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193406/",
-        "doi": "10.1093/bjd/ljag444.015"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43193400",
-        "title": "Long-term skin clearance and itch outcomes with upadacitinib in moderate-to-severe atopic dermatitis: week 260 results from the measure up 1 and measure up 2 phase 3 trials",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Irvine AD, Silverberg JI, Bunick CG et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193400/",
-        "doi": "10.1093/bjd/ljag444.001"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43193387",
-        "title": "Zumilokibart (APG777) provides robust, progressive improvement in the signs and symptoms of atopic dermatitis: 52-week results from the phase 2 APEX part A study",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Guttman-Yassky E, Blauvelt A, Gooderham M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193387/",
-        "doi": "10.1093/bjd/ljag444.007"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 42848320",
         "title": "Efficacy and Safety of Alectinib in Pediatric and Adult Patients with ALK-Altered Advanced Solid Tumors: A Phase II TACKLE Trial (NCCH1712/MK003)",
         "source": "Clin Cancer Res",
@@ -254,6 +214,46 @@
         "authors": "Suzuki K, Kosugi H, Ito T et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42747040/",
         "doi": "10.1093/jjco/hyag146"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43112881",
+        "title": "Efficacy and safety of amlitelimab, a non-depleting anti-OX40 ligand antibody, as monotherapy in moderate-to-severe atopic dermatitis: results from the COAST-1 and COAST-2 randomised phase 3 trials",
+        "source": "Lancet",
+        "date": "2026-11-30",
+        "authors": "Gold LS, Hong HC, Simpson E et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43112881/",
+        "doi": "10.1016/S0140-6736(26)01499-6"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43111415",
+        "title": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer",
+        "source": "N Engl J Med",
+        "date": "2026-11-25",
+        "authors": "Geyer CE Jr, Bardia A, Hurvitz SA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43111415/",
+        "doi": "10.1056/NEJMoa2608669"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43056144",
+        "title": "Lower-limb performance and muscle soreness after short-term dark chocolate intake in CrossFit®-trained women: an exploratory secondary analysis",
+        "source": "J Int Soc Sports Nutr",
+        "date": "2026-11-19",
+        "authors": "Safari K, Hemmatinafar M, Jahan Z et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43056144/",
+        "doi": "10.1080/15502783.2026.2766045"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43044624",
+        "title": "Efficacy and safety of upadacitinib in Takayasu arteritis (SELECT-TAK): a multicentre, double-blind, randomised, placebo-controlled, phase 3 trial",
+        "source": "Lancet Rheumatol",
+        "date": "2026-11-17",
+        "authors": "Nakaoka Y, Ishii T, de Souza AWS et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43044624/",
+        "doi": "10.1016/S2665-9913(26)00254-7"
       }
     ],
     "disease": [
@@ -299,6 +299,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43154334",
+        "title": "Distinct myocardial and systemic response profiles among three pulsed field ablation systems: A comparative analysis of lattice-tip, pentaspline, and loop-catheter systems",
+        "source": "Int J Cardiol",
+        "date": "2026-12-08",
+        "authors": "Yano M, Egami Y, Nagai K et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43154334/",
+        "doi": "10.1016/j.ijcard.2026.135135"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43128882",
         "title": "Association Between Witnessing Intimate Partner Violence and PTSD Diagnosis in Japanese Children: Evidence From a Child Psychiatry Registry",
         "source": "J Child Adolesc Trauma",
@@ -306,16 +316,6 @@
         "authors": "Yanagi Y, Usami M, Inomata T et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43128882/",
         "doi": "10.1007/s40653-026-01020-z"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43057393",
-        "title": "Acute pericarditis after atrial fibrillation ablation in the pulsed-field ablation era: Energy source-specific insights from a large multicenter registry",
-        "source": "Int J Cardiol",
-        "date": "2026-11-19",
-        "authors": "Horie T, Miyazaki S, Nagata Y et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43057393/",
-        "doi": "10.1016/j.ijcard.2026.135084"
       },
       {
         "kind": "paper",
@@ -349,6 +349,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 42813665",
+        "title": "Short-Term PM2.5 Exposure and Daily Cancer Mortality Across 47 Japanese Prefectures: A Nationwide Time-Stratified Case-Crossover Study, 2013-2022",
+        "source": "Int J Cancer",
+        "date": "2026-09-30",
+        "authors": "Gyeltshen T, Abubakar AK, Jamil H et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42813665/",
+        "doi": "10.1002/ijc.70761"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 42812640",
         "title": "Clinical Outcomes of Double Half-Pigtail Versus Straight Plastic Stents for Endoscopic Biliary Drainage of Malignant Distal Biliary Obstruction",
         "source": "DEN Open",
@@ -356,16 +366,6 @@
         "authors": "Yoshioka W, Tasaki M, Tasaki H et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42812640/",
         "doi": "10.1002/deo2.70446"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42762877",
-        "title": "Efficacy and safety of Suhuang Zhike Capsule for post-infectious cough: A multicenter, single-arm, open-label phase IV study",
-        "source": "J Ethnopharmacol",
-        "date": "2026-09-19",
-        "authors": "Guo J, Ren Z, Li Y et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42762877/",
-        "doi": "10.1016/j.jep.2026.122401"
       },
       {
         "kind": "paper",
@@ -379,6 +379,17 @@
       }
     ],
     "trials": [
+      {
+        "kind": "trial",
+        "id": "NCT07926308",
+        "title": "Real-world Outcome of Zongertinib in Japan (J-HERZ)",
+        "source": "Boehringer Ingelheim",
+        "date": "2026-12-25",
+        "phase": "",
+        "conditions": "Non-small Cell Lung Cancer",
+        "intervention": "Zongertinib",
+        "url": "https://clinicaltrials.gov/study/NCT07926308"
+      },
       {
         "kind": "trial",
         "id": "NCT07903272",
@@ -417,7 +428,7 @@
         "id": "NCT07789015",
         "title": "A Study to Understand How Nerandomilast Works in People With Active Idiopathic Inflammatory Myopathies",
         "source": "Boehringer Ingelheim",
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "phase": "Phase 3",
         "conditions": "Idiopathic Inflammatory Myopathies",
         "intervention": "Placebo, Nerandomilast",
@@ -447,6 +458,17 @@
       },
       {
         "kind": "trial",
+        "id": "NCT08007818",
+        "title": "Long-term Study of Venglustat in Adults and Children With Gaucher Disease Type 3 or Fabry Disease Who Previously Completed a Venglustat Study",
+        "source": "Sanofi",
+        "date": "2026-12-02",
+        "phase": "Phase 3",
+        "conditions": "Fabry's Disease, Gaucher Disease Type 3",
+        "intervention": "Venglustat",
+        "url": "https://clinicaltrials.gov/study/NCT08007818"
+      },
+      {
+        "kind": "trial",
         "id": "NCT07933510",
         "title": "Changes in Symptom and Quality of Life in Patients With Uncontrolled Asthma Treated With Budesonide/Glycopyrronium/Formoterol Fumarate Metered Dose Inhaler (BGF MDI)",
         "source": "AstraZeneca",
@@ -455,39 +477,6 @@
         "conditions": "Asthma, Uncontrolled Asthma, Asthma-COPD Overlap",
         "intervention": "Budesonide/Glycopyrronium/Formoterol fumarate metered dose inhaler",
         "url": "https://clinicaltrials.gov/study/NCT07933510"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07928258",
-        "title": "A Study of LY4336619 in Adult Participants With Advanced Solid Tumors",
-        "source": "Eli Lilly and Company",
-        "date": "2026-12-01",
-        "phase": "Phase 1",
-        "conditions": "Endometrial Neoplasms, Ovarian Neoplasms, Neoplasms, Germ Cell and Embryonal",
-        "intervention": "LY4336619, Sofetabart Mipitecan (Sofe-M)",
-        "url": "https://clinicaltrials.gov/study/NCT07928258"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07984015",
-        "title": "A Clinical Trial of TQB2922 Injection (Subcutaneous Injection) Combined With Platinum-Containing Chemotherapy Versus Platinum-Containing Chemotherapy for Advanced Non-Squamous Non-Small Cell Lung Cancer Previously Treated With EGFR-TKI.",
-        "source": "Shanghai Chia Tai Tianqing Pharmaceutical Technology Development Co., Ltd.",
-        "date": "2026-12-01",
-        "phase": "Phase 3",
-        "conditions": "Non-squamous, Non-small Cell Lung Cancer",
-        "intervention": "TQB2922 injection, Carboplatin Injection",
-        "url": "https://clinicaltrials.gov/study/NCT07984015"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07805785",
-        "title": "A Study to Assess the Efficacy and Safety of Treprostinil Palmitil Inhalation Powder (TPIP) in Participants With Progressive Pulmonary Fibrosis (PPF)",
-        "source": "Insmed Incorporated",
-        "date": "2026-12-01",
-        "phase": "Phase 3",
-        "conditions": "Progressive Pulmonary Fibrosis, Interstitial Lung Disease",
-        "intervention": "Treprostinil Palmitil Inhalation Powder, Placebo",
-        "url": "https://clinicaltrials.gov/study/NCT07805785"
       },
       {
         "kind": "trial",
@@ -502,14 +491,25 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07978035",
-        "title": "To Evaluate the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of SIM0712 in Healthy Trial Participants",
-        "source": "Jiangsu Simcere Pharmaceutical Co., Ltd.",
-        "date": "2026-11-30",
-        "phase": "Phase 1",
-        "conditions": "Healthy Volunteers (HV)",
-        "intervention": "SIM0712 capsule or placebo",
-        "url": "https://clinicaltrials.gov/study/NCT07978035"
+        "id": "NCT07805785",
+        "title": "A Study to Assess the Efficacy and Safety of Treprostinil Palmitil Inhalation Powder (TPIP) in Participants With Progressive Pulmonary Fibrosis (PPF)",
+        "source": "Insmed Incorporated",
+        "date": "2026-12-01",
+        "phase": "Phase 3",
+        "conditions": "Progressive Pulmonary Fibrosis, Interstitial Lung Disease",
+        "intervention": "Treprostinil Palmitil Inhalation Powder, Placebo",
+        "url": "https://clinicaltrials.gov/study/NCT07805785"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07984015",
+        "title": "A Clinical Trial of TQB2922 Injection (Subcutaneous Injection) Combined With Platinum-Containing Chemotherapy Versus Platinum-Containing Chemotherapy for Advanced Non-Squamous Non-Small Cell Lung Cancer Previously Treated With EGFR-TKI.",
+        "source": "Shanghai Chia Tai Tianqing Pharmaceutical Technology Development Co., Ltd.",
+        "date": "2026-12-01",
+        "phase": "Phase 3",
+        "conditions": "Non-squamous, Non-small Cell Lung Cancer",
+        "intervention": "TQB2922 injection, Carboplatin Injection",
+        "url": "https://clinicaltrials.gov/study/NCT07984015"
       }
     ]
   }

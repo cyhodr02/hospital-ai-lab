@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-21T04:16:53.745Z",
+  "updatedAt": "2026-12-28T04:23:43.250Z",
   "country": "United Arab Emirates",
   "window": {
-    "from": "2025-12-21",
-    "to": "2026-12-21"
+    "from": "2025-12-28",
+    "to": "2026-12-28"
   },
   "totals": {
     "surgery": 181,
-    "drug": 19,
-    "disease": 669,
+    "drug": 18,
+    "disease": 672,
     "trials": 17
   },
   "sections": {
@@ -66,7 +66,7 @@
       {
         "kind": "paper",
         "id": "PMID 43154472",
-        "title": "Comparison of Survival and Development of Comorbidities Between Adolescents/Young Adults and Middle-Aged Adults After Allogeneic Hematopoietic Cell Transplantation for Acute Myeloid Leukemia",
+        "title": "Comparison of Survival and Development of Comorbidities between Adolescents/Young Adults and Middle-Aged Adults After Allogeneic Hematopoietic Cell Transplantation for Acute Myeloid Leukemia",
         "source": "Transplant Cell Ther",
         "date": "2026-12-08",
         "authors": "Reda E, Obaidallah N, Moya TA et al.",
@@ -82,6 +82,16 @@
         "authors": "Bradley A, Sheen Kweh BT, Silva R et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43142812/",
         "doi": "10.1016/j.jocn.2026.112409"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43132316",
+        "title": "Improving Survival Through Structured Outcomes Review: An Update from the Foundation for the Accreditation of Cellular Therapy Clinical Outcomes Improvement Committee",
+        "source": "Transplant Cell Ther",
+        "date": "2026-12-03",
+        "authors": "Shyr D, Lulla PD, Quinn M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43132316/",
+        "doi": "10.1016/j.jtct.2026.11.055"
       },
       {
         "kind": "paper",
@@ -122,29 +132,9 @@
         "authors": "Kim DH, Kwon GH, Park W et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43023807/",
         "doi": "10.1177/21580014261491423"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43034826",
-        "title": "Extensor Pollicis Longus Rupture After Distal Radius Fracture: Incidence, Associations, and Functional Outcomes in a Prospective Cohort",
-        "source": "J Hand Surg Glob Online",
-        "date": "2026-11-06",
-        "authors": "Sayed-Noor AS, Abo Jouma HA, Al-Amiry B et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43034826/",
-        "doi": "10.1016/j.jhsg.2026.101179"
       }
     ],
     "drug": [
-      {
-        "kind": "paper",
-        "id": "PMID 43193446",
-        "title": "Efficacy of amlitelimab in improving hand eczema in moderate-to-severe atopic dermatitis: results from COAST-1, COAST-2, and SHORE phase 3 trials",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Stein Gold L, Merola JF, Bunick CG et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193446/",
-        "doi": "10.1093/bjd/ljag444.070"
-      },
       {
         "kind": "paper",
         "id": "PMID 43112881",
@@ -254,9 +244,29 @@
         "authors": "Khalifa HA, Heneidy WE, Abdelrazek M et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42394542/",
         "doi": "10.23736/S1973-9087.26.09398-6"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42155424",
+        "title": "Plant-dominant low-protein diet versus standard care in adults with chronic kidney disease stages 3-5: A randomized controlled trial protocol",
+        "source": "Nutr Res",
+        "date": "2026-04-22",
+        "authors": "Kharma JA, Sultan R, Rizk R et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42155424/",
+        "doi": "10.1016/j.nutres.2026.04.004"
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43225968",
+        "title": "Delivering pivotal trials of investigational therapies for inflammatory bowel disease: lessons from the United Arab Emirates and Saudi Arabia",
+        "source": "Expert Rev Gastroenterol Hepatol",
+        "date": "2026-12-22",
+        "authors": "Quraishi MN, Shahata H, Al-Rawashdeh N et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43225968/",
+        "doi": "10.1080/17474124.2026.2782722"
+      },
       {
         "kind": "paper",
         "id": "PMID 43205505",
@@ -309,33 +319,23 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43180975",
-        "title": "Evaluation of carbapenemase production in biofilm-producing nosocomial uropathogenic clinical isolates of Pseudomonas aeruginosa",
-        "source": "Future Microbiol",
-        "date": "2026-12-13",
-        "authors": "Abo-Alella D, Abdelmoniem W, Tantawy E et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43180975/",
-        "doi": "10.1080/17460913.2026.2767500"
+        "id": "PMID 43225539",
+        "title": "Cardiac device related infections: Epidemiology, pathogenesis, diagnosis, and management",
+        "source": "Int J Cardiol Cardiovasc Risk Prev",
+        "date": "2026-12-12",
+        "authors": "Saeed BQ, Adrees AO",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43225539/",
+        "doi": "10.1016/j.ijcrp.2026.200751"
       },
       {
         "kind": "paper",
-        "id": "PMID 43162349",
-        "title": "Low consistency of clinical outcome reporting in anterior shoulder instability literature: A systematic review",
-        "source": "Knee Surg Sports Traumatol Arthrosc",
-        "date": "2026-12-10",
-        "authors": "Mewhinney E, Ybema S, Sampalli N et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43162349/",
-        "doi": "10.1002/ksa.70736"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43161514",
-        "title": "Association of Coronary Artery Disease ​with Cardiac Amyloidosis",
-        "source": "Curr Cardiol Rep",
-        "date": "2026-12-10",
-        "authors": "Chacar S, Farid N, Tamim RM et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43161514/",
-        "doi": "10.1007/s11886-026-02448-3"
+        "id": "PMID 43148590",
+        "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023",
+        "source": "Lancet Rheumatol",
+        "date": "2026-12-07",
+        "authors": "GBD 2023 Low Back Pain Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148590/",
+        "doi": "10.1016/S2665-9913(26)00281-X"
       },
       {
         "kind": "paper",
@@ -346,6 +346,16 @@
         "authors": "Dey S, Kar TK, Tridane A",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43020195/",
         "doi": "10.1016/j.mbs.2026.109856"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42992834",
+        "title": "Industrialization restructures the domestic dog gut microbiome while preserving host specificity",
+        "source": "mSystems",
+        "date": "2026-11-06",
+        "authors": "Gautam A, Bhandari D, Gurung K et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42992834/",
+        "doi": "10.1128/msystems.00864-26"
       },
       {
         "kind": "paper",
@@ -366,16 +376,6 @@
         "authors": "Agarwal N, Bulanov N, Reddy S et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43163890/",
         "doi": "10.1016/j.ekir.2026.107165"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42962323",
-        "title": "Spatiotemporal evolution of SARS-CoV-2 Omicron variant and its lineages in India: Insights from geographic zone-based phylogenomics",
-        "source": "Virology",
-        "date": "2026-10-16",
-        "authors": "Nair SSD, Wasimuddin, Bhaskar Y et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42962323/",
-        "doi": "10.1016/j.virol.2026.111103"
       }
     ],
     "trials": [

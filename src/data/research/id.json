@@ -1,18 +1,38 @@
 {
-  "updatedAt": "2026-12-21T04:16:53.745Z",
+  "updatedAt": "2026-12-28T04:23:43.250Z",
   "country": "Indonesia",
   "window": {
-    "from": "2025-12-21",
-    "to": "2026-12-21"
+    "from": "2025-12-28",
+    "to": "2026-12-28"
   },
   "totals": {
     "surgery": 220,
-    "drug": 31,
-    "disease": 981,
-    "trials": 46
+    "drug": 33,
+    "disease": 983,
+    "trials": 45
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43223150",
+        "title": "Internally cooled radiofrequency treatment of hemorrhoidal disease using BRIGHT: a multicenter retrospective case series in Indonesia",
+        "source": "J Yeungnam Med Sci",
+        "date": "2026-12-21",
+        "authors": "Rosadi BA, Setiawan K, Wati NA",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43223150/",
+        "doi": "10.12701/jyms.2027.44.1"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43222870",
+        "title": "Application of machine learning algorithms to predict the achievement of clinically significant outcomes after orthopaedic surgery: A scoping review",
+        "source": "Int J Orthop Trauma Nurs",
+        "date": "2026-12-18",
+        "authors": "Tumanggor RD, Hikmat R, Sukardin S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43222870/",
+        "doi": "10.1016/j.ijotn.2026.101346"
+      },
       {
         "kind": "paper",
         "id": "PMID 43173039",
@@ -112,26 +132,6 @@
         "authors": "Wu CC, Yeh L, Chiang CY et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43023403/",
         "doi": "10.1177/09592989261487245"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42975631",
-        "title": "A Mortality Risk Prediction Score for Dilated Cardiomyopathy",
-        "source": "Pediatr Cardiol",
-        "date": "2026-11-03",
-        "authors": "Wirawan MT, Arafuri N, Martelina Y et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42975631/",
-        "doi": "10.1007/s00246-026-04517-4"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42880437",
-        "title": "Optical biosensors for cancer diagnosis and monitoring",
-        "source": "Clin Chim Acta",
-        "date": "2026-10-15",
-        "authors": "Saputra HA, Sahin MAZ, Hartati YW",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42880437/",
-        "doi": "10.1016/j.cca.2026.122895"
       }
     ],
     "drug": [
@@ -147,6 +147,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43108401",
+        "title": "Dyadic Self-Management Program for Glycemic Control and Quality of Life in Adults With Type 2 Diabetes: A Randomized Controlled Trial",
+        "source": "West J Nurs Res",
+        "date": "2026-11-29",
+        "authors": "Teli M, Thato R, Rias YA",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43108401/",
+        "doi": "10.1177/01939459261506036"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43063577",
         "title": "Does adjuvant topical estriol improve Solifenacin outcomes in postmenopausal Overactive Bladder?: A Double-Blind randomized clinical trial",
         "source": "Eur J Obstet Gynecol Reprod Biol",
@@ -154,6 +164,16 @@
         "authors": "Hakim S, Fuady DR, Meutia AP et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43063577/",
         "doi": "10.1016/j.ejogrb.2026.115539"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42869142",
+        "title": "Oral immunotherapy in children with Cow's milk allergy: Clinical efficacy and psychosocial impact in a randomized controlled trial",
+        "source": "Clin Nutr ESPEN",
+        "date": "2026-10-13",
+        "authors": "Putera AM, Endaryanto A, Hikmah Z et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42869142/",
+        "doi": "10.1016/j.clnesp.2026.105198"
       },
       {
         "kind": "paper",
@@ -234,29 +254,39 @@
         "authors": "Di Stefano A, Gangi D, La Rosa GRM et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42391887/",
         "doi": "10.1016/j.identj.2026.109716"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42845083",
-        "title": "Sofosbuvir/Daclatasvir versus Grazoprevir/Elbasvir in Patients with Chronic Hepatitis C on Haemodialysis: A Multicentre, Single-Blind, Randomised Controlled Trial",
-        "source": "Acta Med Indones",
-        "date": "2026-07-01",
-        "authors": "Sulaiman AS, Nugroho P, Bestari MB et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42845083/",
-        "doi": ""
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42342682",
-        "title": "Effectiveness of the BALatrine intervention on soil-transmitted helminth infections in Central Java, Indonesia: a cluster-randomised controlled trial",
-        "source": "Nat Commun",
-        "date": "2026-06-24",
-        "authors": "Gray DJ, Laksono B, Mationg ML et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42342682/",
-        "doi": "10.1038/s41467-026-74732-3"
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43228274",
+        "title": "NATIONWIDE SURVEY OF PRACTICE PATTERNS AND ADOPTION OF RADIATION-FREE (ULTRASOUND-GUIDED) PERCUTANEOUS NEPHROLITHOTOMY AMONG UROLOGISTS IN INDONESIA",
+        "source": "Urology",
+        "date": "2026-12-22",
+        "authors": "Jaya I, Noor MF, Rahman AT et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43228274/",
+        "doi": "10.1016/j.urology.2026.12.008"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43230518",
+        "title": "Co-occurrence of ectoparasites and bacteria in cultured Asian seabass (Lates calcarifer, Bloch 1790) from South Sulawesi, Indonesia",
+        "source": "Vet Ital",
+        "date": "2026-12-21",
+        "authors": "Triantoro KP, Sriwulan S, Latama G et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43230518/",
+        "doi": "10.12834/VetIt.4062.43193.3"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43219929",
+        "title": "Medication non-adherence and its associated factors among patients with type 2 diabetes mellitus in Indonesia: insights from the 2023 National Survey",
+        "source": "Prim Health Care Res Dev",
+        "date": "2026-12-21",
+        "authors": "Farhana L, Hulwana AF, Sweileh W et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43219929/",
+        "doi": "10.1017/S1463423626102308"
+      },
       {
         "kind": "paper",
         "id": "PMID 43215084",
@@ -289,93 +319,63 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43202853",
-        "title": "Vitamin D Status and Clinical Outcomes in Interstitial Lung Disease: A Systematic Review and Meta-Analysis of Observational Studies",
-        "source": "Balkan Med J",
+        "id": "PMID 43239573",
+        "title": "Tetravalent Dengue Vaccination (TAK-003) in the Prevention of Dengue Hospitalization in Pediatric and Adolescent Populations: Methodology and Implementation Challenges of a Nested Case-Control, Post-Authorization Effectiveness Study",
+        "source": "Vaccines (Basel)",
         "date": "2026-12-17",
-        "authors": "Nurwidya F, Wardhani FN, Purwono A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43202853/",
-        "doi": "10.4274/balkanmedj.galenos.2026.2026-10-4"
+        "authors": "Nwe HH, Kastner R, Pittayawonganon C et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43239573/",
+        "doi": "10.3390/vaccines14121088"
       },
       {
         "kind": "paper",
-        "id": "PMID 43200711",
-        "title": "Assessing Post-Flood Morbidity and Health Service Disruptions in North Aceh, Indonesia: Implications for Disaster Preparedness and Response",
-        "source": "Disaster Med Public Health Prep",
-        "date": "2026-12-17",
-        "authors": "Fitriangga A, Alex A, Pramuwidya A et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43200711/",
-        "doi": "10.1017/dmp.2026.10521"
+        "id": "PMID 43148590",
+        "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023",
+        "source": "Lancet Rheumatol",
+        "date": "2026-12-07",
+        "authors": "GBD 2023 Low Back Pain Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148590/",
+        "doi": "10.1016/S2665-9913(26)00281-X"
       },
       {
         "kind": "paper",
-        "id": "PMID 43200709",
-        "title": "Pulsed field versus thermal ablation and the risk of silent cerebral lesions in atrial fibrillation: a systematic review and meta-analysis",
-        "source": "Future Cardiol",
-        "date": "2026-12-17",
-        "authors": "Simanjuntak AMT, Mahapradana IPT, Reva Aditya M et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43200709/",
-        "doi": "10.1080/14796678.2026.2779566"
+        "id": "PMID 43085268",
+        "title": "The role of population-based model selection using non-linear mixed-effects modeling in a preclinical study of [(177)Lu]Lu-EDTMP",
+        "source": "Appl Radiat Isot",
+        "date": "2026-11-24",
+        "authors": "Hidayati NR, Budiansah I, Widayati P et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43085268/",
+        "doi": "10.1016/j.apradiso.2026.113148"
       },
       {
         "kind": "paper",
-        "id": "PMID 43200170",
-        "title": "Systematic screening for tuberculosis disease and infection and preventive treatment with weekly isoniazid and rifapentine (3HP) in an Indonesian prison",
-        "source": "BMC Glob Public Health",
-        "date": "2026-12-16",
-        "authors": "Salindri AD, Dewi NF, Alfarisi AS et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43200170/",
-        "doi": "10.1186/s44263-026-00360-0"
+        "id": "PMID 42982068",
+        "title": "Global, regional, and national burden of gallbladder and biliary diseases in 204 countries and territories, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023",
+        "source": "Lancet Gastroenterol Hepatol",
+        "date": "2026-11-04",
+        "authors": "GBD 2023 Gallbladder and Biliary Disease Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42982068/",
+        "doi": "10.1016/S2468-1253(26)00259-1"
       },
       {
         "kind": "paper",
-        "id": "PMID 43197778",
-        "title": "Digital Health Interventions to Support Self-Management of Multimorbidity in Rural and Remote Settings: Scoping Review",
-        "source": "JMIR Mhealth Uhealth",
-        "date": "2026-12-16",
-        "authors": "Chen Y, Artanti KD, Widati S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43197778/",
-        "doi": "10.2196/105069"
+        "id": "PMID 42978092",
+        "title": "Inappropriate prescribing of gastric acid suppressants: A systematic literature review and meta-analysis",
+        "source": "Br J Clin Pharmacol",
+        "date": "2026-11-03",
+        "authors": "Wijaya D, Murdani AL, Balafas S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42978092/",
+        "doi": "10.1002/bcp.70883"
       },
       {
         "kind": "paper",
-        "id": "PMID 43196356",
-        "title": "Infant and young child feeding and growth faltering in Indonesian children aged 0-23 months",
-        "source": "J Pediatr Gastroenterol Nutr",
-        "date": "2026-12-16",
-        "authors": "Lubis A, Ibrahim F, Pratiwi H et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43196356/",
-        "doi": "10.1002/jpn3.70735"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43192594",
-        "title": "Global, regional, and national disease burden attributable to dietary risks in adults aged 25 years and older, 1990-2023: a systematic analysis for the Global Burden of Disease Study 2023",
-        "source": "Lancet Public Health",
-        "date": "2026-12-15",
-        "authors": "GBD 2023 Diet Collaborators",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43192594/",
-        "doi": "10.1016/S2468-2667(26)00254-9"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43188691",
-        "title": "A Century of Thalassemia Diagnostics: A Review",
-        "source": "Hemoglobin",
-        "date": "2026-12-14",
-        "authors": "Nauphar D, Wahidiyat PA, Ariani Y",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43188691/",
-        "doi": "10.1080/03630269.2026.2750932"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43166708",
-        "title": "Overlapping stunting, wasting, and underweight among children under five years: Composite anthropometric failure and its determinants in a national survey",
-        "source": "Clin Nutr ESPEN",
-        "date": "2026-12-10",
-        "authors": "Lubis A, Ibrahim F, Pratiwi H et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43166708/",
-        "doi": "10.1016/j.clnesp.2026.105288"
+        "id": "PMID 42962348",
+        "title": "Therapeutic play in pediatric nursing: a bibliometric map of a persistent core and diversifying research fronts",
+        "source": "J Pediatr Nurs",
+        "date": "2026-10-31",
+        "authors": "Mulyani I, Astuti HW, Widiastuti SH et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42962348/",
+        "doi": "10.1016/j.pedn.2026.10.041"
       }
     ],
     "trials": [

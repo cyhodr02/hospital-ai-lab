@@ -1,48 +1,18 @@
 {
-  "updatedAt": "2026-12-21T04:16:53.745Z",
+  "updatedAt": "2026-12-28T04:23:43.250Z",
   "country": "Korea",
   "window": {
-    "from": "2025-12-21",
-    "to": "2026-12-21"
+    "from": "2025-12-28",
+    "to": "2026-12-28"
   },
   "totals": {
-    "surgery": 1911,
-    "drug": 581,
-    "disease": 5659,
-    "trials": 471
+    "surgery": 1924,
+    "drug": 585,
+    "disease": 5693,
+    "trials": 467
   },
   "sections": {
     "surgery": [
-      {
-        "kind": "paper",
-        "id": "PMID 43212089",
-        "title": "Preoperative Vertebral Bone Quality Predicts Radiographic Nonfusion Following L4-L5 Minimally Invasive Transforaminal Lumbar Interbody Fusion",
-        "source": "Int J Spine Surg",
-        "date": "2026-12-18",
-        "authors": "Lee I, Woo J, Kim DK et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43212089/",
-        "doi": "10.14444/9019"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43210607",
-        "title": "Successful management of postoperative superior mesenteric artery syndrome using percutaneous endoscopic gastrostomy-jejunal feeding in a patient with significant comorbidities: A case report",
-        "source": "Medicine (Baltimore)",
-        "date": "2026-12-18",
-        "authors": "Lee PA, Lee JH, Park S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43210607/",
-        "doi": "10.1097/MD.0000000000051988"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43207548",
-        "title": "Intraoperative Artificial Intelligence in Lung Cancer Surgery: Current Advances and Future Directions",
-        "source": "J Chest Surg",
-        "date": "2026-12-18",
-        "authors": "Oh J, Kang MW",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43207548/",
-        "doi": "10.5090/jcs.26.222"
-      },
       {
         "kind": "paper",
         "id": "PMID 43183112",
@@ -52,6 +22,16 @@
         "authors": "Kim DH, Ahn JS, Choi YJ et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43183112/",
         "doi": "10.1080/19490976.2026.2777044"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43219674",
+        "title": "Dual-branch semi-supervised adaptation of segment anything model for renal tubule and leukocyte analysis",
+        "source": "J Pathol Inform",
+        "date": "2026-12-08",
+        "authors": "Jeong H, Choi G, Cho H et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43219674/",
+        "doi": "10.1016/j.jpi.2026.100772"
       },
       {
         "kind": "paper",
@@ -132,9 +112,49 @@
         "authors": "Kim S, Ko HY, Hong B et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42814151/",
         "doi": "10.1007/s00125-026-06870-8"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42903855",
+        "title": "Outcome-Gap Analysis of High-MELD Deceased-donor Liver Transplantation Using Institutional Reference Values from Living-donor Liver Transplantation",
+        "source": "J Clin Exp Hepatol",
+        "date": "2026-09-21",
+        "authors": "Park H, Gil E, Oh N et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42903855/",
+        "doi": "10.1016/j.jceh.2026.103672"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42753900",
+        "title": "Acupotomy alleviates perineural fibrosis, adhesion, and inflammation in experimental sciatic and vagus nerve adhesion models",
+        "source": "Exp Neurol",
+        "date": "2026-09-17",
+        "authors": "Chae H, Valappil AK, Kang IH et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42753900/",
+        "doi": "10.1016/j.expneurol.2026.116027"
       }
     ],
     "drug": [
+      {
+        "kind": "paper",
+        "id": "PMID 42815880",
+        "title": "Forimtamig, a GPRC5D×CD3 bispecific antibody with a novel 2:1 format, in relapsed/refractory multiple myeloma",
+        "source": "Blood Adv",
+        "date": "2026-12-22",
+        "authors": "Hasselbalch AC, Harrison SJ, Manier S et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42815880/",
+        "doi": "10.1182/bloodadvances.2026020498"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 42747872",
+        "title": "T-cell dynamics, CD8:NK ratio, and tumor survival hallmarks determine response to T-cell bispecific forimtamig in myeloma",
+        "source": "Blood Adv",
+        "date": "2026-12-22",
+        "authors": "Dekhtiarenko I, Attig J, Lelios I et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42747872/",
+        "doi": "10.1182/bloodadvances.2026020503"
+      },
       {
         "kind": "paper",
         "id": "PMID 41275875",
@@ -167,13 +187,13 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43193449",
-        "title": "Tralokinumab treatment in patients with atopic dermatitis and moderate-to-severe hand involvement: results from the 32-week phase 3b ADHAND trial",
-        "source": "Br J Dermatol",
-        "date": "2026-12-16",
-        "authors": "Ehst B, Warren RB, Hong HC et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43193449/",
-        "doi": "10.1093/bjd/ljag444.039"
+        "id": "PMID 42853078",
+        "title": "Telmisartan-chlorthalidone fixed-dose combination at 2 chlorthalidone dose levels versus telmisartan in uncontrolled hypertension: a Phase III trial",
+        "source": "Am J Hypertens",
+        "date": "2026-12-15",
+        "authors": "Lee SW, Cho JM, Hong SJ et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42853078/",
+        "doi": "10.1093/ajh/hpag081"
       },
       {
         "kind": "paper",
@@ -217,16 +237,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43132067",
-        "title": "Patient-reported outcomes in patients with newly diagnosed multiple myeloma receiving daratumumab plus bortezomib, lenalidomide, and dexamethasone (PERSEUS and CEPHEUS): a post-hoc analysis of two randomised, open-label, multicentre, phase 3 studies",
-        "source": "Lancet Haematol",
-        "date": "2026-12-01",
-        "authors": "Sonneveld P, Venner CP, Dimopoulos MA et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43132067/",
-        "doi": "10.1016/S2352-3026(26)00254-1"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 43111415",
         "title": "Giredestrant in the Treatment of ER-Positive, HER2-Negative Early Breast Cancer",
         "source": "N Engl J Med",
@@ -244,19 +254,29 @@
         "authors": "Ahn JS, Hwang JI",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43050973/",
         "doi": "10.1016/j.pec.2026.110398"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42977550",
-        "title": "β-Cell Recovery Patterns With Initial Combination Versus Stepwise Therapy in Newly Diagnosed Type 2 Diabetes: TRIPLE-AXEL Post Hoc Analysis",
-        "source": "Diabetes Obes Metab",
-        "date": "2026-11-03",
-        "authors": "Park IR, Moon JS, Ha J et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42977550/",
-        "doi": "10.1111/dom.71516"
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43237542",
+        "title": "Productivity loss associated with breast and gynecologic cancers in Asia-Pacific settings",
+        "source": "J Med Econ",
+        "date": "2026-12-24",
+        "authors": "Gokhale S, Siddiqui AH, Meiwald A et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43237542/",
+        "doi": "10.1080/13696998.2026.2776135"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43230999",
+        "title": "Comorbidity patterns and outpatient healthcare utilization and expenditure in patients with dementia: an 11-year retrospective cohort study using association rule mining and regression analysis",
+        "source": "J Med Econ",
+        "date": "2026-12-23",
+        "authors": "Park S, Woo S, Choi M et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43230999/",
+        "doi": "10.1080/13696998.2026.2771096"
+      },
       {
         "kind": "paper",
         "id": "PMID 43197980",
@@ -299,6 +319,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43186419",
+        "title": "Association between depression and risk of myasthenia gravis: A nationwide cohort study in South Korea",
+        "source": "J Psychiatr Res",
+        "date": "2026-12-10",
+        "authors": "Kwon S, Park YB, Han K et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43186419/",
+        "doi": "10.1016/j.jpsychires.2026.12.009"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43153864",
         "title": "Comparative safety of COVID-19 vaccine platforms in South Korea: A population-based retrospective cohort study",
         "source": "Vaccine",
@@ -306,6 +336,26 @@
         "authors": "Kim N, Lee Y, Heo SJ et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43153864/",
         "doi": "10.1016/j.vaccine.2026.129447"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43148590",
+        "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023",
+        "source": "Lancet Rheumatol",
+        "date": "2026-12-07",
+        "authors": "GBD 2023 Low Back Pain Collaborators",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43148590/",
+        "doi": "10.1016/S2665-9913(26)00281-X"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43154110",
+        "title": "Association of rejection experience with depression, anxiety, and suicidal ideation in transgender and gender-diverse young adults receiving gender-affirming care in South Korea: A multicenter study",
+        "source": "J Psychiatr Res",
+        "date": "2026-12-04",
+        "authors": "Park S, Hwang NH, Lee SY et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43154110/",
+        "doi": "10.1016/j.jpsychires.2026.12.013"
       },
       {
         "kind": "paper",
@@ -319,16 +369,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43110170",
-        "title": "Genomic surveillance of extensively drug-resistant Salmonella Typhi in Pakistan: Identification of azithromycin resistant strains",
-        "source": "Microb Pathog",
-        "date": "2026-11-30",
-        "authors": "Farishta S, Hanif S, Zinan S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43110170/",
-        "doi": "10.1016/j.micpath.2026.108942"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 43103459",
         "title": "Dietary fiber-derived short-chain fatty acids as critical intermediates of the gut microbiome in metabolic health and type 2 diabetes",
         "source": "Eur J Pharmacol",
@@ -336,49 +376,20 @@
         "authors": "Nagappan A, Gandhi PRN, Arulkumar R et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43103459/",
         "doi": "10.1016/j.ejphar.2026.179611"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43076830",
-        "title": "Intersection of Gender and Socioeconomic Status and Engagement in No or Low Physical Activity Among Adolescents Living in European Union Countries",
-        "source": "J Adolesc Health",
-        "date": "2026-11-24",
-        "authors": "Araujo RHO, Espírito Santo RC, Melo GLR et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43076830/",
-        "doi": "10.1016/j.jadohealth.2026.09.021"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43103963",
-        "title": "Residual pancreatic volume and risk of new-onset diabetes after traumatic distal pancreatectomy: Is extensive resection always harmful?",
-        "source": "Injury",
-        "date": "2026-11-21",
-        "authors": "Kim J, Kang BH",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43103963/",
-        "doi": "10.1016/j.injury.2026.113908"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43063657",
-        "title": "Nationwide monitoring of neurotoxin β-N-methylamino-L-alanine (BMAA) and its isomers in phytoplankton, mussels, and commercial shellfish from Korean coastal waters",
-        "source": "Mar Pollut Bull",
-        "date": "2026-11-20",
-        "authors": "Lee H, Kim M, Kim SY et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43063657/",
-        "doi": "10.1016/j.marpolbul.2026.120611"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43039301",
-        "title": "Jaeumganghwa-tang, a Korean National Health Insurance herbal extract, ameliorates polycystic ovary syndrome related ovarian dysfunction with reduced apoptotic stress and improved FSH-responsive steroidogenesis",
-        "source": "J Ethnopharmacol",
-        "date": "2026-11-16",
-        "authors": "Kwon S, Choi Y, So S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43039301/",
-        "doi": "10.1016/j.jep.2026.122670"
       }
     ],
     "trials": [
+      {
+        "kind": "trial",
+        "id": "NCT07389980",
+        "title": "Prospective Trial of the Efficacy and Safety of a Personalized Regimen of High-dose Aflibercept 8mg on Treatment-naive Polypoidal Choroidal Vasculopathy: the PALLAS Trial",
+        "source": "Yeungnam University College of Medicine",
+        "date": "2026-12-24",
+        "phase": "Phase 3",
+        "conditions": "Polypoidal Choroidal Vasculopathy, Polypoidal Choroidal Vasculopathy (PCV)",
+        "intervention": "aflibercept 8 mg",
+        "url": "https://clinicaltrials.gov/study/NCT07389980"
+      },
       {
         "kind": "trial",
         "id": "NCT07930507",
@@ -414,17 +425,6 @@
       },
       {
         "kind": "trial",
-        "id": "NCT07985666",
-        "title": "Study of OLX10212 in Participants With Geographic Atrophy Secondary to Age-Related Macular Degeneration",
-        "source": "Olix Pharmaceuticals, Inc.",
-        "date": "2026-12-18",
-        "phase": "Phase 2",
-        "conditions": "Age - Related Macular Degeneration (AMD), Geographic Atrophy",
-        "intervention": "OLX10212",
-        "url": "https://clinicaltrials.gov/study/NCT07985666"
-      },
-      {
-        "kind": "trial",
         "id": "NCT07943598",
         "title": "A Global Phase 2 Extension Study of Brogidirsen in Boys With Duchenne Muscular Dystrophy",
         "source": "NS Pharma, Inc.",
@@ -433,28 +433,6 @@
         "conditions": "Duchenne Muscular Dystrophy, Exon 44, DMD",
         "intervention": "Brogidirsen",
         "url": "https://clinicaltrials.gov/study/NCT07943598"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07968350",
-        "title": "Effect of Subcutaneous Nitroglycerin Over the Radial and Ulnar Arteries on Distal Perfusion in Children",
-        "source": "Seoul National University Hospital",
-        "date": "2026-12-15",
-        "phase": "N/A",
-        "conditions": "Ischemia",
-        "intervention": "Nitroglycerin (NTG), Saline (0.9% NaCl)",
-        "url": "https://clinicaltrials.gov/study/NCT07968350"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07962097",
-        "title": "A Phase 1 Study of YH25724 in Healthy Participants and Participants With Overweight or Obesity and Hepatic Steatosis",
-        "source": "Yuhan Corporation",
-        "date": "2026-12-15",
-        "phase": "Phase 1",
-        "conditions": "Healthy Participants",
-        "intervention": "YH25724, Placebo",
-        "url": "https://clinicaltrials.gov/study/NCT07962097"
       },
       {
         "kind": "trial",
@@ -472,11 +450,44 @@
         "id": "NCT07789015",
         "title": "A Study to Understand How Nerandomilast Works in People With Active Idiopathic Inflammatory Myopathies",
         "source": "Boehringer Ingelheim",
-        "date": "2026-12-14",
+        "date": "2026-12-15",
         "phase": "Phase 3",
         "conditions": "Idiopathic Inflammatory Myopathies",
         "intervention": "Placebo, Nerandomilast",
         "url": "https://clinicaltrials.gov/study/NCT07789015"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07962097",
+        "title": "A Phase 1 Study of YH25724 in Healthy Participants and Participants With Overweight or Obesity and Hepatic Steatosis",
+        "source": "Yuhan Corporation",
+        "date": "2026-12-15",
+        "phase": "Phase 1",
+        "conditions": "Healthy Participants",
+        "intervention": "YH25724, Placebo",
+        "url": "https://clinicaltrials.gov/study/NCT07962097"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07985666",
+        "title": "Study of OLX10212 in Participants With Geographic Atrophy Secondary to Age-Related Macular Degeneration",
+        "source": "Olix Pharmaceuticals, Inc.",
+        "date": "2026-12-15",
+        "phase": "Phase 2",
+        "conditions": "Age - Related Macular Degeneration (AMD), Geographic Atrophy",
+        "intervention": "OLX10212, Sham Treatment",
+        "url": "https://clinicaltrials.gov/study/NCT07985666"
+      },
+      {
+        "kind": "trial",
+        "id": "NCT07968350",
+        "title": "Effect of Subcutaneous Nitroglycerin Over the Radial and Ulnar Arteries on Distal Perfusion in Children",
+        "source": "Seoul National University Hospital",
+        "date": "2026-12-15",
+        "phase": "N/A",
+        "conditions": "Ischemia",
+        "intervention": "Nitroglycerin (NTG), Saline (0.9% NaCl)",
+        "url": "https://clinicaltrials.gov/study/NCT07968350"
       },
       {
         "kind": "trial",
@@ -499,17 +510,6 @@
         "conditions": "Advanced or Metastatic Solid Tumors With KRAS G12D Mutation",
         "intervention": "BI 4015092, Cetuximab",
         "url": "https://clinicaltrials.gov/study/NCT07926334"
-      },
-      {
-        "kind": "trial",
-        "id": "NCT07497893",
-        "title": "FENOX Trial (Comparative Effectiveness of Fexuprazan Co-therapy in Patients Receiving Non-Vitamin K Antagonist Oral Anticoagulants)",
-        "source": "Ewha Womans University Mokdong Hospital",
-        "date": "2026-12-01",
-        "phase": "N/A",
-        "conditions": "Atrial Fibrillation (AF), Upper Gastrointestinal Bleeding (UGIB), Gastrointestinal Hemorrhage (Clinically Important, Upper)",
-        "intervention": "Fexuprazan, NOAC therapy",
-        "url": "https://clinicaltrials.gov/study/NCT07497893"
       }
     ]
   }

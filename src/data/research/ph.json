@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-21T04:16:53.745Z",
+  "updatedAt": "2026-12-28T04:23:43.250Z",
   "country": "Philippines",
   "window": {
-    "from": "2025-12-21",
-    "to": "2026-12-21"
+    "from": "2025-12-28",
+    "to": "2026-12-28"
   },
   "totals": {
     "surgery": 73,
@@ -227,6 +227,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 41448488",
+        "title": "Trastuzumab Deruxtecan in Patients With HER2-Overexpressing NSCLC: Results From Part 1 of the Open-Label, Multicenter, Phase 1b DESTINY-Lung03 Trial",
+        "source": "J Thorac Oncol",
+        "date": "2026-05-01",
+        "authors": "Planchard D, Kim HR, Suksombooncharoen T et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41448488/",
+        "doi": "10.1016/j.jtho.2025.12.080"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 41263121",
         "title": "A randomized controlled trial comparing efficacy, safety, and patient-reported outcomes of electroconductive and electrohydraulic extracorporeal shockwave lithotripsy",
         "source": "Urologia",
@@ -244,19 +254,29 @@
         "authors": "Põder A, Trinidad-Aseron M, Van Twuijver E et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41895156/",
         "doi": "10.1016/j.vaccine.2026.128504"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 39879629",
-        "title": "Efficacy, Immunogenicity, and Safety of an Investigational Maternal Respiratory Syncytial Virus Prefusion F Protein-Based Vaccine",
-        "source": "Clin Infect Dis",
-        "date": "2026-02-09",
-        "authors": "Banooni P, Gonik B, Epalza C et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/39879629/",
-        "doi": "10.1093/cid/ciaf033"
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43240560",
+        "title": "Over half of all species are national endemics",
+        "source": "Curr Biol",
+        "date": "2026-12-24",
+        "authors": "Rodríguez-Zumbado A, Brooks TM, Boyd C et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43240560/",
+        "doi": "10.1016/j.cub.2026.11.068"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43235726",
+        "title": "Vicarious trauma experienced by qualitative researchers: a systematic review of qualitative studies using meta-aggregation",
+        "source": "Int J Qual Stud Health Well-being",
+        "date": "2026-12-23",
+        "authors": "Padigos J, Wayland S, Abaño GA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43235726/",
+        "doi": "10.1080/17482631.2026.2781064"
+      },
       {
         "kind": "paper",
         "id": "PMID 42901760",
@@ -276,6 +296,16 @@
         "authors": "Villanueva-Uy MET, Mantaring Iii JBV, Velasco BAE",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43181407/",
         "doi": "10.1016/j.semperi.2026.152340"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43239622",
+        "title": "Persistent New HIV Infections Despite High Reported Viral Suppression in the Lao People's Democratic Republic: A National Descriptive Study of Prevention, Testing, and Retention with a Focus on Key Populations",
+        "source": "Trop Med Infect Dis",
+        "date": "2026-12-11",
+        "authors": "Souksanh S, Otani M, Simanovong B et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43239622/",
+        "doi": "10.3390/tropicalmed11120368"
       },
       {
         "kind": "paper",
@@ -319,16 +349,6 @@
       },
       {
         "kind": "paper",
-        "id": "PMID 43150553",
-        "title": "Corruption as a structural correlate of global cancer outcomes",
-        "source": "J Natl Cancer Inst",
-        "date": "2026-12-07",
-        "authors": "Menon TP, Jella TK, Swami N et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43150553/",
-        "doi": "10.1093/jnci/djag482"
-      },
-      {
-        "kind": "paper",
         "id": "PMID 43148590",
         "title": "Global, regional, and national burden of low back pain in 204 countries and territories, 1990-2023, and its attributable risk factors: a systematic analysis for the Global Burden of Disease Study 2023",
         "source": "Lancet Rheumatol",
@@ -339,6 +359,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43150553",
+        "title": "Corruption as a structural correlate of global cancer outcomes",
+        "source": "J Natl Cancer Inst",
+        "date": "2026-12-07",
+        "authors": "Menon TP, Jella TK, Swami N et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43150553/",
+        "doi": "10.1093/jnci/djag482"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43137837",
         "title": "Japanese quail farming in the tropics: a 2019 baseline survey of production systems, management practices, and economic performance in CALABARZON, Philippines",
         "source": "Trop Anim Health Prod",
@@ -346,36 +376,6 @@
         "authors": "Valdez MFS",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43137837/",
         "doi": "10.1007/s11250-026-05499-4"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43137564",
-        "title": "Medical interventions for fungal keratitis",
-        "source": "Cochrane Database Syst Rev",
-        "date": "2026-12-04",
-        "authors": "Burn H, Hoffman J, Kanwar T et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43137564/",
-        "doi": "10.1002/14651858.CD016304.pub2"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43208896",
-        "title": "Factors associated with hospitalization, healthcare utilization, and costs among patients with tuberculosis in Indonesia: a universal health coverage/BPJS-K claims-based study",
-        "source": "Glob Health Action",
-        "date": "2026-12-01",
-        "authors": "Firmansyah Y, Ernawati E, Sari T et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43208896/",
-        "doi": "10.1080/16549716.2026.2775291"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43159086",
-        "title": "Pregnancy, Peripartum, and Neonatal Outcomes in Women With Myasthenia Gravis",
-        "source": "JAMA Netw Open",
-        "date": "2026-12-01",
-        "authors": "Breiner A, Matic A, Talarico R et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43159086/",
-        "doi": "10.1001/jamanetworkopen.2026.48078"
       }
     ],
     "trials": [

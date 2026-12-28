@@ -1,18 +1,38 @@
 {
-  "updatedAt": "2026-12-21T04:16:53.745Z",
+  "updatedAt": "2026-12-28T04:23:43.250Z",
   "country": "Russia",
   "window": {
-    "from": "2025-12-21",
-    "to": "2026-12-21"
+    "from": "2025-12-28",
+    "to": "2026-12-28"
   },
   "totals": {
-    "surgery": 399,
-    "drug": 95,
-    "disease": 864,
+    "surgery": 401,
+    "drug": 98,
+    "disease": 868,
     "trials": 7
   },
   "sections": {
     "surgery": [
+      {
+        "kind": "paper",
+        "id": "PMID 43230948",
+        "title": "Allogeneic hematopoietic cell transplantation for pediatric chronic myeloid leukemia in the tyrosine kinase inhibitor era: an analysis of the European Society for Blood and Marrow Transplantation Pediatric Diseases Working Party",
+        "source": "Haematologica",
+        "date": "2026-12-23",
+        "authors": "Pichler H, Suttorp M, Galimard JE et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43230948/",
+        "doi": "10.3324/haematol.2026.302000"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43218684",
+        "title": "Concomitant tricuspid valve intervention during minimally invasive mitral valve surgery, including robotic approaches: a systematic review and meta-analysis of perioperative outcomes",
+        "source": "J Robot Surg",
+        "date": "2026-12-21",
+        "authors": "Khazali MH, Sadek MNR, Mohammed MR et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43218684/",
+        "doi": "10.1007/s11701-026-04339-9"
+      },
       {
         "kind": "paper",
         "id": "PMID 43214326",
@@ -95,6 +115,16 @@
       },
       {
         "kind": "paper",
+        "id": "PMID 43237887",
+        "title": "Imaging Photoplethysmography: A Step Forward in Improving Hemodynamic Monitoring Using Circularly Polarized Light",
+        "source": "Biosensors (Basel)",
+        "date": "2026-12-03",
+        "authors": "Podolyan NP, Asalkhanova MA, Efimov TA et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43237887/",
+        "doi": "10.3390/bios16120705"
+      },
+      {
+        "kind": "paper",
         "id": "PMID 43176630",
         "title": "Intra-Arterial Co-Transplantation of Mesenchymal Stromal Cells and Neural Precursor Cells Promotes Early Lesion Reduction After Experimental Ischemic Stroke in Rats",
         "source": "Cells",
@@ -102,36 +132,6 @@
         "authors": "Namestnikova D, Cherkashova E, Samoilova E et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43176630/",
         "doi": "10.3390/cells15232201"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43175414",
-        "title": "Management of Recurrent Gynecological Bleeding in a Patient Supported with a Left Ventricular Assist Device",
-        "source": "J Clin Med",
-        "date": "2026-12-02",
-        "authors": "Simonenko M, Komlichenko E, Kohreidze N et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43175414/",
-        "doi": "10.3390/jcm15239463"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42969321",
-        "title": "Robot-Assisted Radical Prostatectomy Using the Hugo RAS System: The First 15 Cases by a First-Year Novice Surgeon Without Prior Console Experiences",
-        "source": "Int J Med Robot",
-        "date": "2026-12-01",
-        "authors": "Yang CH, Barbulescu DV, Marian L et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42969321/",
-        "doi": "10.1002/rcs.70249"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 43057549",
-        "title": "Photobiomodulation for oral mucositis prevention in hematopoietic stem cell transplantation: Limited clinical evidence and unresolved supportive-care outcomes",
-        "source": "Photodiagnosis Photodyn Ther",
-        "date": "2026-11-19",
-        "authors": "Eftekharian S, Rastkar S",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43057549/",
-        "doi": "10.1016/j.pdpdt.2026.105723"
       }
     ],
     "drug": [
@@ -174,6 +174,26 @@
         "authors": "Skryabin VY, Sokolova SI, Ivanchenko VA et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43037191/",
         "doi": "10.1515/dmpt-2026-0060"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43035066",
+        "title": "Cemiplimab plus chemotherapy versus chemotherapy in non-small-cell lung cancer with PD-L1 ≥1%: 5-year update of EMPOWER-Lung 3 Part 2 results",
+        "source": "ESMO Open",
+        "date": "2026-11-15",
+        "authors": "Gogishvili M, Makharadze T, Melkadze T et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43035066/",
+        "doi": "10.1016/j.esmoop.2026.108623"
+      },
+      {
+        "kind": "paper",
+        "id": "PMID 43020696",
+        "title": "Diagnostic Performance of Nectin-4-targeted [(68)Ga]Ga-DOTA-N188 PET/CT versus [(18)F]-FDG PET/CT for Staging of Locally Advanced and Metastatic Urothelial Carcinoma: A Prospective, Single-center, Phase 2 Feasibility Trial",
+        "source": "Eur Urol",
+        "date": "2026-11-12",
+        "authors": "Laukhtina E, Muin D, Spielvogel CP et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43020696/",
+        "doi": "10.1016/j.eururo.2026.10.018"
       },
       {
         "kind": "paper",
@@ -234,29 +254,19 @@
         "authors": "McDermott DF, Signoretti S, Lee JL et al.",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42810586/",
         "doi": "10.1016/j.annonc.2026.09.011"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42782448",
-        "title": "Efficacy and Safety of EG12014 (Biosimilar Trastuzumab) Compared to Reference Trastuzumab in HER2-Positive Early Breast Cancer: A Phase III Randomized Study",
-        "source": "Adv Ther",
-        "date": "2026-09-24",
-        "authors": "Huang CS, Dzagnidze G, Grohmann-Izay B et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42782448/",
-        "doi": "10.1007/s12325-026-03781-3"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42884584",
-        "title": "The Effect of a Fortified Date Bar on Perceived Stress and Morning Salivary Cortisol in Female Students: A Pilot Randomized Controlled Trial",
-        "source": "Nutrients",
-        "date": "2026-09-23",
-        "authors": "Klein E, Velina D, Mutallibzoda S et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42884584/",
-        "doi": "10.3390/nu18193134"
       }
     ],
     "disease": [
+      {
+        "kind": "paper",
+        "id": "PMID 43237560",
+        "title": "Enhanced Protein Sequence Coverage Using MaxQuant and PowerNovo2 in Blood Plasma from Men with Urological Diseases",
+        "source": "Mol Omics",
+        "date": "2026-12-24",
+        "authors": "Nikolsky KS, Butkova TV, Nakhod VI et al.",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43237560/",
+        "doi": "10.1093/molecular-omics/aaiag029"
+      },
       {
         "kind": "paper",
         "id": "PMID 43210817",
@@ -366,16 +376,6 @@
         "authors": "Andreev DA",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42904707/",
         "doi": "10.32687/0869-866X-2026-34-s2-1037-1042"
-      },
-      {
-        "kind": "paper",
-        "id": "PMID 42850863",
-        "title": "[IMPLEMENTATION OF A DYNAMIC SURVEILLANCE PROGRAM FOR EARLY CANCER DETECTION IN HEALTHY INDIVIDUALS CARRYING PATHOGENIC VARIANTS]",
-        "source": "Probl Sotsialnoi Gig Zdravookhranenniiai Istor Med",
-        "date": "2026-12-15",
-        "authors": "Bodunova NA, Naigovzina NB, Khatkov IE et al.",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42850863/",
-        "doi": "10.32687/0869-866X-2026-34-4-911-916"
       }
     ],
     "trials": [
