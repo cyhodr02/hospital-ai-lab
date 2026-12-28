@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-27T19:27:01.945Z",
-  "total": 160,
-  "ok": 127,
-  "unknown": 32,
+  "checkedAt": "2026-12-28T19:34:59.668Z",
+  "total": 164,
+  "ok": 130,
+  "unknown": 33,
   "unknownList": [
     {
       "url": "https://www.vademec.ru/news/2026/08/18/moskovskaya-oblast-zakupit-superkompyutery-dlya-uskoreniya-raboty-meditsinskikh-ii/",
@@ -21,20 +21,28 @@
       "status": 0
     },
     {
-      "url": "https://doi.org/10.1038/s41746-026-03155-7",
-      "status": 503
-    },
-    {
-      "url": "https://www.nature.com/articles/s41746-026-03197-x",
-      "status": 503
+      "url": "https://www.garant.ru/products/ipo/prime/doc/71776120/",
+      "status": 0
     },
     {
       "url": "https://minzdrav.gov.ru/documents/9646-metodicheskie-rekomendatsii-po-kategorirovaniyu-ob-ektov-kriticheskoy-informatsionnoy-infrastruktury-sfery-zdravoohraneniya",
       "status": 0
     },
     {
+      "url": "https://www.garant.ru/products/ipo/prime/doc/400599833/",
+      "status": 0
+    },
+    {
       "url": "https://www.vademec.ru/news/2026/08/24/niiozmm-razrabotaet-sistemu-otsenki-medtekhnologiy-na-osnove-dannykh-realnoy-praktiki/",
       "status": 0
+    },
+    {
+      "url": "https://doi.org/10.1038/s41746-026-03155-7",
+      "status": 503
+    },
+    {
+      "url": "https://www.nature.com/articles/s41746-026-03197-x",
+      "status": 503
     },
     {
       "url": "https://www.vademec.ru/news/2026/09/16/podmoskove-zakupit-12-ii-platform-dlya-tsifrovykh-proektov-za-704-2-mln-rubley/",
@@ -57,19 +65,19 @@
       "status": 0
     },
     {
-      "url": "https://habr.com/ru/articles/1099004/",
-      "status": 403
-    },
-    {
       "url": "https://doi.org/10.1038/s44360-026-00205-y",
       "status": 503
     },
     {
-      "url": "https://cr.minzdrav.gov.ru/",
-      "status": 0
+      "url": "https://habr.com/ru/articles/1099004/",
+      "status": 403
     },
     {
       "url": "https://minzdrav.gov.ru/news/2026/10/20/33149-mihail-murashko-i-german-gref-predstavili-novoe-otechestvennoe-prilozhenie-hudeem-na-zdorovie",
+      "status": 0
+    },
+    {
+      "url": "https://cr.minzdrav.gov.ru/",
       "status": 0
     },
     {
@@ -78,10 +86,6 @@
     },
     {
       "url": "https://www.vademec.ru/news/2026/10/26/meta-analiz-kontrol-vracha-za-klinicheskim-ii-ne-garantiruet-bezopasnost/",
-      "status": 0
-    },
-    {
-      "url": "https://www.pomph.ru/jour/article/view/244",
       "status": 0
     },
     {
@@ -105,7 +109,7 @@
       "status": 0
     },
     {
-      "url": "https://www.nii-kpssz.com/jour/article/view/2043/1248",
+      "url": "https://vademec.ru/news/2026/11/21/ii-v-zdravookhranenii-daydzhest-vademecum-za-16-21-noyabrya-2026-goda/",
       "status": 0
     },
     {
@@ -113,7 +117,7 @@
       "status": 0
     },
     {
-      "url": "https://vademec.ru/news/2026/11/21/ii-v-zdravookhranenii-daydzhest-vademecum-za-16-21-noyabrya-2026-goda/",
+      "url": "https://www.nii-kpssz.com/jour/article/view/2043/1248",
       "status": 0
     },
     {
