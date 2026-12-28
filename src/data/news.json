@@ -1,7 +1,65 @@
 {
-  "updatedAt": "2026-12-28T01:20:30.310Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 뉴시스 · 디지털투데이 · 연합뉴스",
+  "updatedAt": "2026-12-28T02:58:40.117Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · ZDNet Korea · AI타임스 · 메디파나뉴스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 히트뉴스",
   "items": [
+    {
+      "title": "써모 피셔·히츠, AI 연구와 실험 자동화 잇는다",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552185",
+      "source": "약사공론",
+      "pubDate": "2026-12-28T11:44:17.000Z"
+    },
+    {
+      "title": "새해 벽두부터 총력 투쟁…김택우 회장 \"14만 의사 결집\"",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425217",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-28T11:15:10.000Z"
+    },
+    {
+      "title": "퍼즐에이아이, 美 종합병원과 의료 음성인식 솔루션 공급계약",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244143",
+      "source": "라포르시안",
+      "pubDate": "2026-12-28T11:11:26.000Z"
+    },
+    {
+      "title": "을지대 제14대 총장에 박준영 이사장 선임…개교 60주년 맞아 AI 혁신 가속",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019857",
+      "source": "의학신문",
+      "pubDate": "2026-12-28T10:58:01.000Z"
+    },
+    {
+      "title": "강스템바이오텍, AI·오가노이드 융합 플랫폼 구축 추진",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82063",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-28T10:49:52.000Z"
+    },
+    {
+      "title": "캐어랩스, AI 가상환자와 대화하며 실습하는 의료 시뮬레이션 ‘캐어심’ 개발",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725529",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-28T10:46:26.000Z"
+    },
+    {
+      "title": "함저협, AI 활용 음악 신탁 기준 마련…인간 창작 부분만 인정",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82079",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-28T10:41:06.000Z",
+      "popular": true,
+      "rank": 8
+    },
+    {
+      "title": "히츠-써모 피셔, ‘자율실험실’ 국내 공략 맞손…AI·랩 자동화 사업화 본격화",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019847",
+      "source": "의학신문",
+      "pubDate": "2026-12-28T10:34:41.000Z"
+    },
+    {
+      "title": "심사평가원 1급 인사 발령",
+      "link": "https://www.pharmstoday.com/news/articleView.html?idxno=541454",
+      "source": "메디팜스투데이",
+      "pubDate": "2026-12-28T10:19:14.000Z",
+      "popular": true,
+      "rank": 7
+    },
     {
       "title": "피플앤드테크놀러지, 질병청 표창 수상…“감염병 대응 AI 성과”",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244123",
@@ -15,6 +73,12 @@
       "pubDate": "2026-12-28T09:42:46.000Z",
       "popular": true,
       "rank": 5
+    },
+    {
+      "title": "루닛, 2,800만 명 규모 이집트 국가 유방암 검진 뚫었다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019839",
+      "source": "의학신문",
+      "pubDate": "2026-12-28T09:40:34.000Z"
     },
     {
       "title": "써모 피셔, 히츠와 AI 기반 연구·실험 자동화 협력 확대",
@@ -69,10 +133,34 @@
       "pubDate": "2026-12-28T05:59:00.000Z"
     },
     {
+      "title": "AI 비서에 숙소 예약 맡길 때 '개인정보 동의' 매번 안 눌러도 된다",
+      "link": "https://www.newsis.com/view/NISX20261228_0003925296",
+      "source": "뉴시스",
+      "pubDate": "2026-12-28T02:00:00.000Z"
+    },
+    {
       "title": "단돈 4만원에 금융기관 25곳 노렸다…해킹 의사결정까지 AI가 한다",
       "link": "https://www.newsis.com/view/NISX20261228_0003925365",
       "source": "뉴시스",
       "pubDate": "2026-12-28T01:09:51.000Z"
+    },
+    {
+      "title": "\"30달러면 금융기관 25곳 표적\"…AI 에이전트 악용한 사이버 공격 확산",
+      "link": "https://zdnet.co.kr/view/?no=20261228100808",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-28T01:08:30.000Z"
+    },
+    {
+      "title": "에쓰오일, 샤힌 가동 앞두고 구매 업무에 AI 도입",
+      "link": "https://zdnet.co.kr/view/?no=20261228100043",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-28T01:00:43.000Z"
+    },
+    {
+      "title": "허태수 GS 회장 \"AI 생태계 확장 속 이전에 없던 기회 열릴 것\"",
+      "link": "https://zdnet.co.kr/view/?no=20261228093928",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-28T00:39:28.000Z"
     },
     {
       "title": "티오리, 병원정보보안협회 회원사에 AI 모의해킹 도입 지원",
@@ -6303,98 +6391,6 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243328",
       "source": "라포르시안",
       "pubDate": "2026-12-07T10:15:29.000Z"
-    },
-    {
-      "title": "지씨지놈, ‘아이캔서치 15 Plus’ 내년 1월 출시",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018206",
-      "source": "의학신문",
-      "pubDate": "2026-12-07T10:08:19.000Z"
-    },
-    {
-      "title": "유럽 데이터센터, 전력망 연결까지 평균 6.1년…AI 확산에 병목 심화",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720954",
-      "source": "디지털투데이",
-      "pubDate": "2026-12-07T09:33:33.000Z"
-    },
-    {
-      "title": "한 번 채혈로 15종 암 위험 확인…지씨지놈, 다중암 검사 확대",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423496",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-07T09:06:29.000Z"
-    },
-    {
-      "title": "척추수술 후 감염 위험 AI로 예측…대구가톨릭대 연구 국제적 주목",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423495",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-07T09:03:04.000Z"
-    },
-    {
-      "title": "딥노이드, 의료 특화 파운데이션 모델 ‘메드제로’ 성과 공개",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243318",
-      "source": "라포르시안",
-      "pubDate": "2026-12-07T08:55:18.000Z",
-      "popular": true,
-      "rank": 6
-    },
-    {
-      "title": "식약처, 의약품 개발 가이드라인 32건 공유",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423492",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-07T08:52:24.000Z"
-    },
-    {
-      "title": "한인 바이오기업 오믹인사이트, AI 활용한 노화 치료제 개발",
-      "link": "https://www.hankyung.com/article/2026120748341",
-      "source": "한국경제",
-      "pubDate": "2026-12-07T08:30:58.000Z"
-    },
-    {
-      "title": "욕창에 바르기만 하면 낫는 한의사의 비법 약",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018182",
-      "source": "의학신문",
-      "pubDate": "2026-12-07T08:25:53.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "딥노이드, 의료 AI 모델 '메드제로' 개발…구글과 성능 경쟁",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423483",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-07T08:25:06.000Z"
-    },
-    {
-      "title": "\"R&D 가속화\"…유바이오, 서울 백신연구소 개소",
-      "link": "https://www.newsis.com/view/NISX20261207_0003899138",
-      "source": "뉴시스",
-      "pubDate": "2026-12-07T07:54:31.000Z"
-    },
-    {
-      "title": "[AI핫이슈] 오픈웨이트 판세 급변...엔비디아 겨냥 빅테크 AI 칩 성과",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720907",
-      "source": "디지털투데이",
-      "pubDate": "2026-12-07T07:30:00.000Z"
-    },
-    {
-      "title": "K브랜드 해외 성공법...\"사람·AI 모두에게 선택받아야\"",
-      "link": "https://zdnet.co.kr/view/?no=20261207160858",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-12-07T07:14:09.000Z"
-    },
-    {
-      "title": "\"현장 고민 AI로 풀어보자\"…한양대구리병원 해커톤 성료",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253784",
-      "source": "병원신문",
-      "pubDate": "2026-12-07T06:58:00.000Z",
-      "popular": true,
-      "rank": 5
-    },
-    {
-      "title": "원조국 넘어 '혁신 공급국'으로…게이츠재단이 주목한 한국의 힘",
-      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045258",
-      "source": "청년의사",
-      "pubDate": "2026-12-07T06:29:37.000Z",
-      "popular": true,
-      "rank": 2
     }
   ]
 }
