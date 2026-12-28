@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T10:28:27.783Z",
-  "source": "Медвестник · Vademecum · ТАСС · Хабр · CNews · Ведомости · Коммерсантъ",
+  "updatedAt": "2026-12-28T11:19:26.166Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "Чемезов: инженер или врач, умеющий пользоваться ИИ, сможет гораздо больше",
@@ -823,12 +823,6 @@
       "link": "https://www.ng.ru/news/851835.html",
       "source": "Независимая газета",
       "pubDate": "2026-11-28T15:18:00.000Z"
-    },
-    {
-      "title": "Что такое модель машинного обучения?",
-      "link": "https://habr.com/ru/articles/1113522/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1113522",
-      "source": "Хабр",
-      "pubDate": "2026-11-28T11:03:12.000Z"
     }
   ]
 }
