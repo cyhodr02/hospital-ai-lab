@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-28T05:18:17.964Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · ZDNet Korea · 뉴시스 · 디지털투데이 · 연합뉴스 · 매일경제 · 보건복지부",
+  "updatedAt": "2026-12-28T07:38:09.699Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · ZDNet Korea · 뉴시스 · 디지털투데이 · 연합뉴스 · 매일경제 · 보건복지부 · 의협신문 · 한국경제",
   "items": [
+    {
+      "title": "차AI헬스케어, 日 닛쇼메디컬에 '셀터미 HS' 첫 공급",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425262",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-28T16:29:38.000Z"
+    },
+    {
+      "title": "건강정보 탐색 경로 ‘생성형 AI’ 급부상… 전년 6위서 올해 3위로",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244169",
+      "source": "라포르시안",
+      "pubDate": "2026-12-28T16:20:20.000Z"
+    },
+    {
+      "title": "의료 AI 수가의 새 공식…기본수가에 '임상 가치' 가산",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425256",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-28T16:07:42.000Z"
+    },
+    {
+      "title": "전북대병원, ‘2026 의사과학자-기업 기술매칭 데이’ 개최",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019889",
+      "source": "의학신문",
+      "pubDate": "2026-12-28T15:47:03.000Z"
+    },
+    {
+      "title": "세종병원, 뇌혈관질환 조기 발견·정밀 건강검진 역량 강화",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019873",
+      "source": "의학신문",
+      "pubDate": "2026-12-28T15:44:38.000Z"
+    },
+    {
+      "title": "처방전 넣으면 복약지도 척척…약사보조AI 약국 100곳 모집",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82103",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-28T15:42:11.000Z"
+    },
+    {
+      "title": "대구 의료계 \"국시원·인증원 대구 이전 환영\"",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200777",
+      "source": "의협신문",
+      "pubDate": "2026-12-28T15:09:00.000Z"
+    },
+    {
+      "title": "히츠-써모피셔, 자율실험실 국내 공동 영업",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82095",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-28T14:05:45.000Z"
+    },
+    {
+      "title": "시스루얼라이너, 올해 마지막 오프라인 세미나 성료…\"AI·생역학 기술로 치과 진료 시스템화\"",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244161",
+      "source": "라포르시안",
+      "pubDate": "2026-12-28T13:58:52.000Z"
+    },
     {
       "title": "AI한테 의료 상담 받아도 될까…대화 길어질수록 안전성 '뚝'",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725665",
@@ -25,6 +79,12 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019864",
       "source": "의학신문",
       "pubDate": "2026-12-28T13:01:52.000Z"
+    },
+    {
+      "title": "KRPIA “2027년 혁신신약 가치 평가체계 재정립해야”",
+      "link": "https://www.pharmstoday.com/news/articleView.html?idxno=541461",
+      "source": "메디팜스투데이",
+      "pubDate": "2026-12-28T12:03:34.000Z"
     },
     {
       "title": "카르나AI, CES 2027서 AI 웰니스 솔루션 ‘헬스뷰어’ 공개",
@@ -92,7 +152,7 @@
       "source": "히트뉴스",
       "pubDate": "2026-12-28T10:41:06.000Z",
       "popular": true,
-      "rank": 8
+      "rank": 7
     },
     {
       "title": "히츠-써모 피셔, ‘자율실험실’ 국내 공략 맞손…AI·랩 자동화 사업화 본격화",
@@ -169,6 +229,18 @@
       "rank": 5
     },
     {
+      "title": "건강정보 찾는 3명 중 1명, AI 쓴다…20대선 40.7% 달해",
+      "link": "https://www.yna.co.kr/view/AKR20261228118900530",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-28T06:42:09.000Z"
+    },
+    {
+      "title": "차AI헬스케어 \"日닛쇼메디컬에 스킨부스터 첫 공급\"",
+      "link": "https://www.newsis.com/view/NISX20261228_0003926149",
+      "source": "뉴시스",
+      "pubDate": "2026-12-28T06:37:44.000Z"
+    },
+    {
       "title": "심평원 2027년 조직개편, 무엇이 달라지나?…‘A to Z’",
       "link": "http://www.khanews.com/news/articleView.html?idxno=254730",
       "source": "병원신문",
@@ -181,6 +253,12 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=425172",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-28T05:59:00.000Z"
+    },
+    {
+      "title": "차AI헬스케어, 日에 탈모 관리 제품 첫 공급",
+      "link": "https://www.hankyung.com/article/202612285890i",
+      "source": "한국경제",
+      "pubDate": "2026-12-28T05:44:05.000Z"
     },
     {
       "title": "\"신약 발굴 속도\"…'릴리 튠랩' 참여하는 K바이오",
@@ -6303,92 +6381,6 @@
       "pubDate": "2026-12-07T15:09:30.000Z",
       "popular": true,
       "rank": 7
-    },
-    {
-      "title": "경희대병원 우호걸 교수, 대한신경과학회 ‘송파의학상’ 수상",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243362",
-      "source": "라포르시안",
-      "pubDate": "2026-12-07T15:05:00.000Z"
-    },
-    {
-      "title": "현장 불편 AI로 직접 푼다…한양대구리병원, ‘2026 HYguri AI 해커톤’ 성료",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018261",
-      "source": "의학신문",
-      "pubDate": "2026-12-07T14:51:54.000Z"
-    },
-    {
-      "title": "한양대구리병원, 교직원 참여 ‘AI 해커톤’ 성료...현장 맞춤형 AI 프로그램 개발",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243360",
-      "source": "라포르시안",
-      "pubDate": "2026-12-07T14:29:26.000Z"
-    },
-    {
-      "title": "건보공단 ‘국보’ 공익캠페인, 대외 시상식 연달아 수상",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253772",
-      "source": "병원신문",
-      "pubDate": "2026-12-07T14:26:55.000Z",
-      "popular": true,
-      "rank": 5
-    },
-    {
-      "title": "마크로젠, 송도글로벌지놈센터 유전체 분석 역량 강화",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243358",
-      "source": "라포르시안",
-      "pubDate": "2026-12-07T14:25:53.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "73년 제약사 일성아이에스, AI 기반 신 경영체제 장착",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81424",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-07T14:22:00.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "AI 활용에 '책임' 더한 건보공단…윤리 준수기관 인증",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423546",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-07T14:15:58.000Z"
-    },
-    {
-      "title": "국민 한 사람 한 사람이 '국보'…건보공단 공익캠페인 결실",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423539",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-07T13:58:39.000Z"
-    },
-    {
-      "title": "순천향대천안병원, 전공의 AI 교육…진료·연구 활용부터 윤리까지",
-      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045266",
-      "source": "청년의사",
-      "pubDate": "2026-12-07T13:56:40.000Z"
-    },
-    {
-      "title": "강화, 덕적 이어 백령까지…AI 만성질환 협진 플랫폼 '속도'",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200444",
-      "source": "의협신문",
-      "pubDate": "2026-12-07T13:42:00.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "건보공단 제작 '국보' 공익캠페인 수상",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200443",
-      "source": "의협신문",
-      "pubDate": "2026-12-07T13:36:00.000Z"
-    },
-    {
-      "title": "로킷헬스케어·이노피아테크, 美 스마트 병실 시장 진출",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423534",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-07T13:05:14.000Z"
-    },
-    {
-      "title": "가천대 길병원, 'ARPA-H' 성과 공유…연구 협력 모색",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423532",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-07T12:52:54.000Z"
     }
   ]
 }
