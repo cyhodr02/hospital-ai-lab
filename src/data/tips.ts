@@ -2928,4 +2928,84 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 41,
+    title: '한 번 쓰고 말 질문은 “시크릿 채팅”으로, 다만 흔적은 남습니다',
+    hook: '대화 목록에 안 보인다고 지워진 것은 아닙니다. 켜기 전에 이 세 가지를 알아 두세요',
+    fullTitle: 'AI 시크릿 채팅을 쓸 때 대화 목록, 모델 학습, 보관 기간을 구분해 이해하는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '대화 목록이 잠깐 해 본 질문으로 가득 찰 때',
+        paragraphs: [
+          '문장 하나를 다듬어 보거나, 낯선 말의 뜻을 한 번 물어본 대화가 목록에 계속 쌓입니다. 나중에 정작 중요한 대화를 찾기 어렵고, 예전에 한 말이 다음 답에 섞이는 것이 신경 쓰일 때도 있습니다.',
+          'Claude를 만든 Anthropic의 도움말에는 “시크릿 채팅(Incognito chat)” 기능이 안내되어 있습니다. 프로젝트 밖에서 새 대화를 열고 오른쪽 위의 유령 모양 아이콘을 누르면 켜집니다. 이 대화는 대화 기록과 Claude의 기억(메모리)에 저장되지 않고, 모델 학습에 쓰이지 않는다고 설명합니다.',
+        ],
+      },
+      {
+        heading: '해법: 남길 것과 버릴 것을 미리 정하기',
+        paragraphs: [
+          '한 번 쓰고 말 연습이나 가벼운 질문에만 켜고, 다시 봐야 할 작업은 보통 대화에서 합니다. 시크릿 채팅은 닫으면 다시 열 수 없고 보통 대화로 바꿀 수도 없으니, 필요한 결과는 닫기 전에 옮겨 둡니다. 닫기 직전에 아래 문장처럼 부탁하면 옮기기 편합니다. 업무에 맞춰 만든 예시입니다.',
+        ],
+        copy: '이 대화를 닫기 전에, 제가 나중에 쓸 수 있도록 결론과 고친 문장만 짧게 모아서 보여 주세요. 확인이 필요한 부분은 따로 표시해 주세요.',
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '시크릿 채팅은 “바로 삭제”가 아닙니다. 도움말은 기본 30일 동안 보관하며, Enterprise 요금제에서 조직이 따로 정한 보관 설정이 있으면 더 길 수 있다고 안내합니다. Team·Enterprise 계정에서는 조직의 소유자(Owner)가 내려받는 데이터에도 포함됩니다. 맞춤 스타일이나 선호 설정 같은 프로필 정보는 시크릿 채팅에서도 반영될 수 있습니다.',
+          '위 내용은 Claude의 도움말 기준이며 다른 AI 서비스는 조건이 다릅니다. 시크릿 채팅이라도 환자 이름이나 등록번호 같은 정보는 넣지 말고, AI 서비스를 쓰기 전에 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Claude 도움말 센터, Use incognito chats (영어)', url: 'https://support.claude.com/en/articles/12260368-use-incognito-chats' },
+    ],
+    checked: '2026-12-30',
+    webtoon: [
+      {
+        caption: '대화 목록이 한 줄 질문으로 가득 찬 토리 주임',
+        lines: [{ who: 'staff', text: '중요한 대화가 어디 갔지?' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'chats' },
+      },
+      {
+        caption: '꾸며 낸 상황입니다.',
+        lines: [
+          { who: 'bot', text: '여기 있어요! 단어 뜻, 문장 하나, 또 단어 뜻!' },
+          { who: 'staff', text: '그거 말고!' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'mismatch' },
+      },
+      {
+        caption: 'Anthropic(Claude를 만든 회사)의 도움말: 시크릿 채팅은 대화 기록과 기억에 저장되지 않고 모델 학습에 쓰이지 않습니다.',
+        lines: [{ who: 'staff', text: '잠깐 쓸 질문은 여기서!' }],
+        scene: { staff: 'happy', bot: 'ready', prop: 'newchat' },
+      },
+      {
+        caption: '닫으면 다시 열 수 없으니, 필요한 결과는 먼저 옮깁니다. 이렇게 부탁해 보세요.',
+        lines: [{ who: 'staff', text: '닫기 전에 정리부터!' }],
+        scene: { staff: 'firm', bot: 'honest', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: '결론과 고친 문장을 모았습니다. 날짜 한 곳은 확인이 필요합니다.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'checklist' },
+      },
+      {
+        caption: '바로 삭제되는 것은 아닙니다. 기본 30일 보관하며, 조직 설정에 따라 더 길 수 있습니다.',
+        lines: [{ who: 'staff', text: '안 보여도 남아 있구나.' }],
+        scene: { staff: 'surprised', bot: 'unsure', prop: 'nodate' },
+      },
+      {
+        caption: 'Team·Enterprise 계정에서는 조직 소유자가 내려받는 데이터에도 포함됩니다.',
+        lines: [{ who: 'staff', text: '업무 계정은 업무답게 쓰자.' }],
+        scene: { staff: 'think', prop: 'badge' },
+      },
+      {
+        caption: '환자 이름이나 등록번호 같은 정보는 시크릿 채팅에도 넣지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];

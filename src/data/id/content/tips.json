@@ -7,7 +7,37 @@
   },
   "sections": [
     {
-      "heading": "TIP 40 — Mengunggah PDF lebih dari 100 halaman? AI mungkin tidak melihat grafiknya",
+      "heading": "TIP 41 — Pertanyaan sekali pakai? Pakai obrolan incognito, tetapi jejaknya tetap ada",
+      "body": "Tidak muncul di daftar bukan berarti sudah terhapus.",
+      "items": []
+    },
+    {
+      "heading": "Saat daftar obrolan penuh dengan pertanyaan kecil",
+      "body": "Merapikan satu kalimat atau sekali bertanya arti istilah membuat daftar obrolan cepat penuh, sehingga percakapan penting sulit dicari. Pusat bantuan Anthropic, pembuat Claude, menjelaskan fitur obrolan incognito (Incognito chat). Buka obrolan baru di luar proyek, lalu tekan ikon hantu di kanan atas. Menurut pusat bantuan, obrolan ini tidak disimpan di riwayat maupun memori Claude dan tidak dipakai untuk melatih model.",
+      "items": []
+    },
+    {
+      "heading": "Solusinya: tentukan dulu apa yang perlu disimpan",
+      "body": "Gunakan untuk latihan sekali pakai atau pertanyaan ringan, dan kerjakan hal yang akan dibuka lagi di obrolan biasa. Obrolan incognito yang ditutup tidak bisa dibuka lagi dan tidak bisa diubah menjadi obrolan biasa, jadi pindahkan hasilnya sebelum menutup. Sebelum menutup, Anda dapat meminta seperti contoh berikut, yang disusun untuk pekerjaan sehari-hari:",
+      "items": [
+        "Sebelum saya menutup obrolan ini, kumpulkan secara singkat hanya kesimpulan dan kalimat yang sudah diperbaiki agar bisa saya pakai nanti. Tandai terpisah bagian yang perlu dicek."
+      ]
+    },
+    {
+      "heading": "Hal yang perlu diketahui",
+      "body": "Obrolan incognito bukan berarti langsung terhapus. Menurut pusat bantuan, obrolan disimpan 30 hari secara bawaan, dan pada paket Enterprise bisa lebih lama sesuai pengaturan retensi organisasi. Pada paket Team dan Enterprise, obrolan ini juga masuk dalam ekspor data yang dapat diakses pemilik organisasi. Pengaturan profil, seperti gaya jawaban, bisa tetap berpengaruh. Ini berlaku untuk Claude; layanan lain memiliki ketentuan berbeda. Jangan masukkan nama atau nomor pasien, sekalipun dalam obrolan incognito, dan periksa dulu pedoman keamanan informasi rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Pusat Bantuan Claude, Use incognito chats (bahasa Inggris) https://support.claude.com/en/articles/12260368-use-incognito-chats",
+        "Sumber diperiksa pada 30 Desember 2026"
+      ]
+    },
+    {
+      "heading": "TIP 40 —Mengunggah PDF lebih dari 100 halaman? AI mungkin tidak melihat grafiknya",
       "body": "File yang berhasil terunggah belum tentu gambarnya ikut dibaca.",
       "items": []
     },
