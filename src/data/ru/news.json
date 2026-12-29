@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-28T23:17:22.382Z",
-  "source": "Медвестник · Vademecum · Хабр · CNews · Ведомости · iXBT · Фармвестник · Коммерсантъ · РИА Новости",
+  "updatedAt": "2026-12-29T08:31:13.140Z",
+  "source": "Медвестник · Vademecum · CNews · 3DNews · Ведомости · Коммерсантъ",
   "items": [
+    {
+      "title": "«Вы правы, можете остаться дома»: ИИ даёт опасные медицинские советы, если с ним поспорить",
+      "link": "https://3dnews.ru/1153214/vi-pravi-mogete-ostatsya-doma-ii-dayot-opasnie-meditsinskie-soveti-esli-s-nim-posporit",
+      "source": "3DNews",
+      "pubDate": "2026-12-29T08:16:00.000Z"
+    },
+    {
+      "title": "Университет «Иннополис» запатентовал ИИ-систему для диагностики рака желудка",
+      "link": "https://www.cnews.ru/news/line/2026-12-29_universitet_innopolis",
+      "source": "CNews",
+      "pubDate": "2026-12-29T07:33:00.000Z"
+    },
     {
       "title": "Университет Иннополис запатентовал ИИ-систему для диагностики рака",
       "link": "https://ria.ru/20261229/ii-2142071917.html",
@@ -423,15 +435,15 @@
       "pubDate": "2026-12-15T09:54:00.000Z"
     },
     {
-      "title": "Регулятор планирует понизить класс риска для медизделий с ИИ",
-      "link": "https://medvestnik.ru/content/news/regulyator-planiruet-ponizit-klassa-riska-dlya-medizdelii-s-ii.html",
-      "source": "Медвестник",
-      "pubDate": "2026-12-15T09:00:00.000Z"
-    },
-    {
       "title": "Минздрав готовит механизм снижения класса потенциального риска применения медизделий с ИИ",
       "link": "https://www.vademec.ru/news/2026/12/15/minzdrav-vyrabatyvaet-mekhanizm-snizheniya-klassa-potentsialnogo-riska-primeneniya-u-medizdeliy-s-ii/",
       "source": "Vademecum",
+      "pubDate": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "title": "Регулятор планирует понизить класс риска для медизделий с ИИ",
+      "link": "https://medvestnik.ru/content/news/regulyator-planiruet-ponizit-klassa-riska-dlya-medizdelii-s-ii.html",
+      "source": "Медвестник",
       "pubDate": "2026-12-15T09:00:00.000Z"
     },
     {
