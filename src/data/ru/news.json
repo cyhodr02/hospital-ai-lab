@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T08:31:13.140Z",
-  "source": "Медвестник · Vademecum · CNews · 3DNews · Ведомости · Коммерсантъ",
+  "updatedAt": "2026-12-29T09:24:40.013Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "«Вы правы, можете остаться дома»: ИИ даёт опасные медицинские советы, если с ним поспорить",
@@ -435,15 +435,15 @@
       "pubDate": "2026-12-15T09:54:00.000Z"
     },
     {
-      "title": "Минздрав готовит механизм снижения класса потенциального риска применения медизделий с ИИ",
-      "link": "https://www.vademec.ru/news/2026/12/15/minzdrav-vyrabatyvaet-mekhanizm-snizheniya-klassa-potentsialnogo-riska-primeneniya-u-medizdeliy-s-ii/",
-      "source": "Vademecum",
-      "pubDate": "2026-12-15T09:00:00.000Z"
-    },
-    {
       "title": "Регулятор планирует понизить класс риска для медизделий с ИИ",
       "link": "https://medvestnik.ru/content/news/regulyator-planiruet-ponizit-klassa-riska-dlya-medizdelii-s-ii.html",
       "source": "Медвестник",
+      "pubDate": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "title": "Минздрав готовит механизм снижения класса потенциального риска применения медизделий с ИИ",
+      "link": "https://www.vademec.ru/news/2026/12/15/minzdrav-vyrabatyvaet-mekhanizm-snizheniya-klassa-potentsialnogo-riska-primeneniya-u-medizdeliy-s-ii/",
+      "source": "Vademecum",
       "pubDate": "2026-12-15T09:00:00.000Z"
     },
     {
