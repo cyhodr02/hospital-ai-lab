@@ -143,5 +143,13 @@
     "sources": [
       "https://europepmc.org/article/MED/42978698"
     ]
+  },
+  {
+    "question": "Увидит ли получатель ссылки на чат то, что я напишу в нём позже?",
+    "answer": "По справке Claude и Gemini, по ссылке виден снимок диалога на момент её создания: новые сообщения сами туда не попадают. В Claude их можно добавить кнопкой «Update shared chat». У других сервисов условия могут отличаться, поэтому проверьте их справку и не делитесь чатами с данными пациентов.",
+    "sources": [
+      "https://support.claude.com/en/articles/10593882-share-and-unshare-chats",
+      "https://support.google.com/gemini/answer/13743730"
+    ]
   }
 ]

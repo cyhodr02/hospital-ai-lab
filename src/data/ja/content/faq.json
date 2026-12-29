@@ -223,5 +223,13 @@
     "sources": [
       "https://www.ipa.go.jp/security/anshin/heads-up/alert20261217.html"
     ]
+  },
+  {
+    "question": "共有リンクを作った後に会話を続けると、相手にも新しい内容が見えますか。",
+    "answer": "ClaudeとGeminiのヘルプによると、共有されるのはリンクを作った時点の内容で、後から続けた会話は自動では反映されません。Claudeでは共有画面の「Update shared chat」を押すと新しいメッセージが加わります。ほかのサービスは条件が異なるため、使っているサービスの案内を確認し、患者情報を含む会話は共有しないでください。",
+    "sources": [
+      "https://support.claude.com/en/articles/10593882-share-and-unshare-chats",
+      "https://support.google.com/gemini/answer/13743730"
+    ]
   }
 ]

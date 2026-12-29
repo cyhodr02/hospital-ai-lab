@@ -204,5 +204,13 @@
     "sources": [
       "https://www.mohw.gov.tw/cp-16-88901-1.html"
     ]
+  },
+  {
+    "id": "bingli-hutong-shifou-bixu-huan-diao-his",
+    "question": "要做跨院病歷互通，一定要把現有的 HIS 系統整套換掉嗎？",
+    "answer": "不一定。衛福部2026年12月29日的公告說明，「FHIR Box」建在醫院既有資訊系統之上，建立共同的資料轉換與交換機制，無須全面更換原有 HIS 即可逐步提升跨院互通能力。公告沒有寫各院的加入時程與費用，請向資訊廠商書面確認目前系統能匯出哪些欄位。",
+    "sources": [
+      "https://www.mohw.gov.tw/cp-16-88903-1.html"
+    ]
   }
 ]

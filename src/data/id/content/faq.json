@@ -205,5 +205,13 @@
     "sources": [
       "https://europepmc.org/article/MED/43019552"
     ]
+  },
+  {
+    "id": "apakah-ai-membaca-gambar-di-file-word",
+    "question": "Apakah AI membaca gambar di dalam file Word yang kami unggah?",
+    "answer": "Tidak selalu. Menurut pusat bantuan Claude, dari dokumen selain PDF, misalnya DOCX, hanya teks yang diambil dan gambar tertanam tidak dibaca. PDF 100 halaman atau kurang dianalisis beserta gambarnya, sedangkan PDF 101 sampai 1.000 halaman hanya teksnya. Layanan lain bisa berbeda, jadi cek panduannya dan jangan unggah data pasien.",
+    "sources": [
+      "https://support.claude.com/en/articles/8241126-uploading-files-to-claude"
+    ]
   }
 ]

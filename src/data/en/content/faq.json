@@ -198,5 +198,13 @@
       "https://www.federalregister.gov/documents/2026/10/28/2026-21943/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
       "https://www.ecfr.gov/api/versioner/v1/full/2026-12-01/title-45.xml?part=170&section=170.315"
     ]
+  },
+  {
+    "question": "Does a tablet used for AI dictation count as a workstation under HIPAA?",
+    "answer": "It can. The Security Rule defines a workstation as a laptop or desktop computer or any other device that performs similar functions, plus electronic media stored in its immediate environment. If the tablet accesses electronic protected health information, review it under your workstation use and security safeguards. Confirm with your security officer; this is general information, not legal advice.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xml/CFR-2025-title45-vol2-sec164-304.xml",
+      "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xml/CFR-2025-title45-vol2-sec164-310.xml"
+    ]
   }
 ]
