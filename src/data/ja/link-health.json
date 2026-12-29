@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-28T19:19:31.308Z",
-  "total": 219,
-  "ok": 206,
-  "unknown": 13,
+  "checkedAt": "2026-12-29T19:24:40.501Z",
+  "total": 222,
+  "ok": 208,
+  "unknown": 14,
   "unknownList": [
     {
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY6tMAH",
@@ -31,6 +31,10 @@
     {
       "url": "https://shirobon.net/doubt/r06/007-q023-00-00-i/",
       "status": 403
+    },
+    {
+      "url": "https://api.jgrants-portal.go.jp/exp/v1/public/subsidies/id/a0WJ200000CDY6uMAH",
+      "status": 0
     },
     {
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WfQ000003l6UrUAI",
