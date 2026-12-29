@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-29T10:57:45.566Z",
+  "updatedAt": "2026-12-29T14:57:22.146Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Подмосковная компания разработала ИИ-инструмент для создания приложений в закрытых сетях",
+      "link": "https://www.cnews.ru/news/line/2026-12-29_podmoskovnaya_kompaniya_razrabotala",
+      "source": "CNews",
+      "pubDate": "2026-12-29T14:36:00.000Z"
+    },
+    {
+      "title": "ИИ‑проект Mistral призвал пользователей сменить учётные данные после утечки",
+      "link": "https://habr.com/ru/articles/1126712/?utm_campaign=1126712&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-29T13:47:48.000Z"
+    },
+    {
+      "title": "[Перевод] 3,13 квадриллиона токенов: рынок AI в 2026 году",
+      "link": "https://habr.com/ru/articles/1126698/?utm_campaign=1126698&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-29T13:03:11.000Z"
+    },
+    {
+      "title": "Минимальный AI-агент своими руками (TinyAgent)",
+      "link": "https://habr.com/ru/articles/1126658/?utm_campaign=1126658&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-29T12:08:53.000Z"
+    },
+    {
+      "title": "Не фронтир и не спринтер. Как собрать команду из 14 ИИ-агентов на self-hosted Qwen",
+      "link": "https://habr.com/ru/companies/runity/articles/1126654/?utm_campaign=1126654&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-29T12:06:43.000Z"
+    },
+    {
+      "title": "Создаём артефакты бизнес-архитектуры с помощью LLM",
+      "link": "https://habr.com/ru/companies/otus/articles/1124696/?utm_campaign=1124696&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-29T11:06:33.000Z"
+    },
     {
       "title": "2026: год ИИ‑агентов, дешёвых токенов и дорогих вопросов",
       "link": "https://habr.com/ru/companies/bothub/articles/1126590/?utm_campaign=1126590&utm_source=habrahabr&utm_medium=rss",
@@ -1765,42 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-17_v_alise_ai_dlya_biznesa_poyavilis",
       "source": "CNews",
       "pubDate": "2026-12-17T10:55:00.000Z"
-    },
-    {
-      "title": "Muse получил новый дом: поговорить с ИИ-агентом теперь можно через смарт-очки M**a",
-      "link": "https://3dnews.ru/1152760/muse-poluchil-noviy-dom-pogovorit-s-iiagentom-teper-mogno-cherez-smartochki-meta",
-      "source": "3DNews",
-      "pubDate": "2026-12-17T10:46:00.000Z"
-    },
-    {
-      "title": "«Контур.Фокус» выпустил ИИ-сервис для работы с договорами",
-      "link": "https://www.cnews.ru/news/line/2026-12-17_konturfokus_vypustil",
-      "source": "CNews",
-      "pubDate": "2026-12-17T10:06:00.000Z"
-    },
-    {
-      "title": "Охота за удобными местами: злоумышленники начали использовать ИИ-агентов для массовой скупки транспортных билетов",
-      "link": "https://www.cnews.ru/news/line/2026-12-17_ohota_za_udobnymi_mestami",
-      "source": "CNews",
-      "pubDate": "2026-12-17T10:03:00.000Z"
-    },
-    {
-      "title": "«Солар»: 57% представителей бизнеса в РФ сообщили, что их компании разрешают использование публичного ИИ",
-      "link": "https://www.cnews.ru/news/line/2026-12-17_solar_57_predstavitelej",
-      "source": "CNews",
-      "pubDate": "2026-12-17T09:36:00.000Z"
-    },
-    {
-      "title": "Меньше, но точнее: как мы дообучили 26B-модель и обошли 744B-LLM в анализе клиентской обратной связи",
-      "link": "https://habr.com/ru/companies/alfa/articles/1120794/?utm_campaign=1120794&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-17T09:23:18.000Z"
-    },
-    {
-      "title": "OpenAI и Anthropic пожертвовали безопасностью ИИ ради гонки за лидерство — бывшие сотрудники рассказали о закулисье",
-      "link": "https://3dnews.ru/1152755/openai-i-anthropic-pogertvovali-bezopasnostyu-ii-radi-gonki-za-liderstvo-bivshie-sotrudniki-rasskazali-o-zakulise",
-      "source": "3DNews",
-      "pubDate": "2026-12-17T08:26:00.000Z"
     }
   ]
 }
