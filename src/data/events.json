@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-28T09:36:00.309Z",
+  "updatedAt": "2026-12-29T02:40:03.266Z",
   "items": [
+    {
+      "title": "카카오, AI·SW 개발 인재 152명 양성…부트캠프 5기 출범",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725928",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-29T10:46:59.000Z"
+    },
+    {
+      "title": "한국보건복지인재원, 적극행정·혁신 성과대회 개최",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425312",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-29T08:52:13.000Z"
+    },
+    {
+      "title": "전북대병원 , 의료 AI·첨단 의료기술 기술매칭데이 개최",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244177",
+      "source": "라포르시안",
+      "pubDate": "2026-12-29T08:45:00.000Z"
+    },
+    {
+      "title": "AI가 의사 역할 얼마나 대체하나…의료 AI 수가 논의 핵심 쟁점",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045888",
+      "source": "청년의사",
+      "pubDate": "2026-12-29T06:44:28.000Z",
+      "popular": true,
+      "rank": 7
+    },
+    {
+      "title": "이화의료아카데미ㆍ의료데이터사업단, 이화 메디컬 랄프톤 개최 外",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=260189",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-28T21:45:37.000Z"
+    },
+    {
+      "title": "이화의료아카데미·데이터사업단, ‘이화 메디컬 랄프톤’ 개최",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=254820",
+      "source": "병원신문",
+      "pubDate": "2026-12-28T21:13:20.000Z"
+    },
     {
       "title": "이화의료아카데미, 실제 수술 데이터 활용 ‘이화 메디컬 랄프톤’ 개최",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244174",
@@ -1862,44 +1900,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423368",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-04T10:53:17.000Z"
-    },
-    {
-      "title": "한양대병원, 'AI 전문가 부트캠프 성과 발표회' 개최",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416129",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-04T10:48:16.000Z"
-    },
-    {
-      "title": "제약 혁신 3개월 논의 '끝'… 연말 정부가 내놓을 해법은?",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81348",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-04T06:09:00.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "정부, AI 비서 '피클 논란' 계기 AI 에이전트 실태 점검",
-      "link": "https://www.newsis.com/view/NISX20261204_0003895619",
-      "source": "뉴시스",
-      "pubDate": "2026-12-04T05:00:00.000Z"
-    },
-    {
-      "title": "한중일 보건장관회의…AI 시대 보건의료 협력 논의",
-      "link": "https://www.yna.co.kr/view/AKR20261204070000530",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-04T01:56:54.000Z"
-    },
-    {
-      "title": "한·중·일 3국 보건의료·고령화 관련 현안 공유 및 협력방안 논의",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492789&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-12-04T01:32:00.000Z"
-    },
-    {
-      "title": "AXMOS, 이김컨설팅과 싱가포르서 한국 기업 경영진 대상 'AX CEO Summit' 개최",
-      "link": "https://zdnet.co.kr/view/?no=20261204091005",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-12-04T00:10:05.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 보건복지부 · 디지털투데이 · AI타임스"
