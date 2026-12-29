@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Make the AI question you before it answers",
+    "when": "When your request is vague and you keep getting generic answers.",
+    "prompt": "I need help with [task].\nBefore you write anything, ask me up to five questions whose answers would most change your response.\nAsk them one at a time and wait for my reply.\nThen write a draft and list any assumptions you still had to make.",
+    "result": "Question 1: Who will read this roster notice, nurses only or all ward staff?\n(after your replies)\nDraft: …\nAssumptions: the change starts next month; the ward manager handles queries.",
+    "check": "Read the list of assumptions first and correct any that are wrong.",
+    "added": "2026-12-29"
+  }
+]

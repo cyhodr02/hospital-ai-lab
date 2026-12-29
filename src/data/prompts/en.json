@@ -1,0 +1,10 @@
+[
+  {
+    "title": "The all-staff email people will actually finish",
+    "when": "When an important notice is too long and you suspect nobody reads past the first line.",
+    "prompt": "Rewrite the notice below for busy hospital staff.\nSubject line: the action and the deadline.\nBody: no more than five short bullet points.\nDo not add anything that is not in the original. Where a detail is missing, write \"to be confirmed\".\n\n[paste the notice]",
+    "result": "Subject: Sign up for fire safety training by Friday\n• Who: all ward and admin staff\n• Where: list at the nurses’ station\n• Session time: to be confirmed\n• Questions: your ward manager",
+    "check": "Check dates, places and names against the original before sending.",
+    "added": "2026-12-29"
+  }
+]

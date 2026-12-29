@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Should this meeting have been an email?",
+    "when": "Before you book time in everyone’s diary.",
+    "prompt": "Here is the agenda for a planned meeting. For each item, say whether it needs a discussion, a decision or only an update.\nSuggest which items could be sent in writing instead, and draft that message.\nBe blunt, but do not invent details.\n\n[paste the agenda]",
+    "result": "Item 1, new leave form: update only. Send it in writing.\nItem 2, weekend cover: decision needed. Keep it, 20 minutes.\nDraft message: \"The new leave form starts soon. Start date: to be confirmed.\"",
+    "check": "You know the team: keep any item that is sensitive or needs a conversation.",
+    "added": "2026-12-29"
+  }
+]

@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Ipaliwanag ang patakaran na parang bago ka pa lang",
+    "when": "Kapag mahirap intindihin ang isang patakaran para sa bagong empleyado.",
+    "prompt": "Ipaliwanag sa simpleng Filipino ang patakaran sa ibaba para sa bagong kawani.\nGumawa muna ng tatlong pangungusap na buod, saka checklist ng mga dapat gawin.\nHuwag magdagdag ng tuntuning wala sa teksto. Kung may hindi malinaw, ilista bilang tanong sa supervisor.\n\n[idikit ang patakaran]",
+    "result": "Buod: Lahat ng kawani ay magsusuot ng ID sa loob ng ospital. Ang nawalang ID ay iuulat agad. May pansamantalang ID sa HR.\nChecklist:\n☐ Isuot ang ID bago pumasok sa ward\nTanong: Gaano katagal ang bisa ng pansamantalang ID?",
+    "check": "Ihambing sa orihinal na patakaran. Ang opisyal na teksto pa rin ang masusunod.",
+    "added": "2026-12-29"
+  }
+]

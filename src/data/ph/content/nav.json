@@ -130,6 +130,11 @@
     "enabled": true
   },
   {
+    "href": "/ph/prompts/",
+    "key": "prompts",
+    "enabled": true
+  },
+  {
     "href": "/ph/ai-tools/",
     "key": "aiTools",
     "enabled": true

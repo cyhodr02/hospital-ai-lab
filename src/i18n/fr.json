@@ -1,6 +1,7 @@
 {
   "_comment": "Chaînes d'interface de l'édition française (2026-11-15). Le contenu n'est PAS une traduction du site coréen ni une copie des autres éditions : il est rédigé à partir de documents primaires français et européens réellement ouverts (la fiche CNIL « IA et santé » du 5 mars 2026, la page de consultation HAS-CNIL du 5 mars 2026 et le guide « IA en contexte de soins : accompagner le bon usage » publié le 27 novembre 2026 (auparavant son projet du 16 février 2026), les recommandations CNIL sur l'IA, et les textes officiels en français du règlement sur l'IA, du RGPD et du règlement relatif aux dispositifs médicaux publiés au Journal officiel de l'Union européenne). Style : français clair et courtois, vouvoiement, sans emphase ; typographie française (guillemets « », espace insécable avant : ; ? !) ; sigles développés à la première occurrence (SIA, AIPD, RIA, RDM). Légifrance, la HAS et l'ANSM ont refusé les requêtes automatiques ou n'ont pas pu être lus : aucun article du code de la santé publique n'est cité d'après le code lui-même, seulement tel que le guide HAS-CNIL le rappelle, et toujours signalé comme tel. Ne rien affirmer qui ne repose que sur des résumés de cabinets d'avocats.",
   "nav": {
+    "prompts": "Prompts",
     "books": "Lectures conseillées",
     "home": "Accueil",
     "about": "À propos",

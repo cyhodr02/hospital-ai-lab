@@ -125,6 +125,11 @@
     "enabled": true
   },
   {
+    "href": "/sg/prompts/",
+    "key": "prompts",
+    "enabled": true
+  },
+  {
     "href": "/sg/ai-tools/",
     "key": "aiTools",
     "enabled": true

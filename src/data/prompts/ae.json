@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Plain English for a team with many first languages",
+    "when": "When an instruction must be understood quickly by colleagues who did not grow up speaking English.",
+    "prompt": "Rewrite the instruction below in plain English.\nOne action per sentence. Under 15 words per sentence. No idioms or abbreviations without the full term.\nKeep every number, time and name exactly as written.\nThen list any part that could be read two ways.\n\n[paste the instruction]",
+    "result": "1. Check the fridge temperature at 8 a.m.\n2. Write the number in the log book.\n3. If it is outside the range, call the pharmacist.\nUnclear: \"the range\" is not stated.",
+    "check": "Compare every number and time with the original, and fix unclear points before sharing.",
+    "added": "2026-12-29"
+  }
+]

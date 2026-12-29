@@ -1,0 +1,10 @@
+[
+  {
+    "title": "A confusing circular, turned into a five-line to-do list",
+    "when": "When a new internal circular arrives and nobody is sure what their team must do.",
+    "prompt": "Read the circular below and list what my department, [department name], has to do.\nUse at most five lines. Each line: action, who, by when.\nQuote the sentence each line comes from.\nIf the circular does not say who or when, write \"not stated\".\n\n[paste the circular]",
+    "result": "1. Update the duty register; ward in-charge; by the 5th. (\"Registers shall be updated by the 5th.\")\n2. Nominate one trainee; not stated; not stated. (\"Each unit may nominate a staff member.\")",
+    "check": "Read the quoted sentences in the original. Words such as \"may\" and \"shall\" change what you must do.",
+    "added": "2026-12-29"
+  }
+]

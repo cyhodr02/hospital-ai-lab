@@ -120,6 +120,11 @@
     "enabled": true
   },
   {
+    "href": "/tw/prompts/",
+    "key": "prompts",
+    "enabled": true
+  },
+  {
     "href": "/tw/ai-tools/",
     "key": "aiTools",
     "enabled": true

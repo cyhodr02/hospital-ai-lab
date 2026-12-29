@@ -1,6 +1,7 @@
 {
   "_comment": "String antarmuka versi Indonesia (2026-09-05 Fase A: nav/footer/ui/profile/home/about). Isi situs ini BUKAN terjemahan dari versi Korea — materi ditulis ulang berdasarkan regulasi Indonesia yang sumbernya sudah diverifikasi (UU 27/2022 PDP, kebijakan Kemenkes, SATUSEHAT). Gaya bahasa: formal, sapaan 'Anda', hindari bahasa gaul. Istilah baku yang dipakai konsisten: 'kecerdasan artifisial (AI)' (mengikuti istilah Kemenkes, bukan 'kecerdasan buatan'), 'perangkat lunak sebagai alat kesehatan' untuk SaMD, 'rumah sakit' bukan 'RS' di kalimat utuh. Bagian glossary/faq/checklist/guide menyusul di fase berikutnya (lihat HANDOFF.md 5-4).",
   "nav": {
+    "prompts": "Kumpulan prompt",
     "books": "Buku literasi",
     "home": "Beranda",
     "about": "Tentang Penulis",

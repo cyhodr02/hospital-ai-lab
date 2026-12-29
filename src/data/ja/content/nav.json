@@ -120,6 +120,11 @@
     "enabled": true
   },
   {
+    "href": "/ja/prompts/",
+    "key": "prompts",
+    "enabled": true
+  },
+  {
     "href": "/ja/ai-tools/",
     "key": "aiTools",
     "enabled": true

@@ -125,6 +125,11 @@
     "enabled": true
   },
   {
+    "href": "/ru/prompts/",
+    "key": "prompts",
+    "enabled": true
+  },
+  {
     "href": "/ru/ai-tools/",
     "key": "aiTools",
     "enabled": true

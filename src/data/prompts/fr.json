@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Un courriel trop sec ? Faites-le relire avant d’envoyer",
+    "when": "Quand un message à un collègue risque d’être mal pris.",
+    "prompt": "Relis le courriel ci-dessous comme le ferait un destinataire débordé.\nSignale les phrases qui peuvent paraître sèches ou accusatrices, puis propose une version courtoise et aussi courte.\nNe change ni les faits, ni les dates, ni la demande.\n\n[collez le courriel, sans données de patients]",
+    "result": "Phrase à revoir : « Vous n’avez toujours pas envoyé le planning. »\nProposition : « Pourriez-vous m’envoyer le planning d’ici jeudi ? J’en ai besoin pour préparer les congés. »",
+    "check": "Vérifiez que la demande et l’échéance restent les vôtres.",
+    "added": "2026-12-29"
+  }
+]

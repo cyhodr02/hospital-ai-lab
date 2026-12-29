@@ -17,7 +17,7 @@ const GROUPS: [string, string[]][] = [
   // 판마다 다른 제도·현장 자료(일본 보조금·마이넘버, 대만 건보카드, 인도네시아 RME 등)는 모두 여기로 모인다.
   ['practice', ['practice', 'patients', 'govSupport', 'subsidies', 'dxRoadmap', 'calendar', 'templates', 'forms',
     'mynumberReception', 'nhiCardReception', 'documentsChecklist', 'dataChecklist', 'rmeChecklist', 'cyberChecklist']],
-  ['tools', ['aiTools', 'checklist', 'aiJudge']],
+  ['tools', ['prompts', 'aiTools', 'checklist', 'aiJudge']],
 ];
 
 export function buildNavEntries(items: NavItem[], groupLabels: Record<string, string>): NavEntry[] {

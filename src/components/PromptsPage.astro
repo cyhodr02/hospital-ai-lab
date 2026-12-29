@@ -1,0 +1,92 @@
+---
+// /prompts/ 와 /{언어}/prompts/ — 복사해서 쓰는 AI 프롬프트 12개 판(2026-12-29 오너 지시).
+// 프롬프트는 src/data/prompts/{판}.json 에 쌓인다. 매일 예약 작업이 판마다 1개씩 더하며 기존 항목은 지우지 않는다.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import JaLayout from '../layouts/JaLayout.astro';
+import RuLayout from '../layouts/RuLayout.astro';
+import IdLayout from '../layouts/IdLayout.astro';
+import TwLayout from '../layouts/TwLayout.astro';
+import EnLayout from '../layouts/EnLayout.astro';
+import InLayout from '../layouts/InLayout.astro';
+import SgLayout from '../layouts/SgLayout.astro';
+import PhLayout from '../layouts/PhLayout.astro';
+import AeLayout from '../layouts/AeLayout.astro';
+import IeLayout from '../layouts/IeLayout.astro';
+import FrLayout from '../layouts/FrLayout.astro';
+import { PROMPTS_TEXT, type Prompt, type PromptLang } from '../data/prompts/text';
+
+interface Props { loc: PromptLang }
+const { loc } = Astro.props;
+const T = PROMPTS_TEXT[loc];
+const files = import.meta.glob<Prompt[]>('../data/prompts/*.json', { eager: true, import: 'default' });
+const prompts = [...files[`../data/prompts/${loc}.json`]].sort((a, b) => b.added.localeCompare(a.added));
+
+const LANGS: PromptLang[] = ['ja', 'ru', 'id', 'tw', 'en', 'in', 'sg', 'ph', 'ae', 'ie', 'fr'];
+const pathOf = (l: PromptLang) => (l === 'ko' ? '/prompts/' : `/${l}/prompts/`);
+const Layout = ({ ko: BaseLayout, ja: JaLayout, ru: RuLayout, id: IdLayout, tw: TwLayout, en: EnLayout, in: InLayout, sg: SgLayout, ph: PhLayout, ae: AeLayout, ie: IeLayout, fr: FrLayout } as const)[loc] as any;
+const layoutProps =
+  loc === 'ko'
+    ? { alternates: Object.fromEntries(LANGS.map((l) => [l, pathOf(l)])) }
+    : { crumb: T.crumb, koPath: '/prompts/', ...Object.fromEntries(LANGS.filter((l) => l !== loc).map((l) => [`${l}Path`, pathOf(l)])) };
+---
+
+<Layout title={T.title} description={T.description} {...layoutProps}>
+  <div class:list={['prompts-page', { container: loc === 'ko' }]}>
+    <header class="page-head">
+      <h1>{T.h1}</h1>
+      <p>{T.intro}</p>
+      <p class="prompts-warn">{T.warn}</p>
+    </header>
+
+    <div class="prompt-list">
+      {prompts.map((p, i) => (
+        <article id={`p-${p.added}`}>
+          <h2>{p.title}</h2>
+          <p>{p.when}</p>
+          <details open={i === 0}>
+            <summary>{T.prompt} · {T.result}</summary>
+            <h3>{T.prompt}</h3>
+            <pre class="prompt-text">{p.prompt}</pre>
+            <button type="button" class="prompt-copy" data-done={T.copied} data-fail={T.copyFail}>{T.copy}</button>
+            <span class="prompt-status" role="status"></span>
+            <h3>{T.result}</h3>
+            <pre>{p.result}</pre>
+            <p class="prompts-small">{T.resultNote}</p>
+            <h3>{T.check}</h3>
+            <p>{p.check}</p>
+          </details>
+          <p class="prompts-small">{T.added} <time datetime={p.added}>{p.added}</time></p>
+        </article>
+      ))}
+    </div>
+  </div>
+</Layout>
+
+<script>
+  for (const button of document.querySelectorAll<HTMLButtonElement>('.prompt-copy')) {
+    button.addEventListener('click', async () => {
+      const text = button.parentElement?.querySelector('.prompt-text')?.textContent ?? '';
+      const status = button.nextElementSibling as HTMLElement;
+      try {
+        await navigator.clipboard.writeText(text);
+        status.textContent = button.dataset.done ?? '';
+      } catch {
+        status.textContent = button.dataset.fail ?? '';
+      }
+    });
+  }
+</script>
+
+<style is:global>
+  .prompts-page { line-height: 1.75; }
+  .prompts-page .prompts-warn { border-left: 4px solid #b7791f; padding: 0.4rem 0 0.4rem 0.9rem; }
+  .prompts-page .prompt-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.25rem; margin: 1.5rem 0; max-width: 52rem; }
+  .prompts-page article { border: 1px solid rgba(128, 128, 128, 0.35); border-radius: 12px; padding: 1.25rem 1.5rem; min-width: 0; overflow-wrap: anywhere; }
+  .prompts-page h2 { margin: 0 0 0.4rem; font-size: 1.25rem; }
+  .prompts-page h3 { margin: 1rem 0 0.4rem; font-size: 1rem; }
+  .prompts-page summary { cursor: pointer; font-weight: 700; padding: 0.4rem 0; }
+  .prompts-page pre { white-space: pre-wrap; overflow-wrap: anywhere; font: inherit; font-size: 0.95rem; margin: 0; padding: 0.9rem 1rem; border-radius: 8px; background: rgba(128, 128, 128, 0.12); color: inherit; }
+  .prompts-page .prompt-copy { margin-top: 0.6rem; padding: 0.55rem 1.1rem; border: 0; border-radius: 8px; background: #1f5f8b; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+  .prompts-page .prompt-status { margin-left: 0.7rem; }
+  .prompts-page .prompts-small { font-size: 0.9rem; opacity: 0.8; }
+</style>

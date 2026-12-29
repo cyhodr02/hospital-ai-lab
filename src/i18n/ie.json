@@ -1,6 +1,7 @@
 {
   "_comment": "UI strings for the English (Ireland) edition (2026-11-15). The content is NOT a translation of the Korean site or a copy of the other English editions: it is written from Irish and EU primary documents that were actually opened (HIQA's national guidance on AI in health and social care, the Department of Health's AI for Care strategy 2026-2030, the EU AI Act, the GDPR, the EU Medical Device Regulation as published in the Official Journal, the Data Protection Commission's guidance on AI and large language models, and HPRA's pages for hospitals). Style: plain, polite Irish/British English ('organisation', 'licence' for the noun); second person is fine; no hype; use 'AI' after the first mention; write amounts in euro. The final HIQA guidance PDF could not be opened, so details come from HIQA's press release and the January 2026 consultation draft, and the draft is always labelled as a draft. Irish statutes were not read; Irish law is described only as the cited documents describe it. Do not state facts that rest only on law-firm summaries.",
   "nav": {
+    "prompts": "Prompts",
     "books": "Literacy reading list",
     "home": "Home",
     "about": "About",

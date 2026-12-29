@@ -1,0 +1,10 @@
+[
+  {
+    "title": "Catatan serah terima berantakan, rapikan jadi SBAR",
+    "when": "Saat catatan untuk sif berikutnya tercampur dan sulit dibaca. Gunakan tanpa data pasien.",
+    "prompt": "Susun catatan berikut ke format SBAR (Situation, Background, Assessment, Recommendation).\nGunakan hanya isi catatan. Jangan menambah diagnosis atau saran tindakan.\nTandai bagian yang kosong dengan \"belum tercatat\".\n\n[tempel catatan tanpa nama atau nomor pasien]",
+    "result": "S: Pompa infus di ruang perawatan sering berbunyi sejak sore.\nB: Sudah dilaporkan ke bagian teknik pukul 16.00.\nA: belum tercatat\nR: Sif malam menanyakan jadwal perbaikan ke bagian teknik.",
+    "check": "Bandingkan dengan catatan asli. Serah terima tetap mengikuti format dan aturan rumah sakit Anda.",
+    "added": "2026-12-29"
+  }
+]
