@@ -1,12 +1,16 @@
 {
-  "checkedAt": "2026-12-28T19:31:05.429Z",
-  "total": 127,
-  "ok": 122,
-  "unknown": 1,
+  "checkedAt": "2026-12-29T19:34:55.076Z",
+  "total": 129,
+  "ok": 123,
+  "unknown": 2,
   "unknownList": [
     {
       "url": "https://www.nhi.gov.tw/ch/cp-5136-dd11f-2947-1.html",
       "status": 403
+    },
+    {
+      "url": "https://www.mohw.gov.tw/cp-2704-86614-1.html",
+      "status": 0
     }
   ],
   "dead": [
@@ -25,14 +29,14 @@
       ]
     },
     {
-      "url": "https://www.mohw.gov.tw/cp-18-88417-1.html",
+      "url": "https://www.mohw.gov.tw/cp-18-88433-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
       ]
     },
     {
-      "url": "https://www.mohw.gov.tw/cp-18-88433-1.html",
+      "url": "https://www.mohw.gov.tw/cp-18-88417-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
