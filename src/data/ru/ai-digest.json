@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-29T14:57:22.146Z",
+  "updatedAt": "2026-12-29T22:43:32.597Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Хакер похитил у Google код флагманских ИИ-моделей — Gemini 4 Hydrogen и Gemini 4 Carbon",
+      "link": "https://3dnews.ru/1153238/haker-pohitil-u-google-kod-flagmanskih-iimodeley-gemini-4-hydrogen-i-gemini-4-carbon",
+      "source": "3DNews",
+      "pubDate": "2026-12-29T16:19:53.000Z"
+    },
+    {
+      "title": "Собрал SaaS сервис-индексатор на нейросетях, а потом спасал прод по инфе из 90-х",
+      "link": "https://habr.com/ru/articles/1126772/?utm_campaign=1126772&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-29T16:08:02.000Z"
+    },
+    {
+      "title": "Я поселил ИИ-агента в домашнем роутере на OpenWrt. Теперь мы общаемся в Telegram",
+      "link": "https://habr.com/ru/articles/1126350/?utm_campaign=1126350&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-29T14:53:08.000Z"
+    },
     {
       "title": "Подмосковная компания разработала ИИ-инструмент для создания приложений в закрытых сетях",
       "link": "https://www.cnews.ru/news/line/2026-12-29_podmoskovnaya_kompaniya_razrabotala",
@@ -1783,24 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-17_yandex_b2b_tech_rasshirila_vozmozhnosti",
       "source": "CNews",
       "pubDate": "2026-12-17T11:36:00.000Z"
-    },
-    {
-      "title": "В Южной Кореи запустили бесплатные ИИ‑сервисы для всех",
-      "link": "https://habr.com/ru/articles/1121380/?utm_campaign=1121380&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-17T11:10:31.000Z"
-    },
-    {
-      "title": "Timeweb Cloud: бизнес увеличил потребление ИИ на 47%, сократив расходы на 32%",
-      "link": "https://www.cnews.ru/news/line/2026-12-17_timeweb_cloud_biznes_uvelichil",
-      "source": "CNews",
-      "pubDate": "2026-12-17T11:10:00.000Z"
-    },
-    {
-      "title": "В «Алисе AI для бизнеса» появились режимы юриста, бухгалтера и маркетолога",
-      "link": "https://www.cnews.ru/news/line/2026-12-17_v_alise_ai_dlya_biznesa_poyavilis",
-      "source": "CNews",
-      "pubDate": "2026-12-17T10:55:00.000Z"
     }
   ]
 }

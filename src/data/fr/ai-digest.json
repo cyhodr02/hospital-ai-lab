@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-29T15:01:59.236Z",
-  "source": "Le Monde·La Croix·franceinfo·ZDNet France·Le Figaro·Ouest-France·Sciences et Avenir·Challenges·La Tribune·France 24·Sud Ouest·Numerama·Libération·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Europe 1·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-29T22:46:23.154Z",
+  "source": "franceinfo·Les Échos·Numerama·Le Monde·La Croix·ZDNet France·Le Figaro·Ouest-France·Sciences et Avenir·Challenges·La Tribune·France 24·Sud Ouest·Libération·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Europe 1·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Mark Zuckerberg, Sam Altman, Elon Musk&#x2026; Les grands patrons de l'IA auditionn&#xE9;s par le Congr&#xE8;s am&#xE9;ricain le 9&#xA0;f&#xE9;vrier",
+      "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/mark-zuckerberg-sam-altman-elon-musk-les-grands-patrons-de-l-ia-auditionnes-par-le-congres-americain-le-9-fevrier_8348843.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "pubDate": "2026-12-29T17:12:46.000Z"
+    },
+    {
+      "title": "Cyberdéfense : « Nous devons accélérer collectivement, et maîtriser l'IA de pointe en Europe",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUTRjMUhqeDMzeGN6S2FIWkpnZVR5Z1BBQUxLcFlEd3ptSXVpd1FDRl9fNzR6WHJ2Y0d3emNtbENuWl9VNm5pT3duakxsczhuVVBQb2tDUDhRU0JXYlFJaWgzc1NuY3VFeDNybnQtdlk3Sm1ITnNJaTJPa0dVWTVmX29oUjBDSXVyWG4xVkNIXy04Um40R3pjd0ZZejJCVEJ5VEpXclFPcnZTRERfZmZtcklvUzhPdG1fNVQyTk9mNktoNF9TTGNjNjF1SS1HRGpSUGJYQw?oc=5",
+      "source": "Les Échos",
+      "pubDate": "2026-12-29T16:30:10.000Z"
+    },
+    {
+      "title": "PlayStation s'autorise à entraîner des IA avec vos données : comment vous y opposer",
+      "link": "https://www.numerama.com/tech/2409837-playstation-sautorise-a-entrainer-des-ia-avec-vos-donnees-comment-vous-y-opposer.html",
+      "source": "Numerama",
+      "pubDate": "2026-12-29T16:00:37.000Z"
+    },
+    {
+      "title": "Piratage chez Google : l entreprise annonce s être fait voler « du code » de Gemini 4 Carbon, son modèle d IA le plus puissant",
+      "link": "https://www.numerama.com/cyberguerre/2409759-piratage-chez-google-lentreprise-annonce-setre-fait-voler-du-code-de-gemini-4-carbon-son-modele-dia-le-plus-puissant.html",
+      "source": "Numerama",
+      "pubDate": "2026-12-29T15:29:01.000Z"
+    },
     {
       "title": "« Apple représente aux yeux des marchés la valeur refuge à l’ère de l’IA, qui charrie autant de promesses que d’inquiétudes »",
       "link": "https://www.lemonde.fr/idees/article/2026/12/29/apple-represente-aux-yeux-des-marches-la-valeur-refuge-a-l-ere-de-l-ia-qui-charrie-autant-de-promesses-que-d-inquietudes_6826258_3232.html",
@@ -243,16 +267,16 @@
       "pubDate": "2026-12-21T08:00:00.000Z"
     },
     {
+      "title": "Cybersécurité : comment des outils d’intelligence artificielle comme ARTEX sont détournés pour faciliter les cyberattaques",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNY252cVRqWTFiR3I4ZjJFMV9BNER6RVh5RFBMVGRWbnpGcGpzTUdmZmtiNkpETFVmZEQxdndra3R2VmtnRzFnN0hRdEdRbmhTWjlsQjdwSWwySDNXYlM2MnN2YVdUcTdYck52aGJsYm5HZzRvR1dyWHJXMS1JaEdkYjg4aGZkUlNNaXZZeS1OcDU1elNGNFgyNzRxRDVlcDRuUjVqODF0M2pLM1hyck40SW9aU2d2ZEROTVp0X2c0X1RJZ3JGUnFrUVhQaS1TNE1WNExWUk83akpMaU5wdVpSWWtwaG1kdEJjZTlacmNmVUpZcEhrZmEzeEtBcF9QVFlvNGRCYTJWSndUczlBRlE?oc=5",
+      "source": "Sud Ouest",
+      "pubDate": "2026-12-21T08:00:00.000Z"
+    },
+    {
       "title": "Agents IA : 77 % des entreprises subissent des surcoûts imprévus, et presque aucune n'a de kill switch",
       "link": "https://www.zdnet.fr/actualites/agents-ia-77-des-entreprises-subissent-des-surcouts-imprevus-et-presque-aucune-na-de-kill-switch-510548.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-21T07:12:45.000Z"
-    },
-    {
-      "title": "Cybersécurité : comment des outils d’intelligence artificielle comme ARTEX sont détournés pour faciliter les cyberattaques",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNY252cVRqWTFiR3I4ZjJFMV9BNER6RVh5RFBMVGRWbnpGcGpzTUdmZmtiNkpETFVmZEQxdndra3R2VmtnRzFnN0hRdEdRbmhTWjlsQjdwSWwySDNXYlM2MnN2YVdUcTdYck52aGJsYm5HZzRvR1dyWHJXMS1JaEdkYjg4aGZkUlNNaXZZeS1OcDU1elNGNFgyNzRxRDVlcDRuUjVqODF0M2pLM1hyck40SW9aU2d2ZEROTVp0X2c0X1RJZ3JGUnFrUVhQaS1TNE1WNExWUk83akpMaU5wdVpSWWtwaG1kdEJjZTlacmNmVUpZcEhrZmEzeEtBcF9QVFlvNGRCYTJWSndUczlBRlE?oc=5",
-      "source": "Sud Ouest",
-      "pubDate": "2026-12-21T05:47:25.000Z"
     },
     {
       "title": "Google DeepMind tempère l'inquiétude sur l'auto-amélioration récursive de l'IA : « Les humains gardent l'idée et le contrôle »",
@@ -381,6 +405,12 @@
       "pubDate": "2026-12-15T09:21:41.000Z"
     },
     {
+      "title": "G20 : Trump «rejette catégoriquement» toute régulation internationale de l'IA, Macron préconise de ne «pas attendre la catastrophe»",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbWtDeVg2Z2g3MnREZEZpUWVKcE1xVFhSalh5b09OVlFSblFwM19ZWEszTnVwbl95eGJVdDRNRjB1R3Budy1oTmVTX2lZenViRTZIMzNuOUJGNV9hY2hBT0JFVkMydDZVeHRFS2VZQkdwUnZRTk9KQmlGZ0o4VXJyV0tIc1RZdmhDazVJZU5vTGxGdjNJRC1heGdHendtSHhxZTJVcl9PU1lQX290Wm1BdnpBX2hBSXJYNjFGRDU0ZnY2SE1rUTdaWmdpdHBha18yMHc?oc=5",
+      "source": "Le Figaro",
+      "pubDate": "2026-12-15T08:00:00.000Z"
+    },
+    {
       "title": "Emploi : l’Union européenne veut interdire les licenciements par l’intelligence artificielle et consacrer le droit à la déconnexion",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSXA4NkpJMVFNUkdnTWFNVm02bEpfczEyZ0FndU9JZ1JqeWVFOFQtSy1hTUtjb0lyTEJNSGJDaWlPX3ZNbkRDQlNubUowamNoa2lUSDR4bmxLelhpUzBHUTgyQWJicEN1b1IyRGVLSUNTZTF0cGtVbUhuR3hXY1k0SjNybHlwVjNwc3M1RklqZkZyWHpYVGxZcktVMUFDMzlDcW1wTU1IdE5SX0hJNXMxYkhYZnRoUjk4Y0xZTHh2TlFLVHFjaGJKSlVEQjFTZklFXzU3YUR1N0Z2TlBkbGpnVFd2U09YVlNkcDhUMkFNczJPSmlCU0NfSFJ4YXMxYk13TzQzVl9Cc050SEtIeUpN?oc=5",
       "source": "Sud Ouest",
@@ -477,15 +507,15 @@
       "pubDate": "2026-12-11T09:12:16.000Z"
     },
     {
-      "title": "L'usage de l'intelligence artificielle dans le monde du travail reste encore limité et superficiel",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV0RWMTZWUWFvelBRZENBNHJQMmVVel93OWE1N2k4aDJRZjVYdVFTeUU4OUJES05aazdYUE5vTjhsUFVzR0xXeHdhQ2hqbldSd1dhN2R6WlRHRm5TajdZbnNxRlZJS29RTlBRUDlDVWd6bl9Qdm1WMnl0cEdNZXlkZzVLV1hFSGtKT0VzUjdUZEthM284TGJrUmxwS3ZUT1ZRYkJ6OWktZjNQZ01pbUJlZDRUajJOUWsxU2YtSFFMbXZrMHpsQ0wyWkVuTTYtdEl3blZvM1VJSnNabTcwNXFIbnlORmkzR21DOVIxTw?oc=5",
-      "source": "Les Échos",
-      "pubDate": "2026-12-11T08:00:00.000Z"
-    },
-    {
       "title": "Il fait un AVC, ChatGPT le détecte et lui conseille d’aller à l’hôpital",
       "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOWFRKaWRDX2ZaeEZCbzJVbjZUa1ZDNDlOYlNmNDhtbWpETF83b3B6UHVVMERGRnVvZGdTd0dTM191STlGc0wxQXJEZFhUOTZpcFFFZUZxcGhCVnVCM3AxYTFVYk5lNWI5bGhiLU9GTkVmcVdBNzlxLU9qdUQwUDJjNVhuSXQxMTR1STdLcnU3Rmszd1p3T0wyUkNSbjA0bzNYSFZhRXYtZHBidF9VSlF3dGdKOXp3RUVVYU1SQmhSTzU0Y0dVZjdsVlRFaFlBZw?oc=5",
       "source": "20 Minutes",
+      "pubDate": "2026-12-11T08:00:00.000Z"
+    },
+    {
+      "title": "L'usage de l'intelligence artificielle dans le monde du travail reste encore limité et superficiel",
+      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPV0RWMTZWUWFvelBRZENBNHJQMmVVel93OWE1N2k4aDJRZjVYdVFTeUU4OUJES05aazdYUE5vTjhsUFVzR0xXeHdhQ2hqbldSd1dhN2R6WlRHRm5TajdZbnNxRlZJS29RTlBRUDlDVWd6bl9Qdm1WMnl0cEdNZXlkZzVLV1hFSGtKT0VzUjdUZEthM284TGJrUmxwS3ZUT1ZRYkJ6OWktZjNQZ01pbUJlZDRUajJOUWsxU2YtSFFMbXZrMHpsQ0wyWkVuTTYtdEl3blZvM1VJSnNabTcwNXFIbnlORmkzR21DOVIxTw?oc=5",
+      "source": "Les Échos",
       "pubDate": "2026-12-11T08:00:00.000Z"
     },
     {
@@ -543,15 +573,15 @@
       "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
-      "title": "L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaFBqdXB5aVFObTRHc25LTUQxd3ZycUVCQ3FudUo2UlRUclA4ZUhmQUhkSlFDajZmemR6bWxMM3E5d0pYRnhXd0c1c3pCQ2lpU05DaEJpY2hrWVJVdm5FOXZwMmZnaHNoeXBWcTFQbzRKTnRuYzBSVEY1ZU9KcndVM25nSVdyWEExZnV3cmdwWXR5aWJPWGw5VXJJb1JnY2tLNUtGbHJnMWJwTzVlbktnRVFwUmY5RHRlM0plVEp6VGJ4bU1wN253eTE2cDh5Z2F1YVRGRXJMdHFaSmlMLXp2aXc5TjZQZmlsNVNXRldwQ0U5b3lTRmFYblpZRm9tanhVV3NZZkVyYmI5Vkk?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-12-10T08:00:00.000Z"
-    },
-    {
       "title": "Jouets équipés d’IA : la haute-commissaire à l’Enfance va saisir la Commission européenne et la Cnil",
       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQemlSTWpTeWR2S29TUTBac1J6d2pFOWRkRDhMa0xlYkt0MUhzVzIyM09NVTVTc05WNXF4UzVUNng3TVU0bE1fUlFtZWY3WVVLTnBpcnVCNG5jdC1kNG0wUGN0UDM2ZEd2TzNHMHNRbXZSVS1TY1BUSmZBOHlVVUFrLVdTSXpjV3dPQmZOZ05MbTlHUi1QZjd6QlFfc3FHeXhwbWc1YWlwLVl0VnpxRTV0WWFBRDhhMUtTOWdfN2ZtMW1sSWpOWnQ5azVGZ09pUHgzTWotU2QtOHM4ZDhtQ25ad0hHbUxqWUM2YWVPbDc3QjB0S21hZjBoal9KR3J2ajlCMHRCVFlCLXphVndaa1J1U0hsT1pRY0pWUGV3?oc=5",
       "source": "Libération",
+      "pubDate": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "title": "L'IA de Google suspectée de surcharger les centres de régulation du Samu, les appels en forte hausse sur un an",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaFBqdXB5aVFObTRHc25LTUQxd3ZycUVCQ3FudUo2UlRUclA4ZUhmQUhkSlFDajZmemR6bWxMM3E5d0pYRnhXd0c1c3pCQ2lpU05DaEJpY2hrWVJVdm5FOXZwMmZnaHNoeXBWcTFQbzRKTnRuYzBSVEY1ZU9KcndVM25nSVdyWEExZnV3cmdwWXR5aWJPWGw5VXJJb1JnY2tLNUtGbHJnMWJwTzVlbktnRVFwUmY5RHRlM0plVEp6VGJ4bU1wN253eTE2cDh5Z2F1YVRGRXJMdHFaSmlMLXp2aXc5TjZQZmlsNVNXRldwQ0U5b3lTRmFYblpZRm9tanhVV3NZZkVyYmI5Vkk?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
@@ -855,14 +885,14 @@
       "pubDate": "2026-12-03T08:00:00.000Z"
     },
     {
-      "title": "« L'IA pourrait casser le chiffrement de nos données plus tôt que prévu » : le directeur technique d'Orange Cyberdefense fait le point sur l'alerte rouge américaine",
-      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOWFdxVUd2aEhfZUxXdkNQTGUwb3RMSEZnbVVvNmpmc01LQW16a244YnhkX3ZlUDVXNVQ0WjRtekp6aEc4a2RLN25ubW9MZTRzR3R2RjlNNHBISEZoZnFpNkllZmpWS05acUNRTGtrdmxMUmV5MUR2dW9oRE53TXFkOWpmSEh2R01JekVQc3ZXYkFZU2lLOXZzZ1hsY2lBWEJwMlZNZzNSb1BFQUEzY01iRzJCWmhGN0FJWUMyUVJPWFNaeTBUZGU1UjJhYWhTNndTTjBQaWIzYVM4eGs5LS03czRyWGFJbTRIcUEwVllfcWRkSW9fYWFOMTcwNnZCcmpWT0prQUxYRmE0YnBJVXRDZEhzUkd3aHp4TmxRMllhWk95MFZtcnZveUtIYkNMNkFDdUE?oc=5",
+      "title": "« Il faut partir du caillou qu'on a dans la chaussure » : pour cet expert de Microsoft, les entreprises françaises prennent le problème de l'IA à l'envers",
+      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNZnpHS2JPNDdMSUtrWGNaWmhKZUVJbjVBQUJZdmswV2RReGFiRjVxTkZBNHNkYVhSOTUyZDhSdlZXNHNYWHYwRDJLeTRKeVUwV1ZMXzFRWmF5SGRxbGhGOVBXR0k5RW9PR0trZ1NpUE93SnlnQUJwUGVvQUhqbXQ1M0wyeVViekM5UTlpTzVWOVhGWktxUVBueWo3LU9ObUtCRUhtdTFPSVVxU3lfZ1hmSERLd2NONnJfQ3NmYklOYmw5em9tV3VKQ2NjdXcxUjFJcHFpTUh3MnNWTlMxX3BsYWczZmQ5N3FHZlFtMllEUEEtTXhQYWtaY2RrSVc3ajZiQUZBYTQxeUg5bDNZM3Ita1RJVTRuQUFkS0lQaVJEdDR3cm56QzJYd0ttYjNob1ZQX1BsN281elk?oc=5",
       "source": "Les Échos",
       "pubDate": "2026-12-03T08:00:00.000Z"
     },
     {
-      "title": "« Il faut partir du caillou qu'on a dans la chaussure » : pour cet expert de Microsoft, les entreprises françaises prennent le problème de l'IA à l'envers",
-      "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNZnpHS2JPNDdMSUtrWGNaWmhKZUVJbjVBQUJZdmswV2RReGFiRjVxTkZBNHNkYVhSOTUyZDhSdlZXNHNYWHYwRDJLeTRKeVUwV1ZMXzFRWmF5SGRxbGhGOVBXR0k5RW9PR0trZ1NpUE93SnlnQUJwUGVvQUhqbXQ1M0wyeVViekM5UTlpTzVWOVhGWktxUVBueWo3LU9ObUtCRUhtdTFPSVVxU3lfZ1hmSERLd2NONnJfQ3NmYklOYmw5em9tV3VKQ2NjdXcxUjFJcHFpTUh3MnNWTlMxX3BsYWczZmQ5N3FHZlFtMllEUEEtTXhQYWtaY2RrSVc3ajZiQUZBYTQxeUg5bDNZM3Ita1RJVTRuQUFkS0lQaVJEdDR3cm56QzJYd0ttYjNob1ZQX1BsN281elk?oc=5",
+      "title": "« L'IA pourrait casser le chiffrement de nos données plus tôt que prévu » : le directeur technique d'Orange Cyberdefense fait le point sur l'alerte rouge américaine",
+      "link": "https://news.google.com/rss/articles/CBMisgJBVV95cUxOWFdxVUd2aEhfZUxXdkNQTGUwb3RMSEZnbVVvNmpmc01LQW16a244YnhkX3ZlUDVXNVQ0WjRtekp6aEc4a2RLN25ubW9MZTRzR3R2RjlNNHBISEZoZnFpNkllZmpWS05acUNRTGtrdmxMUmV5MUR2dW9oRE53TXFkOWpmSEh2R01JekVQc3ZXYkFZU2lLOXZzZ1hsY2lBWEJwMlZNZzNSb1BFQUEzY01iRzJCWmhGN0FJWUMyUVJPWFNaeTBUZGU1UjJhYWhTNndTTjBQaWIzYVM4eGs5LS03czRyWGFJbTRIcUEwVllfcWRkSW9fYWFOMTcwNnZCcmpWT0prQUxYRmE0YnBJVXRDZEhzUkd3aHp4TmxRMllhWk95MFZtcnZveUtIYkNMNkFDdUE?oc=5",
       "source": "Les Échos",
       "pubDate": "2026-12-03T08:00:00.000Z"
     },
@@ -1771,36 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQdnNheGdCc3p2R0ExQ3EyOXh3RHJYUm5mXzlVazl2RVNiSzNYeDdqQjB4VDVjMEVaUXNPNGJwdy1oMnlxeHFxNmhIeFlMd0JONUF5UGUtTEQzVTdNSDRlSjlaX1JEYldjM09vY2pXT1VHYzlld0VsUFF6ZGRFVkFOMTQzcTJ6WUVZbEpUUGVYVnFKcWtnQ20zZ3dBb1pNN0dxdU5Udm1UYi1qUXp4VDhnbkJBRmliWjVVem04LWJTYTFGQlJpQlRnOHRVclJ0UlRNdkhndGg3X0hTN3JWMDlLRWJkZHlSX3FrMl9ZblJYNDNpcTdGbDlKTUIwajZXNlUzTWZ2cWFIRGJSd3BmOUw3d3JJM1FsbnhQMnNveUN1UVUyaE14czVTWDF3cFhvSHpXaEdFaHJlVQ?oc=5",
       "source": "Ouest-France",
       "pubDate": "2026-10-22T07:00:00.000Z"
-    },
-    {
-      "title": "Cybersécurité : des milliers de sites Internet mis hors ligne après la découverte de failles par l’intelligence artificielle",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPMlhTTXJiMU9PN3ZNTFVhbTBUbnBMVmVFZWZWZUoxODI2M2UyM2VuTkNlRWt1azdDQkRtUHlxRXdJc2RyUzZEeGNwWEE2Z3hJeHE5azdNM09VbXo2QVd0NVlaRElZbnFGWXRvSS1ZNURZSFdPQkUtdlJyd29QR1NiUlltcHF0S0dUS2NlWEVJNFg2N1FVcEhXYW9CdFY5RkJlNURCanJha21PVlBSQktFUDBVWTdxNGE4dTVaSWtuM0lZSkp6bXNldlAxM080eGNab0Rpd2RiNHdNRm9EczliSnVoQ1Q4a2RNbERWN2RpMzh4enBiNWJkMEF1T2dhaFBCRUxZUXhQbGFKWUtfZ0pB?oc=5",
-      "source": "Sud Ouest",
-      "pubDate": "2026-10-21T07:00:00.000Z"
-    },
-    {
-      "title": "Des milliers de sites internet mis hors ligne à cause d'une faille de sécurité repérée par l'IA",
-      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOZ3c3QXJGTkdFNnh4M2ZyUjZwTVhYaEpjenpOMDRVMDFTSmszdXlfdmRNU1pxSlRaVW9vWDRXclVkVlBSNlVUR09reDNSREFfU19YUVRHNDNPY2VXMEJBSF9DRlIwYjF5UDhkbGlPcUdWdlRfWThXekxZMHlUa2FocXAzX0pGTlZDQ0hPdFBWcEhsenNySXgzVXBWajZvNDU0YS14N0wtd2kxc3YtcnJNa1NqeEpvMU4zVHZkeXdVZXNLRFhhWjJERlBJR0VwaVhjRlFFYjAwcEF1M24xUkZWRlBCLVAwZ3FPQXZ4VWlfNldlbmllR1BPbDV6OA?oc=5",
-      "source": "France 24",
-      "pubDate": "2026-10-21T07:00:00.000Z"
-    },
-    {
-      "title": "Journée RGPD à Poitiers : cybersécurité, IA et conformité au cœur des enjeux de protection des données",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4yWTBSeDQ2YnB2YlZDRXNIVGstRDctN0JCRXV2Ymd2Y3hlQmpZUHR0bm1Bc2tCb2xtVWZGWGpKVW9Obk5JUHpYWERWVXhlX0NyX1I1MGhZem9SRnVvakE?oc=5",
-      "source": "CNIL",
-      "pubDate": "2026-10-20T07:00:00.000Z"
-    },
-    {
-      "title": "Comment trouver du travail à l’ère de l’IA ? Notre palmarès des métiers refuges face aux algorithmes",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOMXE1RnowdmNmbnFXalZ2SUlBaVJMZTBRaTZFNHJPLWhDSkVzck1yRVNKdmgyQm5wZVF0RXZQVmMxcnEtelpBbXIxb1NnRXBWY2NTbHBPYk9sVHIteEoyS25fQ05WMWZXWWxtUGNLX3lQU3BlQ2ctekdXVWVsZ1Z0SUg1MzlzbEliT1RjaFpUQjdiTm1WRkpJOTE0Y092R3d0S2tNRkI5NWhfYUh1QkhFYlZHejJtM2RlN2pyQnlBMG5DQWU0RmdmTHVzTVdES1E2YUpEd0lTdUtkcDNlM1RUOTh6TFRLQQ?oc=5",
-      "source": "Le Figaro",
-      "pubDate": "2026-10-20T07:00:00.000Z"
-    },
-    {
-      "title": "IA médicales : Galeon fait de la souveraineté une condition, pas une option",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3UzckUyMk9lMkRvZDJWODQ1cDktQ3NSOG9ZTGQ0a0sxUl9YdHprWWlzSmtfcFZCQVJXcVRxenVhdmRNSER3MU1TRmVXNFZvRGdNMTdwLXQ3SFNhS3FGYzB2UzV0Nm03UjNrMHJKVTFWM0diZ2hNVWdSa2RpVEJ0NkszUjBIMjc1clYyRExvNDJCb2RvOW1ZMTNkYnNnZUk5OXFKbQ?oc=5",
-      "source": "DSIH",
-      "pubDate": "2026-10-19T07:00:00.000Z"
     }
   ]
 }
