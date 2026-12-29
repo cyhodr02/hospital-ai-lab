@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-29T04:07:15.853Z",
+  "updatedAt": "2026-12-29T07:28:25.091Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Изменение политики PlayStation позволяет Sony использовать данные пользователей для обучения ИИ без возможности отказа",
+      "link": "https://habr.com/ru/articles/1126454/?utm_campaign=1126454&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-29T07:09:40.000Z"
+    },
+    {
+      "title": "Бизнес перестает бояться ИИ, но начинает ждать от него денег",
+      "link": "https://www.cnews.ru/news/line/2026-12-29_biznes_perestaet_boyatsya",
+      "source": "CNews",
+      "pubDate": "2026-12-29T07:07:00.000Z"
+    },
     {
       "title": "Дыхание популяции. Как мы искали скрытую кооперацию ИИ‑агентов",
       "link": "https://habr.com/ru/articles/1126406/?utm_campaign=1126406&utm_source=habrahabr&utm_medium=rss",
@@ -1789,18 +1801,6 @@
       "link": "https://3dnews.ru/1152726/chetire-shtata-ssha-podali-v-sud-na-iigigantov-trebuyut-ostanovit-razrabotku-sverhopasnih-neyrosetey",
       "source": "3DNews",
       "pubDate": "2026-12-16T15:12:00.000Z"
-    },
-    {
-      "title": "Россияне смогут бесплатно пользоваться ИИ-агентом",
-      "link": "https://www.cnews.ru/news/line/2026-12-16_rossiyane_smogut_besplatno",
-      "source": "CNews",
-      "pubDate": "2026-12-16T15:00:00.000Z"
-    },
-    {
-      "title": "OpenAI научила ИИ приспосабливать эксплойты под жертву прямо во время взлома — разумеется, ради безопасности",
-      "link": "https://3dnews.ru/1152720/openai-nauchila-ii-prisposablivat-eksployti-pod-gertvu-pryamo-vo-vremya-vzloma-razumeetsya-radi-bezopasnosti",
-      "source": "3DNews",
-      "pubDate": "2026-12-16T13:14:00.000Z"
     }
   ]
 }
