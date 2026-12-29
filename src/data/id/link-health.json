@@ -1,12 +1,12 @@
 {
-  "checkedAt": "2026-12-28T19:32:08.436Z",
-  "total": 103,
-  "ok": 102,
+  "checkedAt": "2026-12-29T19:35:44.246Z",
+  "total": 105,
+  "ok": 104,
   "unknown": 1,
   "unknownList": [
     {
-      "url": "https://doi.org/10.1038/s44360-026-00205-y",
-      "status": 503
+      "url": "https://europepmc.org/article/MED/43019552",
+      "status": 403
     }
   ],
   "dead": []
