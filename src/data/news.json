@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-29T01:57:32.342Z",
+  "updatedAt": "2026-12-29T04:08:18.929Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "상급종합병원에 쏠린 의료 AI 도입 역량, 의료격차 고착 우려",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=260210",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-29T12:34:10.000Z"
+    },
+    {
+      "title": "[AI 넥스트 ㊥] AI가 찾은 후보물질, 누가 신약으로 키울 것인가",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425144",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-29T11:58:00.000Z"
+    },
+    {
+      "title": "[정책동향] 필수의료엔 더 주고 과잉진료엔 제동…의료 대전환",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425298",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-29T11:50:00.000Z"
+    },
+    {
+      "title": "'AI 가짜의사 금지법' 적용, 불법 광고 적발 사례 나왔다",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200791",
+      "source": "의협신문",
+      "pubDate": "2026-12-29T11:31:00.000Z"
+    },
+    {
+      "title": "아론티어·KBIOHealth, AI 항체 발굴부터 평가까지 공동 기술서비스 추진",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552230",
+      "source": "약사공론",
+      "pubDate": "2026-12-29T11:00:03.000Z"
+    },
+    {
+      "title": "식약처, AI 가짜 의사·허위 광고 365건 적발…“의료기기 12건”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244196",
+      "source": "라포르시안",
+      "pubDate": "2026-12-29T10:58:00.000Z"
+    },
     {
       "title": "“예측 정확도 넘어 생존율·경제성 입증” 뷰노, 딥카스 건보 정식등재 기준점 제시",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019964",
@@ -74,7 +110,7 @@
       "source": "청년의사",
       "pubDate": "2026-12-29T06:44:28.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 2
     },
     {
       "title": "건강정보 찾는 3명 중 1명, 생성형 AI 활용…60대도 33%",
@@ -94,7 +130,7 @@
       "source": "의학신문",
       "pubDate": "2026-12-29T05:50:00.000Z",
       "popular": true,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "[의약품정책 랜덤박스] AI 시대에 대처하는 약사의 직능",
@@ -107,6 +143,18 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551923",
       "source": "약사공론",
       "pubDate": "2026-12-29T05:47:00.000Z"
+    },
+    {
+      "title": "윤진식 무협 회장 \"AI 대전환, 한국 무역에 또 한 번 도약 기회\"",
+      "link": "https://zdnet.co.kr/view/?no=20261228222947",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-29T03:00:04.000Z"
+    },
+    {
+      "title": "폴라리스AI, 웰니스 로봇 사업 진출…새안양신협에 '나무엑스' 공급",
+      "link": "https://zdnet.co.kr/view/?no=20261229111431",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-29T02:15:14.000Z"
     },
     {
       "title": "\"의사가 추천했는데\"…식약처가 잡아낸 AI 광고",
@@ -6341,54 +6389,6 @@
       "link": "https://www.khanews.com/news/articleView.html?idxno=253866",
       "source": "병원신문",
       "pubDate": "2026-12-08T06:54:00.000Z"
-    },
-    {
-      "title": "SK바이오팜, AI 헬스케어 확대…내년 뇌파 측정 웨어러블 공개",
-      "link": "https://www.mk.co.kr/news/it/12228874",
-      "source": "매일경제",
-      "pubDate": "2026-12-08T06:17:35.000Z"
-    },
-    {
-      "title": "유리 걷어내고 AI 입히고…영상 의료기기 부품 시장 새 바람",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416107",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-08T05:58:29.000Z"
-    },
-    {
-      "title": "스마트워치로 건강 측정…양구군, AI 맞춤형 건강관리",
-      "link": "https://www.yna.co.kr/view/AKR20261208124000062",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-08T05:53:15.000Z"
-    },
-    {
-      "title": "[게시판] 심평원-보건산업진흥원, 데이터·AI 업무협약",
-      "link": "https://www.yna.co.kr/view/AKR20261208116300530",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-08T05:18:48.000Z"
-    },
-    {
-      "title": "응급환자 이송부터 도로 결빙 감지까지…AI로 국민 안전 지킨다",
-      "link": "https://zdnet.co.kr/view/?no=20261208141325",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-12-08T05:13:46.000Z"
-    },
-    {
-      "title": "AI 에이전트가 공격 무기이자 표적…안랩 \"내년 보안 키워드는 'AGENT'\"",
-      "link": "https://www.newsis.com/view/NISX20261208_0003900256",
-      "source": "뉴시스",
-      "pubDate": "2026-12-08T05:12:46.000Z"
-    },
-    {
-      "title": "'K-문샷' AI 신약 협의회 출범…26개 사업 시너지 모색",
-      "link": "https://www.yna.co.kr/view/AKR20261208086400017",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-08T05:00:04.000Z"
-    },
-    {
-      "title": "폴리텍대, 인천 송도서 'AI 바이오 인재' 양성…교육센터 개관",
-      "link": "https://www.yna.co.kr/view/AKR20261208101400530",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-08T05:00:00.000Z"
     }
   ]
 }
