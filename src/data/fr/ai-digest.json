@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-29T07:32:58.898Z",
-  "source": "franceinfo·ZDNet France·Le Figaro·Le Monde·Ouest-France·Challenges·La Tribune·France 24·Sud Ouest·Libération·Numerama·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Europe 1·La Croix·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-29T11:02:16.335Z",
+  "source": "La Croix·franceinfo·ZDNet France·Le Figaro·Le Monde·Ouest-France·Challenges·La Tribune·France 24·Sud Ouest·Libération·Numerama·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Europe 1·Public Sénat·Maddyness",
   "items": [
+    {
+      "title": "Intelligence artificielle et emploi : comment la loi encadre les pratiques des recruteurs",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOGx6Q00zc01lUU9YWF9KdkRMQUtiMmxqek1LcHZnTHlYRVk1ZllnS0tCVHAwNnJ6NDJ3cWRMZk4tbzhCczlLdU9PSjMwQmFzRWprRnc1RENJRk9JVEl2akg3VHdyTVN6cWRsMGFyZ2tfcmxOanpzNXVBVDVKT2JlVFVOY1ZoVnZ5RlduTnRzamdwYU9fclFXX191Z3p4WV9Zam51czl0WDhtcVNWeEt2TU5wamxkbTdYVHJDeWhxaGZrZFl4ZFMzVTZn?oc=5",
+      "source": "La Croix",
+      "pubDate": "2026-12-29T10:28:32.000Z"
+    },
     {
       "title": "Cancer, maladies rares : comment l'intelligence artificielle acc&#xE9;l&#xE8;re la recherche de nouveaux traitements",
       "link": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/cancer-maladies-rares-comment-l-intelligence-artificielle-accelere-la-recherche-de-nouveaux-traitements_8314797.html#xtor=RSS-3-[lestitres]",
@@ -177,12 +183,6 @@
       "pubDate": "2026-12-22T07:00:08.000Z"
     },
     {
-      "title": "Manque de régulation, risque de «crise majeure»… : le scepticisme à l’égard de l’IA gagne les Américains, selon un sondage",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY055blZ2Y2pqdGlmWWhFUHJYMzNFMXFuQUpEa0NDSmdsRkhxWHZ0S3VtUmtJQUlIVUZoQl9CclFfN1prRHFzZXhvMldVTzNqSElGRTdrTm16c2tNZ00xbHlMOTVWd1Q1VVpNNkprTkktUE1odkdZQ05PSHY2UTBPaVRsbEplcWRaMkVZMHExcS1Cd3VIM0dfUG44QkxPdTIwUV9WakNaV29kSWVzc193OTN2SGdIaGM5RUJZT3ZNVWFoN2h1LUU5a005N1NRTG9Ud2VtWmxFWjMyVkVEbnlUZm9nMXlnQThNanI1OHdzSGNrb2JzTEg5WmN3?oc=5",
-      "source": "Le Figaro",
-      "pubDate": "2026-12-21T21:08:43.000Z"
-    },
-    {
       "title": "Ministères français ciblés, chaos dans les supermarchés australiens, FBI en alerte… L’IA fait-elle buguer la cybersécurité",
       "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZno1QWlldFpnNnZGaThUYm5BRjlmRXIyazlrTTZlcFRRNThnQUgtUHNDdDhKVGdzOERTXzAxMjBObWJMcWlpNjEyMnlTcFFSOEJLX3l0cmpTU0Z3WDRCRm95Q0VoS3VvZ0REZmJSUjZhNko0bXoyWHBFN0dYOG5pbWpYWGtCY25LckpGX0lyVjFZdnJCd3o1cFhhTjd0Tm9nTlRBZFhwQ0Y0bXU0RmltTFVYWXFJTXB5U2U3aDROQms4MU5IZjA0blpOdUE3VG42NU5uVlAySjJRN3pCYUJ4VDEwb1FlM3h3c2tZcnFOc1gzajRKcmp3SVJhTjNuS3U5bC1zeFdERWpiQkczeWQ4ZUxISU5keUkxcDY5ZG50UTdETWpXLTlKRGN3cjFXbXpkamxV?oc=5",
       "source": "Libération",
@@ -223,6 +223,12 @@
       "link": "https://www.zdnet.fr/actualites/satya-nadella-microsoft-lia-brise-lequilibre-de-la-cybersecurite-la-defense-doit-etre-repensee-510619.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-21T08:12:54.000Z"
+    },
+    {
+      "title": "Manque de régulation, risque de «crise majeure»… : le scepticisme à l’égard de l’IA gagne les Américains, selon un sondage",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY055blZ2Y2pqdGlmWWhFUHJYMzNFMXFuQUpEa0NDSmdsRkhxWHZ0S3VtUmtJQUlIVUZoQl9CclFfN1prRHFzZXhvMldVTzNqSElGRTdrTm16c2tNZ00xbHlMOTVWd1Q1VVpNNkprTkktUE1odkdZQ05PSHY2UTBPaVRsbEplcWRaMkVZMHExcS1Cd3VIM0dfUG44QkxPdTIwUV9WakNaV29kSWVzc193OTN2SGdIaGM5RUJZT3ZNVWFoN2h1LUU5a005N1NRTG9Ud2VtWmxFWjMyVkVEbnlUZm9nMXlnQThNanI1OHdzSGNrb2JzTEg5WmN3?oc=5",
+      "source": "Le Figaro",
+      "pubDate": "2026-12-21T08:00:00.000Z"
     },
     {
       "title": "Agents IA : 77 % des entreprises subissent des surcoûts imprévus, et presque aucune n'a de kill switch",
@@ -825,12 +831,6 @@
       "pubDate": "2026-12-03T08:12:38.000Z"
     },
     {
-      "title": "Cinq mois pour concevoir un test de cyberattaque, cinq heures pour le résoudre : l'IA surprend les experts",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTlhucVVVSU4wOXdzRUFsazZuU1Rpakt4ZzY5MVZOM0MwWEtlY0FnemNPX0NMVEV6U0tEaFNZREdnaUplb1RRSldjWFFDcEVCN2lDbFJELVVmOUdZRFJSX1RyWUFkVzI1R05MemNoNl9sYUVFUmNVUS1paXo4VUQ4T2Z6WnBPODhhYlNhQjBqVFJNZ0hqSkQxN0tyVkJOQ0twNG5oVHlhSXVDcHRibVBUWXNmM0dqbHFJU0lkaHNYZ3g3dDZ0R1NCOWxaRmdqUmNGQTVYaVZHMTBsY3c2WEkzRm1xSWsyb1F6NktCa2U1MkxaalFoM0Nz?oc=5",
-      "source": "Sciences et Avenir",
-      "pubDate": "2026-12-03T08:00:00.000Z"
-    },
-    {
       "title": "« Américaine, chinoise ou française, une IA risque toujours d’être imprévisible » : les alertes de Microsoft sur la cybersécurité",
       "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMzlxZk03MTRpMUx2eTFFcUtteFhOTlJyemtaNXBxbjBDZmF5T2xFdVB4Si1MTWJHVjk5MW5rVEhheWtOcUhTMEZzU1RoWUFma0R6ZkxDYllzYU1CWXQ3eVR4UHF2WHIxbWU5LW55bUl6Wms1d2ZLN0VMbG5MOTZybWdxX2laNkwyUENPSmZHcV9mTERnWGpSckpBeEpicEpRTVVLSVo0Yks5MGtzWHRqWENGNS1zcVA5QVlHZnYtTE50RVBVM1dRWXBrd3FzekNWSGNGNlZrcE1GUTdTVGNEUGJKMVk1RXJ3UmVkTVpfRFRPWEhIYVk2SUhiUVpUMUFuQ2JaWjZB?oc=5",
       "source": "La Tribune",
@@ -852,6 +852,12 @@
       "title": "« Il faut partir du caillou qu'on a dans la chaussure » : pour cet expert de Microsoft, les entreprises françaises prennent le problème de l'IA à l'envers",
       "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNZnpHS2JPNDdMSUtrWGNaWmhKZUVJbjVBQUJZdmswV2RReGFiRjVxTkZBNHNkYVhSOTUyZDhSdlZXNHNYWHYwRDJLeTRKeVUwV1ZMXzFRWmF5SGRxbGhGOVBXR0k5RW9PR0trZ1NpUE93SnlnQUJwUGVvQUhqbXQ1M0wyeVViekM5UTlpTzVWOVhGWktxUVBueWo3LU9ObUtCRUhtdTFPSVVxU3lfZ1hmSERLd2NONnJfQ3NmYklOYmw5em9tV3VKQ2NjdXcxUjFJcHFpTUh3MnNWTlMxX3BsYWczZmQ5N3FHZlFtMllEUEEtTXhQYWtaY2RrSVc3ajZiQUZBYTQxeUg5bDNZM3Ita1RJVTRuQUFkS0lQaVJEdDR3cm56QzJYd0ttYjNob1ZQX1BsN281elk?oc=5",
       "source": "Les Échos",
+      "pubDate": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "title": "Cinq mois pour concevoir un test de cyberattaque, cinq heures pour le résoudre : l'IA surprend les experts",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQTlhucVVVSU4wOXdzRUFsazZuU1Rpakt4ZzY5MVZOM0MwWEtlY0FnemNPX0NMVEV6U0tEaFNZREdnaUplb1RRSldjWFFDcEVCN2lDbFJELVVmOUdZRFJSX1RyWUFkVzI1R05MemNoNl9sYUVFUmNVUS1paXo4VUQ4T2Z6WnBPODhhYlNhQjBqVFJNZ0hqSkQxN0tyVkJOQ0twNG5oVHlhSXVDcHRibVBUWXNmM0dqbHFJU0lkaHNYZ3g3dDZ0R1NCOWxaRmdqUmNGQTVYaVZHMTBsY3c2WEkzRm1xSWsyb1F6NktCa2U1MkxaalFoM0Nz?oc=5",
+      "source": "Sciences et Avenir",
       "pubDate": "2026-12-03T08:00:00.000Z"
     },
     {
@@ -1407,27 +1413,27 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
-      "source": "La Croix",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
       "source": "Les Échos",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
-      "source": "Ouest-France",
+      "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
+      "source": "La Croix",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
       "title": "RH, compta… Ces métiers plombés par l’IA pour lesquels les offres d’emploi chutent",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzcyVWZFakFTUVRNMFFrUmR6WW5DQ28xMGdndGVRdWNsRjZVejlieHBWb0hTcUhwd3dpeGd5UUpWTi1rVmlvTktHMm4zZkFGc2t5b21NNXNmT0k5S3YtNld3RXZjdENtMlVQVFZ0Q0J2UFhfRm5scjVjY1RMNEpxUVMzZ1BKQmRlOVJGS2dUX2J5MEF0TmQxV2VxRms1SXVfMUltU1NHVC1ia0tNdlBJ?oc=5",
       "source": "20 Minutes",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
+      "source": "Ouest-France",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -1795,12 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWk9QQjZFT25YMUpZYVVKeVdlNmQwdXVDaDRaY3V6ZzdvOTNaTlozMzVneUFqZjJwN3pJWXlvUE1IWTlOMHBQa05GeFdJWEk1TTFxZ1M3QVRnWEFPUGxzb2N6dzBMTE1JNG5XX2dKYk5vUHJjN29pZ1ZDMW5VcHRWX1l0TUpxeGlwSVl6eUVwRkQ4Q3FDYWJKbXV2cHRNeVpCdmxpZE00Q2dVQQ?oc=5",
       "source": "Les Échos",
       "pubDate": "2026-10-13T07:00:00.000Z"
-    },
-    {
-      "title": "Comment l'intelligence artificielle menace l'emploi des jeunes",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPWjMzSjllZVhEZ014aC12YWp2d3daaTVXMmVYMkEzTFhpUjJ1NElSZmVmb0xOako5c05ENm5CNGhwaUR1VjEtRXBZdXFJaVlrZklRSTJaeGtyZ3BWdkY1cWVTMnBZNThRbmZNby1SM2RLaExtWXB5T2l1QlZ4WmEyWU9VQUVuaEp3bS1lQ1FJNmhCNVJCVXlMODhaejBXUE1JQ2F2ZHY3SFdkSXpiNWl2aDh4a0ZoVmFsZXd6S2pLQlRNbDI5MWtJTUktQ1E?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-10-09T07:00:00.000Z"
     }
   ]
 }

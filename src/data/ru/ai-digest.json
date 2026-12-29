@@ -1,7 +1,85 @@
 {
-  "updatedAt": "2026-12-29T07:28:25.091Z",
+  "updatedAt": "2026-12-29T10:57:45.566Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "2026: год ИИ‑агентов, дешёвых токенов и дорогих вопросов",
+      "link": "https://habr.com/ru/companies/bothub/articles/1126590/?utm_campaign=1126590&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-29T10:53:17.000Z"
+    },
+    {
+      "title": "ГК «Солар»: Одна уязвимость в ИИ-коде может привести к серии взломов российских компаний в 2027 году",
+      "link": "https://www.cnews.ru/news/line/2026-12-29_gk_solar_odna_uyazvimost",
+      "source": "CNews",
+      "pubDate": "2026-12-29T10:36:00.000Z"
+    },
+    {
+      "title": "[Перевод] Вкус — это система. Как его развивать и передавать ИИ-агентам",
+      "link": "https://habr.com/ru/companies/hexlet/articles/1126580/?utm_campaign=1126580&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-29T10:34:01.000Z"
+    },
+    {
+      "title": "«Диасофт» разработал ИИ-агента для аудита ИТ-систем страховых компаний на соответствие требованиям Банка России",
+      "link": "https://www.cnews.ru/news/line/2026-12-29_diasoft_razrabotal_ii-agenta",
+      "source": "CNews",
+      "pubDate": "2026-12-29T10:17:00.000Z"
+    },
+    {
+      "title": "Как я взял LLM в бизнес-аналитики и почему теперь прячу от нее гипотезы",
+      "link": "https://habr.com/ru/companies/contentai/articles/1123052/?utm_campaign=1123052&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-29T10:14:39.000Z"
+    },
+    {
+      "title": "Безопасность на «скрепках и скотче»: экс-сотрудники OpenAI и Anthropic рассказали в суде, как компании игнорируют риски ИИ",
+      "link": "https://3dnews.ru/1153218/bezopasnost-skrepkah-i-skotche-bivshie-sotrudniki-openai-i-anthropic-rasskazali-v-sude-kak-kompanii-ignoriruyut-riski-ii",
+      "source": "3DNews",
+      "pubDate": "2026-12-29T09:36:00.000Z"
+    },
+    {
+      "title": "Как ИИ-агенту найти нужную процедуру среди тысяч объектов MSSQL",
+      "link": "https://habr.com/ru/articles/1126490/?utm_campaign=1126490&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-29T08:25:34.000Z"
+    },
+    {
+      "title": "2026: когда закон наконец столкнулся с AI",
+      "link": "https://habr.com/ru/articles/1126488/?utm_campaign=1126488&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-29T08:25:09.000Z"
+    },
+    {
+      "title": "«Вы правы, можете остаться дома»: ИИ даёт опасные медицинские советы, если с ним поспорить",
+      "link": "https://3dnews.ru/1153214/vi-pravi-mogete-ostatsya-doma-ii-dayot-opasnie-meditsinskie-soveti-esli-s-nim-posporit",
+      "source": "3DNews",
+      "pubDate": "2026-12-29T08:16:00.000Z"
+    },
+    {
+      "title": "Нейросервис chad представил AI-Canvas — пространство для командной и индивидуальной работы с нейросетями в привычном интерфейсе",
+      "link": "https://www.cnews.ru/news/line/2026-12-29_nejroservis_chad_predstavil",
+      "source": "CNews",
+      "pubDate": "2026-12-29T08:02:00.000Z"
+    },
+    {
+      "title": "Российское образование переведут на суверенную нейросеть",
+      "link": "https://www.cnews.ru/news/top/2026-12-29_chernyshenko_dolozhil_putinu",
+      "source": "CNews",
+      "pubDate": "2026-12-29T07:49:00.000Z"
+    },
+    {
+      "title": "Университет «Иннополис» запатентовал ИИ-систему для диагностики рака желудка",
+      "link": "https://www.cnews.ru/news/line/2026-12-29_universitet_innopolis",
+      "source": "CNews",
+      "pubDate": "2026-12-29T07:33:00.000Z"
+    },
+    {
+      "title": "Как я делаю 3D-игру с AI-агентами. От рисунка в блокноте до сборки в Unity",
+      "link": "https://habr.com/ru/articles/1126462/?utm_campaign=1126462&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-29T07:29:31.000Z"
+    },
     {
       "title": "Изменение политики PlayStation позволяет Sony использовать данные пользователей для обучения ИИ без возможности отказа",
       "link": "https://habr.com/ru/articles/1126454/?utm_campaign=1126454&utm_source=habrahabr&utm_medium=rss",
@@ -1723,84 +1801,6 @@
       "link": "https://3dnews.ru/1152755/openai-i-anthropic-pogertvovali-bezopasnostyu-ii-radi-gonki-za-liderstvo-bivshie-sotrudniki-rasskazali-o-zakulise",
       "source": "3DNews",
       "pubDate": "2026-12-17T08:26:00.000Z"
-    },
-    {
-      "title": "«Яндекс»: Колонками и умным домом теперь можно управлять с помощью ИИ-агента",
-      "link": "https://www.cnews.ru/news/line/2026-12-17_yandeks_kolonkami_i_umnym",
-      "source": "CNews",
-      "pubDate": "2026-12-17T08:24:00.000Z"
-    },
-    {
-      "title": "Удалённый рабочий стол в 900 КБ: UDP hole punching без ретрансляции, свой STUN и доступ для ИИ-агентов через MCP",
-      "link": "https://habr.com/ru/articles/1121218/?utm_campaign=1121218&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-17T08:17:07.000Z"
-    },
-    {
-      "title": "Песочницы для ИИ-агентов в Kubernetes",
-      "link": "https://habr.com/ru/companies/ru_mts/articles/1120818/?utm_campaign=1120818&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-17T08:08:09.000Z"
-    },
-    {
-      "title": "IBS внедрила в сервис ИТ-поддержки платформу BPMSoft с ИИ-ассистентом",
-      "link": "https://www.cnews.ru/news/line/2026-12-17_ibs_vnedrila_v_servis_it-podderzhki",
-      "source": "CNews",
-      "pubDate": "2026-12-17T08:05:00.000Z"
-    },
-    {
-      "title": "Видеокарта теперь сама себе компьютер — представлена ОС для запуска ИИ-агентов прямо на GPU Nvidia",
-      "link": "https://3dnews.ru/1152751/videokarta-teper-sama-sebe-kompyuter-predstavlena-os-dlya-zapuska-iiagentov-pryamo-na-gpu-nvidia",
-      "source": "3DNews",
-      "pubDate": "2026-12-17T07:53:00.000Z"
-    },
-    {
-      "title": "Что можно отправить в ИИ из 1С: 4 способа обезопасить данные",
-      "link": "https://habr.com/ru/companies/infostart/articles/1120140/?utm_campaign=1120140&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-17T07:37:05.000Z"
-    },
-    {
-      "title": "«ДатаМайнд» выпустила MCP-сервер для работы ИИ-агентов с платформой Sigla Vision",
-      "link": "https://www.cnews.ru/news/line/2026-12-17_datamajnd_vypustila_mcp-server",
-      "source": "CNews",
-      "pubDate": "2026-12-17T07:06:00.000Z"
-    },
-    {
-      "title": "ELMA365 расширяет возможности автоматизации бизнеса с помощью ИИ-агентов",
-      "link": "https://www.cnews.ru/news/line/2026-12-17_elma365_rasshiryaet_vozmozhnosti",
-      "source": "CNews",
-      "pubDate": "2026-12-17T06:57:00.000Z"
-    },
-    {
-      "title": "Будущие ИИ-агенты не такие, какие вам кажутся",
-      "link": "https://habr.com/ru/articles/1120990/?utm_campaign=1120990&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-17T04:55:52.000Z"
-    },
-    {
-      "title": "Как устроен OpenAI Skydive и почему будущее за рилтайм агентами",
-      "link": "https://habr.com/ru/articles/1121004/?utm_campaign=1121004&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-16T21:49:38.000Z"
-    },
-    {
-      "title": "Платформа разработки ПО с ИИ: почему быстрый код не означает быстрый релиз",
-      "link": "https://habr.com/ru/companies/diasoft_company/articles/1120908/?utm_campaign=1120908&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-16T16:08:03.000Z"
-    },
-    {
-      "title": "Четыре регистра, 932 записи и один отчет. Как передать ИИ контекст конфигурации 1С",
-      "link": "https://habr.com/ru/companies/infostart/articles/1120896/?utm_campaign=1120896&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-16T16:01:03.000Z"
-    },
-    {
-      "title": "Четыре штата США подали в суд на ИИ-гигантов — требуют остановить разработку «сверхопасных» нейросетей",
-      "link": "https://3dnews.ru/1152726/chetire-shtata-ssha-podali-v-sud-na-iigigantov-trebuyut-ostanovit-razrabotku-sverhopasnih-neyrosetey",
-      "source": "3DNews",
-      "pubDate": "2026-12-16T15:12:00.000Z"
     }
   ]
 }
