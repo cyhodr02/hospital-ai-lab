@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-29T09:03:37.600Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · AI타임스 · 메디파나뉴스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
+  "updatedAt": "2026-12-29T09:59:16.849Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "신임희 대구가톨릭대 교수, 생명윤리·안전정책전문위원장 선출",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425391",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-29T18:04:04.000Z"
+    },
     {
       "title": "에자이, 중국에서 알츠하이머 치료제 ‘레켐비’ 피하주사제 출시",
       "link": "http://www.newsmp.com/news/articleView.html?idxno=260227",
@@ -92,7 +98,7 @@
       "source": "의협신문",
       "pubDate": "2026-12-29T11:31:00.000Z",
       "popular": true,
-      "rank": 6
+      "rank": 5
     },
     {
       "title": "아론티어·KBIOHealth, AI 항체 발굴부터 평가까지 공동 기술서비스 추진",
@@ -133,6 +139,12 @@
       "pubDate": "2026-12-29T09:47:18.000Z"
     },
     {
+      "title": "인하대병원, 전 직원 AI 협업체계 가동",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254886",
+      "source": "병원신문",
+      "pubDate": "2026-12-29T09:40:00.000Z"
+    },
+    {
       "title": "몸에 붙이는 패치로 방광 속 소변량 실시간 확인",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99793",
       "source": "e-의료정보",
@@ -143,6 +155,12 @@
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82131",
       "source": "히트뉴스",
       "pubDate": "2026-12-29T09:12:47.000Z"
+    },
+    {
+      "title": "아임웹-피클, AI 비서 기반 자사몰 쇼핑 연동 협력",
+      "link": "https://zdnet.co.kr/view/?no=20261229175737",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-29T08:57:37.000Z"
     },
     {
       "title": "NECA, AI 기반 혁신의료기술 22건 평가 사례집 발간",
@@ -6369,24 +6387,6 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721335",
       "source": "디지털투데이",
       "pubDate": "2026-12-08T11:57:24.000Z"
-    },
-    {
-      "title": "메가존클라우드, 아티큘레이트와 국내 사업 제휴...의사 결정 모델로 산업 특화 AI 공략",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721387",
-      "source": "디지털투데이",
-      "pubDate": "2026-12-08T11:43:45.000Z"
-    },
-    {
-      "title": "루닛, 북미 검진 판로 확대…'스코프' 동반진단 개발",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423632",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-08T11:43:27.000Z"
-    },
-    {
-      "title": "메가존클라우드, 아티큘레이트 총판 계약…의사결정 AI 공급",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218202",
-      "source": "AI타임스",
-      "pubDate": "2026-12-08T11:37:04.000Z"
     }
   ]
 }
