@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-29T06:07:56.547Z",
+  "updatedAt": "2026-12-29T09:25:55.393Z",
   "items": [
+    {
+      "title": "“의료 AI, 임상 가치 반영한 건강보험 보상 체계 필요”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244220",
+      "source": "라포르시안",
+      "pubDate": "2026-12-29T16:15:47.000Z"
+    },
+    {
+      "title": "AI로 부서 간 벽 허문다…인하대병원, 전 직원 협업 혁신",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425381",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-29T16:07:40.000Z"
+    },
+    {
+      "title": "AI 해킹에 글로벌 은행들 비상...보안 예산 '무제한' 지원까지",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218978",
+      "source": "AI타임스",
+      "pubDate": "2026-12-29T15:03:35.000Z"
+    },
     {
       "title": "퓨쳐켐, JP모건서 전립선암 신약 'FC705' 기술이전 추진",
       "link": "https://www.medipana.com/news/articleView.html?idxno=425362",
@@ -26,12 +44,24 @@
       "pubDate": "2026-12-29T08:45:00.000Z"
     },
     {
+      "title": "삼성 청년 SW·AI아카데미 출범 8년만에 취업자 1만명",
+      "link": "https://www.yna.co.kr/view/AKR20261229051900003",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-29T08:00:05.000Z"
+    },
+    {
+      "title": "삼성, SSAFY 15기 수료…누적 1만명 취업",
+      "link": "https://zdnet.co.kr/view/?no=20261229100812",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-29T08:00:01.000Z"
+    },
+    {
       "title": "AI가 의사 역할 얼마나 대체하나…의료 AI 수가 논의 핵심 쟁점",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045888",
       "source": "청년의사",
       "pubDate": "2026-12-29T06:44:28.000Z",
       "popular": true,
-      "rank": 2
+      "rank": 1
     },
     {
       "title": "이화의료아카데미ㆍ의료데이터사업단, 이화 메디컬 랄프톤 개최 外",
@@ -1870,37 +1900,7 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423407",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-04T16:37:15.000Z"
-    },
-    {
-      "title": "심평원, 의료 빅데이터 'AX 전환' 모색…의료AI·산업화 활용 확대",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541253",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-12-04T16:00:44.000Z"
-    },
-    {
-      "title": "간호사·행정직원이 AI로 업무용 앱 21개 개발…한양대병원 '현장 혁신'",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541246",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-12-04T13:01:50.000Z"
-    },
-    {
-      "title": "AI로 신약개발 비용 줄이면 약값도 내려갈까…제약산업에 던진 질문",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423386",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-04T12:17:01.000Z"
-    },
-    {
-      "title": "고대의료원, ‘AI·데이터 기반 차세대 의료’ 특별 세미나 개최",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018108",
-      "source": "의학신문",
-      "pubDate": "2026-12-04T11:37:17.000Z"
-    },
-    {
-      "title": "한양대병원, 간호사·행정직원 등 바이브 코딩으로 업무용 앱 21개 개발...업무에 적용",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243274",
-      "source": "라포르시안",
-      "pubDate": "2026-12-04T11:06:00.000Z"
     }
   ],
-  "source": "청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 보건복지부 · 디지털투데이 · AI타임스"
+  "source": "청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 보건복지부 · 디지털투데이 · AI타임스 · 연합뉴스"
 }
