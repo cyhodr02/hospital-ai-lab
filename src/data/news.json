@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-29T04:08:18.929Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-29T05:57:29.692Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "의료 AI 6개 유형별 의료기술평가 근거 제시...정식등재 연계 가능성 주목",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019990",
+      "source": "의학신문",
+      "pubDate": "2026-12-29T14:13:57.000Z"
+    },
+    {
+      "title": "퓨쳐켐, JP모건서 전립선암 신약 'FC705' 기술이전 추진",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425362",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-29T13:49:51.000Z"
+    },
+    {
+      "title": "아버지 나눔 이은 삼남매, 창원한마음병원에 1천만원 기부",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019978",
+      "source": "의학신문",
+      "pubDate": "2026-12-29T13:18:54.000Z"
+    },
     {
       "title": "상급종합병원에 쏠린 의료 AI 도입 역량, 의료격차 고착 우려",
       "link": "http://www.newsmp.com/news/articleView.html?idxno=260210",
@@ -130,7 +148,7 @@
       "source": "의학신문",
       "pubDate": "2026-12-29T05:50:00.000Z",
       "popular": true,
-      "rank": 6
+      "rank": 4
     },
     {
       "title": "[의약품정책 랜덤박스] AI 시대에 대처하는 약사의 직능",
@@ -143,6 +161,12 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551923",
       "source": "약사공론",
       "pubDate": "2026-12-29T05:47:00.000Z"
+    },
+    {
+      "title": "피클, 아임웹과 연동…“AI 비서로 자사몰서 간편한 쇼핑”",
+      "link": "https://www.mk.co.kr/news/it/12245023",
+      "source": "매일경제",
+      "pubDate": "2026-12-29T05:36:42.000Z"
     },
     {
       "title": "윤진식 무협 회장 \"AI 대전환, 한국 무역에 또 한 번 도약 기회\"",
@@ -218,7 +242,7 @@
       "source": "의협신문",
       "pubDate": "2026-12-28T18:58:00.000Z",
       "popular": true,
-      "rank": 2
+      "rank": 1
     },
     {
       "title": "\"2027년 한의약 발전 체감하는 실질적 변화 만들겠다\"",
@@ -380,7 +404,9 @@
       "title": "퍼즐에이아이, 美 종합병원과 의료 음성인식 솔루션 공급계약",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244143",
       "source": "라포르시안",
-      "pubDate": "2026-12-28T11:11:26.000Z"
+      "pubDate": "2026-12-28T11:11:26.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "을지대 제14대 총장에 박준영 이사장 선임…개교 60주년 맞아 AI 혁신 가속",
@@ -6361,34 +6387,6 @@
       "link": "https://zdnet.co.kr/view/?no=20261208170511",
       "source": "ZDNet Korea",
       "pubDate": "2026-12-08T08:05:30.000Z"
-    },
-    {
-      "title": "전남대병원, AI 디지털 노화산업 실증연구지원센터 구축 나서",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253886",
-      "source": "병원신문",
-      "pubDate": "2026-12-08T07:58:00.000Z",
-      "popular": true,
-      "rank": 3
-    },
-    {
-      "title": "의료정보학회, 의료AI·디지털헬스 스타트업 투자 연계 지원",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253883",
-      "source": "병원신문",
-      "pubDate": "2026-12-08T07:44:00.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "국민 의료정보 안전하게 지킨다, 민관 모여 의료기관 정보보호 강화 방안 본격 논의",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1492835&act=view",
-      "source": "보건복지부",
-      "pubDate": "2026-12-08T07:24:00.000Z"
-    },
-    {
-      "title": "진흥원·심평원, 데이터·AI 분야 업무협약 체결",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253866",
-      "source": "병원신문",
-      "pubDate": "2026-12-08T06:54:00.000Z"
     }
   ]
 }
