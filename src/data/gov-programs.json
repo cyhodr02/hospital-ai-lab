@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-28T07:25:35.512Z",
+  "updatedAt": "2026-12-29T05:00:37.317Z",
   "items": [
+    {
+      "title": "2027년 달라지는 복지제도 반영을 위한 사회보장정보시스템 연도전환 실시",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493362&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-29T03:05:00.000Z",
+      "summary": ""
+    },
     {
       "title": "2027년도 혁신의료기기 시범보급 지원사업 참여기관 모집 공고(~2.5, 13:00)",
       "link": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=10&no1=943&linkId=48958550&menuId=MENU01108&maxIndex=00489585509998&minIndex=00489519469998&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=&continent=&country=",
@@ -274,5 +281,6 @@
       "summary": "",
       "pubDate": "2026-11-29T15:00:00.000Z"
     }
-  ]
+  ],
+  "source": "보건복지부"
 }
