@@ -1,0 +1,116 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SUPABASE_URL, SUPABASE_ANON_KEY, CONTACT_EMAIL, withBase } from '../utils/site';
+import { CONSENT_VERSION } from '../../supabase/functions/_shared/morning.mjs';
+---
+<BaseLayout title="아침의 시선 무료 구독" description="매일 아침 읽는 두 쪽의 데일리뉴스. 이메일로 무료 구독하세요." noindex>
+  <div class="morning container" data-endpoint={`${SUPABASE_URL}/functions/v1/morning-subscribe`} data-key={SUPABASE_ANON_KEY} data-version={CONSENT_VERSION}>
+    <p class="eyebrow">하루를 여는 두 쪽</p>
+    <h1>아침의 시선</h1>
+    <p class="lead">이메일로 만나는 무료 데일리뉴스</p>
+    <p>부산 날씨와 생활 속 작은 실천, 스포츠·경제·사회·세계·과학 소식을 PDF 두 쪽에 담습니다.</p>
+    <p>매일 오전 7시(한국시간)부터 순서대로 발송합니다. 검증을 마치지 못한 날에는 발송을 쉽니다. 메일 도착 시각은 수신 서비스에 따라 늦어질 수 있습니다.</p>
+    <section class="card" aria-labelledby="signup-title">
+      <h2 id="signup-title">이메일 하나로 신청하세요</h2>
+      <p>회원가입이나 비밀번호는 필요 없습니다. 확인 메일의 버튼을 누르면 구독이 시작됩니다.</p>
+      <p id="service-status" role="status">구독 서비스 연결을 확인하고 있습니다.</p>
+      <form id="morning-form" hidden>
+        <label for="morning-email">이메일 주소</label>
+        <input id="morning-email" name="email" type="email" autocomplete="email" placeholder="name@example.com" maxlength="254" required />
+        <input class="hp" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <label class="check"><input type="checkbox" name="agree" required /><span>[필수] 만 14세 이상이며, 아침의 시선 구독을 위한 이메일 수집·이용에 동의합니다.</span></label>
+        <p class="small">수집 항목: 이메일, 동의·확인 일시 및 동의 문구 버전. 목적: 구독 확인, 매일 뉴스 발송, 수신거부 처리. 구독 목록은 해지 즉시 삭제하며 미확인 신청은 7일 경과 후 정기 정리합니다. 발송 기록은 최대 30일 보관합니다. 동의를 거부할 수 있으며, 거부하면 이메일 구독만 이용할 수 없습니다.</p>
+        <label class="check"><input type="checkbox" name="transfer" required /><span>[필수] 아래 내용을 읽었으며 이메일 발송에 필요한 개인정보의 미국 이전에 별도로 동의합니다.</span></label>
+        <details>
+          <summary>이메일 발송·국외 이전 안내</summary>
+          <p class="small">이전받는 자: Plus Five Five, Inc.(Resend), support@resend.com. 국가: 미국. 항목: 수신 이메일 주소, 메일 내용, 발송 상태. 목적: 구독 확인 및 뉴스 발송. 시기·방법: 메일 발송 시 암호화 통신으로 전송. 이메일·로그는 30일 보관하며 백업은 추가 7일 남을 수 있습니다. 해지 후에도 이미 보낸 메일의 제공업체 기록은 해당 보존 기간까지 남습니다. 계정 종료 시 잔여 고객 자료는 최대 90일 내 삭제됩니다. 신청하지 않거나 메일의 수신거부 링크로 이후 이전을 중단할 수 있으며, 이 경우 이메일 구독이 종료됩니다.</p>
+          <p class="small">구독 목록은 기존 Supabase 프로젝트에 보관합니다. 데이터 저장 지역 및 위탁 계약 확인 후 서비스를 개시합니다. <a href="https://resend.com/security/gdpr" rel="noopener noreferrer" target="_blank">발송업체 보관 정책</a> · <a href={withBase('/privacy/')}>사이트 개인정보 처리방침</a></p>
+        </details>
+        <button type="submit">무료 구독 신청</button>
+      </form>
+      <div id="token-action" hidden><button id="token-button" type="button"></button></div>
+      <p id="form-result" role="status" aria-live="polite"></p>
+      <noscript>구독 신청에는 자바스크립트가 필요합니다. 아래 문의 이메일로 도움을 요청할 수 있습니다.</noscript>
+    </section>
+    <section class="principles">
+      <h2>어떻게 만드나요?</h2>
+      <ul>
+        <li>원문을 열어 날짜와 사실을 확인하고, 원문 링크를 함께 제공합니다.</li>
+        <li>기사 문장·사진을 옮기지 않고 확인한 사실을 바탕으로 직접 작성합니다.</li>
+        <li>편집 의견은 사실 보도와 구분합니다. 개별 의료·법률·투자 판단을 대신하지 않습니다.</li>
+        <li>오류 제보를 받으면 확인 후 수정하며, 검수가 끝나지 않은 자료는 보내지 않습니다.</li>
+      </ul>
+      <p>언제든 메일 하단에서 해지할 수 있습니다. 기존 홈페이지 회원가입·새 글 알림과 별개이며, 다른 구독자를 자동 등록하지 않습니다.</p>
+      <p>문의·정정·개인정보 요청: <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a></p>
+    </section>
+  </div>
+</BaseLayout>
+<script>
+  const page = document.querySelector<HTMLElement>('.morning')!;
+  const status = document.getElementById('service-status')!;
+  const result = document.getElementById('form-result')!;
+  const form = document.getElementById('morning-form') as HTMLFormElement;
+  const params = new URLSearchParams(location.search);
+  const token = params.get('confirm') ?? params.get('stop');
+  const action = params.has('confirm') ? 'confirm' : 'unsubscribe';
+  // Remove bearer tokens from address bar/history; no analytics/ads on this noindex page.
+  if (token) history.replaceState(null, '', location.pathname);
+  async function api(body?: unknown) {
+    const response = await fetch(page.dataset.endpoint!, {
+      method: body ? 'POST' : 'GET', signal: AbortSignal.timeout(15000),
+      headers: { apikey: page.dataset.key!, Authorization: `Bearer ${page.dataset.key}`, ...(body ? { 'Content-Type': 'application/json' } : {}) },
+      ...(body ? { body: JSON.stringify(body) } : {}),
+    });
+    if (!response.ok) throw new Error(String(response.status));
+    return response.json();
+  }
+  if (token) {
+    status.textContent = action === 'confirm' ? '버튼을 눌러 이메일 주소를 확인해 주세요.' : '버튼을 누르면 구독이 해지되고 구독 목록에서 이메일 주소가 삭제됩니다.';
+    document.getElementById('token-action')!.hidden = false;
+    const button = document.getElementById('token-button') as HTMLButtonElement;
+    button.textContent = action === 'confirm' ? '구독 확인' : '무료 구독 해지';
+    button.addEventListener('click', async () => {
+      button.disabled = true;
+      try {
+        await api({ action, token });
+        result.textContent = action === 'confirm' ? '구독이 시작됐습니다. 다음 발송부터 보내드립니다.' : '구독을 해지했습니다.';
+        button.hidden = true;
+      } catch {
+        result.textContent = '처리하지 못했습니다. 확인 링크는 7일간 유효합니다. 다시 신청하거나 문의해 주세요.';
+        button.disabled = false;
+      }
+    });
+  } else {
+    api().then(value => {
+      if (!value.enabled) throw new Error('not ready');
+      status.textContent = '무료 구독을 신청할 수 있습니다.';
+      form.hidden = false;
+    }).catch(() => { status.textContent = '이메일 발송 서비스를 준비 중입니다. 아직 구독을 접수하지 않습니다.'; });
+  }
+  form.addEventListener('submit', async event => {
+    event.preventDefault();
+    const data = new FormData(form);
+    const button = form.querySelector('button')!;
+    button.disabled = true;
+    result.textContent = '신청을 처리하고 있습니다…';
+    try {
+      await api({ action: 'subscribe', email: data.get('email'), agree: data.has('agree'), transfer: data.has('transfer'), website: data.get('website'), version: page.dataset.version });
+      result.textContent = '신청을 접수했습니다. 새 신청은 확인 메일의 버튼을 눌러 완료해 주세요. 이미 구독 중이거나 최근 신청한 주소에는 확인 메일을 다시 보내지 않습니다. 스팸함도 확인해 주세요.';
+      form.reset();
+    } catch { result.textContent = '현재 신청을 처리하지 못했습니다. 잠시 후 다시 시도해 주세요.'; }
+    button.disabled = false;
+  });
+</script>
+<style>
+  .morning { max-width: 44rem; padding-block: 3rem; }
+  h1 { font-size: clamp(2.2rem, 6vw, 3.5rem); margin: .2rem 0; color: #a84600; }
+  .eyebrow { color: #a84600; letter-spacing: .12em; font-weight: 700; }
+  .lead { font-size: 1.3rem; } p, li { line-height: 1.8; }
+  .card { background: #fffaf4; color: #262626; border: 1px solid #e3c8ad; padding: clamp(1rem, 4vw, 2rem); border-radius: 16px; margin-block: 2rem; }
+  h2 { font-size: 1.3rem; } input[type=email] { display: block; width: 100%; box-sizing: border-box; padding: .8rem; margin: .5rem 0 1rem; border: 1px solid #897b70; border-radius: 8px; font: inherit; }
+  .check { display: flex; gap: .6rem; align-items: flex-start; margin-top: 1.2rem; }
+  .check input { margin-top: .4rem; } .small { font-size: .88rem; }
+  button { padding: .85rem 1.4rem; margin-top: 1.2rem; background: #a84600; color: white; border: 0; border-radius: 8px; font: inherit; font-weight: 700; cursor: pointer; }
+  button:disabled { opacity: .6; cursor: wait; } .hp { position: absolute; left: -9999px; } summary { cursor: pointer; margin-top: .7rem; }
+  #form-result { font-weight: 600; } .principles { margin-top: 2rem; }
+</style>
