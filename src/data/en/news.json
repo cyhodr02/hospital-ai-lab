@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-29T13:41:24.561Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · Radiology Business · TechCrunch · MedCity News · NEJM AI · The Guardian",
+  "updatedAt": "2026-12-29T15:27:44.871Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · NEJM AI · Radiology Business · The Guardian",
   "items": [
+    {
+      "title": "From Epic to the VA: 7 things Larry Ellison said about EHRs in 2026",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/from-epic-to-the-va-7-things-larry-ellison-said-about-ehrs-in-2026/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-29T15:25:50.000Z"
+    },
+    {
+      "title": "Artex: 10 things to know about the AI hacking tool behind the Orlando Health attack",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/artex-10-things-to-know-about-the-ai-hacking-tool-behind-the-orlando-health-attack/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-29T15:23:30.000Z"
+    },
+    {
+      "title": "10 Epic updates in 30 days",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/10-epic-updates-in-30-days-5/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-29T14:53:44.000Z"
+    },
     {
       "title": "Four Clinical Trial Trends Heading into 2027: Execution Modernization, Site Capacity, ICH E6(R3), and AI ROI",
       "link": "https://hitconsultant.net/2026/12/29/clinical-trial-execution-trends-2027-trialblazer-surpass-ich-e6-r3-ai/",
