@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T22:44:32.336Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-29T23:45:10.108Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 라포르시안 · e-의료정보 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
     {
       "title": "신약개발 기간 늘고 성공률 하락···제약바이오 'AI 대전환' 속도",
@@ -13,6 +13,12 @@
       "link": "http://www.newsmp.com/news/articleView.html?idxno=260231",
       "source": "의약뉴스",
       "pubDate": "2026-12-30T05:55:00.000Z"
+    },
+    {
+      "title": "[단독]루닛, 미군 진출한다…\"의료AI 야전병원 공급\"",
+      "link": "https://www.newsis.com/view/NISX20261229_0003928072",
+      "source": "뉴시스",
+      "pubDate": "2026-12-29T23:01:00.000Z"
     },
     {
       "title": "중동전쟁에 주사기 수급비상…생성형AI 첫 허가[식약처 결산③]",
@@ -336,7 +342,7 @@
       "source": "병원신문",
       "pubDate": "2026-12-28T23:27:00.000Z",
       "popular": true,
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "진학사 캐치, 실무형 AI 검사 도입처 확대…대학 교육·기업 채용 활용",
@@ -6389,14 +6395,6 @@
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81473",
       "source": "히트뉴스",
       "pubDate": "2026-12-08T13:49:52.000Z"
-    },
-    {
-      "title": "엔비디아, 중국과 맺은 '비밀 협정'…딥시크 AI 개발에도 영향",
-      "link": "https://www.aitimes.com/news/articleView.html?idxno=218210",
-      "source": "AI타임스",
-      "pubDate": "2026-12-08T13:48:18.000Z",
-      "popular": true,
-      "rank": 10
     }
   ]
 }
