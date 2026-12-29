@@ -16,6 +16,15 @@ https://resend.com/domains 에서 기존 도메인 등록 여부를 확인합니
 
 ## 3. 함수 배포
 
+대시보드로 설치할 때는 **Edge Functions → Deploy a new function → Via Editor**에서 다음 단일 파일을 각각 index.ts에 붙여 넣습니다. 이 파일은 공유 코드를 포함한 자동 생성본이므로 다른 파일을 추가할 필요가 없습니다.
+
+| 함수 이름 | 붙여 넣을 파일 |
+| --- | --- |
+| `morning-subscribe` | [morning-subscribe.ts](../supabase/editor/morning-subscribe.ts) |
+| `morning-dispatch` | [morning-dispatch.ts](../supabase/editor/morning-dispatch.ts) |
+
+배포 설정의 **Verify JWT**는 이 두 함수만 끕니다. 일간 발송 함수는 별도의 MORNING_JOB_SECRET 검증을 수행합니다. 기존 회원 함수의 설정은 바꾸지 않습니다. 원본 코드 수정 시 `bash scripts/morning/bundle.sh`로 단일 파일도 다시 만듭니다.
+
 Supabase 클라우드 CLI/연결된 개발 환경에서 다음 두 함수를 배포합니다(사용자 PC 상시 실행 불필요).
 
 ```sh
@@ -23,7 +32,7 @@ supabase functions deploy morning-subscribe --project-ref qasjbbkegjqilrqylvdb -
 supabase functions deploy morning-dispatch --project-ref qasjbbkegjqilrqylvdb --no-verify-jwt
 ```
 
-공개 구독 함수는 이메일 확인·명시적 동의·총량 제한으로 접수를 제어합니다. 발송 함수는 자체 `MORNING_JOB_SECRET` Bearer 인증을 반드시 검사합니다. 두 함수가 가져오는 `_shared` 파일도 함께 배포해야 합니다. 대시보드 편집기를 쓰면 단일 index.ts만 붙이지 말고 해당 공유 파일까지 추가합니다.
+공개 구독 함수는 이메일 확인·명시적 동의·총량 제한으로 접수를 제어합니다. 발송 함수는 자체 `MORNING_JOB_SECRET` Bearer 인증을 반드시 검사합니다. CLI를 쓰면 `_shared` 파일도 함께 배포됩니다.
 
 Edge Functions → Secrets:
 

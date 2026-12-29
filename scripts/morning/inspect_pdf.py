@@ -12,11 +12,17 @@ for page in r.pages:
     assert len((page.extract_text() or '').strip()) > 100, 'Text extraction failed'
     for item in page.get('/Annots', []):
         a = item.get_object().get('/A', {})
+        if hasattr(a, 'get_object'):
+            a = a.get_object()
         if a.get('/S') == '/URI':
             uri = str(a.get('/URI', ''))
             assert uri.startswith('https://'), 'Invalid source link'
             links.append(uri)
-    for ref in page['/Resources'].get('/Font', {}).values():
+    resources = page['/Resources'].get_object()
+    font_map = resources.get('/Font', {})
+    if hasattr(font_map, 'get_object'):
+        font_map = font_map.get_object()
+    for ref in font_map.values():
         font = ref.get_object()
         name = str(font.get('/BaseFont', ''))
         if 'Pretendard' in name:
