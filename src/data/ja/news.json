@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T08:09:35.761Z",
-  "source": "CBnews・厚生労働省・デジタル庁 · CBnews · 日経クロステック · GIGAZINE · デジタル庁 · ITmedia · 厚生労働省",
+  "updatedAt": "2026-12-29T22:17:15.245Z",
+  "source": "CBnews・厚生労働省・デジタル庁",
   "items": [
     {
       "title": "[ITmedia News] 海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む",
@@ -486,18 +486,6 @@
       "link": "https://www.mhlw.go.jp/stf/newpage_77699.html",
       "source": "厚生労働省",
       "pubDate": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "title": "参天製薬がCopilot導入1年で4000のAIエージェントを生んだ「現場主導」の仕組み",
-      "link": "https://monoist.itmedia.co.jp/mn/articles/2611/30/news033.html",
-      "source": "ITmedia",
-      "pubDate": "2026-11-29T21:30:00.000Z"
-    },
-    {
-      "title": "川崎重工のフィジカルAIロボ戦略 2軸で分析、ファナック・トヨタとの違い",
-      "link": "https://xtech.nikkei.com/atcl/nxt/mag/nmc/18/00011/00378/",
-      "source": "日経クロステック",
-      "pubDate": "2026-11-29T20:00:00.000Z"
     }
   ]
 }
