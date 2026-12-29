@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-29T05:57:29.692Z",
+  "updatedAt": "2026-12-29T07:30:00.138Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "고객 대신 환불·해지 요청하는 AI...인간 상담원은 더 바빠졌다",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=218982",
+      "source": "AI타임스",
+      "pubDate": "2026-12-29T16:27:11.000Z"
+    },
+    {
+      "title": "“의료 AI, 임상 가치 반영한 건강보험 보상 체계 필요”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244220",
+      "source": "라포르시안",
+      "pubDate": "2026-12-29T16:15:47.000Z"
+    },
+    {
+      "title": "AI로 부서 간 벽 허문다…인하대병원, 전 직원 협업 혁신",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425381",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-29T16:07:40.000Z"
+    },
     {
       "title": "의료 AI 6개 유형별 의료기술평가 근거 제시...정식등재 연계 가능성 주목",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019990",
@@ -27,6 +45,12 @@
       "pubDate": "2026-12-29T12:34:10.000Z"
     },
     {
+      "title": "AI 가짜 의사 내세운 온라인 광고 365건 적발",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552260",
+      "source": "약사공론",
+      "pubDate": "2026-12-29T12:31:58.000Z"
+    },
+    {
       "title": "[AI 넥스트 ㊥] AI가 찾은 후보물질, 누가 신약으로 키울 것인가",
       "link": "https://www.medipana.com/news/articleView.html?idxno=425144",
       "source": "메디파나뉴스",
@@ -42,7 +66,9 @@
       "title": "'AI 가짜의사 금지법' 적용, 불법 광고 적발 사례 나왔다",
       "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200791",
       "source": "의협신문",
-      "pubDate": "2026-12-29T11:31:00.000Z"
+      "pubDate": "2026-12-29T11:31:00.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "아론티어·KBIOHealth, AI 항체 발굴부터 평가까지 공동 기술서비스 추진",
@@ -128,13 +154,25 @@
       "source": "청년의사",
       "pubDate": "2026-12-29T06:44:28.000Z",
       "popular": true,
-      "rank": 2
+      "rank": 1
+    },
+    {
+      "title": "AI로 만든 가짜 의사 광고 주의…식약처 365건 적발",
+      "link": "https://www.mk.co.kr/news/it/12245081",
+      "source": "매일경제",
+      "pubDate": "2026-12-29T06:35:51.000Z"
     },
     {
       "title": "건강정보 찾는 3명 중 1명, 생성형 AI 활용…60대도 33%",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045887",
       "source": "청년의사",
       "pubDate": "2026-12-29T06:25:32.000Z"
+    },
+    {
+      "title": "[인기검색TOP5] 노타, 바이오니아, 한화시스템, 엔키화이트햇, 서전기전",
+      "link": "https://www.mk.co.kr/news/stock/12245063",
+      "source": "매일경제",
+      "pubDate": "2026-12-29T06:22:49.000Z"
     },
     {
       "title": "의료 AI의 '두 번째 계곡'…건강보험 정식등재의 난제",
@@ -148,7 +186,7 @@
       "source": "의학신문",
       "pubDate": "2026-12-29T05:50:00.000Z",
       "popular": true,
-      "rank": 4
+      "rank": 3
     },
     {
       "title": "[의약품정책 랜덤박스] AI 시대에 대처하는 약사의 직능",
@@ -167,6 +205,12 @@
       "link": "https://www.mk.co.kr/news/it/12245023",
       "source": "매일경제",
       "pubDate": "2026-12-29T05:36:42.000Z"
+    },
+    {
+      "title": "폴라리스오피스, AI 해킹 위협 대응…금융권 계정 보안 사업 확대",
+      "link": "https://zdnet.co.kr/view/?no=20261229141710",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-29T05:17:10.000Z"
     },
     {
       "title": "윤진식 무협 회장 \"AI 대전환, 한국 무역에 또 한 번 도약 기회\"",
@@ -6341,52 +6385,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423625",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-08T10:37:24.000Z"
-    },
-    {
-      "title": "K-헬스미래추진단, 캐나다와 AI 기반 보건의료 난제 해결 나서",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018340",
-      "source": "의학신문",
-      "pubDate": "2026-12-08T10:27:10.000Z"
-    },
-    {
-      "title": "씨어스, 웨어러블 심전도 분석 ‘모비케어’ 호주 TGA 허가 획득",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243384",
-      "source": "라포르시안",
-      "pubDate": "2026-12-08T10:15:54.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "AI A to Z…\"기초부터 연구 활용까지\"",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200470",
-      "source": "의협신문",
-      "pubDate": "2026-12-08T09:41:00.000Z"
-    },
-    {
-      "title": "심평원·보건산업진흥원, 보건의료 데이터·AI 업무협약 체결",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253896",
-      "source": "병원신문",
-      "pubDate": "2026-12-08T09:31:00.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "스페클립스, '700만불 수출의 탑' 수상",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423602",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-08T08:37:19.000Z"
-    },
-    {
-      "title": "AI 시대 약사의 경쟁력은 무엇인가…美 약사회가 내다본 미래",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423596",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-08T08:12:14.000Z"
-    },
-    {
-      "title": "공장 AX 진단부터 AI 기업 매칭까지…코오롱베니트, '엑시드' 출시",
-      "link": "https://zdnet.co.kr/view/?no=20261208170511",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-12-08T08:05:30.000Z"
     }
   ]
 }
