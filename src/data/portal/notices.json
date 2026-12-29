@@ -1,6 +1,30 @@
 {
- "updatedAt": "2026-12-29T08:27:41.022Z",
+ "updatedAt": "2026-12-29T11:15:32.179Z",
  "items": [
+  {
+   "id": "m1493380",
+   "src": "mohw",
+   "area": "건강보험·수가",
+   "no": "고시 제2026-295호",
+   "title": "「약제의 결정 및 조정 기준」 일부개정고시(제2026-295호) 안내",
+   "date": "2026-12-29",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493380"
+  },
+  {
+   "id": "m1493379",
+   "src": "mohw",
+   "area": "의료·인력",
+   "no": "",
+   "title": "지역사회 일차의료 혁신 시범사업 운영지침 개정",
+   "date": "2026-12-29",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493379"
+  },
   {
    "id": "m1493376",
    "src": "mohw",
@@ -276,6 +300,18 @@
    "sum": "",
    "tel": "",
    "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=2&mtgMtrRegSno=0001"
+  },
+  {
+   "id": "h20261228-1-0008",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-279호",
+   "title": "소아에 대한 진찰료 가산 시 야간 또는 공휴일에 대한 진찰료 중복 가산여부",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=1&mtgMtrRegSno=0008"
   },
   {
    "id": "h20261228-1-0007",
