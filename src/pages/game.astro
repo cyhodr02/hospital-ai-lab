@@ -2,6 +2,7 @@
 // '알림 정리 대결' — 연구소 자체 제작 2인 대결 퍼즐(2026-12-27). 외부 게임의 이름·화면·블록·음악을 쓰지 않는다.
 // 점수·기록은 어디에도 저장하거나 보내지 않는다.
 import BaseLayout from '../layouts/BaseLayout.astro';
+import GameTabs from '../components/GameTabs.astro';
 ---
 
 <BaseLayout
@@ -10,6 +11,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 >
   <div class="container nq">
     <h1>알림 정리 대결</h1>
+    <GameTabs current="/game/" />
     <p>
       알림 카드가 계속 쌓입니다. <strong>맨 아래 카드</strong>와 같은 모양의 버튼을 눌러 치우세요.
       다섯 번 연속으로 맞히면 상대에게 카드 두 장이 넘어갑니다. 카드가 10장을 넘으면 지고,

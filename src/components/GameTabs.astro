@@ -1,0 +1,19 @@
+---
+// 게임 페이지 사이를 오가는 줄
+const { current } = Astro.props;
+const games = [
+  ['/game/', '알림 정리 대결'],
+  ['/game/reversi/', '리버시'],
+  ['/game/sudoku/', '스도쿠'],
+];
+---
+
+<nav class="game-tabs" aria-label="게임 고르기">
+  {games.map(([href, label]) => <a href={href} aria-current={href === current ? 'page' : undefined}>{label}</a>)}
+</nav>
+
+<style>
+  .game-tabs { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 1rem 0; }
+  .game-tabs a { padding: 0.4rem 0.9rem; border: 1px solid rgba(128, 128, 128, 0.5); border-radius: 999px; text-decoration: none; }
+  .game-tabs a[aria-current] { background: #1f5f8b; border-color: #1f5f8b; color: #fff; }
+</style>

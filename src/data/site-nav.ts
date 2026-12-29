@@ -65,7 +65,17 @@ export const siteNav: SiteNavItem[] = [
     ],
   },
   { href: '/proposals/', label: '신사업 기획안', desc: '병원 신사업 기획안을 인포그래픽으로 공유' },
-  { href: '/game/', label: '게임', desc: '쌓이는 알림을 분류하며 겨루는 1분 30초 대결 퍼즐' },
+  {
+    href: '',
+    group: true,
+    label: '게임',
+    desc: '',
+    children: [
+      { href: '/game/', label: '알림 정리 대결', desc: '쌓이는 알림을 분류하며 겨루는 1분 30초 대결 퍼즐' },
+      { href: '/game/reversi/', label: '리버시', desc: '돌을 끼워 뒤집는 판 놀이, 컴퓨터 또는 옆 사람과' },
+      { href: '/game/sudoku/', label: '스도쿠', desc: '1부터 9까지 채우는 숫자 퍼즐, 세 단계' },
+    ],
+  },
   { href: '/flights/', label: '비행기 지도', desc: '도시를 고르면 그 도시 공항 출발·도착편만 지도에 표시' },
   {
     href: '/portal/',
