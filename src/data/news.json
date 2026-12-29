@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-29T20:53:03.702Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-29T21:50:31.500Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "신약개발 기간 늘고 성공률 하락···제약바이오 'AI 대전환' 속도",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416612",
+      "source": "메디칼업저버",
+      "pubDate": "2026-12-30T06:08:08.000Z"
+    },
+    {
+      "title": "약물알레르기 처방지원 전국 확대, 관건은 병원별 AI 서버 통합",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=260231",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-30T05:55:00.000Z"
+    },
+    {
+      "title": "중동전쟁에 주사기 수급비상…생성형AI 첫 허가[식약처 결산③]",
+      "link": "https://www.newsis.com/view/NISX20261229_0003928323",
+      "source": "뉴시스",
+      "pubDate": "2026-12-29T21:33:00.000Z"
+    },
+    {
+      "title": "\"AI활용 가짜의사 광고 철퇴\"…어떤 이슈 있었나[식약처 결산②]",
+      "link": "https://www.newsis.com/view/NISX20261229_0003928266",
+      "source": "뉴시스",
+      "pubDate": "2026-12-29T21:32:00.000Z"
+    },
     {
       "title": "광고 삭제로 안 끝난다 온라인 의료기기 불법광고 정조준",
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172778",
@@ -64,7 +88,7 @@
       "source": "의학신문",
       "pubDate": "2026-12-29T14:13:57.000Z",
       "popular": true,
-      "rank": 10
+      "rank": 4
     },
     {
       "title": "퓨쳐켐, JP모건서 전립선암 신약 'FC705' 기술이전 추진",
@@ -88,7 +112,9 @@
       "title": "AI 가짜 의사 내세운 온라인 광고 365건 적발",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552260",
       "source": "약사공론",
-      "pubDate": "2026-12-29T12:31:58.000Z"
+      "pubDate": "2026-12-29T12:31:58.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "[AI 넥스트 ㊥] AI가 찾은 후보물질, 누가 신약으로 키울 것인가",
@@ -108,7 +134,7 @@
       "source": "의협신문",
       "pubDate": "2026-12-29T11:31:00.000Z",
       "popular": true,
-      "rank": 5
+      "rank": 3
     },
     {
       "title": "아론티어·KBIOHealth, AI 항체 발굴부터 평가까지 공동 기술서비스 추진",
@@ -128,7 +154,7 @@
       "source": "의학신문",
       "pubDate": "2026-12-29T10:48:15.000Z",
       "popular": true,
-      "rank": 9
+      "rank": 5
     },
     {
       "title": "AI 가짜 의사 내세운 불법 광고 '여전'",
@@ -168,7 +194,9 @@
       "title": "뉴로비비, AI로 신약 후보물질 심장독성 걸러낸다",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82131",
       "source": "히트뉴스",
-      "pubDate": "2026-12-29T09:12:47.000Z"
+      "pubDate": "2026-12-29T09:12:47.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "아임웹-피클, AI 비서 기반 자사몰 쇼핑 연동 협력",
@@ -6369,36 +6397,6 @@
       "pubDate": "2026-12-08T13:48:18.000Z",
       "popular": true,
       "rank": 10
-    },
-    {
-      "title": "보건의료 국가시험 부정행위 제재 강화 입법 잇따라",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200481",
-      "source": "의협신문",
-      "pubDate": "2026-12-08T12:21:00.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "AI 써본 약사 10명 중 9명…약국서 가장 도움 된 업무는?",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550944",
-      "source": "약사공론",
-      "pubDate": "2026-12-08T12:03:00.000Z",
-      "popular": true,
-      "rank": 1
-    },
-    {
-      "title": "미 흉부 CT 평가·분석 AI 승인",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018128",
-      "source": "의학신문",
-      "pubDate": "2026-12-08T12:00:00.000Z"
-    },
-    {
-      "title": "의료정보학회, 의료 AI·디지털 헬스 스타트업 사업화 지원",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243402",
-      "source": "라포르시안",
-      "pubDate": "2026-12-08T11:59:52.000Z",
-      "popular": true,
-      "rank": 4
     }
   ]
 }
