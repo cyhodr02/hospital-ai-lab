@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-28T23:49:14.258Z",
+  "updatedAt": "2026-12-29T01:57:32.342Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 한국경제 · ZDNet Korea · 메디파나뉴스 · AI타임스 · 뉴시스 · 디지털투데이 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "“예측 정확도 넘어 생존율·경제성 입증” 뷰노, 딥카스 건보 정식등재 기준점 제시",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019964",
+      "source": "의학신문",
+      "pubDate": "2026-12-29T10:48:15.000Z"
+    },
+    {
+      "title": "AI 가짜 의사 내세운 불법 광고 '여전'",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019949",
+      "source": "의학신문",
+      "pubDate": "2026-12-29T10:40:20.000Z"
+    },
+    {
+      "title": "닥터포헤어, 美 세포라서 두피진단 서비스 확대",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019941",
+      "source": "의학신문",
+      "pubDate": "2026-12-29T10:10:11.000Z"
+    },
+    {
+      "title": "히츠-써모 피셔, AI 기반 '자율실험실' 국내 사업화 추진",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425322",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-29T09:47:18.000Z"
+    },
+    {
+      "title": "몸에 붙이는 패치로 방광 속 소변량 실시간 확인",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99793",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-29T09:14:54.000Z"
+    },
+    {
+      "title": "뉴로비비, AI로 신약 후보물질 심장독성 걸러낸다",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82131",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-29T09:12:47.000Z"
+    },
+    {
+      "title": "NECA, AI 기반 혁신의료기술 22건 평가 사례집 발간",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244178",
+      "source": "라포르시안",
+      "pubDate": "2026-12-29T08:53:13.000Z"
+    },
+    {
+      "title": "한국보건복지인재원, 적극행정·혁신 성과대회 개최",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425312",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-29T08:52:13.000Z"
+    },
+    {
+      "title": "전북대병원 , 의료 AI·첨단 의료기술 기술매칭데이 개최",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244177",
+      "source": "라포르시안",
+      "pubDate": "2026-12-29T08:45:00.000Z"
+    },
     {
       "title": "한미사이언스 투자사, 췌장암 치료기기 세계 첫 허가",
       "link": "https://www.medipana.com/news/articleView.html?idxno=425304",
@@ -18,7 +72,9 @@
       "title": "AI가 의사 역할 얼마나 대체하나…의료 AI 수가 논의 핵심 쟁점",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045888",
       "source": "청년의사",
-      "pubDate": "2026-12-29T06:44:28.000Z"
+      "pubDate": "2026-12-29T06:44:28.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "건강정보 찾는 3명 중 1명, 생성형 AI 활용…60대도 33%",
@@ -36,7 +92,9 @@
       "title": "의료 AI 건보 정식등재 ‘내년 1분기’ 윤곽…복지부, 항목·기관 성과보상 ‘투트랙’",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019909",
       "source": "의학신문",
-      "pubDate": "2026-12-29T05:50:00.000Z"
+      "pubDate": "2026-12-29T05:50:00.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "[의약품정책 랜덤박스] AI 시대에 대처하는 약사의 직능",
@@ -49,6 +107,18 @@
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551923",
       "source": "약사공론",
       "pubDate": "2026-12-29T05:47:00.000Z"
+    },
+    {
+      "title": "\"의사가 추천했는데\"…식약처가 잡아낸 AI 광고",
+      "link": "https://www.newsis.com/view/NISX20261229_0003927165",
+      "source": "뉴시스",
+      "pubDate": "2026-12-29T01:21:52.000Z"
+    },
+    {
+      "title": "'비뇨기과 원장' 추천이라더니 가짜 의사…AI 광고 무더기 적발",
+      "link": "https://www.yna.co.kr/view/AKR20261229058700017",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-29T01:14:09.000Z"
     },
     {
       "title": "의료 AI 혁신의료기술 평가 사례 한눈에",
@@ -100,7 +170,7 @@
       "source": "의협신문",
       "pubDate": "2026-12-28T18:58:00.000Z",
       "popular": true,
-      "rank": 3
+      "rank": 2
     },
     {
       "title": "\"2027년 한의약 발전 체감하는 실질적 변화 만들겠다\"",
@@ -308,7 +378,9 @@
       "title": "피플앤드테크놀러지, 질병청 표창 수상…“감염병 대응 AI 성과”",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244123",
       "source": "라포르시안",
-      "pubDate": "2026-12-28T09:56:11.000Z"
+      "pubDate": "2026-12-28T09:56:11.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "을지대 제14대 총장에 박준영 이사장 선임",
@@ -6317,74 +6389,6 @@
       "link": "https://www.yna.co.kr/view/AKR20261208101400530",
       "source": "연합뉴스",
       "pubDate": "2026-12-08T05:00:00.000Z"
-    },
-    {
-      "title": "AI로 혁신신약 개발 앞당긴다…'K-문샷' 26개 연구사업 역량 결집",
-      "link": "https://www.newsis.com/view/NISX20261208_0003899972",
-      "source": "뉴시스",
-      "pubDate": "2026-12-08T05:00:00.000Z"
-    },
-    {
-      "title": "소프트프릭, AI 모델 프라이버시 진단 특허 5건 등록",
-      "link": "https://zdnet.co.kr/view/?no=20261208130729",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-12-08T04:07:29.000Z"
-    },
-    {
-      "title": "동아ST, 도우와 디지털헬스 AI 솔루션 독점판매계약 체결",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253840",
-      "source": "병원신문",
-      "pubDate": "2026-12-08T03:01:00.000Z"
-    },
-    {
-      "title": "“병원 망하든지 매출 10% 내놓든지”…환자 볼모잡는 악성해킹 기승",
-      "link": "https://www.mk.co.kr/news/society/12228637",
-      "source": "매일경제",
-      "pubDate": "2026-12-08T03:00:00.000Z"
-    },
-    {
-      "title": "씨어스 모비케어 호주 허가…현지 병원 공급 준비",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172411",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-08T00:37:52.000Z"
-    },
-    {
-      "title": "순천향대천안병원, 전공의 대상 AI 워크숍 개최",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253820",
-      "source": "병원신문",
-      "pubDate": "2026-12-08T00:08:00.000Z"
-    },
-    {
-      "title": "가천대 길병원, 백령도 찾아 AI 만성질환 협진 플랫폼 구축",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253816",
-      "source": "병원신문",
-      "pubDate": "2026-12-08T00:01:00.000Z"
-    },
-    {
-      "title": "AI 악용 보건의료인 국시 부정행위…외부 조력자까지 제재 추진",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423589",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-07T20:44:41.000Z"
-    },
-    {
-      "title": "[12월 7일 병원·의료소식] 한양대구리병원, 가천대 길병원, 고려대 안암병원, 인하대병원, 국제성모병원, 명지병원, 국립암센터",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99405",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-07T20:21:44.000Z",
-      "popular": true,
-      "rank": 1
-    },
-    {
-      "title": "AI라는 이름만으론 부족하다…헬스케어 기업가치의 재편",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423586",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-07T20:16:28.000Z"
-    },
-    {
-      "title": "AI 신약개발 손잡은 K-제약…결국 승부는 '신약의 권리'",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423585",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-07T20:07:03.000Z"
     }
   ]
 }
