@@ -181,5 +181,12 @@
     "sources": [
       "https://www.cnil.fr/fr/securite-encadrer-la-maintenance-et-la-fin-de-vie-des-materiels-et-logiciels"
     ]
+  },
+  {
+    "question": "Peut-on garder les sauvegardes sur le même système que les données ?",
+    "answer": "La CNIL le déconseille si elles n’y sont pas isolées, car un rançongiciel pourrait toucher à la fois les données et les copies. Sa fiche « Sécurité : Sauvegarder » (14 mars 2024) demande au moins une sauvegarde sur un site géographiquement distinct et au moins une hors ligne, ainsi que des tests réguliers de restauration. Pour un outil d’IA, demandez au fournisseur où sont ses copies. Il s’agit d’une information générale, pas d’un conseil juridique.",
+    "sources": [
+      "https://www.cnil.fr/fr/securite-sauvegarder"
+    ]
   }
 ]

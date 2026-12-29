@@ -183,5 +183,12 @@
     "sources": [
       "https://assets.hpra.ie/data/docs/default-source/external-guidance-document/sur-g0054-guide-to-verifying-device-compliance-information-v1.pdf?sfvrsn=c7ca4745_10"
     ]
+  },
+  {
+    "question": "Is taking backups enough to meet the GDPR security measures?",
+    "answer": "Not on its own, going by the Data Protection Commission’s data security guidance. Its indicative list under GDPR Articles 25 and 32 includes the ability to restore availability and access to personal data in a timely manner after an incident, and a process for regularly testing and evaluating security measures. Ask when a restore was last tried, including for data held by an AI vendor. This is general information, not legal advice.",
+    "sources": [
+      "https://www.dataprotection.ie/en/organisations/know-your-obligations/data-security-guidance"
+    ]
   }
 ]

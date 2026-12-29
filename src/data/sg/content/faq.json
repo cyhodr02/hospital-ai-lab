@@ -171,5 +171,12 @@
     "sources": [
       "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
     ]
+  },
+  {
+    "question": "Can a remote software upgrade count as a field safety corrective action?",
+    "answer": "Yes. HSA’s list of what a field safety corrective action includes covers upgrading software used with a medical device, including an upgrade carried out by remote access. Ask your supplier to say in writing whether an update is such an action, and check that its Field Safety Notice reaches the staff who use the device, not only the purchasing contact. This is general information, not legal or regulatory advice.",
+    "sources": [
+      "https://www.hsa.gov.sg/medical-devices/advertisement-post-market-surveillance-and-safety-monitoring/field-safety-corrective-action/when-to-report/"
+    ]
   }
 ]

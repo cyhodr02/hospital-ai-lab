@@ -202,5 +202,12 @@
     "sources": [
       "https://lawphil.net/statutes/repacts/ra2010/ra_9994_2010.html"
     ]
+  },
+  {
+    "question": "Puwede bang itanong ng pasyente kung sino ang tumanggap ng datos niya?",
+    "answer": "Oo. Sa Sec. 16(c) ng RA 10173, may karapatan ang data subject, kapag hiniling niya, sa makatwirang access sa pangalan at address ng mga tumanggap ng personal information at sa mga dahilan ng pagbibigay nito sa kanila. May mga eksepsiyon sa Sec. 19. Maghanda ng listahan ng mga tumatanggap, kasama ang AI vendor kung mayroon. Pangkalahatang impormasyon ito at hindi legal advice.",
+    "sources": [
+      "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
+    ]
   }
 ]

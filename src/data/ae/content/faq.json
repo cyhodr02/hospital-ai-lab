@@ -183,5 +183,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Data-Sharing-Integration-and-Interoperability-Standard.ashx"
     ]
+  },
+  {
+    "question": "If the receiving team can read Malaffi, do we still need a direct handover?",
+    "answer": "For maternal and neonatal care in Abu Dhabi, yes. The DoH Midwifery Standard of Care (December 2026) says handovers must be communicated directly to a suitably qualified receiving professional, supported by written or electronic records (clause 3.3.3.2). Malaffi supports but does not replace direct clinical handover, and critical information must be communicated directly (clause 3.3.3.3). Other services should check their own rules. This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/231226Midwifery-Standard-of-Carefor-publication.ashx"
+    ]
   }
 ]
