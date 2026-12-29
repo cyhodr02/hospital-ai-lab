@@ -1,9 +1,15 @@
 {
-  "updatedAt": "2026-12-28T22:49:54.777Z",
+  "updatedAt": "2026-12-29T04:07:15.853Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
     {
-      "title": "ИИ-стоматолог финал MVP. Часть 4: шесть моделей, реальные снимки Genoray и пределы повторного обучения",
+      "title": "Дыхание популяции. Как мы искали скрытую кооперацию ИИ‑агентов",
+      "link": "https://habr.com/ru/articles/1126406/?utm_campaign=1126406&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-28T22:56:14.000Z"
+    },
+    {
+      "title": "ИИ‑стоматолог финал MVP. Часть 4: шесть моделей, реальные снимки Genoray и пределы повторного обучения",
       "link": "https://habr.com/ru/articles/1126376/?utm_campaign=1126376&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-28T21:10:12.000Z"
@@ -1795,12 +1801,6 @@
       "link": "https://3dnews.ru/1152720/openai-nauchila-ii-prisposablivat-eksployti-pod-gertvu-pryamo-vo-vremya-vzloma-razumeetsya-radi-bezopasnosti",
       "source": "3DNews",
       "pubDate": "2026-12-16T13:14:00.000Z"
-    },
-    {
-      "title": "ИИ научился заметать следы — исследование показало, как нейросети скрываются от систем контроля",
-      "link": "https://3dnews.ru/1152719/ii-nauchilsya-zametat-sledi-issledovanie-pokazalo-kak-neyroseti-skrivayutsya-ot-sistem-kontrolya",
-      "source": "3DNews",
-      "pubDate": "2026-12-16T12:32:00.000Z"
     }
   ]
 }

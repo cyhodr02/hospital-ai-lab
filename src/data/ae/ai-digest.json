@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:51:05.618Z",
+  "updatedAt": "2026-12-29T04:08:27.634Z",
   "source": "Arab News·The National·Gulf News·Khaleej Times·Emirates 24|7·Tahawul Tech·Gulf Business·Fast Company Middle East·Zawya·Arabian Business·Tbreak UAE·WAM·Gulf Today",
   "items": [
     {
@@ -10,7 +10,7 @@
     },
     {
       "title": "China says stronger US chip and AI export laws would be 'detrimental' to bilateral ties",
-      "link": "https://www.thenationalnews.com/future/technology/2026/12/28/china-chip-export-laws-trump-taiwan/",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/28/china-trump-taiwan-ai/",
       "source": "The National",
       "pubDate": "2026-12-28T19:07:32.000Z"
     },
@@ -99,6 +99,12 @@
       "pubDate": "2026-12-25T09:09:42.000Z"
     },
     {
+      "title": "AI threats, quantum risks: du and Huawei team up to bolster UAE’s cyber defences",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUzVUSU5DUUlDRVA4QWx5WHU4TFE2bk12cWtTLUNleFd1NW5YcUwxRUVSYU01YUJTMmVJaEZHOUpJS291ejNxa0VWUGdJbzZSRUFzVGR1TG9haGxtSVB3Y3JRSkRreDZ2VmxHU3FGZUI0c2l3RHpfbDdEUy01d3NWR3hLaHVzeUpYNjN1NTRIeGNMOUtUZmhqT2NzUXgwV0Qzb0RUNGVuQ2M2ajR6SzRueGxtWkdxaUtvWTEw?oc=5",
+      "source": "Gulf Business",
+      "pubDate": "2026-12-25T07:27:42.000Z"
+    },
+    {
       "title": "UAE technology trends 2027: AI, cybersecurity and digital transformation",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZU1FZlBWSFRyZzZGM1lIRXktakpLbWl4dV8xUlFabThBVXBBU0xfcGFoak1QSHVGX0pzRU5NbEZBLWJuaTVZS0lCWnpPTEFYUzN1TEdocHp2VURJTmFweE9yaGwtejZMdmw0SjNqbjd5dmhkR0tVTms1V3p4aVJ0TGNMWXFhNHcxTnBOcF9EMEFjOG0zUXctS2NzaGN4NUhUUDl6Q3d0WlU2bDZjMmt1ZGVhS2dVN3Q0TTBHczBTbVZ1UUhE0gHMAUFVX3lxTE9kbVVlUVRYUWVmamxvbEIzYWlmWl9XVGdrSUVpbHJrSTNTREIwODhfZl93UEZvYm1uNGlMUlZrbmlhX2hNbVlNemxPckJZUGNfX3VZcTdfQXQ0SHpXQ1p6cm0wN0J3U1lrZjZ3REtkdkJyZXp3U01jYzRTeEdmYXFTcmZfb05MS2YzZEdxUDFaMm0zZTZCUk9ZbGtpMk5OV3NmQWY3MlVxMV96Z2RWTzdKV0d6RUc3YzVNdXhnT2NYQWlhUHNOQWZlOVNoYw?oc=5",
       "source": "Khaleej Times",
@@ -121,12 +127,6 @@
       "link": "https://www.tahawultech.com/news/bridging-uaes-ai-skills-gap-for-agentic-enterprises-in-2027/",
       "source": "Tahawul Tech",
       "pubDate": "2026-12-24T14:22:27.000Z"
-    },
-    {
-      "title": "AI threats, quantum risks: du and Huawei team up to bolster UAE’s cyber defences",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOckhBdVFPX3BxZmFYczRZbHE4OF9NRy1BYUhvazcxWmI5VHc1QjRkVlFYUklDb2gyeWxJSHhLcFpvT1ByNTkxcW5Xd2JjSVVPcWhjR3JVV1dvQkF3OXlHeXVlOGszaGlqcVJybkNvR2Z2SzdLY2RXYUZNd1JiRERJZ2ZqNWVwdW4wRHhlVVpZVTdfR0h2NVpobW1aNWplMzlGN29xVmRLc0tGNjZEclk4dXliczNDWXptemdLRVJR?oc=5",
-      "source": "Gulf Business",
-      "pubDate": "2026-12-24T13:59:59.000Z"
     },
     {
       "title": "AI agent-driven cyberattacks will become commonplace in 2027, Kaspersky warns",
@@ -477,12 +477,6 @@
       "pubDate": "2026-12-15T14:40:39.000Z"
     },
     {
-      "title": "Which are the jobs that come in the AI line of fire?",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObExVd3lVcWVyYXptaXItbE5pRURKSnlTa0xpY2NucHBKUnJkZ1cyYUtnM3pEMXJsMERJdjlGaVdmX0R4WmxXM2wxY0pxT1dWLVR5RnlUcGFKMlhlOHY1elFHdlVIQTRnNEtiVEtkaUlVZTVwYi1GRmw4THFNcXh1YmZwTWdWYjJRdmZMeXRjMGtaWVXSAZsBQVVfeXFMTVJXUExreTNza04wcVlRdlhXV05JQlJocjVkRFI3UXkybDRBWW1pdmtOWXVhT2lLbUtwUWs2bF9STHM5N3VTSHJoRE83WXowN0JaVmJ3c1dkWmp5djB2LU16emFXQmtGbC1vV0hHMGpWTXJtbXBZeG9OTTVFazZfUVBnMzdPb29UejEwYmlLSDFscG01RGhWMl9zVmc?oc=5",
-      "source": "Khaleej Times",
-      "pubDate": "2026-12-15T14:12:51.000Z"
-    },
-    {
       "title": "The change-masters of AI governance",
       "link": "https://www.tahawultech.com/features/the-change-masters-of-ai-governance/",
       "source": "Tahawul Tech",
@@ -499,6 +493,12 @@
       "link": "https://www.khaleejtimes.com/business/tech/apple-delays-some-ai-smartwatch-features-privacy-concerns",
       "source": "Khaleej Times",
       "pubDate": "2026-12-15T08:42:11.000Z"
+    },
+    {
+      "title": "Which are the jobs that come in the AI line of fire?",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObExVd3lVcWVyYXptaXItbE5pRURKSnlTa0xpY2NucHBKUnJkZ1cyYUtnM3pEMXJsMERJdjlGaVdmX0R4WmxXM2wxY0pxT1dWLVR5RnlUcGFKMlhlOHY1elFHdlVIQTRnNEtiVEtkaUlVZTVwYi1GRmw4THFNcXh1YmZwTWdWYjJRdmZMeXRjMGtaWVXSAZsBQVVfeXFMTVJXUExreTNza04wcVlRdlhXV05JQlJocjVkRFI3UXkybDRBWW1pdmtOWXVhT2lLbUtwUWs2bF9STHM5N3VTSHJoRE83WXowN0JaVmJ3c1dkWmp5djB2LU16emFXQmtGbC1vV0hHMGpWTXJtbXBZeG9OTTVFazZfUVBnMzdPb29UejEwYmlLSDFscG01RGhWMl9zVmc?oc=5",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-15T08:00:00.000Z"
     },
     {
       "title": "UK PM Burnham pledges AI safety to be G20 ‘urgent priority’ in 2027",
@@ -1155,15 +1155,15 @@
       "pubDate": "2026-12-06T08:00:00.000Z"
     },
     {
-      "title": "UAE jobs: AI vacancies surge 86% as overall job advertisements fall 10%",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2xZU29MM0phSnhiUWxzYUtfb0k2TVVuUThudWhDcWxTdzRzNEVWSlg1VWkyR2tyQ1ZmRzF6U2NFOFdraUdNbWhGdTg1ZEJCNU13MVdzcXBTQlYya1ZuOHVmU1FESm1abTBUT3pQdjNIWFhEVmlFTkN5aDdWdHoxbHJKY1otQ3Q3LVJmUkkzZ3NIY3JMSDVpaDFKLVZEbDBJZGY2b0xKamwzTHl1RXc?oc=5",
-      "source": "Arabian Business",
-      "pubDate": "2026-12-06T08:00:00.000Z"
-    },
-    {
       "title": "Will AI replace IT jobs? Infosys founder Narayana Murthy has advice for firms",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlY3d3lkRkc3T3hpZFFPM3pnSjI5UndRUlRrS3YyNU5MNXJZS2FzV2NLYTUyNy1xdzVUb2phdTFHaVhlNWxnYldxY3hkNzFHQmdlM2F3WjdZOF9ydVJaYlI5QjRwOG1kZXg5NGVfZTNmUmFGYjRuaUIxWmp5SVNseDA5VzNrV2tmLS1ZSDZkeThzNi02X0Nkak5Td1JIbkxUMmRxSTJqRDlfbmxWelJlUDBpZURuUmxkRnhkNtIBzAFBVV95cUxPOFQ5MTZDbmpPSnlDNGtCZ2JaWDRkSkNfZTFHaWFROWhRNjlCdUNOS2NESE1NVVpGX092YVFHQm5FZFBGSjUwRWhOTjRDNnMwUFFRSnJlQmRZdnVtNnRwT1hoYnNZTFV3dVNQbGVzV2prZktzTjhEclY0dFJBcWZuc0hMRmZNRGRNSXl5dUljemFmbm5vdmtaN3JyQVA4aVlfeHlHNUVuZU1xeHBCS1NIWmR4T2Fsa1Y1SHFPa3dSWlE3VVFBcEZOMzMzZFg?oc=5",
       "source": "Gulf News",
+      "pubDate": "2026-12-06T08:00:00.000Z"
+    },
+    {
+      "title": "UAE jobs: AI vacancies surge 86% as overall job advertisements fall 10%",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2xZU29MM0phSnhiUWxzYUtfb0k2TVVuUThudWhDcWxTdzRzNEVWSlg1VWkyR2tyQ1ZmRzF6U2NFOFdraUdNbWhGdTg1ZEJCNU13MVdzcXBTQlYya1ZuOHVmU1FESm1abTBUT3pQdjNIWFhEVmlFTkN5aDdWdHoxbHJKY1otQ3Q3LVJmUkkzZ3NIY3JMSDVpaDFKLVZEbDBJZGY2b0xKamwzTHl1RXc?oc=5",
+      "source": "Arabian Business",
       "pubDate": "2026-12-06T08:00:00.000Z"
     },
     {

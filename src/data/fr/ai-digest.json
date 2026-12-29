@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-28T22:52:12.860Z",
+  "updatedAt": "2026-12-29T04:09:36.274Z",
   "source": "ZDNet France·Le Figaro·Le Monde·Ouest-France·franceinfo·Challenges·La Tribune·France 24·Sud Ouest·Libération·Numerama·Les Échos·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Sciences et Avenir·Europe 1·La Croix·Public Sénat·Maddyness",
   "items": [
     {
@@ -687,6 +687,12 @@
       "pubDate": "2026-12-07T08:00:00.000Z"
     },
     {
+      "title": "ENQUETE. L'intelligence artificielle gère désormais les cyberattaques quasiment en autonomie, \"avec un pirate qui la regarde travailler\"",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQcWplOHVvWVlYMEVMUll6S3A5VURNckZpaVEtUUFzOWRnN1pZaGlpYlRHOW5Ra0tSRTlhMnlPazg1Y3V1X1hRUHJWWk02QTBMc2ZzZFM3SVlkOUhDX0lrUi0wWGlENEh3QzZWaV9QQnByZkdqVUo2N202Z2luY0swNUd6aThscFkyd3RvWVNFOU4yQ0FXODZNRnkzNWJ4WkpPaHJIYjV1eHppRVhIemEyZVdMZ05RM1VxcWdMMkRPNGF3UHl2Nnl4aE5aTXBKOFdBcUloUl9BZXE1Q0xaTmY4T1Z2UGt4dGRVU3BJOUpJcHpFaEFvX3Bubm9yQk1QQWRNdERNLXNOMlR4RzdNUDhoblktaVU2Tjh5UTg2RzA3aG90RUl3RFNaVml2U1VPODg?oc=5",
+      "source": "franceinfo",
+      "pubDate": "2026-12-07T08:00:00.000Z"
+    },
+    {
       "title": "Cybersécurité : l'Otan prend «très au sérieux» les menaces liées à l'IA, assure le chef de l'Alliance",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbkZZVExpdXRqZG1NYm10dDFWNXZ2Yl9JUElOcnZVODFiZy15MVFfbGZyZlpfdXcwN3hObS1VTWFCUHo4NDRpbFRkSWJrNDdtSGN5Y2hiT0VTc2VHUDJJN2oxNnNCa1ZheU9Ram9rY01WS3VPZFh5VlNpWWp2bU1PaTNzNE1nLThTdHhjUERNeXlRajJUaldOc1RCRHhMZXFjOXJlcTc3TmlxWnNuZTlkcUdtcFRua0doU1hKT3o4eWVjX2JRM2FJZHViOTZOclN4dkw3bDVB?oc=5",
       "source": "Le Figaro",
@@ -747,15 +753,15 @@
       "pubDate": "2026-12-04T09:50:09.000Z"
     },
     {
-      "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXFuM1NmWTl3WDktVmFnSnQ5Wi12dVNoS0VIeWc2UnJfM3c4OGxaUGl6T0JVTnhRbHJPRkRucHRnb0huVEJfdW5fWkRkdlVaV0tOX05rWWQ1YXRSQ0wxNGR5eWJOa1JmUVVyZHdpLW5yVHY4YjdGTEg0T0dheGVjMWFmd1JBTG9hUGFLbVdVUFVMU1hfT1kxekttdldDN0RmWEtuTm5qZVlvWjY30gGyAUFVX3lxTE9ocVhtc3NCSXlVRWRiQnBObjlGODlPZzdPMTBIVW1SZTAtUUtkdUs0Y3A1MmtaX3A3aGlnaGFlcmxpSmxZV2NuYkhBZXNBYmJIaEh4NGxiRUdGNUpiamVmOF95OU4zeGtGSXh0azJWLTNWLXhIMFNma3l1RjBWWDdTTjBETkN1ZlF0Rk1ESERNd192bmxkaFlEbG51TzNXbEk0VGxRUDJTODFOai1yN2tUWHc?oc=5",
-      "source": "Silicon.fr",
-      "pubDate": "2026-12-04T08:00:00.000Z"
-    },
-    {
       "title": "La cybersécurité en danger face à l'IA",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUNhQ3E2S3QtaEQtUF9UV3FFSGswNzF6Q0FBSVJ1dDRlRFA0eDNqaHRKQU5PNlRKZkpaVkF5YVpmbS1lUGFiR3U4RGE3Q1JrYzg5OElGUGdFWWU5TnRMY3owRkF2YVNqZWhFU0dSakZFQVFyVzBFSUswZ09peVI0dzhQS1BtQ2h2X1ZMRXNFNmljREY4ZWlfNTdZVUpfMWxHem44aUpoZmdrLTVSbC12bHJn?oc=5",
       "source": "franceinfo",
+      "pubDate": "2026-12-04T08:00:00.000Z"
+    },
+    {
+      "title": "Cybersécurité : l’État répartit 200 millions € sur l’IA et le post-quantique",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNOXFuM1NmWTl3WDktVmFnSnQ5Wi12dVNoS0VIeWc2UnJfM3c4OGxaUGl6T0JVTnhRbHJPRkRucHRnb0huVEJfdW5fWkRkdlVaV0tOX05rWWQ1YXRSQ0wxNGR5eWJOa1JmUVVyZHdpLW5yVHY4YjdGTEg0T0dheGVjMWFmd1JBTG9hUGFLbVdVUFVMU1hfT1kxekttdldDN0RmWEtuTm5qZVlvWjY30gGyAUFVX3lxTE9ocVhtc3NCSXlVRWRiQnBObjlGODlPZzdPMTBIVW1SZTAtUUtkdUs0Y3A1MmtaX3A3aGlnaGFlcmxpSmxZV2NuYkhBZXNBYmJIaEh4NGxiRUdGNUpiamVmOF95OU4zeGtGSXh0azJWLTNWLXhIMFNma3l1RjBWWDdTTjBETkN1ZlF0Rk1ESERNd192bmxkaFlEbG51TzNXbEk0VGxRUDJTODFOai1yN2tUWHc?oc=5",
+      "source": "Silicon.fr",
       "pubDate": "2026-12-04T08:00:00.000Z"
     },
     {
@@ -1401,12 +1407,6 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "RH, compta… Ces métiers plombés par l’IA pour lesquels les offres d’emploi chutent",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzcyVWZFakFTUVRNMFFrUmR6WW5DQ28xMGdndGVRdWNsRjZVejlieHBWb0hTcUhwd3dpeGd5UUpWTi1rVmlvTktHMm4zZkFGc2t5b21NNXNmT0k5S3YtNld3RXZjdENtMlVQVFZ0Q0J2UFhfRm5scjVjY1RMNEpxUVMzZ1BKQmRlOVJGS2dUX2J5MEF0TmQxV2VxRms1SXVfMUltU1NHVC1ia0tNdlBJ?oc=5",
-      "source": "20 Minutes",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
       "source": "La Croix",
@@ -1416,6 +1416,12 @@
       "title": "« Fragilisés », « augmentés », « peu touchés »… L’impact de l’IA évalué par 16 000 employeurs pour France Travail",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQZlNHVzNOdEstN1BJM2FCMXBYWmZsQkRIdDlxdUt4dFJZV25vdmlFWE5Fc2dHQzZ2ZW1Gcm9jVHFlUHEzNlhhYjVuQlpjTWo1YUxUZTJSTzNYeHJCTzJWRXN0TnQyNVJYQnJfWWM0SUJUcmxwSDFXOHdpelRGMWRkcVlEOXpIUXlZWkFvOFFQVi1lVjR0R2xxTDFqUW9JRnFRdzA5anZOLTlYLUI1cTZpM3g4cThUOWFUZ1BjRVhMNFhkYVlSLVVfRE83Zm5oSkxfMkhjZnlNTEVQZWRRUkE1VTV6YTJVZmpwN2JnLUZ2bjZQai00OGhielFINVRqN3c5R3RlZkFiNnE?oc=5",
       "source": "Ouest-France",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "RH, compta… Ces métiers plombés par l’IA pour lesquels les offres d’emploi chutent",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVzcyVWZFakFTUVRNMFFrUmR6WW5DQ28xMGdndGVRdWNsRjZVejlieHBWb0hTcUhwd3dpeGd5UUpWTi1rVmlvTktHMm4zZkFGc2t5b21NNXNmT0k5S3YtNld3RXZjdENtMlVQVFZ0Q0J2UFhfRm5scjVjY1RMNEpxUVMzZ1BKQmRlOVJGS2dUX2J5MEF0TmQxV2VxRms1SXVfMUltU1NHVC1ia0tNdlBJ?oc=5",
+      "source": "20 Minutes",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -1794,12 +1800,6 @@
       "title": "Les mythes de l’IA et de la tech – Debunk #5 : « L'IA en entreprise, c'est l'IA générative »",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ReV9PbTE0NVlUbmtHRWdSSk45Q1BLYzdVVFNLVGpmdnhYWGdoRHNmYTR0eDV6YjNJZ0hMdUh0Nl9qUHF0amxHM1N0Q2I?oc=5",
       "source": "Maddyness",
-      "pubDate": "2026-10-08T07:00:00.000Z"
-    },
-    {
-      "title": "Près de 30% d’embauche en moins dans les métiers les plus exposés : cette étude confirme que l’intelligence artificielle a fait basculer l’emploi des jeunes",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNMmhqNmJlU0hPT3JwR3J3U2hQNmE4WFhFUm5WclI1TlZJWVB6SmNnRUJpUjhFel9PRVRscnkydFduSHFsaWtUTElRX3lnbXZfS3VFTWs4VjQxRWx6WndnYUpCczhaSU0wbE11b0NYYlVIVmlxNVFENno3aERtc3h6bEFpM1ZobFJmdjYwRWJBZTBibGIzSG1faGlhUE1fUC1YaG9PNmlRVS11RVlSMmk4T1dpbGxBZjlrVkdNM3JGV3lKME1rX09Pc1dOb2ZmalVnSGRfQmFlZXdWdnJFNXhOcjFFQi1xN0t4YmVVVnBHQnRlTG9ScEhhZTJBN3JqSEhJZVI5Y3ljcXozQ05Fd2ZjaWV1M2RKVUdYV0x0RFVYdFlNXzNObHQteEhQenhxU0U?oc=5",
-      "source": "Le Figaro",
       "pubDate": "2026-10-08T07:00:00.000Z"
     }
   ]

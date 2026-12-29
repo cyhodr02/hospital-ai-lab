@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-28T22:50:22.514Z",
+  "updatedAt": "2026-12-29T04:07:41.300Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "HIPMI: Perkembangan AI momentum pacu pertumbuhan ekonomi",
+      "link": "https://www.antaranews.com/berita/5940842/hipmi-perkembangan-ai-momentum-pacu-pertumbuhan-ekonomi",
+      "source": "ANTARA",
+      "pubDate": "2026-12-29T04:03:46.000Z"
+    },
+    {
+      "title": "Ahli: AI butuh pengujian dan evaluasi berulang",
+      "link": "https://www.antaranews.com/berita/5940809/ahli-ai-butuh-pengujian-dan-evaluasi-berulang",
+      "source": "ANTARA",
+      "pubDate": "2026-12-29T03:40:40.000Z"
+    },
+    {
+      "title": "Mengenal Artex, Agen AI di Balik Masifnya Serangan Siber",
+      "link": "https://www.cnnindonesia.com/teknologi/20261228151315-192-1443681/mengenal-artex-agen-ai-di-balik-masifnya-serangan-siber",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-29T02:45:20.000Z"
+    },
+    {
+      "title": "AS Batasi Ekspor Cip AI, Cina Siapkan Balasan dengan Larangan Logam Tanah Jarang",
+      "link": "https://katadata.co.id/digital/teknologi/6b331dfe08b4d/as-batasi-ekspor-cip-ai-cina-siapkan-balasan-dengan-larangan-logam-tanah-jarang",
+      "source": "Katadata",
+      "pubDate": "2026-12-29T02:42:00.000Z"
+    },
+    {
+      "title": "Jagokan Agen AI Serba Bisa, Huawei MatePad Air Z Hadir di RI Awal 2027",
+      "link": "https://inet.detik.com/consumer/d-8817806/jagokan-agen-ai-serba-bisa-huawei-matepad-air-z-hadir-di-ri-awal-2027",
+      "source": "detikINET",
+      "pubDate": "2026-12-29T02:30:18.000Z"
+    },
+    {
+      "title": "Heboh Pernikahan AI, Agen Saling Cinta Hingga Punya Anak",
+      "link": "https://www.cnnindonesia.com/teknologi/20261228162913-192-1443732/heboh-pernikahan-ai-agen-saling-cinta-hingga-punya-anak",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-29T01:35:23.000Z"
+    },
+    {
+      "title": "Serangan AS ke Kuba dan Konflik Cip AI dengan Cina Tekan Bursa Saham Wall Street",
+      "link": "https://katadata.co.id/finansial/bursa/6b32f51517b19/serangan-as-ke-kuba-dan-konflik-cip-ai-dengan-cina-tekan-bursa-saham-wall-street",
+      "source": "Katadata",
+      "pubDate": "2026-12-28T23:47:00.000Z"
+    },
     {
       "title": "Badan legislatif tertinggi China bahas RUU mengenai AI",
       "link": "https://www.antaranews.com/berita/5940524/badan-legislatif-tertinggi-china-bahas-ruu-mengenai-ai",
@@ -1759,48 +1801,6 @@
       "link": "https://inet.detik.com/business/d-8795573/apakah-canva-pakai-desain-pengguna-untuk-melatih-ai-ini-jawabannya",
       "source": "detikINET",
       "pubDate": "2026-12-12T15:05:26.000Z"
-    },
-    {
-      "title": "Nvidia Rombak Sistem Penjualan GPU AI: Tak Lagi Jual Putus",
-      "link": "https://inet.detik.com/business/d-8795419/nvidia-rombak-sistem-penjualan-gpu-ai-tak-lagi-jual-putus",
-      "source": "detikINET",
-      "pubDate": "2026-12-12T11:47:06.000Z"
-    },
-    {
-      "title": "OpenAI dirikan anak usaha di China kelola operasional perangkat keras",
-      "link": "https://www.antaranews.com/berita/5917311/openai-dirikan-anak-usaha-di-china-kelola-operasional-perangkat-keras",
-      "source": "ANTARA",
-      "pubDate": "2026-12-12T10:25:20.000Z"
-    },
-    {
-      "title": "Perkembangan agentic AI perlu diimbangi pengawasan keamanan siber",
-      "link": "https://www.antaranews.com/berita/5917199/perkembangan-agentic-ai-perlu-diimbangi-pengawasan-keamanan-siber",
-      "source": "ANTARA",
-      "pubDate": "2026-12-12T09:06:45.000Z"
-    },
-    {
-      "title": "OpenAI Klaim Satu Jawaban ChatGPT Pakai Setetes Air Seukuran Biji Wijen",
-      "link": "https://inet.detik.com/cyberlife/d-8795087/openai-klaim-satu-jawaban-chatgpt-pakai-setetes-air-seukuran-biji-wijen",
-      "source": "detikINET",
-      "pubDate": "2026-12-12T08:48:53.000Z"
-    },
-    {
-      "title": "Inggris akan pakai AI dan laser untuk pemeliharaan jet tempur Typhoon",
-      "link": "https://www.antaranews.com/berita/5917059/inggris-akan-pakai-ai-dan-laser-untuk-pemeliharaan-jet-tempur-typhoon",
-      "source": "ANTARA",
-      "pubDate": "2026-12-12T07:37:51.000Z"
-    },
-    {
-      "title": "Kepala Bakom Diskusi dengan ChatGPT soal Kerusuhan Papua, Apa Hasilnya?",
-      "link": "https://uzone.id/kepala-bakom-diskusi-dengan-chatgpt-soal-kerusuhan-papua-apa-hasilnya",
-      "source": "Uzone",
-      "pubDate": "2026-12-12T07:00:00.000Z"
-    },
-    {
-      "title": "Cerita Canva Setop Peluncuran AI, Bangkit Usai Pangkas Biaya 95%",
-      "link": "https://inet.detik.com/business/d-8794790/cerita-canva-setop-peluncuran-ai-bangkit-usai-pangkas-biaya-95",
-      "source": "detikINET",
-      "pubDate": "2026-12-12T06:44:59.000Z"
     }
   ]
 }
