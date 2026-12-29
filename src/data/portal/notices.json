@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T11:15:34.009Z",
+ "updatedAt": "2026-12-29T03:15:31.251Z",
  "items": [
   {
    "id": "m1493356",
@@ -98,6 +98,66 @@
    "url": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493334"
   },
   {
+   "id": "h20261228-3-0002",
+   "src": "hira",
+   "area": "급여기준·치료재료",
+   "no": "고시 제2026-279호",
+   "title": "마취중 말초산소포화도감시시 사용하는 비익용 말초산소포화도 측정용 센서 급여기준",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=3&mtgMtrRegSno=0002"
+  },
+  {
+   "id": "h20261228-3-0001",
+   "src": "hira",
+   "area": "급여기준·치료재료",
+   "no": "고시 제2026-279호",
+   "title": "마취중 말초산소포화도감시시 사용하는 1회용 말초산소포화도 측정용 센서 급여기준",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=3&mtgMtrRegSno=0001"
+  },
+  {
+   "id": "h20261228-2-0005",
+   "src": "hira",
+   "area": "급여기준·기타",
+   "no": "고시 제2026-279호",
+   "title": "기관지내시경술",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=2&mtgMtrRegSno=0005"
+  },
+  {
+   "id": "h20261228-2-0004",
+   "src": "hira",
+   "area": "급여기준·기타",
+   "no": "고시 제2026-279호",
+   "title": "Univent 삽관술",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=2&mtgMtrRegSno=0004"
+  },
+  {
+   "id": "h20261228-2-0003",
+   "src": "hira",
+   "area": "급여기준·기타",
+   "no": "고시 제2026-279호",
+   "title": "Bronchial Blocker 삽관술",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=2&mtgMtrRegSno=0003"
+  },
+  {
    "id": "h20261228-2-0002",
    "src": "hira",
    "area": "급여기준·기타",
@@ -122,11 +182,35 @@
    "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=2&mtgMtrRegSno=0001"
   },
   {
+   "id": "h20261228-1-0006",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-279호",
+   "title": "[호스피스]상급종합병원·종합병원 코드 (별표14) 항목의 적용기준",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=1&mtgMtrRegSno=0006"
+  },
+  {
+   "id": "h20261228-1-0005",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-279호",
+   "title": "인공펌프 없는 일체형 체외순환기인 ILA Membrane Ventilator의 적용수가 및 치료재료 세부인정기준",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=1&mtgMtrRegSno=0005"
+  },
+  {
    "id": "h20261228-1-0004",
    "src": "hira",
    "area": "급여기준·행위",
    "no": "고시 제2026-279호",
-   "title": "마취중 말초산소포화도감시시 사용하는 비익용 말초산소포화도 측정용 센서 급여기준",
+   "title": "상급종합병원·종합병원 코드 (별표14) 항목의 적용기준",
    "date": "2026-12-28",
    "eff": "",
    "sum": "",
@@ -144,18 +228,6 @@
    "sum": "",
    "tel": "",
    "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=1&mtgMtrRegSno=0003"
-  },
-  {
-   "id": "h20261228-1-0002",
-   "src": "hira",
-   "area": "급여기준·행위",
-   "no": "고시 제2026-279호",
-   "title": "마취중 말초산소포화도감시시 사용하는 1회용 말초산소포화도 측정용 센서 급여기준",
-   "date": "2026-12-28",
-   "eff": "",
-   "sum": "",
-   "tel": "",
-   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=1&mtgMtrRegSno=0002"
   },
   {
    "id": "h20261228-1-0001",
