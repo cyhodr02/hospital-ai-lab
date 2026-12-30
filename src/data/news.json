@@ -1,7 +1,43 @@
 {
-  "updatedAt": "2026-12-30T01:10:06.573Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · AI타임스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
+  "updatedAt": "2026-12-30T02:08:14.312Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · AI타임스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제 · 디지털투데이",
   "items": [
+    {
+      "title": "서울성모병원, 생성형 AI 활용 기준 마련…의료데이터 보안 강화",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045923",
+      "source": "청년의사",
+      "pubDate": "2026-12-30T11:00:36.000Z"
+    },
+    {
+      "title": "AI 에이전트 금융거래 실증, 내년 1분기 추진…계좌이체·결제부터 시작",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244239",
+      "source": "라포르시안",
+      "pubDate": "2026-12-30T10:35:09.000Z"
+    },
+    {
+      "title": "유경하 병협 회장 \"필수의료, 병원 사명감만으로 유지 한계…적정 보상 필요\"",
+      "link": "https://www.pharmstoday.com/news/articleView.html?idxno=541492",
+      "source": "메디팜스투데이",
+      "pubDate": "2026-12-30T10:31:51.000Z"
+    },
+    {
+      "title": "유한양행, AI 신약개발 플랫폼 ‘유니버스’ 구축 박차",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99826",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-30T10:23:49.000Z"
+    },
+    {
+      "title": "유경하 병협회장 “2027년, 지속 가능한 병원 경영환경·필수의료 적정 보상 구축”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244231",
+      "source": "라포르시안",
+      "pubDate": "2026-12-30T10:14:50.000Z"
+    },
+    {
+      "title": "中 상하이, 2028년까지 '체화 AI' 로봇 2만대 푼다…170조원 규모 목표",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726282",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-30T10:07:41.000Z"
+    },
     {
       "title": "\"의료기기 업계 현장 목소리로 정당한 산업 가치 확립\"",
       "link": "https://www.medipana.com/news/articleView.html?idxno=425428",
@@ -6365,44 +6401,6 @@
       "link": "https://www.newsis.com/view/NISX20261209_0003901253",
       "source": "뉴시스",
       "pubDate": "2026-12-08T23:53:36.000Z"
-    },
-    {
-      "title": "웨이센 태국 국립병원 23곳에 AI 내시경 보급 추진",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172444",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-08T23:48:25.000Z"
-    },
-    {
-      "title": "유럽 의료 AI 중복규제 손질…국산 제품 심사 쟁점은",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172436",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-08T21:20:00.000Z"
-    },
-    {
-      "title": "의정부성모병원, 생성형 AI 기반 전사 업무혁신 나서",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018411",
-      "source": "의학신문",
-      "pubDate": "2026-12-08T19:10:41.000Z"
-    },
-    {
-      "title": "보건산업진흥원, 심평원과 보건의료 데이터·AI 분야 협력 강화",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018410",
-      "source": "의학신문",
-      "pubDate": "2026-12-08T19:09:25.000Z"
-    },
-    {
-      "title": "심평원ㆍ보건산업진흥원, 보건의료 데이터ㆍAI 분야 업무협약 체결 外",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259794",
-      "source": "의약뉴스",
-      "pubDate": "2026-12-08T19:00:06.000Z"
-    },
-    {
-      "title": "심평원·보건산업진흥원, 데이터·AI 협력 확대…기업 해외 진출 지원",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541285",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-12-08T16:34:12.000Z",
-      "popular": true,
-      "rank": 8
     }
   ]
 }
