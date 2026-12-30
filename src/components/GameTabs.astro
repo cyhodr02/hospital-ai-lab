@@ -1,14 +1,19 @@
 ---
 // 게임 페이지 사이를 오가는 줄
-const { current } = Astro.props;
+import TEXT from '../data/games/text.json';
+
+const { current, loc = 'ko' } = Astro.props;
+const T = TEXT[loc as keyof typeof TEXT];
+const base = loc === 'ko' ? '' : `/${loc}`;
 const games = [
-  ['/game/', '알림 정리 대결'],
-  ['/game/reversi/', '리버시'],
-  ['/game/sudoku/', '스도쿠'],
+  // 알림 정리 대결은 한국어판에만 있다
+  ...(loc === 'ko' ? [['/game/', '알림 정리 대결']] : []),
+  [`${base}/game/reversi/`, T.rvName],
+  [`${base}/game/sudoku/`, T.sdName],
 ];
 ---
 
-<nav class="game-tabs" aria-label="게임 고르기">
+<nav class="game-tabs" aria-label={T.pick}>
   {games.map(([href, label]) => <a href={href} aria-current={href === current ? 'page' : undefined}>{label}</a>)}
 </nav>
 

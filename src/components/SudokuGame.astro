@@ -1,0 +1,138 @@
+---
+import GameShell from './GameShell.astro';
+import TEXT from '../data/games/text.json';
+
+interface Props { loc: keyof typeof TEXT }
+const { loc } = Astro.props;
+const T = TEXT[loc];
+---
+
+<GameShell loc={loc} game="sudoku">
+  <div class="sd" id="sd-root" data-t={JSON.stringify(T)}>
+    <p>{T.sdRules}</p>
+    <div class="sd-bar">
+      <label>{T.level}
+        <select id="sd-level">
+          <option value="easy" selected>{T.easy}</option>
+          <option value="normal">{T.normal}</option>
+          <option value="hard">{T.hard}</option>
+        </select>
+      </label>
+      <button type="button" id="sd-new">{T.newPuzzle}</button>
+      <span>{T.time} <b id="sd-time">0:00</b></span>
+    </div>
+    <p id="sd-msg" class="sd-msg" role="status"></p>
+    <div id="sd-board" class="sd-board" role="group" aria-label={T.sdBoard}></div>
+    <div id="sd-pad" class="sd-pad" role="group" aria-label={T.pad}>
+      {[1, 2, 3, 4, 5, 6, 7, 8, 9].map((n) => <button type="button" data-n={n}>{n}</button>)}
+      <button type="button" data-n="0">{T.erase}</button>
+    </div>
+    <p class="sd-note">{T.sdNote}</p>
+  </div>
+</GameShell>
+
+<script>
+  import { makePuzzle, canPut } from '../utils/sudoku.js';
+
+  const $ = (id: string) => document.getElementById(id)!;
+  const level = $('sd-level') as HTMLSelectElement;
+  const T = JSON.parse($('sd-root').dataset.t!);
+  let game = makePuzzle('easy');
+  let grid: number[] = [];
+  let selected = 0;
+  let started = Date.now();
+  let done = false;
+
+  const cells = Array.from({ length: 81 }, (_, i) => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.addEventListener('click', () => select(i));
+    b.addEventListener('focus', () => select(i));
+    $('sd-board').append(b);
+    return b;
+  });
+
+  function select(i: number) {
+    selected = i;
+    draw();
+  }
+
+  function clash(i: number) {
+    if (!grid[i]) return false;
+    const copy = grid.slice();
+    copy[i] = 0;
+    return !canPut(copy, i, grid[i]);
+  }
+
+  function draw() {
+    cells.forEach((cell, i) => {
+      const fixed = game.puzzle[i] !== 0;
+      cell.textContent = grid[i] ? String(grid[i]) : '';
+      cell.classList.toggle('fixed', fixed);
+      cell.classList.toggle('on', i === selected);
+      cell.classList.toggle('same', grid[i] !== 0 && grid[i] === grid[selected]);
+      cell.classList.toggle('bad', clash(i));
+      cell.setAttribute('aria-label', T.sdCell.replace('{r}', String(Math.floor(i / 9) + 1)).replace('{c}', String((i % 9) + 1)).replace('{v}', String(grid[i] || T.empty)) + (fixed ? ` ${T.given}` : ''));
+    });
+  }
+
+  function put(n: number) {
+    if (done || game.puzzle[selected]) return;
+    grid[selected] = n;
+    draw();
+    if (grid.every((v, i) => v === game.solution[i])) {
+      done = true;
+      $('sd-msg').textContent = T.solved.replace('{t}', $('sd-time').textContent!);
+    }
+  }
+
+  function start() {
+    game = makePuzzle(level.value);
+    grid = game.puzzle.slice();
+    selected = grid.indexOf(0);
+    started = Date.now();
+    done = false;
+    $('sd-time').textContent = '0:00';
+    $('sd-msg').textContent = '';
+    draw();
+  }
+
+  $('sd-new').addEventListener('click', start);
+  level.addEventListener('change', start);
+  $('sd-pad').addEventListener('click', (e) => {
+    const n = (e.target as HTMLElement).dataset.n;
+    if (n !== undefined) put(Number(n));
+  });
+  $('sd-board').addEventListener('keydown', (e) => {
+    const step: Record<string, number> = { ArrowLeft: -1, ArrowRight: 1, ArrowUp: -9, ArrowDown: 9 };
+    if (e.key in step) {
+      e.preventDefault();
+      cells[(selected + step[e.key] + 81) % 81].focus();
+    } else if (/^[1-9]$/.test(e.key)) put(Number(e.key));
+    else if (['0', 'Backspace', 'Delete'].includes(e.key)) put(0);
+  });
+  setInterval(() => {
+    if (done) return;
+    const s = Math.floor((Date.now() - started) / 1000);
+    $('sd-time').textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+  }, 1000);
+  start();
+</script>
+
+<style is:global>
+  .sd-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.8rem 1.2rem; }
+  .sd-bar select, .sd-bar button { font: inherit; padding: 0.35rem 0.8rem; }
+  .sd-msg { font-weight: 700; min-height: 1.6em; }
+  .sd-board { display: grid; grid-template-columns: repeat(9, minmax(0, 1fr)); width: min(100%, 30rem); border: 2px solid #333; }
+  .sd-board button { aspect-ratio: 1; padding: 0; min-width: 0; border: 1px solid #bbb; background: #fff; color: #1f5f8b; font: inherit; font-size: clamp(1rem, 5vw, 1.4rem); cursor: pointer; }
+  .sd-board button:nth-child(3n) { border-right: 2px solid #333; }
+  .sd-board button:nth-child(9n) { border-right-width: 1px; }
+  .sd-board button:nth-child(n + 19):nth-child(-n + 27), .sd-board button:nth-child(n + 46):nth-child(-n + 54) { border-bottom: 2px solid #333; }
+  .sd-board button.fixed { color: #111; font-weight: 700; background: #eef1f4; }
+  .sd-board button.same { background: #d6e8f5; }
+  .sd-board button.on { background: #ffe9a8; }
+  .sd-board button.bad { color: #b00020; background: #fde2e5; }
+  .sd-pad { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0.4rem; width: min(100%, 30rem); margin-top: 0.8rem; }
+  .sd-pad button { font: inherit; padding: 0.6rem 0; cursor: pointer; }
+  .sd-note { font-size: 0.9rem; opacity: 0.8; }
+</style>

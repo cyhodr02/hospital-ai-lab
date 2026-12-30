@@ -1,0 +1,40 @@
+---
+// /game/{reversi,sudoku}/ 와 /{언어}/game/{reversi,sudoku}/ 의 공용 틀. 화면 문구는 src/data/games/text.json.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import JaLayout from '../layouts/JaLayout.astro';
+import RuLayout from '../layouts/RuLayout.astro';
+import IdLayout from '../layouts/IdLayout.astro';
+import TwLayout from '../layouts/TwLayout.astro';
+import EnLayout from '../layouts/EnLayout.astro';
+import InLayout from '../layouts/InLayout.astro';
+import SgLayout from '../layouts/SgLayout.astro';
+import PhLayout from '../layouts/PhLayout.astro';
+import AeLayout from '../layouts/AeLayout.astro';
+import IeLayout from '../layouts/IeLayout.astro';
+import FrLayout from '../layouts/FrLayout.astro';
+import GameTabs from './GameTabs.astro';
+import TEXT from '../data/games/text.json';
+
+interface Props { loc: keyof typeof TEXT; game: 'reversi' | 'sudoku' }
+const { loc, game } = Astro.props;
+const T = TEXT[loc];
+const h1 = game === 'reversi' ? T.rvName : T.sdName;
+const title = game === 'reversi' ? T.rvTitle : T.sdTitle;
+const description = game === 'reversi' ? T.rvDesc : T.sdDesc;
+
+const LANGS = ['ja', 'ru', 'id', 'tw', 'en', 'in', 'sg', 'ph', 'ae', 'ie', 'fr'];
+const pathOf = (l: string) => (l === 'ko' ? `/game/${game}/` : `/${l}/game/${game}/`);
+const Layout = ({ ko: BaseLayout, ja: JaLayout, ru: RuLayout, id: IdLayout, tw: TwLayout, en: EnLayout, in: InLayout, sg: SgLayout, ph: PhLayout, ae: AeLayout, ie: IeLayout, fr: FrLayout } as const)[loc] as any;
+const layoutProps =
+  loc === 'ko'
+    ? { alternates: Object.fromEntries(LANGS.map((l) => [l, pathOf(l)])) }
+    : { crumb: h1, koPath: pathOf('ko'), ...Object.fromEntries(LANGS.filter((l) => l !== loc).map((l) => [`${l}Path`, pathOf(l)])) };
+---
+
+<Layout title={title} description={description} {...layoutProps}>
+  <div class:list={['game-page', { container: loc === 'ko' }]}>
+    <h1>{h1}</h1>
+    <GameTabs loc={loc} current={pathOf(loc)} />
+    <slot />
+  </div>
+</Layout>

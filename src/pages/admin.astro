@@ -8,6 +8,8 @@ import {
   withBase,
 } from '../utils/site';
 import AdminTraffic from '../components/AdminTraffic.astro';
+import AdminLogs from '../components/AdminLogs.astro';
+import '../styles/pretendard-subset.css';
 
 // 언어판 목록 — 언어판을 새로 만들면 여기에 한 줄 추가하면 사이드바와 카드에 함께 나온다.
 const editions = [
@@ -32,7 +34,7 @@ const editions = [
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <title>관리자 대시보드 · 병원 AI 연구소</title>
-    <meta name="description" content="병원 AI 연구소 관리자 대시보드 — 5개 언어판 관리자 화면으로 들어가는 허브" />
+    <meta name="description" content="병원 AI 연구소 관리자 대시보드 — 12개 언어판 관리자 화면으로 들어가는 허브" />
     <meta name="robots" content="noindex, nofollow" />
     <meta http-equiv="Content-Security-Policy" content={CSP} />
     <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -60,6 +62,8 @@ const editions = [
             <a class="item" href={withBase(e.admin)}><i>{e.flag}</i>{e.name}</a>
           ))}
           <div class="group">바로가기</div>
+          <a class="item" href={withBase('/admin/#logs')}><i>🧾</i>로그</a>
+          <a class="item" href={withBase('/admin/#tg-box')}><i>✈️</i>텔레그램 알림</a>
           <a class="item" href={withBase('/admin-ko/#judge-panel')}><i>🧪</i>AI 심사 제출<span class="badge" id="side-judge" hidden></span></a>
           <a class="item" href={withBase('/admin-ko/#member-panel')}><i>👥</i>회원<span class="badge" id="side-members" hidden></span></a>
           <a class="item" href={withBase('/admin-ko/#deploy-panel')}><i>🚀</i>사이트 반영 상태</a>
@@ -78,10 +82,14 @@ const editions = [
         </p>
 
         <section class="stats" aria-label="요약">
+          <div class="stat"><span class="k">오늘 접속</span><span class="v" id="st-today">–</span></div>
+          <div class="stat"><span class="k">이번 달 누적 접속</span><span class="v" id="st-month">–</span></div>
           <div class="stat"><span class="k">회원</span><span class="v" id="st-members">–</span></div>
           <div class="stat"><span class="k">AI 심사 제출</span><span class="v" id="st-judge">–</span><span class="sub" id="st-judge-sub"></span></div>
-          <div class="stat"><span class="k">언어판</span><span class="v">{editions.length}</span><span class="sub">한국어 · 일본어 · 러시아어 · 인도네시아어 · 대만어</span></div>
+          <div class="stat"><span class="k">언어판</span><span class="v">{editions.length}</span></div>
         </section>
+
+        <AdminLogs />
 
         <AdminTraffic />
 
@@ -134,8 +142,9 @@ const editions = [
       const ok = !!session && session.user.email === ADMIN_EMAIL;
       $('gate').hidden = ok;
       $('shell').hidden = !ok;
-      if (!ok) { window.__adminTraffic?.reset(); return; }
+      if (!ok) { window.__adminTraffic?.reset(); window.__adminLogs?.reset(); return; }
       window.__adminTraffic?.init(sb);
+      window.__adminLogs?.init(sb);
       // 체험용 샘플 제출은 집계에서 뺀다(2026-11-07). 예전 버전이 샘플도 올렸다.
       const SAMPLE_NAMES = ['연차 사용일수 계산기', '年次有給休暇の日数計算ツール', 'Калькулятор дней отпуска', 'Penghitung hari cuti', '特休天數計算器', 'Leave day counter'];
       const countJudge = async () => {
@@ -177,64 +186,65 @@ const editions = [
 
 <style is:global>
   :root {
-    --a-bg: #f0f0f1; --a-surface: #fff; --a-ink: #1d2327; --a-muted: #646970; --a-line: #dcdcde;
-    --a-side: #1d2327; --a-side-ink: #c3c4c7; --a-side-hover: #2c3338; --a-side-active: #2271b1; --a-accent: #2271b1;
+    --a-bg: #f5f6f8; --a-surface: #fff; --a-ink: #161a22; --a-muted: #667085; --a-line: #e6e8ec;
+    --a-side: #111522; --a-side-ink: #b8c0d4; --a-accent: #3b5bdb;
     color-scheme: light;
   }
   * { box-sizing: border-box; }
-  body { margin: 0; background: var(--a-bg); color: var(--a-ink); font: 14px/1.6 system-ui, -apple-system, 'Segoe UI', 'Malgun Gothic', 'Apple SD Gothic Neo', sans-serif; }
+  body { margin: 0; background: var(--a-bg); color: var(--a-ink); font: 15px/1.65 'Pretendard Variable', Pretendard, -apple-system, 'Segoe UI', 'Malgun Gothic', sans-serif; letter-spacing: -0.01em; }
+  button, input { font-family: inherit; letter-spacing: inherit; }
   [hidden] { display: none !important; }
   a { color: inherit; }
-  code { font-size: 0.9em; background: #f0f0f1; border-radius: 3px; padding: 0 4px; }
+  code { font-size: 0.9em; background: #eef0f4; border-radius: 5px; padding: 1px 5px; }
   .muted { color: var(--a-muted); }
-  .btn { display: inline-block; font: inherit; font-weight: 600; padding: 7px 14px; border-radius: 4px; border: 1px solid var(--a-accent); background: var(--a-accent); color: #fff; text-decoration: none; cursor: pointer; }
-  .btn:hover { filter: brightness(1.1); }
-  .btn.ghost { background: transparent; color: var(--a-accent); }
+  .btn { display: inline-block; font: inherit; font-size: 14px; font-weight: 600; padding: 8px 15px; border-radius: 10px; border: 1px solid var(--a-accent); background: var(--a-accent); color: #fff; text-decoration: none; cursor: pointer; transition: transform .12s, box-shadow .12s; }
+  .btn:hover { transform: translateY(-1px); box-shadow: 0 6px 16px rgba(16,24,40,.14); }
+  .btn.ghost { background: #fff; color: var(--a-ink); border-color: #d5d9e0; }
 
   .gate { min-height: 100vh; display: grid; place-items: center; padding: 16px; }
-  .gate-box { width: min(26rem, 100%); background: var(--a-surface); border: 1px solid var(--a-line); border-radius: 8px; padding: 24px; display: grid; gap: 12px; }
-  .gate-box h1 { margin: 0; font-size: 1.25rem; }
-  .gate-box label { display: grid; gap: 4px; font-weight: 600; }
-  .gate-box input { font: inherit; padding: 8px 10px; border: 1px solid var(--a-line); border-radius: 4px; }
+  .gate-box { width: min(26rem, 100%); background: var(--a-surface); border: 1px solid var(--a-line); border-radius: 18px; padding: 28px; display: grid; gap: 14px; box-shadow: 0 20px 48px rgba(16,24,40,.08); }
+  .gate-box h1 { margin: 0; font-size: 1.35rem; }
+  .gate-box label { display: grid; gap: 5px; font-weight: 600; }
+  .gate-box input { font-size: inherit; padding: 10px 12px; border: 1px solid #d5d9e0; border-radius: 10px; }
 
-  .shell { display: grid; grid-template-columns: 220px minmax(0, 1fr); min-height: 100vh; }
-  .side { background: var(--a-side); color: var(--a-side-ink); display: flex; flex-direction: column; position: sticky; top: 0; height: 100vh; overflow-y: auto; }
-  .brand { display: block; padding: 16px 16px 12px; color: #fff; font-weight: 700; text-decoration: none; font-size: 15px; }
-  .brand small { display: block; font-weight: 400; color: var(--a-side-ink); font-size: 12px; }
-  .side nav { display: flex; flex-direction: column; flex: 1; }
-  .item { display: flex; align-items: center; gap: 10px; padding: 9px 16px; color: var(--a-side-ink); text-decoration: none; background: none; border: 0; font: inherit; text-align: left; width: 100%; cursor: pointer; }
-  .item i { font-style: normal; width: 1.6em; text-align: center; font-size: 12px; font-weight: 700; }
-  .item:hover { background: var(--a-side-hover); color: #fff; }
-  .item.active { background: var(--a-side-active); color: #fff; }
-  .group { padding: 14px 16px 4px; font-size: 11px; letter-spacing: 0.06em; text-transform: uppercase; color: #8c8f94; }
-  .badge { margin-left: auto; background: #d63638; color: #fff; border-radius: 999px; font-size: 11px; padding: 0 7px; line-height: 18px; }
-  .logout { border-top: 1px solid #3c434a; margin-top: 8px; }
+  .shell { display: grid; grid-template-columns: 240px minmax(0, 1fr); min-height: 100vh; }
+  .side { background: var(--a-side); color: var(--a-side-ink); display: flex; flex-direction: column; position: sticky; top: 0; height: 100vh; overflow-y: auto; padding: 0 10px 10px; }
+  .brand { display: block; padding: 20px 10px 14px; color: #fff; font-weight: 750; text-decoration: none; font-size: 16px; }
+  .brand small { display: block; font-weight: 500; color: #6b7490; font-size: 12px; }
+  .side nav { display: flex; flex-direction: column; flex: 1; gap: 2px; }
+  .item { display: flex; align-items: center; gap: 10px; padding: 8px 10px; border-radius: 10px; color: var(--a-side-ink); text-decoration: none; background: none; border: 0; font: inherit; font-size: 14px; text-align: left; width: 100%; cursor: pointer; }
+  .item i { font-style: normal; width: 1.8em; text-align: center; font-size: 12px; font-weight: 700; }
+  .item:hover { background: rgba(255,255,255,.07); color: #fff; }
+  .item.active { background: var(--a-accent); color: #fff; }
+  .group { padding: 16px 10px 4px; font-size: 11px; font-weight: 700; letter-spacing: .06em; color: #6b7490; }
+  .badge { margin-left: auto; background: #e5484d; color: #fff; border-radius: 999px; font-size: 11px; padding: 0 7px; line-height: 18px; }
+  .logout { margin-top: 8px; }
 
-  .main { padding: 20px 28px 48px; max-width: 1100px; }
-  .main h1 { margin: 4px 0 4px; font-size: 1.6rem; font-weight: 600; }
-  .main h2 { margin: 28px 0 10px; font-size: 1.1rem; }
-  .lead { margin: 0 0 16px; }
-  .notice { background: #fcf9e8; border-left: 4px solid #dba617; padding: 10px 14px; margin-bottom: 14px; box-shadow: 0 1px 1px rgba(0,0,0,.04); }
-  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 12px; }
-  .stat { background: var(--a-surface); border: 1px solid var(--a-line); border-radius: 6px; padding: 12px 14px; display: grid; gap: 2px; }
-  .stat .k { color: var(--a-muted); font-size: 12.5px; }
-  .stat .v { font-size: 1.6rem; font-weight: 600; line-height: 1.2; }
+  .main { padding: 28px 36px 56px; width: 100%; max-width: 1280px; min-width: 0; }
+  .main h1 { margin: 0 0 4px; font-size: 1.8rem; font-weight: 750; letter-spacing: -.025em; }
+  .main h2 { margin: 32px 0 12px; font-size: 1.15rem; font-weight: 700; }
+  .lead { margin: 0 0 20px; }
+  .notice { background: #fff8e6; border: 1px solid #f5dfa6; border-radius: 12px; padding: 11px 15px; margin-bottom: 16px; }
+  .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; }
+  .stat { background: var(--a-surface); border: 1px solid var(--a-line); border-radius: 16px; padding: 16px 18px; display: grid; gap: 4px; align-content: start; box-shadow: 0 1px 2px rgba(16,24,40,.04); }
+  .stat .k { color: var(--a-muted); font-size: 13px; font-weight: 600; }
+  .stat .v { font-size: 1.9rem; font-weight: 750; line-height: 1.2; font-variant-numeric: tabular-nums; }
   .stat .sub { font-size: 12px; color: var(--a-muted); }
-  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
-  .card { background: var(--a-surface); border: 1px solid var(--a-line); border-radius: 6px; padding: 16px; display: grid; gap: 10px; align-content: start; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 14px; }
+  .card { background: var(--a-surface); border: 1px solid var(--a-line); border-radius: 16px; padding: 18px; display: grid; gap: 10px; align-content: start; box-shadow: 0 1px 2px rgba(16,24,40,.04); }
   .card h3 { margin: 0; font-size: 1.05rem; }
   .card p { margin: 0; }
   .card-head { display: flex; gap: 12px; align-items: center; }
-  .flag { font-size: 1.1rem; font-weight: 700; line-height: 1; display: grid; place-items: center; width: 2.6rem; height: 2.6rem; border-radius: 8px; background: #e8f0f8; color: var(--a-accent); }
+  .flag { font-size: 1rem; font-weight: 750; line-height: 1; display: grid; place-items: center; width: 2.7rem; height: 2.7rem; border-radius: 12px; background: #edf1ff; color: var(--a-accent); }
   .card-actions { display: flex; gap: 8px; flex-wrap: wrap; }
-  .small { font-size: 12px; }
+  .small { font-size: 12.5px; }
 
   @media (max-width: 760px) {
-    .shell { grid-template-columns: 1fr; }
+    .shell { grid-template-columns: minmax(0, 1fr); }
     .side { position: static; height: auto; }
     .side nav { flex-direction: row; flex-wrap: wrap; }
-    .item { width: auto; padding: 8px 12px; }
+    .item { width: auto; padding: 7px 10px; }
     .group { width: 100%; }
-    .main { padding: 16px; }
+    .main { padding: 18px 14px 40px; }
   }
 </style>

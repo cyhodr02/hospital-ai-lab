@@ -1,6 +1,8 @@
 {
   "_comment": "UI strings for the English (Singapore) edition (2026-11-14). The content is NOT a translation of the Korean site or a copy of the U.S. or India edition: it is written from Singaporean primary documents that were actually opened (HSA's GL-04-R4, GL-07-R2 and GN-37-R1, the Ministry of Health's AI in Healthcare Guidelines 2.0, the PDPC's Guide on Managing and Notifying Data Breaches). Style: plain, polite Singapore-international English with British spelling as the source documents use it ('organisation', 'licence' for the noun); second person is fine; no hype; use 'AI' after the first mention; write amounts as S$. Singapore Statutes Online refused automated requests, so no section of an Act is cited from the Act itself; do not state facts that rest only on it or on secondary summaries.",
   "nav": {
+    "reversi": "Reversi",
+    "sudoku": "Sudoku",
     "prompts": "Prompts",
     "books": "Literacy reading list",
     "home": "Home",
@@ -202,6 +204,7 @@
     "empty": "Nothing here yet."
   },
   "navGroups": {
+    "game": "Games",
     "read": "Read",
     "news": "News",
     "learn": "Learn",

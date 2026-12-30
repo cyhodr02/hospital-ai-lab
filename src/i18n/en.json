@@ -1,6 +1,8 @@
 {
   "_comment": "UI strings for the English (US) edition (2026-11-06). The content is NOT a translation of the Korean site: it is written from U.S. primary sources (eCFR, Federal Register, HHS, FDA, ONC/ASTP, CMS). Style: plain, polite English; second person (\"you\") is fine; no hype. Use 'AI' (not 'artificial intelligence') after first mention. Keep 'Hospital AI Lab' as the brand name. The author facts come from briefing.md only.",
   "nav": {
+    "reversi": "Reversi",
+    "sudoku": "Sudoku",
     "prompts": "Prompts",
     "books": "Literacy reading list",
     "home": "Home",
@@ -201,6 +203,7 @@
     "empty": "Nothing here yet."
   },
   "navGroups": {
+    "game": "Games",
     "read": "Read",
     "news": "News",
     "learn": "Learn",

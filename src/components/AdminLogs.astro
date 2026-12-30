@@ -1,0 +1,241 @@
+---
+// 관리자 대시보드의 '로그'와 '텔레그램 알림' (2026-12-30).
+// admin.astro 가 로그인 확인 뒤 window.__adminLogs.init(sb) 를 부른다.
+// 텔레그램 값은 admin_secrets(관리자만 읽기)에 저장하고, 발송은 supabase/admin-alerts.sql 이 서버에서 한다.
+import { GOATCOUNTER_CODE } from '../utils/site';
+---
+
+<section id="logs" class="logs" aria-labelledby="logs-h">
+  <div class="logs-head">
+    <h2 id="logs-h">로그</h2>
+    <button type="button" class="btn ghost" id="logs-reload">새로고침</button>
+  </div>
+  <div class="logs-tabs" role="tablist" aria-label="로그 종류">
+    <button type="button" role="tab" data-log="visit" aria-selected="true">일별 접속</button>
+    <button type="button" role="tab" data-log="activity">활동·알림</button>
+    <button type="button" role="tab" data-log="member">회원 가입</button>
+    <button type="button" role="tab" data-log="login">로그인</button>
+    <button type="button" role="tab" data-log="subscriber">구독</button>
+    <button type="button" role="tab" data-log="judge">AI 심사 제출</button>
+    <button type="button" role="tab" data-log="commit">사이트 변경</button>
+    <button type="button" role="tab" data-log="run">배포·자동 작업</button>
+  </div>
+  <div class="logs-box">
+    <p class="muted" id="logs-status" role="status">불러오는 중…</p>
+    <div class="logs-scroll">
+      <table>
+        <thead id="logs-head-row"></thead>
+        <tbody id="logs-rows"></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<details class="card tg" id="tg-box">
+  <summary>텔레그램 알림 설정 <span class="muted" id="tg-state"></span></summary>
+  <p class="muted small">
+    회원 가입·탈퇴, 구독, 심사 제출, 강의노트·앱·설정 변경은 바로 보내고, 매일 오전 9시에는 전날 접속 수·이번 달 누적·새 회원·사이트 변경을 모아 보냅니다.
+  </p>
+  <ol>
+    <li>Supabase의 SQL Editor에 <code>supabase/admin-alerts.sql</code> 전체를 붙여 넣고 한 번 Run 합니다.</li>
+    <li>텔레그램 봇 토큰과 채팅 ID를 아래에 넣고 저장합니다.</li>
+    <li>‘시험 발송’을 눌러 메시지가 오는지 확인합니다. 접속 수는 위의 GoatCounter 연결도 해 두어야 나옵니다.</li>
+  </ol>
+  <div class="tg-row">
+    <input type="password" id="tg-token" placeholder="봇 토큰" autocomplete="off" aria-label="텔레그램 봇 토큰" />
+    <input type="text" id="tg-chat" placeholder="채팅 ID" autocomplete="off" aria-label="텔레그램 채팅 ID" />
+    <button type="button" class="btn" id="tg-save">저장</button>
+    <button type="button" class="btn ghost" id="tg-test">시험 발송</button>
+  </div>
+  <p class="muted" id="tg-status" role="status"></p>
+</details>
+
+<script is:inline define:vars={{ GC: GOATCOUNTER_CODE }}>
+  (() => {
+    const REPO = 'https://api.github.com/repos/cyhodr02/hospital-ai-lab';
+    const $ = (id) => document.getElementById(id);
+    const when = (v) => (v ? new Date(v).toLocaleString('ko-KR', { dateStyle: 'short', timeStyle: 'short' }) : '–');
+    const num = (n) => Number(n || 0).toLocaleString('ko-KR');
+    let sb = null;
+    let current = 'visit';
+    let run = 0;
+
+    const secret = async (key) => (await sb.from('admin_secrets').select('value').eq('key', key).maybeSingle()).data?.value || '';
+    const rows = async (query) => {
+      const { data, error } = await query;
+      if (error) {
+        if (/does not exist|Could not find|schema cache/i.test(error.message)) throw new Error('아직 준비 전입니다. Supabase에서 SQL 파일을 실행해 주세요.');
+        throw new Error(error.message);
+      }
+      return data || [];
+    };
+    const github = async (path) => {
+      const token = await secret('github_pat');
+      const res = await fetch(REPO + path, { headers: token ? { Authorization: `Bearer ${token}` } : {} });
+      if (!res.ok) throw new Error(`GitHub 응답 오류 (${res.status})`);
+      return res.json();
+    };
+    async function visits(start, end) {
+      const token = await secret('goatcounter_token');
+      if (!token) throw new Error('위의 GoatCounter 연결 설정에 토큰을 저장하면 접속 수가 나옵니다.');
+      const q = new URLSearchParams({ start: start.toISOString(), end: end.toISOString() });
+      const res = await fetch(`https://${GC}.goatcounter.com/api/v0/stats/total?${q}`, { headers: { Authorization: `Bearer ${token}` } });
+      if (!res.ok) throw new Error(`GoatCounter 응답 오류 (${res.status})`);
+      return res.json();
+    }
+    const nextHour = () => { const d = new Date(); d.setHours(d.getHours() + 1, 0, 0, 0); return d; };
+    const daysAgo = (n) => { const d = new Date(); d.setHours(0, 0, 0, 0); d.setDate(d.getDate() - n); return d; };
+
+    const LOGS = {
+      visit: {
+        head: ['날짜', '접속 수'],
+        async load() {
+          const data = await visits(daysAgo(30), nextHour());
+          return (data.stats || []).slice().reverse().map((s) => [s.day, num(s.daily)]);
+        },
+      },
+      activity: {
+        head: ['시각', '내용'],
+        load: async () => (await rows(sb.from('activity_log').select('at,message').order('id', { ascending: false }).limit(200))).map((r) => [when(r.at), r.message]),
+      },
+      member: {
+        head: ['가입 시각', '이름', '이메일', '동의'],
+        load: async () => (await rows(sb.from('profiles').select('created_at,name,email,consent_required_at').order('created_at', { ascending: false }).limit(200)))
+          .map((r) => [when(r.created_at), r.name, r.email, r.consent_required_at ? '완료' : '전']),
+      },
+      login: {
+        head: ['이메일', '마지막 로그인', '계정 만든 날'],
+        load: async () => (await rows(sb.rpc('admin_login_log'))).map((r) => [r.email, when(r.last_sign_in_at), when(r.created_at)]),
+      },
+      subscriber: {
+        head: ['종류', '이메일', '신청', '확인'],
+        load: async () => (await rows(sb.rpc('admin_subscriber_log'))).map((r) => [r.list, r.email, when(r.consented_at), when(r.confirmed_at)]),
+      },
+      judge: {
+        head: ['시각', '프로그램', '제출자', '등급'],
+        load: async () => (await rows(sb.from('ai_judge_submissions').select('created_at,program_name,submitter,grade').order('created_at', { ascending: false }).limit(200)))
+          .map((r) => [when(r.created_at), r.program_name, r.submitter || '–', r.grade || '–']),
+      },
+      commit: {
+        head: ['시각', '내용'],
+        load: async () => (await github('/commits?per_page=100')).map((c) => [when(c.commit.committer.date), c.commit.message.split('\n')[0]]),
+      },
+      run: {
+        head: ['시각', '작업', '결과'],
+        load: async () => (await github('/actions/runs?per_page=100')).workflow_runs.map((r) => [
+          when(r.created_at),
+          r.name,
+          { success: '성공', failure: '실패', cancelled: '취소', skipped: '건너뜀' }[r.conclusion] || '진행 중',
+        ]),
+      },
+    };
+
+    const tr = (cells, tag = 'td') => {
+      const row = document.createElement('tr');
+      for (const text of cells) {
+        const cell = document.createElement(tag);
+        cell.textContent = text ?? '';
+        if (text === '실패') cell.className = 'bad';
+        row.append(cell);
+      }
+      return row;
+    };
+
+    async function show(kind) {
+      current = kind;
+      const mine = ++run;
+      document.querySelectorAll('.logs-tabs button').forEach((b) => b.setAttribute('aria-selected', String(b.dataset.log === kind)));
+      $('logs-status').textContent = '불러오는 중…';
+      $('logs-head-row').replaceChildren();
+      $('logs-rows').replaceChildren();
+      try {
+        const list = await LOGS[kind].load();
+        if (mine !== run) return;
+        $('logs-head-row').replaceChildren(tr(LOGS[kind].head, 'th'));
+        $('logs-rows').replaceChildren(...list.map((c) => tr(c)));
+        $('logs-status').textContent = list.length ? `${num(list.length)}건` : '기록이 없습니다.';
+      } catch (e) {
+        if (mine === run) $('logs-status').textContent = e.message;
+      }
+    }
+
+    async function summary() {
+      const set = (id, text) => { const el = $(id); if (el) el.textContent = text; };
+      try {
+        const month = daysAgo(0);
+        month.setDate(1);
+        set('st-today', num((await visits(daysAgo(0), nextHour())).total));
+        set('st-month', num((await visits(month, nextHour())).total));
+      } catch {
+        set('st-today', '–');
+        set('st-month', '–');
+      }
+    }
+
+    async function tgState() {
+      const ok = (await secret('telegram_bot_token')) && (await secret('telegram_chat_id'));
+      $('tg-state').textContent = ok ? '(저장됨)' : '(설정 전)';
+    }
+
+    document.querySelectorAll('.logs-tabs button').forEach((b) => b.addEventListener('click', () => sb && show(b.dataset.log)));
+    $('logs-reload').addEventListener('click', () => { if (sb) { show(current); summary(); } });
+    $('tg-save').addEventListener('click', async () => {
+      if (!sb) return;
+      const token = $('tg-token').value.trim();
+      const chat = $('tg-chat').value.trim();
+      if (!token || !chat) { $('tg-status').textContent = '두 칸을 모두 채워 주세요.'; return; }
+      const now = new Date().toISOString();
+      const { error } = await sb.from('admin_secrets').upsert([
+        { key: 'telegram_bot_token', value: token, updated_at: now },
+        { key: 'telegram_chat_id', value: chat, updated_at: now },
+      ]);
+      $('tg-status').textContent = error ? `저장 실패: ${error.message}` : '저장했습니다.';
+      if (!error) { $('tg-token').value = ''; $('tg-chat').value = ''; tgState(); }
+    });
+    $('tg-test').addEventListener('click', async () => {
+      if (!sb) return;
+      const { data, error } = await sb.rpc('admin_telegram_test');
+      $('tg-status').textContent = error ? '아직 준비 전입니다. SQL 파일을 먼저 실행해 주세요.' : data;
+    });
+
+    let started = false;
+    window.__adminLogs = {
+      init(client) {
+        if (started) return;
+        started = true;
+        sb = client;
+        show(current);
+        summary();
+        tgState();
+      },
+      reset() {
+        started = false;
+        run++;
+        sb = null;
+        $('logs-head-row').replaceChildren();
+        $('logs-rows').replaceChildren();
+      },
+    };
+  })();
+</script>
+
+<style is:global>
+  .logs { margin-top: 28px; }
+  .logs-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .logs-head h2 { margin: 0; }
+  .logs-tabs { display: flex; gap: 4px; overflow-x: auto; margin: 12px 0; padding: 4px; background: #eceef2; border-radius: 12px; }
+  .logs-tabs button { flex: none; font: inherit; font-size: 13.5px; font-weight: 600; border: 0; background: none; color: var(--a-muted); padding: 7px 12px; border-radius: 9px; cursor: pointer; }
+  .logs-tabs button[aria-selected='true'] { background: #fff; color: var(--a-ink); box-shadow: 0 1px 3px rgba(16, 24, 40, 0.12); }
+  .logs-box { background: var(--a-surface); border: 1px solid var(--a-line); border-radius: 16px; padding: 12px 16px; }
+  .logs-box p { margin: 0 0 8px; }
+  .logs-scroll { max-height: 26rem; overflow: auto; }
+  .logs table { width: 100%; border-collapse: collapse; }
+  .logs th { position: sticky; top: 0; background: var(--a-surface); color: var(--a-muted); font-size: 12.5px; }
+  .logs th, .logs td { text-align: left; padding: 8px; border-bottom: 1px solid var(--a-line); vertical-align: top; overflow-wrap: anywhere; white-space: pre-line; }
+  .logs td:first-child { white-space: nowrap; }
+  .logs td.bad { color: #c0262c; font-weight: 700; }
+  .tg { margin-top: 14px; display: block; }
+  .tg summary { cursor: pointer; font-weight: 700; }
+  .tg-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .tg-row input { flex: 1 1 14rem; font: inherit; padding: 8px 12px; border: 1px solid var(--a-line); border-radius: 10px; }
+</style>

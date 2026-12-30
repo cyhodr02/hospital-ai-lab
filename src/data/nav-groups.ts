@@ -18,6 +18,7 @@ const GROUPS: [string, string[]][] = [
   ['practice', ['practice', 'patients', 'govSupport', 'subsidies', 'dxRoadmap', 'calendar', 'templates', 'forms',
     'mynumberReception', 'nhiCardReception', 'documentsChecklist', 'dataChecklist', 'rmeChecklist', 'cyberChecklist']],
   ['tools', ['prompts', 'aiTools', 'checklist', 'aiJudge']],
+  ['game', ['reversi', 'sudoku']],
 ];
 
 export function buildNavEntries(items: NavItem[], groupLabels: Record<string, string>): NavEntry[] {

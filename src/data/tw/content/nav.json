@@ -130,6 +130,16 @@
     "enabled": true
   },
   {
+    "href": "/tw/game/reversi/",
+    "key": "reversi",
+    "enabled": true
+  },
+  {
+    "href": "/tw/game/sudoku/",
+    "key": "sudoku",
+    "enabled": true
+  },
+  {
     "href": "/tw/proposals/",
     "key": "proposals",
     "enabled": true

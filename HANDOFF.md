@@ -120,6 +120,12 @@ npm run build    # 배포본 생성(dist/)
 - GitHub 토큰은 브라우저가 아니라 **Supabase의 `admin_secrets` 테이블**(RLS로 관리자만 읽기·쓰기)에 저장됩니다. 로그인하면 자동으로 불러와 적용되므로, 어느 컴퓨터에서 로그인하든 토큰을 다시 붙여넣을 필요가 없습니다.
 - 토큰이 아직 한 번도 저장된 적 없다면(신규 Supabase거나 삭제한 경우) 로그인 후 "🔑 GitHub 연동" 패널에서 한 번만 붙여넣어 저장하면 됩니다.
 
+## 3-1. 관리자 로그·텔레그램 알림 (2026-12-30)
+
+- `/admin/`의 '로그'(`src/components/AdminLogs.astro`)와 '텔레그램 알림 설정'. 관리자 화면 공용 디자인은 `src/styles/admin-theme.css`.
+- 알림은 Supabase 안에서 보낸다: `supabase/admin-alerts.sql`을 SQL Editor에서 한 번 실행(트리거 즉시 알림 + pg_cron 매일 09:00 보고).
+  봇 토큰·채팅 ID는 관리자 화면에서 저장한다(`admin_secrets`). 저장소에 적지 않는다.
+
 ## 4. 자동화
 
 ### 4-1. GitHub Actions (클라우드 — 컴퓨터와 무관하게 항상 동작)

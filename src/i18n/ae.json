@@ -1,6 +1,8 @@
 {
   "_comment": "UI strings for the English (UAE) edition (2026-11-15). The content is NOT a translation of the Korean site or a copy of the U.S., India or Singapore edition: it is written from UAE primary documents that were actually opened (the Abu Dhabi Department of Health's Policy on Use of AI and its standards on digital products governance, data access, data sharing and interoperability, data storage and retention, analytics and reporting, medical device reporting and medical device cybersecurity; the Dubai Health Authority's AI policy; the DoH policy on the health information exchange). Style: plain, polite international English with British spelling as the source documents use it ('organisation', 'licence' for the noun); second person is fine; no hype; use 'AI' after the first mention; write amounts as AED. The federal legislation portal (uaelegislation.gov.ae) refused automated requests, so no article of a federal law is cited from the law itself; federal laws are described only as the UAE Government portal (u.ae) describes them. Do not state facts that rest only on the laws' own text or on secondary summaries.",
   "nav": {
+    "reversi": "Reversi",
+    "sudoku": "Sudoku",
     "prompts": "Prompts",
     "books": "Literacy reading list",
     "home": "Home",
@@ -202,6 +204,7 @@
     "empty": "Nothing here yet."
   },
   "navGroups": {
+    "game": "Games",
     "read": "Read",
     "news": "News",
     "learn": "Learn",

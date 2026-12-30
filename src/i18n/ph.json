@@ -1,6 +1,8 @@
 {
   "_comment": "UI strings para sa edisyong Filipino (Pilipinas) (2026-11-14). HINDI ito salin ng Korean site at hindi kopya ng ibang edisyon: isinulat ito mula sa mga pangunahing dokumentong Pilipino na aktuwal na binuksan (RA 9711 FDA Act, RA 10173 Data Privacy Act, RA 11223 UHC Act mula sa LawPhil, at ang ASEAN Guide on AI Governance and Ethics). Istilo: payak at magalang na Filipino; ginagamit ang mga terminong Ingles na karaniwang ginagamit sa mga ospital at gobyerno (hal. data subject, controller, medical device) sa halip na pilit na isalin; walang pagmamalabis; 'AI' ang gamit pagkatapos ng unang banggit; Php ang sagisag ng piso. Hindi nabuksan ang mga website ng FDA Philippines, DOH, National Privacy Commission at DICT (HTTP 403), kaya huwag magsabi ng katotohanang nakasalalay lamang sa mga iyon.",
   "nav": {
+    "reversi": "Reversi",
+    "sudoku": "Sudoku",
     "prompts": "Mga prompt",
     "books": "Mga aklat",
     "home": "Home",
@@ -203,6 +205,7 @@
     "empty": "Wala pang laman."
   },
   "navGroups": {
+    "game": "Mga Laro",
     "read": "Basahin",
     "news": "Balita",
     "learn": "Matuto",
