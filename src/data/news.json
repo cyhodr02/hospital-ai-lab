@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-30T10:54:14.258Z",
+  "updatedAt": "2026-12-30T11:50:13.223Z",
   "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "유한양행 “AI 신약개발 플랫폼, 유니버스 구축 순항” 外",
+      "link": "http://www.newsmp.com/news/articleView.html?idxno=260256",
+      "source": "의약뉴스",
+      "pubDate": "2026-12-30T19:59:38.000Z"
+    },
     {
       "title": "편리한 줄만 알았는데…챗GPT에 맡기지 말아야 할 '5가지'",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726283",
@@ -6383,12 +6389,6 @@
       "pubDate": "2026-12-09T10:26:04.000Z",
       "popular": true,
       "rank": 8
-    },
-    {
-      "title": "한림대동탄성심병원 최훈지 교수, 대한내분비학회 ‘신진연구자상’ 수상",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018448",
-      "source": "의학신문",
-      "pubDate": "2026-12-09T09:39:11.000Z"
     }
   ]
 }
