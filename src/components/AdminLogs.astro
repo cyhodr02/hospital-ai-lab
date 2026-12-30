@@ -80,6 +80,7 @@ import { GOATCOUNTER_CODE } from '../utils/site';
       if (!token) throw new Error('위의 GoatCounter 연결 설정에 토큰을 저장하면 접속 수가 나옵니다.');
       const q = new URLSearchParams({ start: start.toISOString(), end: end.toISOString() });
       const res = await fetch(`https://${GC}.goatcounter.com/api/v0/stats/total?${q}`, { headers: { Authorization: `Bearer ${token}` } });
+      if (res.status === 401 || res.status === 403) throw new Error('GoatCounter 토큰이 맞지 않거나 통계 읽기 권한이 없습니다. 아래 ‘GoatCounter 연결 설정’에서 다시 저장해 주세요.');
       if (!res.ok) throw new Error(`GoatCounter 응답 오류 (${res.status})`);
       return res.json();
     }
@@ -104,8 +105,12 @@ import { GOATCOUNTER_CODE } from '../utils/site';
           .map((r) => [when(r.created_at), r.name, r.email, r.consent_required_at ? '완료' : '전']),
       },
       login: {
-        head: ['이메일', '마지막 로그인', '계정 만든 날'],
-        load: async () => (await rows(sb.rpc('admin_login_log'))).map((r) => [r.email, when(r.last_sign_in_at), when(r.created_at)]),
+        head: ['이름', '이메일', '마지막 로그인', '계정 만든 날'],
+        async load() {
+          const [logins, members] = await Promise.all([rows(sb.rpc('admin_login_log')), rows(sb.from('profiles').select('name,email'))]);
+          const names = new Map(members.map((m) => [m.email, m.name]));
+          return logins.map((r) => [names.get(r.email) || '–', r.email, when(r.last_sign_in_at), when(r.created_at)]);
+        },
       },
       subscriber: {
         head: ['종류', '이메일', '신청', '확인'],
