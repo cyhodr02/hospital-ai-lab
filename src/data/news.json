@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-30T20:52:54.056Z",
+  "updatedAt": "2026-12-30T21:50:09.231Z",
   "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "'미래 주도주'라던 의료 AI, 가시밭길 들어서나",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82207",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-31T06:07:00.000Z"
+    },
+    {
+      "title": "[2026년 10대 뉴스⑩] ‘AI 가짜의사 소탕' 입법 결실로...걸리면 '혼쭐'",
+      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200589",
+      "source": "의협신문",
+      "pubDate": "2026-12-31T06:00:00.000Z"
+    },
+    {
+      "title": "2027년 약업계 '약가 인하부터 AI 심사까지' 생존전략 다시 짠다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019918",
+      "source": "의학신문",
+      "pubDate": "2026-12-31T06:00:00.000Z"
+    },
     {
       "title": "DRxS, 약사 복약지도 돕는 AI 서비스 약국 100곳서 검증",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552351",
@@ -86,7 +104,9 @@
       "title": "인하대병원, 전 직원 AI 협업 플랫폼 도입",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020103",
       "source": "의학신문",
-      "pubDate": "2026-12-30T16:14:29.000Z"
+      "pubDate": "2026-12-30T16:14:29.000Z",
+      "popular": true,
+      "rank": 10
     },
     {
       "title": "서울대병원 박상민 교수, ‘AI는 어떻게 생각하는가’ 출간",
@@ -196,7 +216,9 @@
       "title": "\"AI로 신약개발 설계\"… 공모전에 2000여명 도전장",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82184",
       "source": "히트뉴스",
-      "pubDate": "2026-12-30T11:15:55.000Z"
+      "pubDate": "2026-12-30T11:15:55.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "금융위, 내년 1분기 AI 에이전트 금융거래 실증 착수",
@@ -208,7 +230,9 @@
       "title": "서울성모병원, 생성형 AI 활용 기준 마련…의료데이터 보안 강화",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045923",
       "source": "청년의사",
-      "pubDate": "2026-12-30T11:00:36.000Z"
+      "pubDate": "2026-12-30T11:00:36.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "AI 에이전트 금융거래 실증, 내년 1분기 추진…계좌이체·결제부터 시작",
@@ -6373,24 +6397,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018487",
       "source": "의학신문",
       "pubDate": "2026-12-09T11:23:46.000Z"
-    },
-    {
-      "title": "고려의대 창업팀, 공공데이터·AI 경진대회 왕중왕전 대상",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423743",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-09T11:15:10.000Z"
-    },
-    {
-      "title": "고대의대생 창업팀, 범정부 공공데이터·AI 창업경진대회 대상",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018474",
-      "source": "의학신문",
-      "pubDate": "2026-12-09T11:12:35.000Z"
-    },
-    {
-      "title": "이화의료원, 2026년 Medi-Healthcare Cluster R&BD FAIR 개최",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416280",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-09T10:46:58.000Z"
     }
   ]
 }
