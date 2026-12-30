@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-30T21:18:43.729Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · TechCrunch · HIT Consultant · NEJM AI · Radiology Business · The Guardian",
+  "updatedAt": "2026-12-30T22:18:31.798Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · Radiology Business · TechCrunch · NEJM AI · The Guardian · HIT Consultant",
   "items": [
+    {
+      "title": "Menlo Ventures’ 2026 State of AI in Healthcare Maps $3.7B Spend, Drug Discovery’s Breakout, and Payer Friction",
+      "link": "https://hitconsultant.net/2026/12/30/menlo-ventures-2026-state-of-ai-in-healthcare-report/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-30T21:42:24.000Z"
+    },
     {
       "title": "Misinformation ‘on steroids’: what health slopaganda did to us in 2026",
       "link": "https://www.theguardian.com/wellness/2026/dec/30/health-ai-slopaganda",
@@ -31,6 +37,12 @@
       "link": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-12-30T09:30:00.000Z"
+    },
+    {
+      "title": "XiFin Acquires ImageMover to Expand Pharmacy Clinical Workflow and Medical Billing Solutions",
+      "link": "https://hitconsultant.net/2026/12/30/xifin-acquires-imagemover-pharmacy-clinical-workflow-medical-billing/",
+      "source": "HIT Consultant",
+      "pubDate": "2026-12-30T05:29:56.000Z"
     },
     {
       "title": "The year in candor: 25 quotes from healthcare leaders",
@@ -1771,18 +1783,6 @@
       "link": "https://www.statnews.com/2026/11/30/rsna-in-30-seconds-ai-draft-reporting-breast-cancer-prediction-powerscribe/?utm_campaign=rss",
       "source": "STAT",
       "pubDate": "2026-11-30T22:55:00.000Z"
-    },
-    {
-      "title": "How Novant Health partnered with K Health on AI that guides patients to the right care",
-      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/how-novant-health-partnered-with-k-health-on-ai-that-guides-patients-to-the-right-care/",
-      "source": "Becker's Hospital Review",
-      "pubDate": "2026-11-30T22:00:31.000Z"
-    },
-    {
-      "title": "‘What problem are you trying to solve?’: 2 CFOs on getting real returns from AI",
-      "link": "https://www.beckershospitalreview.com/finance/what-problem-are-you-trying-to-solve-2-cfos-on-getting-real-returns-from-ai/",
-      "source": "Becker's Hospital Review",
-      "pubDate": "2026-11-30T22:00:00.000Z"
     }
   ]
 }
