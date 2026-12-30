@@ -212,5 +212,13 @@
     "sources": [
       "https://www.mohw.gov.tw/cp-16-88903-1.html"
     ]
+  },
+  {
+    "id": "dianzi-chufangjian-shouji-lingyao",
+    "question": "用了電子處方箋，病人是不是到任何藥局都能拿手機領藥？",
+    "answer": "不是。衛福部2026年12月30日的消息描述，病人在有加入電子處方箋的醫院看診後，可用健保快易通 APP 或醫院專屬 APP，到可提供該項服務的健保特約藥局，由藥師掃描 QR code 領藥。櫃檯說明時請註明要先確認本院是否加入、藥局是否提供服務。",
+    "sources": [
+      "https://www.mohw.gov.tw/cp-16-88931-1.html"
+    ]
   }
 ]

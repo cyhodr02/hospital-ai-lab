@@ -206,5 +206,13 @@
       "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xml/CFR-2025-title45-vol2-sec164-304.xml",
       "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xml/CFR-2025-title45-vol2-sec164-310.xml"
     ]
+  },
+  {
+    "question": "Is ending a departing employee's access optional because HIPAA calls it addressable?",
+    "answer": "No. Under 45 CFR 164.306(d), an organization must assess whether an addressable specification, such as termination procedures, is reasonable and appropriate. If it is, it implements it; if not, it documents why and uses an equivalent alternative measure where reasonable and appropriate. Include AI tools and shared logins in the review, and confirm with your compliance staff; this is general information, not legal advice.",
+    "sources": [
+      "https://www.ecfr.gov/current/title-45/section-164.306",
+      "https://www.ecfr.gov/current/title-45/section-164.308"
+    ]
   }
 ]

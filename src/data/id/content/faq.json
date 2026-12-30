@@ -213,5 +213,13 @@
     "sources": [
       "https://support.claude.com/en/articles/8241126-uploading-files-to-claude"
     ]
+  },
+  {
+    "id": "evaluasi-pelatihan-ai-perawat",
+    "question": "Apakah hasil pelatihan AI untuk perawat cukup dinilai dengan kuesioner?",
+    "answer": "Sebaiknya tidak hanya itu. Uji acak 2026 pada 46 perawat di Korea Selatan melaporkan skor penilaian diri naik setelah enam sesi, tetapi semua hasilnya berasal dari kuesioner dan kelompok pembandingnya tidak mendapat pelatihan. Tambahkan tugas yang bisa diamati, misalnya memeriksa satu jawaban AI dan menunjukkan sumber aslinya.",
+    "sources": [
+      "https://www.mdpi.com/2039-4403/16/9/334"
+    ]
   }
 ]
