@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T00:10:41.234Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · Radiology Business · HIT Consultant · TechCrunch · NEJM AI · The Guardian",
+  "updatedAt": "2026-12-30T01:43:53.002Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · NEJM AI · The Guardian",
   "items": [
     {
       "title": "The year in candor: 25 quotes from healthcare leaders",
@@ -1801,12 +1801,6 @@
       "link": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/radiologist-launches-ai-company-focused-measuring-bac-using-routine-mammograms",
       "source": "Radiology Business",
       "pubDate": "2026-11-30T04:18:15.000Z"
-    },
-    {
-      "title": "Innovaccer Integrates Grok Voice Into AI Agents to Automate Patient Engagement Workflows",
-      "link": "https://medcitynews.com/2026/11/innovaccer-integrates-grok-voice-into-ai-agents-to-automate-patient-engagement-workflows/",
-      "source": "MedCity News",
-      "pubDate": "2026-11-30T01:20:25.000Z"
     }
   ]
 }
