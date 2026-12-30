@@ -7,6 +7,36 @@
   },
   "sections": [
     {
+      "heading": "TIP 42 — Mengirim beberapa foto? Beri nama 'Foto 1' dan 'Foto 2' dulu",
+      "body": "Kata 'foto yang tadi' mudah tertukar.",
+      "items": []
+    },
+    {
+      "heading": "Saat tidak jelas foto mana yang dibicarakan",
+      "body": "Anda memotret dua rancangan pengumuman ruang rawat lalu bertanya mana yang lebih baik, tetapi jawabannya tidak jelas menunjuk foto yang mana. Dokumentasi pengembang dari Anthropic, pembuat Claude, menyarankan agar setiap gambar diawali label pendek seperti 'Image 1:' dan 'Image 2:' saat mengirim beberapa gambar, sehingga gambar bisa dirujuk dengan namanya. Saran itu ditulis untuk penggunaan lewat API; menerapkannya di layar obrolan adalah adaptasi kami.",
+      "items": []
+    },
+    {
+      "heading": "Solusi: tetapkan nomor sesuai urutan unggah",
+      "body": "Setelah mengunggah foto, tulis satu baris tentang nomor masing-masing. Ganti bagian dalam kurung saja. Ini contoh yang dibuat sesuai pekerjaan.",
+      "items": [
+        "Sesuai urutan unggah, gambar pertama adalah Foto 1 (pengumuman bulan lalu) dan gambar kedua adalah Foto 2 (rancangan baru). Tunjukkan kalimat yang berubah dengan format 'di Foto 1 …, di Foto 2 …'. Jika ada tulisan yang tidak terbaca, jangan menebak; tulis bahwa tidak terbaca."
+      ]
+    },
+    {
+      "heading": "Yang perlu diketahui",
+      "body": "Dokumentasi yang sama menyebutkan bahwa di claude.ai satu pesan bisa memuat hingga 20 gambar; layanan lain bisa berbeda. Meskipun sudah diberi label, AI tetap bisa salah membaca tulisan atau angka kecil, jadi cocokkan tanggal, jam, dan nomor telepon dengan aslinya. Jangan unggah foto yang memungkinkan seseorang dikenali (nama, nomor pasien, wajah), dan periksa dulu aturan keamanan informasi di rumah sakit Anda.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Dokumentasi pengembang Anthropic, Vision (bahasa Inggris) https://platform.claude.com/docs/en/build-with-claude/vision",
+        "Sumber diperiksa pada 31 Desember 2026"
+      ]
+    },
+    {
       "heading": "TIP 41 — Pertanyaan sekali pakai? Pakai obrolan incognito, tetapi jejaknya tetap ada",
       "body": "Tidak muncul di daftar bukan berarti sudah terhapus.",
       "items": []

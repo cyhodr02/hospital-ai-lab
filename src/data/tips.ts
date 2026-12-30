@@ -3008,4 +3008,83 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 42,
+    title: '사진 여러 장을 올릴 때는 “사진 1, 사진 2” 이름표부터 붙이세요',
+    hook: '“아까 그 사진”은 헷갈립니다. 번호를 붙이면 되묻고 고치기가 쉬워집니다',
+    fullTitle: 'AI에게 사진 여러 장을 비교시킬 때 번호 이름표를 붙여 부탁하는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '어느 사진 이야기인지 서로 엇갈릴 때',
+        paragraphs: [
+          '원내 게시물 시안을 두 장 찍어 올리고 “어느 쪽이 나아?”라고 물었는데, 답이 어느 사진을 말하는지 분명하지 않을 때가 있습니다. 장수가 늘어나면 “위의 것”, “아까 그거” 같은 말은 더 헷갈립니다.',
+          'Claude를 만든 Anthropic의 개발자용 안내 문서는 여러 이미지를 보낼 때 각 이미지 앞에 “Image 1:”, “Image 2:”처럼 짧은 이름표를 붙이라고 권합니다. 그러면 첫 부탁과 이어지는 대화에서 이름으로 가리킬 수 있다고 설명합니다. 이 안내는 프로그램으로 이용하는 방식(API)을 두고 쓴 것이어서, 채팅 화면에서 같은 방법을 쓰는 것은 저희가 응용한 것입니다.',
+        ],
+      },
+      {
+        heading: '해법: 올린 순서대로 번호를 정해 주기',
+        paragraphs: [
+          '사진을 올린 뒤 어느 것이 몇 번인지 한 줄로 적어 줍니다. 아래 문장을 복사해 괄호 안만 바꿔 써 보세요. 업무에 맞춰 만든 예시입니다.',
+        ],
+        copy: '올린 순서대로 첫 번째를 사진 1(지난달 게시물), 두 번째를 사진 2(새 시안)라고 부르겠습니다. 두 사진에서 달라진 문구를 “사진 1에서는 …, 사진 2에서는 …” 형식으로 알려 주세요. 글자가 잘 안 보이는 곳은 추측하지 말고 안 보인다고 써 주세요.',
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '같은 문서는 claude.ai에서 메시지 하나에 이미지를 20장까지 넣을 수 있다고 안내합니다. 다른 AI 서비스는 조건이 다를 수 있습니다. 이름표를 붙여도 AI가 작은 글자나 숫자를 잘못 읽을 수 있으니, 날짜·시간·전화번호는 원본과 직접 맞춰 보세요.',
+          '환자 이름, 등록번호, 얼굴처럼 사람을 알아볼 수 있는 내용이 찍힌 사진은 올리지 마세요. 업무용 문서를 올리기 전에는 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Anthropic 개발자 문서, Vision (영어)', url: 'https://platform.claude.com/docs/en/build-with-claude/vision' },
+    ],
+    checked: '2026-12-31',
+    webtoon: [
+      {
+        caption: '게시물 시안 두 장을 올리던 날(꾸며 낸 상황)',
+        lines: [{ who: 'staff', text: '둘 중 어느 쪽이 나아?' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'upload' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '위의 것이 좋아요! 아, 아래 것도 위에 있었나?' },
+          { who: 'staff', text: '어느 사진 말이야?' },
+        ],
+        scene: { staff: 'surprised', bot: 'unsure', prop: 'mismatch' },
+      },
+      {
+        caption: 'Anthropic(Claude를 만든 회사)의 개발자 문서는 여러 이미지에 “Image 1:”, “Image 2:” 같은 이름표를 붙이라고 권합니다.',
+        lines: [{ who: 'staff', text: '이름표가 필요했구나!' }],
+        scene: { staff: 'happy', bot: 'ready', prop: 'tags' },
+      },
+      {
+        caption: '채팅 화면에서는 이렇게 응용해 보세요.',
+        lines: [{ who: 'staff', text: '번호부터 정하자!' }],
+        scene: { staff: 'firm', bot: 'honest', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: '사진 1에서는 10시, 사진 2에서는 11시라고 적혀 있습니다.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'checklist' },
+      },
+      {
+        caption: '같은 문서의 안내: claude.ai는 메시지 하나에 이미지 20장까지 넣을 수 있습니다.',
+        lines: [{ who: 'staff', text: '장수에도 한도가 있구나.' }],
+        scene: { staff: 'think', prop: 'count' },
+      },
+      {
+        caption: 'AI가 작은 글자나 숫자를 잘못 읽을 수 있습니다.',
+        lines: [{ who: 'staff', text: '날짜와 전화번호는 원본과 대조!' }],
+        scene: { staff: 'firm', prop: 'magnify' },
+      },
+      {
+        caption: '사람을 알아볼 수 있는 내용이 찍힌 사진은 올리지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];
