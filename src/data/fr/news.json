@@ -1,12 +1,33 @@
 {
-  "updatedAt": "2026-12-30T06:36:49.228Z",
+  "updatedAt": "2026-12-30T07:52:31.250Z",
   "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Les Numériques · 20 Minutes · Le Parisien · Ouest-France · Hospimedia · Egora · Libération · Europe 1 · Sud Ouest · France 24 · Le Figaro · Les Échos",
   "items": [
+    {
+      "title": "Fuite de données : le pharmacien est-il responsable ?",
+      "link": "http://www.lequotidiendupharmacien.fr/gestion-de-lofficine/fuite-de-donnees-le-pharmacien-est-il-responsable",
+      "source": "Le Quotidien du Pharmacien",
+      "pubDate": "2026-12-29T10:00:00.000Z",
+      "tier": "B"
+    },
+    {
+      "title": "Cyberrisques : les bonnes pratiques au comptoir !",
+      "link": "http://www.lequotidiendupharmacien.fr/gestion-de-lofficine/cyberrisques-les-bonnes-pratiques-au-comptoir",
+      "source": "Le Quotidien du Pharmacien",
+      "pubDate": "2026-12-29T09:41:35.000Z",
+      "tier": "B"
+    },
     {
       "title": "Cancer, maladies rares : comment l'intelligence artificielle accélère la recherche de nouveaux traitements",
       "link": "https://www.franceinfo.fr/replay-radio/le-monde-et-vous/cancer-maladies-rares-comment-l-intelligence-artificielle-accelere-la-recherche-de-nouveaux-traitements_8314797.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
       "pubDate": "2026-12-29T07:15:16.000Z"
+    },
+    {
+      "title": "Hébergement de données de santé, un champ d'application élargi !",
+      "link": "https://dsih.fr/articles/6520/hebergement-de-donnees-de-sante-un-champ-dapplication-elargi",
+      "source": "DSIH",
+      "pubDate": "2026-12-29T00:00:00.000Z",
+      "tier": "B"
     },
     {
       "title": "IA et conseils médicaux : pourquoi ChatGPT, Gemini et Claude cèdent quand un patient conteste leurs avis",
@@ -25,6 +46,13 @@
       "link": "http://www.lequotidiendumedecin.fr/innovation-agir-plutot-que-subir",
       "source": "Le Quotidien du Médecin",
       "pubDate": "2026-12-28T05:00:00.000Z"
+    },
+    {
+      "title": "La cybercriminalité n'épargne plus personne",
+      "link": "http://www.lequotidiendumedecin.fr/sante-societe/la-cybercriminalite-nepargne-plus-personne",
+      "source": "Le Quotidien du Médecin",
+      "pubDate": "2026-12-28T05:00:00.000Z",
+      "tier": "B"
     },
     {
       "title": "Bilan CYBER de l'année 2026",
@@ -111,6 +139,13 @@
       "pubDate": "2026-12-22T03:12:12.000Z"
     },
     {
+      "title": "Prescription infirmière : l'Assurance-maladie fait le point",
+      "link": "http://www.lequotidiendupharmacien.fr/exercice-pro/prescription-infirmiere-lassurance-maladie-fait-le-point",
+      "source": "Le Quotidien du Pharmacien",
+      "pubDate": "2026-12-21T15:55:10.000Z",
+      "tier": "B"
+    },
+    {
       "title": "OpenAI face au mur de la dette : pourquoi les banques freinent le financement de ses infrastructures IA",
       "link": "https://www.zdnet.fr/actualites/financement-de-lia-openai-voit-ses-conditions-de-credit-se-durcir-510621.htm#xtor=RSS-1",
       "source": "ZDNet France",
@@ -121,6 +156,20 @@
       "link": "https://dsih.fr/articles/6516/ma-lettre-au-pere-noel-2026",
       "source": "DSIH",
       "pubDate": "2026-12-21T00:00:00.000Z"
+    },
+    {
+      "title": "Fin de l’exception HDS des GHT – ou pas. Le regard du RSSI",
+      "link": "https://dsih.fr/articles/6517/fin-de-lexception-hds-des-ght-ou-pas-le-regard-du-rssi",
+      "source": "DSIH",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "tier": "B"
+    },
+    {
+      "title": "« Ça y est, on est partis pour plusieurs semaines » : la cyberattaque de Pontarlier vécue de l’intérieur",
+      "link": "https://dsih.fr/articles/6515/ca-y-est-on-est-partis-pour-plusieurs-semaines-la-cyberattaque-de-pontarlier-vecue-de-linterieur",
+      "source": "DSIH",
+      "pubDate": "2026-12-21T00:00:00.000Z",
+      "tier": "B"
     },
     {
       "title": "IA, santé, défense : avec plus de 12 milliards d'euros levés, 2026 est une année record pour la French Tech",
@@ -145,6 +194,20 @@
       "link": "https://www.lemonde.fr/sciences/article/2026/12/18/les-exigences-de-preuve-s-appliquent-a-tous-les-produits-de-sante-et-il-n-y-a-aucune-raison-d-en-dispenser-l-ia-et-les-outils-numeriques-destines-aux-soins_6822808_1650684.html",
       "source": "Le Monde",
       "pubDate": "2026-12-18T10:30:10.000Z"
+    },
+    {
+      "title": "Dispositifs médicaux au domicile des patients : comment agir face au gaspillage ?",
+      "link": "http://www.infirmiers.com/exercice-liberal/dispositifs-medicaux-au-domicile-des-patients-comment-agir-face-au-gaspillage",
+      "source": "Infirmiers.com",
+      "pubDate": "2026-12-18T08:30:00.000Z",
+      "tier": "B"
+    },
+    {
+      "title": "Baisse des remboursements au 1er janvier : les textes définitifs toujours pas publiés",
+      "link": "http://www.lequotidiendupharmacien.fr/exercice-pro/baisse-des-remboursements-au-1er-janvier-les-textes-definitifs-toujours-pas-publies",
+      "source": "Le Quotidien du Pharmacien",
+      "pubDate": "2026-12-18T08:12:36.000Z",
+      "tier": "B"
     },
     {
       "title": "Réflexions sur les usages de l'Intelligence Artificielle dans la pratique paramédicale",
@@ -213,6 +276,13 @@
       "pubDate": "2026-12-16T11:43:54.000Z"
     },
     {
+      "title": "Pourquoi les hôpitaux sont-ils la cible des cybercriminels et que faut-il craindre ?",
+      "link": "http://www.infirmiers.com/profession-ide/pourquoi-les-hopitaux-sont-ils-la-cible-des-cybercriminels-et-que-faut-il-craindre",
+      "source": "Infirmiers.com",
+      "pubDate": "2026-12-16T09:40:33.000Z",
+      "tier": "B"
+    },
+    {
       "title": "OpenAI demande à Washington de créer une agence fédérale pour encadrer les IA les plus puissantes",
       "link": "https://www.zdnet.fr/actualites/openai-demande-a-washington-de-creer-une-agence-federale-pour-encadrer-les-ia-les-plus-puissantes-510246.htm#xtor=RSS-1",
       "source": "ZDNet France",
@@ -273,6 +343,13 @@
       "pubDate": "2026-12-15T05:12:54.000Z"
     },
     {
+      "title": "Réutilisation des données de santé : la fin de la zone grise, place à la conformité by design !",
+      "link": "https://dsih.fr/articles/6511/reutilisation-des-donnees-de-sante-la-fin-de-la-zone-grise-place-a-la-conformite-by-design",
+      "source": "DSIH",
+      "pubDate": "2026-12-15T00:00:00.000Z",
+      "tier": "B"
+    },
+    {
       "title": "Assurance maladie : vers une intelligence artificielle publique pour répondre aux questions de santé ? Le gouvernement l’envisage dès 2027",
       "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxObl9sanpoMi14S05uMVg0VVJQT2ppZkE5dzJORGsyTVVGa0xBX1JjV3d1ekxZQ0dUem9kV2NoYnRCZDNHSlVuX0dHQ1hnM092OUg2MEZWV3NTM1VLYVFLYTZibGwtMjB0aGl4U19CbEF0SUg0bmY4a3ZxVl9XY28tSnNYdXFQeGo0UjZhcFFiWmkyVmU3LWhWRGZuMmh5ZWxuUWZPVmZnaGR5QmRLUjU4aUVBVW9EaHo1TWlvVG9yeWxEaE9WakxkemlSdFlyMDM4YzY3YkZac3o4Vmk5bDZ0OG1UX2RfT21kT3c3WUhLWFVYcUhoR0cwX295UVhIek5ZVWQ0Q2hMeWk?oc=5",
       "source": "Sud Ouest",
@@ -307,6 +384,20 @@
       "link": "https://dsih.fr/articles/6512/attaque-ia-dhugging-face-quels-futurs-possibles-pour-la-cyber",
       "source": "DSIH",
       "pubDate": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "title": "HospiConnect : une étape, pas la ligne d’arrivée",
+      "link": "https://dsih.fr/articles/6509/hospiconnect-une-etape-pas-la-ligne-darrivee",
+      "source": "DSIH",
+      "pubDate": "2026-12-14T00:00:00.000Z",
+      "tier": "B"
+    },
+    {
+      "title": "Fuites de données de santé : comment distinguer une revendication d’un incident avéré ?",
+      "link": "https://dsih.fr/articles/6507/fuites-de-donnees-de-sante-comment-distinguer-une-revendication-dun-incident-avere",
+      "source": "DSIH",
+      "pubDate": "2026-12-14T00:00:00.000Z",
+      "tier": "B"
     },
     {
       "title": "«Votre grain de beauté est bénin»: peut-on vraiment faire confiance à l’intelligence artificielle pour détecter un mélanome ?",
@@ -351,6 +442,13 @@
       "pubDate": "2026-12-11T11:10:00.000Z"
     },
     {
+      "title": "DMP : un décret précise les règles de transmission des lettres de liaison et d’accès aux données",
+      "link": "https://dsih.fr/articles/6504/dmp-un-decret-precise-les-regles-de-transmission-des-lettres-de-liaison-et-dacces-aux-donnees",
+      "source": "DSIH",
+      "pubDate": "2026-12-11T00:00:00.000Z",
+      "tier": "B"
+    },
+    {
       "title": "Pourquoi les chiffres de consommation d’eau de ChatGPT sont trompeurs",
       "link": "https://www.lesnumeriques.com/societe-numerique/pourquoi-les-chiffres-de-consommation-d-eau-de-chatgpt-sont-trompeurs-n269480.html",
       "source": "Les Numériques",
@@ -367,6 +465,13 @@
       "link": "https://sante.lefigaro.fr/psychologie/technostress-et-syndrome-de-l-imposteur-l-ia-une-nouvelle-source-de-burn-out-20261210",
       "source": "Le Figaro",
       "pubDate": "2026-12-10T06:30:00.000Z"
+    },
+    {
+      "title": "Données de santé : les établissements face à un changement d’échelle d’ici 2029",
+      "link": "https://dsih.fr/articles/6503/donnees-de-sante-les-etablissements-face-a-un-changement-dechelle-dici-2029",
+      "source": "DSIH",
+      "pubDate": "2026-12-10T00:00:00.000Z",
+      "tier": "B"
     },
     {
       "title": "Face aux dangers de l’IA, la France renforce sa capacité d’évaluation des nouveaux modèles",
@@ -441,6 +546,27 @@
       "pubDate": "2026-12-07T00:00:00.000Z"
     },
     {
+      "title": "Cloud de confiance en santé : l’État veut accélérer la migration des services numériques",
+      "link": "https://dsih.fr/articles/6497/cloud-de-confiance-en-sante-letat-veut-accelerer-la-migration-des-services-numeriques",
+      "source": "DSIH",
+      "pubDate": "2026-12-07T00:00:00.000Z",
+      "tier": "B"
+    },
+    {
+      "title": "Cyberattaque du CHU de Bordeaux : près de quatre millions de personnes concernées par une fuite de données",
+      "link": "https://dsih.fr/articles/6495/cyberattaque-du-chu-de-bordeaux-pres-de-quatre-millions-de-personnes-concernees-par-une-fuite-de-donnees",
+      "source": "DSIH",
+      "pubDate": "2026-12-07T00:00:00.000Z",
+      "tier": "B"
+    },
+    {
+      "title": "HOP’EN 2 : 103 millions d’euros pour quelles priorités numériques à l’hôpital ?",
+      "link": "https://dsih.fr/articles/6494/hopen-2-103-millions-deuros-pour-quelles-priorites-numeriques-a-lhopital",
+      "source": "DSIH",
+      "pubDate": "2026-12-07T00:00:00.000Z",
+      "tier": "B"
+    },
+    {
       "title": "Escroqueries : comment ces médecins voient leur image et leur voix détournées grâce à l’IA pour vendre de faux remèdes",
       "link": "https://www.ouest-france.fr/sante/escroqueries-comment-ces-medecins-voient-leur-image-et-leur-voix-detournees-grace-a-lia-pour-vendre-de-faux-remedes-1d4efb40-cd6f-11f1-bf87-17eca79cb13c?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "source": "Ouest-France",
@@ -463,6 +589,20 @@
       "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-de-doctolib-accusee-de-vouloir-supprimer-le-medecin-pour-faire-du-fric-critique-l-union-francaise-pour-une-medecine-libre_8313213.html#xtor=RSS-3-[lestitres]",
       "source": "franceinfo",
       "pubDate": "2026-12-03T18:13:32.000Z"
+    },
+    {
+      "title": "Cancer du sein : quel remboursement pour les soutiens-gorge adaptés ?",
+      "link": "http://www.lequotidiendupharmacien.fr/medicament-parapharmacie/dispositifs-medicaux/cancer-du-sein-quel-remboursement-pour-les-soutiens-gorge-adaptes",
+      "source": "Le Quotidien du Pharmacien",
+      "pubDate": "2026-12-03T15:36:47.000Z",
+      "tier": "B"
+    },
+    {
+      "title": "Grippe : deux premières régions en épidémie, huit en pré-épidémie",
+      "link": "http://www.infirmiers.com/profession-ide/actualite-sociale/grippe-deux-premieres-regions-en-epidemie-huit-en-pre-epidemie",
+      "source": "Infirmiers.com",
+      "pubDate": "2026-12-03T07:51:15.000Z",
+      "tier": "B"
     },
     {
       "title": "Julien Goulley, Fivetran : IA agentique : pourquoi les contextes métier priment sur les modèles",
@@ -505,6 +645,13 @@
       "link": "https://www.zdnet.fr/actualites/google-deepmind-devoile-cellgemma-une-ia-qui-predit-la-reaction-des-cellules-aux-medicaments-509089.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-02T08:12:16.000Z"
+    },
+    {
+      "title": "Entrepôts de données de santé hospitaliers : la Cour des comptes pose la question de leur pérennité",
+      "link": "https://dsih.fr/articles/6490/entrepots-de-donnees-de-sante-hospitaliers-la-cour-des-comptes-pose-la-question-de-leur-perennite",
+      "source": "DSIH",
+      "pubDate": "2026-12-02T00:00:00.000Z",
+      "tier": "B"
     },
     {
       "title": "Un agent IA pour « répondre aux questions sur le médicament »",
