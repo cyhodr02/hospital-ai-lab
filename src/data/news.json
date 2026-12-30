@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-29T23:45:10.108Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 라포르시안 · e-의료정보 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-30T01:10:06.573Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · AI타임스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "\"의료기기 업계 현장 목소리로 정당한 산업 가치 확립\"",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425428",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-30T10:00:25.000Z"
+    },
+    {
+      "title": "유한양행, AI 신약개발 플랫폼 유니버스 내년 상반기 구축",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425426",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-30T09:50:19.000Z"
+    },
+    {
+      "title": "제약사 해킹 잇따르는데…기술유출 대응 논의서 빠진 제약·바이오",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045916",
+      "source": "청년의사",
+      "pubDate": "2026-12-30T09:29:32.000Z"
+    },
+    {
+      "title": "AI·오가노이드 항암제, 위암 넘어 난소·폐암으로",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425423",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-30T09:25:41.000Z"
+    },
+    {
+      "title": "[신년사] 병협, 필수의료 적정 보상과 병원 경영 정상화에 주력",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99820",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-30T09:16:59.000Z"
+    },
+    {
+      "title": "[신년사] 심평원, 가치 기반 의료체계 전환 본격 추진",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99815",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-30T09:10:47.000Z"
+    },
+    {
+      "title": "필수의료, 사명감만으론 한계…유경하 병협 회장의 해법",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425414",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-30T08:59:23.000Z"
+    },
     {
       "title": "신약개발 기간 늘고 성공률 하락···제약바이오 'AI 대전환' 속도",
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416612",
@@ -13,6 +55,30 @@
       "link": "http://www.newsmp.com/news/articleView.html?idxno=260231",
       "source": "의약뉴스",
       "pubDate": "2026-12-30T05:55:00.000Z"
+    },
+    {
+      "title": "[MK 골든크로스 돌파종목 : 삼천당제약(000250) & 한화솔루션(009830)]",
+      "link": "https://www.mk.co.kr/news/stock/12245798",
+      "source": "매일경제",
+      "pubDate": "2026-12-30T00:39:38.000Z"
+    },
+    {
+      "title": "서울성모병원, 의료기관 생성형 AI 활용 가이드라인 마련…의료 AX 선도",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254907",
+      "source": "병원신문",
+      "pubDate": "2026-12-30T00:31:00.000Z"
+    },
+    {
+      "title": "닥터나우 창업자 장지호, AI 비서 스타트업 클릭AI 공동대표로",
+      "link": "https://www.newsis.com/view/NISX20261230_0003928772",
+      "source": "뉴시스",
+      "pubDate": "2026-12-30T00:22:08.000Z"
+    },
+    {
+      "title": "국정원 \"올해는 사이버위협 변곡점…내년 AI 연쇄 피해 우려\"",
+      "link": "https://zdnet.co.kr/view/?no=20261230084531",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-29T23:45:31.000Z"
     },
     {
       "title": "[단독]루닛, 미군 진출한다…\"의료AI 야전병원 공급\"",
@@ -80,7 +146,9 @@
       "title": "“의료 AI, 임상 가치 반영한 건강보험 보상 체계 필요”",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244220",
       "source": "라포르시안",
-      "pubDate": "2026-12-29T16:15:47.000Z"
+      "pubDate": "2026-12-29T16:15:47.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "AI로 부서 간 벽 허문다…인하대병원, 전 직원 협업 혁신",
@@ -120,7 +188,7 @@
       "source": "약사공론",
       "pubDate": "2026-12-29T12:31:58.000Z",
       "popular": true,
-      "rank": 9
+      "rank": 8
     },
     {
       "title": "[AI 넥스트 ㊥] AI가 찾은 후보물질, 누가 신약으로 키울 것인가",
@@ -152,7 +220,9 @@
       "title": "식약처, AI 가짜 의사·허위 광고 365건 적발…“의료기기 12건”",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244196",
       "source": "라포르시안",
-      "pubDate": "2026-12-29T10:58:00.000Z"
+      "pubDate": "2026-12-29T10:58:00.000Z",
+      "popular": true,
+      "rank": 4
     },
     {
       "title": "“예측 정확도 넘어 생존율·경제성 입증” 뷰노, 딥카스 건보 정식등재 기준점 제시",
@@ -214,7 +284,9 @@
       "title": "NECA, AI 기반 혁신의료기술 22건 평가 사례집 발간",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244178",
       "source": "라포르시안",
-      "pubDate": "2026-12-29T08:53:13.000Z"
+      "pubDate": "2026-12-29T08:53:13.000Z",
+      "popular": true,
+      "rank": 8
     },
     {
       "title": "한국보건복지인재원, 적극행정·혁신 성과대회 개최",
@@ -226,7 +298,9 @@
       "title": "전북대병원 , 의료 AI·첨단 의료기술 기술매칭데이 개최",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244177",
       "source": "라포르시안",
-      "pubDate": "2026-12-29T08:45:00.000Z"
+      "pubDate": "2026-12-29T08:45:00.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "한미사이언스 투자사, 췌장암 치료기기 세계 첫 허가",
@@ -6329,72 +6403,6 @@
       "pubDate": "2026-12-08T16:34:12.000Z",
       "popular": true,
       "rank": 8
-    },
-    {
-      "title": "보건의료 국가시험 부정행위자 응시 제한 최대 10회로 강화",
-      "link": "http://www.khanews.com/news/articleView.html?idxno=253870",
-      "source": "병원신문",
-      "pubDate": "2026-12-08T16:07:49.000Z"
-    },
-    {
-      "title": "심평원·보건산업진흥원, 의료데이터·AI 공동연구 확대",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018393",
-      "source": "의학신문",
-      "pubDate": "2026-12-08T15:36:58.000Z"
-    },
-    {
-      "title": "'광주 AI 디지털 노화산업 실증연구지원센터 구축' 첫 발",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018387",
-      "source": "의학신문",
-      "pubDate": "2026-12-08T15:36:25.000Z"
-    },
-    {
-      "title": "보건산업진흥원, 심평원과 보건의료 데이터·AI 분야 협력 확대",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243414",
-      "source": "라포르시안",
-      "pubDate": "2026-12-08T15:14:01.000Z"
-    },
-    {
-      "title": "삼성·구글·젠틀몬스터 'AI 글래스' 써보니...\"메타보다 낫네\"",
-      "link": "https://zdnet.co.kr/view/?no=20261208173108",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-12-08T15:00:03.000Z"
-    },
-    {
-      "title": "데이터·AI 시대 맞춰 협력 재편…심평원·진흥원 '맞손'",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423666",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-08T14:50:47.000Z"
-    },
-    {
-      "title": "김우슬·안정호 인하대병원 전공의, 바이브코딩 경연대회 최우수상 수상",
-      "link": "https://www.doctorsnews.co.kr/news/articleView.html?idxno=200485",
-      "source": "의협신문",
-      "pubDate": "2026-12-08T14:38:00.000Z"
-    },
-    {
-      "title": "수술실의 고민을 AI로 구현…전공의가 개발한 척추수술 플랫폼",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423662",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-08T14:37:40.000Z"
-    },
-    {
-      "title": "의료AI 기술에서 사업화까지…의료정보학회의 '가교' 역할",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423661",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-08T14:35:56.000Z"
-    },
-    {
-      "title": "韓·캐나다, AI 활용 보건의료 난제 해결 공동연구 추진",
-      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045291",
-      "source": "청년의사",
-      "pubDate": "2026-12-08T14:26:52.000Z"
-    },
-    {
-      "title": "국시 부정행위자 최대 10회 응시 제한 '보건의료 패키지법' 발의",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81473",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-08T13:49:52.000Z"
     }
   ]
 }
