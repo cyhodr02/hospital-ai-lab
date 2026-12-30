@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-30T04:00:51.798Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · AI타임스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제 · 디지털투데이",
+  "updatedAt": "2026-12-30T05:04:41.946Z",
+  "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "서울성모병원, 의료기관 생성형 AI 활용 기준 제시",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020069",
+      "source": "의학신문",
+      "pubDate": "2026-12-30T13:20:29.000Z"
+    },
     {
       "title": "홍승권 심평원장 \"가치기반 전환·지속가능성·AI 혁신 추진\"",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552335",
@@ -159,10 +165,22 @@
       "pubDate": "2026-12-30T05:55:00.000Z"
     },
     {
+      "title": "유한양행, AI 신약개발 플랫폼 ‘유니버스’ 내년 상반기 구축한다",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254931",
+      "source": "병원신문",
+      "pubDate": "2026-12-30T04:01:00.000Z"
+    },
+    {
       "title": "\"AI로 10분만에 체력 측정\"…성동구 'AI 서울체력장' 개소",
       "link": "https://www.yna.co.kr/view/AKR20261230096100004",
       "source": "연합뉴스",
       "pubDate": "2026-12-30T03:36:48.000Z"
+    },
+    {
+      "title": "과기정통부, 고영향 AI 신뢰성 검·인증 기준 마련…기업 자율 검증 지원",
+      "link": "https://zdnet.co.kr/view/?no=20261230114332",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-30T03:01:02.000Z"
     },
     {
       "title": "정부, 고영향 AI 검증 구체화…판단 근거·인간 감독도 점검",
@@ -6379,24 +6397,6 @@
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045315",
       "source": "청년의사",
       "pubDate": "2026-12-09T06:25:20.000Z"
-    },
-    {
-      "title": "[기고] AI 실험을 넘어, 이제는 운영 가능한 AI 플랫폼이 필요하다",
-      "link": "https://zdnet.co.kr/view/?no=20261209151601",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-12-09T06:17:02.000Z"
-    },
-    {
-      "title": "키순라는 시작일 뿐... 비만의 제왕 릴리 \"CNS에 승부 건다\"",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81499",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-09T06:08:00.000Z"
-    },
-    {
-      "title": "'사회적 실명' 갑상선안병증…첫 치료제 '테페자', 급여가 관건",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423641",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-09T06:00:00.000Z"
     }
   ]
 }
