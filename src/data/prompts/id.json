@@ -6,5 +6,13 @@
     "result": "S: Pompa infus di ruang perawatan sering berbunyi sejak sore.\nB: Sudah dilaporkan ke bagian teknik pukul 16.00.\nA: belum tercatat\nR: Sif malam menanyakan jadwal perbaikan ke bagian teknik.",
     "check": "Bandingkan dengan catatan asli. Serah terima tetap mengikuti format dan aturan rumah sakit Anda.",
     "added": "2026-12-29"
+  },
+  {
+    "title": "Uji materi pelatihan: apa yang masih bikin staf bingung?",
+    "when": "Sebelum membagikan materi pelatihan singkat kepada staf baru.",
+    "prompt": "Bayangkan Anda staf baru yang membaca materi di bawah ini untuk pertama kali.\n1. Tulis lima pertanyaan yang paling mungkin Anda ajukan setelah membacanya.\n2. Untuk tiap pertanyaan, sebutkan apakah jawabannya sudah ada di materi. Jika ada, kutip kalimatnya.\n3. Buat tiga soal latihan pilihan ganda hanya dari isi materi, beserta kunci jawabannya.\nJangan menambah aturan yang tidak tertulis.\n\n[tempel materi pelatihan]",
+    "result": "Pertanyaan 1: Kalau kartu akses hilang di malam hari, lapor ke siapa?\nJawaban di materi: belum ada.\n\nSoal 1: Kapan kartu akses harus dipakai?\nA. Saat rapat saja\nB. Selama berada di area kerja\nC. Saat diminta\nKunci: B",
+    "check": "Periksa kunci jawaban satu per satu, lalu lengkapi bagian yang belum dijawab materi sesuai aturan rumah sakit Anda.",
+    "added": "2026-12-30"
   }
 ]

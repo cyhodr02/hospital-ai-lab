@@ -6,5 +6,13 @@
     "result": "Phrase à revoir : « Vous n’avez toujours pas envoyé le planning. »\nProposition : « Pourriez-vous m’envoyer le planning d’ici jeudi ? J’en ai besoin pour préparer les congés. »",
     "check": "Vérifiez que la demande et l’échéance restent les vôtres.",
     "added": "2026-12-29"
+  },
+  {
+    "title": "Réunion d’équipe de 30 minutes : faites couper le superflu",
+    "when": "Quand l’ordre du jour est trop chargé pour le temps disponible.",
+    "prompt": "Voici les sujets prévus pour une réunion d’équipe de [durée] minutes.\nProposez un ordre du jour minuté : d’abord les décisions à prendre, puis les échanges, enfin les informations.\nPour chaque point, indiquez la durée, le résultat attendu et qui doit préparer quoi.\nSi tout ne rentre pas, dites clairement ce qu’il faut reporter ou envoyer par écrit.\nN’inventez ni responsable ni échéance : écrivez « à préciser ».\n\n[collez la liste des sujets]",
+    "result": "1. Organisation des congés d’été : décision, 12 min. Préparer le tableau des demandes (à préciser).\n2. Nouveau formulaire de commande : échange, 10 min.\n3. Bilan de la formation : à envoyer par écrit.\nMarge : 8 min.",
+    "check": "Vérifiez qu’un sujet reporté n’est pas urgent et prévenez la personne qui l’avait proposé.",
+    "added": "2026-12-30"
   }
 ]

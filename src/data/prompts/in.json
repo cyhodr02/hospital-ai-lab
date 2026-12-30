@@ -6,5 +6,13 @@
     "result": "1. Update the duty register; ward in-charge; by the 5th. (\"Registers shall be updated by the 5th.\")\n2. Nominate one trainee; not stated; not stated. (\"Each unit may nominate a staff member.\")",
     "check": "Read the quoted sentences in the original. Words such as \"may\" and \"shall\" change what you must do.",
     "added": "2026-12-29"
+  },
+  {
+    "title": "Describe your sheet in words, get the formula back",
+    "when": "When you are still counting training attendance or stock entries by hand in a spreadsheet.",
+    "prompt": "I use [spreadsheet program]. My sheet has these columns: [column letters and headings].\nData starts in row [number] and ends around row [number].\nI want to: [what to count or find].\nGive me one formula, explain each part in simple English, and tell me which cell to put it in.\nThen give three made-up test rows with the expected answer so I can check it.\nIf my description is not enough, ask me before writing the formula.",
+    "result": "Put this in F2:\n=COUNTIFS(B2:B200,\"Nursing\",D2:D200,\"Attended\")\nIt counts rows where the department is Nursing and the status is Attended.\nTest: 3 rows, of which 2 are Nursing and Attended. Expected answer: 2.",
+    "check": "Try the test rows first and compare one total with a manual count. Extra spaces or different spellings will be missed.",
+    "added": "2026-12-30"
   }
 ]

@@ -6,5 +6,13 @@
     "result": "Subject: Sign up for fire safety training by Friday\n• Who: all ward and admin staff\n• Where: list at the nurses’ station\n• Session time: to be confirmed\n• Questions: your ward manager",
     "check": "Check dates, places and names against the original before sending.",
     "added": "2026-12-29"
+  },
+  {
+    "title": "Ask AI to play the new starter who gets your form wrong",
+    "when": "Before you release a new or revised staff form.",
+    "prompt": "You are a new member of staff filling in the form below for the first time, in a hurry.\nGo through it field by field. For each field that could be misread, say what you might wrongly write and why.\nThen suggest a clearer label or a one-line hint for that field.\nDo not add new fields or invent any rule that the form does not state. If a rule seems to be missing, ask me about it.\n\n[paste the blank form, with no personal details]",
+    "result": "Field: Date\nWhat I might write: today’s date, not the date of the shift.\nSuggested label: Date of the shift you want to change\n\nField: Cover\nQuestion for you: must the person covering sign before the manager does?",
+    "check": "Ask one real colleague to fill in the revised form before you release it.",
+    "added": "2026-12-30"
   }
 ]

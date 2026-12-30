@@ -6,5 +6,13 @@
     "result": "Buod: Lahat ng kawani ay magsusuot ng ID sa loob ng ospital. Ang nawalang ID ay iuulat agad. May pansamantalang ID sa HR.\nChecklist:\n☐ Isuot ang ID bago pumasok sa ward\nTanong: Gaano katagal ang bisa ng pansamantalang ID?",
     "check": "Ihambing sa orihinal na patakaran. Ang opisyal na teksto pa rin ang masusunod.",
     "added": "2026-12-29"
+  },
+  {
+    "title": "Tatlong bersyon ng iisang paalala, alin ang babasahin?",
+    "when": "Kapag may paalalang paulit-ulit nang ipinapadala pero hindi pa rin nasusunod.",
+    "prompt": "Isulat muli ang paalala sa ibaba para sa mga kawani ng ospital sa tatlong bersyon:\n1. Isang maikling mensahe para sa group chat (hanggang tatlong linya)\n2. Isang paskil sa bulletin board na may malaking pamagat\n3. Isang magalang na pahayag na babasahin sa huddle (hanggang 30 segundo)\nPanatilihin ang lahat ng petsa, lugar at tuntunin. Huwag magbanta at huwag magdagdag ng parusa na wala sa orihinal. Kung may kulang na detalye, isulat ang [kumpirmahin].\n\n[idikit ang paalala]",
+    "result": "Group chat: Paalala: ibalik ang susi ng supply room sa nurses’ station bago umuwi. Salamat!\nPaskil: IBALIK ANG SUSI bago matapos ang shift. Lugar: nurses’ station.\nHuddle: Bago po tayo umuwi, pakisauli ang susi ng supply room. Kung may tanong, kay [kumpirmahin].",
+    "check": "Ihambing ang tatlong bersyon sa orihinal. Piliin ang angkop sa inyong unit at tanggalin ang anumang hindi totoo sa inyong proseso.",
+    "added": "2026-12-30"
   }
 ]

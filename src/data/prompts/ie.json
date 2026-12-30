@@ -6,5 +6,13 @@
     "result": "Item 1, new leave form: update only. Send it in writing.\nItem 2, weekend cover: decision needed. Keep it, 20 minutes.\nDraft message: \"The new leave form starts soon. Start date: to be confirmed.\"",
     "check": "You know the team: keep any item that is sensitive or needs a conversation.",
     "added": "2026-12-29"
+  },
+  {
+    "title": "Going on leave? Let AI interview you for the handover note",
+    "when": "A few days before annual leave, when most of your routine work is only in your head.",
+    "prompt": "I am going on leave and need a handover note for the colleague covering my administrative work.\nInterview me one question at a time: what is due while I am away, who is waiting on me, where things are kept, and what could go wrong.\nAfter at most eight questions, write a one-page note with the headings: Due, Waiting on, Where to find it, If something goes wrong.\nDo not guess. Write “not covered” where I gave no answer.\nDo not ask me for passwords or any patient information.",
+    "result": "Due: monthly supply order, Thursday.\nWaiting on: the training room booking reply.\nWhere to find it: shared folder, Orders.\nIf something goes wrong: not covered.",
+    "check": "Fill any gaps, make sure your cover can open the folders, and agree who takes urgent items.",
+    "added": "2026-12-30"
   }
 ]

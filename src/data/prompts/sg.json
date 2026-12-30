@@ -6,5 +6,13 @@
     "result": "Question 1: Who will read this roster notice, nurses only or all ward staff?\n(after your replies)\nDraft: …\nAssumptions: the change starts next month; the ward manager handles queries.",
     "check": "Read the list of assumptions first and correct any that are wrong.",
     "added": "2026-12-29"
+  },
+  {
+    "title": "Six pages of procedure, one checklist you can actually tick",
+    "when": "When staff must follow a long administrative procedure and keep missing steps.",
+    "prompt": "Turn the procedure below into a one-page checklist for [role].\nList the steps in order. Start each with a verb and keep it to one line.\nAfter each step, give the section number or sentence it comes from.\nPut steps that depend on a condition under that condition.\nDo not fill gaps. List anything unclear or contradictory at the end as questions for the document owner.\n\n[paste the procedure, with no personal data]",
+    "result": "☐ Collect the signed request form (section 2.1)\n☐ Check the cost centre code (section 2.3)\nIf the amount is above the stated limit:\n☐ Send to the department head (section 3.2)\n\nQuestion: section 2 and section 4 give different people to notify. Which applies?",
+    "check": "Walk through the checklist against the full procedure. The approved document remains the reference, so note its version on the checklist.",
+    "added": "2026-12-30"
   }
 ]
