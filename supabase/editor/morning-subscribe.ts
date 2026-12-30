@@ -71,7 +71,14 @@ Deno.serve(async (req) => {
           subject: "[\uC544\uCE68\uC758 \uC2DC\uC120] \uBB34\uB8CC \uAD6C\uB3C5\uC744 \uD655\uC778\uD574 \uC8FC\uC138\uC694",
           text: `\uB9E4\uC77C \uC624\uC804 7\uC2DC(\uD55C\uAD6D\uC2DC\uAC04) \uB370\uC77C\uB9AC\uB274\uC2A4 PDF \uAD6C\uB3C5 \uC2E0\uCCAD\uC785\uB2C8\uB2E4.
 \uD655\uC778: ${link}
-\uC2E0\uCCAD\uD558\uC9C0 \uC54A\uC558\uB2E4\uBA74 \uBB34\uC2DC\uD558\uC138\uC694. \uBBF8\uD655\uC778 \uC8FC\uC18C\uB294 7\uC77C \uB4A4 \uC0AD\uC81C\uB429\uB2C8\uB2E4.`
+\uC2E0\uCCAD\uD558\uC9C0 \uC54A\uC558\uB2E4\uBA74 \uBB34\uC2DC\uD558\uC138\uC694. \uBBF8\uD655\uC778 \uC8FC\uC18C\uB294 7\uC77C \uB4A4 \uC0AD\uC81C\uB429\uB2C8\uB2E4.`,
+          html: `<div lang="ko" style="font-family:Arial,sans-serif;line-height:1.7;color:#1c1917;max-width:560px;margin:0 auto;padding:24px">
+            <h1 style="font-size:24px">\uBB34\uB8CC \uB274\uC2A4\uB808\uD130 \uAD6C\uB3C5 \uD655\uC778</h1>
+            <p>\uB9E4\uC77C \uC624\uC804 7\uC2DC(\uD55C\uAD6D\uC2DC\uAC04), \uB370\uC77C\uB9AC\uB274\uC2A4 PDF\uB97C \uC774\uBA54\uC77C\uB85C \uBC1B\uC544\uBCF4\uB294 \u2018\uC544\uCE68\uC758 \uC2DC\uC120\u2019\uC785\uB2C8\uB2E4.</p>
+            <p>\uC544\uB798 \uBC84\uD2BC\uC744 \uB204\uB978 \uB4A4 \uC5F4\uB9B0 \uD398\uC774\uC9C0\uC5D0\uC11C \uAD6C\uB3C5 \uD655\uC778\uC744 \uB20C\uB7EC \uC8FC\uC138\uC694.</p>
+            <p style="margin:28px 0"><a href="${link}" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:14px 24px;background:#fb923c;color:#1c1917;font-size:18px;font-weight:bold;text-decoration:none;border-radius:8px">\uAD6C\uB3C5 \uD655\uC778\uD558\uAE30</a></p>
+            <p style="font-size:14px;color:#57534e">\uC2E0\uCCAD\uD558\uC9C0 \uC54A\uC558\uB2E4\uBA74 \uC774 \uBA54\uC77C\uC744 \uBB34\uC2DC\uD558\uC138\uC694. \uBBF8\uD655\uC778 \uC8FC\uC18C\uB294 7\uC77C \uB4A4 \uC0AD\uC81C\uB429\uB2C8\uB2E4.</p>
+          </div>`
         }, `morning-confirm/${row.id}/${row.last_confirmation_at}`);
       }
       return reply(200, { ok: true });

@@ -27,6 +27,13 @@ Deno.serve(async (req: Request) => {
         const link = `${SITE}/morning/?confirm=${row.confirm_token}`;
         await sendMail({ from: '아침의 시선 <news@hospital-ai-lab.com>', to: [email], subject: '[아침의 시선] 무료 구독을 확인해 주세요',
           text: `매일 오전 7시(한국시간) 데일리뉴스 PDF 구독 신청입니다.\n확인: ${link}\n신청하지 않았다면 무시하세요. 미확인 주소는 7일 뒤 삭제됩니다.`,
+          html: `<div lang="ko" style="font-family:Arial,sans-serif;line-height:1.7;color:#1c1917;max-width:560px;margin:0 auto;padding:24px">
+            <h1 style="font-size:24px">무료 뉴스레터 구독 확인</h1>
+            <p>매일 오전 7시(한국시간), 데일리뉴스 PDF를 이메일로 받아보는 ‘아침의 시선’입니다.</p>
+            <p>아래 버튼을 누른 뒤 열린 페이지에서 구독 확인을 눌러 주세요.</p>
+            <p style="margin:28px 0"><a href="${link}" target="_blank" rel="noopener noreferrer" style="display:inline-block;padding:14px 24px;background:#fb923c;color:#1c1917;font-size:18px;font-weight:bold;text-decoration:none;border-radius:8px">구독 확인하기</a></p>
+            <p style="font-size:14px;color:#57534e">신청하지 않았다면 이 메일을 무시하세요. 미확인 주소는 7일 뒤 삭제됩니다.</p>
+          </div>`,
         }, `morning-confirm/${row.id}/${row.last_confirmation_at}`);
       }
       return reply(200, { ok: true }); // same response for already subscribed addresses
