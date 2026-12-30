@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-30T02:08:14.312Z",
+  "updatedAt": "2026-12-30T02:58:33.187Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · AI타임스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 연합뉴스 · 보건복지부 · 매일경제 · 디지털투데이",
   "items": [
+    {
+      "title": "홍승권 심평원장 \"의학적 근거 중심 심사…독립성 강화\"",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045934",
+      "source": "청년의사",
+      "pubDate": "2026-12-30T11:52:21.000Z"
+    },
+    {
+      "title": "9조원 넘어선 디지털헬스산업…성장세에도 '상용화 벽' 여전",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425439",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-30T11:33:18.000Z"
+    },
+    {
+      "title": "가톨릭중앙의료원, 진료·연구·AI 혁신으로 미래 의료체계 전환",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425436",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-30T11:30:23.000Z"
+    },
+    {
+      "title": "클릭AI, ‘닥터나우 창업자’ 장지호 공동대표 선임… 투자 유치·글로벌 역량 강화",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726348",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-30T11:27:22.000Z"
+    },
+    {
+      "title": "금융위, 내년 1분기 AI 에이전트 금융거래 실증 착수",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726300",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-30T11:13:47.000Z"
+    },
     {
       "title": "서울성모병원, 생성형 AI 활용 기준 마련…의료데이터 보안 강화",
       "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045923",
@@ -91,6 +121,12 @@
       "link": "http://www.newsmp.com/news/articleView.html?idxno=260231",
       "source": "의약뉴스",
       "pubDate": "2026-12-30T05:55:00.000Z"
+    },
+    {
+      "title": "영등포구, 새해 건강관리 지원…AI 체력 측정·영양교육",
+      "link": "https://www.yna.co.kr/view/AKR20261230086400004",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-30T02:18:51.000Z"
     },
     {
       "title": "[MK 골든크로스 돌파종목 : 삼천당제약(000250) & 한화솔루션(009830)]",
@@ -6365,42 +6401,6 @@
       "link": "https://www.newsis.com/view/NISX20261209_0003901298",
       "source": "뉴시스",
       "pubDate": "2026-12-09T01:30:00.000Z"
-    },
-    {
-      "title": "강원 AI 헬스케어 특구, 전국 7곳 중 유일 '우수' 선정",
-      "link": "https://www.yna.co.kr/view/AKR20261209064700062",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-09T01:25:15.000Z"
-    },
-    {
-      "title": "유니온바이오메트릭스, 의왕 초교에 방문자 관리 솔루션 시범 공급",
-      "link": "https://www.mk.co.kr/news/stock/12229666",
-      "source": "매일경제",
-      "pubDate": "2026-12-09T01:24:02.000Z"
-    },
-    {
-      "title": "'혁신조달 탑티어' 수퍼빈 선정…AI 기반 자원 회수 로봇 개발",
-      "link": "https://www.yna.co.kr/view/AKR20261209051100063",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-09T01:02:16.000Z"
-    },
-    {
-      "title": "\"軍 AI데이터센터 완공 전까지 민간 인프라 활용\"…네이버, '하이브리드' 해법 제안",
-      "link": "https://www.newsis.com/view/NISX20261209_0003901414",
-      "source": "뉴시스",
-      "pubDate": "2026-12-09T01:00:00.000Z"
-    },
-    {
-      "title": "서울대 연구팀, 'AI신약개발' 국제대회 1위 달성",
-      "link": "https://www.newsis.com/view/NISX20261209_0003901314",
-      "source": "뉴시스",
-      "pubDate": "2026-12-09T00:32:51.000Z"
-    },
-    {
-      "title": "아이진 \"체내 생성형 CAR-T 치료제 개발 본격화\"",
-      "link": "https://www.newsis.com/view/NISX20261209_0003901253",
-      "source": "뉴시스",
-      "pubDate": "2026-12-08T23:53:36.000Z"
     }
   ]
 }
