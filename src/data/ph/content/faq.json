@@ -209,5 +209,12 @@
     "sources": [
       "https://lawphil.net/statutes/repacts/ra2012/ra_10173_2012.html"
     ]
+  },
+  {
+    "question": "Kailan puwedeng ibunyag ang mental health records nang walang pahintulot?",
+    "answer": "May ilang exception sa Sec. 5(l) ng RA 11036, kabilang ang hinihingi ng batas o utos ng korte, emergency na may banta sa buhay, menor de edad na maaaring biktima ng child abuse, at ilang kaso laban sa mental health professional. Basahin ang eksaktong kondisyon bago umasa, at itanong sa DPO o legal. Ang paggamit ng AI tool ay hindi nakalista bilang exception sa probisyong ito. Pangkalahatang impormasyon ito at hindi legal advice.",
+    "sources": [
+      "https://lawphil.net/statutes/repacts/ra2018/ra_11036_2018.html"
+    ]
   }
 ]

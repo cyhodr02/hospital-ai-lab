@@ -196,5 +196,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "Are paper patient files that we never scan covered by the DPDP Act?",
+    "answer": "Not under section 3(a) as written. It applies the DPDP Act, 2023 to digital personal data that was collected in digital form, or collected on paper and digitised later. Once a file is scanned or typed into a system, check again. Other rules on medical records may still apply to the paper, and provisions may start on different dates. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]

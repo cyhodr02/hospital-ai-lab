@@ -190,5 +190,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/231226Midwifery-Standard-of-Carefor-publication.ashx"
     ]
+  },
+  {
+    "question": "If we replace patient names with codes, is the data anonymised in Abu Dhabi?",
+    "answer": "Not if someone can reverse the codes. The DoH Data Sharing, Integration and Interoperability Standard defines anonymised data as data that cannot be linked to any individual, through a process that cannot be reversed. It also says personal data must be anonymised by default unless an identifiable form is essential for the purpose (section 2.1.11). Ask your data governance office before sharing. This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Data-Sharing-Integration-and-Interoperability-Standard.ashx"
+    ]
   }
 ]

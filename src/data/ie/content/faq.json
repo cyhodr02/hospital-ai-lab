@@ -190,5 +190,12 @@
     "sources": [
       "https://www.dataprotection.ie/en/organisations/know-your-obligations/data-security-guidance"
     ]
+  },
+  {
+    "question": "Should copies held by an AI supplier be in our retention schedule?",
+    "answer": "We suggest you include them. The Data Protection Commission’s blog on AI and large language models says that without a retention schedule and associated processes, an organisation risks non-compliance with the storage limitation principle. List where the supplier keeps records, prompts and outputs, how long, and how deletion is confirmed, then check the plan with your Data Protection Officer. This is general information, not legal advice.",
+    "sources": [
+      "https://www.dataprotection.ie/en/dpc-guidance/blogs/AI-LLMs-and-Data-Protection"
+    ]
   }
 ]

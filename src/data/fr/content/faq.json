@@ -188,5 +188,12 @@
     "sources": [
       "https://www.cnil.fr/fr/securite-sauvegarder"
     ]
+  },
+  {
+    "question": "Un audit sans fuite détectée prouve-t-il qu’un modèle d’IA est sûr ?",
+    "answer": "Non. La page de la CNIL qui présente la bibliothèque PANAME (8 décembre 2026) précise qu’un résultat négatif lors d’un audit ne permet pas d’exclure définitivement tout risque de fuite. Demandez au fournisseur la version testée, la date, les attaques essayées et les limites écrites du test, puis transmettez ces éléments à votre DPD. Il s’agit d’une information générale, pas d’un avis juridique.",
+    "sources": [
+      "https://www.cnil.fr/fr/paname"
+    ]
   }
 ]
