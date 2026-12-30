@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-30T07:50:12.710Z",
-  "source": "PERSI·ANTARA",
+  "updatedAt": "2026-12-30T10:28:51.569Z",
+  "source": "PERSI · ANTARA · CNBC Indonesia · Sindonews · detikHealth · PORMIKI",
   "items": [
+    {
+      "title": "AI Buatan China Dituding Berada di Balik Tsunami Serangan Siber Global",
+      "link": "https://tekno.sindonews.com/read/1788565/207/ai-buatan-china-dituding-berada-di-balik-tsunami-serangan-siber-global-1798611122",
+      "source": "Sindonews",
+      "pubDate": "2026-12-30T08:49:43.000Z"
+    },
     {
       "title": "AI Tolak Bayar Klaim Asuransi Pasien, Wakil Rakyat Turun Tangan",
       "link": "https://www.cnbcindonesia.com/tech/20261228121448-37-797693/ai-tolak-bayar-klaim-asuransi-pasien-wakil-rakyat-turun-tangan",
@@ -368,12 +374,6 @@
       "link": "https://www.antaranews.com/berita/5892527/palantir-dan-fis-ubah-industri-manufaktur-farmasi-dengan-kecerdasan-berbasis-ai",
       "source": "ANTARA",
       "pubDate": "2026-12-02T02:17:42.000Z"
-    },
-    {
-      "title": "Mengenal Teknologi Robotik dalam Membantu Operasi Kanker Serviks",
-      "link": "https://www.cnnindonesia.com/gaya-hidup/20260530094817-260-1363620/mengenal-teknologi-robotik-dalam-membantu-operasi-kanker-serviks",
-      "source": "CNN Indonesia",
-      "pubDate": "2026-11-30T09:27:56.000Z"
     }
   ]
 }
