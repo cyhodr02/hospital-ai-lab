@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-30T05:28:08.725Z",
+  "updatedAt": "2026-12-30T09:19:00.445Z",
   "items": [
+    {
+      "title": "인하대병원, 전 직원 AI 협업 플랫폼 도입",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020103",
+      "source": "의학신문",
+      "pubDate": "2026-12-30T16:14:29.000Z"
+    },
     {
       "title": "서울성모병원, 의료기관 생성형 AI 활용 기준 제시",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020069",
@@ -1894,14 +1900,6 @@
       "pubDate": "2026-12-05T21:48:00.000Z",
       "popular": true,
       "rank": 4
-    },
-    {
-      "title": "[한양대병원] AI 전문가 부트캠프 성과 발표회 개최",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253714",
-      "source": "병원신문",
-      "pubDate": "2026-12-05T21:27:00.000Z",
-      "popular": true,
-      "rank": 6
     }
   ],
   "source": "청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 보건복지부 · 디지털투데이 · AI타임스 · 연합뉴스"
