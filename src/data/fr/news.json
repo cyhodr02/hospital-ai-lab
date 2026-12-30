@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T23:16:17.119Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Les Numériques · 20 Minutes · Le Parisien · Ouest-France · Egora · Hospimedia · Libération · Europe 1 · Sud Ouest · France 24 · Le Figaro · Les Échos",
+  "updatedAt": "2026-12-30T00:17:29.999Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Les Numériques · 20 Minutes · Le Parisien · Ouest-France · Hospimedia · Egora · Libération · Europe 1 · Sud Ouest · France 24 · Le Figaro · Les Échos",
   "items": [
     {
       "title": "Cancer, maladies rares : comment l'intelligence artificielle accélère la recherche de nouveaux traitements",
@@ -553,24 +553,6 @@
       "link": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-des-melanomes-pris-pour-des-grains-de-beaute-benins-les-failles-du-depistage-cutane-en-pharmacie_8303397.html#xtor=RSS-3-%5Bsante%5D",
       "source": "franceinfo",
       "pubDate": "2026-11-30T11:40:10.000Z"
-    },
-    {
-      "title": "MedGPT bientôt dans le giron d'Equasens",
-      "link": "https://dsih.fr/articles/6483/medgpt-bientot-dans-le-giron-dequasens",
-      "source": "DSIH",
-      "pubDate": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "title": "L'IA aurait cassé RSA, ou la chienlit pour Noël",
-      "link": "https://dsih.fr/articles/6486/lia-aurait-casse-rsa-ou-la-chienlit-pour-noel",
-      "source": "DSIH",
-      "pubDate": "2026-11-30T00:00:00.000Z"
-    },
-    {
-      "title": "L’IA dans la Santé : et si vous transformiez l’essai ?",
-      "link": "https://dsih.fr/articles/6484/lia-dans-la-sante-et-si-vous-transformiez-lessai",
-      "source": "DSIH",
-      "pubDate": "2026-11-30T00:00:00.000Z"
     }
   ]
 }
