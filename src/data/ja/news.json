@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-29T22:17:15.245Z",
-  "source": "CBnews・厚生労働省・デジタル庁",
+  "updatedAt": "2026-12-30T01:47:04.576Z",
+  "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · CBnews · デジタル庁 · 厚生労働省 · GIGAZINE · 日経クロステック",
   "items": [
+    {
+      "title": "AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果",
+      "link": "https://gigazine.net/news/20261230-ai-predict-risk-of-death/",
+      "source": "GIGAZINE",
+      "pubDate": "2026-12-29T23:00:00.000Z"
+    },
     {
       "title": "[ITmedia News] 海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む",
       "link": "https://www.itmedia.co.jp/news/article/2612/28/2000004457/",
@@ -480,12 +486,6 @@
       "source": "CBnews",
       "pubDate": "2026-11-30T03:30:00.000Z",
       "tier": "B"
-    },
-    {
-      "title": "行政文書ファイルの紛失及び個人情報の漏えいのおそれについて",
-      "link": "https://www.mhlw.go.jp/stf/newpage_77699.html",
-      "source": "厚生労働省",
-      "pubDate": "2026-11-30T00:00:00.000Z"
     }
   ]
 }
