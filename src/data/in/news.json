@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-30T11:17:38.349Z",
-  "source": "ET HealthWorld · Express Healthcare · Medical Dialogues · The Hindu · The Economic Times · Mint",
+  "updatedAt": "2026-12-30T12:14:44.720Z",
+  "source": "ET HealthWorld · Express Healthcare · Medical Dialogues · The Hindu · The Economic Times · Mint · Analytics India Magazine",
   "items": [
+    {
+      "title": "From Alzheimer’s to AI Safety, OpenAI Foundation Commits $1 Bn Across 200+ Groups",
+      "link": "https://analyticsindiamag.com/ai-news/openai-foundation-crosses-1-billion-grant-target-ahead-of-schedule",
+      "source": "Analytics India Magazine",
+      "pubDate": "2026-12-30T11:59:08.000Z"
+    },
     {
       "title": "Amazon’s AI health assistant can be tricked into exposing own security flaws: Report",
       "link": "https://indianexpress.com/article/technology/tech-news-technology/amazon-ai-health-agent-security-flaws-report-11025699/",
