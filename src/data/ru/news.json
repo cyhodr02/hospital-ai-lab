@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T20:16:44.491Z",
-  "source": "Медвестник · Vademecum · Хабр · Российская газета · 3DNews · CNews · Фармвестник · Коммерсантъ · Московский комсомолец",
+  "updatedAt": "2026-12-30T21:14:05.901Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "Искусственный интеллект, семейные врачи и вера народа",
@@ -871,30 +871,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-01_meditsinskij_tsentr_akademika",
       "source": "CNews",
       "pubDate": "2026-12-01T07:01:00.000Z"
-    },
-    {
-      "title": "Российская модель ИИ предупредила о болезнях более чем 170 000 пациентов",
-      "link": "https://www.vedomosti.ru/technology/articles/2026/12/01/1416784-model-ii-predupredila-o-boleznyah",
-      "source": "Ведомости",
-      "pubDate": "2026-11-30T21:09:58.000Z"
-    },
-    {
-      "title": "Для заявителей государственной регистрации медицинских изделий и испытательных лабораторий",
-      "link": "http://www.roszdravnadzor.gov.ru/news/50325",
-      "source": "Росздравнадзор",
-      "pubDate": "2026-11-30T21:00:00.000Z"
-    },
-    {
-      "title": "Для субъектов обращения медицинских изделий",
-      "link": "http://www.roszdravnadzor.gov.ru/news/50324",
-      "source": "Росздравнадзор",
-      "pubDate": "2026-11-30T21:00:00.000Z"
-    },
-    {
-      "title": "В Московской области ИИ будет выявлять риски болезни до появления симптомов",
-      "link": "https://rg.ru/2026/11/30/reg-cfo/svetlana-slushaet.html",
-      "source": "Российская газета",
-      "pubDate": "2026-11-30T20:49:14.000Z"
     }
   ]
 }
