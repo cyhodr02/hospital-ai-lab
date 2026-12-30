@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T16:55:52.126Z",
+  "updatedAt": "2026-12-30T19:56:28.852Z",
   "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
     {
@@ -7,6 +7,12 @@
       "link": "http://www.newsmp.com/news/articleView.html?idxno=260256",
       "source": "의약뉴스",
       "pubDate": "2026-12-30T19:59:38.000Z"
+    },
+    {
+      "title": "직원 6명 회사가 1000억 투자 유치 … “전화해~” AI 비서의 비결",
+      "link": "https://www.mk.co.kr/news/stock/12245934",
+      "source": "매일경제",
+      "pubDate": "2026-12-30T19:50:00.000Z"
     },
     {
       "title": "편리한 줄만 알았는데…챗GPT에 맡기지 말아야 할 '5가지'",
@@ -6383,14 +6389,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423732",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-09T10:27:50.000Z"
-    },
-    {
-      "title": "고대의대생 창업팀, 범정부 공공데이터·AI 창업경진대회 왕중왕전 대상",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243439",
-      "source": "라포르시안",
-      "pubDate": "2026-12-09T10:26:04.000Z",
-      "popular": true,
-      "rank": 8
     }
   ]
 }
