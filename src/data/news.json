@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-30T05:04:41.946Z",
+  "updatedAt": "2026-12-30T05:59:18.947Z",
   "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부",
   "items": [
+    {
+      "title": "대한비과학회 신임 회장에 서울성모병원 김수환 교수",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99840",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-30T14:43:18.000Z"
+    },
     {
       "title": "서울성모병원, 의료기관 생성형 AI 활용 기준 제시",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020069",
@@ -163,6 +169,18 @@
       "link": "http://www.newsmp.com/news/articleView.html?idxno=260231",
       "source": "의약뉴스",
       "pubDate": "2026-12-30T05:55:00.000Z"
+    },
+    {
+      "title": "'대구 AI기반 응급의료시스템' 규제자유특구 예비특구에 선정",
+      "link": "https://www.yna.co.kr/view/AKR20261230115700053",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-30T05:37:36.000Z"
+    },
+    {
+      "title": "복지부, 총 562억 원 규모 보건의료 연구개발사업 116개 과제 수행기관 모집",
+      "link": "https://www.mohw.go.kr/board.es?mid=a10503000000&bid=0027&list_no=1493412&act=view",
+      "source": "보건복지부",
+      "pubDate": "2026-12-30T05:26:00.000Z"
     },
     {
       "title": "유한양행, AI 신약개발 플랫폼 ‘유니버스’ 내년 상반기 구축한다",
@@ -6377,26 +6395,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423698",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-09T07:54:55.000Z"
-    },
-    {
-      "title": "원주 의료기기·대만 신주 인공지능 기술 결합…산업협력 확대",
-      "link": "https://www.yna.co.kr/view/AKR20261209147200062",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-09T07:25:19.000Z"
-    },
-    {
-      "title": "식약처 오픈 API 관리 구멍…리베이트 의사·병원 실명까지 노출",
-      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045314",
-      "source": "청년의사",
-      "pubDate": "2026-12-09T07:07:33.000Z",
-      "popular": true,
-      "rank": 5
-    },
-    {
-      "title": "AI 심전도 이어 AI 의무기록…동아에스티, 디지털헬스 보폭 넓힌다",
-      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045315",
-      "source": "청년의사",
-      "pubDate": "2026-12-09T06:25:20.000Z"
     }
   ]
 }
