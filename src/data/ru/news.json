@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-30T00:04:53.018Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2026-12-30T12:12:45.849Z",
+  "source": "Медвестник · Vademecum · Хабр · 3DNews · CNews · Фармвестник · Коммерсантъ · Московский комсомолец",
   "items": [
+    {
+      "title": "Агенты выходят из чата, или Как специализированные ИИ-системы вытесняют универсальных ботов в науке и продакшене",
+      "link": "https://habr.com/ru/companies/ru_mts/articles/1111476/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1111476",
+      "source": "Хабр",
+      "pubDate": "2026-12-30T12:00:35.000Z"
+    },
+    {
+      "title": "РКБ Татарстана запустила нейросеть для постановки диагнозов",
+      "link": "https://kazan.mk.ru/social/2026/12/30/rkb-tatarstana-zapustila-neyroset-dlya-postanovki-diagnozov.html",
+      "source": "Московский комсомолец",
+      "pubDate": "2026-12-30T12:00:00.000Z"
+    },
     {
       "title": "ИИ-модели отказывались от полезных медицинских рекомендаций в угоду людям",
       "link": "https://www.rbc.ru/rbcfreenews/6b34039fcfb938834b94cd70",
