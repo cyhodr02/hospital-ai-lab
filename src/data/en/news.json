@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-30T09:25:26.976Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · Radiology Business · TechCrunch · NEJM AI · The Guardian",
+  "updatedAt": "2026-12-30T10:24:05.443Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · TechCrunch · The Guardian · NEJM AI",
   "items": [
+    {
+      "title": "STAT+: 3 key issues to watch at the FDA in 2027",
+      "link": "https://www.statnews.com/2026/12/30/fda-outlook-2027-sara-brenner-issues-pdufa-ai-regulation/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-30T09:30:00.000Z"
+    },
+    {
+      "title": "Opinion: How the U.S. medical school association thinks about AI",
+      "link": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/?utm_campaign=rss",
+      "source": "STAT",
+      "pubDate": "2026-12-30T09:30:00.000Z"
+    },
     {
       "title": "The year in candor: 25 quotes from healthcare leaders",
       "link": "https://www.beckershospitalreview.com/hospital-management-administration/the-year-in-candor-25-quotes-from-healthcare-leaders/",
@@ -1777,12 +1789,6 @@
       "link": "https://hitconsultant.net/2026/11/30/leadership-skills-healthcare-coos-will-need-next-decade/",
       "source": "HIT Consultant",
       "pubDate": "2026-11-30T11:48:00.000Z"
-    },
-    {
-      "title": "Opinion: California is banning AI doctors. Instead, it should follow Utah’s lead",
-      "link": "https://www.statnews.com/2026/11/30/california-ai-doctor-ban-research-doctronic-utah/?utm_campaign=rss",
-      "source": "STAT",
-      "pubDate": "2026-11-30T09:30:00.000Z"
     }
   ]
 }
