@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-30T07:18:01.397Z",
-  "source": "franceinfo·Les Échos·Numerama·Le Monde·La Croix·ZDNet France·Le Figaro·Ouest-France·Sciences et Avenir·Challenges·La Tribune·France 24·Sud Ouest·Libération·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Europe 1·Public Sénat·Maddyness",
+  "updatedAt": "2026-12-30T10:55:51.080Z",
+  "source": "ZDNet France·franceinfo·Les Échos·Numerama·Le Monde·La Croix·Le Figaro·Ouest-France·Sciences et Avenir·Challenges·La Tribune·France 24·Sud Ouest·Libération·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Europe 1·Public Sénat",
   "items": [
+    {
+      "title": "OpenAI et Anthropic accusés d’avoir sacrifié la sécurité pour lancer leurs IA plus vite",
+      "link": "https://www.zdnet.fr/actualites/openai-et-anthropic-accuses-davoir-sacrifie-la-securite-pour-lancer-leurs-ia-plus-vite-511096.htm#xtor=RSS-1",
+      "source": "ZDNet France",
+      "pubDate": "2026-12-30T10:12:24.000Z"
+    },
     {
       "title": "Mark Zuckerberg, Sam Altman, Elon Musk&#x2026; Les grands patrons de l'IA auditionn&#xE9;s par le Congr&#xE8;s am&#xE9;ricain le 9&#xA0;f&#xE9;vrier",
       "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/mark-zuckerberg-sam-altman-elon-musk-les-grands-patrons-de-l-ia-auditionnes-par-le-congres-americain-le-9-fevrier_8348843.html#xtor=RSS-3-[lestitres]",
@@ -405,15 +411,15 @@
       "pubDate": "2026-12-15T09:21:41.000Z"
     },
     {
-      "title": "G20 : Trump «rejette catégoriquement» toute régulation internationale de l'IA, Macron préconise de ne «pas attendre la catastrophe»",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbWtDeVg2Z2g3MnREZEZpUWVKcE1xVFhSalh5b09OVlFSblFwM19ZWEszTnVwbl95eGJVdDRNRjB1R3Budy1oTmVTX2lZenViRTZIMzNuOUJGNV9hY2hBT0JFVkMydDZVeHRFS2VZQkdwUnZRTk9KQmlGZ0o4VXJyV0tIc1RZdmhDazVJZU5vTGxGdjNJRC1heGdHendtSHhxZTJVcl9PU1lQX290Wm1BdnpBX2hBSXJYNjFGRDU0ZnY2SE1rUTdaWmdpdHBha18yMHc?oc=5",
-      "source": "Le Figaro",
-      "pubDate": "2026-12-15T08:00:00.000Z"
-    },
-    {
       "title": "Emploi : l’Union européenne veut interdire les licenciements par l’intelligence artificielle et consacrer le droit à la déconnexion",
       "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSXA4NkpJMVFNUkdnTWFNVm02bEpfczEyZ0FndU9JZ1JqeWVFOFQtSy1hTUtjb0lyTEJNSGJDaWlPX3ZNbkRDQlNubUowamNoa2lUSDR4bmxLelhpUzBHUTgyQWJicEN1b1IyRGVLSUNTZTF0cGtVbUhuR3hXY1k0SjNybHlwVjNwc3M1RklqZkZyWHpYVGxZcktVMUFDMzlDcW1wTU1IdE5SX0hJNXMxYkhYZnRoUjk4Y0xZTHh2TlFLVHFjaGJKSlVEQjFTZklFXzU3YUR1N0Z2TlBkbGpnVFd2U09YVlNkcDhUMkFNczJPSmlCU0NfSFJ4YXMxYk13TzQzVl9Cc050SEtIeUpN?oc=5",
       "source": "Sud Ouest",
+      "pubDate": "2026-12-15T08:00:00.000Z"
+    },
+    {
+      "title": "G20 : Trump «rejette catégoriquement» toute régulation internationale de l'IA, Macron préconise de ne «pas attendre la catastrophe»",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbWtDeVg2Z2g3MnREZEZpUWVKcE1xVFhSalh5b09OVlFSblFwM19ZWEszTnVwbl95eGJVdDRNRjB1R3Budy1oTmVTX2lZenViRTZIMzNuOUJGNV9hY2hBT0JFVkMydDZVeHRFS2VZQkdwUnZRTk9KQmlGZ0o4VXJyV0tIc1RZdmhDazVJZU5vTGxGdjNJRC1heGdHendtSHhxZTJVcl9PU1lQX290Wm1BdnpBX2hBSXJYNjFGRDU0ZnY2SE1rUTdaWmdpdHBha18yMHc?oc=5",
+      "source": "Le Figaro",
       "pubDate": "2026-12-15T08:00:00.000Z"
     },
     {
@@ -573,15 +579,15 @@
       "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
-      "title": "Eviden, le champion européen de la cybersécurité souveraine à l’ère de l’IA et du post-quantique",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRlQ5Q1E0bzdnaWdDNEZIMjVzM2JHQl85MmtGVnFHamZBekdCVHBhLXNhTVFnUlRUNTNfSUNqd2VERW9mRHZYU2VYMFZVaWNHV3BnalhhXzRsSXhWMEptREgzZXBjZnY4d3E2OXpJLVJSOUwtV01PbkJmaWwxeVJSRU12TWxCeEVZMmlLLXFMbzFyLS1vbm5WWFY5Y1Myb3Y4dndLVHBKY3dSSUQxbG1nanJ3NElvckVjbU5WZXhSXy1rSE1tZjlNWk1FU2p1TTZ3aGhDMg?oc=5",
-      "source": "Challenges",
-      "pubDate": "2026-12-10T08:00:00.000Z"
-    },
-    {
       "title": "Jouets équipés d’IA : la haute-commissaire à l’Enfance va saisir la Commission européenne et la Cnil",
       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQemlSTWpTeWR2S29TUTBac1J6d2pFOWRkRDhMa0xlYkt0MUhzVzIyM09NVTVTc05WNXF4UzVUNng3TVU0bE1fUlFtZWY3WVVLTnBpcnVCNG5jdC1kNG0wUGN0UDM2ZEd2TzNHMHNRbXZSVS1TY1BUSmZBOHlVVUFrLVdTSXpjV3dPQmZOZ05MbTlHUi1QZjd6QlFfc3FHeXhwbWc1YWlwLVl0VnpxRTV0WWFBRDhhMUtTOWdfN2ZtMW1sSWpOWnQ5azVGZ09pUHgzTWotU2QtOHM4ZDhtQ25ad0hHbUxqWUM2YWVPbDc3QjB0S21hZjBoal9KR3J2ajlCMHRCVFlCLXphVndaa1J1U0hsT1pRY0pWUGV3?oc=5",
       "source": "Libération",
+      "pubDate": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "title": "Eviden, le champion européen de la cybersécurité souveraine à l’ère de l’IA et du post-quantique",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRlQ5Q1E0bzdnaWdDNEZIMjVzM2JHQl85MmtGVnFHamZBekdCVHBhLXNhTVFnUlRUNTNfSUNqd2VERW9mRHZYU2VYMFZVaWNHV3BnalhhXzRsSXhWMEptREgzZXBjZnY4d3E2OXpJLVJSOUwtV01PbkJmaWwxeVJSRU12TWxCeEVZMmlLLXFMbzFyLS1vbm5WWFY5Y1Myb3Y4dndLVHBKY3dSSUQxbG1nanJ3NElvckVjbU5WZXhSXy1rSE1tZjlNWk1FU2p1TTZ3aGhDMg?oc=5",
+      "source": "Challenges",
       "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
@@ -879,15 +885,15 @@
       "pubDate": "2026-12-03T08:12:38.000Z"
     },
     {
-      "title": "« Américaine, chinoise ou française, une IA risque toujours d’être imprévisible » : les alertes de Microsoft sur la cybersécurité",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMzlxZk03MTRpMUx2eTFFcUtteFhOTlJyemtaNXBxbjBDZmF5T2xFdVB4Si1MTWJHVjk5MW5rVEhheWtOcUhTMEZzU1RoWUFma0R6ZkxDYllzYU1CWXQ3eVR4UHF2WHIxbWU5LW55bUl6Wms1d2ZLN0VMbG5MOTZybWdxX2laNkwyUENPSmZHcV9mTERnWGpSckpBeEpicEpRTVVLSVo0Yks5MGtzWHRqWENGNS1zcVA5QVlHZnYtTE50RVBVM1dRWXBrd3FzekNWSGNGNlZrcE1GUTdTVGNEUGJKMVk1RXJ3UmVkTVpfRFRPWEhIYVk2SUhiUVpUMUFuQ2JaWjZB?oc=5",
-      "source": "La Tribune",
-      "pubDate": "2026-12-03T08:00:00.000Z"
-    },
-    {
       "title": "« Il faut partir du caillou qu'on a dans la chaussure » : pour cet expert de Microsoft, les entreprises françaises prennent le problème de l'IA à l'envers",
       "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNZnpHS2JPNDdMSUtrWGNaWmhKZUVJbjVBQUJZdmswV2RReGFiRjVxTkZBNHNkYVhSOTUyZDhSdlZXNHNYWHYwRDJLeTRKeVUwV1ZMXzFRWmF5SGRxbGhGOVBXR0k5RW9PR0trZ1NpUE93SnlnQUJwUGVvQUhqbXQ1M0wyeVViekM5UTlpTzVWOVhGWktxUVBueWo3LU9ObUtCRUhtdTFPSVVxU3lfZ1hmSERLd2NONnJfQ3NmYklOYmw5em9tV3VKQ2NjdXcxUjFJcHFpTUh3MnNWTlMxX3BsYWczZmQ5N3FHZlFtMllEUEEtTXhQYWtaY2RrSVc3ajZiQUZBYTQxeUg5bDNZM3Ita1RJVTRuQUFkS0lQaVJEdDR3cm56QzJYd0ttYjNob1ZQX1BsN281elk?oc=5",
       "source": "Les Échos",
+      "pubDate": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "title": "« Américaine, chinoise ou française, une IA risque toujours d’être imprévisible » : les alertes de Microsoft sur la cybersécurité",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPMzlxZk03MTRpMUx2eTFFcUtteFhOTlJyemtaNXBxbjBDZmF5T2xFdVB4Si1MTWJHVjk5MW5rVEhheWtOcUhTMEZzU1RoWUFma0R6ZkxDYllzYU1CWXQ3eVR4UHF2WHIxbWU5LW55bUl6Wms1d2ZLN0VMbG5MOTZybWdxX2laNkwyUENPSmZHcV9mTERnWGpSckpBeEpicEpRTVVLSVo0Yks5MGtzWHRqWENGNS1zcVA5QVlHZnYtTE50RVBVM1dRWXBrd3FzekNWSGNGNlZrcE1GUTdTVGNEUGJKMVk1RXJ3UmVkTVpfRFRPWEhIYVk2SUhiUVpUMUFuQ2JaWjZB?oc=5",
+      "source": "La Tribune",
       "pubDate": "2026-12-03T08:00:00.000Z"
     },
     {
@@ -1455,15 +1461,15 @@
       "pubDate": "2026-11-17T08:11:26.000Z"
     },
     {
-      "title": "Intelligence artificielle : forte baisse des offres d’emploi dans les métiers les plus exposés",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdjdId3lWWXFPem5VdG1OcTU5WW8yUEs2R2VLOUE5aENRWThyXzBTSHhwTnA5YUZlVWVwbndXQ0E5bU50MjVmYnpNUnlCZ2hFNUxnTEFxZjNjOU9UdUhGLVhTdWxFN01paEhfNXptTjFxczFqcHZOdk14NktMcjlvQjVaaTI4RE5TbjFGcU9lYXJRSXREV3VKcUxMQlpzVTVBUFptZUFOTC1ZTlZ3LUIwWFRqdjBzQWZuSVIxc1BpZmo2YWVYUzh1eHFSaDNhaDdDZTQzekM2bWg5UXQ0dGxTSHVnWUgtcnFVcjFlMC03SXBnYlRWd3g4aXgzUG0?oc=5",
-      "source": "Le Parisien",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
       "source": "La Croix",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Intelligence artificielle : forte baisse des offres d’emploi dans les métiers les plus exposés",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPdjdId3lWWXFPem5VdG1OcTU5WW8yUEs2R2VLOUE5aENRWThyXzBTSHhwTnA5YUZlVWVwbndXQ0E5bU50MjVmYnpNUnlCZ2hFNUxnTEFxZjNjOU9UdUhGLVhTdWxFN01paEhfNXptTjFxczFqcHZOdk14NktMcjlvQjVaaTI4RE5TbjFGcU9lYXJRSXREV3VKcUxMQlpzVTVBUFptZUFOTC1ZTlZ3LUIwWFRqdjBzQWZuSVIxc1BpZmo2YWVYUzh1eHFSaDNhaDdDZTQzekM2bWg5UXQ0dGxTSHVnWUgtcnFVcjFlMC03SXBnYlRWd3g4aXgzUG0?oc=5",
+      "source": "Le Parisien",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -1794,12 +1800,6 @@
       "title": "5 000 emplois remplacés par l’IA ? Barclays taille dans ses effectifs au nom des « gains d’efficacité » permis par l’intelligence artificielle",
       "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOTEM4ZVVDdEEwczFQMHhxNkNkWl9YSW9vQUFIelRxeUc1V2xWc2ExOHpuVlA1Q181NnhVaGt3V3JWd1dCQXhwb19iRWk0UnRSNkZJM2FKMjdJSVZUZkYwVnJjdWw4a3dUZ3ZjdEg2aVlBT081M0liODMwVkNiSEdHS2VJMGVuRlpTMW9BLUJfNGVydmV0SHFhUXhpWmtuRW9XVG9NYm81UzduazVqa1FFdjI3VHB0V1hISldBSnpwS1hRTmxiOWpsTzRBMzhhMlZ3ZDR2Y01jc3BLVXRfRklYS2NJd1ozb3pDMDE2MHRwZzRKRnVFWHFLY0xvV3duenBKQm9EVFBQalV1ZnFNS3JTYXAxR3lHa3J0VzhYMDF0OWt2Z00?oc=5",
       "source": "Challenges",
-      "pubDate": "2026-10-22T07:00:00.000Z"
-    },
-    {
-      "title": "Les entreprises ne savent pas quelle IA elles utilisent",
-      "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KY0N6MzVlczljb01TSlFVc25EbVBZWHVMNGt1U09PNkU5YlVRb0FmUVVNLVNlUFhENFJ2cXllQkhIMlFudFJ5UDFxa18?oc=5",
-      "source": "Maddyness",
       "pubDate": "2026-10-22T07:00:00.000Z"
     }
   ]

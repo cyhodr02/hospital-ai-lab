@@ -1,7 +1,55 @@
 {
-  "updatedAt": "2026-12-30T07:15:47.226Z",
+  "updatedAt": "2026-12-30T10:53:26.393Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Kandinsky 3D — новая версия генеративной модели для создания 3D-объектов теперь в Open Source",
+      "link": "https://habr.com/ru/companies/sberbank/articles/1126662/?utm_campaign=1126662&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-30T10:33:39.000Z"
+    },
+    {
+      "title": "Как я запустил Qwen4 Uncensored на NVIDIA Blackwell в Google Colab и подключил её к своему ИИ-агенту",
+      "link": "https://habr.com/ru/articles/1127006/?utm_campaign=1127006&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-30T10:20:25.000Z"
+    },
+    {
+      "title": "Как компании используют ИИ в работе: разбираем 5 сценариев",
+      "link": "https://habr.com/ru/companies/shtab/articles/1126990/?utm_campaign=1126990&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-30T10:07:12.000Z"
+    },
+    {
+      "title": "Хакеры украли у Google код двух ИИ-моделей, заточенных на задачи кибербезопасности",
+      "link": "https://www.cnews.ru/news/top/2026-12-30_u_krupnoj_it-kompanii_ukrali",
+      "source": "CNews",
+      "pubDate": "2026-12-30T08:24:00.000Z"
+    },
+    {
+      "title": "Предприятия начали переписывать зарубежное ПО с помощью ИИ",
+      "link": "https://www.cnews.ru/news/line/2026-12-30_predpriyatiya_nachali_perepisyvat",
+      "source": "CNews",
+      "pubDate": "2026-12-30T08:16:00.000Z"
+    },
+    {
+      "title": "Заставляем ИИ-агента объяснить свои решения",
+      "link": "https://habr.com/ru/companies/ru_mts/articles/1115042/?utm_campaign=1115042&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-30T07:30:11.000Z"
+    },
+    {
+      "title": "От ответов к действиям: как корпоративный ИИ поменял бизнес в 2026 году",
+      "link": "https://habr.com/ru/companies/teamly/articles/1126690/?utm_campaign=1126690&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-30T07:22:09.000Z"
+    },
+    {
+      "title": "Как я разделил задачи и контекст между AI-агентами",
+      "link": "https://habr.com/ru/articles/1126910/?utm_campaign=1126910&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-30T07:16:56.000Z"
+    },
     {
       "title": "Нижегородская область вошла в тройку регионов-лидеров ПФО по числу компаний, использующих ИИ",
       "link": "https://www.cnews.ru/news/line/2026-12-30_nizhegorodskaya_oblast_voshla",
@@ -1753,54 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-18_issledovanie_korus_konsalting",
       "source": "CNews",
       "pubDate": "2026-12-18T07:59:00.000Z"
-    },
-    {
-      "title": "Никаких секретов: GPT-6.3 Astra научилась читать по губам и восстанавливать уничтоженные документы — но не всегда точно",
-      "link": "https://3dnews.ru/1152801/nikakih-sekretov-gpt63-astra-nauchilas-chitat-po-gubam-i-vosstanavlivat-unichtogennie-dokumenti-no-ne-vsegda-tochno",
-      "source": "3DNews",
-      "pubDate": "2026-12-18T07:57:00.000Z"
-    },
-    {
-      "title": "Как реестр ИИ‑инструментов помогает ускорить разработку",
-      "link": "https://habr.com/ru/specials/1121740/?utm_campaign=1121740&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-18T07:44:47.000Z"
-    },
-    {
-      "title": "«РТ-Техприемка» представила ИИ-агентов для специалистов по качеству",
-      "link": "https://www.cnews.ru/news/line/2026-12-18_rt-tehpriemka_predstavila",
-      "source": "CNews",
-      "pubDate": "2026-12-18T07:33:00.000Z"
-    },
-    {
-      "title": "Почти миллион строк и десять ИИ‑агентов. Что я им показал, прежде чем они начали хорошо строить",
-      "link": "https://habr.com/ru/articles/1121656/?utm_campaign=1121656&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-17T19:49:41.000Z"
-    },
-    {
-      "title": "Токены и доступы AI-агентов: как выдать агенту права сотрудника и не потерять контроль",
-      "link": "https://habr.com/ru/articles/1121624/?utm_campaign=1121624&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-17T18:07:20.000Z"
-    },
-    {
-      "title": "Разработчик встроил компактную LLM для исправления ошибок печати прямо в механическую клавиатуру Keychron",
-      "link": "https://habr.com/ru/articles/1121574/?utm_campaign=1121574&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-17T16:23:13.000Z"
-    },
-    {
-      "title": "Копилот, но не автопилот: ошибки AI-трансформации бизнеса",
-      "link": "https://habr.com/ru/articles/1121560/?utm_campaign=1121560&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-17T15:50:30.000Z"
-    },
-    {
-      "title": "Опрос RDN Group: 11,1% участников сообщили о системном применении ИИ в бизнес-процессах",
-      "link": "https://www.cnews.ru/news/line/2026-12-17_opros_rdn_group_111_uchastnikov",
-      "source": "CNews",
-      "pubDate": "2026-12-17T14:47:00.000Z"
     }
   ]
 }

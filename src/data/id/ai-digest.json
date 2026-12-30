@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-30T07:16:13.472Z",
+  "updatedAt": "2026-12-30T10:53:52.787Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Chery kenalkan teknologi embodied AI lewat robot di Jakarta",
+      "link": "https://www.antaranews.com/berita/5943095/chery-kenalkan-teknologi-embodied-ai-lewat-robot-di-jakarta",
+      "source": "ANTARA",
+      "pubDate": "2026-12-30T10:30:56.000Z"
+    },
+    {
+      "title": "Telkom Bekali UMKM Surabaya Kemampuan AI untuk Bersaing di Pasar Digital",
+      "link": "https://inet.detik.com/telecommunication/d-8820348/telkom-bekali-umkm-surabaya-kemampuan-ai-untuk-bersaing-di-pasar-digital",
+      "source": "detikINET",
+      "pubDate": "2026-12-30T10:25:00.000Z"
+    },
+    {
+      "title": "16 Peneliti Raksasa AI Mundur Massal karena Khawatir Hilang Kendali",
+      "link": "https://www.liputan6.com/tekno/read/8361933/16-peneliti-raksasa-ai-mundur-massal-karena-khawatir-hilang-kendali",
+      "source": "Liputan6",
+      "pubDate": "2026-12-30T10:07:18.000Z"
+    },
+    {
+      "title": "Kontroversi Kepala AI Meta, Sebut Manusia Bodoh dan Akan Digantikan AI",
+      "link": "https://mediaindonesia.com/teknologi/972810/kontroversi-kepala-ai-meta-sebut-manusia-bodoh-dan-akan-digantikan-ai",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-30T09:25:00.000Z"
+    },
+    {
+      "title": "UMKM Tak Punya Banyak Karyawan, AI Disiapkan Jadi 'Tim Tambahan'",
+      "link": "https://inet.detik.com/business/d-8820004/umkm-tak-punya-banyak-karyawan-ai-disiapkan-jadi-tim-tambahan",
+      "source": "detikINET",
+      "pubDate": "2026-12-30T08:20:09.000Z"
+    },
+    {
+      "title": "15 Prompt AI Video Tahun Baru 2027, dari Pergantian Tahun hingga Kembang Api",
+      "link": "https://katadata.co.id/lifestyle/varia/6b34a82488902/15-prompt-ai-video-tahun-baru-2027-dari-pergantian-tahun-hingga-kembang-api",
+      "source": "Katadata",
+      "pubDate": "2026-12-30T07:57:00.000Z"
+    },
+    {
+      "title": "Bos AI Meta Tuai Kontoversi: Sebut Manusia Tolol dan Akan Digantikan AI",
+      "link": "https://inet.detik.com/cyberlife/d-8819999/bos-ai-meta-tuai-kontoversi-sebut-manusia-tolol-dan-akan-digantikan-ai",
+      "source": "detikINET",
+      "pubDate": "2026-12-30T07:28:24.000Z"
+    },
     {
       "title": "Elon Musk hingga Zuckerberg Bakal Menghadap Kongres AS Bahas Aturan AI",
       "link": "https://www.cnnindonesia.com/teknologi/20261230113107-192-1444351/elon-musk-hingga-zuckerberg-bakal-menghadap-kongres-as-bahas-aturan-ai",
@@ -1759,48 +1801,6 @@
       "link": "https://inet.detik.com/security/d-8798097/prediksi-ancaman-siber-2027-ransomware-tanpa-enkripsi-sampai-serangan-ai",
       "source": "detikINET",
       "pubDate": "2026-12-14T13:15:20.000Z"
-    },
-    {
-      "title": "Bill Gates Peringatkan Risiko AI terhadap Keamanan Digital",
-      "link": "https://uzone.id/bill-gates-peringatkan-risiko-ai-terhadap-keamanan-digital",
-      "source": "Uzone",
-      "pubDate": "2026-12-14T11:00:00.000Z"
-    },
-    {
-      "title": "Artsky Ubah Wajah dan Suara Jadi Aset Ekonomi AI",
-      "link": "https://inet.detik.com/cyberlife/d-8797732/artsky-ubah-wajah-dan-suara-jadi-aset-ekonomi-ai",
-      "source": "detikINET",
-      "pubDate": "2026-12-14T09:51:19.000Z"
-    },
-    {
-      "title": "ASUS ExpertCenter PM670, All-in-One PC dengan Dukungan AI untuk Kantor",
-      "link": "https://katadata.co.id/digital/gadget/6b1faafb3c616/asus-expertcenter-pm670-all-in-one-pc-dengan-dukungan-ai-untuk-kantor",
-      "source": "Katadata",
-      "pubDate": "2026-12-14T09:10:00.000Z"
-    },
-    {
-      "title": "ChatGPT Makin Digandrungi Orang Indonesia, Pengguna Naik 50 Persen",
-      "link": "https://uzone.id/chatgpt-makin-digandrungi-orang-indonesia-pengguna-naik-50-persen",
-      "source": "Uzone",
-      "pubDate": "2026-12-14T08:30:00.000Z"
-    },
-    {
-      "title": "Rentetan Serangan Siber Lumpuhkan Layanan Global, AI Biang Keroknya?",
-      "link": "https://www.cnnindonesia.com/teknologi/20261214142533-185-1438641/rentetan-serangan-siber-lumpuhkan-layanan-global-ai-biang-keroknya",
-      "source": "CNN Indonesia",
-      "pubDate": "2026-12-14T07:31:54.000Z"
-    },
-    {
-      "title": "Janji Prabowo di Forum Bisnis AS: Pangkas BUMN hingga Efisiensi dengan AI",
-      "link": "https://katadata.co.id/berita/industri/6b1f814fc995d/janji-prabowo-di-forum-bisnis-as-pangkas-bumn-hingga-efisiensi-dengan-ai",
-      "source": "Katadata",
-      "pubDate": "2026-12-14T05:40:00.000Z"
-    },
-    {
-      "title": "AI ARTEX Diduga Dipakai Bobol CIA dan Sistem Ujian AS, Kini Data SMK Indonesia",
-      "link": "https://katadata.co.id/digital/teknologi/6b1f810b0abf2/ai-artex-diduga-dipakai-bobol-cia-dan-sistem-ujian-as-kini-data-smk-indonesia",
-      "source": "Katadata",
-      "pubDate": "2026-12-14T05:39:00.000Z"
     }
   ]
 }
