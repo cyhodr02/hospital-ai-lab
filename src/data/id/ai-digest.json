@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-30T02:58:28.161Z",
+  "updatedAt": "2026-12-30T07:16:13.472Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Elon Musk hingga Zuckerberg Bakal Menghadap Kongres AS Bahas Aturan AI",
+      "link": "https://www.cnnindonesia.com/teknologi/20261230113107-192-1444351/elon-musk-hingga-zuckerberg-bakal-menghadap-kongres-as-bahas-aturan-ai",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-30T06:15:07.000Z"
+    },
+    {
+      "title": "Google Jadi Korban Serangan Siber, Hacker Curi Kode dari Gemini",
+      "link": "https://www.cnnindonesia.com/teknologi/20261230110359-192-1444334/google-jadi-korban-serangan-siber-hacker-curi-kode-dari-gemini",
+      "source": "CNN Indonesia",
+      "pubDate": "2026-12-30T05:00:59.000Z"
+    },
+    {
+      "title": "Google Diretas Saat Natal, Kode Rahasia AI Gemini 4 Hydrogen dan Carbon Dicuri",
+      "link": "https://mediaindonesia.com/teknologi/972689/google-diretas-saat-natal-kode-rahasia-ai-gemini-4-hydrogen-dan-carbon-dicuri",
+      "source": "Media Indonesia",
+      "pubDate": "2026-12-30T04:19:00.000Z"
+    },
     {
       "title": "Living Lab Ventures Melalui Japan Thematic Fund Berinvestasi di TRADOM Inc, Hadirkan Solusi Pembayaran Lintas Negara dan Valas ke Asia Tenggara Berbasis AI-Fintech",
       "link": "https://mediaindonesia.com/ekonomi/972661/living-lab-ventures-melalui-japan-thematic-fund-berinvestasi-di-tradom-inc-hadirkan-solusi-pembayaran-lintas-negara-dan-valas-ke",
@@ -70,7 +88,7 @@
     },
     {
       "title": "Keahlian AI dan Keamanan Siber Diburu Perusahaan, Ini Daftar Kampus Penyedianya",
-      "link": "https://katadata.co.id/berita/industri/6b33cc0cc692f/keahlian-ai-dan-keamanan-siber-diburu-perusahaan-ini-daftar-kampus-penyedianya",
+      "link": "https://katadata.co.id/digital/teknologi/6b33cc0cc692f/keahlian-ai-dan-keamanan-siber-diburu-perusahaan-ini-daftar-kampus-penyedianya",
       "source": "Katadata",
       "pubDate": "2026-12-29T15:04:00.000Z"
     },
@@ -1783,24 +1801,6 @@
       "link": "https://katadata.co.id/digital/teknologi/6b1f810b0abf2/ai-artex-diduga-dipakai-bobol-cia-dan-sistem-ujian-as-kini-data-smk-indonesia",
       "source": "Katadata",
       "pubDate": "2026-12-14T05:39:00.000Z"
-    },
-    {
-      "title": "Bak Pandemi, Perusahaan Keamanan Kewalahan Hadapi Serangan AI",
-      "link": "https://inet.detik.com/security/d-8796954/bak-pandemi-perusahaan-keamanan-kewalahan-hadapi-serangan-ai",
-      "source": "detikINET",
-      "pubDate": "2026-12-14T04:45:57.000Z"
-    },
-    {
-      "title": "Serangan Siber Kian Masif, PM Australian Mengadu ke Bos-bos AI",
-      "link": "https://www.cnnindonesia.com/teknologi/20261214110404-192-1438516/pm-australia-bertemu-bos-ai-minta-bantuan-hadapi-serangan-siber",
-      "source": "CNN Indonesia",
-      "pubDate": "2026-12-14T04:13:12.000Z"
-    },
-    {
-      "title": "OpenAI Rilis GPT-6.3 Astra, Seberapa Andal Bikin Video dan Animasi?",
-      "link": "https://www.liputan6.com/tekno/read/8353175/openai-rilis-gpt-63-astra-seberapa-andal-bikin-video-dan-animasi",
-      "source": "Liputan6",
-      "pubDate": "2026-12-14T03:52:50.000Z"
     }
   ]
 }

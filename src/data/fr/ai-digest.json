@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:00:54.432Z",
+  "updatedAt": "2026-12-30T07:18:01.397Z",
   "source": "franceinfo·Les Échos·Numerama·Le Monde·La Croix·ZDNet France·Le Figaro·Ouest-France·Sciences et Avenir·Challenges·La Tribune·France 24·Sud Ouest·Libération·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Europe 1·Public Sénat·Maddyness",
   "items": [
     {
@@ -255,12 +255,6 @@
       "pubDate": "2026-12-21T08:12:54.000Z"
     },
     {
-      "title": "Manque de régulation, risque de «crise majeure»… : le scepticisme à l’égard de l’IA gagne les Américains, selon un sondage",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY055blZ2Y2pqdGlmWWhFUHJYMzNFMXFuQUpEa0NDSmdsRkhxWHZ0S3VtUmtJQUlIVUZoQl9CclFfN1prRHFzZXhvMldVTzNqSElGRTdrTm16c2tNZ00xbHlMOTVWd1Q1VVpNNkprTkktUE1odkdZQ05PSHY2UTBPaVRsbEplcWRaMkVZMHExcS1Cd3VIM0dfUG44QkxPdTIwUV9WakNaV29kSWVzc193OTN2SGdIaGM5RUJZT3ZNVWFoN2h1LUU5a005N1NRTG9Ud2VtWmxFWjMyVkVEbnlUZm9nMXlnQThNanI1OHdzSGNrb2JzTEg5WmN3?oc=5",
-      "source": "Le Figaro",
-      "pubDate": "2026-12-21T08:00:00.000Z"
-    },
-    {
       "title": "Ministères français ciblés, chaos dans les supermarchés australiens, FBI en alerte… L’IA fait-elle buguer la cybersécurité",
       "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPZno1QWlldFpnNnZGaThUYm5BRjlmRXIyazlrTTZlcFRRNThnQUgtUHNDdDhKVGdzOERTXzAxMjBObWJMcWlpNjEyMnlTcFFSOEJLX3l0cmpTU0Z3WDRCRm95Q0VoS3VvZ0REZmJSUjZhNko0bXoyWHBFN0dYOG5pbWpYWGtCY25LckpGX0lyVjFZdnJCd3o1cFhhTjd0Tm9nTlRBZFhwQ0Y0bXU0RmltTFVYWXFJTXB5U2U3aDROQms4MU5IZjA0blpOdUE3VG42NU5uVlAySjJRN3pCYUJ4VDEwb1FlM3h3c2tZcnFOc1gzajRKcmp3SVJhTjNuS3U5bC1zeFdERWpiQkczeWQ4ZUxISU5keUkxcDY5ZG50UTdETWpXLTlKRGN3cjFXbXpkamxV?oc=5",
       "source": "Libération",
@@ -270,6 +264,12 @@
       "title": "Cybersécurité : comment des outils d’intelligence artificielle comme ARTEX sont détournés pour faciliter les cyberattaques",
       "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNY252cVRqWTFiR3I4ZjJFMV9BNER6RVh5RFBMVGRWbnpGcGpzTUdmZmtiNkpETFVmZEQxdndra3R2VmtnRzFnN0hRdEdRbmhTWjlsQjdwSWwySDNXYlM2MnN2YVdUcTdYck52aGJsYm5HZzRvR1dyWHJXMS1JaEdkYjg4aGZkUlNNaXZZeS1OcDU1elNGNFgyNzRxRDVlcDRuUjVqODF0M2pLM1hyck40SW9aU2d2ZEROTVp0X2c0X1RJZ3JGUnFrUVhQaS1TNE1WNExWUk83akpMaU5wdVpSWWtwaG1kdEJjZTlacmNmVUpZcEhrZmEzeEtBcF9QVFlvNGRCYTJWSndUczlBRlE?oc=5",
       "source": "Sud Ouest",
+      "pubDate": "2026-12-21T08:00:00.000Z"
+    },
+    {
+      "title": "Manque de régulation, risque de «crise majeure»… : le scepticisme à l’égard de l’IA gagne les Américains, selon un sondage",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQY055blZ2Y2pqdGlmWWhFUHJYMzNFMXFuQUpEa0NDSmdsRkhxWHZ0S3VtUmtJQUlIVUZoQl9CclFfN1prRHFzZXhvMldVTzNqSElGRTdrTm16c2tNZ00xbHlMOTVWd1Q1VVpNNkprTkktUE1odkdZQ05PSHY2UTBPaVRsbEplcWRaMkVZMHExcS1Cd3VIM0dfUG44QkxPdTIwUV9WakNaV29kSWVzc193OTN2SGdIaGM5RUJZT3ZNVWFoN2h1LUU5a005N1NRTG9Ud2VtWmxFWjMyVkVEbnlUZm9nMXlnQThNanI1OHdzSGNrb2JzTEg5WmN3?oc=5",
+      "source": "Le Figaro",
       "pubDate": "2026-12-21T08:00:00.000Z"
     },
     {
@@ -306,7 +306,7 @@
       "title": "Cybersécurité : un chercheur chinois se dit « sincèrement inquiet » après avoir cassé un chiffrement avec une simple intelligence artificielle grand public",
       "link": "https://news.google.com/rss/articles/CBMi1wJBVV95cUxQdS1SVVcxZUV1ZDhWM3dSTmw1TlRWWFd6MXd0Qk9RVHl5eW9VVkR6dmFKdGI4UjNLdWNPT3Z2SzNxRzlMaGkyUHoxQUR1THpCWEhTZ05uRUdfX2lJWF94bHZCZjVFUkpWRzNfZlBZX2tMY2lJNXJQTjBBSnFXc09wWDdqRkFkdURJNlVxZHROOXR0Wl9vOS1pZE96dUg4SVhnV3FFcndpN2RGVm5xYWdtblpnSXpNUXhkalkyeUxPeHEyWUJ1MzRzNXRWOUxaakRLaWVSRTRETHNhX0k0bENRMUZjQUpHRzhsdTBMNG45U2dscGl3VVoxVUpvT1Y0cGpLSzBsUXNLdTNHWS1kOXZaNllUbUtGS29Jb2h4SXo5akstcUlZUVk2djMtbEpuWURSbVlYN3J6R2Y3RHpCdXA5eEdEUzZlbDRkTjRzNFlLNzVvZG9keHpr?oc=5",
       "source": "Sud Ouest",
-      "pubDate": "2026-12-18T08:07:23.000Z"
+      "pubDate": "2026-12-18T08:00:00.000Z"
     },
     {
       "title": "IA dans l'espace : pourquoi le vrai défi n'est pas le calcul, mais le transfert de données",
@@ -573,6 +573,12 @@
       "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
+      "title": "Eviden, le champion européen de la cybersécurité souveraine à l’ère de l’IA et du post-quantique",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRlQ5Q1E0bzdnaWdDNEZIMjVzM2JHQl85MmtGVnFHamZBekdCVHBhLXNhTVFnUlRUNTNfSUNqd2VERW9mRHZYU2VYMFZVaWNHV3BnalhhXzRsSXhWMEptREgzZXBjZnY4d3E2OXpJLVJSOUwtV01PbkJmaWwxeVJSRU12TWxCeEVZMmlLLXFMbzFyLS1vbm5WWFY5Y1Myb3Y4dndLVHBKY3dSSUQxbG1nanJ3NElvckVjbU5WZXhSXy1rSE1tZjlNWk1FU2p1TTZ3aGhDMg?oc=5",
+      "source": "Challenges",
+      "pubDate": "2026-12-10T08:00:00.000Z"
+    },
+    {
       "title": "Jouets équipés d’IA : la haute-commissaire à l’Enfance va saisir la Commission européenne et la Cnil",
       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQemlSTWpTeWR2S29TUTBac1J6d2pFOWRkRDhMa0xlYkt0MUhzVzIyM09NVTVTc05WNXF4UzVUNng3TVU0bE1fUlFtZWY3WVVLTnBpcnVCNG5jdC1kNG0wUGN0UDM2ZEd2TzNHMHNRbXZSVS1TY1BUSmZBOHlVVUFrLVdTSXpjV3dPQmZOZ05MbTlHUi1QZjd6QlFfc3FHeXhwbWc1YWlwLVl0VnpxRTV0WWFBRDhhMUtTOWdfN2ZtMW1sSWpOWnQ5azVGZ09pUHgzTWotU2QtOHM4ZDhtQ25ad0hHbUxqWUM2YWVPbDc3QjB0S21hZjBoal9KR3J2ajlCMHRCVFlCLXphVndaa1J1U0hsT1pRY0pWUGV3?oc=5",
       "source": "Libération",
@@ -741,15 +747,15 @@
       "pubDate": "2026-12-07T08:00:00.000Z"
     },
     {
-      "title": "ENQUETE. L'intelligence artificielle gère désormais les cyberattaques quasiment en autonomie, \"avec un pirate qui la regarde travailler\"",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQcWplOHVvWVlYMEVMUll6S3A5VURNckZpaVEtUUFzOWRnN1pZaGlpYlRHOW5Ra0tSRTlhMnlPazg1Y3V1X1hRUHJWWk02QTBMc2ZzZFM3SVlkOUhDX0lrUi0wWGlENEh3QzZWaV9QQnByZkdqVUo2N202Z2luY0swNUd6aThscFkyd3RvWVNFOU4yQ0FXODZNRnkzNWJ4WkpPaHJIYjV1eHppRVhIemEyZVdMZ05RM1VxcWdMMkRPNGF3UHl2Nnl4aE5aTXBKOFdBcUloUl9BZXE1Q0xaTmY4T1Z2UGt4dGRVU3BJOUpJcHpFaEFvX3Bubm9yQk1QQWRNdERNLXNOMlR4RzdNUDhoblktaVU2Tjh5UTg2RzA3aG90RUl3RFNaVml2U1VPODg?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-12-07T08:00:00.000Z"
-    },
-    {
       "title": "Cybersécurité : l'Otan prend «très au sérieux» les menaces liées à l'IA, assure le chef de l'Alliance",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbkZZVExpdXRqZG1NYm10dDFWNXZ2Yl9JUElOcnZVODFiZy15MVFfbGZyZlpfdXcwN3hObS1VTWFCUHo4NDRpbFRkSWJrNDdtSGN5Y2hiT0VTc2VHUDJJN2oxNnNCa1ZheU9Ram9rY01WS3VPZFh5VlNpWWp2bU1PaTNzNE1nLThTdHhjUERNeXlRajJUaldOc1RCRHhMZXFjOXJlcTc3TmlxWnNuZTlkcUdtcFRua0doU1hKT3o4eWVjX2JRM2FJZHViOTZOclN4dkw3bDVB?oc=5",
       "source": "Le Figaro",
+      "pubDate": "2026-12-07T08:00:00.000Z"
+    },
+    {
+      "title": "ENQUETE. L'intelligence artificielle gère désormais les cyberattaques quasiment en autonomie, \"avec un pirate qui la regarde travailler\"",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQcWplOHVvWVlYMEVMUll6S3A5VURNckZpaVEtUUFzOWRnN1pZaGlpYlRHOW5Ra0tSRTlhMnlPazg1Y3V1X1hRUHJWWk02QTBMc2ZzZFM3SVlkOUhDX0lrUi0wWGlENEh3QzZWaV9QQnByZkdqVUo2N202Z2luY0swNUd6aThscFkyd3RvWVNFOU4yQ0FXODZNRnkzNWJ4WkpPaHJIYjV1eHppRVhIemEyZVdMZ05RM1VxcWdMMkRPNGF3UHl2Nnl4aE5aTXBKOFdBcUloUl9BZXE1Q0xaTmY4T1Z2UGt4dGRVU3BJOUpJcHpFaEFvX3Bubm9yQk1QQWRNdERNLXNOMlR4RzdNUDhoblktaVU2Tjh5UTg2RzA3aG90RUl3RFNaVml2U1VPODg?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-12-07T08:00:00.000Z"
     },
     {
@@ -879,15 +885,15 @@
       "pubDate": "2026-12-03T08:00:00.000Z"
     },
     {
-      "title": "L'Europe veut muscler la cybersécurité face aux craintes liées à l'IA et au quantique",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaS1rM3VNd0N3aXZ2UUdaS0lKa2M4MUpRZkZJX1c0cWFWZ2NEb1ctOWRfRFBzeVJJR29SRU9ENHZ1NGljaHNHcEF5UlhKaFZPbW1tSEVOWE5kQkFqdXcxS1BVQnNYR0REMmFnTi1pTzNld1ZGNzBHTTFuSUFuR21tWFp2NXB2SmU0UExOX09mU252ZElTandEZVdRYWVqY2NJd01PMVNiOUl2aTJWTWw2YVZ2VlEtQUlLQVFPMWl2UVo2Rnh4emc3Z0VlbGFaVjVfUl95N0ZLRmR6US1NSXlGVDFFRXFhNHR5ZzBMWURTNA?oc=5",
-      "source": "France 24",
-      "pubDate": "2026-12-03T08:00:00.000Z"
-    },
-    {
       "title": "« Il faut partir du caillou qu'on a dans la chaussure » : pour cet expert de Microsoft, les entreprises françaises prennent le problème de l'IA à l'envers",
       "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNZnpHS2JPNDdMSUtrWGNaWmhKZUVJbjVBQUJZdmswV2RReGFiRjVxTkZBNHNkYVhSOTUyZDhSdlZXNHNYWHYwRDJLeTRKeVUwV1ZMXzFRWmF5SGRxbGhGOVBXR0k5RW9PR0trZ1NpUE93SnlnQUJwUGVvQUhqbXQ1M0wyeVViekM5UTlpTzVWOVhGWktxUVBueWo3LU9ObUtCRUhtdTFPSVVxU3lfZ1hmSERLd2NONnJfQ3NmYklOYmw5em9tV3VKQ2NjdXcxUjFJcHFpTUh3MnNWTlMxX3BsYWczZmQ5N3FHZlFtMllEUEEtTXhQYWtaY2RrSVc3ajZiQUZBYTQxeUg5bDNZM3Ita1RJVTRuQUFkS0lQaVJEdDR3cm56QzJYd0ttYjNob1ZQX1BsN281elk?oc=5",
       "source": "Les Échos",
+      "pubDate": "2026-12-03T08:00:00.000Z"
+    },
+    {
+      "title": "L'Europe veut muscler la cybersécurité face aux craintes liées à l'IA et au quantique",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPaS1rM3VNd0N3aXZ2UUdaS0lKa2M4MUpRZkZJX1c0cWFWZ2NEb1ctOWRfRFBzeVJJR29SRU9ENHZ1NGljaHNHcEF5UlhKaFZPbW1tSEVOWE5kQkFqdXcxS1BVQnNYR0REMmFnTi1pTzNld1ZGNzBHTTFuSUFuR21tWFp2NXB2SmU0UExOX09mU252ZElTandEZVdRYWVqY2NJd01PMVNiOUl2aTJWTWw2YVZ2VlEtQUlLQVFPMWl2UVo2Rnh4emc3Z0VlbGFaVjVfUl95N0ZLRmR6US1NSXlGVDFFRXFhNHR5ZzBMWURTNA?oc=5",
+      "source": "France 24",
       "pubDate": "2026-12-03T08:00:00.000Z"
     },
     {
@@ -1455,15 +1461,15 @@
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
-      "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
-      "source": "Les Échos",
-      "pubDate": "2026-11-17T08:00:00.000Z"
-    },
-    {
       "title": "Offres d’emploi en berne, recrutement automatisé : l’IA s’immisce à tous les étages du marché du travail",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZXppNzNEN3hOTlhZN1VQYU9oM1ZLbmdnVU81aHFlU2ljemliMXpBazNwX1cxSDctTTUzNUs1am9EYmNXREhNbUhUMUhjaG13aERkWUhuWF95bnBXVC1WWHNQYk9mQUhwR0FUd0JIQkI5ZHEtd2M4OFh4a0RhUGR0bjlJYXRucVVlckNELUg3Q3UxRWlfZFhLNVlXUnNMdERDTTZNemEzTXN6a3R0Ql81RTZBUENXUHQydW1EaUxpd3VXQWozaV9XallWY0wyVG0wQW56emszNllYUQ?oc=5",
       "source": "La Croix",
+      "pubDate": "2026-11-17T08:00:00.000Z"
+    },
+    {
+      "title": "Faut-il redouter un tsunami social ? France Travail dévoile une étude inédite sur les effets de l'IA",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQOGxtcGc1em5JN3N2ajk0OGt1ZFpwM09odkdtdlpDeGNkV0xRcU4xMDBMOTh5emxLSmdSeGpCcVA1SHgtVFdsOEIwVjJLTFJiRWNQcVc0TmxQMDlZQkowNWZCbUdESndZdnFPcHgxa3lYbEFfTXZ6YlNJSy0zd2xfQWxnVldXQk91UVJCLThtTnJVUDJ2Qk5wNmtscDdaRVdza0NMbW9Ec2g0OUQ0SXBER1kxanZ4VXcxRGE0T0lqZ1JIelg2dndQTXhGSlpKcEJXbVVaMk1xanA1aHhHWUFQeFdoSmZzLXM?oc=5",
+      "source": "Les Échos",
       "pubDate": "2026-11-17T08:00:00.000Z"
     },
     {
@@ -1794,12 +1800,6 @@
       "title": "Les entreprises ne savent pas quelle IA elles utilisent",
       "link": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1KY0N6MzVlczljb01TSlFVc25EbVBZWHVMNGt1U09PNkU5YlVRb0FmUVVNLVNlUFhENFJ2cXllQkhIMlFudFJ5UDFxa18?oc=5",
       "source": "Maddyness",
-      "pubDate": "2026-10-22T07:00:00.000Z"
-    },
-    {
-      "title": "Cancer. Et si cette IA permettait un jour de déterminer le risque de mortalité en analysant un selfie du patient ?",
-      "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQdnNheGdCc3p2R0ExQ3EyOXh3RHJYUm5mXzlVazl2RVNiSzNYeDdqQjB4VDVjMEVaUXNPNGJwdy1oMnlxeHFxNmhIeFlMd0JONUF5UGUtTEQzVTdNSDRlSjlaX1JEYldjM09vY2pXT1VHYzlld0VsUFF6ZGRFVkFOMTQzcTJ6WUVZbEpUUGVYVnFKcWtnQ20zZ3dBb1pNN0dxdU5Udm1UYi1qUXp4VDhnbkJBRmliWjVVem04LWJTYTFGQlJpQlRnOHRVclJ0UlRNdkhndGg3X0hTN3JWMDlLRWJkZHlSX3FrMl9ZblJYNDNpcTdGbDlKTUIwajZXNlUzTWZ2cWFIRGJSd3BmOUw3d3JJM1FsbnhQMnNveUN1UVUyaE14czVTWDF3cFhvSHpXaEdFaHJlVQ?oc=5",
-      "source": "Ouest-France",
       "pubDate": "2026-10-22T07:00:00.000Z"
     }
   ]

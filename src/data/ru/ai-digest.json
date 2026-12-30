@@ -1,7 +1,37 @@
 {
-  "updatedAt": "2026-12-29T22:43:32.597Z",
+  "updatedAt": "2026-12-30T07:15:47.226Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Нижегородская область вошла в тройку регионов-лидеров ПФО по числу компаний, использующих ИИ",
+      "link": "https://www.cnews.ru/news/line/2026-12-30_nizhegorodskaya_oblast_voshla",
+      "source": "CNews",
+      "pubDate": "2026-12-30T07:08:00.000Z"
+    },
+    {
+      "title": "Исследование Nodul: за 15 месяцев решение бизнес-задач с помощью ИИ подешевело в 10 раз",
+      "link": "https://www.cnews.ru/news/line/2026-12-30_issledovanie_nodul_za_15_mesyatsev",
+      "source": "CNews",
+      "pubDate": "2026-12-30T07:06:00.000Z"
+    },
+    {
+      "title": "Fix Price назвал лучшие цифровые проекты 2026 года: от генеративного ИИ до создания собственных ИИ-агентов",
+      "link": "https://habr.com/ru/companies/fix_price/articles/1126898/?utm_campaign=1126898&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-30T06:57:21.000Z"
+    },
+    {
+      "title": "Достать ножи: киберзащитники готовятся к новогодним атакам с применением ИИ-агентов",
+      "link": "https://www.cnews.ru/news/line/2026-12-30_dostat_nozhi_kiberzashchitniki",
+      "source": "CNews",
+      "pubDate": "2026-12-30T06:07:00.000Z"
+    },
+    {
+      "title": "Альянс в сфере ИИ запустил бесплатный курс для бизнеса по оценке эффективности ИИ",
+      "link": "https://www.cnews.ru/news/line/2026-12-30_alyans_v_sfere_ii_zapustil",
+      "source": "CNews",
+      "pubDate": "2026-12-30T03:54:00.000Z"
+    },
     {
       "title": "Хакер похитил у Google код флагманских ИИ-моделей — Gemini 4 Hydrogen и Gemini 4 Carbon",
       "link": "https://3dnews.ru/1153238/haker-pohitil-u-google-kod-flagmanskih-iimodeley-gemini-4-hydrogen-i-gemini-4-carbon",
@@ -1771,36 +1801,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-17_opros_rdn_group_111_uchastnikov",
       "source": "CNews",
       "pubDate": "2026-12-17T14:47:00.000Z"
-    },
-    {
-      "title": "Модель решений против LLM на 115 файлах с госзакупок: точнее, дешевле, но мимо порога калибровки",
-      "link": "https://habr.com/ru/articles/1121500/?utm_campaign=1121500&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-17T14:13:41.000Z"
-    },
-    {
-      "title": "Обновление поддержки Spring в OpenIDE: SQL в мапперах MyBatis и Spring MCP для AI-агентов",
-      "link": "https://habr.com/ru/companies/haulmont/articles/1120166/?utm_campaign=1120166&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-17T13:05:45.000Z"
-    },
-    {
-      "title": "Как мы превращаем знания мобильной команды в инструкции для AI-агентов",
-      "link": "https://habr.com/ru/companies/svoi_ru/articles/1121444/?utm_campaign=1121444&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-17T12:52:59.000Z"
-    },
-    {
-      "title": "Как мы дали ИИ-агенту наши автотесты — и он перестал кликать наугад",
-      "link": "https://habr.com/ru/articles/1121418/?utm_campaign=1121418&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-17T12:06:53.000Z"
-    },
-    {
-      "title": "Yandex B2B Tech расширила возможности разработки ПО с ИИ для бизнеса",
-      "link": "https://www.cnews.ru/news/line/2026-12-17_yandex_b2b_tech_rasshirila_vozmozhnosti",
-      "source": "CNews",
-      "pubDate": "2026-12-17T11:36:00.000Z"
     }
   ]
 }
