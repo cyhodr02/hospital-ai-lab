@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-30T15:00:19.989Z",
-  "source": "Khaleej Times·Emirates 24|7·Arab News·Gulf News·Fast Company Middle East·The National·Tahawul Tech·Gulf Business·Zawya·Arabian Business·Tbreak UAE·WAM·Gulf Today",
+  "updatedAt": "2026-12-30T22:49:39.716Z",
+  "source": "Emirates 24|7·Gulf Business·Khaleej Times·Arab News·Gulf News·Fast Company Middle East·The National·Tahawul Tech·Zawya·Arabian Business·Tbreak UAE·WAM·Gulf Today",
   "items": [
+    {
+      "title": "Abu Dhabi enhances proactive medical emergency response with AI",
+      "link": "https://www.emirates247.com/uae/abu-dhabi-enhances-proactive-medical-emergency-response-with-ai/9397",
+      "source": "Emirates 24|7",
+      "pubDate": "2026-12-30T16:58:00.000Z"
+    },
+    {
+      "title": "Google confirms Gemini AI code theft in Christmas cyberattack",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZEV4VWNsMllieDQ3MklVRDRNUVc4UTFpVFJkc21YRVBadEdWQm1IcDlRMVRDUVo2aEJ0R0hQeTkxZzRnUzlfa0VXVDYxaVRqM3N2ZnI2OFJBRnlEVnNrNlk0OG10QlloVnlMa1dPRWJ6Y3ByaWpjbHV0b1Q3X3J3WmVxMTY4NzRIbm4tcmlveXNLRjIxLW8zQ0lrR0RwS0pSM2RZaWhwQjMxV2FuNHc?oc=5",
+      "source": "Gulf Business",
+      "pubDate": "2026-12-30T08:39:54.000Z"
+    },
     {
       "title": "Enterprise technology in the UAE: The shift towards secure AI adoption",
       "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnJ2dU5vU21NVDBCZGhLSEt6blVHSVhILTV6NWVFQjViRUxlS1BOdGpsWVREUktXT2g2T2t1OTdYc21vUkExRTBoTGN0Z1g1TTIyVWhDOE93R1pqU2xyenAwZmlZMXJZd1dIX1E0N3BBZ1pQQlJzOTNEM2RvU05fbDgwQ19Dc3VYUUhMem5zMk11TmNCVjV5a2hnM2laaDdPZmxIT1h5SzVkZ0hKS2d5ZEttczJLZ2k1SzAxYUcyZTMzemvSAcsBQVVfeXFMTlNaSnQ2N2t6WGVwb1pUeDdLb1c2RWc5cDBrNThzZ0xUYzc1U3gwREVDZ2J0cnhFMWRBRlpjYjBOSzJzUDExRHFJaDRxVklwT3JIeTFqT1lLTXR5cnVVREl1TGRCNFhhc0lobUYxWDhvcWpLWTNSd2E2YTlFaEdPVVljUndmTm90NzhmZHIwa1hHcy1jVzZ5d2h5NlNuR0d1SFJPY0ptcnRKczFpZGtial9xMktTdXFPOFoxbWVHWnVsQmRUT09BbVh1ODQ?oc=5",
@@ -37,6 +49,12 @@
       "link": "https://www.khaleejtimes.com/business/google-says-attacker-stole-code-of-two-gemini-ai-models-in-data-breach",
       "source": "Khaleej Times",
       "pubDate": "2026-12-29T14:51:09.000Z"
+    },
+    {
+      "title": "TAMM AI Assistant guide: How to use AutoGov and GovIQ for Abu Dhabi government services",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNQmlhSUxudHNucFIzX0JnT282cGtVNzUtbnVCbndRMnR1Z05xSTZLM3lqU1VFQm90VEl3NmN0cHhTMG5POUgyVzF3U3ZQNzhLb19MTHdDbkVKdTFqZ1Vxc05KNjUzcXdSR1pmdld3dWlRT1ExNFNWTjJjbWV6dWExX2FLSDdic2M3eE1kak12UE5mSmFQZU1QR2VOTm9Ccy1IMjBvdDVzM2FKUERCRmR5Yzk1Vnl6d1h2SmQ0N2FtS19uelRPT1h3U9IB4wFBVV95cUxQc2VzU3Ftb25BM244WVpnNFBIUlVUV0NyUktxWjk4SDdaVTVoV3RzWnk1MWd5X0V3T1RqSkdzZVNFYkM0RXozOWFpVnMzZEdSME5lMm51bmNpakhweDYzc3Zhc1JaUFhvVzJwTHEyY2I5VGFYYThUOGw0dTJfZTdhVk1GWFhsbDdKNlV5UWU3WmZFSktNWHFqNTZYTjNYVjBudkpLSHJkTWY1VXc2TDBSRTk1XzUxU0dtdzFGQlByWjN2U3hRekRsNnhpZmFZTURvUWxDcjc3MzhqRGhfclpwU0N0SQ?oc=5",
+      "source": "Emirates 24|7",
+      "pubDate": "2026-12-29T13:12:00.000Z"
     },
     {
       "title": "UAE to pilot AI platform for labor market intelligence",
@@ -106,7 +124,7 @@
     },
     {
       "title": "Optro report reveals AI adoption gaps in internal audit ahead of 2027",
-      "link": "https://www.tahawultech.com/home-slide/optro-report-reveals-ai-adoption-gaps-in-internal-audit-ahead-of-2027/",
+      "link": "https://www.tahawultech.com/news/optro-report-reveals-ai-adoption-gaps-in-internal-audit-ahead-of-2027/",
       "source": "Tahawul Tech",
       "pubDate": "2026-12-26T15:31:56.000Z"
     },
@@ -333,6 +351,12 @@
       "pubDate": "2026-12-20T13:04:30.000Z"
     },
     {
+      "title": "UAE law: Can you sue someone for sharing AI-generated fake images or videos of you?",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV3NkSDdsUjkwSGE2RUtwM0JsdUduSnBycUYwOGpyR1JxZ0I4OFgzUDZiUXZleS12S0gwRHhkTVU3RDZ4eTBhSHNCc2xuLXhzUDRDRGFpWHBpU0hXcnZYRFFveXFpbEFDZ3F1MVdNRjh1QkR5a1V3S1MtVnRXbzVXNNIBiAFBVV95cUxNdXFoOHQ3dHI2Nm1rRFZQaWpNN0kybXNRUGhYVlI2OXpxM3lZbm1jRlg5Zk9Kb0xDVzUtczBqVTNxZzVfa0ZySGp2el82SGRoRTgwOTM5MUpuZVZEU0pRSlJyS3VHaEpKSlk4cUltUjZKaV9NNHhTREdpWlYyZC12YVNkZkltVHBH?oc=5",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-20T08:00:00.000Z"
+    },
+    {
       "title": "AI boom puts data security in spotlight for Middle East businesses",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVlJuTnpxb3drQnM4OXdfSE9YdkFTbG1NNFRyYy1tOGZOdXlNa0M3azFtMGZwcFhMWjktTWh1YTBwMlN1cXd4WnBzZ21UTThXT01zTnUzV0lpS01uS0owTjdwYUJNYV9HclowOVV1Tkw3RTBZNzBqSTMwOHNJcElremJpY1VNcmRvOXVsbVpOTVplMmMzUUNLSU1lSlVvM2JxdldPbUxR0gG2AUFVX3lxTE1tWk1fdWt5WDVjVXE5WFp0OG1JMEsxR1hiZEpGUUw5MnFkcG45NE1uTF9fUmR4aUYtamxvOEQ5T014bjV4OHlRbTJiRXJhQkZzTnpsdEhWWlZ3UHBOeXNEeWJacWdteV9NMEdCLXB4MXl6TFgwT1ZKcnlVMDFpR0VEX19jWXIzVXNzRXhNTkJubFloeFBPaS1XSzNrNXhvcE5ndWNVZG5fOFo1VHd0QzhHV18wcXdB?oc=5",
       "source": "Gulf News",
@@ -349,12 +373,6 @@
       "link": "https://www.thenationalnews.com/future/technology/2026/12/20/google-researcher-latest-to-quit-on-ai-fears-warning-of-chernobyl-moment/",
       "source": "The National",
       "pubDate": "2026-12-20T06:49:51.000Z"
-    },
-    {
-      "title": "UAE law: Can you sue someone for sharing AI-generated fake images or videos of you?",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV3NkSDdsUjkwSGE2RUtwM0JsdUduSnBycUYwOGpyR1JxZ0I4OFgzUDZiUXZleS12S0gwRHhkTVU3RDZ4eTBhSHNCc2xuLXhzUDRDRGFpWHBpU0hXcnZYRFFveXFpbEFDZ3F1MVdNRjh1QkR5a1V3S1MtVnRXbzVXNNIBiAFBVV95cUxNdXFoOHQ3dHI2Nm1rRFZQaWpNN0kybXNRUGhYVlI2OXpxM3lZbm1jRlg5Zk9Kb0xDVzUtczBqVTNxZzVfa0ZySGp2el82SGRoRTgwOTM5MUpuZVZEU0pRSlJyS3VHaEpKSlk4cUltUjZKaV9NNHhTREdpWlYyZC12YVNkZkltVHBH?oc=5",
-      "source": "Khaleej Times",
-      "pubDate": "2026-12-20T05:38:57.000Z"
     },
     {
       "title": "Dubai Police honour students for research into AI voice cloning, virtual crime scenes and DNA",
@@ -807,12 +825,6 @@
       "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
-      "title": "International Affairs Office, IWMI along with international partners launch MaiWater AI for global water security",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdkFsUTlBNUUwdWNXZ2U0bmYwd2otVUVFLWNLcm1ZSTVoLTB3c0dwcHBPaTJJQ2l6QWVjTmMtQWlIVkVoQ2dNeklveEt0bjZteGR5YnhjMzBTbVZ6UndYVlJCMnZ5enN6bVZWOWVHcllfZnprOFFxellPVnAtdlladkNlU3FydGdMUVE?oc=5",
-      "source": "WAM",
-      "pubDate": "2026-12-10T08:00:00.000Z"
-    },
-    {
       "title": "Dubai Police, HPE join forces to boost AI and cybersecurity",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2E3NV9jUThSTkJ3bXA4cmNCdnVYQk9JRzV4V3NaMGNUc2tjRjJYdzFqeU5XcnE5dlo3WVdhQmVaUHlKWGEwMlVvamtTbFZzc0ctQnU5VTVYUEJneTc3YkdxY29jdDZ5NU1RbTBWcDUwOTJkX1N2dUhzRGRzUGxOV3pVMWhFZ2JJRXdqZVVsSHRsd3p2VXI1bmthUGhFaHBEVGdv0gG2AUFVX3lxTFBuczNCeFNZS3FYN2l3UVRwVzdGZHd6UFZNcVNTdFlGM1U2MGlMTWhGbFFORFdUR25yU0N5aldCQnJQSlBjRnlRS2JsWHJLV0xKaFQyUXl6TUVhMnVHLTZYWDRjZWlyUlRqeHFOUnp2TDVnRG5uVFl2dEt5UW5hcHprMm5xeWVJQUY5RGtzV1ZXMWs5Ymd4eVNfYjlodkJ3VXo1YnFSZWUycVA1WGJPYjdVZFo4UWF3?oc=5",
       "source": "Gulf News",
@@ -822,6 +834,12 @@
       "title": "GDRFA Dubai, Dell join forces to boost AI and cybersecurity",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWWtEMFpHUjdqN1dzRjRHQ3J1ajJXSHM4ZWludTZHWlpaSkdMWTJZRVZhemFSc3VaWXBPM3h5eDFGQ3NsTVlXbHJXVGJYV3BKdjdXd0cyUmxGYl9Wb2Y4MU1aeGJldDZReUNqLXhFYzZmN3F0WjcxNS12YjRBVzR0bER1Nm51TWRjU2JBTVlrQl9fNzQ2b3h4MWREeXU1YWZPN0Ew0gG2AUFVX3lxTFB3V1g4SkdIc1ZIdWExOWNITEUxVS1KaEtpX0R5OGp1OHluVTJGMWtJVnp3bHYxZTVkVHZrbHFhclJSQ2VaTlBtU3hvYTVLbnBlVVAzS2VCV0hyT1ZpOW5ZSnJrTVVieHlPbVFaUTY4N19kd1dHUjJRX0JtWkpnUUVzMUhIVnRHTHpVdjZFcHhKMzByeVdoX2I5ZDc4S0JtM0N2bVdnTFZXV0s0RDNDX0l2MDdFQTBR?oc=5",
       "source": "Gulf News",
+      "pubDate": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "title": "International Affairs Office, IWMI along with international partners launch MaiWater AI for global water security",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPdkFsUTlBNUUwdWNXZ2U0bmYwd2otVUVFLWNLcm1ZSTVoLTB3c0dwcHBPaTJJQ2l6QWVjTmMtQWlIVkVoQ2dNeklveEt0bjZteGR5YnhjMzBTbVZ6UndYVlJCMnZ5enN6bVZWOWVHcllfZnprOFFxellPVnAtdlladkNlU3FydGdMUVE?oc=5",
+      "source": "WAM",
       "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
@@ -1783,24 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRlZmZXRQY19aa2dqV1JueUtTZlF3MlNUUGRwVWxBYnU1UDRqNGw0NTlKeFF4TWNYcjdRSXFKdTZiZXlfaDhEQXlrQVZmTjZBQXhBN2NBZEFtNW9KTGloWGlONkhsd1pJamVyU2drYlczUThidjhzcURIUTBZb1QwenpDZGctdUFfaFdhd2g5SQ?oc=5",
       "source": "WAM",
       "pubDate": "2026-11-18T08:00:00.000Z"
-    },
-    {
-      "title": "“AI supports safety leaders; it does not replace them,” says HSE expert at Dubai Conference",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNc04xdTJKQ1J6S0F2dG8yZmtfY3Nfd3hEd0RkQ0NZRGRQR0RjZzNDT2pZNTdMTjBZX3E3SzVqWTRReDh6bWhUem03RWlMNFJIYjM0NXBOWnlTS3NpdnNmTVdPNkpFc0pKTW95R2RWeG8xMVpyOWdvMFlFVDVlbllscWNLZXhKRV85VjNyTURRSnlCSHJJMGFBWVEtY01fd3k3MC05V2R1NW1QcGtMZWZRWVk4SHRfdHNpT1pfUWhaLVZGeEZOVXFQWHZINklPcU9XY2dDN2xQM3FiNFljSGlBNHFOWQ?oc=5",
-      "source": "Zawya",
-      "pubDate": "2026-11-18T08:00:00.000Z"
-    },
-    {
-      "title": "Apple refines its AI health tools",
-      "link": "https://www.tahawultech.com/news/apple-refines-its-ai-health-tools/",
-      "source": "Tahawul Tech",
-      "pubDate": "2026-11-17T12:16:44.000Z"
-    },
-    {
-      "title": "Cyber defence in the AI era",
-      "link": "https://www.tahawultech.com/features/cyber-defence-in-the-ai-era/",
-      "source": "Tahawul Tech",
-      "pubDate": "2026-11-17T11:57:12.000Z"
     }
   ]
 }

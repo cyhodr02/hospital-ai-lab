@@ -1,7 +1,49 @@
 {
-  "updatedAt": "2026-12-30T14:58:41.392Z",
+  "updatedAt": "2026-12-30T22:48:27.392Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Призывали притормозить, но продолжали разгоняться — бигтехи выпустили 148 моделей ИИ за год",
+      "link": "https://3dnews.ru/1153295/prizivali-pritormozit-no-prodolgali-razgonyatsya-bigtehi-vipustili-148-modeley-ii-za-god",
+      "source": "3DNews",
+      "pubDate": "2026-12-30T20:22:00.000Z"
+    },
+    {
+      "title": "Anthropic поймала компанию Маска на тайном обучении Grok с помощью дистилляции Claude",
+      "link": "https://3dnews.ru/1153288/anthropic-poymala-kompaniyu-maska-na-taynom-obuchenii-grok-s-pomoshchyu-distillyatsii-claude",
+      "source": "3DNews",
+      "pubDate": "2026-12-30T19:27:00.000Z"
+    },
+    {
+      "title": "Что мы отдали ИИ-агентам в небольшом бизнесе, а что оставили людям",
+      "link": "https://habr.com/ru/articles/1127188/?utm_campaign=1127188&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-30T17:21:24.000Z"
+    },
+    {
+      "title": "Локальная LLM Qwen4 35B-A3B управляет Blender: тестирую MCP, автоматизацию 3D и безопасность окружения",
+      "link": "https://habr.com/ru/articles/1126816/?utm_campaign=1126816&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-30T16:46:22.000Z"
+    },
+    {
+      "title": "Как мы научили AI-агентов разбирать банковские расхождения и ускорили работу с тысячами операций",
+      "link": "https://habr.com/ru/companies/yoomoney/articles/1127150/?utm_campaign=1127150&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-30T15:40:08.000Z"
+    },
+    {
+      "title": "ИИ-моделирование своего веса, неделя 5",
+      "link": "https://habr.com/ru/articles/1127132/?utm_campaign=1127132&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2026-12-30T15:13:16.000Z"
+    },
+    {
+      "title": "Путин поручил ускорить внедрение ИИ на транспорте",
+      "link": "https://www.tadviser.ru/a/521142",
+      "source": "TAdviser",
+      "pubDate": "2026-12-30T13:53:54.000Z"
+    },
     {
       "title": "Мультиагентная система СберМедИИ: нейросетевой прогноз рисков болезней",
       "link": "https://habr.com/ru/companies/sberbank/articles/1126676/?utm_campaign=1126676&utm_source=habrahabr&utm_medium=rss",
@@ -9,7 +51,7 @@
       "pubDate": "2026-12-30T13:10:46.000Z"
     },
     {
-      "title": "Локальная модель не спасёт: как компаниям контролировать ИИ-агентов",
+      "title": "Локальная модель не спасёт: как компаниям контролировать ИИ‑агентов",
       "link": "https://habr.com/ru/companies/infowatch/articles/1127076/?utm_campaign=1127076&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-30T12:39:32.000Z"
@@ -39,6 +81,12 @@
       "pubDate": "2026-12-30T11:01:31.000Z"
     },
     {
+      "title": "ИИ-агенты в госуправлении: пять сценариев повышения эффективности без замены действующих ГИС",
+      "link": "https://www.tadviser.ru/a/987701",
+      "source": "TAdviser",
+      "pubDate": "2026-12-30T10:57:31.000Z"
+    },
+    {
       "title": "Kandinsky 3D — новая версия генеративной модели для создания 3D-объектов теперь в Open Source",
       "link": "https://habr.com/ru/companies/sberbank/articles/1126662/?utm_campaign=1126662&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
@@ -55,6 +103,12 @@
       "link": "https://habr.com/ru/companies/shtab/articles/1126990/?utm_campaign=1126990&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-30T10:07:12.000Z"
+    },
+    {
+      "title": "Шредер не спасет. Новая нейросеть OpenAI восстанавливает уничтоженные документы из мельчайших фрагментов. ВИДЕО",
+      "link": "https://www.tadviser.ru/a/987807",
+      "source": "TAdviser",
+      "pubDate": "2026-12-30T10:00:00.000Z"
     },
     {
       "title": "Хакеры украли у Google код двух ИИ-моделей, заточенных на задачи кибербезопасности",
@@ -175,6 +229,12 @@
       "link": "https://habr.com/ru/companies/bothub/articles/1126590/?utm_campaign=1126590&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-29T10:53:17.000Z"
+    },
+    {
+      "title": "Чернышенко доложил Путину о создании национального плана внедрения ИИ",
+      "link": "https://www.tadviser.ru/a/459659",
+      "source": "TAdviser",
+      "pubDate": "2026-12-29T10:40:35.000Z"
     },
     {
       "title": "ГК «Солар»: Одна уязвимость в ИИ-коде может привести к серии взломов российских компаний в 2027 году",
@@ -1741,66 +1801,6 @@
       "link": "https://habr.com/ru/articles/1121914/?utm_campaign=1121914&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-18T10:52:52.000Z"
-    },
-    {
-      "title": "«Информзащита»: ИИ лишает бизнес времени на устранение уязвимостей",
-      "link": "https://www.cnews.ru/news/line/2026-12-18_informzashchita_ii_lishaet",
-      "source": "CNews",
-      "pubDate": "2026-12-18T10:25:00.000Z"
-    },
-    {
-      "title": "M**a научила ИИ не молчать, пока он думает — голосовая модель Muse Realtime Voice делегирует сложные задачи другим моделям",
-      "link": "https://3dnews.ru/1152810/meta-nauchila-ii-ne-molchat-poka-on-dumaet-golosovaya-model-muse-realtime-voice-delegiruet-slognie-zadachi-drugim-modelyam",
-      "source": "3DNews",
-      "pubDate": "2026-12-18T10:16:00.000Z"
-    },
-    {
-      "title": "Отечественные микрофоны «Октава ДМ» помогают ИИ-сервису оформлять протоколы приёма в московских поликлиниках",
-      "link": "https://www.cnews.ru/news/line/2026-12-18_otechestvennye_mikrofony",
-      "source": "CNews",
-      "pubDate": "2026-12-18T10:16:00.000Z"
-    },
-    {
-      "title": "94% опрошенных специалистов готовы делегировать рабочие задачи ИИ-агентам",
-      "link": "https://www.cnews.ru/news/line/2026-12-18_94_oproshennyh_spetsialistov",
-      "source": "CNews",
-      "pubDate": "2026-12-18T09:54:00.000Z"
-    },
-    {
-      "title": "Какую LLM отправить к инопланетянам и при чем здесь субагенты?",
-      "link": "https://habr.com/ru/articles/1121866/?utm_campaign=1121866&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-18T09:53:08.000Z"
-    },
-    {
-      "title": "«Группа Астра» предложила увеличить лимит субсидий на разработку российских ИИ‑чипов",
-      "link": "https://habr.com/ru/articles/1121870/?utm_campaign=1121870&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-18T09:52:02.000Z"
-    },
-    {
-      "title": "Mistral представила Nano и Flash 5 — конкурентов китайским открытым ИИ-моделям",
-      "link": "https://3dnews.ru/1152808/mistral-predstavila-nano-i-flash-5-konkurentov-kitayskim-otkritim-iimodelyam",
-      "source": "3DNews",
-      "pubDate": "2026-12-18T09:14:00.000Z"
-    },
-    {
-      "title": "Paradox предупредила сотрудников о последствиях отказа от использования ИИ",
-      "link": "https://habr.com/ru/articles/1121834/?utm_campaign=1121834&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-18T09:07:49.000Z"
-    },
-    {
-      "title": "LLM в SOC: возможности и ограничения локальных моделей",
-      "link": "https://habr.com/ru/companies/rvision/articles/1121832/?utm_campaign=1121832&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-18T09:06:28.000Z"
-    },
-    {
-      "title": "Как избавиться от ручной рутины в таск-менеджере: сравниваю API, MCP и ИИ в восьми российских сервисах",
-      "link": "https://habr.com/ru/companies/habr_weeek/articles/1121828/?utm_campaign=1121828&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-18T09:05:58.000Z"
     }
   ]
 }

@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-30T15:01:31.481Z",
-  "source": "ZDNet France·Les Échos·franceinfo·Numerama·Le Monde·La Croix·Le Figaro·Ouest-France·Sciences et Avenir·Challenges·La Tribune·France 24·Sud Ouest·Libération·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Europe 1·Public Sénat",
+  "updatedAt": "2026-12-30T22:50:45.844Z",
+  "source": "franceinfo·ZDNet France·Les Échos·Le Monde·Numerama·La Croix·Le Figaro·Ouest-France·Sciences et Avenir·Challenges·La Tribune·France 24·Sud Ouest·Libération·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Europe 1·Public Sénat",
   "items": [
+    {
+      "title": "L'IA identifie des donn&#xE9;es falsifi&#xE9;es dans des centaines de publications scientifiques et jette le doute sur le monde de la recherche",
+      "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-identifie-des-donnees-falsifiees-dans-des-centaines-de-publications-scientifiques-et-jette-le-doute-sur-le-monde-de-la-recherche_8349734.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "pubDate": "2026-12-30T18:37:34.000Z"
+    },
     {
       "title": "IA en entreprise : 94 % des dirigeants de PME l’utilisant affirment que celle-ci permet à leurs équipes de gagner un temps « considérable »",
       "link": "https://www.zdnet.fr/actualites/ia-en-entreprise-94-des-dirigeants-de-pme-lutilisant-affirment-que-celle-ci-permet-a-leurs-equipes-de-gagner-un-temps-considerable-511112.htm#xtor=RSS-1",
@@ -19,6 +25,12 @@
       "link": "https://www.zdnet.fr/actualites/openai-et-anthropic-accuses-davoir-sacrifie-la-securite-pour-lancer-leurs-ia-plus-vite-511096.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-30T10:12:24.000Z"
+    },
+    {
+      "title": "Aux Etats-Unis, la santé de millions d’Américains menacée par les nouvelles réformes : « J’ai dû renoncer à des examens médicaux, devenus trop chers »",
+      "link": "https://www.lemonde.fr/international/article/2026/12/30/aux-etats-unis-la-sante-de-millions-d-americains-menacee-par-les-nouvelles-reformes-j-ai-du-renoncer-a-des-examens-medicaux-devenus-trop-chers_6826551_3210.html",
+      "source": "Le Monde",
+      "pubDate": "2026-12-30T04:30:06.000Z"
     },
     {
       "title": "Mark Zuckerberg, Sam Altman, Elon Musk&#x2026; Les grands patrons de l'IA auditionn&#xE9;s par le Congr&#xE8;s am&#xE9;ricain le 9&#xA0;f&#xE9;vrier",
@@ -591,15 +603,15 @@
       "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
-      "title": "Jouets équipés d’IA : la haute-commissaire à l’Enfance va saisir la Commission européenne et la Cnil",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQemlSTWpTeWR2S29TUTBac1J6d2pFOWRkRDhMa0xlYkt0MUhzVzIyM09NVTVTc05WNXF4UzVUNng3TVU0bE1fUlFtZWY3WVVLTnBpcnVCNG5jdC1kNG0wUGN0UDM2ZEd2TzNHMHNRbXZSVS1TY1BUSmZBOHlVVUFrLVdTSXpjV3dPQmZOZ05MbTlHUi1QZjd6QlFfc3FHeXhwbWc1YWlwLVl0VnpxRTV0WWFBRDhhMUtTOWdfN2ZtMW1sSWpOWnQ5azVGZ09pUHgzTWotU2QtOHM4ZDhtQ25ad0hHbUxqWUM2YWVPbDc3QjB0S21hZjBoal9KR3J2ajlCMHRCVFlCLXphVndaa1J1U0hsT1pRY0pWUGV3?oc=5",
-      "source": "Libération",
-      "pubDate": "2026-12-10T08:00:00.000Z"
-    },
-    {
       "title": "Eviden, le champion européen de la cybersécurité souveraine à l’ère de l’IA et du post-quantique",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRlQ5Q1E0bzdnaWdDNEZIMjVzM2JHQl85MmtGVnFHamZBekdCVHBhLXNhTVFnUlRUNTNfSUNqd2VERW9mRHZYU2VYMFZVaWNHV3BnalhhXzRsSXhWMEptREgzZXBjZnY4d3E2OXpJLVJSOUwtV01PbkJmaWwxeVJSRU12TWxCeEVZMmlLLXFMbzFyLS1vbm5WWFY5Y1Myb3Y4dndLVHBKY3dSSUQxbG1nanJ3NElvckVjbU5WZXhSXy1rSE1tZjlNWk1FU2p1TTZ3aGhDMg?oc=5",
       "source": "Challenges",
+      "pubDate": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "title": "Jouets équipés d’IA : la haute-commissaire à l’Enfance va saisir la Commission européenne et la Cnil",
+      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQemlSTWpTeWR2S29TUTBac1J6d2pFOWRkRDhMa0xlYkt0MUhzVzIyM09NVTVTc05WNXF4UzVUNng3TVU0bE1fUlFtZWY3WVVLTnBpcnVCNG5jdC1kNG0wUGN0UDM2ZEd2TzNHMHNRbXZSVS1TY1BUSmZBOHlVVUFrLVdTSXpjV3dPQmZOZ05MbTlHUi1QZjd6QlFfc3FHeXhwbWc1YWlwLVl0VnpxRTV0WWFBRDhhMUtTOWdfN2ZtMW1sSWpOWnQ5azVGZ09pUHgzTWotU2QtOHM4ZDhtQ25ad0hHbUxqWUM2YWVPbDc3QjB0S21hZjBoal9KR3J2ajlCMHRCVFlCLXphVndaa1J1U0hsT1pRY0pWUGV3?oc=5",
+      "source": "Libération",
       "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
@@ -765,15 +777,15 @@
       "pubDate": "2026-12-07T08:00:00.000Z"
     },
     {
-      "title": "ENQUETE. L'intelligence artificielle gère désormais les cyberattaques quasiment en autonomie, \"avec un pirate qui la regarde travailler\"",
-      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQcWplOHVvWVlYMEVMUll6S3A5VURNckZpaVEtUUFzOWRnN1pZaGlpYlRHOW5Ra0tSRTlhMnlPazg1Y3V1X1hRUHJWWk02QTBMc2ZzZFM3SVlkOUhDX0lrUi0wWGlENEh3QzZWaV9QQnByZkdqVUo2N202Z2luY0swNUd6aThscFkyd3RvWVNFOU4yQ0FXODZNRnkzNWJ4WkpPaHJIYjV1eHppRVhIemEyZVdMZ05RM1VxcWdMMkRPNGF3UHl2Nnl4aE5aTXBKOFdBcUloUl9BZXE1Q0xaTmY4T1Z2UGt4dGRVU3BJOUpJcHpFaEFvX3Bubm9yQk1QQWRNdERNLXNOMlR4RzdNUDhoblktaVU2Tjh5UTg2RzA3aG90RUl3RFNaVml2U1VPODg?oc=5",
-      "source": "franceinfo",
-      "pubDate": "2026-12-07T08:00:00.000Z"
-    },
-    {
       "title": "Cybersécurité : l'Otan prend «très au sérieux» les menaces liées à l'IA, assure le chef de l'Alliance",
       "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNbkZZVExpdXRqZG1NYm10dDFWNXZ2Yl9JUElOcnZVODFiZy15MVFfbGZyZlpfdXcwN3hObS1VTWFCUHo4NDRpbFRkSWJrNDdtSGN5Y2hiT0VTc2VHUDJJN2oxNnNCa1ZheU9Ram9rY01WS3VPZFh5VlNpWWp2bU1PaTNzNE1nLThTdHhjUERNeXlRajJUaldOc1RCRHhMZXFjOXJlcTc3TmlxWnNuZTlkcUdtcFRua0doU1hKT3o4eWVjX2JRM2FJZHViOTZOclN4dkw3bDVB?oc=5",
       "source": "Le Figaro",
+      "pubDate": "2026-12-07T08:00:00.000Z"
+    },
+    {
+      "title": "ENQUETE. L'intelligence artificielle gère désormais les cyberattaques quasiment en autonomie, \"avec un pirate qui la regarde travailler\"",
+      "link": "https://news.google.com/rss/articles/CBMirwJBVV95cUxQcWplOHVvWVlYMEVMUll6S3A5VURNckZpaVEtUUFzOWRnN1pZaGlpYlRHOW5Ra0tSRTlhMnlPazg1Y3V1X1hRUHJWWk02QTBMc2ZzZFM3SVlkOUhDX0lrUi0wWGlENEh3QzZWaV9QQnByZkdqVUo2N202Z2luY0swNUd6aThscFkyd3RvWVNFOU4yQ0FXODZNRnkzNWJ4WkpPaHJIYjV1eHppRVhIemEyZVdMZ05RM1VxcWdMMkRPNGF3UHl2Nnl4aE5aTXBKOFdBcUloUl9BZXE1Q0xaTmY4T1Z2UGt4dGRVU3BJOUpJcHpFaEFvX3Bubm9yQk1QQWRNdERNLXNOMlR4RzdNUDhoblktaVU2Tjh5UTg2RzA3aG90RUl3RFNaVml2U1VPODg?oc=5",
+      "source": "franceinfo",
       "pubDate": "2026-12-07T08:00:00.000Z"
     },
     {
@@ -1789,18 +1801,6 @@
       "link": "https://dsih.fr/articles/6443/numerique-et-ia-en-sante-trop-doutils-pas-assez-dimpact",
       "source": "DSIH",
       "pubDate": "2026-10-27T00:00:00.000Z"
-    },
-    {
-      "title": "Pays-Bas : le gouvernement veut recourir à l’IA pour supprimer 25.000 postes de fonctionnaires",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPeHA3d1YyQUswcHp1RDFUMGJoM1g2cDNnUGl4TFh4R1E0U1BxWUtXdlNsbnQ0RUdTNS1OdVliS2JmZ2lYWUZBYnNXd0pjRVhYelNsVTQybHpyV3piams0VHcycDMyU2g1RVZvWjI4YVAzaHFZVUFtaGVZWWVMMUJobGlTWFUtSnlCWWF3bWxSMkdkLS1JMzZJanhZQ283SllkS2pBSG5iWDJ0VHRfeDdhb0I2M2g1Q1dmTFExdC1idkFEVXhxaG5yZHg2TzhHZ3l3NnhZ?oc=5",
-      "source": "Le Figaro",
-      "pubDate": "2026-10-26T07:00:00.000Z"
-    },
-    {
-      "title": "Le gouvernement néerlandais veut supprimer 25 000 agents publics et les remplacer par de l’intelligence artificielle",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQa1RPWHNReVFnYUdPWXNjbFM3UzRfRUo0ellKOU1BQ256eTlBaEl0cmdfVHJPc0d0N2RBSkpRc3VaMDdmZTJmQ19ULUJFZHhRLWlUaWZxRDIycFB6Y2drRGtibVcyOTF4Qm96eW9TcEtzeUJrbnFGRWptYmdUREswZFRNWFc0RzBJMXU4NE5GZ0NTSS01aTdzQkpTLVdNV3dqRlNJM2pxNDY2eDFLRjhJMVJ2YXNFSHR5WUlBbDIwUkprOVkzejBoeW9BaG52QTZFeVc2UDRNUzRIVTF6VDhtbTc0dkpnS1JlaGJ3d2FTSGV1dEkwaEJpbVRGcG1HQ3NCdlpkaTRJRy05RmFFQ1U2R2p3R0dIMTBRaWQ5VXpIdXRYWDg?oc=5",
-      "source": "Le Parisien",
-      "pubDate": "2026-10-26T07:00:00.000Z"
     }
   ]
 }
