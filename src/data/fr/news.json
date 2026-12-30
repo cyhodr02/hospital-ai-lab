@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-30T11:25:20.312Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Les Numériques · 20 Minutes · Le Parisien · Ouest-France · Hospimedia · Egora · Libération · Europe 1 · Sud Ouest · France 24 · Le Figaro · Les Échos · franceinfo",
+  "updatedAt": "2026-12-30T12:24:42.167Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Egora · Hospimedia · 20 Minutes · Ouest-France · Libération · Europe 1 · Sud Ouest · France 24 · Le Figaro · Les Échos · franceinfo · Le Parisien",
   "items": [
     {
       "title": "Fuite de données : le pharmacien est-il responsable ?",
@@ -700,12 +700,6 @@
       "link": "https://www.lesnumeriques.com/intelligence-artificielle/va-t-il-m-aimer-a-nouveau-confier-ses-peines-de-coeur-a-chatgpt-peut-jeter-de-l-huile-sur-le-feu-admet-openai-en-interne-n269008.html",
       "source": "Les Numériques",
       "pubDate": "2026-11-30T16:48:00.000Z"
-    },
-    {
-      "title": "ENQUÊTE. Des mélanomes pris pour des grains de beauté bénins : les failles du dépistage cutané en pharmacie",
-      "link": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-des-melanomes-pris-pour-des-grains-de-beaute-benins-les-failles-du-depistage-cutane-en-pharmacie_8303397.html#xtor=RSS-3-%5Bsante%5D",
-      "source": "franceinfo",
-      "pubDate": "2026-11-30T11:40:10.000Z"
     }
   ]
 }
