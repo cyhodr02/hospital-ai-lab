@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-30T07:54:42.948Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 新頭殼",
+  "updatedAt": "2026-12-30T10:31:54.152Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 經濟日報",
   "items": [
+    {
+      "title": "電信三雄備戰跨年 擴充基地台結合AI調度",
+      "link": "https://www.cna.com.tw/news/ahel/202612300257.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-30T10:01:38.000Z"
+    },
+    {
+      "title": "響應健康台灣與數位金融！馬偕醫院加入醫起通、榮總三院區升級2.0版",
+      "link": "https://money.udn.com/money/story/5613/9971403",
+      "source": "經濟日報",
+      "pubDate": "2026-12-30T09:14:49.000Z"
+    },
     {
       "title": "健保署攜手中榮推動電子處方箋 分享實務經驗 民眾領藥更便利",
       "link": "https://www.mohw.gov.tw/cp-16-88931-1.html",
@@ -1789,12 +1801,6 @@
       "link": "https://www.cna.com.tw/news/afe/202611300268.aspx",
       "source": "中央社",
       "pubDate": "2026-11-30T11:29:53.000Z"
-    },
-    {
-      "title": "英國醫療體系試點 AI 排班與評估工具，融入行政文書流程、把工時與專注留給臨床",
-      "link": "https://techorange.com/2026/11/30/uk-healthtech-ai-scheduling-admin/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
-      "source": "科技橘報",
-      "pubDate": "2026-11-30T10:02:26.000Z"
     }
   ]
 }
