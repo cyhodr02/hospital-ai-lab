@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-30T19:56:28.852Z",
+  "updatedAt": "2026-12-30T20:52:54.056Z",
   "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "DRxS, 약사 복약지도 돕는 AI 서비스 약국 100곳서 검증",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552351",
+      "source": "약사공론",
+      "pubDate": "2026-12-30T21:02:52.000Z"
+    },
     {
       "title": "유한양행 “AI 신약개발 플랫폼, 유니버스 구축 순항” 外",
       "link": "http://www.newsmp.com/news/articleView.html?idxno=260256",
@@ -110,7 +116,9 @@
       "title": "562억 투입 보건의료 R&D 116개 과제 공모…신약개발·CRDMO 집중지원",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552340",
       "source": "약사공론",
-      "pubDate": "2026-12-30T15:44:48.000Z"
+      "pubDate": "2026-12-30T15:44:48.000Z",
+      "popular": true,
+      "rank": 5
     },
     {
       "title": "딥노이드, UAE 의료기기 분류 확인…중동 시장 진출 추진",
@@ -6383,12 +6391,6 @@
       "link": "https://www.monews.co.kr/news/articleView.html?idxno=416280",
       "source": "메디칼업저버",
       "pubDate": "2026-12-09T10:46:58.000Z"
-    },
-    {
-      "title": "[초점] 질병관리 R&D에 1900억원…정부는 어떤 기술에 투자하나",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423732",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-09T10:27:50.000Z"
     }
   ]
 }
