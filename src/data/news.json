@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-30T08:21:30.805Z",
+  "updatedAt": "2026-12-30T09:56:55.399Z",
   "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "강태훈 교수, 대한바이오스파인학회서 '최우수상' 수상",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425505",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-30T18:37:19.000Z"
+    },
+    {
+      "title": "케이엠제약, 주권매매거래정지 해제",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726652",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-30T18:32:04.000Z"
+    },
+    {
+      "title": "아리바이오홀딩스, 제7회 전환사채 15억원 만기 전 취득 결정",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726611",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-30T17:32:08.000Z"
+    },
     {
       "title": "고대구로병원 개방형실험실, '2026년 성과교류회' 성료",
       "link": "https://www.medipana.com/news/articleView.html?idxno=425487",
@@ -6371,24 +6389,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018444",
       "source": "의학신문",
       "pubDate": "2026-12-09T09:38:53.000Z"
-    },
-    {
-      "title": "웨이센, 태국 국립병원 대상 웨이메드 엔도 보급 추진",
-      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416264",
-      "source": "메디칼업저버",
-      "pubDate": "2026-12-09T09:36:27.000Z"
-    },
-    {
-      "title": "식약처·보건환경연구원, 식의약 검사 협력 논의",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423721",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-09T09:21:52.000Z"
-    },
-    {
-      "title": "의정부성모병원, 생성형 AI 기반 전사 업무혁신 본격화",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99451",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-09T09:21:42.000Z"
     }
   ]
 }
