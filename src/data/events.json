@@ -1,11 +1,31 @@
 {
-  "updatedAt": "2026-12-29T09:25:55.393Z",
+  "updatedAt": "2026-12-30T01:41:10.951Z",
   "items": [
+    {
+      "title": "서울성모병원, 의료기관 생성형 AI 활용 가이드라인 마련…의료 AX 선도",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=254907",
+      "source": "병원신문",
+      "pubDate": "2026-12-30T09:31:37.000Z"
+    },
+    {
+      "title": "부산소마고, 마이크로소프트와 AI·사이버보안 교육과정 운영",
+      "link": "https://www.yna.co.kr/view/AKR20261230050700051",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-30T00:48:21.000Z"
+    },
+    {
+      "title": "아우토크립트 \"암호 교체만으론 부족…업데이트 경로부터 바꿔야\"",
+      "link": "https://zdnet.co.kr/view/?no=20261230081748",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-29T23:31:36.000Z"
+    },
     {
       "title": "“의료 AI, 임상 가치 반영한 건강보험 보상 체계 필요”",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244220",
       "source": "라포르시안",
-      "pubDate": "2026-12-29T16:15:47.000Z"
+      "pubDate": "2026-12-29T16:15:47.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "AI로 부서 간 벽 허문다…인하대병원, 전 직원 협업 혁신",
@@ -41,7 +61,9 @@
       "title": "전북대병원 , 의료 AI·첨단 의료기술 기술매칭데이 개최",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244177",
       "source": "라포르시안",
-      "pubDate": "2026-12-29T08:45:00.000Z"
+      "pubDate": "2026-12-29T08:45:00.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "삼성 청년 SW·AI아카데미 출범 8년만에 취업자 1만명",
@@ -1880,26 +1902,6 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=423429",
       "source": "메디파나뉴스",
       "pubDate": "2026-12-05T06:00:00.000Z"
-    },
-    {
-      "title": "한국혈관관리협회, AI 기반 연구·예방 중심 혈관관리 강화한다",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=550755",
-      "source": "약사공론",
-      "pubDate": "2026-12-04T20:40:42.000Z"
-    },
-    {
-      "title": "보건의료 빅데이터, AI 혁신 넘어 국민 체감 성과로",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99359",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-04T17:02:33.000Z",
-      "popular": true,
-      "rank": 10
-    },
-    {
-      "title": "고려대의료원, 'AI·데이터 기반 차세대 의료' 특별 세미나 개최",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423407",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-04T16:37:15.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 보건복지부 · 디지털투데이 · AI타임스 · 연합뉴스"
