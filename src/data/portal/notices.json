@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T08:26:33.427Z",
+ "updatedAt": "2026-12-30T11:08:15.708Z",
  "items": [
   {
    "id": "m1493421",
@@ -372,6 +372,78 @@
    "sum": "",
    "tel": "",
    "url": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493334"
+  },
+  {
+   "id": "h20261228-6-0003",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-279호",
+   "title": "가3-2 고위험임산부 집중관리료 산정기준",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=6&mtgMtrRegSno=0003"
+  },
+  {
+   "id": "h20261228-6-0002",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-279호",
+   "title": "가3-1나 고위험임산부 집중치료실 입원료 산정기준",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=6&mtgMtrRegSno=0002"
+  },
+  {
+   "id": "h20261228-6-0001",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-279호",
+   "title": "가3-1가 뇌졸중 집중치료실 입원료 급여기준",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=6&mtgMtrRegSno=0001"
+  },
+  {
+   "id": "h20261228-5-0006",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-279호",
+   "title": "모자의료센터로 지정된 요양기관의 신생아중환자실 입원료 산정방법",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=5&mtgMtrRegSno=0006"
+  },
+  {
+   "id": "h20261228-5-0005",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-279호",
+   "title": "고위험임산부 통합진료 정책수가 산정방법",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=5&mtgMtrRegSno=0005"
+  },
+  {
+   "id": "h20261228-5-0004",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-279호",
+   "title": "고위험신생아 진료 지역정책수가 지역기준",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=5&mtgMtrRegSno=0004"
   },
   {
    "id": "h20261228-5-0003",
@@ -2269,18 +2341,6 @@
    "sum": "",
    "tel": "",
    "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=5&mtgMtrRegSno=0001"
-  },
-  {
-   "id": "h20260701-4-0001",
-   "src": "hira",
-   "area": "급여기준·행위",
-   "no": "고시 제2026-136호",
-   "title": "도수치료 [1일당] (Manual Therapy)의 급여기준",
-   "date": "2026-07-01",
-   "eff": "",
-   "sum": "",
-   "tel": "",
-   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260701&sno=4&mtgMtrRegSno=0001"
   },
   {
    "id": "h20260701-2-0001",
