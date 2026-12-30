@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-30T15:25:26.660Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · NEJM AI · Radiology Business · The Guardian",
+  "updatedAt": "2026-12-30T16:26:18.931Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · TechCrunch · NEJM AI · Radiology Business · The Guardian · MedCity News",
   "items": [
+    {
+      "title": "Orlando Health faces 5 class-action lawsuits after AI-powered cyberattack",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-faces-5-class-action-lawsuits-after-ai-powered-cyberattack/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-30T15:36:18.000Z"
+    },
     {
       "title": "OpenAI, Anthropic, Microsoft urge caution as hospitals scale AI",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/openai-anthropic-microsoft-urge-caution-as-hospitals-scale-ai/",
