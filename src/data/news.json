@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-30T09:56:55.399Z",
+  "updatedAt": "2026-12-30T10:54:14.258Z",
   "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
+    {
+      "title": "편리한 줄만 알았는데…챗GPT에 맡기지 말아야 할 '5가지'",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726283",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-30T19:40:00.000Z"
+    },
     {
       "title": "강태훈 교수, 대한바이오스파인학회서 '최우수상' 수상",
       "link": "https://www.medipana.com/news/articleView.html?idxno=425505",
@@ -6383,12 +6389,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018448",
       "source": "의학신문",
       "pubDate": "2026-12-09T09:39:11.000Z"
-    },
-    {
-      "title": "릴리 자가면역질환 신약개발사 투자",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018444",
-      "source": "의학신문",
-      "pubDate": "2026-12-09T09:38:53.000Z"
     }
   ]
 }
