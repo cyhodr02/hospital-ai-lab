@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T22:49:12.898Z",
+  "updatedAt": "2026-12-30T23:44:58.043Z",
   "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
     {
@@ -25,6 +25,12 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019918",
       "source": "의학신문",
       "pubDate": "2026-12-31T06:00:00.000Z"
+    },
+    {
+      "title": "\"AI, 사람이라면 처벌될 범죄도 규제가 없다\"-NYT 사설",
+      "link": "https://www.newsis.com/view/NISX20261231_0003930400",
+      "source": "뉴시스",
+      "pubDate": "2026-12-30T22:50:29.000Z"
     },
     {
       "title": "DRxS, 약사 복약지도 돕는 AI 서비스 약국 100곳서 검증",
@@ -104,7 +110,7 @@
       "source": "e-의료정보",
       "pubDate": "2026-12-30T16:19:21.000Z",
       "popular": true,
-      "rank": 3
+      "rank": 2
     },
     {
       "title": "인하대병원, 전 직원 AI 협업 플랫폼 도입",
@@ -244,7 +250,9 @@
       "title": "AI 에이전트 금융거래 실증, 내년 1분기 추진…계좌이체·결제부터 시작",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244239",
       "source": "라포르시안",
-      "pubDate": "2026-12-30T10:35:09.000Z"
+      "pubDate": "2026-12-30T10:35:09.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "유경하 병협 회장 \"필수의료, 병원 사명감만으로 유지 한계…적정 보상 필요\"",
@@ -6393,12 +6401,6 @@
       "link": "https://www.aitimes.com/news/articleView.html?idxno=218238",
       "source": "AI타임스",
       "pubDate": "2026-12-09T11:55:00.000Z"
-    },
-    {
-      "title": "디오, AI 치과 솔루션 사업 본격화…디지털 덴티스트리 영역 확장",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018488",
-      "source": "의학신문",
-      "pubDate": "2026-12-09T11:32:16.000Z"
     }
   ]
 }
