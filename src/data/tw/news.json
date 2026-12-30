@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-30T01:49:07.172Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 新頭殼",
+  "updatedAt": "2026-12-30T04:41:41.870Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 自由時報 · 新頭殼",
   "items": [
+    {
+      "title": "大林慈濟醫院更新智慧醫療資訊系統 2027年1月上線",
+      "link": "https://www.cna.com.tw/news/aloc/202612300063.aspx",
+      "source": "中央社",
+      "pubDate": "2026-12-30T04:00:00.000Z"
+    },
+    {
+      "title": "企業AI導入如何兼顧資安？昕力董座暢談「台灣軟體突圍之道」",
+      "link": "https://newtalk.tw/news/view/2026-12-30/1079459",
+      "source": "新頭殼",
+      "pubDate": "2026-12-30T03:42:14.000Z"
+    },
+    {
+      "title": "從歐美醫院停擺到新加坡百萬個資外洩，AI 駭客工具 Artex 引爆全球網攻潮",
+      "link": "https://infosecu.technews.tw/2026/12/30/ai-hacking-tool-artex-sweeps-globe/",
+      "source": "科技新報",
+      "pubDate": "2026-12-30T03:30:26.000Z"
+    },
     {
       "title": "北榮啟用AI機器人 運送手術室用過器械",
       "link": "https://news.ltn.com.tw/news/life/paper/1784132",
@@ -1771,12 +1789,6 @@
       "link": "https://techorange.com/2026/11/30/uk-healthtech-ai-scheduling-admin/?utm_source=rss&utm_medium=feed&utm_campaign=techorange_rss",
       "source": "科技橘報",
       "pubDate": "2026-11-30T10:02:26.000Z"
-    },
-    {
-      "title": "醫療AI如何融入日常照護？美國政府擬將AI主導的照護模式納入給付制度",
-      "link": "https://www.ithome.com.tw/news/180896",
-      "source": "iThome",
-      "pubDate": "2026-11-30T02:11:59.000Z"
     }
   ]
 }
