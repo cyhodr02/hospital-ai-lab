@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T08:25:50.554Z",
+ "updatedAt": "2026-12-31T11:09:47.790Z",
  "items": [
   {
    "id": "m1493458",
@@ -278,6 +278,150 @@
    "url": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493383"
   },
   {
+   "id": "h20261230-5-0002",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-307호",
+   "title": "비대면조제 시 약국 조제기본료 등 산정기준",
+   "date": "2026-12-30",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261230&sno=5&mtgMtrRegSno=0002"
+  },
+  {
+   "id": "h20261230-5-0001",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-307호",
+   "title": "약국 조제기본료 등 야간 및 공휴 가산의 급여기준",
+   "date": "2026-12-30",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261230&sno=5&mtgMtrRegSno=0001"
+  },
+  {
+   "id": "h20261230-4-0007",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-307호",
+   "title": "입원환자가 퇴원한 후 퇴원 당일에 타 상병으로 비대면진료를 받은 경우 비대면진찰료 별도 산정 여부",
+   "date": "2026-12-30",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261230&sno=4&mtgMtrRegSno=0007"
+  },
+  {
+   "id": "h20261230-4-0006",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-307호",
+   "title": "비대면진료 후 당일에 입원하는 경우 비대면진료 요양급여비용에 대한 본인일부부담금 산정방법",
+   "date": "2026-12-30",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261230&sno=4&mtgMtrRegSno=0006"
+  },
+  {
+   "id": "h20261230-4-0005",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-307호",
+   "title": "비대면진료 중단 후 당일 내원했을 경우 비대면진찰료 산정여부",
+   "date": "2026-12-30",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261230&sno=4&mtgMtrRegSno=0005"
+  },
+  {
+   "id": "h20261230-4-0004",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-307호",
+   "title": "각종 검사의 결과만을 알기 위해 유무선 통신·화상통신 등을 활용한 경우 비대면진찰료 산정여부",
+   "date": "2026-12-30",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261230&sno=4&mtgMtrRegSno=0004"
+  },
+  {
+   "id": "h20261230-4-0003",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-307호",
+   "title": "소아에 대한 비대면진찰료 가산 시 야간 또는 공휴일에 대한 비대면진찰료 중복 가산여부",
+   "date": "2026-12-30",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261230&sno=4&mtgMtrRegSno=0003"
+  },
+  {
+   "id": "h20261230-4-0002",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-307호",
+   "title": "비대면진찰료 야간가산의 급여기준",
+   "date": "2026-12-30",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261230&sno=4&mtgMtrRegSno=0002"
+  },
+  {
+   "id": "h20261230-4-0001",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-307호",
+   "title": "가1-2 비대면진찰료 산정기준 및 산정방법",
+   "date": "2026-12-30",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261230&sno=4&mtgMtrRegSno=0001"
+  },
+  {
+   "id": "h20261230-3-0001",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-307호",
+   "title": "「국민건강보험법 시행령」 제19조제1항 관련 [별표2] 제1호 나목의 표에 따른 ‘진찰료’의 적용 범주",
+   "date": "2026-12-30",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261230&sno=3&mtgMtrRegSno=0001"
+  },
+  {
+   "id": "h20261230-2-0001",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-307호",
+   "title": "차등수가 적용제외 기준",
+   "date": "2026-12-30",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261230&sno=2&mtgMtrRegSno=0001"
+  },
+  {
+   "id": "h20261230-1-0001",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-307호",
+   "title": "자가투여 주사제 단독 조제시 수가 산정방법",
+   "date": "2026-12-30",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261230&sno=1&mtgMtrRegSno=0001"
+  },
+  {
    "id": "m1493380",
    "src": "mohw",
    "area": "건강보험·수가",
@@ -504,6 +648,30 @@
    "sum": "",
    "tel": "",
    "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=8&mtgMtrRegSno=0001"
+  },
+  {
+   "id": "h20261228-7-0002",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-279호",
+   "title": "자2-3 개방성 수술창 처치 인정기준",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=7&mtgMtrRegSno=0002"
+  },
+  {
+   "id": "h20261228-7-0001",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-279호",
+   "title": "자2-2 호흡부전 복와위 환기 치료의 급여기준",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=7&mtgMtrRegSno=0001"
   },
   {
    "id": "h20261228-6-0003",
@@ -1359,30 +1527,6 @@
    "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261201&sno=1&mtgMtrRegSno=0016"
   },
   {
-   "id": "h20261201-1-0015",
-   "src": "hira",
-   "area": "급여기준·약제",
-   "no": "고시 제2026-242호",
-   "title": "Rituximab 주사제(품명: 맙테라주 등)",
-   "date": "2026-12-01",
-   "eff": "",
-   "sum": "",
-   "tel": "",
-   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261201&sno=1&mtgMtrRegSno=0015"
-  },
-  {
-   "id": "h20261201-1-0014",
-   "src": "hira",
-   "area": "급여기준·약제",
-   "no": "고시 제2026-242호",
-   "title": "Ravulizumab 주사제(품명: 울토미리스주 등)",
-   "date": "2026-12-01",
-   "eff": "",
-   "sum": "",
-   "tel": "",
-   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261201&sno=1&mtgMtrRegSno=0014"
-  },
-  {
    "id": "h20261201-1-0013",
    "src": "hira",
    "area": "급여기준·약제",
@@ -1441,18 +1585,6 @@
    "sum": "",
    "tel": "",
    "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261201&sno=1&mtgMtrRegSno=0009"
-  },
-  {
-   "id": "h20261201-1-0008",
-   "src": "hira",
-   "area": "급여기준·약제",
-   "no": "고시 제2026-242호",
-   "title": "[일반원칙] 당뇨병용제",
-   "date": "2026-12-01",
-   "eff": "",
-   "sum": "",
-   "tel": "",
-   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261201&sno=1&mtgMtrRegSno=0008"
   },
   {
    "id": "h20261201-1-0007",
@@ -1839,18 +1971,6 @@
    "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261101&sno=1&mtgMtrRegSno=0007"
   },
   {
-   "id": "h20261101-1-0006",
-   "src": "hira",
-   "area": "급여기준·약제",
-   "no": "고시 제2026-222호",
-   "title": "Edoxaban 경구제(품명: 릭시아나정 15밀리그램 등)",
-   "date": "2026-11-01",
-   "eff": "",
-   "sum": "",
-   "tel": "",
-   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261101&sno=1&mtgMtrRegSno=0006"
-  },
-  {
    "id": "h20261101-1-0004",
    "src": "hira",
    "area": "급여기준·약제",
@@ -1981,18 +2101,6 @@
    "sum": "",
    "tel": "",
    "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0002"
-  },
-  {
-   "id": "h20261001-2-0001",
-   "src": "hira",
-   "area": "급여기준·약제",
-   "no": "고시 제2026-192호",
-   "title": "Ruxolitinib phosphate 경구제(품명: 자카비정5밀리그램 등)",
-   "date": "2026-10-01",
-   "eff": "",
-   "sum": "",
-   "tel": "",
-   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261001&sno=2&mtgMtrRegSno=0001"
   },
   {
    "id": "h20261001-10-0001",
@@ -3001,18 +3109,6 @@
    "sum": "",
    "tel": "",
    "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260401&sno=1&mtgMtrRegSno=0003"
-  },
-  {
-   "id": "h20260401-1-0002",
-   "src": "hira",
-   "area": "급여기준·약제",
-   "no": "고시 제2026-69호",
-   "title": "Ocrelizumab 주사제(품명 : 오크레부스주 등)",
-   "date": "2026-04-01",
-   "eff": "",
-   "sum": "",
-   "tel": "",
-   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20260401&sno=1&mtgMtrRegSno=0002"
   },
   {
    "id": "h20260401-1-0001",
