@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:06:45.798Z",
+  "updatedAt": "2026-12-31T02:06:31.400Z",
   "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
   "items": [
     {
@@ -26,7 +26,7 @@
       "source": "히트뉴스",
       "pubDate": "2026-12-31T06:07:00.000Z",
       "popular": true,
-      "rank": 6
+      "rank": 4
     },
     {
       "title": "[2026년 10대 뉴스⑩] ‘AI 가짜의사 소탕' 입법 결실로...걸리면 '혼쭐'",
@@ -39,6 +39,12 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019918",
       "source": "의학신문",
       "pubDate": "2026-12-31T06:00:00.000Z"
+    },
+    {
+      "title": "\"고객 서비스 상담은 챗봇 아닌 사람이 직접 해야\"",
+      "link": "https://www.newsis.com/view/NISX20261231_0003930884",
+      "source": "뉴시스",
+      "pubDate": "2026-12-31T01:28:35.000Z"
     },
     {
       "title": "\"AI, 사람이라면 처벌될 범죄도 규제가 없다\"-NYT 사설",
@@ -6395,12 +6401,6 @@
     {
       "title": "올 제약·생명공 AI 지출 23배 급등",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018243",
-      "source": "의학신문",
-      "pubDate": "2026-12-09T12:00:00.000Z"
-    },
-    {
-      "title": "노보 심대사 질환 이해 위해 AI 협력",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018221",
       "source": "의학신문",
       "pubDate": "2026-12-09T12:00:00.000Z"
     }
