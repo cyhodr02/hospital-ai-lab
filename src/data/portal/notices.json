@@ -1,6 +1,54 @@
 {
- "updatedAt": "2026-12-31T02:18:02.144Z",
+ "updatedAt": "2026-12-31T05:24:05.849Z",
  "items": [
+  {
+   "id": "m1493454",
+   "src": "mohw",
+   "area": "복지·기타",
+   "no": "고시 제2026-314호",
+   "title": "소규모사업장 저소득근로자에 대한 연금보험료 지원 등에 관한 고시 일부개정",
+   "date": "2026-12-31",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493454"
+  },
+  {
+   "id": "m1493453",
+   "src": "mohw",
+   "area": "복지·기타",
+   "no": "고시 제2026-312호",
+   "title": "(보건복지부) 4대 사회보험 민원서류 접수 등에 관한 고시 일부개정",
+   "date": "2026-12-31",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493453"
+  },
+  {
+   "id": "m1493450",
+   "src": "mohw",
+   "area": "건강보험·수가",
+   "no": "고시 제2026-311호",
+   "title": "「심실 보조장치 치료술의 요양급여에 관한 기준」 일부개정",
+   "date": "2026-12-31",
+   "eff": "2027-01-01",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493450"
+  },
+  {
+   "id": "m1493449",
+   "src": "mohw",
+   "area": "건강보험·수가",
+   "no": "고시 제2026-310호",
+   "title": "「장기요양급여 제공기준 및 급여비용 산정방법 등에 관한 고시」 일부개정",
+   "date": "2026-12-31",
+   "eff": "2027-01-01",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493449"
+  },
   {
    "id": "m1493443",
    "src": "mohw",
@@ -420,6 +468,18 @@
    "sum": "",
    "tel": "",
    "url": "https://www.mohw.go.kr/board.es?mid=a10409020000&bid=0026&act=view&list_no=1493334"
+  },
+  {
+   "id": "h20261228-8-0001",
+   "src": "hira",
+   "area": "급여기준·행위",
+   "no": "고시 제2026-279호",
+   "title": "모자의료센터로 지정된 요양기관의 센터 기능 마취 안전수가 및 센터 기능 안전수가 산정방법",
+   "date": "2026-12-28",
+   "eff": "",
+   "sum": "",
+   "tel": "",
+   "url": "https://www.hira.or.kr/rc/insu/insuadtcrtr/InsuAdtCrtrPopup.do?mtgHmeDd=20261228&sno=8&mtgMtrRegSno=0001"
   },
   {
    "id": "h20261228-6-0003",
