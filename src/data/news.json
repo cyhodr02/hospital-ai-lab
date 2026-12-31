@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-31T05:59:49.289Z",
+  "updatedAt": "2026-12-31T07:20:43.435Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea",
   "items": [
+    {
+      "title": "셀트리온 '스테키마' 자동주사제 국내 품목허가 획득",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425618",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-31T15:53:09.000Z"
+    },
+    {
+      "title": "셀트리온, 스테키마 AI 제형 국내 허가",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99874",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-31T15:08:15.000Z"
+    },
     {
       "title": "\"의료 AI·제약·바이오헬스 R&D 투자 확대…지역완결 의료 구축\"",
       "link": "https://www.medipana.com/news/articleView.html?idxno=425606",
@@ -6389,18 +6401,6 @@
       "link": "https://www.newsis.com/view/NISX20261210_0003903092",
       "source": "뉴시스",
       "pubDate": "2026-12-10T00:31:24.000Z"
-    },
-    {
-      "title": "뷰웍스 저선량 엑스레이 AI 개선…회로 잡음까지 학습",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172479",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-10T00:17:18.000Z"
-    },
-    {
-      "title": "씨어스 방광용적 측정까지 품는다…요양병원 공략",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172476",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-10T00:10:38.000Z"
     }
   ]
 }
