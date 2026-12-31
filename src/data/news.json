@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-31T09:57:07.468Z",
+  "updatedAt": "2026-12-31T15:55:52.786Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea · 매일경제",
   "items": [
+    {
+      "title": "정은경 복지부 장관 “지역·필수·공공의료 체계 공고히 할 것”",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020203",
+      "source": "의학신문",
+      "pubDate": "2027-01-01T00:07:00.000Z"
+    },
+    {
+      "title": "오유경 식약처장 \"안심-안전-성장 집중\"",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020167",
+      "source": "의학신문",
+      "pubDate": "2027-01-01T00:04:00.000Z"
+    },
+    {
+      "title": "홍승권 심평원장 “가치 기반 의료체계 전환 이끌 것”",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020089",
+      "source": "의학신문",
+      "pubDate": "2027-01-01T00:04:00.000Z"
+    },
+    {
+      "title": "오유경 식약처장 \"AI로 의료제품 허가기간 단축 지원\"",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425577",
+      "source": "메디파나뉴스",
+      "pubDate": "2027-01-01T00:00:00.000Z"
+    },
     {
       "title": "범석학술장학재단, 제30회 범석상 후보자 공모 ‘범석 미래의학상’ 신설",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020223",
@@ -42,7 +66,21 @@
       "title": "셀트리온, 스테키마 AI 제형 국내 허가",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99874",
       "source": "e-의료정보",
-      "pubDate": "2026-12-31T15:08:15.000Z"
+      "pubDate": "2026-12-31T15:08:15.000Z",
+      "popular": true,
+      "rank": 9
+    },
+    {
+      "title": "오유경 식약처장 \"식의약 산업 성장 지원할 것\"[신년사]",
+      "link": "https://www.newsis.com/view/NISX20261231_0003930798",
+      "source": "뉴시스",
+      "pubDate": "2026-12-31T15:01:00.000Z"
+    },
+    {
+      "title": "오유경 식약처장 \"AI 모니터링 센터 구축해 부당광고 감시\"",
+      "link": "https://www.yna.co.kr/view/AKR20261231057200017",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-31T15:00:12.000Z"
     },
     {
       "title": "\"의료 AI·제약·바이오헬스 R&D 투자 확대…지역완결 의료 구축\"",
@@ -54,7 +92,9 @@
       "title": "韓 보건산업 기술 수준 개선에도 中과 격차 확대...의료AI·신약개발 열세",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020184",
       "source": "의학신문",
-      "pubDate": "2026-12-31T11:46:25.000Z"
+      "pubDate": "2026-12-31T11:46:25.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "[2027년 신년사] 한국글로벌의약산업협회(KRPIA)",
@@ -6363,42 +6403,6 @@
       "pubDate": "2026-12-10T06:00:00.000Z",
       "popular": true,
       "rank": 10
-    },
-    {
-      "title": "국감 후 바이탈케어 도입병원 조사…에이아이트릭스 반박",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172490",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-10T03:00:00.000Z"
-    },
-    {
-      "title": "\"AI가 전문의처럼 분석\"…다학제 진료 모델 개발",
-      "link": "https://www.newsis.com/view/NISX20261210_0003903502",
-      "source": "뉴시스",
-      "pubDate": "2026-12-10T02:59:36.000Z"
-    },
-    {
-      "title": "뇌 칩 시장 달아오른다…머스크·올트먼에 스타 의사 가세",
-      "link": "https://www.yna.co.kr/view/AKR20261210100100009",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-10T02:35:51.000Z"
-    },
-    {
-      "title": "[바이오스냅] 식약처, 'AI 의사·약사' 의료기기 광고 행정처분 기준 마련",
-      "link": "https://www.yna.co.kr/view/AKR20261210094100017",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-10T02:18:38.000Z"
-    },
-    {
-      "title": "메디컬아이피, ‘RSNA 2026’서 의료 AI 해외 임상·사업 협력 논의",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253969",
-      "source": "병원신문",
-      "pubDate": "2026-12-10T01:41:00.000Z"
-    },
-    {
-      "title": "\"검진 오류 잡아내는 AI\"…딥노이드, KMI 첫 공급",
-      "link": "https://www.newsis.com/view/NISX20261210_0003903218",
-      "source": "뉴시스",
-      "pubDate": "2026-12-10T01:33:20.000Z"
     }
   ]
 }
