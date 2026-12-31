@@ -185,5 +185,12 @@
     "sources": [
       "https://isomer-user-content.by.gov.sg/409/6cd97330-bf07-4251-bb4c-1bc1eaae0edb/regulatory-guidelines-for-telehealth-products-rev-2-1.pdf"
     ]
+  },
+  {
+    "question": "Do the AIHGle 2.0 guidelines cover an AI tool that only builds staff schedules?",
+    "answer": "They are not aimed at it. AIHGle 2.0 targets Clinical and Clinical-Ops uses, which can affect patient care outcomes. It gives AI that supports scheduling or inventory management as an example of an Ops use, and points organisations to national, sector-agnostic guidance such as IMDA’s Model AI Governance Frameworks (paragraphs 2.2.3 and 2.2.4). Data protection duties still need checking. This is general information, not legal advice.",
+    "sources": [
+      "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
+    ]
   }
 ]

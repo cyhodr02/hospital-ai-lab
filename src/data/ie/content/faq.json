@@ -197,5 +197,12 @@
     "sources": [
       "https://www.dataprotection.ie/en/dpc-guidance/blogs/AI-LLMs-and-Data-Protection"
     ]
+  },
+  {
+    "question": "If our agreement says the research partner handles data requests, can we just send patients to them?",
+    "answer": "Not if you are joint controllers. Under Article 26(3) of the GDPR, whatever the arrangement between joint controllers says, a person may exercise their rights in respect of and against each of them. The arrangement can name a contact point, but your desk should still know how to receive a request and pass it on. Ask your Data Protection Officer whether you are joint controllers. This is general information, not legal advice.",
+    "sources": [
+      "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
+    ]
   }
 ]

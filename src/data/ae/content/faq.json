@@ -197,5 +197,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Data-Sharing-Integration-and-Interoperability-Standard.ashx"
     ]
+  },
+  {
+    "question": "Does Abu Dhabi’s device guideline ban USB use on medical devices?",
+    "answer": "It does not describe a blanket ban. The DoH Medical Device Cybersecurity in Healthcare Facilities Guideline, effective January 2027, notes that many devices depend on USB ports to export data, and says facilities must control their devices by limiting or disabling unauthorised USB access (section 3.4.6.1). List which uses your wards need and agree with IT and biomedical engineering who may authorise them. This is general information, not legal advice.",
+    "sources": [
+      "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx"
+    ]
   }
 ]

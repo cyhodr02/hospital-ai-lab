@@ -195,5 +195,12 @@
     "sources": [
       "https://www.cnil.fr/fr/paname"
     ]
+  },
+  {
+    "question": "Les comptes partagés sont-ils interdits pour un outil d’IA à l’hôpital ?",
+    "answer": "La fiche de la CNIL sur les habilitations ne parle pas spécialement d’IA. Parmi les choses à ne pas faire, elle cite le fait de créer ou d’utiliser des comptes partagés par plusieurs personnes sans tracer ces exceptions aux règles de sécurité. Repérez les identifiants communs de votre service, notez qui s’en sert et pourquoi, et demandez à la DSI des comptes individuels. Il s’agit d’une information générale, pas d’un avis juridique.",
+    "sources": [
+      "https://www.cnil.fr/fr/securite-gerer-les-habilitations"
+    ]
   }
 ]
