@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-30T07:52:49.302Z",
-  "source": "CBnews・厚生労働省・デジタル庁",
+  "updatedAt": "2026-12-31T22:21:27.647Z",
+  "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · CBnews · GIGAZINE · デジタル庁 · 日経クロステック · 厚生労働省",
   "items": [
+    {
+      "title": "AIによる侵入テストに落とし穴 新たな脆弱性を招くおそれ",
+      "link": "https://xtech.nikkei.com/atcl/nxt/mag/nc/18/052100113/122200202/",
+      "source": "日経クロステック",
+      "pubDate": "2026-12-31T22:00:00.000Z"
+    },
     {
       "title": "AIに写真を見せるだけで患者の死亡リスクを予測できるとの研究結果",
       "link": "https://gigazine.net/news/20261230-ai-predict-risk-of-death/",
