@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-31T10:27:08.837Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · Radiology Business · TechCrunch · NEJM AI · The Guardian · Healthcare Business Today",
+  "updatedAt": "2026-12-31T11:24:17.227Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · Radiology Business · TechCrunch · NEJM AI · The Guardian · Healthcare Business Today · WIRED",
   "items": [
+    {
+      "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
+      "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
+      "source": "WIRED",
+      "pubDate": "2026-12-31T10:30:00.000Z"
+    },
     {
       "title": "Bernie Sanders calls 6 AI CEOs to testify before Senate health panel",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/bernie-sanders-calls-6-ai-ceos-to-testify-before-senate-health-panel/",
