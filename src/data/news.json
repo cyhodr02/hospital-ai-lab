@@ -1,7 +1,61 @@
 {
-  "updatedAt": "2026-12-31T02:06:31.400Z",
-  "source": "메디칼타임즈 · 병원신문 · 의협신문 · 청년의사 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · ZDNet Korea · AI타임스 · 디지털투데이 · 연합뉴스 · 뉴시스 · 보건복지부 · 매일경제",
+  "updatedAt": "2026-12-31T02:58:39.354Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
   "items": [
+    {
+      "title": "韓 보건산업 기술 수준 개선에도 中과 격차 확대...의료AI·신약개발 열세",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020184",
+      "source": "의학신문",
+      "pubDate": "2026-12-31T11:46:25.000Z"
+    },
+    {
+      "title": "[2027년 신년사] 한국글로벌의약산업협회(KRPIA)",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99866",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-31T11:31:16.000Z"
+    },
+    {
+      "title": "[2027년 신년사] 한국신약개발연구조합",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99865",
+      "source": "e-의료정보",
+      "pubDate": "2026-12-31T11:29:54.000Z"
+    },
+    {
+      "title": "박연철 교수, ‘한의약산업 활성화 지원’ 보건복지부 장관 표창",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020177",
+      "source": "의학신문",
+      "pubDate": "2026-12-31T11:19:14.000Z"
+    },
+    {
+      "title": "기후에너지환경부",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020091",
+      "source": "의학신문",
+      "pubDate": "2026-12-31T11:19:01.000Z"
+    },
+    {
+      "title": "NIA \"내년 AI 투자, 규모보다 성과…에이전트 신뢰 확보 관건\"",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726729",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-31T11:18:01.000Z"
+    },
+    {
+      "title": "얼굴에 드러난 건강 경고 신호…AI가 사망 위험 알아낸다",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726736",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-31T11:13:30.000Z"
+    },
+    {
+      "title": "대학입시, AI 열풍에도 의약학계열 인기 여전",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020165",
+      "source": "의학신문",
+      "pubDate": "2026-12-31T11:11:30.000Z"
+    },
+    {
+      "title": "제이앤피메디, ‘메이븐 세이프티’에 의약품 허가 사항 대조 기능 도입",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244282",
+      "source": "라포르시안",
+      "pubDate": "2026-12-31T09:45:00.000Z"
+    },
     {
       "title": "혈관 영상 분석으로 스텐트 시술 줄였다…국산 AI 의료기기도 주목",
       "link": "https://www.medipana.com/news/articleView.html?idxno=425558",
@@ -13,6 +67,12 @@
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99849",
       "source": "e-의료정보",
       "pubDate": "2026-12-31T08:49:32.000Z"
+    },
+    {
+      "title": "뉴지엄랩, 임상 영양 AI 고도화…“안전성·임상 활용성 개선”",
+      "link": "https://www.rapportian.com/news/articleView.html?idxno=244280",
+      "source": "라포르시안",
+      "pubDate": "2026-12-31T08:25:00.000Z"
     },
     {
       "title": "AI 결제 시대 성큼…금융권 '주도권·안전성' 지켜라",
@@ -39,6 +99,12 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019918",
       "source": "의학신문",
       "pubDate": "2026-12-31T06:00:00.000Z"
+    },
+    {
+      "title": "대한의료법인연합회, ‘응급콜AI’ 공동구매 협약 체결",
+      "link": "https://www.khanews.com/news/articleView.html?idxno=254955",
+      "source": "병원신문",
+      "pubDate": "2026-12-31T02:43:00.000Z"
     },
     {
       "title": "\"고객 서비스 상담은 챗봇 아닌 사람이 직접 해야\"",
@@ -6335,74 +6401,6 @@
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172468",
       "source": "메디칼타임즈",
       "pubDate": "2026-12-09T20:20:00.000Z"
-    },
-    {
-      "title": "IBM 출신 AI 전문가가 꿈꾸는 의료기관 네트워크",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172349",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-09T20:20:00.000Z"
-    },
-    {
-      "title": "AI 시대에도 '인간 중심'…심평원 노사 인권보호 선언",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423820",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-09T18:21:52.000Z"
-    },
-    {
-      "title": "[12월 9일 병원·의료소식] 순천향대서울병원, 보라매병원, 세브란스병원, 가천대 길병원, 이화의료원, 아주대병원, 연세의료원",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99465",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-09T17:31:35.000Z",
-      "popular": true,
-      "rank": 1
-    },
-    {
-      "title": "진료·연구·AI 혁신…연세의료원 '초격차경영혁신' 대상",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423793",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-09T16:49:33.000Z"
-    },
-    {
-      "title": "의학·한의학 경계 논쟁…서울시의사회 \"면허제도 훼손\"",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423775",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-09T14:38:23.000Z"
-    },
-    {
-      "title": "순환경제 10년 장기계획 세웠다",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018463",
-      "source": "의학신문",
-      "pubDate": "2026-12-09T14:20:00.000Z"
-    },
-    {
-      "title": "“유튜브ㆍAI가 흔든 진료실, 의료계가 ‘전문가 책임’으로 환경 만들어야”",
-      "link": "http://www.newsmp.com/news/articleView.html?idxno=259810",
-      "source": "의약뉴스",
-      "pubDate": "2026-12-09T13:40:02.000Z"
-    },
-    {
-      "title": "중국 AI지휘자 “한국 HBM은 대체불가 경쟁력…AI株 건전한 조정중”",
-      "link": "https://www.mk.co.kr/news/world/12230394",
-      "source": "매일경제",
-      "pubDate": "2026-12-09T13:22:02.000Z"
-    },
-    {
-      "title": "길리어드 AI 신약발굴 제휴",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018480",
-      "source": "의학신문",
-      "pubDate": "2026-12-09T12:13:31.000Z"
-    },
-    {
-      "title": "[단독] 취하·삭제한 보고서까지…식약처 AI 학습용 데이터 논란",
-      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=551023",
-      "source": "약사공론",
-      "pubDate": "2026-12-09T12:03:00.000Z"
-    },
-    {
-      "title": "올 제약·생명공 AI 지출 23배 급등",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018243",
-      "source": "의학신문",
-      "pubDate": "2026-12-09T12:00:00.000Z"
     }
   ]
 }
