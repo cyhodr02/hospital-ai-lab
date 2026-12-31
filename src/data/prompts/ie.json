@@ -14,5 +14,13 @@
     "result": "Due: monthly supply order, Thursday.\nWaiting on: the training room booking reply.\nWhere to find it: shared folder, Orders.\nIf something goes wrong: not covered.",
     "check": "Fill any gaps, make sure your cover can open the folders, and agree who takes urgent items.",
     "added": "2026-12-30"
+  },
+  {
+    "title": "Who reads page four of your monthly report?",
+    "when": "At the start of a new year, when a routine report keeps growing and takes longer to prepare.",
+    "prompt": "Below are the section headings of a monthly administrative report, with a line on what goes into each and how long it takes me.\nFor each section, write the question it appears to answer and one question I should ask its readers to find out whether they still use it.\nPoint out sections that seem to repeat each other, and say why you think so.\nDo not tell me to delete anything, and do not guess who reads it or why it was started.\nThen draft a short, polite message asking readers which sections they use.\n\n[paste headings, descriptions and time taken, with no personal data]",
+    "result": "Section: Training attendance\nAnswers: who has completed required training?\nAsk readers: what do you do when this figure changes?\n\nPossible overlap: Staffing summary and Leave summary both list absences.\n\nMessage: Before I prepare the next report, could you tell me which sections you use?",
+    "check": "Some sections may be required even if nobody comments on them. Confirm with your manager before changing the report.",
+    "added": "2026-12-31"
   }
 ]

@@ -14,5 +14,13 @@
     "result": "Field: Date\nWhat I might write: today’s date, not the date of the shift.\nSuggested label: Date of the shift you want to change\n\nField: Cover\nQuestion for you: must the person covering sign before the manager does?",
     "check": "Ask one real colleague to fill in the revised form before you release it.",
     "added": "2026-12-30"
+  },
+  {
+    "title": "Forty suggestion-box notes, sorted before your next meeting",
+    "when": "When staff comments have piled up and nobody has time to read them side by side.",
+    "prompt": "Below are staff comments from a hospital suggestion box. Sort them into no more than six themes.\nFor each theme give: a short name, how many comments fall under it, two comments quoted word for word, and whether it asks for a fix, information or a decision.\nPut comments that fit nowhere in a separate list. Do not drop or merge away a comment just because only one person raised it.\nDo not judge who is right, guess who wrote a comment or invent solutions.\nAt the end, list any comment that mentions a safety concern so a person can read it first.\n\n[paste the comments, with all names and patient details removed]",
+    "result": "Theme: Break room supplies | 7 comments | fix\n\"No cups again on Monday.\"\n\"Who orders the coffee?\"\n\nTheme: Rota notice | 5 comments | information\n\"We see changes too late.\"\n\nFits nowhere: 2 comments\nRead first: \"The corridor light by the store has been out for a week.\"",
+    "check": "Recount the comments so none went missing, and read the original list yourself for anything about safety or bullying.",
+    "added": "2026-12-31"
   }
 ]

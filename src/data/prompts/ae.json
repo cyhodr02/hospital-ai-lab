@@ -14,5 +14,13 @@
     "result": "VISITING: PLEASE CHECK IN FIRST\n• Sign in at reception\n• Wear your visitor badge\n• Visit between the times shown here: [to be confirmed]\n• Clean your hands at the door\nLeft out: parking details, history of the policy.",
     "check": "Confirm every rule with the notice owner, and have any translation checked by a fluent colleague.",
     "added": "2026-12-30"
+  },
+  {
+    "title": "The phone call nobody likes: rehearse moving an appointment",
+    "when": "When front desk staff must call people to move appointments and the call often goes off track.",
+    "prompt": "Help me write a short call guide for moving an appointment for an administrative reason.\nInclude: a greeting, a step to confirm I am speaking to the right person under our rule, the change in one sentence, the new options, and a closing that repeats what was agreed.\nThen add three difficult replies a caller might give, with a calm answer to each.\nDo not give a reason, promise or compensation that I have not stated, and give no medical advice. Send medical questions to [role].\n\nOur identity check rule: [rule]\nWhat changed: [change]\nOptions I can offer: [options]",
+    "result": "Change: I am calling because we need to move your Tuesday appointment.\nOptions: Wednesday morning or Thursday afternoon.\n\nCaller: I already took time off work.\nReply: I understand this is inconvenient. Let me check which of these times suits you, and I will note your concern.\n\nClose: So we have agreed on Thursday afternoon.",
+    "check": "Check the identity step and the wording against your department’s rules, and confirm the options are really free before calling.",
+    "added": "2026-12-31"
   }
 ]

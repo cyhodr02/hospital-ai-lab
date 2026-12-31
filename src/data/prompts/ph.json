@@ -14,5 +14,13 @@
     "result": "Group chat: Paalala: ibalik ang susi ng supply room sa nurses’ station bago umuwi. Salamat!\nPaskil: IBALIK ANG SUSI bago matapos ang shift. Lugar: nurses’ station.\nHuddle: Bago po tayo umuwi, pakisauli ang susi ng supply room. Kung may tanong, kay [kumpirmahin].",
     "check": "Ihambing ang tatlong bersyon sa orihinal. Piliin ang angkop sa inyong unit at tanggalin ang anumang hindi totoo sa inyong proseso.",
     "added": "2026-12-30"
+  },
+  {
+    "title": "Bago ang demo ng vendor, anong sampung tanong ang dala mo?",
+    "when": "Kapag may ipapakitang system sa inyong opisina at ayaw mong madala lang ng magandang presentasyon.",
+    "prompt": "Ikaw ay tumutulong sa isang kawani ng administrasyon ng ospital na maghanda para sa demo ng isang system.\nBasahin ang paglalarawan ng vendor sa ibaba at gumawa ng sampung tanong na itatanong sa demo.\nHatiin ang mga tanong sa: araw-araw na gamit, data at kung sino ang makakakita nito, gastos pagkatapos ng unang taon, at gagawin kapag nasira ang system.\nSa bawat tanong, isulat kung anong patunay o aktuwal na pagpapakita ang hihilingin.\nHuwag maghusga tungkol sa vendor at huwag magdagdag ng katangiang wala sa paglalarawan.\n\n[idikit ang paglalarawan, walang personal na impormasyon]",
+    "result": "Araw-araw na gamit\n1. Ilang hakbang ang pagrehistro ng isang request?\nPatunay: ipagawa ito sa mismong demo.\n\nKapag nasira\n8. Paano magtatrabaho ang opisina kung walang system?\nPatunay: hingin ang nakasulat na proseso.",
+    "check": "Piliin ang mga tanong na mahalaga sa inyong unit at idagdag ang mga hinihingi ng inyong patakaran sa pagbili at privacy.",
+    "added": "2026-12-31"
   }
 ]

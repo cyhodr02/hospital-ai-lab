@@ -14,5 +14,13 @@
     "result": "Pertanyaan 1: Kalau kartu akses hilang di malam hari, lapor ke siapa?\nJawaban di materi: belum ada.\n\nSoal 1: Kapan kartu akses harus dipakai?\nA. Saat rapat saja\nB. Selama berada di area kerja\nC. Saat diminta\nKunci: B",
     "check": "Periksa kunci jawaban satu per satu, lalu lengkapi bagian yang belum dijawab materi sesuai aturan rumah sakit Anda.",
     "added": "2026-12-30"
+  },
+  {
+    "title": "Latihan dulu: minta AI jadi pengunjung yang kesal soal antrean",
+    "when": "Saat petugas loket ingin berlatih menjelaskan antrean panjang tanpa menjanjikan hal yang tidak pasti.",
+    "prompt": "Berperanlah sebagai pengunjung rumah sakit yang kesal karena menunggu lama di loket administrasi.\nSaya berperan sebagai petugas loket. Sampaikan satu keluhan dalam satu atau dua kalimat, lalu tunggu jawaban saya.\nLanjutkan sampai lima giliran. Tetap sopan, tanpa kata kasar, dan jangan membahas kondisi medis siapa pun.\nSetelah selesai, nilai jawaban saya: mana yang menjelaskan langkah berikutnya, mana yang menjanjikan hal yang belum pasti, dan mana yang terdengar menyalahkan. Berikan satu kalimat pengganti untuk tiap temuan.\nAturan loket kami: [tulis aturan yang berlaku]. Jangan membuat aturan lain.",
+    "result": "Pengunjung: Saya sudah menunggu lama, kenapa nomor saya belum dipanggil?\nPetugas: Sebentar lagi pasti dipanggil.\n(setelah latihan)\nCatatan: kata pasti adalah janji yang belum tentu bisa dipenuhi.\nPengganti: Saya cek dulu urutan nomor Anda, lalu saya sampaikan hasilnya.",
+    "check": "Cocokkan kalimat pengganti dengan aturan dan cara penanganan keluhan di rumah sakit Anda sebelum dipakai.",
+    "added": "2026-12-31"
   }
 ]

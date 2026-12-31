@@ -14,5 +14,13 @@
     "result": "1. Organisation des congés d’été : décision, 12 min. Préparer le tableau des demandes (à préciser).\n2. Nouveau formulaire de commande : échange, 10 min.\n3. Bilan de la formation : à envoyer par écrit.\nMarge : 8 min.",
     "check": "Vérifiez qu’un sujet reporté n’est pas urgent et prévenez la personne qui l’avait proposé.",
     "added": "2026-12-30"
+  },
+  {
+    "title": "Des vœux à l’équipe sans une seule formule creuse",
+    "when": "Début janvier, quand vous devez écrire un mot à l’équipe et que tout sonne convenu.",
+    "prompt": "Aidez-moi à rédiger des vœux de début d’année à mon équipe administrative ou soignante.\nUtilisez uniquement les faits que je vous donne. Écrivez un message de cent mots au plus, simple et chaleureux, avec un remerciement précis, un point à améliorer ensemble et une prochaine étape concrète.\nÉvitez les superlatifs et les promesses que je n’ai pas formulées.\nProposez ensuite une version de trois phrases pour un affichage.\n\nCe que l’équipe a fait cette année : [faits]\nCe que nous voulons améliorer : [point]\nProchaine étape : [action et date]",
+    "result": "Bonne année à toutes et à tous.\nMerci d’avoir tenu le nouveau tableau des demandes de congés, même pendant les semaines chargées.\nCette année, nous voulons rendre les consignes entre équipes plus lisibles.\nPremière étape : un point de vingt minutes, à la date à préciser.",
+    "check": "Vérifiez que chaque remerciement correspond à un fait réel et que personne ne se sent oublié. Ne citez pas de nom sans accord.",
+    "added": "2026-12-31"
   }
 ]

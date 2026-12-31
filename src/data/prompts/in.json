@@ -14,5 +14,13 @@
     "result": "Put this in F2:\n=COUNTIFS(B2:B200,\"Nursing\",D2:D200,\"Attended\")\nIt counts rows where the department is Nursing and the status is Attended.\nTest: 3 rows, of which 2 are Nursing and Attended. Expected answer: 2.",
     "check": "Try the test rows first and compare one total with a manual count. Extra spaces or different spellings will be missed.",
     "added": "2026-12-30"
+  },
+  {
+    "title": "New colleague at the front desk on Monday? Make a one-page card",
+    "when": "When a new person joins reception or admissions and the how-to lives in other people’s heads.",
+    "prompt": "You are helping me prepare a one-page help card for a new colleague at the hospital front desk.\nUse only the notes below. Arrange the card under: First thing in the shift, Common visitor requests, Whom to ask, Before you leave.\nUse short lines in simple English that can be read while standing at a counter.\nWhere the notes do not say who to ask or what to do, write [to be filled] and list these gaps at the end.\nDo not add rules, timings or phone numbers.\n\n[paste your notes, without patient or staff personal details]",
+    "result": "FIRST THING IN THE SHIFT\nCheck the token printer has paper.\n\nCOMMON VISITOR REQUESTS\nAsks for a duplicate bill: send to billing counter.\nAsks for visiting hours: [to be filled]\n\nBEFORE YOU LEAVE\nTell the next person about pending requests.\n\nGaps: visiting hours, whom to ask on Sundays.",
+    "check": "Have an experienced desk colleague read the card and confirm each line before you give it to the new person.",
+    "added": "2026-12-31"
   }
 ]

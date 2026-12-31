@@ -14,5 +14,13 @@
     "result": "☐ Collect the signed request form (section 2.1)\n☐ Check the cost centre code (section 2.3)\nIf the amount is above the stated limit:\n☐ Send to the department head (section 3.2)\n\nQuestion: section 2 and section 4 give different people to notify. Which applies?",
     "check": "Walk through the checklist against the full procedure. The approved document remains the reference, so note its version on the checklist.",
     "added": "2026-12-30"
+  },
+  {
+    "title": "Translate your notice, then translate it back. What changed?",
+    "when": "When a staff or visitor notice must go out in more than one language.",
+    "prompt": "Translate the notice below into [language].\nThen, without looking back at my original, translate your version into English again.\nNext, compare the two English texts line by line in a table: original, back-translation, what changed, how serious it is.\nPay close attention to dates, times, places, and words such as must, may and do not.\nSuggest a fix for each change. Do not add information, and mark any term you are unsure of.\n\n[paste the notice, with no personal data]",
+    "result": "Original: Visitors must register at Counter 2.\nBack: Visitors can register at Counter 2.\nChange: must became can. Serious.\nFix: use the wording for a requirement.\n\nUnsure term: day surgery unit",
+    "check": "A back-translation in the same tool can miss errors. Ask a fluent speaker to read the translated notice before it goes up.",
+    "added": "2026-12-31"
   }
 ]
