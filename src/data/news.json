@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-31T22:46:19.764Z",
+  "updatedAt": "2026-12-31T23:43:41.642Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea · 매일경제",
   "items": [
+    {
+      "title": "허가는 빠르게 감시는 촘촘하게…식약처 올해 안전 청사진",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3046003",
+      "source": "청년의사",
+      "pubDate": "2027-01-01T08:16:05.000Z"
+    },
     {
       "title": "신년사로 본 2027년 제약업계 화두는?",
       "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99871",
@@ -12,6 +18,12 @@
       "title": "대나무의 뿌리로 버틴 겨울, 담쟁이의 지혜로 한계를 넘자",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82138",
       "source": "히트뉴스",
+      "pubDate": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "title": "[신년사] 한국병원약사회 최경숙 회장",
+      "link": "http://www.khanews.com/news/articleView.html?idxno=254752",
+      "source": "병원신문",
       "pubDate": "2027-01-01T06:00:00.000Z"
     },
     {
@@ -57,6 +69,18 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=425577",
       "source": "메디파나뉴스",
       "pubDate": "2027-01-01T00:00:00.000Z"
+    },
+    {
+      "title": "맞춤형 립 제조·피부 노화 30초 진단…K-뷰티, 2027 CES 출격",
+      "link": "https://www.yna.co.kr/view/AKR20270101017800030",
+      "source": "연합뉴스",
+      "pubDate": "2026-12-31T23:30:09.000Z"
+    },
+    {
+      "title": "\"K-바이오 의약품 키운다\"…CDMO 특별법 시행[새해 달라지는 것]",
+      "link": "https://www.newsis.com/view/NISX20261230_0003929884",
+      "source": "뉴시스",
+      "pubDate": "2026-12-31T23:01:00.000Z"
     },
     {
       "title": "범석학술장학재단, 제30회 범석상 후보자 공모 ‘범석 미래의학상’ 신설",
@@ -258,7 +282,9 @@
       "title": "대한의료법인연합회, ‘응급콜AI’ 공동구매 협약 체결",
       "link": "https://www.khanews.com/news/articleView.html?idxno=254955",
       "source": "병원신문",
-      "pubDate": "2026-12-31T02:43:00.000Z"
+      "pubDate": "2026-12-31T02:43:00.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "지용구 더존비즈온 대표 \"올해 AI 화두는 거버넌스에서 판단·권한으로\"",
@@ -6381,32 +6407,6 @@
       "pubDate": "2026-12-10T10:13:54.000Z",
       "popular": true,
       "rank": 2
-    },
-    {
-      "title": "의료진처럼 협력하는 AI…암 다학제 진료의 새로운 가능성",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423853",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-10T10:04:37.000Z"
-    },
-    {
-      "title": "편리해진 'AI 에이전트' 확산의 역설…해커도 '자동화 무기' 얻는다",
-      "link": "https://www.newsis.com/view/NISX20261210_0003904295",
-      "source": "뉴시스",
-      "pubDate": "2026-12-10T09:13:54.000Z"
-    },
-    {
-      "title": "심평원 노사, AI 시대 인간 중심 업무혁신 위한 공동 인권선언",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243479",
-      "source": "라포르시안",
-      "pubDate": "2026-12-10T09:05:00.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "BMS 실험실 로봇·AI 도입 제휴",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018465",
-      "source": "의학신문",
-      "pubDate": "2026-12-10T09:00:00.000Z"
     }
   ]
 }
