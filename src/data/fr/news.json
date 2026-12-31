@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:18:42.352Z",
+  "updatedAt": "2026-12-31T00:17:26.886Z",
   "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · Le Monde · ZDNet France · Hospimedia · Egora · 20 Minutes · Ouest-France · Libération · Europe 1 · Sud Ouest · France 24 · Les Échos · Le Parisien · franceinfo",
   "items": [
     {
@@ -694,6 +694,12 @@
       "link": "https://dsih.fr/articles/6488/ia-en-contexte-de-soins-mode-demploi",
       "source": "DSIH",
       "pubDate": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "title": "La Haute Autorité de santé publie ses recommandations sur l'intelligence artificielle",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPR1ZXU3M0b3lxWmxQR3c1anI5ekFPbVM3eW5mdElESGRSWTMyOEtpakc3Z1lwdGVwNkdTRFdzRnJvN1dtN2x4OTRwUVAzbERXNk9EWWNMLVdHN3lJdzI1azZnTXd1SVhEc0gtWDZERGdCb0o1M2tLSmtDVkhaLU01X0ZfYUloeGNzYVpQSGFzVXhVVndCdkRGMmJjQQ?oc=5",
+      "source": "Hospimedia",
+      "pubDate": "2026-11-30T08:00:00.000Z"
     }
   ]
 }
