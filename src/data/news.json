@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-31T05:04:02.396Z",
+  "updatedAt": "2026-12-31T05:59:49.289Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea",
   "items": [
+    {
+      "title": "\"의료 AI·제약·바이오헬스 R&D 투자 확대…지역완결 의료 구축\"",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425606",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-31T14:37:14.000Z"
+    },
     {
       "title": "韓 보건산업 기술 수준 개선에도 中과 격차 확대...의료AI·신약개발 열세",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020184",
@@ -99,6 +105,12 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019918",
       "source": "의학신문",
       "pubDate": "2026-12-31T06:00:00.000Z"
+    },
+    {
+      "title": "셀트리온 \"스테키마 자동주사 제형 식약처 허가\"",
+      "link": "https://www.newsis.com/view/NISX20261231_0003931311",
+      "source": "뉴시스",
+      "pubDate": "2026-12-31T05:08:37.000Z"
     },
     {
       "title": "대한의료법인연합회, ‘응급콜AI’ 공동구매 협약 체결",
@@ -6389,18 +6401,6 @@
       "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172476",
       "source": "메디칼타임즈",
       "pubDate": "2026-12-10T00:10:38.000Z"
-    },
-    {
-      "title": "\"엔비디아보다 빨랐다\"…딥노이드, 퓨리오사AI 실증",
-      "link": "https://www.newsis.com/view/NISX20261210_0003902919",
-      "source": "뉴시스",
-      "pubDate": "2026-12-10T00:01:00.000Z"
-    },
-    {
-      "title": "루닛, AI 유방암 예측 설루션 FDA 허가 재신청",
-      "link": "https://www.yna.co.kr/view/AKR20261209156200017",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-09T22:00:03.000Z"
     }
   ]
 }
