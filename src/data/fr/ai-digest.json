@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-30T22:50:45.844Z",
-  "source": "franceinfo·ZDNet France·Les Échos·Le Monde·Numerama·La Croix·Le Figaro·Ouest-France·Sciences et Avenir·Challenges·La Tribune·France 24·Sud Ouest·Libération·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Europe 1·Public Sénat",
+  "updatedAt": "2026-12-31T07:21:13.076Z",
+  "source": "franceinfo·Le Monde·ZDNet France·Les Échos·Numerama·La Croix·Le Figaro·Ouest-France·Sciences et Avenir·Challenges·La Tribune·France 24·Sud Ouest·Libération·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Europe 1·Public Sénat",
   "items": [
+    {
+      "title": "\"J'ai vu des gens s'effondrer en pleurs\"&#xA0;: des salari&#xE9;s d&#xE9;noncent un management brutal &#xE0; l'Unesco",
+      "link": "https://www.franceinfo.fr/enquetes-franceinfo/enquete-j-ai-vu-des-gens-s-effondrer-en-pleurs-des-salaries-denoncent-un-management-brutal-a-l-unesco_8335644.html#xtor=RSS-3-[lestitres]",
+      "source": "franceinfo",
+      "pubDate": "2026-12-31T05:59:09.000Z"
+    },
+    {
+      "title": "A Ulanqab, dans la capitale chinoise des centres de données : « On ne parle plus que d’IA en ce moment »",
+      "link": "https://www.lemonde.fr/economie/article/2026/12/31/a-ulanqab-dans-la-capitale-chinoise-des-centres-de-donnees-on-ne-parle-plus-que-d-ia-en-ce-moment_6826846_3234.html",
+      "source": "Le Monde",
+      "pubDate": "2026-12-31T05:00:09.000Z"
+    },
     {
       "title": "L'IA identifie des donn&#xE9;es falsifi&#xE9;es dans des centaines de publications scientifiques et jette le doute sur le monde de la recherche",
       "link": "https://www.franceinfo.fr/internet/intelligence-artificielle/l-ia-identifie-des-donnees-falsifiees-dans-des-centaines-de-publications-scientifiques-et-jette-le-doute-sur-le-monde-de-la-recherche_8349734.html#xtor=RSS-3-[lestitres]",
@@ -1789,18 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbnBCcnVsVC1iWlFxeTNHTHhaRm5uazRvRTM4OU03WWsxck1OaVpfNmI4UGV2aWhfQ0c1Ri1LaXFndHczdzZPNzljcnR0MXE0a2Y4Rjd2X2dUcERTVWpSV05HVE1DMHFrbWx2VWV6eDVzUUwzSHlDR3BhSjlLZ3gzUXJneGYwZW56Q0tQem1RV2dYdE9HeVR4S2JXZ0hicnBqVUNjR19wMkxjV20xU0dIYXotMzBWbTZBN0x1ajE4R3dpcjJYOEgzOW1Ec3lBdkxOYVM5Tnl6NA?oc=5",
       "source": "Numerama",
       "pubDate": "2026-10-27T07:00:00.000Z"
-    },
-    {
-      "title": "Le scribe IA, premier test de l'hôpital face aux agents",
-      "link": "https://dsih.fr/articles/6444/le-scribe-ia-premier-test-de-lhopital-face-aux-agents",
-      "source": "DSIH",
-      "pubDate": "2026-10-27T00:00:00.000Z"
-    },
-    {
-      "title": "Numérique et IA en santé : trop d'outils, pas assez d'impact",
-      "link": "https://dsih.fr/articles/6443/numerique-et-ia-en-sante-trop-doutils-pas-assez-dimpact",
-      "source": "DSIH",
-      "pubDate": "2026-10-27T00:00:00.000Z"
     }
   ]
 }

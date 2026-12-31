@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-30T22:49:39.716Z",
-  "source": "Emirates 24|7·Gulf Business·Khaleej Times·Arab News·Gulf News·Fast Company Middle East·The National·Tahawul Tech·Zawya·Arabian Business·Tbreak UAE·WAM·Gulf Today",
+  "updatedAt": "2026-12-31T07:20:03.222Z",
+  "source": "Khaleej Times·The National·Emirates 24|7·Gulf Business·Arab News·Gulf News·Fast Company Middle East·Tahawul Tech·Zawya·Arabian Business·Tbreak UAE·WAM·Gulf Today",
   "items": [
+    {
+      "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach",
+      "link": "https://www.khaleejtimes.com/business/tech/anthropic-unsuccessful-hacking-attempts-same-time-google-ai-breach",
+      "source": "Khaleej Times",
+      "pubDate": "2026-12-31T05:54:09.000Z"
+    },
+    {
+      "title": "From deepfakes to rogue AI agents: Businesses in UAE face new era of cyber threats in 2027",
+      "link": "https://www.thenationalnews.com/future/technology/2026/12/31/from-deepfakes-to-rogue-ai-agents-businesses-in-uae-face-new-era-of-cyber-threats-in-2027/",
+      "source": "The National",
+      "pubDate": "2026-12-31T03:00:00.000Z"
+    },
     {
       "title": "Abu Dhabi enhances proactive medical emergency response with AI",
       "link": "https://www.emirates247.com/uae/abu-dhabi-enhances-proactive-medical-emergency-response-with-ai/9397",
@@ -771,12 +783,6 @@
       "pubDate": "2026-12-10T15:33:07.000Z"
     },
     {
-      "title": "Dubai Health Authority uses AI and robotics to cut financial processing time by up to 90%",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY29RZHBIQjd0ekhDcEtYbVo5SERZVGdPS1I5UDZNRUpqWC1uSGNsdEx1c3lrdUFObzFRdktDdjhncUQ2VEVUWmFlb09NQk9QbC05dkNBTzJwZTBPN0hCOGxlc2VQNzZncnh4Tmx0NmNWc3UtcEI1NzdWRWFYeFhUQXhLdWZUMWExYVUxWEpwblVSZTVvSS0xRldxbHdROFNuam85dVYxeHJDTVg2S2tIclBSb29kZDFNeVlyS3FRWG1sWHNlelRr0gHiAUFVX3lxTE5RQWVWMHNib0RvUFFFLXJ0MVFzWmhUbWctRDE2THRiRE12NHhiREt4QnlHeWltWXhYS0dZLWNrSFZSaDBDV0ZYeVh5NG1JOVNFVlR3YVNzLTl5aFlCaTl5UmpLRUlvbDM3VlVLcWNKdHZ3MzR0dWdQMjNuMFh4U2F0NDZ2UGNTcW05YS1nVy1SUlpaek5DZnN2eFBYc0N6R05LUG80VEtzbnhqQ3dZZ0MyUTBSeDdqcnJXUXBSaDh5c1M3bmYwSWpFbkRIbW04N25IQm0waTB6a09WZ083Wl9VSEE?oc=5",
-      "source": "Emirates 24|7",
-      "pubDate": "2026-12-10T14:57:00.000Z"
-    },
-    {
       "title": "ExtraHop advances agentic cybersecurity with AI factory visibility and intelligence",
       "link": "https://www.tahawultech.com/interviews/extrahop-advances-agentic-cybersecurity-with-ai-factory-visibility-and-intelligence/",
       "source": "Tahawul Tech",
@@ -834,6 +840,12 @@
       "title": "GDRFA Dubai, Dell join forces to boost AI and cybersecurity",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWWtEMFpHUjdqN1dzRjRHQ3J1ajJXSHM4ZWludTZHWlpaSkdMWTJZRVZhemFSc3VaWXBPM3h5eDFGQ3NsTVlXbHJXVGJYV3BKdjdXd0cyUmxGYl9Wb2Y4MU1aeGJldDZReUNqLXhFYzZmN3F0WjcxNS12YjRBVzR0bER1Nm51TWRjU2JBTVlrQl9fNzQ2b3h4MWREeXU1YWZPN0Ew0gG2AUFVX3lxTFB3V1g4SkdIc1ZIdWExOWNITEUxVS1KaEtpX0R5OGp1OHluVTJGMWtJVnp3bHYxZTVkVHZrbHFhclJSQ2VaTlBtU3hvYTVLbnBlVVAzS2VCV0hyT1ZpOW5ZSnJrTVVieHlPbVFaUTY4N19kd1dHUjJRX0JtWkpnUUVzMUhIVnRHTHpVdjZFcHhKMzByeVdoX2I5ZDc4S0JtM0N2bVdnTFZXV0s0RDNDX0l2MDdFQTBR?oc=5",
       "source": "Gulf News",
+      "pubDate": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "title": "Dubai Health Authority uses AI and robotics to cut financial processing time by up to 90%",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNY29RZHBIQjd0ekhDcEtYbVo5SERZVGdPS1I5UDZNRUpqWC1uSGNsdEx1c3lrdUFObzFRdktDdjhncUQ2VEVUWmFlb09NQk9QbC05dkNBTzJwZTBPN0hCOGxlc2VQNzZncnh4Tmx0NmNWc3UtcEI1NzdWRWFYeFhUQXhLdWZUMWExYVUxWEpwblVSZTVvSS0xRldxbHdROFNuam85dVYxeHJDTVg2S2tIclBSb29kZDFNeVlyS3FRWG1sWHNlelRr0gHiAUFVX3lxTE5RQWVWMHNib0RvUFFFLXJ0MVFzWmhUbWctRDE2THRiRE12NHhiREt4QnlHeWltWXhYS0dZLWNrSFZSaDBDV0ZYeVh5NG1JOVNFVlR3YVNzLTl5aFlCaTl5UmpLRUlvbDM3VlVLcWNKdHZ3MzR0dWdQMjNuMFh4U2F0NDZ2UGNTcW05YS1nVy1SUlpaek5DZnN2eFBYc0N6R05LUG80VEtzbnhqQ3dZZ0MyUTBSeDdqcnJXUXBSaDh5c1M3bmYwSWpFbkRIbW04N25IQm0waTB6a09WZ083Wl9VSEE?oc=5",
+      "source": "Emirates 24|7",
       "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
@@ -1221,15 +1233,15 @@
       "pubDate": "2026-12-06T08:00:00.000Z"
     },
     {
-      "title": "Will AI replace IT jobs? Infosys founder Narayana Murthy has advice for firms",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlY3d3lkRkc3T3hpZFFPM3pnSjI5UndRUlRrS3YyNU5MNXJZS2FzV2NLYTUyNy1xdzVUb2phdTFHaVhlNWxnYldxY3hkNzFHQmdlM2F3WjdZOF9ydVJaYlI5QjRwOG1kZXg5NGVfZTNmUmFGYjRuaUIxWmp5SVNseDA5VzNrV2tmLS1ZSDZkeThzNi02X0Nkak5Td1JIbkxUMmRxSTJqRDlfbmxWelJlUDBpZURuUmxkRnhkNtIBzAFBVV95cUxPOFQ5MTZDbmpPSnlDNGtCZ2JaWDRkSkNfZTFHaWFROWhRNjlCdUNOS2NESE1NVVpGX092YVFHQm5FZFBGSjUwRWhOTjRDNnMwUFFRSnJlQmRZdnVtNnRwT1hoYnNZTFV3dVNQbGVzV2prZktzTjhEclY0dFJBcWZuc0hMRmZNRGRNSXl5dUljemFmbm5vdmtaN3JyQVA4aVlfeHlHNUVuZU1xeHBCS1NIWmR4T2Fsa1Y1SHFPa3dSWlE3VVFBcEZOMzMzZFg?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-12-06T08:00:00.000Z"
-    },
-    {
       "title": "UAE jobs: AI vacancies surge 86% as overall job advertisements fall 10%",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2xZU29MM0phSnhiUWxzYUtfb0k2TVVuUThudWhDcWxTdzRzNEVWSlg1VWkyR2tyQ1ZmRzF6U2NFOFdraUdNbWhGdTg1ZEJCNU13MVdzcXBTQlYya1ZuOHVmU1FESm1abTBUT3pQdjNIWFhEVmlFTkN5aDdWdHoxbHJKY1otQ3Q3LVJmUkkzZ3NIY3JMSDVpaDFKLVZEbDBJZGY2b0xKamwzTHl1RXc?oc=5",
       "source": "Arabian Business",
+      "pubDate": "2026-12-06T08:00:00.000Z"
+    },
+    {
+      "title": "Will AI replace IT jobs? Infosys founder Narayana Murthy has advice for firms",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlY3d3lkRkc3T3hpZFFPM3pnSjI5UndRUlRrS3YyNU5MNXJZS2FzV2NLYTUyNy1xdzVUb2phdTFHaVhlNWxnYldxY3hkNzFHQmdlM2F3WjdZOF9ydVJaYlI5QjRwOG1kZXg5NGVfZTNmUmFGYjRuaUIxWmp5SVNseDA5VzNrV2tmLS1ZSDZkeThzNi02X0Nkak5Td1JIbkxUMmRxSTJqRDlfbmxWelJlUDBpZURuUmxkRnhkNtIBzAFBVV95cUxPOFQ5MTZDbmpPSnlDNGtCZ2JaWDRkSkNfZTFHaWFROWhRNjlCdUNOS2NESE1NVVpGX092YVFHQm5FZFBGSjUwRWhOTjRDNnMwUFFRSnJlQmRZdnVtNnRwT1hoYnNZTFV3dVNQbGVzV2prZktzTjhEclY0dFJBcWZuc0hMRmZNRGRNSXl5dUljemFmbm5vdmtaN3JyQVA4aVlfeHlHNUVuZU1xeHBCS1NIWmR4T2Fsa1Y1SHFPa3dSWlE3VVFBcEZOMzMzZFg?oc=5",
+      "source": "Gulf News",
       "pubDate": "2026-12-06T08:00:00.000Z"
     },
     {
@@ -1789,18 +1801,6 @@
       "link": "https://www.tahawultech.com/insight/opinion/qburst-highlights-growing-need-for-data-governance-and-accountability-in-agentic-ai/",
       "source": "Tahawul Tech",
       "pubDate": "2026-11-18T13:33:05.000Z"
-    },
-    {
-      "title": "DataRobot collaborates with Dell Technologies to bring operationally sovereign agentic AI to Middle East enterprises",
-      "link": "https://www.tahawultech.com/channel/datarobot-collaborates-with-dell-technologies-to-bring-operationally-sovereign-agentic-ai-to-middle-east-enterprises/",
-      "source": "Tahawul Tech",
-      "pubDate": "2026-11-18T10:36:05.000Z"
-    },
-    {
-      "title": "Dubai Police use AI to anticipate security challenges over next decade",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRlZmZXRQY19aa2dqV1JueUtTZlF3MlNUUGRwVWxBYnU1UDRqNGw0NTlKeFF4TWNYcjdRSXFKdTZiZXlfaDhEQXlrQVZmTjZBQXhBN2NBZEFtNW9KTGloWGlONkhsd1pJamVyU2drYlczUThidjhzcURIUTBZb1QwenpDZGctdUFfaFdhd2g5SQ?oc=5",
-      "source": "WAM",
-      "pubDate": "2026-11-18T08:00:00.000Z"
     }
   ]
 }
