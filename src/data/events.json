@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-30T09:19:00.445Z",
+  "updatedAt": "2026-12-31T01:37:15.545Z",
   "items": [
+    {
+      "title": "혈관 영상 분석으로 스텐트 시술 줄였다…국산 AI 의료기기도 주목",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425558",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-31T09:40:57.000Z"
+    },
     {
       "title": "인하대병원, 전 직원 AI 협업 플랫폼 도입",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020103",
@@ -29,7 +35,9 @@
       "title": "서울성모병원, 의료기관 생성형 AI 활용 가이드라인 마련…의료 AX 선도",
       "link": "http://www.khanews.com/news/articleView.html?idxno=254907",
       "source": "병원신문",
-      "pubDate": "2026-12-30T09:31:37.000Z"
+      "pubDate": "2026-12-30T09:31:37.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "부산소마고, 마이크로소프트와 AI·사이버보안 교육과정 운영",
@@ -1892,14 +1900,6 @@
       "link": "https://zdnet.co.kr/view/?no=20261206123836",
       "source": "ZDNet Korea",
       "pubDate": "2026-12-06T03:39:22.000Z"
-    },
-    {
-      "title": "심평원, 제10회 보건의료 빅데이터 미래포럼 개최",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253717",
-      "source": "병원신문",
-      "pubDate": "2026-12-05T21:48:00.000Z",
-      "popular": true,
-      "rank": 4
     }
   ],
   "source": "청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 보건복지부 · 디지털투데이 · AI타임스 · 연합뉴스"
