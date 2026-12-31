@@ -1,7 +1,7 @@
 {
-  "checkedAt": "2026-12-30T19:39:16.729Z",
-  "total": 169,
-  "ok": 138,
+  "checkedAt": "2026-12-31T19:31:50.288Z",
+  "total": 170,
+  "ok": 139,
   "unknown": 30,
   "unknownList": [
     {
@@ -9,11 +9,11 @@
       "status": 0
     },
     {
-      "url": "https://www.vademec.ru/news/2026/05/23/ii-v-zdravookhranenii-daydzhest-vademecum-za-17-23-maya-2026-goda/",
+      "url": "https://www.vademec.ru/news/2026/08/24/spk-razrabotal-proekt-trudovoy-funktsii-medrabotnikov-po-ispolzovaniyu-ii/",
       "status": 0
     },
     {
-      "url": "https://www.vademec.ru/news/2026/08/24/spk-razrabotal-proekt-trudovoy-funktsii-medrabotnikov-po-ispolzovaniyu-ii/",
+      "url": "https://www.vademec.ru/news/2026/05/23/ii-v-zdravookhranenii-daydzhest-vademecum-za-17-23-maya-2026-goda/",
       "status": 0
     },
     {
@@ -69,11 +69,11 @@
       "status": 0
     },
     {
-      "url": "https://www.vademec.ru/news/2026/11/02/analitiki-12-4-studentov-medikov-i-ordinatorov-zagruzhali-dannye-realnykh-patsientov-v-ii-servisy/",
+      "url": "https://www.pomph.ru/jour/article/view/244",
       "status": 0
     },
     {
-      "url": "https://www.pomph.ru/jour/article/view/244",
+      "url": "https://www.vademec.ru/news/2026/11/02/analitiki-12-4-studentov-medikov-i-ordinatorov-zagruzhali-dannye-realnykh-patsientov-v-ii-servisy/",
       "status": 0
     },
     {
@@ -113,11 +113,11 @@
       "status": 0
     },
     {
-      "url": "https://iz.ru/2224467/anton-belyi/ii-pomozhet-prognozirovat-bolnichnye-sotrudnikov-na-god-vpered",
+      "url": "https://europepmc.org/article/MED/42978698",
       "status": 403
     },
     {
-      "url": "https://europepmc.org/article/MED/42978698",
+      "url": "https://iz.ru/2224467/anton-belyi/ii-pomozhet-prognozirovat-bolnichnye-sotrudnikov-na-god-vpered",
       "status": 403
     },
     {
