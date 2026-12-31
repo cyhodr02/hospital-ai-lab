@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-30T19:35:05.492Z",
-  "total": 131,
+  "checkedAt": "2026-12-31T19:27:37.276Z",
+  "total": 132,
   "ok": 126,
   "unknown": 1,
   "unknownList": [
@@ -10,6 +10,13 @@
     }
   ],
   "dead": [
+    {
+      "url": "https://www.mohw.gov.tw/cp-18-88416-1.html",
+      "status": 404,
+      "files": [
+        "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
+      ]
+    },
     {
       "url": "https://www.mohw.gov.tw/cp-18-88415-1.html",
       "status": 404,
@@ -25,17 +32,17 @@
       ]
     },
     {
-      "url": "https://www.mohw.gov.tw/cp-18-88416-1.html",
+      "url": "https://www.mohw.gov.tw/cp-18-88433-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
       ]
     },
     {
-      "url": "https://www.mohw.gov.tw/cp-18-88433-1.html",
+      "url": "https://www.mohw.gov.tw/cp-2704-86614-1.html",
       "status": 404,
       "files": [
-        "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
+        "src/data/tw/guides/milestones.ts"
       ]
     }
   ]
