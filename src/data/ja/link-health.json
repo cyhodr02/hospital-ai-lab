@@ -1,19 +1,19 @@
 {
-  "checkedAt": "2026-12-30T19:22:40.826Z",
-  "total": 225,
-  "ok": 210,
-  "unknown": 15,
+  "checkedAt": "2026-12-31T19:14:11.011Z",
+  "total": 226,
+  "ok": 212,
+  "unknown": 14,
   "unknownList": [
     {
       "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY6tMAH",
       "status": 503
     },
     {
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY6uMAH",
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXuqMAH",
       "status": 503
     },
     {
-      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDXuqMAH",
+      "url": "https://www.jgrants-portal.go.jp/subsidy/a0WJ200000CDY6uMAH",
       "status": 503
     },
     {
@@ -59,10 +59,6 @@
     {
       "url": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2781307",
       "status": 403
-    },
-    {
-      "url": "https://mist.mhlw.go.jp/",
-      "status": 0
     }
   ],
   "dead": []
