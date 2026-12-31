@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-31T07:20:03.222Z",
-  "source": "Khaleej Times·The National·Emirates 24|7·Gulf Business·Arab News·Gulf News·Fast Company Middle East·Tahawul Tech·Zawya·Arabian Business·Tbreak UAE·WAM·Gulf Today",
+  "updatedAt": "2026-12-31T10:55:51.480Z",
+  "source": "Gulf News·Khaleej Times·The National·Emirates 24|7·Gulf Business·Arab News·Fast Company Middle East·Tahawul Tech·Zawya·Arabian Business·Tbreak UAE·WAM·Gulf Today",
   "items": [
+    {
+      "title": "Abu Dhabi harnesses AI to revolutionise emergency medical response",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWFFmY3ZaTHB2ajhYbnlmd0VDRUNhTS03Y3VpX2hDcVQtNDJUaGV1dHR5aTExc2FMUnJSOGV6WUxRVndtM0gtOTlYSDhkdVI1UkxTdFA3MGdBbkFCSnBtRjVQcW1UR0NEQmVhZGJhbjMyNXU0Z2JuQlZsZzVwSTRGY3hwY3VyOFpVVW5vY3BsLVc1QlNMeWZvV3JKSWZjcmhlZ203eGNB0gG2AUFVX3lxTE91TE9Ua0o0UTFvNjhMSWJOZjR3Sk9ieThld2o3ZjFTcERrX3RjSDBrVlpSLU1iU3RocmpZVHVVcEZ4Mm5FM0pReTIxcW10RzJlQXFwNGp1V0p0ajcyRUdQT3NOT2pYYWRqZGJxNGVOb0lSMkFuWThKMjc3UTJCNVFqN0J0VUE0ZFJKVS1lV0doUk9Lc3VQUXRSRzdUV05rakFtenA2UE8zQmJncGpBTmJZT2QwbHZ3?oc=5",
+      "source": "Gulf News",
+      "pubDate": "2026-12-31T10:39:24.000Z"
+    },
     {
       "title": "Anthropic saw unsuccessful hacking attempts around same time as Google AI breach",
       "link": "https://www.khaleejtimes.com/business/tech/anthropic-unsuccessful-hacking-attempts-same-time-google-ai-breach",
@@ -933,15 +939,15 @@
       "pubDate": "2026-12-09T08:14:46.000Z"
     },
     {
-      "title": "Dubai uses AI to detect unusual health insurance claims in pilot project",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlB3RzRnTzVGUTg1UGtDYzB2b18wUFZxbHhBdl9sdDhCYlExRGVSZ2E5NjBVLWZPVlEwRENJZjJ4d01WdVFRZlNGSDU3S051alpwVnJxSTNhOEhBeHpwRHJUYW9UaXQwT213a1JBanBtcHpjaWp6X2VSLVpOUzdZemNjMC1ycXNwMGxsNktTOXlJaVN4NkdvbGFET0pYWFFsVFFiVTVqcnB0c2d3aHNKc2F4X1h1MVnSAcoBQVVfeXFMTm5Jd3FncFFmenBSQVhZVUwwdTRLaVlvWC1fNnVDWjl4TnhheUJtSUtxZ2YzVzVoTE8wZzBTUnI5eHpzTHFGdVdIUl9vWXV0dUZEZC04UVZUVTdDVzktU2ZqU3lIWDQ2S1RSRUQ4RmRja1F5R0d2bDdEcGgzMDRsUGkzTjJmeHpDeWdUenNsQWZrdXVzd19Hc0N1ODdleUc5UkNmVkIwYkNuYWZ2Vm4tTnk3U2YwTlRYSU15aFlGTGM0dnQycDQ5eHlIdw?oc=5",
-      "source": "Gulf News",
-      "pubDate": "2026-12-09T08:00:00.000Z"
-    },
-    {
       "title": "How Dubai uses AI to detect suspicious health insurance claims",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWFhUbnNtNjh1TFBTeUtKM25qbG90TllGZVhRVW50dXNMMlY0RWdBUmJzdlo0cFNYMU0yak9OUlJGbTU3ZTIya25DVjdwT1dKUnZaQnpyVm5yVG9XZmR4WkZzdjZURU5neksyXzRBcjVNWWxOTmg5UkxKOTFIMFVsTjZ5d1dmUkJ0Z3A4MWY2VXRCbFQ2dUtjX01hWmJzdmtJamJIRE9GaDNTbkRkaldrS24tb2VtZw?oc=5",
       "source": "The National",
+      "pubDate": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "title": "Dubai uses AI to detect unusual health insurance claims in pilot project",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlB3RzRnTzVGUTg1UGtDYzB2b18wUFZxbHhBdl9sdDhCYlExRGVSZ2E5NjBVLWZPVlEwRENJZjJ4d01WdVFRZlNGSDU3S051alpwVnJxSTNhOEhBeHpwRHJUYW9UaXQwT213a1JBanBtcHpjaWp6X2VSLVpOUzdZemNjMC1ycXNwMGxsNktTOXlJaVN4NkdvbGFET0pYWFFsVFFiVTVqcnB0c2d3aHNKc2F4X1h1MVnSAcoBQVVfeXFMTm5Jd3FncFFmenBSQVhZVUwwdTRLaVlvWC1fNnVDWjl4TnhheUJtSUtxZ2YzVzVoTE8wZzBTUnI5eHpzTHFGdVdIUl9vWXV0dUZEZC04UVZUVTdDVzktU2ZqU3lIWDQ2S1RSRUQ4RmRja1F5R0d2bDdEcGgzMDRsUGkzTjJmeHpDeWdUenNsQWZrdXVzd19Hc0N1ODdleUc5UkNmVkIwYkNuYWZ2Vm4tTnk3U2YwTlRYSU15aFlGTGM0dnQycDQ5eHlIdw?oc=5",
+      "source": "Gulf News",
       "pubDate": "2026-12-09T08:00:00.000Z"
     },
     {
@@ -1233,15 +1239,15 @@
       "pubDate": "2026-12-06T08:00:00.000Z"
     },
     {
-      "title": "UAE jobs: AI vacancies surge 86% as overall job advertisements fall 10%",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2xZU29MM0phSnhiUWxzYUtfb0k2TVVuUThudWhDcWxTdzRzNEVWSlg1VWkyR2tyQ1ZmRzF6U2NFOFdraUdNbWhGdTg1ZEJCNU13MVdzcXBTQlYya1ZuOHVmU1FESm1abTBUT3pQdjNIWFhEVmlFTkN5aDdWdHoxbHJKY1otQ3Q3LVJmUkkzZ3NIY3JMSDVpaDFKLVZEbDBJZGY2b0xKamwzTHl1RXc?oc=5",
-      "source": "Arabian Business",
-      "pubDate": "2026-12-06T08:00:00.000Z"
-    },
-    {
       "title": "Will AI replace IT jobs? Infosys founder Narayana Murthy has advice for firms",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTlY3d3lkRkc3T3hpZFFPM3pnSjI5UndRUlRrS3YyNU5MNXJZS2FzV2NLYTUyNy1xdzVUb2phdTFHaVhlNWxnYldxY3hkNzFHQmdlM2F3WjdZOF9ydVJaYlI5QjRwOG1kZXg5NGVfZTNmUmFGYjRuaUIxWmp5SVNseDA5VzNrV2tmLS1ZSDZkeThzNi02X0Nkak5Td1JIbkxUMmRxSTJqRDlfbmxWelJlUDBpZURuUmxkRnhkNtIBzAFBVV95cUxPOFQ5MTZDbmpPSnlDNGtCZ2JaWDRkSkNfZTFHaWFROWhRNjlCdUNOS2NESE1NVVpGX092YVFHQm5FZFBGSjUwRWhOTjRDNnMwUFFRSnJlQmRZdnVtNnRwT1hoYnNZTFV3dVNQbGVzV2prZktzTjhEclY0dFJBcWZuc0hMRmZNRGRNSXl5dUljemFmbm5vdmtaN3JyQVA4aVlfeHlHNUVuZU1xeHBCS1NIWmR4T2Fsa1Y1SHFPa3dSWlE3VVFBcEZOMzMzZFg?oc=5",
       "source": "Gulf News",
+      "pubDate": "2026-12-06T08:00:00.000Z"
+    },
+    {
+      "title": "UAE jobs: AI vacancies surge 86% as overall job advertisements fall 10%",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY2xZU29MM0phSnhiUWxzYUtfb0k2TVVuUThudWhDcWxTdzRzNEVWSlg1VWkyR2tyQ1ZmRzF6U2NFOFdraUdNbWhGdTg1ZEJCNU13MVdzcXBTQlYya1ZuOHVmU1FESm1abTBUT3pQdjNIWFhEVmlFTkN5aDdWdHoxbHJKY1otQ3Q3LVJmUkkzZ3NIY3JMSDVpaDFKLVZEbDBJZGY2b0xKamwzTHl1RXc?oc=5",
+      "source": "Arabian Business",
       "pubDate": "2026-12-06T08:00:00.000Z"
     },
     {
@@ -1795,12 +1801,6 @@
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNN0I0aVJXYzdxQV9mbDUxcWVHU3Q5bElMcXN5RlRtVHJiQ1g1UnJkSkJQM1JpVDBMVnZ6dmJrWDVFOFZSWmRJZDY4RERndE1ycXhpVTI0azczSFE3SFVfekRpb0M5NHhBVEJtQ2Frc3VWVkUxSFNSRWZENGhLQlEwcVk5RHNxWGQ2UTFVRTdkYlRSekpYa0RfdklqdVV3akNpTUs0TTZ5T1RQeDRZWWRaZDNubDFITjY1bmVOUzEwZmFoeDhGM3lQWUEzbThXd0k?oc=5",
       "source": "Gulf Business",
       "pubDate": "2026-11-19T03:11:20.000Z"
-    },
-    {
-      "title": "QBurst highlights growing need for data governance and accountability in agentic AI",
-      "link": "https://www.tahawultech.com/insight/opinion/qburst-highlights-growing-need-for-data-governance-and-accountability-in-agentic-ai/",
-      "source": "Tahawul Tech",
-      "pubDate": "2026-11-18T13:33:05.000Z"
     }
   ]
 }
