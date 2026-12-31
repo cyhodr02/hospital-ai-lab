@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-31T21:46:02.920Z",
+  "updatedAt": "2026-12-31T22:46:19.764Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea · 매일경제",
   "items": [
+    {
+      "title": "신년사로 본 2027년 제약업계 화두는?",
+      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99871",
+      "source": "e-의료정보",
+      "pubDate": "2027-01-01T07:00:00.000Z"
+    },
     {
       "title": "대나무의 뿌리로 버틴 겨울, 담쟁이의 지혜로 한계를 넘자",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82138",
@@ -12,7 +18,9 @@
       "title": "오유경 식약처장 \"AI로 마약류 오남용 잡고 의료제품 허가기간 단축\"",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552367",
       "source": "약사공론",
-      "pubDate": "2027-01-01T05:50:00.000Z"
+      "pubDate": "2027-01-01T05:50:00.000Z",
+      "popular": true,
+      "rank": 6
     },
     {
       "title": "최경숙 병원약사회장 \"의료 현장에서 살아 숨 쉬는 전문가, 국민과 함께하는 병원약사\"",
@@ -6399,12 +6407,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018465",
       "source": "의학신문",
       "pubDate": "2026-12-10T09:00:00.000Z"
-    },
-    {
-      "title": "에이아이트릭스 “바이탈케어 ‘19종 실측’ 요건, 고시·신청서 어디에도 없어”",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018549",
-      "source": "의학신문",
-      "pubDate": "2026-12-10T08:50:51.000Z"
     }
   ]
 }
