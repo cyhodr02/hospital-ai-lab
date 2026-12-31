@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T02:58:39.354Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부",
+  "updatedAt": "2026-12-31T04:00:03.176Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea",
   "items": [
     {
       "title": "韓 보건산업 기술 수준 개선에도 中과 격차 확대...의료AI·신약개발 열세",
@@ -105,6 +105,18 @@
       "link": "https://www.khanews.com/news/articleView.html?idxno=254955",
       "source": "병원신문",
       "pubDate": "2026-12-31T02:43:00.000Z"
+    },
+    {
+      "title": "지용구 더존비즈온 대표 \"올해 AI 화두는 거버넌스에서 판단·권한으로\"",
+      "link": "https://zdnet.co.kr/view/?no=20261231102507",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-31T02:23:04.000Z"
+    },
+    {
+      "title": "챗GPT에 털어놓은 속마음...통신비밀 보호 사각지대",
+      "link": "https://zdnet.co.kr/view/?no=20261231111909",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-31T02:19:09.000Z"
     },
     {
       "title": "\"고객 서비스 상담은 챗봇 아닌 사람이 직접 해야\"",
@@ -6389,18 +6401,6 @@
       "link": "https://www.yna.co.kr/view/AKR20261209156200017",
       "source": "연합뉴스",
       "pubDate": "2026-12-09T22:00:03.000Z"
-    },
-    {
-      "title": "흉부 CT 분석 시간 절반으로…딥노이드 AI 실증 성과",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172474",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-09T20:20:00.000Z"
-    },
-    {
-      "title": "기존 EMR에 AI 얹는다…아크릴 병원 사업 확대 본격화",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172468",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-09T20:20:00.000Z"
     }
   ]
 }
