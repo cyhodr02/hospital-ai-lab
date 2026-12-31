@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2026-12-31T13:40:08.846Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · HIT Consultant · MedCity News · Radiology Business · TechCrunch · NEJM AI · The Guardian · Healthcare Business Today · WIRED",
+  "updatedAt": "2026-12-31T15:26:21.502Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · Radiology Business · HIT Consultant · TechCrunch · NEJM AI · WIRED · The Guardian · Healthcare Business Today",
   "items": [
+    {
+      "title": "OpenAI, Anthropic to back AI pilots in 8 public health jurisdictions",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/openai-anthropic-to-back-ai-pilots-in-8-public-health-jurisdictions/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-31T15:22:21.000Z"
+    },
+    {
+      "title": "The hardest health IT roles to fill heading into 2027",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/digital-health/the-hardest-health-it-roles-to-fill-heading-into-2027/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-31T15:06:39.000Z"
+    },
+    {
+      "title": "The real cost of EHRs, according to 12 health system leaders",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ehrs/the-real-cost-of-ehrs-according-to-12-health-system-leaders/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-31T14:55:03.000Z"
+    },
     {
       "title": "I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes",
       "link": "https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/",
