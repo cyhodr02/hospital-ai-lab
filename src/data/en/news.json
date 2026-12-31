@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T03:29:04.579Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · NEJM AI · The Guardian · Radiology Business · Healthcare Business Today",
+  "updatedAt": "2026-12-31T04:33:20.665Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · NEJM AI · Radiology Business · The Guardian · Healthcare Business Today",
   "items": [
     {
       "title": "Bernie Sanders calls 6 AI CEOs to testify before Senate health panel",
@@ -1789,12 +1789,6 @@
       "link": "https://radiologybusiness.com/topics/artificial-intelligence/ai-model-predicts-disease-risk-using-only-patients-body-shape",
       "source": "Radiology Business",
       "pubDate": "2026-11-30T06:03:57.000Z"
-    },
-    {
-      "title": "Radiologist launches AI company focused on measuring BAC using routine mammograms",
-      "link": "https://radiologybusiness.com/topics/medical-imaging/womens-imaging/radiologist-launches-ai-company-focused-measuring-bac-using-routine-mammograms",
-      "source": "Radiology Business",
-      "pubDate": "2026-11-30T04:18:15.000Z"
     }
   ]
 }
