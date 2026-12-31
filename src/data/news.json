@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T18:55:12.730Z",
+  "updatedAt": "2026-12-31T20:49:37.501Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea · 매일경제",
   "items": [
     {
@@ -36,7 +36,9 @@
       "title": "[2026 증시 결산] 실적주 셀트리온만 웃었다…바이오텍은 ‘반토막’",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82244",
       "source": "히트뉴스",
-      "pubDate": "2026-12-31T16:33:59.000Z"
+      "pubDate": "2026-12-31T16:33:59.000Z",
+      "popular": true,
+      "rank": 1
     },
     {
       "title": "의료기기협동조합, 새해 정책 대응·회원사 지원 강화",
@@ -69,6 +71,12 @@
       "pubDate": "2026-12-31T15:08:15.000Z",
       "popular": true,
       "rank": 6
+    },
+    {
+      "title": "오유경 식약처장 \"일상의 안심 채우고 성장의 길 넓힐 것\"",
+      "link": "https://zdnet.co.kr/view/?no=20261231103610",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-31T15:06:10.000Z"
     },
     {
       "title": "오유경 식약처장 \"식의약 산업 성장 지원할 것\"[신년사]",
@@ -6395,14 +6403,6 @@
       "link": "https://www.mk.co.kr/news/it/12230997",
       "source": "매일경제",
       "pubDate": "2026-12-10T06:09:23.000Z"
-    },
-    {
-      "title": "국가폐암검진 AI 판독보조 확대되나...개정 권고안에 ‘강한 권고’",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018531",
-      "source": "의학신문",
-      "pubDate": "2026-12-10T06:00:00.000Z",
-      "popular": true,
-      "rank": 10
     }
   ]
 }
