@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-31T10:35:35.093Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 經濟日報 · 自由時報 · 科技橘報 · 新頭殼",
+  "updatedAt": "2026-12-31T13:46:24.012Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 經濟日報 · 自由時報 · 科技橘報 · 新頭殼 · 遠見雜誌 · iThome",
   "items": [
+    {
+      "title": "獨家專訪》重押Anthropic的頂尖創投塔涅賈：企業因AI大規模裁員，是想像力的失敗",
+      "link": "https://www.gvm.com.tw/article/140306",
+      "source": "遠見雜誌",
+      "pubDate": "2026-12-31T12:00:00.000Z"
+    },
     {
       "title": "台股2026年前30大飆股不只AI 生技資安擺尾出線",
       "link": "https://money.udn.com/money/story/5607/9973682",
@@ -13,6 +19,12 @@
       "link": "https://www.mohw.gov.tw/cp-16-88961-1.html",
       "source": "衛生福利部",
       "pubDate": "2026-12-31T06:52:00.000Z"
+    },
+    {
+      "title": "衛福部揭數位健康臺灣2035願景，以FHIR OS邁向軟體定義醫院，十年力拼千支App、千條臨床規則",
+      "link": "https://www.ithome.com.tw/news/181847",
+      "source": "iThome",
+      "pubDate": "2026-12-31T04:12:42.000Z"
     },
     {
       "title": "德州大學抓9學術造假全是中國人! AI也揪出500篇論文異常 中國科研佔過半",
