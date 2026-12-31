@@ -1,6 +1,12 @@
 {
-  "updatedAt": "2026-12-31T01:37:15.545Z",
+  "updatedAt": "2026-12-31T05:28:06.021Z",
   "items": [
+    {
+      "title": "얼굴에 드러난 건강 경고 신호…AI가 사망 위험 알아낸다",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726736",
+      "source": "디지털투데이",
+      "pubDate": "2026-12-31T11:13:30.000Z"
+    },
     {
       "title": "혈관 영상 분석으로 스텐트 시술 줄였다…국산 AI 의료기기도 주목",
       "link": "https://www.medipana.com/news/articleView.html?idxno=425558",
@@ -1894,12 +1900,6 @@
       "pubDate": "2026-12-06T15:02:00.000Z",
       "popular": true,
       "rank": 1
-    },
-    {
-      "title": "[ZD브리핑] 델-구글-MS 참석 ACC2026 열린다",
-      "link": "https://zdnet.co.kr/view/?no=20261206123836",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-12-06T03:39:22.000Z"
     }
   ],
   "source": "청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 메디칼업저버 · 약사공론 · 병원신문 · 의약뉴스 · ZDNet Korea · 메디파나뉴스 · 뉴시스 · 보건복지부 · 디지털투데이 · AI타임스 · 연합뉴스"
