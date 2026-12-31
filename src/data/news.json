@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-31T20:49:37.501Z",
+  "updatedAt": "2026-12-31T21:46:02.920Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea · 매일경제",
   "items": [
+    {
+      "title": "대나무의 뿌리로 버틴 겨울, 담쟁이의 지혜로 한계를 넘자",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82138",
+      "source": "히트뉴스",
+      "pubDate": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "title": "오유경 식약처장 \"AI로 마약류 오남용 잡고 의료제품 허가기간 단축\"",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552367",
+      "source": "약사공론",
+      "pubDate": "2027-01-01T05:50:00.000Z"
+    },
+    {
+      "title": "최경숙 병원약사회장 \"의료 현장에서 살아 숨 쉬는 전문가, 국민과 함께하는 병원약사\"",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552276",
+      "source": "약사공론",
+      "pubDate": "2027-01-01T05:50:00.000Z"
+    },
+    {
+      "title": "최경숙 병원약사회장 \"국민이 체감하는 환자 중심 전문약료 실현\"",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425229",
+      "source": "메디파나뉴스",
+      "pubDate": "2027-01-01T05:50:00.000Z"
+    },
     {
       "title": "정은경 복지부 장관 “지역·필수·공공의료 체계 공고히 할 것”",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020203",
@@ -50,7 +74,9 @@
       "title": "세계 곳곳서 연말 연쇄 해킹...프랑스 총리 \"AI로 사이버 공격 산업화\"",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=219076",
       "source": "AI타임스",
-      "pubDate": "2026-12-31T16:28:32.000Z"
+      "pubDate": "2026-12-31T16:28:32.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "딥노이드, 중동 UAE 현지 공급 기반 확보",
@@ -6379,30 +6405,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018549",
       "source": "의학신문",
       "pubDate": "2026-12-10T08:50:51.000Z"
-    },
-    {
-      "title": "K-DEX 국방AX 세미나서도 AI 안경쓰고 강연 화제",
-      "link": "https://zdnet.co.kr/view/?no=20261210165505",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-12-10T07:55:05.000Z"
-    },
-    {
-      "title": "업무 자동화는 옛말…달파 \"AI, 기업 경영 판단까지 돕는다\"",
-      "link": "https://zdnet.co.kr/view/?no=20261210143240",
-      "source": "ZDNet Korea",
-      "pubDate": "2026-12-10T07:41:38.000Z"
-    },
-    {
-      "title": "입셀·가톨릭의대, AI가 다음 실험 설계하는 줄기세포 자율실험실 개발",
-      "link": "https://www.hankyung.com/article/202612102420i",
-      "source": "한국경제",
-      "pubDate": "2026-12-10T07:28:19.000Z"
-    },
-    {
-      "title": "루닛, 유방암 위험 예측 AI 美 FDA 허가 재도전",
-      "link": "https://www.mk.co.kr/news/it/12230997",
-      "source": "매일경제",
-      "pubDate": "2026-12-10T06:09:23.000Z"
     }
   ]
 }
