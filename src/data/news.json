@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2026-12-31T07:20:43.435Z",
-  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea",
+  "updatedAt": "2026-12-31T08:57:45.864Z",
+  "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea · 매일경제",
   "items": [
+    {
+      "title": "[2026 증시 결산] 실적주 셀트리온만 웃었다…바이오텍은 ‘반토막’",
+      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82244",
+      "source": "히트뉴스",
+      "pubDate": "2026-12-31T16:33:59.000Z"
+    },
+    {
+      "title": "의료기기협동조합, 새해 정책 대응·회원사 지원 강화",
+      "link": "https://www.medipana.com/news/articleView.html?idxno=425622",
+      "source": "메디파나뉴스",
+      "pubDate": "2026-12-31T16:29:47.000Z"
+    },
+    {
+      "title": "세계 곳곳서 연말 연쇄 해킹...프랑스 총리 \"AI로 사이버 공격 산업화\"",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219076",
+      "source": "AI타임스",
+      "pubDate": "2026-12-31T16:28:32.000Z"
+    },
+    {
+      "title": "딥노이드, 중동 UAE 현지 공급 기반 확보",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020218",
+      "source": "의학신문",
+      "pubDate": "2026-12-31T16:19:59.000Z"
+    },
     {
       "title": "셀트리온 '스테키마' 자동주사제 국내 품목허가 획득",
       "link": "https://www.medipana.com/news/articleView.html?idxno=425618",
@@ -87,10 +111,28 @@
       "pubDate": "2026-12-31T08:49:32.000Z"
     },
     {
+      "title": "직원 6명 회사가 1000억 투자 유치…“전화해~” AI 비서의 비결 [AI 어디까지 써봤니]",
+      "link": "https://www.mk.co.kr/news/it/12247256",
+      "source": "매일경제",
+      "pubDate": "2026-12-31T08:37:45.000Z"
+    },
+    {
       "title": "뉴지엄랩, 임상 영양 AI 고도화…“안전성·임상 활용성 개선”",
       "link": "https://www.rapportian.com/news/articleView.html?idxno=244280",
       "source": "라포르시안",
       "pubDate": "2026-12-31T08:25:00.000Z"
+    },
+    {
+      "title": "[초기술강국 α 알파코리아] AI가 세포 관리, 로봇이 시료 운송 … 삼성바이오, 생산성 28배 끌어올려",
+      "link": "https://www.mk.co.kr/news/business/12247213",
+      "source": "매일경제",
+      "pubDate": "2026-12-31T08:14:34.000Z"
+    },
+    {
+      "title": "공간AI기업 화이트스캔, 산업재해 위험도 예보한다",
+      "link": "https://zdnet.co.kr/view/?no=20261231165053",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-31T07:51:02.000Z"
     },
     {
       "title": "AI 결제 시대 성큼…금융권 '주도권·안전성' 지켜라",
@@ -6357,50 +6399,6 @@
       "link": "https://www.yna.co.kr/view/AKR20261210068700530",
       "source": "연합뉴스",
       "pubDate": "2026-12-10T01:24:56.000Z"
-    },
-    {
-      "title": "다학제 진료, ‘AI 에이전트’가 한다",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253965",
-      "source": "병원신문",
-      "pubDate": "2026-12-10T01:05:00.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "[게시판] 질병청, 디지털·AI기반 국민소통으로 디지털 광고대상",
-      "link": "https://www.yna.co.kr/view/AKR20261210063900530",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-10T01:00:25.000Z"
-    },
-    {
-      "title": "관세청에 'AI 조사관' 뜬다…기업별 탈세 위험 진단",
-      "link": "https://www.yna.co.kr/view/AKR20261210065300002",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-10T01:00:09.000Z"
-    },
-    {
-      "title": "HEM파마, CES 2027에서 AI 장 건강 관리 플랫폼 첫 공개",
-      "link": "https://www.hankyung.com/article/202612101147i",
-      "source": "한국경제",
-      "pubDate": "2026-12-10T01:00:08.000Z"
-    },
-    {
-      "title": "고려대 의대생 창업팀, 범정부 공공데이터·AI 창업경진대회 왕중왕전 대상",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253962",
-      "source": "병원신문",
-      "pubDate": "2026-12-10T00:59:00.000Z"
-    },
-    {
-      "title": "에이아이트릭스 고시 위반 반박…임상 근거 공개",
-      "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172481",
-      "source": "메디칼타임즈",
-      "pubDate": "2026-12-10T00:32:33.000Z"
-    },
-    {
-      "title": "\"25만개 병상 겨냥\"…씨어스, AI 플랫폼 확장한다",
-      "link": "https://www.newsis.com/view/NISX20261210_0003903092",
-      "source": "뉴시스",
-      "pubDate": "2026-12-10T00:31:24.000Z"
     }
   ]
 }
