@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2026-12-31T17:25:07.263Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · Radiology Business · HIT Consultant · TechCrunch · NEJM AI · WIRED · The Guardian · Healthcare Business Today",
+  "updatedAt": "2026-12-31T18:18:15.434Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · WIRED · NEJM AI · The Guardian · Healthcare Business Today",
   "items": [
+    {
+      "title": "What finance leaders really think about AI heading into 2027",
+      "link": "https://www.beckershospitalreview.com/finance/what-finance-leaders-really-think-about-ai-heading-into-2027/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-31T18:16:00.000Z"
+    },
+    {
+      "title": "Orlando Health restores Epic systemwide after AI-enabled cyberattack",
+      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/cybersecurity/orlando-health-restores-epic-systemwide-after-ai-enabled-cyberattack/",
+      "source": "Becker's Hospital Review",
+      "pubDate": "2026-12-31T17:25:29.000Z"
+    },
     {
       "title": "OpenAI, Anthropic to back AI pilots in 8 public health jurisdictions",
       "link": "https://www.beckershospitalreview.com/healthcare-information-technology/ai/openai-anthropic-to-back-ai-pilots-in-8-public-health-jurisdictions/",
