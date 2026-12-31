@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-31T08:57:45.864Z",
+  "updatedAt": "2026-12-31T09:57:07.468Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea · 매일경제",
   "items": [
+    {
+      "title": "범석학술장학재단, 제30회 범석상 후보자 공모 ‘범석 미래의학상’ 신설",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020223",
+      "source": "의학신문",
+      "pubDate": "2026-12-31T16:51:26.000Z"
+    },
     {
       "title": "[2026 증시 결산] 실적주 셀트리온만 웃었다…바이오텍은 ‘반토막’",
       "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=82244",
@@ -6393,12 +6399,6 @@
       "link": "https://www.newsis.com/view/NISX20261210_0003903218",
       "source": "뉴시스",
       "pubDate": "2026-12-10T01:33:20.000Z"
-    },
-    {
-      "title": "암 환자 다학제 진료도 AI가 한다…치료전략 예측 정확도 79.5%",
-      "link": "https://www.yna.co.kr/view/AKR20261210068700530",
-      "source": "연합뉴스",
-      "pubDate": "2026-12-10T01:24:56.000Z"
     }
   ]
 }
