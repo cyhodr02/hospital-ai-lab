@@ -3087,4 +3087,94 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 43,
+    title: '대화 공유 링크를 보내기 전에, “누가 볼 수 있는지”부터 확인하세요',
+    hook: '공개 링크는 주소를 가진 누구나 볼 수 있습니다. 끄는 곳도 알아 두세요',
+    fullTitle: 'AI 대화를 동료에게 링크로 보내기 전에 공개 범위를 확인하고 끄는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '“이 답 좋더라” 하고 링크를 보내기 전에',
+        paragraphs: [
+          'AI와 주고받으며 안내문 초안을 잘 만들었을 때, 화면을 옮겨 적는 대신 대화 링크를 동료에게 보내면 편합니다. 그런데 그 링크를 누가 열 수 있는지는 요금제에 따라 다릅니다.',
+          'Claude를 만든 Anthropic의 도움말은, 공개 링크로 공유한 대화는 링크를 가진 누구나 그 시점의 사본을 볼 수 있다고 안내합니다. Team·Enterprise 요금제 사용자는 공개로 공유할 수 없고, 기본적으로 같은 조직의 구성원에게만 공유할 수 있다고 설명합니다. 다만 관리자가 조직 밖의 특정 사람을 초대하도록 허용할 수 있습니다.',
+        ],
+      },
+      {
+        heading: '해법: 보내기 전에 대화를 처음부터 훑기',
+        paragraphs: [
+          '같은 도움말에 따르면 공유 사본에는 공유하기 전에 보낸 메시지가 모두 담깁니다. 마지막 답만 보이는 것이 아닙니다. 공유 전에 아래 문장으로 AI에게 한 번 점검을 부탁하고, 마지막 확인은 직접 눈으로 해 보세요. 업무에 맞춰 만든 예시입니다.',
+        ],
+        copy: '이 대화를 링크로 공유하려고 합니다. 처음부터 지금까지의 내용 중 사람 이름, 연락처, 부서 내부 사정, 아직 공개하지 않은 일정처럼 밖에 보이면 곤란할 수 있는 부분을 목록으로 알려 주세요. 확실하지 않은 부분도 함께 적어 주세요.',
+      },
+      {
+        heading: '한 가지만 더: 끄는 곳을 알아 두세요',
+        paragraphs: [
+          '공유한 뒤에 보낸 메시지는 공유 창에서 “Update shared chat”을 누르지 않는 한 비공개로 남는다고 안내합니다. 링크를 끄려면 공유 창의 공개 범위를 Public에서 Private로 바꿉니다. 내가 공유한 대화 목록은 설정의 Privacy 화면에서 “Shared chats” 옆 “Manage”를 눌러 볼 수 있습니다. 화면 이름은 도움말에 적힌 영어 표기이며 앞으로 바뀔 수 있습니다.',
+        ],
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '도움말은 대화에 첨부한 파일 자체는 공유 사본에 포함되지 않는다고 설명합니다. 그러나 AI의 답에 옮겨 적힌 내용은 대화의 일부라서 보일 수 있습니다. Team·Enterprise에서는 같은 조직 구성원이 대화의 파일을 열 수 있는 경우도 있다고 합니다. 다른 AI 서비스는 조건이 다를 수 있습니다. AI의 점검도 빠뜨릴 수 있습니다.',
+          '환자 이름 등 사람을 알아볼 수 있는 정보는 처음부터 AI 서비스에 넣지 마세요. 대화를 공유하기 전에는 병원의 정보보호 지침을 먼저 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Claude 도움말, Share and unshare chats (영어)', url: 'https://support.claude.com/en/articles/10593882-share-and-unshare-chats' },
+    ],
+    checked: '2027-01-01',
+    webtoon: [
+      {
+        caption: '안내문 초안이 잘 나온 날(꾸며 낸 상황)',
+        lines: [{ who: 'staff', text: '이 대화, 링크로 보내 줘야지!' }],
+        scene: { staff: 'happy', bot: 'proud', prop: 'chats' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '처음에 적은 부서 이야기도 같이 가요.' },
+          { who: 'staff', text: '마지막 답만 보이는 게 아니야?' },
+        ],
+        scene: { staff: 'surprised', bot: 'unsure', prop: 'longdoc' },
+      },
+      {
+        caption: 'Anthropic(Claude를 만든 회사)의 도움말: 공개 링크는 가진 사람 누구나 볼 수 있고, 공유 전 메시지가 모두 담깁니다.',
+        lines: [{ who: 'staff', text: '범위부터 확인해야겠다.' }],
+        scene: { staff: 'think', bot: 'ready', prop: 'magnify' },
+      },
+      {
+        caption: '공유하기 전에 이렇게 점검을 부탁해 보세요.',
+        lines: [{ who: 'staff', text: '보내기 전에 점검!' }],
+        scene: { staff: 'firm', bot: 'honest', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: '두 번째 질문에 아직 공개 전인 행사 날짜가 있습니다.' }],
+        scene: { staff: 'surprised', bot: 'honest', prop: 'checklist' },
+      },
+      {
+        caption: '링크를 끄려면 공유 창에서 Public을 Private로 바꿉니다. 목록은 설정의 Privacy 화면에 있습니다.',
+        lines: [{ who: 'staff', text: '끄는 곳도 알아 두자!' }],
+        scene: { staff: 'happy', bot: 'ready', prop: 'steps' },
+      },
+      {
+        caption: 'Team·Enterprise 요금제는 기본적으로 같은 조직 구성원에게만 공유됩니다.',
+        lines: [{ who: 'staff', text: '우리 요금제가 뭔지 확인!' }],
+        scene: { staff: 'think', prop: 'plans' },
+      },
+      {
+        caption: 'AI의 점검도 빠뜨릴 수 있습니다.',
+        lines: [{ who: 'staff', text: '마지막은 내 눈으로 확인!' }],
+        scene: { staff: 'firm', prop: 'magnify' },
+      },
+      {
+        caption: '환자 이름 등 개인정보는 AI 서비스에 넣지 마세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];

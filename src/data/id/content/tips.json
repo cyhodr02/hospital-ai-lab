@@ -7,7 +7,42 @@
   },
   "sections": [
     {
-      "heading": "TIP 42 — Mengirim beberapa foto? Beri nama 'Foto 1' dan 'Foto 2' dulu",
+      "heading": "TIP 43 — Sebelum mengirim tautan obrolan, pastikan dulu siapa yang bisa melihatnya",
+      "body": "Tautan publik bisa dibuka siapa pun yang memiliki alamatnya.",
+      "items": []
+    },
+    {
+      "heading": "Sebelum mengirim tautan sambil berkata 'jawabannya bagus'",
+      "body": "Saat draf pengumuman yang bagus sudah jadi, mengirim tautan percakapan AI kepada rekan memang praktis. Namun siapa yang bisa membukanya bergantung pada paket langganan. Pusat bantuan Anthropic, pembuat Claude, menjelaskan bahwa jika obrolan dibagikan dengan tautan publik, siapa pun yang memiliki tautan dapat melihat salinan obrolan itu. Pengguna paket Team dan Enterprise tidak bisa membagikan secara publik; secara bawaan hanya kepada anggota organisasi yang sama, meskipun admin dapat mengizinkan undangan kepada orang tertentu di luar organisasi.",
+      "items": []
+    },
+    {
+      "heading": "Solusinya: baca ulang percakapan dari awal",
+      "body": "Menurut halaman bantuan yang sama, salinan yang dibagikan memuat semua pesan yang dikirim sebelum Anda membagikannya, bukan hanya jawaban terakhir. Sebelum membagikan, minta AI memeriksa dengan kalimat berikut, lalu pastikan sendiri. Ini contoh yang disusun untuk kebutuhan kerja.",
+      "items": [
+        "Saya akan membagikan percakapan ini lewat tautan. Dari awal sampai sekarang, sebutkan dalam bentuk daftar bagian yang mungkin bermasalah jika terlihat orang luar, seperti nama orang, kontak, urusan internal unit, atau jadwal yang belum diumumkan. Sertakan juga bagian yang Anda ragukan."
+      ]
+    },
+    {
+      "heading": "Satu hal lagi: ketahui cara mematikannya",
+      "body": "Pesan yang dikirim setelah dibagikan tetap pribadi kecuali Anda menekan 'Update shared chat' di dialog berbagi. Untuk mematikan tautan, ubah pilihan Public menjadi Private di dialog tersebut. Daftar obrolan yang pernah dibagikan ada di pengaturan, bagian Privacy, lewat tombol 'Manage' di samping 'Shared chats'. Nama menu ditulis dalam bahasa Inggris sesuai halaman bantuan dan bisa berubah.",
+      "items": []
+    },
+    {
+      "heading": "Hal yang perlu diketahui",
+      "body": "Halaman bantuan menjelaskan bahwa file lampiran itu sendiri tidak ikut dalam salinan yang dibagikan. Namun isi yang dikutip AI dalam jawabannya adalah bagian percakapan sehingga bisa terlihat. Pada paket Team dan Enterprise, anggota organisasi yang sama dalam kondisi tertentu dapat membuka file obrolan. Layanan lain bisa memiliki ketentuan berbeda, dan pemeriksaan oleh AI bisa melewatkan sesuatu. Jangan memasukkan data yang dapat mengenali pasien ke layanan AI, dan periksa aturan keamanan informasi rumah sakit Anda sebelum membagikan.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Pusat bantuan Claude, 'Share and unshare chats' (bahasa Inggris) https://support.claude.com/en/articles/10593882-share-and-unshare-chats",
+        "Tanggal pemeriksaan sumber: 1 Januari 2027"
+      ]
+    },
+    {
+      "heading": "TIP 42 —Mengirim beberapa foto? Beri nama 'Foto 1' dan 'Foto 2' dulu",
       "body": "Kata 'foto yang tadi' mudah tertukar.",
       "items": []
     },
