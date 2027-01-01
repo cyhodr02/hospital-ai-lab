@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T12:20:27.479Z",
+  "updatedAt": "2027-01-01T13:37:54.405Z",
   "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · TechCrunch · WIRED · NEJM AI · The Guardian · Healthcare Business Today",
   "items": [
     {
@@ -1783,24 +1783,6 @@
       "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
       "source": "TechCrunch",
       "pubDate": "2026-12-01T14:00:00.000Z"
-    },
-    {
-      "title": "The Download: AI’s impacts on cryptography and medicine",
-      "link": "https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/",
-      "source": "MIT Technology Review",
-      "pubDate": "2026-12-01T13:10:00.000Z"
-    },
-    {
-      "title": "Infinitus Systems CEO Shares Vision for AI to Reduce Prior Authorization Obstacles to Get Prescription Drugs to Patients",
-      "link": "https://medcitynews.com/2026/12/infinitus-systems-ceo-shares-vision-for-ai-to-reduce-prior-authorization-obstacles-to-get-prescription-drugs-to-patients/",
-      "source": "MedCity News",
-      "pubDate": "2026-12-01T12:40:00.000Z"
-    },
-    {
-      "title": "FDA grants ‘Breakthrough Device’ status to Harrison.ai foundation model for drafting radiology reports",
-      "link": "https://radiologybusiness.com/topics/artificial-intelligence/fda-grants-breakthrough-device-status-harrisonai-foundation-model-drafting-radiology-reports",
-      "source": "Radiology Business",
-      "pubDate": "2026-12-01T12:28:14.000Z"
     }
   ]
 }
