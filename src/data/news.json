@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T23:43:41.642Z",
+  "updatedAt": "2027-01-01T01:16:48.355Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea · 매일경제",
   "items": [
     {
@@ -27,6 +27,66 @@
       "pubDate": "2027-01-01T06:00:00.000Z"
     },
     {
+      "title": "[2027 신년특집] AI와 공존하는 의사, 의료 전문직의 미래",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019888",
+      "source": "의학신문",
+      "pubDate": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "title": "[2027 신년특집] 산업육성 넘어 의료체계 혁신...AI 기본의료 전략 가동",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019881",
+      "source": "의학신문",
+      "pubDate": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "title": "[2027 신년특집] 진료는 AI와 함께하는데...법적 책임은 의사 몫?",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019876",
+      "source": "의학신문",
+      "pubDate": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "title": "[2027 신년특집] AI로 입원 막은 병원, 그 성과는 누가 보상하나",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019858",
+      "source": "의학신문",
+      "pubDate": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "title": "[2027 신년특집] 국내 제약바이오기업, AI 신약개발 협력 가속",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019800",
+      "source": "의학신문",
+      "pubDate": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "title": "[2027 신년특집] 스마트팩토리 진화 AI 자율생산 시대 임박",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019799",
+      "source": "의학신문",
+      "pubDate": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "title": "[2027 신년특집] AI 신약개발 속도에 규제도 진화",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019731",
+      "source": "의학신문",
+      "pubDate": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "title": "[2027 신년특집] AI 신약개발 플랫폼 경쟁 나선 국내 제약사",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019725",
+      "source": "의학신문",
+      "pubDate": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "title": "[2027 신년특집] AI가 신약심사도 바꾼다",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3019724",
+      "source": "의학신문",
+      "pubDate": "2027-01-01T06:00:00.000Z"
+    },
+    {
+      "title": "[2027 신년특집] AI로 신약개발 판 바꾸는 다국적제약사, 국내제약에게 기회가 될까?",
+      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017732",
+      "source": "의학신문",
+      "pubDate": "2027-01-01T06:00:00.000Z"
+    },
+    {
       "title": "오유경 식약처장 \"AI로 마약류 오남용 잡고 의료제품 허가기간 단축\"",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552367",
       "source": "약사공론",
@@ -50,13 +110,17 @@
       "title": "정은경 복지부 장관 “지역·필수·공공의료 체계 공고히 할 것”",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020203",
       "source": "의학신문",
-      "pubDate": "2027-01-01T00:07:00.000Z"
+      "pubDate": "2027-01-01T00:07:00.000Z",
+      "popular": true,
+      "rank": 8
     },
     {
       "title": "오유경 식약처장 \"안심-안전-성장 집중\"",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020167",
       "source": "의학신문",
-      "pubDate": "2027-01-01T00:04:00.000Z"
+      "pubDate": "2027-01-01T00:04:00.000Z",
+      "popular": true,
+      "rank": 9
     },
     {
       "title": "홍승권 심평원장 “가치 기반 의료체계 전환 이끌 것”",
@@ -81,6 +145,12 @@
       "link": "https://www.newsis.com/view/NISX20261230_0003929884",
       "source": "뉴시스",
       "pubDate": "2026-12-31T23:01:00.000Z"
+    },
+    {
+      "title": "챗GPT에 카드번호 못 넘긴다…일반·금융에이전트 분리한 결제 표준 가동",
+      "link": "https://zdnet.co.kr/view/?no=20270101073504",
+      "source": "ZDNet Korea",
+      "pubDate": "2026-12-31T22:54:30.000Z"
     },
     {
       "title": "범석학술장학재단, 제30회 범석상 후보자 공모 ‘범석 미래의학상’ 신설",
@@ -6325,88 +6395,6 @@
       "link": "https://www.rapportian.com/news/articleView.html?idxno=243491",
       "source": "라포르시안",
       "pubDate": "2026-12-10T11:19:46.000Z"
-    },
-    {
-      "title": "긴급도입 의료기기 안정 공급 체계 구축",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018564",
-      "source": "의학신문",
-      "pubDate": "2026-12-10T11:00:43.000Z"
-    },
-    {
-      "title": "HEM파마, CES서 AI 장 건강관리 플랫폼 공개",
-      "link": "https://www.medipana.com/news/articleView.html?idxno=423859",
-      "source": "메디파나뉴스",
-      "pubDate": "2026-12-10T10:52:32.000Z"
-    },
-    {
-      "title": "대전·유성선병원, 흉부 CT 폐결절 AI 분석 프로그램 도입",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253996",
-      "source": "병원신문",
-      "pubDate": "2026-12-10T10:51:00.000Z"
-    },
-    {
-      "title": "'인공지능, 보건소의 도전' 컨퍼런스 개최",
-      "link": "https://www.khanews.com/news/articleView.html?idxno=253995",
-      "source": "병원신문",
-      "pubDate": "2026-12-10T10:51:00.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "에이아이트릭스, “바이탈케어 19종 실측 의무 해석은 근거 없어”",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99483",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-10T10:44:36.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "셀트리온, 현장 주도 업무혁신 성과 공유",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99476",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-10T10:32:27.000Z",
-      "popular": true,
-      "rank": 8
-    },
-    {
-      "title": "뇌파·맥파 분석하는 AI…정신건강 조기 선별 가능성 열어",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99472",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-10T10:27:32.000Z",
-      "popular": true,
-      "rank": 4
-    },
-    {
-      "title": "프로티나·지아이이노베이션, 다중표적 항체 신약 공동개발 계약",
-      "link": "https://www.hitnews.co.kr/news/articleView.html?idxno=81561",
-      "source": "히트뉴스",
-      "pubDate": "2026-12-10T10:26:08.000Z",
-      "popular": true,
-      "rank": 7
-    },
-    {
-      "title": "AI 에이전트 협업으로 암 치료전략 정밀도 높인다",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99470",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-10T10:23:00.000Z",
-      "popular": true,
-      "rank": 2
-    },
-    {
-      "title": "식약처, 긴급도입 의료기기 공급체계 정비",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99471",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-10T10:21:57.000Z",
-      "popular": true,
-      "rank": 9
-    },
-    {
-      "title": "AI끼리 협업해 암 치료전략 짠다…간암 예측 정확도 79.5%",
-      "link": "https://www.apsk.co.kr/news/articleView.html?idxno=541307",
-      "source": "메디팜스투데이",
-      "pubDate": "2026-12-10T10:13:54.000Z",
-      "popular": true,
-      "rank": 2
     }
   ]
 }
