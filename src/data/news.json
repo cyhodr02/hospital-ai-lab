@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2027-01-01T04:01:22.630Z",
+  "updatedAt": "2027-01-01T05:07:43.200Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea · 매일경제",
   "items": [
+    {
+      "title": "정은경 장관 \"제약·바이오 R&D 투자 확대\"…의료AI·글로벌 진출 지원",
+      "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552369",
+      "source": "약사공론",
+      "pubDate": "2027-01-01T13:40:12.000Z"
+    },
     {
       "title": "앤트로픽, 이번엔 외부 업체에 클로드 대화 제목 전송...건강 상담까지 포함",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=219082",
@@ -110,7 +116,7 @@
       "source": "약사공론",
       "pubDate": "2027-01-01T05:50:00.000Z",
       "popular": true,
-      "rank": 6
+      "rank": 2
     },
     {
       "title": "최경숙 병원약사회장 \"의료 현장에서 살아 숨 쉬는 전문가, 국민과 함께하는 병원약사\"",
@@ -123,6 +129,12 @@
       "link": "https://www.medipana.com/news/articleView.html?idxno=425229",
       "source": "메디파나뉴스",
       "pubDate": "2027-01-01T05:50:00.000Z"
+    },
+    {
+      "title": "허진규 일진그룹 회장, 中 기술 추격 경고…\"AI 역량은 생존 조건\"",
+      "link": "https://zdnet.co.kr/view/?no=20270101125320",
+      "source": "ZDNet Korea",
+      "pubDate": "2027-01-01T03:54:29.000Z"
     },
     {
       "title": "[카드뉴스] AI에이전트 결제, 이런 사고 막는다",
@@ -6383,18 +6395,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018607",
       "source": "의학신문",
       "pubDate": "2026-12-10T11:55:27.000Z"
-    },
-    {
-      "title": "여러 ‘AI 에이전트’ 협력 암 환자 치료 방향 결정한다",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018610",
-      "source": "의학신문",
-      "pubDate": "2026-12-10T11:55:25.000Z"
-    },
-    {
-      "title": "심평원, 인간 중심 AI 업무혁신·국민소통 강화",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018608",
-      "source": "의학신문",
-      "pubDate": "2026-12-10T11:55:20.000Z"
     }
   ]
 }
