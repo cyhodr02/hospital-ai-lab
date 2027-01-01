@@ -204,5 +204,13 @@
     "sources": [
       "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32016R0679"
     ]
+  },
+  {
+    "question": "Is an AI system that detects staff fatigue an emotion recognition system under the EU AI Act?",
+    "answer": "Recital 18 of the EU AI Act says emotion recognition does not include physical states such as pain or fatigue, and gives the example of systems that detect tiredness in pilots or drivers to prevent accidents. If the same product also infers mood or stress, look at the Article 5(1)(f) prohibition for workplaces. Ask the supplier for a written list of what the tool infers and from which data, and check with your Data Protection Officer, because GDPR duties still need their own review. This is general information, not legal advice.",
+    "sources": [
+      "https://ai-act-service-desk.ec.europa.eu/en/ai-act/recital-18",
+      "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
+    ]
   }
 ]

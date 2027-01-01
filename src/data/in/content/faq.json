@@ -210,5 +210,12 @@
     "sources": [
       "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
     ]
+  },
+  {
+    "question": "If a patient asks us to erase data given to an AI tool, must we always do it?",
+    "answer": "Not always. Under section 12(3) of the DPDP Act, 2023, a hospital that receives an erasure request must erase the personal data unless keeping it is necessary for the specified purpose or to comply with a law. Section 12(1) ties this right to data processed with the person’s earlier consent. Write down which reason applies, and ask your vendor how it would erase its copy. Provisions may start on different dates. This is general information, not legal advice.",
+    "sources": [
+      "https://prsindia.org/files/bills_acts/bills_parliament/2023/Digital_Personal_Data_Protection_Act,_2023.pdf"
+    ]
   }
 ]

@@ -202,5 +202,12 @@
     "sources": [
       "https://www.cnil.fr/fr/securite-gerer-les-habilitations"
     ]
+  },
+  {
+    "question": "Peut-on envoyer le mot de passe dans le même e-mail que le fichier chiffré ?",
+    "answer": "La fiche de la CNIL sur les échanges avec l’extérieur recommande de transmettre les secrets, comme un mot de passe ou une clé de chiffrement, par un canal distinct : par exemple, le fichier chiffré par e-mail et le mot de passe par téléphone ou SMS. Avant l’envoi à un fournisseur d’IA, décidez qui transmet le mot de passe et par quel moyen, puis prévoyez la suppression du fichier déposé. Il s’agit d’une information générale, pas d’un avis juridique.",
+    "sources": [
+      "https://www.cnil.fr/fr/securite-securiser-les-echanges-avec-lexterieur"
+    ]
   }
 ]

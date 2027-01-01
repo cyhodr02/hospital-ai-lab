@@ -204,5 +204,12 @@
     "sources": [
       "https://www.doh.gov.ae/-/media/Feature/Resources/Standards/2026/Medical-Device-Cybersecurity-in-healthcare-facilities-Guideline301026.ashx"
     ]
+  },
+  {
+    "question": "After go-live in Dubai, do we have to compare an AI tool’s results with the vendor’s validation results?",
+    "answer": "The DHA policy on Artificial Intelligence in the Healthcare (DHA/HISHD/PP-09) says so. Section 4.6.11 says performance must be monitored in clinical practice and actual outcomes compared with those obtained in training and validation, and that significant discrepancies must call for further inspection. Ask the vendor for its validation figures before go-live so that you have something to compare with. The copy we read shows a revision date of 1 July 2026, so check for a newer version. This is general information, not legal advice.",
+    "sources": [
+      "https://www.dha.gov.ae/uploads/082022/Artificial%20Intelligence%20Policy20228457.pdf"
+    ]
   }
 ]

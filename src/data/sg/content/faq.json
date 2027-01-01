@@ -192,5 +192,12 @@
     "sources": [
       "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
     ]
+  },
+  {
+    "question": "Is it enough to measure an AI tool’s accuracy during a hospital pilot?",
+    "answer": "AIHGle 2.0 suggests looking further. Section 6.3.3 says that, in addition to the algorithm’s performance, organisations should measure clinical outcomes to see how effective the AI solution is for patients. It also says that, as a minimum, healthcare professionals and patients should benefit from the tool or maintain current care standards. Record a baseline before the pilot so you can compare. This is general information, not legal or clinical advice.",
+    "sources": [
+      "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
+    ]
   }
 ]
