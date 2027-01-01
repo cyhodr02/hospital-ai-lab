@@ -1,8 +1,8 @@
 {
-  "checkedAt": "2026-12-31T19:29:35.421Z",
-  "total": 81,
-  "ok": 77,
-  "unknown": 4,
+  "checkedAt": "2027-01-01T19:30:13.506Z",
+  "total": 85,
+  "ok": 79,
+  "unknown": 6,
   "unknownList": [
     {
       "url": "https://www.healthcaredive.com/news/healthcare-struggles-to-scale-ai-past-pilot-stage-google-report/874609/",
@@ -11,6 +11,14 @@
     {
       "url": "https://www.healthcaredive.com/news/chai-releases-playbooks-to-help-healthcare-tackle-ai-enabled-cyberattacks/886426/",
       "status": 403
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-45/section-164.520",
+      "status": 429
+    },
+    {
+      "url": "https://www.ecfr.gov/current/title-45/section-164.528",
+      "status": 429
     },
     {
       "url": "https://www.ecfr.gov/current/title-45/section-164.524",
