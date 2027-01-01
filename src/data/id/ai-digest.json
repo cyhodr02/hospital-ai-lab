@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2027-01-01T02:57:24.738Z",
+  "updatedAt": "2027-01-01T07:21:16.740Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Karya jurnalistik terancam AI, masih adakah etika penulisan?",
+      "link": "https://www.antaranews.com/berita/5946067/karya-jurnalistik-terancam-ai-masih-adakah-etika-penulisan",
+      "source": "ANTARA",
+      "pubDate": "2027-01-01T06:34:11.000Z"
+    },
+    {
+      "title": "Anthropic Akui Kesalahan dalam Perlindungan Privasi Pengguna Claude",
+      "link": "https://katadata.co.id/digital/teknologi/6b374294d94c0/anthropic-akui-kesalahan-dalam-perlindungan-privasi-pengguna-claude",
+      "source": "Katadata",
+      "pubDate": "2027-01-01T06:07:00.000Z"
+    },
+    {
+      "title": "AI tunjukkan kemampuan munculkan gagasan baru dalam matematika",
+      "link": "https://www.antaranews.com/berita/5946031/ai-tunjukkan-kemampuan-munculkan-gagasan-baru-dalam-matematika",
+      "source": "ANTARA",
+      "pubDate": "2027-01-01T06:06:53.000Z"
+    },
+    {
+      "title": "AI Ancam Lapangan Kerja, Said Iqbal Minta Pemerintah Lindungi Buruh dari PHK",
+      "link": "https://katadata.co.id/digital/teknologi/6b37170e20922/ai-ancam-lapangan-kerja-said-iqbal-minta-pemerintah-lindungi-buruh-dari-phk",
+      "source": "Katadata",
+      "pubDate": "2027-01-01T03:01:00.000Z"
+    },
     {
       "title": "Bos AI Meta Panggil Manusia Bodoh, Sebut AI Lebih Jago Cari Uang",
       "link": "https://uzone.id/bos-ai-meta-panggil-manusia-bodoh-sebut-ai-lebih-jago-cari-uang",
@@ -1777,30 +1801,6 @@
       "link": "https://inet.detik.com/games-news/d-8800989/petinggi-epic-games-sebut-ai-bisa-bikin-gta-6-cuma-beberapa-bulan",
       "source": "detikINET",
       "pubDate": "2026-12-16T11:45:03.000Z"
-    },
-    {
-      "title": "OpenAI Tunda Jadwal Pengenalan HP Perdana ke 2027, Apa Penyebabnya?",
-      "link": "https://www.liputan6.com/tekno/read/8354188/openai-tunda-jadwal-pengenalan-hp-perdana-ke-2027-apa-penyebabnya",
-      "source": "Liputan6",
-      "pubDate": "2026-12-16T11:08:37.000Z"
-    },
-    {
-      "title": "Biaya Operasional Wikipedia Bengkak Gegara Harga RAM dan Bot AI",
-      "link": "https://inet.detik.com/cyberlife/d-8800935/biaya-operasional-wikipedia-bengkak-gegara-harga-ram-dan-bot-ai",
-      "source": "detikINET",
-      "pubDate": "2026-12-16T09:45:32.000Z"
-    },
-    {
-      "title": "Lenovo Yoga Pro 9n Meluncur di Indonesia, Diperkuat NVIDIA RTX Spark untuk Beban Kerja AI Berat",
-      "link": "https://www.liputan6.com/tekno/read/8355328/lenovo-yoga-pro-9n-meluncur-di-indonesia-diperkuat-nvidia-rtx-spark-untuk-beban-kerja-ai-berat",
-      "source": "Liputan6",
-      "pubDate": "2026-12-16T09:35:57.000Z"
-    },
-    {
-      "title": "20 Prompt Gemini AI Foto Natal 2026 dan Tahun Baru 2027, Bisa Pakai Foto Sendiri",
-      "link": "https://katadata.co.id/lifestyle/varia/6b223d60d513b/20-prompt-gemini-ai-foto-natal-2026-dan-tahun-baru-2027-bisa-pakai-foto-sendiri",
-      "source": "Katadata",
-      "pubDate": "2026-12-16T09:35:00.000Z"
     }
   ]
 }
