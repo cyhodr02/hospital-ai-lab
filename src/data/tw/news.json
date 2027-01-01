@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-31T13:46:24.012Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · 經濟日報 · 自由時報 · 科技橘報 · 新頭殼 · 遠見雜誌 · iThome",
+  "updatedAt": "2027-01-01T01:54:57.410Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · ETtoday · iThome · 科技橘報",
   "items": [
+    {
+      "title": "AI走進社區藥局！高通、華碩合作開發藥事AI 黃維德盼成藥師「第二雙眼睛」",
+      "link": "https://ai.ltn.com.tw/article/breakingnews/5689567",
+      "source": "自由時報",
+      "pubDate": "2027-01-01T01:32:43.000Z"
+    },
     {
       "title": "獨家專訪》重押Anthropic的頂尖創投塔涅賈：企業因AI大規模裁員，是想像力的失敗",
       "link": "https://www.gvm.com.tw/article/140306",
@@ -1819,24 +1825,6 @@
       "link": "https://technews.tw/2026/12/01/medical-ai-interpretation-lags-behind-humans/",
       "source": "科技新報",
       "pubDate": "2026-12-01T03:50:28.000Z"
-    },
-    {
-      "title": "AI愈聰明人腦愈懶惰？ 全球中央搶救思考力",
-      "link": "https://www.cna.com.tw/news/ahel/202612010018.aspx",
-      "source": "中央社",
-      "pubDate": "2026-12-01T00:58:34.000Z"
-    },
-    {
-      "title": "文教短波 屏縣校長研習 拓展AI時代治校思維",
-      "link": "https://www.mdnkids.com/content.asp?Link_String_=24C100000JPPXZA&utm_source=RSS&utm_campaign=RSS",
-      "source": "醫療新聞網",
-      "pubDate": "2026-12-01T00:00:00.000Z"
-    },
-    {
-      "title": "新北推永續跨域課程 串聯AI與情緒學習",
-      "link": "https://www.mdnkids.com/content.asp?Link_String_=24C100000VTOYTO&utm_source=RSS&utm_campaign=RSS",
-      "source": "醫療新聞網",
-      "pubDate": "2026-12-01T00:00:00.000Z"
     }
   ]
 }
