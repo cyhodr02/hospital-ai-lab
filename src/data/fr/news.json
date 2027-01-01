@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T12:25:59.978Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Hospimedia · Egora · 20 Minutes · Ouest-France · Libération · Europe 1 · Sud Ouest · France 24 · Le Figaro · Le Parisien · franceinfo · Les Échos",
+  "updatedAt": "2027-01-01T13:42:19.884Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · 20 Minutes · Ouest-France · Egora · Hospimedia · Libération · Europe 1 · Sud Ouest · France 24 · Le Figaro · Le Parisien · franceinfo · Les Échos",
   "items": [
     {
       "title": "De l’IA et de la vie : découvrez notre sélection des livres du mois de décembre",
@@ -676,12 +676,6 @@
       "link": "http://www.lequotidiendupharmacien.fr/exercice-pro/un-agent-ia-pour-repondre-aux-questions-sur-le-medicament",
       "source": "Le Quotidien du Pharmacien",
       "pubDate": "2026-12-01T15:34:48.000Z"
-    },
-    {
-      "title": "Historique de santé, IA… Doctolib sollicite le consentement de ses utilisateurs avant d’introduire de nouvelles fonctionnalités",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPRVhnNlhfY1Q2YnFMeXlnSWlPZ3ZxN3ViMVp0RzhYVklfUThnZGI1NXNodE5HeG95Rk9vcXFXc0VRb04tM0xXQ2dvTjZYRThDU19OYWJMU2c5ZHZsZnV3MFlDcjE2bVFkQ3ZvSUNERXVCTDFzbng5SWo3dVhMbFFEclRESDJkRUtEZGpYaVFzVlBXY0RxTzBNLXBzMWp5OWhOdHBBRWRXQ3dtS2NVLWwxMTFlbmlPZzI3Y0VTaE04MTVjZHF6MVJrc19zOVBMbTZ3dXpETXJwaGJhRElPdHdZQms5OXhDMnJFTjNBcGVBMnpPZHc3NHYySVVaNWM4cW4wMTd6R2M4Ul9zMmhRN21HMVB5U2tvZW9KMk02NG9kUTA?oc=5",
-      "source": "Ouest-France",
-      "pubDate": "2026-12-01T12:44:55.000Z"
     }
   ]
 }
