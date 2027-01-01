@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2027-01-01T01:54:57.410Z",
-  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · 自由時報 · ETtoday · iThome · 科技橘報",
+  "updatedAt": "2027-01-01T04:44:36.305Z",
+  "source": "中央社 · 科技新報 · 健康醫療網 · 衛生福利部 · 食品藥物管理署 · ETtoday · iThome · 自由時報 · 科技橘報",
   "items": [
+    {
+      "title": "許新年新希望 柯文哲開酸：盼不再有總統府裡的賴醫師關心司法案",
+      "link": "https://www.ettoday.net/news/20270101/3298232.htm",
+      "source": "ETtoday",
+      "pubDate": "2027-01-01T03:09:00.000Z"
+    },
     {
       "title": "AI走進社區藥局！高通、華碩合作開發藥事AI 黃維德盼成藥師「第二雙眼睛」",
       "link": "https://ai.ltn.com.tw/article/breakingnews/5689567",
@@ -1819,12 +1825,6 @@
       "link": "https://newtalk.tw/news/view/2026-12-01/1074860",
       "source": "新頭殼",
       "pubDate": "2026-12-01T10:07:34.000Z"
-    },
-    {
-      "title": "實測史丹佛放射科 AI 判讀腹部 CT：重大錯誤逾六成，人類醫師零失誤",
-      "link": "https://technews.tw/2026/12/01/medical-ai-interpretation-lags-behind-humans/",
-      "source": "科技新報",
-      "pubDate": "2026-12-01T03:50:28.000Z"
     }
   ]
 }
