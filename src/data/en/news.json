@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T21:14:07.029Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · WIRED · NEJM AI · The Guardian · Healthcare Business Today",
+  "updatedAt": "2027-01-01T22:13:44.537Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · NEJM AI · TechCrunch · HIT Consultant · WIRED · The Guardian · Radiology Business · Healthcare Business Today",
   "items": [
     {
       "title": "CT scans on asymptomatic patients are not the best use of resources | Letter",
@@ -1735,18 +1735,6 @@
       "link": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
       "source": "MedCity News",
       "pubDate": "2026-12-01T23:08:55.000Z"
-    },
-    {
-      "title": "FDA clears 2 new AI tools for assessing chest CT scans",
-      "link": "https://radiologybusiness.com/topics/artificial-intelligence/fda-clears-2-new-ai-tools-assessing-chest-ct-scans",
-      "source": "Radiology Business",
-      "pubDate": "2026-12-01T22:07:38.000Z"
-    },
-    {
-      "title": "Why Health IT Investments Stall After Go-Live, and What Leading Systems Do Differently",
-      "link": "https://www.beckershospitalreview.com/healthcare-information-technology/why-health-it-investments-stall-after-go-live-and-what-leading-systems-do-differently/",
-      "source": "Becker's Hospital Review",
-      "pubDate": "2026-12-01T21:49:27.000Z"
     }
   ]
 }
