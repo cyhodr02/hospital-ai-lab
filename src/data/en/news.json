@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T22:13:44.537Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · NEJM AI · TechCrunch · HIT Consultant · WIRED · The Guardian · Radiology Business · Healthcare Business Today",
+  "updatedAt": "2027-01-01T23:10:34.377Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · TechCrunch · WIRED · NEJM AI · The Guardian · Healthcare Business Today",
   "items": [
     {
       "title": "CT scans on asymptomatic patients are not the best use of resources | Letter",
@@ -1729,12 +1729,6 @@
       "link": "https://medcitynews.com/2026/12/new-study-finds-human-radiologists-using-ai-are-more-accurate-than-those-not-using-ai-tools/",
       "source": "MedCity News",
       "pubDate": "2026-12-02T00:04:28.000Z"
-    },
-    {
-      "title": "Carrot Launches AI Agent to Support Pregnancy and Postpartum",
-      "link": "https://medcitynews.com/2026/12/carrot-launches-ai-agent-to-support-pregnancy-and-postpartum/",
-      "source": "MedCity News",
-      "pubDate": "2026-12-01T23:08:55.000Z"
     }
   ]
 }
