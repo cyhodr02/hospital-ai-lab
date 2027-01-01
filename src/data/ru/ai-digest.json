@@ -1,7 +1,31 @@
 {
-  "updatedAt": "2027-01-01T14:55:59.346Z",
+  "updatedAt": "2027-01-01T22:43:24.659Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "Claude делился секретами пользователей с посторонними — Anthropic призналась, что передавала данные подрядчику",
+      "link": "https://3dnews.ru/1153329/claude-delilsya-sekretami-polzovateley-s-postoronnimi-anthropic-peredavala-dannie-podryadchiku",
+      "source": "3DNews",
+      "pubDate": "2027-01-01T19:46:00.000Z"
+    },
+    {
+      "title": "С Новым годом! Ваши разговоры, возможно, теперь слушаем не только мы. Утечка данных Plaud AI",
+      "link": "https://habr.com/ru/articles/1127480/?utm_campaign=1127480&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2027-01-01T18:15:49.000Z"
+    },
+    {
+      "title": "Китай тоже задумался о рисках и регулировании ИИ",
+      "link": "https://3dnews.ru/1153328/kitay-toge-zadumalsya-o-riskah-i-regulirovanii-ii",
+      "source": "3DNews",
+      "pubDate": "2027-01-01T18:01:30.000Z"
+    },
+    {
+      "title": "Четыре месяца с LM Studio Bionic. Обзор ИИ-агента для локальных моделей",
+      "link": "https://habr.com/ru/articles/1127374/?utm_campaign=1127374&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2027-01-01T15:00:42.000Z"
+    },
     {
       "title": "43 билета по матану, или как я превратил Raspberry Pi в семейный сервер ИИ-агентов",
       "link": "https://habr.com/ru/articles/1127412/?utm_campaign=1127412&utm_source=habrahabr&utm_medium=rss",
@@ -1777,30 +1801,6 @@
       "link": "https://habr.com/ru/articles/1122048/?utm_campaign=1122048&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-18T13:19:10.000Z"
-    },
-    {
-      "title": "Россиянам перекрывают Claude, ChatGPT и другие сервисы. Под санкции попали шлюзы для оплаты подписок",
-      "link": "https://www.cnews.ru/news/top/2026-12-18_pod_sanktsii_es_popali_populyarnye",
-      "source": "CNews",
-      "pubDate": "2026-12-18T12:43:00.000Z"
-    },
-    {
-      "title": "Золотой ИИ-теленок на кладбище стартапов: проекты гибнут, а люди, патенты и модели остаются",
-      "link": "https://habr.com/ru/companies/ru_mts/articles/1118426/?utm_campaign=1118426&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-18T12:30:17.000Z"
-    },
-    {
-      "title": "Разработчики «Техэксперт» начали апробацию ИИ-сервиса для консультаций по нормативному регулированию",
-      "link": "https://www.cnews.ru/news/line/2026-12-18_razrabotchiki_tehekspert",
-      "source": "CNews",
-      "pubDate": "2026-12-18T11:39:00.000Z"
-    },
-    {
-      "title": "Узкое горлышко стало уже: что исследования 2026 года говорят о продуктивности разработчиков с ИИ",
-      "link": "https://habr.com/ru/companies/ibs/articles/1121954/?utm_campaign=1121954&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-18T11:36:03.000Z"
     }
   ]
 }
