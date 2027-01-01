@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:08:21.527Z",
+  "updatedAt": "2027-01-01T01:02:38.355Z",
   "items": [
     {
       "title": "신약 개발 초기 연구부터 글로벌 임상 3상까지 전주기 지원, '1조 원 메가펀드' 조성 가시화",
@@ -12,6 +12,13 @@
       "title": "2027년도 의료기기 글로벌 교육훈련 지원 사업(해외 의학회 연계 KOL 확산) 수행기관 모집 공고('27.1.29(금), 13시까지)",
       "link": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=10&no1=9999999998&linkId=48958679&menuId=MENU01108&maxIndex=00489585509998&minIndex=00489519469998&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=&continent=&country=",
       "source": "한국보건산업진흥원",
+      "summary": "",
+      "pubDate": "2026-12-30T15:00:00.000Z"
+    },
+    {
+      "title": "2027년 예방접종업무 위탁의료기관 예방접종비용 공고(제1차)",
+      "link": "https://www.kha.or.kr/kha_home/notice_list.do?mode=view&articleNo=47980",
+      "source": "대한병원협회",
       "summary": "",
       "pubDate": "2026-12-30T15:00:00.000Z"
     },
@@ -329,28 +336,6 @@
       "source": "보건복지부",
       "pubDate": "2026-12-02T02:19:00.000Z",
       "summary": ""
-    },
-    {
-      "title": "2026년 제약바이오산업단 지원 사업 위탁회계정산기관 모집 공고(재공고, ~12.7(월))",
-      "link": "https://www.khidi.or.kr/board/view?pageNum=1&rowCnt=10&no1=941&linkId=48953635&menuId=MENU01108&maxIndex=00489585509998&minIndex=00489519469998&schType=0&schText=&schStartDate=&schEndDate=&boardStyle=&categoryId=&continent=&country=",
-      "source": "한국보건산업진흥원",
-      "summary": "",
-      "pubDate": "2026-11-30T15:00:00.000Z"
-    },
-    {
-      "title": "의료기기안전정보 모니터링센터 지정 신청 안내",
-      "link": "https://www.kha.or.kr/kha_home/notice_list.do?mode=view&articleNo=47823",
-      "source": "대한병원협회",
-      "summary": "",
-      "pubDate": "2026-11-30T15:00:00.000Z"
-    },
-    {
-      "title": "제1기 3차 급성기 정신질환 집중치료병원 지정 공고",
-      "link": "https://www.mohw.go.kr/board.es?mid=a10503010100&bid=0003&list_no=1492727&act=view",
-      "source": "보건복지부",
-      "summary": "보건복지부 공고 제2026 &ndash; 931호 정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 제19조의2에 의거, 보건복지부 공고 제2026-622(2026.8.3.)와 관련하여 &lsquo;제1기 3차 급성기 정신질환 집중치료병원&rsquo; 지정 결과를 아래와 같이 공고합니다. 2026년 11월 30일 보건복지부장관",
-      "pubDate": "2026-11-30T08:17:00.000Z"
     }
-  ],
-  "source": "보건복지부"
+  ]
 }
