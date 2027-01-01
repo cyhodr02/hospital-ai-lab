@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T16:19:30.207Z",
-  "source": "Медвестник · Vademecum · Российская газета · CNews · Фармвестник",
+  "updatedAt": "2027-01-01T19:20:18.923Z",
+  "source": "Медвестник·Vademecum",
   "items": [
     {
       "title": "Умные бейджи записывают беседы с покупателями, а ИИ оценивает работу продавцов",
@@ -859,12 +859,6 @@
       "link": "https://ria.ru/20261202/vladivostok-2135358464.html",
       "source": "РИА Новости",
       "pubDate": "2026-12-02T00:10:55.000Z"
-    },
-    {
-      "title": "[Перевод] Я отдал управление домашней лабораторией ИИ‑агенту — и сам стал его помощником",
-      "link": "https://habr.com/ru/companies/otus/articles/1104714/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1104714",
-      "source": "Хабр",
-      "pubDate": "2026-12-01T18:45:55.000Z"
     }
   ]
 }
