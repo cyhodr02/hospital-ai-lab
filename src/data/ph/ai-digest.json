@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T04:43:38.676Z",
+  "updatedAt": "2027-01-01T06:41:28.550Z",
   "source": "Dugout Philippines · Investing.com · DZRH · BusinessWorld · Digicast Negros · Rappler · Manila Standard · JournalArta · hrsea.economictimes.indiatimes.com · The Manila Times · CXO Digitalpulse · Manila Bulletin",
   "items": [
     {
@@ -18,7 +18,7 @@
       "title": "Musk, Altman among AI bosses to face US Congress as Democrats seek regulation",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUlJDVmNvaXIzRXRDZE5rN3FNY1VJRzA4SjUzRTR5SXVCM0Zfbk5iMHNkcTd3VWNJd0IzRGlNYWtQNC1lUWJsbHB4YURBczJ4RW9uUVpaUkpfeThYSmYwdTVkemhISHFtSUt4UHFmWW4xTEo5ekFvR2ZCOWNEYnVkQ3I2YzBHem50Mk1aSnI0azZWNFlSSkNWVXYyaW93QnlsVWtaUzkxcW4?oc=5",
       "source": "DZRH",
-      "pubDate": "2026-12-29T23:54:17.000Z"
+      "pubDate": "2026-12-29T23:56:12.000Z"
     },
     {
       "title": "Salesforce taps Philippine enterprises for Filipino, Taglish AI agents",
@@ -243,15 +243,15 @@
       "pubDate": "2026-12-09T08:00:00.000Z"
     },
     {
-      "title": "Can Philippine firms turn AI into a competitive edge?",
-      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tVG4tX2F1cXNFMk5mUnlEaWdzUWRUQW52NzZrY2Z6N201SEtQanZUZVhUczRtSmxDanNQTEhsUUtTY2R4UlRjQ2FGaDBfNW90WGJsTWliWG5tNW5Zb0VabmFNR09jWUMwcjRWcUNXWVVvUmg5NVFBSVhtdFB1SzA?oc=5",
-      "source": "CoinGeek",
-      "pubDate": "2026-12-09T08:00:00.000Z"
-    },
-    {
       "title": "US Senate, House defense bills include major AI chip export control priorities",
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZDlCdlRzTkl2WlJwUjhWck1CT0RTSDF4ZHJHMFpZeXdObWxOQXF5NUR2Z3R4QzB5YzI1UlIwM3Rja1ZLSnRPRmxnWXFWVWd5R1ZIMlFPWEZ0QUk1THp0Ymk1SG5UNEhOUXlORTZBZng3NU5abWpzOHI1ejlndGR3YVlOVlFQbHJQZXE1Ry1LbzNpdU5kZ0hMRVBjRXJIVFdPTUhRSWQ1T2V2MjFKYlZZM3p5WXBXdUYxWnRjLdIBWkFVX3lxTE1PbDUwSlJrVkJWdnhxRG81VWI4NHBGeUhxeU1WN2xsckRKNmNxZjY5bnI2UUFoZEpwMlFzVUVfN1J6ektZUXprMHFiTlJqakVLVklZa2VWd3VDQQ?oc=5",
       "source": "MLex",
+      "pubDate": "2026-12-09T08:00:00.000Z"
+    },
+    {
+      "title": "Can Philippine firms turn AI into a competitive edge?",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9tVG4tX2F1cXNFMk5mUnlEaWdzUWRUQW52NzZrY2Z6N201SEtQanZUZVhUczRtSmxDanNQTEhsUUtTY2R4UlRjQ2FGaDBfNW90WGJsTWliWG5tNW5Zb0VabmFNR09jWUMwcjRWcUNXWVVvUmg5NVFBSVhtdFB1SzA?oc=5",
+      "source": "CoinGeek",
       "pubDate": "2026-12-09T08:00:00.000Z"
     },
     {
@@ -903,6 +903,12 @@
       "pubDate": "2026-11-14T08:00:00.000Z"
     },
     {
+      "title": "Marcos signs order creating national AI council, adopting governance framework",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYW8xLVFmYlcwMHFGelpvWVhyR2lXZjhmUjJJaERuZHN4cGRVY2RRaER0QWg5MlZxLWFvM2wtdV9Yeml3c2ZhU3QtRnRnUDdHMnZvdW91bE1GQ0ttSDlRVG93d1M2eU9MWERUMGpEYkhFd2J5NDZXVDFkNXFFX0ZnTjR1Z2I1Y1lSV0RoQnRoRWtHamNpRWVBcVlRUklid0F0YkREMVU4Z3Q1dw?oc=5",
+      "source": "DZRH",
+      "pubDate": "2026-11-14T08:00:00.000Z"
+    },
+    {
       "title": "No free rein for AI: Marcos orders framework for responsible tech use",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVHNCeHF2YlFQckhVRkJsdFpIa2EtcExaLXJWR1JRRUtqRDF3RUtMemNxb3RaZmFJZ2pXMzAxU3JOb2dIMnpqdm9Zczc0clJhTjdUNUU1NmszdjU5ZWJiQU5GWjBCaldCMk1xTExlMGJxVTZkSTgzRUp0VjI3aUVOZTdIcUZiLWF5dDZ6VkdJaENkTllCeTNlbg?oc=5",
       "source": "Politiko.com.ph",
@@ -924,12 +930,6 @@
       "title": "PBBM creates national council to oversee AI development, governance",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTkpSWmF2bE1mN3JyNWQ2VXVCNDRVQWozanV5aTJGbVpTMHQzNkJhYnF3NjBwVE1Zc1VTOXVxcTVibTNWZV9TUVJBNlN6d3RXd0xYSE5TTThmeVZxZUdnT3M4WnRZMFk2MDI1elB3eGQyVV9xM0RvQzhEY1cxM19rSUN0Zy1xdkxlMC03Q29XdWV0VHgyeTExQ1Nfa1BxQQ?oc=5",
       "source": "Philippine News Agency",
-      "pubDate": "2026-11-14T08:00:00.000Z"
-    },
-    {
-      "title": "Marcos signs order creating national AI council, adopting governance framework",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQYW8xLVFmYlcwMHFGelpvWVhyR2lXZjhmUjJJaERuZHN4cGRVY2RRaER0QWg5MlZxLWFvM2wtdV9Yeml3c2ZhU3QtRnRnUDdHMnZvdW91bE1GQ0ttSDlRVG93d1M2eU9MWERUMGpEYkhFd2J5NDZXVDFkNXFFX0ZnTjR1Z2I1Y1lSV0RoQnRoRWtHamNpRWVBcVlRUklid0F0YkREMVU4Z3Q1dw?oc=5",
-      "source": "DZRH",
       "pubDate": "2026-11-14T08:00:00.000Z"
     },
     {
@@ -1605,14 +1605,14 @@
       "pubDate": "2026-09-08T07:00:00.000Z"
     },
     {
-      "title": "WATCH: Gemma Baysic, OIC-director of the Department of Information and Communication Technology's (DICT) National ICT Planning, Policy and Standards Bureau, says the Philippines is seeking to be more than consumers of artificial intelligence (AI) technology but also aim to build, host, power, and support the AI ecosystem of the future under the new Philippines AI+ Infrastructure Masterplan (PAIIM) 2026 - 2033, during its launch at the Crowne Plaza Manila Galleria in Quezon City on Tuesday (Sept. 8, 2026). Baysic noted that the Philippines already has a strong AI policy foundation and is at par with Singapore and just behind Thailand, placing the country as 2nd best in the AI benchmark for ASEAN countries. | via Raymond Carl Dela Cruz",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZGpGR2pqU3pfa0ZGT3hvRUVMNlZ5LWR1TG0zbHYxa211TTFLU3libmEtdlUtVVNuNjBuYzJYSW1JWkZ3OVd2V0V4QVZWb2M4VzRnVUc5QUdMeHJlbHIwck1mQmY3VXR3UHMzNnBNODU4NndEUG5RMFhINkRZcVBnZkhiWDZCNHhnaXlrTF9kaGhhd3Bwc1FwQlotMUlsUzVTbk1hXzQ5Unl1d3hjdDBKOE5uU1RLYURCR0hpNVppeGZpNnlDdER3U2dCcm5ZOVp4dkd5ZA?oc=5",
+      "title": "Philippine News Agency. . WATCH: Gemma Baysic, OIC-director of the Department of Information and Communication Technology's (DICT) National ICT Planning, Policy and Standards Bureau, says the Philippines is seeking to be more than consumers of artificial intelligence (AI) technology but also aim to build, host, power, and support the AI ecosystem of the future under the new Philippines AI+ Infrastructure Masterplan (PAIIM) 2026 - 2033, during its launch at the Crowne Plaza Manila Galleria in Quezon City on Tuesday (Sept. 8, 2026). Baysic noted that the Philippines already has a strong AI policy foundation and is at par with Singapore and just behind Thailand, placing the country as 2nd best in the AI benchmark for ASEAN countries. | via Raymond Carl Dela Cruz",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV3NyRk5hb2lWNjBTdktZelJpdlpnUTlhYU1wOWI0WVFjNlQtdFV4dTBEVVdiNVlBZ1NmMFZoZXZibkc5SGs1MkJiejJmUzJlWmNaemxpODcxVmNGejFYY1FjSHA1UzNYMkJ1a25kcTNGcVlkRV9oYnd1al82TGdqZ3kxeHJVX1YyY2I4YVBOSQ?oc=5",
       "source": "Facebook",
       "pubDate": "2026-09-07T07:00:00.000Z"
     },
     {
-      "title": "Philippine News Agency. . WATCH: Gemma Baysic, OIC-director of the Department of Information and Communication Technology's (DICT) National ICT Planning, Policy and Standards Bureau, says the Philippines is seeking to be more than consumers of artificial intelligence (AI) technology but also aim to build, host, power, and support the AI ecosystem of the future under the new Philippines AI+ Infrastructure Masterplan (PAIIM) 2026 - 2033, during its launch at the Crowne Plaza Manila Galleria in Quezon City on Tuesday (Sept. 8, 2026). Baysic noted that the Philippines already has a strong AI policy foundation and is at par with Singapore and just behind Thailand, placing the country as 2nd best in the AI benchmark for ASEAN countries. | via Raymond Carl Dela Cruz",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNV3NyRk5hb2lWNjBTdktZelJpdlpnUTlhYU1wOWI0WVFjNlQtdFV4dTBEVVdiNVlBZ1NmMFZoZXZibkc5SGs1MkJiejJmUzJlWmNaemxpODcxVmNGejFYY1FjSHA1UzNYMkJ1a25kcTNGcVlkRV9oYnd1al82TGdqZ3kxeHJVX1YyY2I4YVBOSQ?oc=5",
+      "title": "WATCH: Gemma Baysic, OIC-director of the Department of Information and Communication Technology's (DICT) National ICT Planning, Policy and Standards Bureau, says the Philippines is seeking to be more than consumers of artificial intelligence (AI) technology but also aim to build, host, power, and support the AI ecosystem of the future under the new Philippines AI+ Infrastructure Masterplan (PAIIM) 2026 - 2033, during its launch at the Crowne Plaza Manila Galleria in Quezon City on Tuesday (Sept. 8, 2026). Baysic noted that the Philippines already has a strong AI policy foundation and is at par with Singapore and just behind Thailand, placing the country as 2nd best in the AI benchmark for ASEAN countries. | via Raymond Carl Dela Cruz",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZGpGR2pqU3pfa0ZGT3hvRUVMNlZ5LWR1TG0zbHYxa211TTFLU3libmEtdlUtVVNuNjBuYzJYSW1JWkZ3OVd2V0V4QVZWb2M4VzRnVUc5QUdMeHJlbHIwck1mQmY3VXR3UHMzNnBNODU4NndEUG5RMFhINkRZcVBnZkhiWDZCNHhnaXlrTF9kaGhhd3Bwc1FwQlotMUlsUzVTbk1hXzQ5Unl1d3hjdDBKOE5uU1RLYURCR0hpNVppeGZpNnlDdER3U2dCcm5ZOVp4dkd5ZA?oc=5",
       "source": "Facebook",
       "pubDate": "2026-09-07T07:00:00.000Z"
     },
@@ -1743,9 +1743,9 @@
       "pubDate": "2026-08-13T07:00:00.000Z"
     },
     {
-      "title": "PSAC urges whole-of-nation action to prepare Filipinos for the AI era",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMjJqSHZHYk5ES3lkaURFXzhzNzV1WkdTMnJMNWpLQWttSHlLTFRoSWpXMVNqR0JLNlFfRjdkWFNqcnBPQW82c05VVk9kRGNfOG1HaDY3NmlqYzBmc0hrUV9oOHd6NmlzdWlGbWFjSDlQN0FJVkFCZUNfUkNKcVF0U1U3MEZsTWNEMmVIWFNScU1JR0Nnb0dsaTY3N3g5WGRTS0RnY9IBsgFBVV95cUxQYWo4ME95SUluTzBhNzFLbVcxb1gxUFRZcmFyVzZnSlJEWnd2Rlh4bUxZY2NncXdZazd2Q2d4TU93eFhESmNvc3VpeUI2bXJKbWp4XzVQX285ZG9HeVVNLXlFTUVvTF9YUEdMcGZEay11c2phUVN5T3pjSzJtaV81RHRkNEFYNDM4ZGR4dDNQWTVnSGRTV3dGa2Y1RmF2QlZlUFZZSjVpRFdGQS1IUktOaXl3?oc=5",
-      "source": "SunStar Publishing Inc.",
+      "title": "PSAC Urges Whole-Of-Nation Action To Prepare Filipinos For The AI Era",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdGRLWUY3RFVzZnQ2ci1GNXR1YjUtUjNlMkNvWWM1TUgzZUZBUlJvYjlHdms0Z3FqT3B5MVdtM3g2MEl6bGduSjlhdWdTMFEtUW5ya2tBaDY2SFRaS2hnTGl0cTZNX2N0ZVl6WFZfdzY4TDJ6bjJEMURjLU1zVjVMbFVQTTV6blFBalZIbG9yUFVtb0hXaGdLYllpYUxsVTFnSU9sanRQY1NuQQ?oc=5",
+      "source": "Aboitiz Eyes",
       "pubDate": "2026-08-12T07:00:00.000Z"
     },
     {
