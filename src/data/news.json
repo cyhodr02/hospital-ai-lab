@@ -1,7 +1,19 @@
 {
-  "updatedAt": "2027-01-01T21:44:32.906Z",
+  "updatedAt": "2027-01-01T22:44:26.833Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea · 매일경제",
   "items": [
+    {
+      "title": "\"올해는 시험관 한번에\"…AI활용하는 '이 의사'[새해엔 부모로②]",
+      "link": "https://www.newsis.com/view/NISX20261231_0003931580",
+      "source": "뉴시스",
+      "pubDate": "2027-01-01T22:30:00.000Z"
+    },
+    {
+      "title": "\"새해 폐암 검진 확대 논의\"…'의료AI' 역할 주목",
+      "link": "https://www.newsis.com/view/NISX20261230_0003929029",
+      "source": "뉴시스",
+      "pubDate": "2027-01-01T22:01:00.000Z"
+    },
     {
       "title": "[신년사] 허양호 베스핀글로벌 대표 \"AI 성과 증명의 해...실행형 AX 파트너로\"",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=219097",
@@ -6387,18 +6399,6 @@
       "pubDate": "2026-12-10T14:56:41.000Z",
       "popular": true,
       "rank": 4
-    },
-    {
-      "title": "식약처, ‘긴급 도입 의료기기’ 안정 공급 체계 구축",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243507",
-      "source": "라포르시안",
-      "pubDate": "2026-12-10T14:50:00.000Z"
-    },
-    {
-      "title": "씨어스, 엣지케어와 AI 환자 모니터링 사업 협력…“요양병원 시장 공략”",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243501",
-      "source": "라포르시안",
-      "pubDate": "2026-12-10T14:37:46.000Z"
     }
   ]
 }
