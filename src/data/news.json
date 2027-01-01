@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T08:57:53.179Z",
+  "updatedAt": "2027-01-01T20:48:54.033Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea · 매일경제",
   "items": [
     {
@@ -18,7 +18,9 @@
       "title": "배시현 은평성모병원장 “지속가능한 경영과 AI 전환으로 미래 성장 열 것”",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020242",
       "source": "의학신문",
-      "pubDate": "2027-01-01T15:48:12.000Z"
+      "pubDate": "2027-01-01T15:48:12.000Z",
+      "popular": true,
+      "rank": 3
     },
     {
       "title": "오유경 식약처장 \"AI로 의약품 허가 단축 지원…필수약 국내 생산 기반 강화\"",
@@ -30,13 +32,17 @@
       "title": "정은경 장관 \"제약·바이오 R&D 투자 확대\"…의료AI·글로벌 진출 지원",
       "link": "https://www.kpanews.co.kr/news/articleView.html?idxno=552369",
       "source": "약사공론",
-      "pubDate": "2027-01-01T13:40:12.000Z"
+      "pubDate": "2027-01-01T13:40:12.000Z",
+      "popular": true,
+      "rank": 1
     },
     {
       "title": "앤트로픽, 이번엔 외부 업체에 클로드 대화 제목 전송...건강 상담까지 포함",
       "link": "https://www.aitimes.com/news/articleView.html?idxno=219082",
       "source": "AI타임스",
-      "pubDate": "2027-01-01T11:46:26.000Z"
+      "pubDate": "2027-01-01T11:46:26.000Z",
+      "popular": true,
+      "rank": 7
     },
     {
       "title": "약에 디지털 입힌 제약사들…새로운 성장 경쟁의 서막",
