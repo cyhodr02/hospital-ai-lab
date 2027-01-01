@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2026-12-31T14:58:21.010Z",
+  "updatedAt": "2027-01-01T14:55:59.346Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "43 билета по матану, или как я превратил Raspberry Pi в семейный сервер ИИ-агентов",
+      "link": "https://habr.com/ru/articles/1127412/?utm_campaign=1127412&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2027-01-01T11:59:26.000Z"
+    },
     {
       "title": "Эксперимент Microsoft: что будет, если «уволить» менеджера в команде ИИ-агентов?",
       "link": "https://habr.com/ru/articles/1127316/?utm_campaign=1127316&utm_source=habrahabr&utm_medium=rss",
@@ -1795,12 +1801,6 @@
       "link": "https://habr.com/ru/companies/ibs/articles/1121954/?utm_campaign=1121954&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-18T11:36:03.000Z"
-    },
-    {
-      "title": "Научный день AI Journey: что происходит на переднем крае исследований искусственного интеллекта",
-      "link": "https://habr.com/ru/specials/1121838/?utm_campaign=1121838&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-18T11:26:26.000Z"
     }
   ]
 }

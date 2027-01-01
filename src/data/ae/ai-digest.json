@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:55:35.009Z",
+  "updatedAt": "2027-01-01T14:57:19.199Z",
   "source": "Gulf Business·The National·Gulf News·Emirates 24|7·Khaleej Times·WAM·Arab News·Fast Company Middle East·Tahawul Tech·Zawya·Arabian Business·Tbreak UAE·Gulf Today",
   "items": [
     {
@@ -627,12 +627,6 @@
       "pubDate": "2026-12-14T13:04:40.000Z"
     },
     {
-      "title": "Kaspersky sees AI security risks rising as Middle East sales grow",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNV81ZXprQ0txWFBBUERISEFZaGczY25sUi1uT0NENnpKV1c1dWtZNWZQTC1VT1Z2MDE2dV91anppa08xM0JDM2ZZM0dOTm1wTW81Vl9FeFdidFE3YUxfWkdfbVZSeWpuOHN3ZVRYN1VTbERUZF9pUkFMSVRpMTVfREZMS1B3dWI4OGNiVnpKVHFNWlVDaHN4VFlkZkpuRlFpdUFyV1pZRDM4U0U?oc=5",
-      "source": "Gulf Business",
-      "pubDate": "2026-12-14T11:22:21.000Z"
-    },
-    {
       "title": "No visibility, no security: The new rules of agentic AI Petra Jenner from Splunk by Cisco at GITEX",
       "link": "https://www.tahawultech.com/features/no-visibility-no-security-the-new-rules-of-agentic-ai-petra-jenner-from-splunk-by-cisco-at-gitex/",
       "source": "Tahawul Tech",
@@ -643,6 +637,12 @@
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPTUVua2JKM0dOc1FYZ0h1ajBRbFJTWno2NmNLMEtwWUdZSDZTVS16a09kd0RCRDhjMjJadENyZmljSkk5NWFhTXZNR244QnQ0MFZGVFhtZU01Nm1zRGZ6UDM2ZEFuQUVpNGFQWThyMTBVY2I1TW5TY19UUllRQTlGVjA0eVdvRW9WWFgyNENEb1h2ZWxwOUZKdHZmMkJJb295Tkd0d1lPamc?oc=5",
       "source": "Fast Company Middle East",
       "pubDate": "2026-12-14T08:24:05.000Z"
+    },
+    {
+      "title": "Kaspersky sees AI security risks rising as Middle East sales grow",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNV81ZXprQ0txWFBBUERISEFZaGczY25sUi1uT0NENnpKV1c1dWtZNWZQTC1VT1Z2MDE2dV91anppa08xM0JDM2ZZM0dOTm1wTW81Vl9FeFdidFE3YUxfWkdfbVZSeWpuOHN3ZVRYN1VTbERUZF9pUkFMSVRpMTVfREZMS1B3dWI4OGNiVnpKVHFNWlVDaHN4VFlkZkpuRlFpdUFyV1pZRDM4U0U?oc=5",
+      "source": "Gulf Business",
+      "pubDate": "2026-12-14T08:00:00.000Z"
     },
     {
       "title": "Australian prime minister urges human control of AI amid wave of cyberattacks",
@@ -867,12 +867,6 @@
       "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
-      "title": "UAE residents to get free AI training for jobs, studies and running businesses",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDY3bFp2ZDU2UjFqTkdSeHUzY3FxVUQ1WGNXMEZacjNYTkJES3hWTjlxZHpmRzZrNVo5a2JEVWJobENkQ1c4bTVkaVcwVFFMNzFvbHJxUHZnTzV6c2ljc2RPaTliQ1JJbEY2ZFB5WjhMakNSVUo2bXB1U2duWF9jbm43TVdYVHBqVmFCMUVn0gGWAUFVX3lxTE9oVTRUbUtaUWpOczB6d0tfNnBvQzFLVWttQ0ViNlFiTm9zZ2ZPVmFEMy1GakhNbEdYLVRNSVkyTC1fa3djRHg5YjNUOVlnNWUwczZjb0hsSXdKU2ZYaWhqMFhvQlVOOXlUUGFQNjdONEJqOV9haURlMTY1bFZpSURTSENYT2hsYTZZTmVrUFpvTUI0WkhrQQ?oc=5",
-      "source": "Khaleej Times",
-      "pubDate": "2026-12-10T08:00:00.000Z"
-    },
-    {
       "title": "Dubai Police, HPE join forces to boost AI and cybersecurity",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZ2E3NV9jUThSTkJ3bXA4cmNCdnVYQk9JRzV4V3NaMGNUc2tjRjJYdzFqeU5XcnE5dlo3WVdhQmVaUHlKWGEwMlVvamtTbFZzc0ctQnU5VTVYUEJneTc3YkdxY29jdDZ5NU1RbTBWcDUwOTJkX1N2dUhzRGRzUGxOV3pVMWhFZ2JJRXdqZVVsSHRsd3p2VXI1bmthUGhFaHBEVGdv0gG2AUFVX3lxTFBuczNCeFNZS3FYN2l3UVRwVzdGZHd6UFZNcVNTdFlGM1U2MGlMTWhGbFFORFdUR25yU0N5aldCQnJQSlBjRnlRS2JsWHJLV0xKaFQyUXl6TUVhMnVHLTZYWDRjZWlyUlRqeHFOUnp2TDVnRG5uVFl2dEt5UW5hcHprMm5xeWVJQUY5RGtzV1ZXMWs5Ymd4eVNfYjlodkJ3VXo1YnFSZWUycVA1WGJPYjdVZFo4UWF3?oc=5",
       "source": "Gulf News",
@@ -882,6 +876,12 @@
       "title": "GDRFA Dubai, Dell join forces to boost AI and cybersecurity",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWWtEMFpHUjdqN1dzRjRHQ3J1ajJXSHM4ZWludTZHWlpaSkdMWTJZRVZhemFSc3VaWXBPM3h5eDFGQ3NsTVlXbHJXVGJYV3BKdjdXd0cyUmxGYl9Wb2Y4MU1aeGJldDZReUNqLXhFYzZmN3F0WjcxNS12YjRBVzR0bER1Nm51TWRjU2JBTVlrQl9fNzQ2b3h4MWREeXU1YWZPN0Ew0gG2AUFVX3lxTFB3V1g4SkdIc1ZIdWExOWNITEUxVS1KaEtpX0R5OGp1OHluVTJGMWtJVnp3bHYxZTVkVHZrbHFhclJSQ2VaTlBtU3hvYTVLbnBlVVAzS2VCV0hyT1ZpOW5ZSnJrTVVieHlPbVFaUTY4N19kd1dHUjJRX0JtWkpnUUVzMUhIVnRHTHpVdjZFcHhKMzByeVdoX2I5ZDc4S0JtM0N2bVdnTFZXV0s0RDNDX0l2MDdFQTBR?oc=5",
       "source": "Gulf News",
+      "pubDate": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "title": "UAE residents to get free AI training for jobs, studies and running businesses",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZDY3bFp2ZDU2UjFqTkdSeHUzY3FxVUQ1WGNXMEZacjNYTkJES3hWTjlxZHpmRzZrNVo5a2JEVWJobENkQ1c4bTVkaVcwVFFMNzFvbHJxUHZnTzV6c2ljc2RPaTliQ1JJbEY2ZFB5WjhMakNSVUo2bXB1U2duWF9jbm43TVdYVHBqVmFCMUVn0gGWAUFVX3lxTE9oVTRUbUtaUWpOczB6d0tfNnBvQzFLVWttQ0ViNlFiTm9zZ2ZPVmFEMy1GakhNbEdYLVRNSVkyTC1fa3djRHg5YjNUOVlnNWUwczZjb0hsSXdKU2ZYaWhqMFhvQlVOOXlUUGFQNjdONEJqOV9haURlMTY1bFZpSURTSENYT2hsYTZZTmVrUFpvTUI0WkhrQQ?oc=5",
+      "source": "Khaleej Times",
       "pubDate": "2026-12-10T08:00:00.000Z"
     },
     {
