@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T23:18:48.591Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · 20 Minutes · Ouest-France · Egora · Hospimedia · Libération · Europe 1 · Sud Ouest · France 24 · Le Parisien · Les Échos · franceinfo · Le Figaro",
+  "updatedAt": "2027-01-01T00:16:24.850Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Hospimedia · Egora · 20 Minutes · Ouest-France · Libération · Europe 1 · Sud Ouest · France 24 · Le Figaro · Le Parisien · franceinfo · Les Échos",
   "items": [
     {
       "title": "De l’IA et de la vie : découvrez notre sélection des livres du mois de décembre",
@@ -688,18 +688,6 @@
       "link": "https://www.ouest-france.fr/monde/canada/le-canada-cible-par-une-cyberattaque-menee-avec-laide-de-lintelligence-artificielle-163ba7ce-ed43-11f1-a017-cdc15e202018?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
       "source": "Ouest-France",
       "pubDate": "2026-12-01T05:06:03.000Z"
-    },
-    {
-      "title": "PulseLife obtient la certification dispositif médical de classe IIb, une première pour une IA française souveraine d’aide à la décision clinique",
-      "link": "https://dsih.fr/articles/6489/pulselife-obtient-la-certification-dispositif-medical-de-classe-iib-une-premiere-pour-une-ia-francaise-souveraine-daide-a-la-decision-clinique",
-      "source": "DSIH",
-      "pubDate": "2026-12-01T00:00:00.000Z"
-    },
-    {
-      "title": "IA en contexte de soins : mode d’emploi !",
-      "link": "https://dsih.fr/articles/6488/ia-en-contexte-de-soins-mode-demploi",
-      "source": "DSIH",
-      "pubDate": "2026-12-01T00:00:00.000Z"
     }
   ]
 }
