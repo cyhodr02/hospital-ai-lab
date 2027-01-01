@@ -7,6 +7,42 @@
   },
   "sections": [
     {
+      "heading": "TIP 44 — 把 Excel 表格交給 AI 之前，先把標題整理成「一列」",
+      "body": "合併儲存格和兩層標題，只有人看起來方便。",
+      "items": []
+    },
+    {
+      "heading": "好看的表格，AI 卻不好讀的時候",
+      "body": "會議用的表格裡，「門診」大格下面常分成「初診」「複診」，同一個單位名稱也會合併成一格。人一看就懂，但直接交給 AI，可能會弄錯哪個數字屬於哪個單位。推出 Excel 的 Microsoft 在說明中指出，Excel 裡的 AI「Copilot」最適合處理這樣的資料：只有一列標題、每一欄只放一種內容、沒有夾雜合併儲存格。這是針對 Copilot 的說明，用在其他 AI 服務上是本站的應用。",
+      "items": []
+    },
+    {
+      "heading": "做法：先另存一份，只改三個地方",
+      "body": "原始檔保留不動，在副本上修改。第一，把標題併成一列，例如「門診 初診」。第二，取消合併儲存格，把單位名稱填進每一列。第三，刪掉中間的空白列和小計列。小計這一項是本站補充的，因為留著可能會被重複加總。整理好之後，先別急著分析，請 AI 確認有沒有讀對。這是依工作情境擬的範例。",
+      "items": [
+        "分析這份表格之前，請先確認。請依序列出所有欄位標題，並告訴我扣掉標題列後有幾列資料。如果有重複或空白的標題，或同一欄混了日期和文字，也請一併列出。等我回覆「正確」之後，再開始分析。"
+      ]
+    },
+    {
+      "heading": "再記一件事：欄位標題不要重複",
+      "body": "Microsoft 的樞紐分析表說明也有類似建議：標題只用一列，不重複也不留白；不要有空白列或空白欄；同一欄不要混用日期和文字。如果「件數」出現兩次，可以寫成「1 月件數」「2 月件數」。",
+      "items": []
+    },
+    {
+      "heading": "需要留意的地方",
+      "body": "表格整理好了，AI 仍可能讀錯或加錯數字。請把 AI 回答的列數和 Excel 的實際列數對一次，合計也用 Excel 再算一遍。病人姓名、病歷號、聯絡方式等欄位，請先從副本中刪除。工作檔案能不能上傳到 AI 服務，請先確認院內的資訊安全規範。",
+      "items": []
+    },
+    {
+      "heading": "出處",
+      "body": "",
+      "items": [
+        "Microsoft 支援「Microsoft Copilot in Excel: A tutorial for screen reader users」（英文） https://support.microsoft.com/en-us/accessibility/copilot/copilot-with-excel-tutorial-for-screen-reader-users",
+        "Microsoft 支援「Create a PivotTable to analyze worksheet data」（英文） https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+        "出處確認日期：2027年1月2日"
+      ]
+    },
+    {
       "heading": "TIP 43 — 傳送對話分享連結前，先確認「誰看得到」",
       "body": "公開連結，只要拿到網址的人都看得到。",
       "items": []

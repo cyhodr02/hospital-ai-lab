@@ -7,6 +7,42 @@
   },
   "sections": [
     {
+      "heading": "TIP 44 — Sebelum memberi tabel Excel ke AI, rapikan judul kolom menjadi satu baris",
+      "body": "Sel gabungan dan judul dua tingkat hanya nyaman bagi mata manusia.",
+      "items": []
+    },
+    {
+      "heading": "Saat tabel yang rapi justru menyulitkan AI",
+      "body": "Pada tabel laporan, di bawah sel besar 'Rawat jalan' sering ada 'pasien baru' dan 'pasien lama', sedangkan nama unit digabung untuk beberapa baris. Orang langsung paham, tetapi AI bisa keliru menentukan angka itu milik unit mana. Microsoft, pembuat Excel, menjelaskan bahwa Copilot, AI di dalam Excel, bekerja paling baik dengan tabel yang judulnya satu baris, setiap kolomnya berisi satu jenis data, dan tidak memuat sel gabungan. Penjelasan itu tentang Copilot; memakainya untuk layanan AI lain adalah penerapan dari kami.",
+      "items": []
+    },
+    {
+      "heading": "Solusinya: buat salinan, lalu perbaiki tiga hal",
+      "body": "Biarkan berkas asli dan kerjakan di salinan. Pertama, jadikan judul satu baris, misalnya 'Rawat jalan pasien baru'. Kedua, lepaskan sel gabungan dan isi nama unit di setiap baris. Ketiga, hapus baris kosong dan baris subtotal. Soal subtotal adalah tambahan dari kami, karena angkanya bisa terjumlah dua kali. Setelah itu, tanyakan dulu apakah AI membaca tabelnya dengan benar. Ini contoh yang disusun untuk kebutuhan kerja.",
+      "items": [
+        "Sebelum menganalisis tabel ini, periksa dulu. Tuliskan semua judul kolom secara berurutan dan sebutkan ada berapa baris data tanpa baris judul. Sebutkan juga judul yang sama atau kosong, serta kolom yang mencampur tanggal dan teks. Mulailah analisis hanya setelah saya menyatakan sudah benar."
+      ]
+    },
+    {
+      "heading": "Satu hal lagi: judul kolom jangan kembar",
+      "body": "Panduan PivotTable dari Microsoft menyarankan hal serupa: satu baris judul yang unik dan tidak kosong, tanpa baris atau kolom kosong, dan tidak mencampur tanggal dengan teks dalam satu kolom. Jika judul 'Jumlah' muncul dua kali, tulis 'Jumlah Januari' dan 'Jumlah Februari'.",
+      "items": []
+    },
+    {
+      "heading": "Hal yang perlu diketahui",
+      "body": "Meski tabel sudah rapi, AI tetap bisa salah membaca atau menjumlahkan angka. Cocokkan jumlah baris yang disebut AI dengan Excel, lalu hitung ulang totalnya di Excel. Hapus lebih dulu kolom nama pasien, nomor rekam medis, dan kontak dari salinan. Periksa aturan keamanan informasi rumah sakit Anda sebelum mengunggah berkas kerja ke layanan AI.",
+      "items": []
+    },
+    {
+      "heading": "Sumber",
+      "body": "",
+      "items": [
+        "Dukungan Microsoft, 'Microsoft Copilot in Excel: A tutorial for screen reader users' (bahasa Inggris) https://support.microsoft.com/en-us/accessibility/copilot/copilot-with-excel-tutorial-for-screen-reader-users",
+        "Dukungan Microsoft, 'Create a PivotTable to analyze worksheet data' (bahasa Inggris) https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data",
+        "Tanggal pemeriksaan sumber: 2 Januari 2027"
+      ]
+    },
+    {
       "heading": "TIP 43 — Sebelum mengirim tautan obrolan, pastikan dulu siapa yang bisa melihatnya",
       "body": "Tautan publik bisa dibuka siapa pun yang memiliki alamatnya.",
       "items": []

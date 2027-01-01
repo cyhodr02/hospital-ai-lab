@@ -3177,4 +3177,96 @@ export const tips: Tip[] = [
       },
     ],
   },
+  {
+    no: 44,
+    title: '엑셀 표를 AI에 주기 전에, “제목 줄은 한 줄”로 정리하세요',
+    hook: '병합된 칸과 두 줄짜리 제목은 사람 눈에만 편합니다. 세 가지만 고쳐 보세요',
+    fullTitle: '엑셀 표를 AI에게 분석시키기 전에 제목 줄, 병합된 칸, 빈 줄을 정리하는 방법',
+    groups: [],
+    story: [
+      {
+        heading: '보기 좋은 표가 AI에게는 어려울 때',
+        paragraphs: [
+          '결재용으로 만든 표에는 “외래”라는 큰 칸 아래 “초진, 재진”이 나뉘어 있고, 같은 부서 이름은 한 칸으로 합쳐져 있습니다. 사람은 한눈에 알아보지만, 이 표를 그대로 AI에 올리면 어느 숫자가 어느 부서 것인지 엇갈릴 수 있습니다.',
+          '엑셀을 만든 Microsoft의 안내 문서는 엑셀 속 AI인 Copilot이 잘 다루는 표를 이렇게 설명합니다. 제목 줄이 한 줄이고, 한 열에는 한 종류의 내용만 있고, 병합된 칸이 섞여 있지 않은 표입니다. 이 설명은 Copilot을 두고 한 것이며, 다른 AI에 표를 줄 때도 같은 방법을 쓰는 것은 저희가 응용한 것입니다.',
+        ],
+      },
+      {
+        heading: '해법: 사본을 만들어 세 가지만 고치기',
+        paragraphs: [
+          '원본은 그대로 두고 사본에서 고칩니다. 첫째, 제목을 한 줄로 합칩니다. “외래” 아래 “초진”은 “외래 초진”으로 적습니다. 둘째, 병합된 칸을 풀고 빈칸마다 부서 이름을 채웁니다. 셋째, 중간의 빈 줄과 소계 줄을 지웁니다. 소계가 남아 있으면 합계를 낼 때 두 번 더해질 수 있어 저희가 덧붙인 항목입니다.',
+          '정리한 표를 준 뒤에는 바로 분석을 시키지 말고, 표를 제대로 읽었는지부터 물어보세요. 업무에 맞춰 만든 예시입니다.',
+        ],
+        copy: '이 표를 분석하기 전에 먼저 확인해 주세요. 열 제목을 순서대로 모두 적고, 제목 줄을 뺀 자료가 몇 줄인지 알려 주세요. 제목이 겹치거나 비어 있는 열, 한 열에 날짜와 글자가 섞인 곳이 있으면 함께 적어 주세요. 제가 맞다고 하면 그때 분석을 시작해 주세요.',
+      },
+      {
+        heading: '한 가지만 더: 열 제목은 서로 다르게',
+        paragraphs: [
+          'Microsoft의 피벗 테이블 안내 문서도 비슷한 정리를 권합니다. 열 제목은 겹치지 않고 비어 있지 않게 한 줄로 두고, 빈 줄이나 빈 열을 없애고, 한 열에 날짜와 글자를 섞지 말라고 합니다. “건수”라는 제목이 두 번 나온다면 “1월 건수”, “2월 건수”처럼 나눠 적으면 됩니다. 이렇게 정리한 표는 AI를 쓰지 않을 때도 쓸모가 있습니다.',
+        ],
+      },
+      {
+        heading: '꼭 알아 둘 점',
+        paragraphs: [
+          '표를 정리해도 AI가 숫자를 잘못 읽거나 잘못 더할 수 있습니다. AI가 말한 줄 수를 엑셀의 실제 줄 수와 맞춰 보고, 합계는 엑셀로 한 번 더 확인하세요.',
+          '환자 이름, 등록번호, 연락처가 든 열은 사본에서 먼저 지우세요. 업무용 파일을 AI 서비스에 올려도 되는지는 병원의 정보보호 지침으로 확인하세요.',
+        ],
+      },
+    ],
+    sources: [
+      { label: 'Microsoft 지원, Microsoft Copilot in Excel: A tutorial for screen reader users (영어)', url: 'https://support.microsoft.com/en-us/accessibility/copilot/copilot-with-excel-tutorial-for-screen-reader-users' },
+      { label: 'Microsoft 지원, Create a PivotTable to analyze worksheet data (영어)', url: 'https://support.microsoft.com/en-us/excel/get-started/create-a-pivottable-to-analyze-worksheet-data' },
+    ],
+    checked: '2027-01-02',
+    webtoon: [
+      {
+        caption: '결재용 표를 그대로 AI에 올린 날(꾸며 낸 상황)',
+        lines: [{ who: 'staff', text: '부서별로 정리해 줘!' }],
+        scene: { staff: 'ask', bot: 'ready', prop: 'upload' },
+      },
+      {
+        lines: [
+          { who: 'bot', text: '다 했어요! 그런데 이름 없는 부서가 여럿 있네요?' },
+          { who: 'staff', text: '그건 칸을 합쳐 둔 건데!' },
+        ],
+        scene: { staff: 'surprised', bot: 'proud', prop: 'table' },
+      },
+      {
+        caption: 'Microsoft(엑셀을 만든 회사)의 안내: Copilot은 제목 줄이 한 줄이고 병합된 칸이 섞이지 않은 표를 잘 다룹니다.',
+        lines: [{ who: 'staff', text: '내 눈에만 편한 표였구나.' }],
+        scene: { staff: 'think', bot: 'unsure', prop: 'magnify' },
+      },
+      {
+        caption: '사본에서 세 가지만 고칩니다. 제목은 한 줄로, 병합된 칸은 풀고, 빈 줄과 소계 줄은 지우기.',
+        lines: [{ who: 'staff', text: '원본은 그대로 두고!' }],
+        scene: { staff: 'firm', bot: 'ready', prop: 'steps' },
+      },
+      {
+        caption: '분석보다 먼저, 표를 제대로 읽었는지 물어봅니다.',
+        lines: [{ who: 'staff', text: '확인부터 부탁해!' }],
+        scene: { staff: 'firm', bot: 'honest', prop: 'typing' },
+        copyFrom: 1,
+      },
+      {
+        caption: '이런 답을 기대할 수 있습니다(꾸며 낸 예시)',
+        lines: [{ who: 'bot', text: '열은 5개, 자료는 48줄입니다. 건수라는 제목이 두 번 나옵니다.' }],
+        scene: { staff: 'happy', bot: 'honest', prop: 'checklist' },
+      },
+      {
+        caption: '겹치는 제목은 “1월 건수”, “2월 건수”처럼 나눠 적습니다.',
+        lines: [{ who: 'staff', text: '이름표를 다르게!' }],
+        scene: { staff: 'happy', bot: 'ready', prop: 'tags' },
+      },
+      {
+        caption: '표를 정리해도 AI가 숫자를 잘못 읽을 수 있습니다.',
+        lines: [{ who: 'staff', text: '줄 수와 합계는 엑셀로 확인!' }],
+        scene: { staff: 'firm', prop: 'magnify' },
+      },
+      {
+        caption: '환자 이름, 등록번호, 연락처가 든 열은 먼저 지우세요.',
+        lines: [{ who: 'staff', text: '병원의 정보보호 지침부터 확인!' }],
+        scene: { staff: 'firm', prop: 'lock' },
+      },
+    ],
+  },
 ];
