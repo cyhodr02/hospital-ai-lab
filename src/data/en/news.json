@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2027-01-01T15:27:39.987Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · Radiology Business · NEJM AI · WIRED · The Guardian · Healthcare Business Today",
+  "updatedAt": "2027-01-01T16:26:17.807Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · TechCrunch · NEJM AI · WIRED · The Guardian · Radiology Business · Healthcare Business Today",
   "items": [
+    {
+      "title": "CT scans on asymptomatic patients are not the best use of resources | Letter",
+      "link": "https://www.theguardian.com/science/2027/jan/01/ct-scans-on-asymptomatic-patients-are-not-the-best-use-of-resources",
+      "source": "The Guardian",
+      "pubDate": "2027-01-01T16:13:51.000Z"
+    },
     {
       "title": "Man-made viruses, weight-loss jabs and AI diagnostics – my health predictions for 2027 | Devi Sridhar",
       "link": "https://www.theguardian.com/commentisfree/2027/jan/01/man-made-viruses-wight-loss-jabs-ai-diagnostics-health-predictions-2027",
@@ -1753,18 +1759,6 @@
       "link": "https://hitconsultant.net/2026/12/01/rural-hospital-first-ai-project-should-be-simple-niki-panich/",
       "source": "HIT Consultant",
       "pubDate": "2026-12-01T17:58:09.000Z"
-    },
-    {
-      "title": "Elation Health Fall 2026 Primary Care AI Survey: 75% Use AI Daily and See It as Necessary for Practice Sustainability",
-      "link": "https://hitconsultant.net/2026/12/01/elation-health-fall-2026-primary-care-ai-survey-time-kept-clinician-control/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-12-01T16:10:00.000Z"
-    },
-    {
-      "title": "Carrot Launches ‘Good Answers’ AI Agent for Women’s Health: Evidence-Graded Maternal Guidance Starting with Pregnancy and Postpartum",
-      "link": "https://hitconsultant.net/2026/12/01/carrot-launches-good-answers-ai-agent-pregnancy-postpartum-evidence/",
-      "source": "HIT Consultant",
-      "pubDate": "2026-12-01T15:30:00.000Z"
     }
   ]
 }
