@@ -238,5 +238,12 @@
     "sources": [
       "https://www.mdpi.com/2227-9032/14/20/3549"
     ]
+  },
+  {
+    "question": "厚労省の外国人向け多言語説明資料は、病院で必ず使わなければいけませんか？",
+    "answer": "いいえ。厚生労働省のページは、実際の使用を強制するものではなく、各医療機関の責任で使うよう案内しています。英語、中国語、ベトナム語など13言語で作成されているので、院内の説明文をAIに訳させる前に、同じ内容の資料がないか確認し、保存している版が古くないかもあわせて見直してください。",
+    "sources": [
+      "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kokusai/setsumei-ml.html"
+    ]
   }
 ]

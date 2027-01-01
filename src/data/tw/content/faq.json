@@ -220,5 +220,13 @@
     "sources": [
       "https://www.mohw.gov.tw/cp-16-88931-1.html"
     ]
+  },
+  {
+    "id": "jiankangshu-cuijiao-tongzhi-bianbie",
+    "question": "病人問健保署會不會用簡訊或電子郵件催繳，櫃檯怎麼回答？",
+    "answer": "健保署說明，催繳及退還費用會以蓋有印信的公文或 111 政府專屬短碼簡訊通知；電子郵件寄件信箱為 @nhi.gov.tw，並採數位簽章。櫃檯可以請病人先不要點連結或轉帳，改撥官方電話查證，不要自行判定某一則訊息的真偽。",
+    "sources": [
+      "https://www.mohw.gov.tw/cp-16-88961-1.html"
+    ]
   }
 ]

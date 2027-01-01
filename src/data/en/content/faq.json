@@ -214,5 +214,12 @@
       "https://www.ecfr.gov/current/title-45/section-164.306",
       "https://www.ecfr.gov/current/title-45/section-164.308"
     ]
+  },
+  {
+    "question": "Does a person need to check AI translations of patient documents?",
+    "answer": "In certain cases, yes. Under 45 CFR 92.201(c)(3), when a covered entity uses machine translation for text that is critical to rights, benefits or meaningful access, where accuracy is essential, or where the source is complex or technical, a qualified human translator must review it. Ask your compliance staff how this applies to your documents; this is general information, not legal advice.",
+    "sources": [
+      "https://www.ecfr.gov/current/title-45/section-92.201"
+    ]
   }
 ]
