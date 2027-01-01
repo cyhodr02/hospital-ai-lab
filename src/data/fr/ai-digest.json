@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T15:00:47.808Z",
-  "source": "franceinfo·Le Monde·ZDNet France·Les Échos·Numerama·La Croix·Le Figaro·Ouest-France·Sciences et Avenir·Challenges·La Tribune·France 24·Sud Ouest·Libération·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Europe 1·Public Sénat",
+  "updatedAt": "2027-01-01T10:56:54.875Z",
+  "source": "franceinfo·Le Monde·ZDNet France·Les Échos·Numerama·La Croix·Le Figaro·Ouest-France·Sciences et Avenir·Challenges·La Tribune·Sud Ouest·France 24·Libération·DSIH·Silicon.fr·20 Minutes·Le Parisien·CNIL·Les Numériques·Europe 1·Public Sénat",
   "items": [
     {
       "title": "\"J'ai vu des gens s'effondrer en pleurs\"&#xA0;: des salari&#xE9;s d&#xE9;noncent un management brutal &#xE0; l'Unesco",
@@ -189,12 +189,6 @@
       "pubDate": "2026-12-23T12:30:11.000Z"
     },
     {
-      "title": "Cybersécurité : les grandes craintes du secteur face aux progrès de l'IA",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZmo5OFlvTElWSU1ENUdNdC1PeEVzV19ranZWOUg4UDlaSDQxSmdmMGlKYks0OUNjTmZpcWlSeXVaeURtR0pybjlKQ0JDOVAyTjRGTy1tMm8zbUZDME5YNXRDeHh0VDc0STVDV19qOGp6ZElneFpDWEVZMkQ4OG9kS3pvLVBhWjJLdDhrZ2VyWVFzXzhUZXdjR3VITHdSWWtQeVk1VkNXU3hjRGQ0am5lTkg3eXVBazBJWjBYNzFlbDVobjlPS2d6V3h3U0dQWnJWN1Vtbg?oc=5",
-      "source": "France 24",
-      "pubDate": "2026-12-23T10:01:47.000Z"
-    },
-    {
       "title": "Cybersécurité : quelles sont les grandes craintes du secteur face aux progrès de l’intelligence artificielle ?",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNbS16REVCUHFvOGx5b0xaeldYbmhabE5Rc1NLeTl0RUpBYy1yZGFOcENJM3RkYjhsb25lWm5jWFM3NUJKamw5dDJ0ZjBCLWpMVzJaSGVuN0pvbVdPR1hZMnNSRHBoM1VfUDNpMm5pMXl5dEZVNWI1M0pjWmpZZ2daYlgtYloxa3Yxa3BqRm5ra2diaC14a2JIeUlhaGpBam03QnE3MGtJUGRwblV6OEVFMU9sclJTaGQzbEhRemtTVUY1dC1RMjF4TnRWQTVfYjdNc295LTMwRkJrR0pvMG5aQ3NNcXI0T25SaE14RWdMZ3gxLXYxUl94OTR3?oc=5",
       "source": "Sud Ouest",
@@ -205,6 +199,12 @@
       "link": "https://www.zdnet.fr/actualites/zd-tech-google-et-openai-perdent-leurs-experts-securite-devez-vous-vous-inquieter-510786.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-23T08:12:34.000Z"
+    },
+    {
+      "title": "Cybersécurité : les grandes craintes du secteur face aux progrès de l'IA",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZmo5OFlvTElWSU1ENUdNdC1PeEVzV19ranZWOUg4UDlaSDQxSmdmMGlKYks0OUNjTmZpcWlSeXVaeURtR0pybjlKQ0JDOVAyTjRGTy1tMm8zbUZDME5YNXRDeHh0VDc0STVDV19qOGp6ZElneFpDWEVZMkQ4OG9kS3pvLVBhWjJLdDhrZ2VyWVFzXzhUZXdjR3VITHdSWWtQeVk1VkNXU3hjRGQ0am5lTkg3eXVBazBJWjBYNzFlbDVobjlPS2d6V3h3U0dQWnJWN1Vtbg?oc=5",
+      "source": "France 24",
+      "pubDate": "2026-12-23T08:00:00.000Z"
     },
     {
       "title": "IA souveraine : Cohere absorbe Aleph Alpha mais reste flou sur le maintien des modèles allemands et SecNumCloud",
