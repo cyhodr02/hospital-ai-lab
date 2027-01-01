@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T22:21:27.647Z",
+  "updatedAt": "2027-01-01T04:42:47.664Z",
   "source": "CBnews・厚生労働省・デジタル庁 · ITmedia · CBnews · GIGAZINE · デジタル庁 · 日経クロステック · 厚生労働省",
   "items": [
     {
@@ -105,6 +105,13 @@
       "pubDate": "2026-12-24T20:00:00.000Z"
     },
     {
+      "title": "入院時食費据え置き「本来引き上げるべき」 中医協-医療DX関連加算はアップ、サイバー攻撃も視野に",
+      "link": "https://www.cbnews.jp/news/entry/20261224153900",
+      "source": "CBnews",
+      "pubDate": "2026-12-24T07:30:00.000Z",
+      "tier": "B"
+    },
+    {
       "title": "AI時代における自動運転車の社会的ルールの在り方検討サブワーキンググループ（第7回）の議事録を掲載しました",
       "link": "https://www.digital.go.jp/councils/mobility-subworking-group/381811c5-6db7-4cca-82d9-58b059286d5e",
       "source": "デジタル庁",
@@ -141,6 +148,20 @@
       "pubDate": "2026-12-22T10:41:16.000Z"
     },
     {
+      "title": "機器での働き方改革支援延長せず 与党税制大綱-事業税優遇は経営データで検証へ",
+      "link": "https://www.cbnews.jp/news/entry/20261222174316",
+      "source": "CBnews",
+      "pubDate": "2026-12-22T08:55:00.000Z",
+      "tier": "B"
+    },
+    {
+      "title": "院内感染対策サーベイランス システム再開-厚労省",
+      "link": "https://www.cbnews.jp/news/entry/20261222164646",
+      "source": "CBnews",
+      "pubDate": "2026-12-22T08:42:00.000Z",
+      "tier": "B"
+    },
+    {
       "title": "AI発展のストーリーは順調に進むのか…AIの爆発的進化が仕事や社会にもたらす希望と現実 | ビジネス | 東洋経済オンライン",
       "link": "https://toyokeizai.net/articles/-/967365?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "source": "東洋経済オンライン",
@@ -151,6 +172,13 @@
       "link": "https://www.mhlw.go.jp/stf/newpage_78212.html",
       "source": "厚生労働省",
       "pubDate": "2026-12-22T01:40:00.000Z"
+    },
+    {
+      "title": "医療研修の受講情報漏えいか 委託業者に不正アクセス-都が不審メールへの注意呼びかけ",
+      "link": "https://www.cbnews.jp/news/entry/20261221153613",
+      "source": "CBnews",
+      "pubDate": "2026-12-21T08:00:00.000Z",
+      "tier": "B"
     },
     {
       "title": "医行為をAIで補助、推進策の検討に年度内着手-規制改革会議が意見書",
@@ -193,6 +221,13 @@
       "link": "https://www.cbnews.jp/news/entry/20261217165442",
       "source": "CBnews",
       "pubDate": "2026-12-17T08:20:00.000Z"
+    },
+    {
+      "title": "医療法人の損益率0.9％の赤字、25年度決算-0.3ポイント改善、福祉医療機構調べ",
+      "link": "https://www.cbnews.jp/news/entry/20261217094416",
+      "source": "CBnews",
+      "pubDate": "2026-12-17T01:04:00.000Z",
+      "tier": "B"
     },
     {
       "title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
@@ -265,6 +300,13 @@
       "link": "https://toyokeizai.net/articles/-/966872?utm_source=rss&utm_medium=http&utm_campaign=link_back",
       "source": "東洋経済オンライン",
       "pubDate": "2026-12-14T21:30:00.000Z"
+    },
+    {
+      "title": "国立大病院のサイバーセキュリティー、学内ネット盲点も-佐賀大が事例共有 国立大学病院長会議で",
+      "link": "https://www.cbnews.jp/news/entry/20261214171939",
+      "source": "CBnews",
+      "pubDate": "2026-12-14T09:00:00.000Z",
+      "tier": "B"
     },
     {
       "title": "AIが日常タスクにどれだけ役立つかを測定するベンチマーク「PSIVal」をMetaが発表、数年にわたって持続するタスクでの性能を測定可能",
