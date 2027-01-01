@@ -221,5 +221,12 @@
     "sources": [
       "https://www.ecfr.gov/current/title-45/section-92.201"
     ]
+  },
+  {
+    "question": "If a patient asks us to keep their information out of an AI tool, does HIPAA make us agree?",
+    "answer": "Not in general. Under 45 CFR 164.522(a), a covered entity must permit a person to request restrictions on certain uses and disclosures, but it is usually not required to agree. One exception covers certain disclosures to a health plan when someone other than the plan has paid for the service in full. If you do agree, the restriction generally has to be honored and documented, so decide who may say yes and where it is recorded. State law may add more; this is general information, not legal advice.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/CFR-2025-title45-vol2/xml/CFR-2025-title45-vol2-sec164-522.xml"
+    ]
   }
 ]

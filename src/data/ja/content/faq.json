@@ -245,5 +245,12 @@
     "sources": [
       "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kokusai/setsumei-ml.html"
     ]
+  },
+  {
+    "question": "録音サービスの事故で会社からメールが来なければ、影響はなかったと考えてよいですか？",
+    "answer": "そうとは限りません。AIボイスレコーダーのPlaudは2026年12月31日付のお知らせで、メールは段階的に送っており、届いていないことだけでは影響の有無を判断できないと説明しています。利用した職員には迷惑メールのフォルダーも確かめてもらい、メールのリンクではなく公式ページを自分で開いて続報を見てください。患者さんの話を録音していた場合は、連絡を待たずに院内の個人情報の担当者へ相談します。",
+    "sources": [
+      "https://security.plaud.ai/notice/ja"
+    ]
   }
 ]

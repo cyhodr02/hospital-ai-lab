@@ -229,5 +229,13 @@
     "sources": [
       "https://setneg.go.id/baca/index/inilah_skb_3_menteri_libur_nasional_dan_cuti_bersama_2027"
     ]
+  },
+  {
+    "id": "wawancara-perawat-ai-bukti-beban",
+    "question": "Apakah wawancara dengan 34 perawat cukup untuk menyimpulkan AI menambah beban kerja di RS kami?",
+    "answer": "Belum cukup. Penelitian di JMIR Nursing tahun 2026 itu menggali pengalaman perawat di Tiongkok yang aktif memakai AI klinis. Hasilnya berguna untuk menyusun pertanyaan, misalnya apakah ada kerja pemeriksaan tambahan, tetapi tidak mengukur menit kerja. Untuk rumah sakit Anda, catat selama satu minggu waktu membuat, memeriksa, dan memperbaiki hasil AI pada satu jenis tugas, tanpa menulis data pasien.",
+    "sources": [
+      "https://europepmc.org/articles/PMC13632912"
+    ]
   }
 ]
