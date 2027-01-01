@@ -1,9 +1,13 @@
 {
-  "checkedAt": "2026-12-31T19:27:37.276Z",
-  "total": 132,
-  "ok": 126,
-  "unknown": 1,
+  "checkedAt": "2027-01-01T19:28:32.879Z",
+  "total": 134,
+  "ok": 127,
+  "unknown": 2,
   "unknownList": [
+    {
+      "url": "https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=L0020021&flno=71",
+      "status": 0
+    },
     {
       "url": "https://www.nhi.gov.tw/ch/cp-5136-dd11f-2947-1.html",
       "status": 403
@@ -11,14 +15,14 @@
   ],
   "dead": [
     {
-      "url": "https://www.mohw.gov.tw/cp-18-88416-1.html",
+      "url": "https://www.mohw.gov.tw/cp-18-88415-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
       ]
     },
     {
-      "url": "https://www.mohw.gov.tw/cp-18-88415-1.html",
+      "url": "https://www.mohw.gov.tw/cp-18-88416-1.html",
       "status": 404,
       "files": [
         "src/content/blog-tw/2026-11-16-weifubu-116-nian-zhihui-yiyuan-buzhu-zhengqiu-xingzheng-kanshenme.md"
