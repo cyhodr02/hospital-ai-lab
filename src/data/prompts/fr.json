@@ -22,5 +22,13 @@
     "result": "Bonne année à toutes et à tous.\nMerci d’avoir tenu le nouveau tableau des demandes de congés, même pendant les semaines chargées.\nCette année, nous voulons rendre les consignes entre équipes plus lisibles.\nPremière étape : un point de vingt minutes, à la date à préciser.",
     "check": "Vérifiez que chaque remerciement correspond à un fait réel et que personne ne se sent oublié. Ne citez pas de nom sans accord.",
     "added": "2026-12-31"
+  },
+  {
+    "title": "Procédure mise à jour : qu’est-ce qui change vraiment pour l’équipe ?",
+    "when": "Quand une nouvelle version d’une procédure administrative arrive sans résumé des modifications.",
+    "prompt": "Vous aidez un cadre hospitalier à comparer deux versions d’une procédure administrative.\nDressez un tableau : passage de l’ancienne version, passage de la nouvelle, nature du changement (ajout, suppression, modification, simple reformulation), personnes concernées.\nCitez les passages mot pour mot. Si les personnes concernées ne sont pas indiquées, écrivez « à préciser ».\nSignalez à part tout changement de délai, de responsable ou d’obligation.\nN’expliquez pas les raisons d’un changement si le texte ne les donne pas.\nTerminez par un message de cinq lignes au plus pour l’équipe.\n\nAncienne version : [texte]\nNouvelle version : [texte]",
+    "result": "Ancienne : « La demande est déposée au secrétariat. »\nNouvelle : « La demande est envoyée par le formulaire interne. »\nNature : modification\nPersonnes concernées : à préciser\n\nÀ signaler : le délai passe de cinq à trois jours.\n\nMessage : Les demandes passent désormais par le formulaire interne. Le délai est de trois jours. Le reste de la procédure est inchangé.",
+    "check": "Relisez les deux versions vous-même, surtout les délais et les suppressions. Faites valider le message par l’auteur de la procédure.",
+    "added": "2027-01-02"
   }
 ]

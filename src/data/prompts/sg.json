@@ -22,5 +22,13 @@
     "result": "Original: Visitors must register at Counter 2.\nBack: Visitors can register at Counter 2.\nChange: must became can. Serious.\nFix: use the wording for a requirement.\n\nUnsure term: day surgery unit",
     "check": "A back-translation in the same tool can miss errors. Ask a fluent speaker to read the translated notice before it goes up.",
     "added": "2026-12-31"
+  },
+  {
+    "title": "Everyone has \"read and understood\" the update. Try five questions",
+    "when": "When an administrative procedure has changed and a signature sheet does not show what people took in.",
+    "prompt": "You are preparing a short team quiz on an updated administrative procedure.\nUsing only the text below, write five workplace situations that take under a minute each to answer. Focus on what changed from the old version.\nFor each one give: the situation, three possible answers, the correct answer, and the exact sentence in the text that supports it.\nMake the wrong answers believable, for example what staff would have done under the old procedure.\nIf the text does not clearly settle a situation, do not write a question on it. List it as \"unclear in the text\" instead.\n\nOld version: [paste]\nNew version: [paste]",
+    "result": "1. A colleague hands you a paper room-booking form on Monday. What do you do?\nA. File it in the tray\nB. Ask them to use the online form\nC. Book the room for them by phone\nAnswer: B\nSupporting sentence: \"Paper forms are no longer accepted.\"\n\nUnclear in the text: what to do when the online form is down.",
+    "check": "Have the procedure owner confirm each answer. Use the quiz to find unclear wording, not to score individuals.",
+    "added": "2027-01-02"
   }
 ]

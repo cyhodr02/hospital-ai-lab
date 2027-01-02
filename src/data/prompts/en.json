@@ -22,5 +22,13 @@
     "result": "Theme: Break room supplies | 7 comments | fix\n\"No cups again on Monday.\"\n\"Who orders the coffee?\"\n\nTheme: Rota notice | 5 comments | information\n\"We see changes too late.\"\n\nFits nowhere: 2 comments\nRead first: \"The corridor light by the store has been out for a week.\"",
     "check": "Recount the comments so none went missing, and read the original list yourself for anything about safety or bullying.",
     "added": "2026-12-31"
+  },
+  {
+    "title": "Your sign says what not to do. Does it say what to do instead?",
+    "when": "When hallway and desk signs have multiplied and visitors still stop to ask the same questions.",
+    "prompt": "You are a visitor walking into our hospital for the first time, in a hurry.\nRead the sign texts below. For each one, tell me: what you think it asks you to do, what you still do not know, and whether it only forbids something without offering a next step.\nThen rewrite each sign in no more than fifteen words, with the action first and a polite tone.\nUse only facts in the original. If a room, time or contact is missing, write [fill in].\nDo not rewrite signs about infection control, emergencies or legal notices. List them separately for the responsible team.\n\n[paste the sign texts and where each one hangs]",
+    "result": "Sign: \"NO WAITING HERE\" (hallway by registration)\nI think: I have to move.\nI still do not know: where to wait.\nOnly forbids: yes\nRewrite: Please wait in [fill in]. We will call you from there.\n\nFor the responsible team: \"Isolation precautions\" sign",
+    "check": "Walk to each sign and confirm the room and directions are right. Follow your facility’s approval process before replacing any sign.",
+    "added": "2027-01-02"
   }
 ]

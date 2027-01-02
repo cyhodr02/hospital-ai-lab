@@ -22,5 +22,13 @@
     "result": "Change: I am calling because we need to move your Tuesday appointment.\nOptions: Wednesday morning or Thursday afternoon.\n\nCaller: I already took time off work.\nReply: I understand this is inconvenient. Let me check which of these times suits you, and I will note your concern.\n\nClose: So we have agreed on Thursday afternoon.",
     "check": "Check the identity step and the wording against your department’s rules, and confirm the options are really free before calling.",
     "added": "2026-12-31"
+  },
+  {
+    "title": "\"Can I swap Thursday?\" Find what the message leaves out",
+    "when": "When shift swap requests arrive as short messages and you spend the day asking for missing details.",
+    "prompt": "You are helping a unit coordinator read shift swap requests. You do not approve or refuse any request.\nFor each message below, fill in a table: who asks (code), shift given up, shift taken, who agreed to swap (code), what is missing.\nUse only what the message says. Write \"missing\" for anything not stated, and do not work out dates from words such as \"next Thursday\". Flag them instead.\nFor each incomplete request, write a friendly two-line reply that asks only for the missing details.\nFinally, draft a short request format staff can copy next time.\n\n[paste the messages with names replaced by codes such as N1, N2]",
+    "result": "Asks | Gives up | Takes | Agreed by | Missing\nN1 | Thursday night | missing | N4 | shift taken, exact date\n\nReply to N1: Thank you for arranging this with N4.\nCould you send me the exact date of your Thursday shift and the shift you will take?\n\nFormat: My shift (date, time) / Shift I will take (date, time) / Colleague who agreed",
+    "check": "Confirm with both colleagues, then check rest time, skill mix and hours against your own rules before approving anything.",
+    "added": "2027-01-02"
   }
 ]

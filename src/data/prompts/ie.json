@@ -22,5 +22,13 @@
     "result": "Section: Training attendance\nAnswers: who has completed required training?\nAsk readers: what do you do when this figure changes?\n\nPossible overlap: Staffing summary and Leave summary both list absences.\n\nMessage: Before I prepare the next report, could you tell me which sections you use?",
     "check": "Some sections may be required even if nobody comments on them. Confirm with your manager before changing the report.",
     "added": "2026-12-31"
+  },
+  {
+    "title": "Final, final2, final-USE-THIS: agree a file naming rule",
+    "when": "When a shared folder holds several versions of the same document and nobody is sure which one is current.",
+    "prompt": "You are helping a hospital office tidy a shared folder. Work from file names only.\nGroup the names below that look like versions of the same document, and say what in the names made you think so.\nDo not tell me which version is current and do not suggest deleting any file. For each group, write the question I need to ask and who might know, by role.\nThen propose one simple naming rule with no more than four parts, and show three of my files renamed under it. Where a date or version is not in the name, write [check].\n\n[paste the list of file names, removing any that contain a person’s name]",
+    "result": "Group: Visitor leaflet\nleaflet_final.docx, leaflet_final2.docx, leaflet_USE THIS.docx\nWhy: same first word, similar endings\nAsk: which one was last sent to print? (role: whoever orders printing)\n\nRule: topic, document type, date, version\nExample: visitor_leaflet_[check]_v[check].docx",
+    "check": "Open the files before renaming anything, and check your records policy. Renaming can break links in other documents.",
+    "added": "2027-01-02"
   }
 ]

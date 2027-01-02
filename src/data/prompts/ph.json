@@ -22,5 +22,13 @@
     "result": "Araw-araw na gamit\n1. Ilang hakbang ang pagrehistro ng isang request?\nPatunay: ipagawa ito sa mismong demo.\n\nKapag nasira\n8. Paano magtatrabaho ang opisina kung walang system?\nPatunay: hingin ang nakasulat na proseso.",
     "check": "Piliin ang mga tanong na mahalaga sa inyong unit at idagdag ang mga hinihingi ng inyong patakaran sa pagbili at privacy.",
     "added": "2026-12-31"
+  },
+  {
+    "title": "Sampung minuto lang ang huddle: alin ang uunahin, alin ang ipapaskil na lang?",
+    "when": "Kapag marami kang gustong sabihin sa maikling pulong ng team pero laging kinukulang sa oras.",
+    "prompt": "Ikaw ay tumutulong sa isang supervisor sa ospital na maghanda ng sampung minutong huddle.\nBasahin ang mga paksa sa ibaba at hatiin sa tatlo: kailangang pag-usapan, sapat nang ipaskil, at dapat kausapin nang pribado.\nPara sa mga kailangang pag-usapan, gumawa ng iskedyul na hindi lalampas sa sampung minuto, may isang pangungusap na sasabihin at isang tanong para sa team.\nIpaliwanag sa isang linya kung bakit doon napunta ang bawat paksa.\nHuwag magdagdag ng paksa, petsa o patakarang wala sa listahan. Kung kulang ang detalye, isulat ang [kumpirmahin].\n\n[idikit ang mga paksa, walang pangalan at walang impormasyon ng pasyente]",
+    "result": "Pag-usapan (10 minuto)\n0–6: Bagong ayos ng pila sa umaga. Tanong: saan kayo unang nahihirapan?\n6–10: Sino ang sasalo sa telepono tuwing tanghali? Tanong: sino ang puwede ngayong linggo?\n\nIpaskil na lang: bagong lalagyan ng mga form sa [kumpirmahin]\nDahilan: impormasyon lang, walang kailangang pagpasyahan.\n\nPribado: paulit-ulit na pagkahuli ng isang kasama",
+    "check": "Ikaw ang magpapasya kung ano ang agarang kailangang sabihin, lalo na kung tungkol sa kaligtasan. Huwag ilagay sa AI ang detalye ng usaping personal.",
+    "added": "2027-01-02"
   }
 ]

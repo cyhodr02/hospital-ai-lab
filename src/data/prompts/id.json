@@ -22,5 +22,13 @@
     "result": "Pengunjung: Saya sudah menunggu lama, kenapa nomor saya belum dipanggil?\nPetugas: Sebentar lagi pasti dipanggil.\n(setelah latihan)\nCatatan: kata pasti adalah janji yang belum tentu bisa dipenuhi.\nPengganti: Saya cek dulu urutan nomor Anda, lalu saya sampaikan hasilnya.",
     "check": "Cocokkan kalimat pengganti dengan aturan dan cara penanganan keluhan di rumah sakit Anda sebelum dipakai.",
     "added": "2026-12-31"
+  },
+  {
+    "title": "Obrolan grup kerja menumpuk: mana yang benar-benar tugas?",
+    "when": "Saat kembali dari libur dan grup kerja penuh pesan, sementara Anda perlu tahu apa yang harus dikerjakan.",
+    "prompt": "Anda adalah asisten administrasi rumah sakit yang teliti.\nBaca kutipan obrolan grup kerja di bawah ini dan pisahkan menjadi: tugas, perubahan informasi, dan pertanyaan yang belum dijawab.\nUntuk setiap tugas, buat tabel: tugas, penanggung jawab, tenggat, kutipan pesan asli.\nJika penanggung jawab atau tenggat tidak disebut, tulis \"belum jelas\". Jangan menebak.\nJika ada pesan yang meralat pesan sebelumnya, tampilkan keduanya berurutan.\nDi akhir, tulis satu pesan singkat yang sopan untuk menanyakan hal yang belum jelas.\n\n[tempel obrolan tanpa nama, nomor telepon, dan data pasien]",
+    "result": "Tugas | Penanggung jawab | Tenggat | Kutipan\nKirim daftar hadir pelatihan | Staf A | Jumat | \"A, daftar hadir dikirim Jumat ya\"\nCek stok formulir | belum jelas | belum jelas | \"tolong stok formulir dicek\"\n\nPerubahan informasi: rapat Rabu pukul 10, lalu diralat menjadi pukul 13.\n\nPesan: Selamat pagi, untuk pengecekan stok formulir, siapa yang bertugas dan kapan tenggatnya?",
+    "check": "Periksa dulu apakah obrolan kerja boleh dimasukkan ke alat AI menurut aturan rumah sakit Anda, lalu cocokkan tenggat dengan pesan asli.",
+    "added": "2027-01-02"
   }
 ]

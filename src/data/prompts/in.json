@@ -22,5 +22,13 @@
     "result": "FIRST THING IN THE SHIFT\nCheck the token printer has paper.\n\nCOMMON VISITOR REQUESTS\nAsks for a duplicate bill: send to billing counter.\nAsks for visiting hours: [to be filled]\n\nBEFORE YOU LEAVE\nTell the next person about pending requests.\n\nGaps: visiting hours, whom to ask on Sundays.",
     "check": "Have an experienced desk colleague read the card and confirm each line before you give it to the new person.",
     "added": "2026-12-31"
+  },
+  {
+    "title": "Three quotations, three formats: is the lowest price really the lowest?",
+    "when": "When suppliers have sent quotations that cannot be compared line by line.",
+    "prompt": "You are helping a hospital purchase desk read quotations. You do not choose the supplier.\nPut the quotations below into one table. Columns: item, quantity, unit price, tax, delivery, installation, warranty, yearly charges, validity of the quote.\nCopy figures exactly as written. If a quotation does not mention something, write \"not stated\". Do not assume it is free or included.\nAfter the table, list the points that stop a fair comparison, such as different quantities or tax shown differently.\nThen write one clarification question for each supplier.\n\n[paste the quotations as Supplier A, B and C, with names and contact details removed]",
+    "result": "Supplier | Unit price | Tax | Delivery | Yearly charges\nA | 1,000 | extra | included | not stated\nB | 1,150 | included | included | none from year 1 to 3\nC | 980 | not stated | extra | not stated\n\nNot comparable yet: tax is shown in three different ways.\n\nAsk C: Does the unit price of 980 include tax, and what is the delivery charge?",
+    "check": "Match every figure with the original quotation. Check that your purchase rules allow quotations to be entered in an AI tool.",
+    "added": "2027-01-02"
   }
 ]
