@@ -1,7 +1,21 @@
 {
-  "updatedAt": "2027-01-02T09:47:34.858Z",
+  "updatedAt": "2027-01-02T10:44:05.345Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea · 매일경제",
   "items": [
+    {
+      "title": "바이오헬스 혁신·건보 지속가능성 확보…2027년 보건의료 정책 본격화",
+      "link": "https://www.pharmstoday.com/news/articleView.html?idxno=541528",
+      "source": "메디팜스투데이",
+      "pubDate": "2027-01-02T19:29:26.000Z",
+      "popular": true,
+      "rank": 3
+    },
+    {
+      "title": "LG CNS, 사이버침해 여파 지속...LG AI연구원도 임직원 개인정보 유출",
+      "link": "https://www.aitimes.com/news/articleView.html?idxno=219118",
+      "source": "AI타임스",
+      "pubDate": "2027-01-02T19:23:38.000Z"
+    },
     {
       "title": "강청희 건보공단 이사장 “국고지원 안정화·가치 중심 보상체계 마련”",
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3020248",
@@ -6395,18 +6409,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018641",
       "source": "의학신문",
       "pubDate": "2026-12-10T17:17:16.000Z"
-    },
-    {
-      "title": "심평원, AI 업무혁신에 노동인권 보호 원칙 세운다",
-      "link": "http://www.kmedinfo.co.kr/news/articleView.html?idxno=99490",
-      "source": "e-의료정보",
-      "pubDate": "2026-12-10T17:08:41.000Z"
-    },
-    {
-      "title": "을지재단, 창립 70년 넘어 ‘2126년’ 정조준…AI·중증진료로 새 백년 연다",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018639",
-      "source": "의학신문",
-      "pubDate": "2026-12-10T17:04:23.000Z"
     }
   ]
 }
