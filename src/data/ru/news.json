@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T22:06:17.549Z",
+  "updatedAt": "2027-01-02T01:35:25.003Z",
   "source": "Медвестник·Vademecum",
   "items": [
     {
@@ -483,15 +483,15 @@
       "pubDate": "2026-12-15T09:54:00.000Z"
     },
     {
-      "title": "Регулятор планирует понизить класс риска для медизделий с ИИ",
-      "link": "https://medvestnik.ru/content/news/regulyator-planiruet-ponizit-klassa-riska-dlya-medizdelii-s-ii.html",
-      "source": "Медвестник",
-      "pubDate": "2026-12-15T09:00:00.000Z"
-    },
-    {
       "title": "Минздрав готовит механизм снижения класса потенциального риска применения медизделий с ИИ",
       "link": "https://www.vademec.ru/news/2026/12/15/minzdrav-vyrabatyvaet-mekhanizm-snizheniya-klassa-potentsialnogo-riska-primeneniya-u-medizdeliy-s-ii/",
       "source": "Vademecum",
+      "pubDate": "2026-12-15T09:00:00.000Z"
+    },
+    {
+      "title": "Регулятор планирует понизить класс риска для медизделий с ИИ",
+      "link": "https://medvestnik.ru/content/news/regulyator-planiruet-ponizit-klassa-riska-dlya-medizdelii-s-ii.html",
+      "source": "Медвестник",
       "pubDate": "2026-12-15T09:00:00.000Z"
     },
     {
@@ -853,12 +853,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-02_v_rossii_sozdayut_novuyu_diagnosticheskuyu",
       "source": "CNews",
       "pubDate": "2026-12-02T09:42:00.000Z"
-    },
-    {
-      "title": "Врачи во Владивостоке спасли мужчину, которому помог ИИ",
-      "link": "https://ria.ru/20261202/vladivostok-2135358464.html",
-      "source": "РИА Новости",
-      "pubDate": "2026-12-02T00:10:55.000Z"
     }
   ]
 }
