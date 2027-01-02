@@ -199,5 +199,12 @@
     "sources": [
       "https://isomer-user-content.by.gov.sg/3/6636a140-7986-43f6-9861-096333138d59/AIHGle_2.0.pdf"
     ]
+  },
+  {
+    "question": "If we report a data breach to HSA under the Health Information Act, do we still need to think about PDPC?",
+    "answer": "Yes, check both. The official Health Information Act site lists them as separate lines: HSA within 2 hours of assessing an incident as notifiable under the Act, in phases from September 2027, and PDPC within 72 hours of confirmation for personal data breaches likely to cause significant harm or affecting 500 or more people, as is current practice. The site says HSA shares reports with other agencies where needed, but do not assume that replaces your own notification. Confirm with your data protection officer. This is general information, not legal advice.",
+    "sources": [
+      "https://www.healthinfo.gov.sg/csds/"
+    ]
   }
 ]

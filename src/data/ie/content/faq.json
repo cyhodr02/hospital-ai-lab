@@ -212,5 +212,12 @@
       "https://ai-act-service-desk.ec.europa.eu/en/ai-act/recital-18",
       "https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-5"
     ]
+  },
+  {
+    "question": "Can a supplier simply tell us its emergency triage AI is not high-risk?",
+    "answer": "Ask to see the reasoning. Emergency healthcare patient triage systems are listed in Annex III, point 5(d), of the EU AI Act. Article 6(3) allows a listed system to fall outside the high-risk group where it does not pose a significant risk of harm, but never where it profiles people. Under Article 6(4), a provider who takes that view must document its assessment before the system is placed on the market or put into service. In the consolidated text of 27 July 2026, the high-risk rules for Annex III systems apply from 2 December 2027. This is general information, not legal advice.",
+    "sources": [
+      "https://publications.europa.eu/resource/celex/02024R1689-20260727"
+    ]
   }
 ]

@@ -211,5 +211,12 @@
     "sources": [
       "https://www.dha.gov.ae/uploads/082022/Artificial%20Intelligence%20Policy20228457.pdf"
     ]
+  },
+  {
+    "question": "Does Dubai’s AI policy name the technical standard an AI tool must use to connect to our systems?",
+    "answer": "Not in the clause on interoperability. Section 4.6.15 of the Dubai Health Authority policy (DHA/HISHD/PP-09) says AI solutions must use current data and interoperability standards so that they can communicate easily with existing UAE national systems, but it does not name one there. Section 4.6.1 separately asks AI tools to comply with the rules on electronic health information exchange. Ask your IT team which standards apply to your facility, and ask the vendor to list its live connections in writing. The copy we read shows a revision date of 1 July 2026, so check for a newer version. This is general information, not legal advice.",
+    "sources": [
+      "https://www.dha.gov.ae/uploads/082022/Artificial%20Intelligence%20Policy20228457.pdf"
+    ]
   }
 ]

@@ -209,5 +209,12 @@
     "sources": [
       "https://www.cnil.fr/fr/securite-securiser-les-echanges-avec-lexterieur"
     ]
+  },
+  {
+    "question": "Un soignant peut-il utiliser son téléphone personnel pour un outil d’IA de l’hôpital ?",
+    "answer": "Cela dépend de ce que votre établissement a décidé. La fiche de la CNIL sur l’informatique mobile conseille d’évaluer les risques liés aux équipements personnels, de ne les autoriser qu’en fonction de ces risques, de limiter les données et applications accessibles et de formaliser les responsabilités dans la charte informatique. Avant d’installer l’outil, demandez à la DSI si cet usage est prévu et qui contacter en cas de perte ou de vol. Il s’agit d’une information générale, pas d’un avis juridique.",
+    "sources": [
+      "https://www.cnil.fr/fr/securite-securiser-linformatique-mobile"
+    ]
   }
 ]
