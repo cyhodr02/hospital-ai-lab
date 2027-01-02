@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-01T23:10:34.377Z",
-  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · STAT · MedCity News · HIT Consultant · Radiology Business · TechCrunch · WIRED · NEJM AI · The Guardian · Healthcare Business Today",
+  "updatedAt": "2027-01-02T00:08:43.930Z",
+  "source": "Fierce Healthcare · Healthcare Dive · Becker's Hospital Review · MedCity News · STAT · HIT Consultant · TechCrunch · WIRED · Radiology Business · NEJM AI · The Guardian · Healthcare Business Today",
   "items": [
     {
       "title": "CT scans on asymptomatic patients are not the best use of resources | Letter",
@@ -1723,12 +1723,6 @@
       "link": "https://www.healthcarebusinesstoday.com/healthcare-leadership-ai-resilience-judgment-trust/",
       "source": "Healthcare Business Today",
       "pubDate": "2026-12-02T00:22:49.000Z"
-    },
-    {
-      "title": "New Study Finds Radiologists Using AI Are More Accurate Than Those Not Using AI Tools",
-      "link": "https://medcitynews.com/2026/12/new-study-finds-human-radiologists-using-ai-are-more-accurate-than-those-not-using-ai-tools/",
-      "source": "MedCity News",
-      "pubDate": "2026-12-02T00:04:28.000Z"
     }
   ]
 }
