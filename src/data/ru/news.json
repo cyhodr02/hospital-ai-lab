@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2027-01-02T08:16:46.971Z",
-  "source": "Медвестник·Vademecum",
+  "updatedAt": "2027-01-02T10:08:22.851Z",
+  "source": "Медвестник · Vademecum · CNews · Фармвестник · Московский комсомолец",
   "items": [
+    {
+      "title": "Жители Серпухова могут записаться к врачу разными способами",
+      "link": "https://serp.mk.ru/video/2027/01/02/zhiteli-serpukhova-mogut-zapisatsya-k-vrachu-raznymi-sposobami.html",
+      "source": "Московский комсомолец",
+      "pubDate": "2027-01-02T09:47:03.000Z"
+    },
     {
       "title": "Умные бейджи записывают беседы с покупателями, а ИИ оценивает работу продавцов",
       "link": "https://rg.ru/2027/01/01/umnye-bejdzhi-zapisyvaiut-besedy-s-pokupateliami-a-ii-ocenivaet-rabotu-prodavcov.html",
@@ -847,12 +853,6 @@
       "link": "https://www.cnews.ru/news/line/2026-12-02_nejroset_uskorila_poisk",
       "source": "CNews",
       "pubDate": "2026-12-02T10:19:00.000Z"
-    },
-    {
-      "title": "В России создают новую диагностическую систему с ИИ для повышения эффективности ЭКО",
-      "link": "https://www.cnews.ru/news/line/2026-12-02_v_rossii_sozdayut_novuyu_diagnosticheskuyu",
-      "source": "CNews",
-      "pubDate": "2026-12-02T09:42:00.000Z"
     }
   ]
 }
