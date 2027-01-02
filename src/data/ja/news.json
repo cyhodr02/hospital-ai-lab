@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T10:32:43.130Z",
+  "updatedAt": "2027-01-02T07:39:16.701Z",
   "source": "CBnews・厚生労働省・デジタル庁",
   "items": [
     {
@@ -494,19 +494,6 @@
       "link": "https://www.cbnews.jp/news/entry/20261202165623",
       "source": "CBnews",
       "pubDate": "2026-12-02T08:25:00.000Z"
-    },
-    {
-      "title": "候補となる治療法に対する細胞の反応を予測するオープンウェイトAIモデル「CellGemma」をGoogle DeepMindがリリース、甲状腺がん細胞の除去に成功",
-      "link": "https://gigazine.net/news/20261202-google-deepmind-cellgemma/",
-      "source": "GIGAZINE",
-      "pubDate": "2026-12-02T06:51:00.000Z"
-    },
-    {
-      "title": "一般病院損益率3.0％赤字、診療報酬改定後に-厚労省の臨時調査",
-      "link": "https://www.cbnews.jp/news/entry/20261202105030",
-      "source": "CBnews",
-      "pubDate": "2026-12-02T02:40:00.000Z",
-      "tier": "B"
     }
   ]
 }
