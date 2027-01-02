@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2027-01-01T22:43:24.659Z",
+  "updatedAt": "2027-01-02T02:54:03.151Z",
   "source": "Хабр·CNews·TAdviser·3DNews",
   "items": [
+    {
+      "title": "«А девочка созрела» или теперь можно подружить ИИ агента с XWiki",
+      "link": "https://habr.com/ru/articles/1127510/?utm_campaign=1127510&utm_source=habrahabr&utm_medium=rss",
+      "source": "Хабр",
+      "pubDate": "2027-01-02T00:31:18.000Z"
+    },
     {
       "title": "Claude делился секретами пользователей с посторонними — Anthropic призналась, что передавала данные подрядчику",
       "link": "https://3dnews.ru/1153329/claude-delilsya-sekretami-polzovateley-s-postoronnimi-anthropic-peredavala-dannie-podryadchiku",
@@ -1795,12 +1801,6 @@
       "link": "https://habr.com/ru/companies/infostart/articles/1122054/?utm_campaign=1122054&utm_source=habrahabr&utm_medium=rss",
       "source": "Хабр",
       "pubDate": "2026-12-18T13:26:58.000Z"
-    },
-    {
-      "title": "«ИИ обретёт сознание — но не случайно»: Сергей Марков о вайб-кодинге, агентах и Нобелевских открытиях",
-      "link": "https://habr.com/ru/articles/1122048/?utm_campaign=1122048&utm_source=habrahabr&utm_medium=rss",
-      "source": "Хабр",
-      "pubDate": "2026-12-18T13:19:10.000Z"
     }
   ]
 }

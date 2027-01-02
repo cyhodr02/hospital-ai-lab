@@ -1,7 +1,13 @@
 {
-  "updatedAt": "2027-01-01T22:43:52.094Z",
+  "updatedAt": "2027-01-02T02:54:29.462Z",
   "source": "CNN Indonesia·detikINET·Katadata·Tempo·ANTARA·Liputan6·detikFinance·Media Indonesia·Tech in Asia·Uzone",
   "items": [
+    {
+      "title": "Sony Diam-diam Pakai Data Pengguna PlayStation untuk Latih AI",
+      "link": "https://inet.detik.com/games-news/d-8823663/sony-diam-diam-pakai-data-pengguna-playstation-untuk-latih-ai",
+      "source": "detikINET",
+      "pubDate": "2027-01-02T00:14:57.000Z"
+    },
     {
       "title": "Warga AS Bersiap Hadapi Kiamat AI, Anggota Kongres Justru Santai",
       "link": "https://mediaindonesia.com/internasional/973606/warga-as-bersiap-hadapi-kiamat-ai-anggota-kongres-justru-santai",
@@ -1795,12 +1801,6 @@
       "link": "https://katadata.co.id/digital/teknologi/6b234e7bd1dc8/google-bayar-denda-dan-siapkan-opsi-search-tanpa-ai-di-sekolah-seluruh-dunia",
       "source": "Katadata",
       "pubDate": "2026-12-17T02:52:00.000Z"
-    },
-    {
-      "title": "Meta Rilis Muse Video 2, AI Bikin Video 30 Detik Lengkap dengan Suara",
-      "link": "https://inet.detik.com/cyberlife/d-8801740/meta-rilis-muse-video-2-ai-bikin-video-30-detik-lengkap-dengan-suara",
-      "source": "detikINET",
-      "pubDate": "2026-12-17T02:45:39.000Z"
     }
   ]
 }
