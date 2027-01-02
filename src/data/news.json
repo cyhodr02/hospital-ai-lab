@@ -1,7 +1,25 @@
 {
-  "updatedAt": "2027-01-02T04:55:01.944Z",
+  "updatedAt": "2027-01-02T07:59:17.639Z",
   "source": "메디칼타임즈 · 병원신문 · 청년의사 · 의협신문 · 히트뉴스 · 의학신문 · 라포르시안 · e-의료정보 · 약사공론 · 메디칼업저버 · 메디팜스투데이 · 의약뉴스 · 메디파나뉴스 · AI타임스 · 디지털투데이 · 뉴시스 · 연합뉴스 · 보건복지부 · ZDNet Korea · 매일경제",
   "items": [
+    {
+      "title": "정은경 복지부 장관 “지역·필수·공공의료 강화…의료 AI·바이오헬스 육성”",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416838",
+      "source": "메디칼업저버",
+      "pubDate": "2027-01-02T16:05:56.000Z"
+    },
+    {
+      "title": "강청희 건보공단 이사장 “건강보험 50년 넘어 국민 건강기본권 실현할 것”",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416836",
+      "source": "메디칼업저버",
+      "pubDate": "2027-01-02T16:05:51.000Z"
+    },
+    {
+      "title": "백남종 서울대병원장 “지역완결형 필수의료 구축·AI 의료혁신 선도”",
+      "link": "https://www.monews.co.kr/news/articleView.html?idxno=416837",
+      "source": "메디칼업저버",
+      "pubDate": "2027-01-02T16:05:43.000Z"
+    },
     {
       "title": "\"지역완결형 필수의료 구축·AI 전환으로 새 100년 열 것\"",
       "link": "https://www.medipana.com/news/articleView.html?idxno=425697",
@@ -44,7 +62,7 @@
       "source": "의학신문",
       "pubDate": "2027-01-01T15:48:12.000Z",
       "popular": true,
-      "rank": 3
+      "rank": 2
     },
     {
       "title": "오유경 식약처장 \"AI로 의약품 허가 단축 지원…필수약 국내 생산 기반 강화\"",
@@ -6379,24 +6397,6 @@
       "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018632",
       "source": "의학신문",
       "pubDate": "2026-12-10T16:25:55.000Z"
-    },
-    {
-      "title": "뷰웍스, 디텍터 회로 노이즈까지 잡았다…‘노이즈엑스 AI’ 고도화",
-      "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018629",
-      "source": "의학신문",
-      "pubDate": "2026-12-10T16:18:05.000Z"
-    },
-    {
-      "title": "'AI 반도체 왕좌' 엔비디아 무슨 일…사업 리스크 경고 3건서 11건으로",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721948",
-      "source": "디지털투데이",
-      "pubDate": "2026-12-10T15:44:37.000Z"
-    },
-    {
-      "title": "AI가 질병 단서 찾고 치료 가설까지 제안…의학 연구 영역 확대",
-      "link": "https://www.rapportian.com/news/articleView.html?idxno=243509",
-      "source": "라포르시안",
-      "pubDate": "2026-12-10T15:30:00.000Z"
     }
   ]
 }
