@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T23:16:12.483Z",
+  "updatedAt": "2027-01-02T00:16:05.650Z",
   "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Hospimedia · Egora · 20 Minutes · Ouest-France · Libération · Europe 1 · Sud Ouest · France 24 · Le Figaro · Le Parisien · franceinfo · Les Échos",
   "items": [
     {
@@ -663,13 +663,6 @@
       "link": "https://www.zdnet.fr/actualites/google-deepmind-devoile-cellgemma-une-ia-qui-predit-la-reaction-des-cellules-aux-medicaments-509089.htm#xtor=RSS-1",
       "source": "ZDNet France",
       "pubDate": "2026-12-02T08:12:16.000Z"
-    },
-    {
-      "title": "Entrepôts de données de santé hospitaliers : la Cour des comptes pose la question de leur pérennité",
-      "link": "https://dsih.fr/articles/6490/entrepots-de-donnees-de-sante-hospitaliers-la-cour-des-comptes-pose-la-question-de-leur-perennite",
-      "source": "DSIH",
-      "pubDate": "2026-12-02T00:00:00.000Z",
-      "tier": "B"
     }
   ]
 }
