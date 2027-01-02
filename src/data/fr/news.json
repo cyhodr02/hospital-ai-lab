@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2027-01-02T07:38:18.456Z",
-  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Hospimedia · Egora · 20 Minutes · Ouest-France · Libération · Europe 1 · Sud Ouest · France 24 · Le Figaro · Le Parisien · franceinfo · Les Échos",
+  "updatedAt": "2027-01-02T08:27:25.069Z",
+  "source": "Le Quotidien du Médecin · Le Quotidien du Pharmacien · Infirmiers.com · DSIH · ZDNet France · Hospimedia · Egora · 20 Minutes · Ouest-France · Libération · Les Échos · Europe 1 · Sud Ouest · France 24 · Le Figaro · Le Parisien",
   "items": [
     {
       "title": "Téléconsultation, IA : « Les professionnels de santé doivent être les concepteurs et les garants éthiques » de la médecine de demain",
@@ -663,12 +663,6 @@
       "link": "http://www.lequotidiendupharmacien.fr/exercice-pro/depistage-des-melanomes-par-ia-les-premiers-rates-sont-la",
       "source": "Le Quotidien du Pharmacien",
       "pubDate": "2026-12-02T09:29:16.000Z"
-    },
-    {
-      "title": "Google DeepMind dévoile CellGemma, une IA qui prédit la réaction des cellules aux médicaments",
-      "link": "https://www.zdnet.fr/actualites/google-deepmind-devoile-cellgemma-une-ia-qui-predit-la-reaction-des-cellules-aux-medicaments-509089.htm#xtor=RSS-1",
-      "source": "ZDNet France",
-      "pubDate": "2026-12-02T08:12:16.000Z"
     }
   ]
 }
