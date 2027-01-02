@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T03:32:13.582Z",
+  "updatedAt": "2027-01-02T02:25:01.008Z",
   "source": "The Straits Times · CNA",
   "items": [
     {
@@ -182,18 +182,6 @@
       "link": "https://www.straitstimes.com/opinion/two-tech-outages-in-a-month-are-a-warning-for-singapores-hospitals",
       "source": "The Straits Times",
       "pubDate": "2026-12-02T04:00:00.000Z"
-    },
-    {
-      "title": "Singapore AI model explains medical image findings",
-      "link": "https://healthcareasiamagazine.com/news/singapore-ai-model-explains-medical-image-findings",
-      "source": "Healthcare Asia",
-      "pubDate": "2026-12-02T02:13:29.000Z"
-    },
-    {
-      "title": "AI model forecasts ovarian cancer outcomes",
-      "link": "https://healthcareasiamagazine.com/healthcare/news/ai-model-forecasts-ovarian-cancer-outcomes",
-      "source": "Healthcare Asia",
-      "pubDate": "2026-12-02T02:01:35.000Z"
     }
   ]
 }
